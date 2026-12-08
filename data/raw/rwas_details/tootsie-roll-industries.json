@@ -1,0 +1,27 @@
+{
+ "id": "tootsie-roll-industries",
+ "symbol": "tr",
+ "name": "Tootsie Roll Industries",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178261/thumb/TR.png?1789229345",
+  "small": "https://coin-images.coingecko.com/coins/images/102178261/small/TR.png?1789229345",
+  "large": "https://coin-images.coingecko.com/coins/images/102178261/large/TR.png?1789229345"
+ },
+ "web_slug": "tootsie-roll-industries",
+ "tokens": [
+  {
+   "id": "tootsie-roll-industries-st0x-tokenized-stock",
+   "symbol": "wttr",
+   "name": "Tootsie Roll Industries (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0x433fd2fc0964b07e9820e4cd01774ede59d1f002"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

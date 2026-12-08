@@ -1,0 +1,49 @@
+{
+ "id": "exelixis",
+ "symbol": "exel",
+ "name": "Exelixis",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177993/thumb/finnhub_logo20260911-1-hcw24f.png?1789121491",
+  "small": "https://coin-images.coingecko.com/coins/images/102177993/small/finnhub_logo20260911-1-hcw24f.png?1789121491",
+  "large": "https://coin-images.coingecko.com/coins/images/102177993/large/finnhub_logo20260911-1-hcw24f.png?1789121491"
+ },
+ "web_slug": "exelixis",
+ "tokens": [
+  {
+   "id": "exelixis-inc-rstock",
+   "symbol": "rexel",
+   "name": "Exelixis Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa1019dbc777d8ae7eebb45215f4bcb901abee9f4",
+    "morph-l2": "0x2646227193efe6d552f6c3944c0265928e09d962"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "exelixis-xstock",
+   "symbol": "exelx",
+   "name": "Exelixis xStock",
+   "platforms": {
+    "arbitrum-one": "0xda74bfe8d9b19fb3e5c5a7a827965735c5151a30",
+    "binance-smart-chain": "0xda74bfe8d9b19fb3e5c5a7a827965735c5151a30",
+    "ethereum": "0xda74bfe8d9b19fb3e5c5a7a827965735c5151a30",
+    "hyperevm": "0xda74bfe8d9b19fb3e5c5a7a827965735c5151a30",
+    "ink": "0xda74bfe8d9b19fb3e5c5a7a827965735c5151a30",
+    "optimistic-ethereum": "0xda74bfe8d9b19fb3e5c5a7a827965735c5151a30",
+    "solana": "XsAPSDzHwPr2UX83cY4KCHSdyvfighyeTPLaPXq1m3o",
+    "the-open-network": "EQDtK_Or26jeedyiFPhyz2l5-ZvzrZzUotkq5pF0mhIKRS-f",
+    "x-layer": "0xda74bfe8d9b19fb3e5c5a7a827965735c5151a30",
+    "mantle": "0xda74bfe8d9b19fb3e5c5a7a827965735c5151a30"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-24T16:33:30Z"
+}

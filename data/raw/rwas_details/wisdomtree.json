@@ -1,0 +1,30 @@
+{
+ "id": "wisdomtree",
+ "symbol": "wt",
+ "name": "WisdomTree",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175138/thumb/dinari-logo-green-with-margin.png?1785403338",
+  "small": "https://coin-images.coingecko.com/coins/images/102175138/small/dinari-logo-green-with-margin.png?1785403338",
+  "large": "https://coin-images.coingecko.com/coins/images/102175138/large/dinari-logo-green-with-margin.png?1785403338"
+ },
+ "web_slug": "wisdomtree",
+ "tokens": [
+  {
+   "id": "wisdomtree-dinari-tokenized-stock",
+   "symbol": "wt",
+   "name": "WisdomTree (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xd64cbdf4c7f0325b85252c12d43564c86add390b",
+    "base": "0xd64cbdf4c7f0325b85252c12d43564c86add390b",
+    "arbitrum-one": "0xd64cbdf4c7f0325b85252c12d43564c86add390b",
+    "avalanche": "0xd64cbdf4c7f0325b85252c12d43564c86add390b"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-25T23:43:20Z"
+}

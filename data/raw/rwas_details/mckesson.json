@@ -1,0 +1,49 @@
+{
+ "id": "mckesson",
+ "symbol": "mck",
+ "name": "McKesson",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177409/thumb/MCK.png?1789117823",
+  "small": "https://coin-images.coingecko.com/coins/images/102177409/small/MCK.png?1789117823",
+  "large": "https://coin-images.coingecko.com/coins/images/102177409/large/MCK.png?1789117823"
+ },
+ "web_slug": "mckesson",
+ "tokens": [
+  {
+   "id": "mckesson-rstock",
+   "symbol": "rmck",
+   "name": "McKesson Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x481b1bde68b86fcf91e350fe2fed19eb1128c032",
+    "morph-l2": "0x611c7c51390ef6b916238a6bcfdfd3d616e9b6dd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mckesson-xstock",
+   "symbol": "mckx",
+   "name": "McKesson xStock",
+   "platforms": {
+    "arbitrum-one": "0xbaf3a0f945c0fe1963b80950486e0ce4827b3a1e",
+    "binance-smart-chain": "0xbaf3a0f945c0fe1963b80950486e0ce4827b3a1e",
+    "ethereum": "0xbaf3a0f945c0fe1963b80950486e0ce4827b3a1e",
+    "hyperevm": "0xbaf3a0f945c0fe1963b80950486e0ce4827b3a1e",
+    "ink": "0xbaf3a0f945c0fe1963b80950486e0ce4827b3a1e",
+    "optimistic-ethereum": "0xbaf3a0f945c0fe1963b80950486e0ce4827b3a1e",
+    "solana": "XsnoiYFyBemVokJpx3ddt6mPB3v2HepSevRLXSfj3Y5",
+    "the-open-network": "EQCkmlr2KlWYGqKf_X6glYaMwAT06hEocMZt7flzkNxagUJJ",
+    "x-layer": "0xbaf3a0f945c0fe1963b80950486e0ce4827b3a1e",
+    "mantle": "0xbaf3a0f945c0fe1963b80950486e0ce4827b3a1e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

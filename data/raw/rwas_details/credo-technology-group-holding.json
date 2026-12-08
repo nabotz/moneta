@@ -1,0 +1,66 @@
+{
+ "id": "credo-technology-group-holding",
+ "symbol": "crdo",
+ "name": "Credo Technology Group Holding",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175304/thumb/CRDOB.png?1786083408",
+  "small": "https://coin-images.coingecko.com/coins/images/102175304/small/CRDOB.png?1786083408",
+  "large": "https://coin-images.coingecko.com/coins/images/102175304/large/CRDOB.png?1786083408"
+ },
+ "web_slug": "credo-technology-group-holding",
+ "tokens": [
+  {
+   "id": "credo-technology-bstocks-tokenized-stock",
+   "symbol": "crdob",
+   "name": "Credo Technology (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x6e7d451f9d30327d32020f116fa79c23b24e9c8d"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "credo-technology-group-holding-ondo-tokenized",
+   "symbol": "crdoon",
+   "name": "Credo Technology Group Holding (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb348a4bce7fae890d2d37ea104e59fb3881757c2",
+    "binance-smart-chain": "0xf157481bebd0c0686780fd0f61806c900a6137e8",
+    "solana": "d4Rc6KvP3nQT8zC86Z31zM1DJCSfUD6y424cKnZondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "credo-technology-rstock",
+   "symbol": "rcrdo",
+   "name": "Credo Technology Group Holding Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x51d7defe3aa04f704a7c23a22e6d45a4b992bcc3",
+    "morph-l2": "0x87ae22addde849f2e0c7ff23d2f3fd9ebf7410c6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "credo-technology-group-holding-ltd-ordinary-shares-robinhood-token",
+   "symbol": "crdo",
+   "name": "Credo Technology Group Holding Ltd Ordinary Shares • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x4d67253bc223e6b0e104f1084c1fb2b669ddc41b"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

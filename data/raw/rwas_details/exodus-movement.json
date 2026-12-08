@@ -1,0 +1,57 @@
+{
+ "id": "exodus-movement",
+ "symbol": "exod",
+ "name": "Exodus Movement",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172486/thumb/exodon_160x160.png?1773507028",
+  "small": "https://coin-images.coingecko.com/coins/images/102172486/small/exodon_160x160.png?1773507028",
+  "large": "https://coin-images.coingecko.com/coins/images/102172486/large/exodon_160x160.png?1773507028"
+ },
+ "web_slug": "exodus-movement",
+ "tokens": [
+  {
+   "id": "exodus-movement-ondo-tokenized",
+   "symbol": "exodon",
+   "name": "Exodus Movement (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x185e5fa1b84f94d46ef2a33052ad39bd5f326fd8",
+    "binance-smart-chain": "0x92d504158a8dc69de989db5ede3230d958fb8630",
+    "solana": "CJRoTbu98waCCuLFfLuJ2kXawLk889fqW4UAAbwondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "exod-rstock",
+   "symbol": "rexod",
+   "name": "Exodus Movement Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe053537700b80061d5d23b6d1ede5ff551f03c83",
+    "morph-l2": "0xf70d18760c112c898110f355902560741aba29af"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "exodus-movement-dinari-tokenized-stock",
+   "symbol": "exod",
+   "name": "Exodus Movement (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x9201cae04274c282cbea9e0662735515eb29041a",
+    "base": "0x9201cae04274c282cbea9e0662735515eb29041a",
+    "arbitrum-one": "0x9201cae04274c282cbea9e0662735515eb29041a",
+    "avalanche": "0x9201cae04274c282cbea9e0662735515eb29041a"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

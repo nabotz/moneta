@@ -1,0 +1,42 @@
+{
+ "id": "netease",
+ "symbol": "ntes",
+ "name": "NetEase",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177318/thumb/aabbb27fd4c369f3593db06523863472.png?1789117523",
+  "small": "https://coin-images.coingecko.com/coins/images/102177318/small/aabbb27fd4c369f3593db06523863472.png?1789117523",
+  "large": "https://coin-images.coingecko.com/coins/images/102177318/large/aabbb27fd4c369f3593db06523863472.png?1789117523"
+ },
+ "web_slug": "netease",
+ "tokens": [
+  {
+   "id": "netease-rstock",
+   "symbol": "rntes",
+   "name": "NetEase Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xed2dae9466a6cd539a67ecb73ff428ce76060903",
+    "morph-l2": "0xf4ee8841472e1ad44ea17d0a50774f3b3418e7c7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "netease-ondo-tokenized",
+   "symbol": "nteson",
+   "name": "NetEase (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x3d1cf8692a6f2fc9048a9cc1a06abf77f3465f0a",
+    "binance-smart-chain": "0x282973969118f9fe39bf2ff3d8dd1efee82ccb11",
+    "solana": "YeK2TdPtGLAme3Phg4pb1GBN2YxKgX5UNVyD4asondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

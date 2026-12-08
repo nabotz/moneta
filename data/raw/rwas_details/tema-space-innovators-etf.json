@@ -1,0 +1,28 @@
+{
+ "id": "tema-space-innovators-etf",
+ "symbol": "nasa",
+ "name": "Tema Space Innovators ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177194/thumb/237466957accd5b0abe79a2bc4a0cb5e.png?1789117121",
+  "small": "https://coin-images.coingecko.com/coins/images/102177194/small/237466957accd5b0abe79a2bc4a0cb5e.png?1789117121",
+  "large": "https://coin-images.coingecko.com/coins/images/102177194/large/237466957accd5b0abe79a2bc4a0cb5e.png?1789117121"
+ },
+ "web_slug": "tema-space-innovators-etf",
+ "tokens": [
+  {
+   "id": "tema-space-innovators-etf-rstock",
+   "symbol": "rnasa",
+   "name": "Tema Space Innovators ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x463eb75a2659ce866c6436c890076fc7929a9b97",
+    "morph-l2": "0x3c484d08bb74db0b1644e4d518d0ed5ae67d39c5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T12:04:40Z"
+}

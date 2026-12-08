@@ -1,0 +1,29 @@
+{
+ "id": "ishares-a-i-innovation-and-tech-active-etf",
+ "symbol": "bai",
+ "name": "iShares A.I. Innovation and Tech Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173886/thumb/baion_160x160.png?1781494426",
+  "small": "https://coin-images.coingecko.com/coins/images/102173886/small/baion_160x160.png?1781494426",
+  "large": "https://coin-images.coingecko.com/coins/images/102173886/large/baion_160x160.png?1781494426"
+ },
+ "web_slug": "ishares-a-i-innovation-and-tech-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-a-i-innovation-and-tech-active-etf-ondo-tokenized",
+   "symbol": "baion",
+   "name": "iShares A.I. Innovation and Tech Active ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x9463b0ee32c1b40b7fda6459e815f0790159bc3a",
+    "binance-smart-chain": "0x2659dd96def34ced3679901e5500779be297fe5a",
+    "solana": "gKkrSgVjRjdQX4LFErBka1izQhoW2VHXFcCS5Vbondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

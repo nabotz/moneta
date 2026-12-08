@@ -1,0 +1,49 @@
+{
+ "id": "simon-property",
+ "symbol": "spg",
+ "name": "Simon Property",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177459/thumb/SPG.png?1789117988",
+  "small": "https://coin-images.coingecko.com/coins/images/102177459/small/SPG.png?1789117988",
+  "large": "https://coin-images.coingecko.com/coins/images/102177459/large/SPG.png?1789117988"
+ },
+ "web_slug": "simon-property",
+ "tokens": [
+  {
+   "id": "simon-property-rstock",
+   "symbol": "rspg",
+   "name": "Simon Property Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdaa50eb27725eda341d22e9362139217d49d097e",
+    "morph-l2": "0x768190d5b9b8ce15449db26d6c3f74b249f4cd28"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "simon-property-xstock",
+   "symbol": "spgx",
+   "name": "Simon Property xStock",
+   "platforms": {
+    "arbitrum-one": "0x1528c70f4f826222f58348873c5f535bfede9b78",
+    "binance-smart-chain": "0x1528c70f4f826222f58348873c5f535bfede9b78",
+    "ethereum": "0x1528c70f4f826222f58348873c5f535bfede9b78",
+    "hyperevm": "0x1528c70f4f826222f58348873c5f535bfede9b78",
+    "ink": "0x1528c70f4f826222f58348873c5f535bfede9b78",
+    "optimistic-ethereum": "0x1528c70f4f826222f58348873c5f535bfede9b78",
+    "solana": "XsUXFEjcDYrp7NuzHtC88JLyirmnLpA8nde1e8eRxEn",
+    "the-open-network": "EQC-LqwwP60A1YOHdf86zU1FqQupy_id5pe2AQT_kDFIM2Nx",
+    "x-layer": "0x1528c70f4f826222f58348873c5f535bfede9b78",
+    "mantle": "0x1528c70f4f826222f58348873c5f535bfede9b78"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-25T15:16:50Z"
+}

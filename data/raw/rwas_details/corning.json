@@ -1,0 +1,100 @@
+{
+ "id": "corning",
+ "symbol": "glw",
+ "name": "Corning",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174370/thumb/glwb-bstocks.png?1783453962",
+  "small": "https://coin-images.coingecko.com/coins/images/102174370/small/glwb-bstocks.png?1783453962",
+  "large": "https://coin-images.coingecko.com/coins/images/102174370/large/glwb-bstocks.png?1783453962"
+ },
+ "web_slug": "corning",
+ "tokens": [
+  {
+   "id": "corning-bstocks-tokenized-stock",
+   "symbol": "glwb",
+   "name": "Corning (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x740e075cbbea22a082b9d6679e65e82767875b6a"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "corning-ondo-tokenized",
+   "symbol": "glwon",
+   "name": "Corning (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xe45575b8895664dedf7beffee98b078f2cf1a192",
+    "solana": "YQzNQh2YSFQ6nh91E8Ja71U6JuZDLap5jJCsELGondo",
+    "binance-smart-chain": "0x25a4dbae9a0cd8c75656d6b50ffdf4900cc20d8f"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "corning-rstock",
+   "symbol": "rglw",
+   "name": "Corning Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x62b7f2452948cdb2404e5ec3be8a553531084235",
+    "morph-l2": "0x415c8c2a923404b886ba196d6e12af56850a3353"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "corning-robinhood-tokenized-stock",
+   "symbol": "glw",
+   "name": "Corning • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x7c04e6a3368f2a1de3874f0e80d2e0a1a9915da6"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "corning-xstock",
+   "symbol": "glwx",
+   "name": "Corning xStock",
+   "platforms": {
+    "arbitrum-one": "0xdc12f19af085310e952e0a03b173faacddead8c2",
+    "binance-smart-chain": "0xdc12f19af085310e952e0a03b173faacddead8c2",
+    "ethereum": "0xdc12f19af085310e952e0a03b173faacddead8c2",
+    "hyperevm": "0xdc12f19af085310e952e0a03b173faacddead8c2",
+    "ink": "0xdc12f19af085310e952e0a03b173faacddead8c2",
+    "optimistic-ethereum": "0xdc12f19af085310e952e0a03b173faacddead8c2",
+    "solana": "Xsg3UgvjxpUgV3WZx9Wt9deLx7qvKYp6ZLY6xMY2Dfq",
+    "the-open-network": "EQDb_R6oAj2XJx6J51iCZW0_HMhvaGqAq3Cjr-yMr6FBqEgS",
+    "x-layer": "0xdc12f19af085310e952e0a03b173faacddead8c2",
+    "mantle": "0xdc12f19af085310e952e0a03b173faacddead8c2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "corning-stove-tokenized-stock",
+   "symbol": "glws",
+   "name": "Corning (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x0a711a752480159901bb8d093e1c229de387bb9a",
+    "binance-smart-chain": "0xcee0bddf33512f5f9bcd775e03826ba8277c8bf2"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

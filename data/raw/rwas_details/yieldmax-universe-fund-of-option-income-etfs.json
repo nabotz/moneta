@@ -1,0 +1,30 @@
+{
+ "id": "yieldmax-universe-fund-of-option-income-etfs",
+ "symbol": "ymax",
+ "name": "YieldMax Universe Fund of Option Income ETFs",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175053/thumb/dinari-logo-green-with-margin.png?1785403037",
+  "small": "https://coin-images.coingecko.com/coins/images/102175053/small/dinari-logo-green-with-margin.png?1785403037",
+  "large": "https://coin-images.coingecko.com/coins/images/102175053/large/dinari-logo-green-with-margin.png?1785403037"
+ },
+ "web_slug": "yieldmax-universe-fund-of-option-income-etfs",
+ "tokens": [
+  {
+   "id": "yieldmax-universe-fund-of-option-income-etfs-dinari-tokenized-etf",
+   "symbol": "ymax",
+   "name": "YieldMax Universe Fund of Option Income ETFs (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xf6fc820f0a1ace4d56e36e7df17af2f21f6bfd1b",
+    "base": "0x85ad8a04c21a2ed88dffc70981137e55233d7579",
+    "arbitrum-one": "0x4e67cd54a712df5f19040acee7770f38c43f12ef",
+    "avalanche": "0xf6fc820f0a1ace4d56e36e7df17af2f21f6bfd1b"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:00Z"
+}

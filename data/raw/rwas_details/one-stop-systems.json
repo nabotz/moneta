@@ -1,0 +1,28 @@
+{
+ "id": "one-stop-systems",
+ "symbol": "oss",
+ "name": "One Stop Systems",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177323/thumb/df162ac39a6491a307d27f84d0888d68.png?1789117539",
+  "small": "https://coin-images.coingecko.com/coins/images/102177323/small/df162ac39a6491a307d27f84d0888d68.png?1789117539",
+  "large": "https://coin-images.coingecko.com/coins/images/102177323/large/df162ac39a6491a307d27f84d0888d68.png?1789117539"
+ },
+ "web_slug": "one-stop-systems",
+ "tokens": [
+  {
+   "id": "one-stop-systems-rstock",
+   "symbol": "ross",
+   "name": "One Stop Systems Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8c92b0bb0237098e581e7054f9254aa5f5b07465",
+    "morph-l2": "0xa417dbc658bb362b122d28d7fba0154f91dd1b0c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T09:07:00Z"
+}

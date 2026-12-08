@@ -1,0 +1,66 @@
+{
+ "id": "aehr-test-systems",
+ "symbol": "aehr",
+ "name": "Aehr Test Systems",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173759/thumb/aehron_160x160.png?1781494222",
+  "small": "https://coin-images.coingecko.com/coins/images/102173759/small/aehron_160x160.png?1781494222",
+  "large": "https://coin-images.coingecko.com/coins/images/102173759/large/aehron_160x160.png?1781494222"
+ },
+ "web_slug": "aehr-test-systems",
+ "tokens": [
+  {
+   "id": "aehr-test-systems-ondo-tokenized",
+   "symbol": "aehron",
+   "name": "Aehr Test Systems (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xeb48e68f01c0c76735dc6f1dcc0f151a973bd9d2",
+    "binance-smart-chain": "0xdce0957e22f7baf2aa1a50d854e03cee6f215004",
+    "solana": "ZWUSgDGQTQPGJyipzgJKcPhxgZzSBi4q6dqQbgCondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "aehr-test-systems-rstock",
+   "symbol": "raehr",
+   "name": "Aehr Test Systems Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x888e33434b29c3522440478650b5895ab2844799",
+    "morph-l2": "0xa898d20ec88ab94ca2cd3479c18459062c96e491"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "aehr-test-systems-robinhood-token",
+   "symbol": "aehr",
+   "name": "Aehr Test Systems • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x5f604fba1162193a4388a5dfa56f556f3e133cc2"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "aehr-test-systems-coinbase-tokenized-stock",
+   "symbol": "aehrc",
+   "name": "Aehr Test Systems (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000001775bd17f2289de527"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

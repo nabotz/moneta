@@ -1,0 +1,27 @@
+{
+ "id": "credicorp",
+ "symbol": "bap",
+ "name": "Credicorp",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177670/thumb/finnhub_logo20260911-1-9ee6xf.png?1789120503",
+  "small": "https://coin-images.coingecko.com/coins/images/102177670/small/finnhub_logo20260911-1-9ee6xf.png?1789120503",
+  "large": "https://coin-images.coingecko.com/coins/images/102177670/large/finnhub_logo20260911-1-9ee6xf.png?1789120503"
+ },
+ "web_slug": "credicorp",
+ "tokens": [
+  {
+   "id": "credicorp-rstock",
+   "symbol": "rbap",
+   "name": "Credicorp Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9d193d9c573d307db03895e87d8cb9486c5979d5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T15:24:10Z"
+}

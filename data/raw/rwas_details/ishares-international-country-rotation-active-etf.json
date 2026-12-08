@@ -1,0 +1,29 @@
+{
+ "id": "ishares-international-country-rotation-active-etf",
+ "symbol": "coro",
+ "name": "iShares International Country Rotation Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173887/thumb/coroon_160x160.png?1781494429",
+  "small": "https://coin-images.coingecko.com/coins/images/102173887/small/coroon_160x160.png?1781494429",
+  "large": "https://coin-images.coingecko.com/coins/images/102173887/large/coroon_160x160.png?1781494429"
+ },
+ "web_slug": "ishares-international-country-rotation-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-international-country-rotation-active-etf-ondo-tokenized",
+   "symbol": "coroon",
+   "name": "iShares International Country Rotation Active ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x744f87836d961e08b9305c690d663577718a0d0a",
+    "binance-smart-chain": "0x23def658ea0b4081161d9ab8fdfeef5345bcafbd",
+    "solana": "gNhrgh21pQozQoc7YtvhdKF7eJnSKwWa9dzHnaxondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

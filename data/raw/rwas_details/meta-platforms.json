@@ -1,0 +1,192 @@
+{
+ "id": "meta-platforms",
+ "symbol": "meta",
+ "name": "Meta Platforms",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68645/thumb/metaon_160x160.png?1756156152",
+  "small": "https://coin-images.coingecko.com/coins/images/68645/small/metaon_160x160.png?1756156152",
+  "large": "https://coin-images.coingecko.com/coins/images/68645/large/metaon_160x160.png?1756156152"
+ },
+ "web_slug": "meta-platforms",
+ "tokens": [
+  {
+   "id": "meta-platforms-ondo-tokenized-stock",
+   "symbol": "metaon",
+   "name": "Meta Platforms (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x59644165402b611b350645555b50afb581c71eb2",
+    "binance-smart-chain": "0xd7df5863a3e742f0c767768cdfcb63f09e0422f6",
+    "hyperevm": "0x46fa18ffe2707bbecc46d457d40efbe6b932f711",
+    "solana": "fDxs5y12E7x7jBwCKBXGqt71uJmCWsAQ3Srkte6ondo",
+    "robinhood": "0x7b5026cfcb4de0cf3d9a39fe2a541514b71437a2"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "meta-xstock",
+   "symbol": "metax",
+   "name": "Meta xStock",
+   "platforms": {
+    "arbitrum-one": "0x96702be57cd9777f835117a809c7124fe4ec989a",
+    "mantle": "0x96702be57cd9777f835117a809c7124fe4ec989a",
+    "ethereum": "0x96702be57cd9777f835117a809c7124fe4ec989a",
+    "binance-smart-chain": "0x96702be57cd9777f835117a809c7124fe4ec989a",
+    "solana": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+    "the-open-network": "EQD3cgQg432BiCSRli-hMswoVuvNnO42FuMdc-AXqd83SfcV"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "meta-coinbase-tokenized-stock",
+   "symbol": "metac",
+   "name": "Meta (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000008bc8786b856e61707c"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "meta-platforms-eqx-tokenized-stock",
+   "symbol": "eqmeta",
+   "name": "Meta Platforms (EQX Tokenized Stock)",
+   "platforms": {
+    "hyperliquid": "0x06cc89c2b3ef95ed5ea0eb680b63e056",
+    "hyperevm": "0xf5c6190d9178097563372a4aca15d52ec24f129a"
+   },
+   "issuer_details": {
+    "id": "eqx-ecosystem",
+    "name": "EQX SPC Ltd."
+   }
+  },
+  {
+   "id": "meta-platforms-robinhood-tokenized-stock",
+   "symbol": "meta",
+   "name": "Meta Platforms • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "meta-platforms-rstock",
+   "symbol": "rmeta",
+   "name": "Meta Platforms Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb65f3005ab2aeede3707f56223c7c45f68cca008",
+    "morph-l2": "0xb1dd9d126821b578bfc2505ad23cc9f0cf3ee47b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "meta-platforms-bstocks-tokenized-stock",
+   "symbol": "metab",
+   "name": "Meta Platforms (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x7425889fe94f9d693e8daefe88bcced6acfef4c0"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "meta-platforms-backpack-securities",
+   "symbol": "meta",
+   "name": "Meta Platforms (Backpack Securities)",
+   "platforms": {
+    "solana": "METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "wrapped-meta-xstock",
+   "symbol": "wmetax",
+   "name": "Wrapped Meta xStock",
+   "platforms": {
+    "arbitrum-one": "0x4e41a262caa93c6575d336e0a4eb79f3c67caa06",
+    "x-layer": "0xe840946ffebcd66b7c4e95095effafadfa0d0e56"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "meta-platforms-dinari-tokenized-stock",
+   "symbol": "meta",
+   "name": "Meta Platforms (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x0bbeb8deceeccb8ba651bc08e0482b006b8a4459",
+    "base": "0xf6e697f80a2c0c77e9c896a23542efab2f0d16df",
+    "arbitrum-one": "0x519062155b0591627c8a0c0958110a8c5639dca6",
+    "avalanche": "0x5183efabdda4f872788307b705163982036ba962",
+    "hyperevm": "0x5183efabdda4f872788307b705163982036ba962"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "meta-platforms-securitize-tokenized-stock",
+   "symbol": "meta",
+   "name": "Meta Platforms (Securitize Tokenized Stock)",
+   "platforms": {
+    "solana": "3jVWyof7Ks14Kpd4GmKk6c8ktErxPMEwD9XR2VfJKeu1"
+   },
+   "issuer_details": {
+    "id": "securitize-ecosystem",
+    "name": "Securitize"
+   }
+  },
+  {
+   "id": "meta-astock",
+   "symbol": "ameta",
+   "name": "Meta aStock",
+   "platforms": {
+    "arbitrum-one": "0xa1847139cbd660abc2f7b889d7cbcf18c56407fb",
+    "monad": "0xa1847139cbd660abc2f7b889d7cbcf18c56407fb",
+    "ethereum": "0xa1847139cbd660abc2f7b889d7cbcf18c56407fb",
+    "base": "0xa1847139cbd660abc2f7b889d7cbcf18c56407fb",
+    "robinhood": "0xa1847139cbd660abc2f7b889d7cbcf18c56407fb",
+    "binance-smart-chain": "0xa1847139cbd660abc2f7b889d7cbcf18c56407fb"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "meta-platforms-stove-tokenized-stock",
+   "symbol": "metas",
+   "name": "Meta Platforms (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xcbf37f78944ff0ec8d4ffc47c7a727c1b01fe0c2"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:30Z"
+}

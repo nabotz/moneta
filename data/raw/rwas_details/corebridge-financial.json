@@ -1,0 +1,49 @@
+{
+ "id": "corebridge-financial",
+ "symbol": "crbg",
+ "name": "Corebridge Financial",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177998/thumb/finnhub_logo20260911-1-3e1d1l.png?1789121506",
+  "small": "https://coin-images.coingecko.com/coins/images/102177998/small/finnhub_logo20260911-1-3e1d1l.png?1789121506",
+  "large": "https://coin-images.coingecko.com/coins/images/102177998/large/finnhub_logo20260911-1-3e1d1l.png?1789121506"
+ },
+ "web_slug": "corebridge-financial",
+ "tokens": [
+  {
+   "id": "corebridge-financial-inc-rstock",
+   "symbol": "rcrbg",
+   "name": "Corebridge Financial Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb866fd5b2e83df3599ca52fa9193c7f1511bcb5e",
+    "morph-l2": "0x13a1887d7b2d48af15dbe1ee27b340c1a3766730"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "corebridge-financial-xstock",
+   "symbol": "crbgx",
+   "name": "Corebridge Financial xStock",
+   "platforms": {
+    "arbitrum-one": "0x139bc1d061cc62be1c1f9ab7b2d7ce722e54cc9b",
+    "binance-smart-chain": "0x139bc1d061cc62be1c1f9ab7b2d7ce722e54cc9b",
+    "ethereum": "0x139bc1d061cc62be1c1f9ab7b2d7ce722e54cc9b",
+    "hyperevm": "0x139bc1d061cc62be1c1f9ab7b2d7ce722e54cc9b",
+    "ink": "0x139bc1d061cc62be1c1f9ab7b2d7ce722e54cc9b",
+    "mantle": "0x139bc1d061cc62be1c1f9ab7b2d7ce722e54cc9b",
+    "optimistic-ethereum": "0x139bc1d061cc62be1c1f9ab7b2d7ce722e54cc9b",
+    "solana": "XswAx2kd4aKQtTszJ4zuA4nAY49hHzT82Vn8DqNcktY",
+    "the-open-network": "EQBCOijEa15snFFYDlNhWnuyo3L8gq_QONJIwvmCnAoE5zKB",
+    "x-layer": "0x139bc1d061cc62be1c1f9ab7b2d7ce722e54cc9b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-23T13:56:00Z"
+}

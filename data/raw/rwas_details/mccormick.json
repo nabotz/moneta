@@ -1,0 +1,49 @@
+{
+ "id": "mccormick",
+ "symbol": "mkc",
+ "name": "McCormick",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177984/thumb/finnhub_logo20260911-1-cpf7j.png?1789121463",
+  "small": "https://coin-images.coingecko.com/coins/images/102177984/small/finnhub_logo20260911-1-cpf7j.png?1789121463",
+  "large": "https://coin-images.coingecko.com/coins/images/102177984/large/finnhub_logo20260911-1-cpf7j.png?1789121463"
+ },
+ "web_slug": "mccormick",
+ "tokens": [
+  {
+   "id": "mccormick-company-incorporated-rstock",
+   "symbol": "rmkc",
+   "name": "McCormick Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xea62421d205c659f0c73836600f4a2867153bcff",
+    "morph-l2": "0x40a9f2e71fa56b12fbc8270b9d58f8df5636e250"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mccormick-xstock",
+   "symbol": "mkcx",
+   "name": "McCormick xStock",
+   "platforms": {
+    "arbitrum-one": "0x5d0c5f0845c4b45c4a0c0e88463d3d09ce6fef44",
+    "binance-smart-chain": "0x5d0c5f0845c4b45c4a0c0e88463d3d09ce6fef44",
+    "ethereum": "0x5d0c5f0845c4b45c4a0c0e88463d3d09ce6fef44",
+    "hyperevm": "0x5d0c5f0845c4b45c4a0c0e88463d3d09ce6fef44",
+    "ink": "0x5d0c5f0845c4b45c4a0c0e88463d3d09ce6fef44",
+    "optimistic-ethereum": "0x5d0c5f0845c4b45c4a0c0e88463d3d09ce6fef44",
+    "solana": "XscRMWo5xvLxenVLxmodRqZC3UJwACXoxAEEGQzrzKd",
+    "the-open-network": "EQCovV6OHih2F2rGocSauOEtggA-Fhg_jtjQyHRq7fc6yLCy",
+    "x-layer": "0x5d0c5f0845c4b45c4a0c0e88463d3d09ce6fef44",
+    "mantle": "0x5d0c5f0845c4b45c4a0c0e88463d3d09ce6fef44"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-10T13:15:20Z"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "bit-digital",
+ "symbol": "btbt",
+ "name": "Bit Digital",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/69657/thumb/Ticker_BTBTx__Company_Name_Bit_Digital__size_200x200.png?1759233843",
+  "small": "https://coin-images.coingecko.com/coins/images/69657/small/Ticker_BTBTx__Company_Name_Bit_Digital__size_200x200.png?1759233843",
+  "large": "https://coin-images.coingecko.com/coins/images/69657/large/Ticker_BTBTx__Company_Name_Bit_Digital__size_200x200.png?1759233843"
+ },
+ "web_slug": "bit-digital",
+ "tokens": [
+  {
+   "id": "bit-digital-xstock",
+   "symbol": "btbtx",
+   "name": "Bit Digital xStock",
+   "platforms": {
+    "ethereum": "0x22e1991e5f82736a2a990322a46aac0e95826c5b",
+    "solana": "XsPLBFy59Q3hY59KLAJur8QyvziMF4xUxGTxXqXE7cT",
+    "arbitrum-one": "0x22e1991e5f82736a2a990322a46aac0e95826c5b",
+    "binance-smart-chain": "0x22e1991e5f82736a2a990322a46aac0e95826c5b",
+    "hyperevm": "0x22e1991e5f82736a2a990322a46aac0e95826c5b",
+    "ink": "0x22e1991e5f82736a2a990322a46aac0e95826c5b",
+    "optimistic-ethereum": "0x22e1991e5f82736a2a990322a46aac0e95826c5b",
+    "the-open-network": "EQBXTskrXRkQQ9JO7EeaVXwCD_phnrzNg9EdN9263_ZETRJB",
+    "tron": "TTyYLCDgwDLTmQBM6SmPpZ6RrTL2Y4RBiJ",
+    "x-layer": "0x22e1991e5f82736a2a990322a46aac0e95826c5b",
+    "mantle": "0x22e1991e5f82736a2a990322a46aac0e95826c5b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "bit-digital-dinari-tokenized-stock",
+   "symbol": "btbt",
+   "name": "Bit Digital (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xaaded2b650b542212df90baabb784435d9fcb1ae",
+    "base": "0xaaded2b650b542212df90baabb784435d9fcb1ae",
+    "arbitrum-one": "0xaaded2b650b542212df90baabb784435d9fcb1ae",
+    "avalanche": "0xaaded2b650b542212df90baabb784435d9fcb1ae"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

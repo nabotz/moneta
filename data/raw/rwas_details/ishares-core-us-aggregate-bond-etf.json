@@ -1,0 +1,42 @@
+{
+ "id": "ishares-core-us-aggregate-bond-etf",
+ "symbol": "agg",
+ "name": "iShares Core US Aggregate Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68561/thumb/aggon_160x160.png?1756105956",
+  "small": "https://coin-images.coingecko.com/coins/images/68561/small/aggon_160x160.png?1756105956",
+  "large": "https://coin-images.coingecko.com/coins/images/68561/large/aggon_160x160.png?1756105956"
+ },
+ "web_slug": "ishares-core-us-aggregate-bond-etf",
+ "tokens": [
+  {
+   "id": "ishares-core-us-aggregate-bond-etf-ondo-tokenized-etf",
+   "symbol": "aggon",
+   "name": "iShares Core US Aggregate Bond ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xff7cf16aa2ffc463b996db2f7b7cf0130336899d",
+    "binance-smart-chain": "0x08ce97f3d5cf11e577d091ab048bc5e2eae3fabb",
+    "solana": "13qTjKx53y6LKGGStiKeieGbnVx3fx1bbwopKFb3ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-core-us-aggregate-bond-etf-rstock",
+   "symbol": "ragg",
+   "name": "iShares Core US Aggregate Bond ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb508cbc03c18d037bf3b9ee746e8b2d2fbf6d913",
+    "morph-l2": "0x89812c8a9ddcb35019519aad912d83948fa88b7a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "kla",
+ "symbol": "klac",
+ "name": "KLA",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71437/thumb/klacon_160x160.png?1767889328",
+  "small": "https://coin-images.coingecko.com/coins/images/71437/small/klacon_160x160.png?1767889328",
+  "large": "https://coin-images.coingecko.com/coins/images/71437/large/klacon_160x160.png?1767889328"
+ },
+ "web_slug": "kla",
+ "tokens": [
+  {
+   "id": "kla-ondo-tokenized",
+   "symbol": "klacon",
+   "name": "KLA (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa637ae510cb50e61236a89ac480b93b8c3bccc46",
+    "binance-smart-chain": "0xfc263946439b0d802bf4c5a6fcd34e2885259f91",
+    "solana": "149o8ppQf9SzKCKXZ4v3dzHkwumvtQSRzSEkr29uondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "kla-corp-rstock",
+   "symbol": "rklac",
+   "name": "KLA Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7d93a61e3839d81dad2e72cdec53e181a66cd0d0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "kla-corporation-robinhood-token",
+   "symbol": "klac",
+   "name": "KLA Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x96b933c74ecb4a0926b9210cef7b743ef46be2e9"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "kla-corporation-xstock",
+   "symbol": "klacx",
+   "name": "KLA Corporation xStock",
+   "platforms": {
+    "binance-smart-chain": "0xb7e2e3ef9f5c6b72a162ffc76382e4477a44d913",
+    "ethereum": "0xb7e2e3ef9f5c6b72a162ffc76382e4477a44d913",
+    "ink": "0xb7e2e3ef9f5c6b72a162ffc76382e4477a44d913",
+    "optimistic-ethereum": "0xb7e2e3ef9f5c6b72a162ffc76382e4477a44d913",
+    "solana": "Xsw2uU1i8tHjbgstUbtt3m6kg7BS7AgG5aj8z7ddmmN",
+    "the-open-network": "EQBUI51pVO7H7Za26FMx35rvYe2387S3V99qAM8TbxluKz5T",
+    "x-layer": "0xb7e2e3ef9f5c6b72a162ffc76382e4477a44d913",
+    "mantle": "0xb7e2e3ef9f5c6b72a162ffc76382e4477a44d913"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "kla-corp-stove-tokenized-stock",
+   "symbol": "klacs",
+   "name": "KLA Corp (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x5af73b00b868612918721ce32bc6e3ab261499db",
+    "binance-smart-chain": "0xd4e38a99088d76abde052a2a15d5d9788bdfadd2"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

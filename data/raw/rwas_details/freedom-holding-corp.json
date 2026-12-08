@@ -1,0 +1,61 @@
+{
+ "id": "freedom-holding-corp",
+ "symbol": "frhc",
+ "name": "Freedom Holding Corp.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180452/thumb/FRHCB.png?1795695207",
+  "small": "https://coin-images.coingecko.com/coins/images/102180452/small/FRHCB.png?1795695207",
+  "large": "https://coin-images.coingecko.com/coins/images/102180452/large/FRHCB.png?1795695207"
+ },
+ "web_slug": "freedom-holding-corp",
+ "tokens": [
+  {
+   "id": "freedom-holding-corp-bstocks-tokenized-stock",
+   "symbol": "frhcb",
+   "name": "Freedom Holding Corp (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x091d185e0702131a3047beb6460454f43d667e80"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "freedom-holding-corp-rstock",
+   "symbol": "rfrhc",
+   "name": "Freedom Holding Corp. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5a69331980825aae1fc1f5f5a78e72760498a3f3",
+    "morph-l2": "0xf521d85ab763998447e91fa6bb28234817edf6d5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "freedom-xstock",
+   "symbol": "frhcx",
+   "name": "Freedom xStock",
+   "platforms": {
+    "arbitrum-one": "0x857a7d561d6a25a38013fc111332339b3ea520a0",
+    "binance-smart-chain": "0x857a7d561d6a25a38013fc111332339b3ea520a0",
+    "ethereum": "0x857a7d561d6a25a38013fc111332339b3ea520a0",
+    "hyperevm": "0x857a7d561d6a25a38013fc111332339b3ea520a0",
+    "ink": "0x857a7d561d6a25a38013fc111332339b3ea520a0",
+    "mantle": "0x857a7d561d6a25a38013fc111332339b3ea520a0",
+    "optimistic-ethereum": "0x857a7d561d6a25a38013fc111332339b3ea520a0",
+    "solana": "XsCKGVtLBwZ4Z264jSPgPxzm3w6Sm3UkKv5WgHd3ike",
+    "the-open-network": "EQDdZgLDA3sQymZWS569JzCv-8ba9plDuJjxmZHXg4wuREmm",
+    "x-layer": "0x857a7d561d6a25a38013fc111332339b3ea520a0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

@@ -1,0 +1,95 @@
+{
+ "id": "unitedhealth",
+ "symbol": "unh",
+ "name": "UnitedHealth",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68624/thumb/unhon_160x160.png?1756130276",
+  "small": "https://coin-images.coingecko.com/coins/images/68624/small/unhon_160x160.png?1756130276",
+  "large": "https://coin-images.coingecko.com/coins/images/68624/large/unhon_160x160.png?1756130276"
+ },
+ "web_slug": "unitedhealth",
+ "tokens": [
+  {
+   "id": "unitedhealth-ondo-tokenized-stock",
+   "symbol": "unhon",
+   "name": "UnitedHealth (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x075756f3b6381a79633438faa8964946bf40163d",
+    "binance-smart-chain": "0x3385cb29cca0ac66f5d2354d13ef977b49a2510f",
+    "solana": "kPBGL8vAwKN3UGmr9cjkM2dU79SC3nzTC9yu7F8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "unitedhealth-xstock",
+   "symbol": "unhx",
+   "name": "UnitedHealth xStock",
+   "platforms": {
+    "arbitrum-one": "0x167a6375da1efc4a5be0f470e73ecefd66245048",
+    "ethereum": "0x167a6375da1efc4a5be0f470e73ecefd66245048",
+    "mantle": "0x167a6375da1efc4a5be0f470e73ecefd66245048",
+    "binance-smart-chain": "0x167a6375da1efc4a5be0f470e73ecefd66245048",
+    "solana": "XszvaiXGPwvk2nwb3o9C1CX4K6zH8sez11E6uyup6fe",
+    "the-open-network": "EQCQu9PwIhgX6oEY0U1U4QdKA5nB7gML_K1pyBJWVb6p2ZMr"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "unitedhealth-rstock",
+   "symbol": "runh",
+   "name": "UnitedHealth Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x52ae8a587889fb9450648e427d53766953b475ff",
+    "morph-l2": "0x7f6e735701cc39ef9377b326a20e0959b2b18047"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "unitedhealth-group-incorporated-robinhood-token",
+   "symbol": "unh",
+   "name": "UnitedHealth Group Incorporated • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xcf364ea52787e289de6f32077834056e3e70d6a8"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "wrapped-unitedhealth-xstock",
+   "symbol": "wunhx",
+   "name": "Wrapped UnitedHealth xStock",
+   "platforms": {
+    "arbitrum-one": "0xa0412ce46fe877b7f174b82acd95e70063bbaf2a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "unitedhealth-group-incorporated-coinbase-tokenized-stock",
+   "symbol": "unhc",
+   "name": "UnitedHealth Group Incorporated (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000c367d37d07150182a2"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

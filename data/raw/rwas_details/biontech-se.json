@@ -1,0 +1,42 @@
+{
+ "id": "biontech-se",
+ "symbol": "bntx",
+ "name": "BioNTech SE",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177854/thumb/finnhub_logo20260911-1-a2q3in.png?1789121066",
+  "small": "https://coin-images.coingecko.com/coins/images/102177854/small/finnhub_logo20260911-1-a2q3in.png?1789121066",
+  "large": "https://coin-images.coingecko.com/coins/images/102177854/large/finnhub_logo20260911-1-a2q3in.png?1789121066"
+ },
+ "web_slug": "biontech-se",
+ "tokens": [
+  {
+   "id": "biontech-se-rstock",
+   "symbol": "rbntx",
+   "name": "BioNTech SE Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1714d9e04ec4c088f18a6cff220d44705dcdc265",
+    "morph-l2": "0x8ff0aef4f0358c67afeea02db816b72161a900d3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "biontech-se-ondo-tokenized",
+   "symbol": "bntxon",
+   "name": "BioNTech SE (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x75cffcbc690efa2fee595cc9e9c5054a8cc83c77",
+    "binance-smart-chain": "0x0f3931104d9ce770fe33b1032bedf32d67273fe0",
+    "solana": "YwZcfm1Cd5fpfK7h7KYkZBMUGG6c5NePeb2xM4Hondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T21:02:40Z"
+}

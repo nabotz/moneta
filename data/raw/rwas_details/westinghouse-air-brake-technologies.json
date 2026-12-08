@@ -1,0 +1,49 @@
+{
+ "id": "westinghouse-air-brake-technologies",
+ "symbol": "wab",
+ "name": "Westinghouse Air Brake Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177769/thumb/finnhub_logo20260911-1-5lkfuo.png?1789120802",
+  "small": "https://coin-images.coingecko.com/coins/images/102177769/small/finnhub_logo20260911-1-5lkfuo.png?1789120802",
+  "large": "https://coin-images.coingecko.com/coins/images/102177769/large/finnhub_logo20260911-1-5lkfuo.png?1789120802"
+ },
+ "web_slug": "westinghouse-air-brake-technologies",
+ "tokens": [
+  {
+   "id": "westinghouse-air-brake-technologies-wabtec-rstock",
+   "symbol": "rwab",
+   "name": "Westinghouse Air Brake Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6723cc30a766ee85f7842788fa875cb7d38285df",
+    "morph-l2": "0x069850563b576b68bb94cec962252d6ea013204c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "westinghouse-air-brake-technologies-xstock",
+   "symbol": "wabx",
+   "name": "Westinghouse Air Brake Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0xea67afca23af029936d819892611a7f2cf1c0710",
+    "binance-smart-chain": "0xea67afca23af029936d819892611a7f2cf1c0710",
+    "ethereum": "0xea67afca23af029936d819892611a7f2cf1c0710",
+    "hyperevm": "0xea67afca23af029936d819892611a7f2cf1c0710",
+    "ink": "0xea67afca23af029936d819892611a7f2cf1c0710",
+    "optimistic-ethereum": "0xea67afca23af029936d819892611a7f2cf1c0710",
+    "solana": "XsGFoZFgiRxDk49QCAQUArX84V88t7Bz3fsExp7HLuX",
+    "the-open-network": "EQCiMWKJ006BkB0vy8bC3wvGY7b4YEcxjCVdPBp_Qrg0q_nU",
+    "x-layer": "0xea67afca23af029936d819892611a7f2cf1c0710",
+    "mantle": "0xea67afca23af029936d819892611a7f2cf1c0710"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-10T15:08:00Z"
+}

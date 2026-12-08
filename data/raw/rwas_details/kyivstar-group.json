@@ -1,0 +1,30 @@
+{
+ "id": "kyivstar-group",
+ "symbol": "kyiv",
+ "name": "Kyivstar Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175171/thumb/dinari-logo-green-with-margin.png?1785403454",
+  "small": "https://coin-images.coingecko.com/coins/images/102175171/small/dinari-logo-green-with-margin.png?1785403454",
+  "large": "https://coin-images.coingecko.com/coins/images/102175171/large/dinari-logo-green-with-margin.png?1785403454"
+ },
+ "web_slug": "kyivstar-group",
+ "tokens": [
+  {
+   "id": "kyivstar-group-dinari-tokenized-stock",
+   "symbol": "kyiv",
+   "name": "Kyivstar Group (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x19355ac3c7e52f6def6dc76e4aeb8f94b0550a46",
+    "base": "0x8c34cbad326298bf7c1ec546da532cd84e4f37e8",
+    "arbitrum-one": "0xb9e3d1f27fe7992315aa25021404f1e2bd4100a1",
+    "avalanche": "0xc44b1bfab656eaf5e6e6ff779d0d0837ea1f55ea"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-12T19:06:50Z"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "jbs-s-a",
+ "symbol": "jbs",
+ "name": "JBS S.A.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177780/thumb/finnhub_logo20260911-1-sbzty2.png?1789120839",
+  "small": "https://coin-images.coingecko.com/coins/images/102177780/small/finnhub_logo20260911-1-sbzty2.png?1789120839",
+  "large": "https://coin-images.coingecko.com/coins/images/102177780/large/finnhub_logo20260911-1-sbzty2.png?1789120839"
+ },
+ "web_slug": "jbs-s-a",
+ "tokens": [
+  {
+   "id": "jbs-s-a-rstock",
+   "symbol": "rjbs",
+   "name": "JBS S.A. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x15eb6d4cdbda9fd1e116218c19e4f72ec3ab8849",
+    "morph-l2": "0xe0856493d75ca5d3760c9c218e363da755a0f9c3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T05:34:30Z"
+}

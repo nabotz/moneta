@@ -1,0 +1,28 @@
+{
+ "id": "teck-resources-limited",
+ "symbol": "teck",
+ "name": "Teck Resources Limited",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177816/thumb/finnhub_logo20260911-1-ym4f26.png?1789120949",
+  "small": "https://coin-images.coingecko.com/coins/images/102177816/small/finnhub_logo20260911-1-ym4f26.png?1789120949",
+  "large": "https://coin-images.coingecko.com/coins/images/102177816/large/finnhub_logo20260911-1-ym4f26.png?1789120949"
+ },
+ "web_slug": "teck-resources-limited",
+ "tokens": [
+  {
+   "id": "teck-resources-limited-rstock",
+   "symbol": "rteck",
+   "name": "Teck Resources Limited Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xad04604904a81ab4b0be2db3fe2c8067791d16e1",
+    "morph-l2": "0x9325b1c341e0a1f2eced967dce72b56a1099d97e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:00Z"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "cbre",
+ "symbol": "cbre",
+ "name": "CBRE",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177587/thumb/4046857c8d34d1194c2789b9eefae89f.png?1789118406",
+  "small": "https://coin-images.coingecko.com/coins/images/102177587/small/4046857c8d34d1194c2789b9eefae89f.png?1789118406",
+  "large": "https://coin-images.coingecko.com/coins/images/102177587/large/4046857c8d34d1194c2789b9eefae89f.png?1789118406"
+ },
+ "web_slug": "cbre",
+ "tokens": [
+  {
+   "id": "cbre-group-rstock",
+   "symbol": "rcbre",
+   "name": "CBRE Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4ecdfdcc726a6262b3ff303d94af70415ecb98c6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cbre-xstock",
+   "symbol": "cbrex",
+   "name": "CBRE xStock",
+   "platforms": {
+    "arbitrum-one": "0xc7acc638da6a8f61559342a36bfb3ce8d5032cb4",
+    "binance-smart-chain": "0xc7acc638da6a8f61559342a36bfb3ce8d5032cb4",
+    "ethereum": "0xc7acc638da6a8f61559342a36bfb3ce8d5032cb4",
+    "hyperevm": "0xc7acc638da6a8f61559342a36bfb3ce8d5032cb4",
+    "ink": "0xc7acc638da6a8f61559342a36bfb3ce8d5032cb4",
+    "optimistic-ethereum": "0xc7acc638da6a8f61559342a36bfb3ce8d5032cb4",
+    "solana": "XsTJV8FFx22kv41kMcuHawx8eoDybUnLxiiEscw317x",
+    "the-open-network": "EQA1IaGPeJaskIS94AUVeAit97R0dvAn8pOZioMffl_cHP-T",
+    "x-layer": "0xc7acc638da6a8f61559342a36bfb3ce8d5032cb4",
+    "mantle": "0xc7acc638da6a8f61559342a36bfb3ce8d5032cb4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "cbre-group-stove-tokenized-stock",
+   "symbol": "cbres",
+   "name": "CBRE Group (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x3daabe5627ff2211810fa9fbf863690459e3930a",
+    "binance-smart-chain": "0x678ad7cf62f17657433555199d741aa8138777ef"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-09-29T09:46:00Z"
+}

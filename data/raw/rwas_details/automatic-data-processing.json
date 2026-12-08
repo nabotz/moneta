@@ -1,0 +1,49 @@
+{
+ "id": "automatic-data-processing",
+ "symbol": "adp",
+ "name": "Automatic Data Processing",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177202/thumb/b5ae14963f89d4254aff44ac5e6b0990.png?1789117146",
+  "small": "https://coin-images.coingecko.com/coins/images/102177202/small/b5ae14963f89d4254aff44ac5e6b0990.png?1789117146",
+  "large": "https://coin-images.coingecko.com/coins/images/102177202/large/b5ae14963f89d4254aff44ac5e6b0990.png?1789117146"
+ },
+ "web_slug": "automatic-data-processing",
+ "tokens": [
+  {
+   "id": "automatic-data-processing-rstock",
+   "symbol": "radp",
+   "name": "Automatic Data Processing Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x11f7c73379a084345e0ca02c26b739e7c325a0eb",
+    "morph-l2": "0x29852ee2e758e18dd01bcf2e7c3519c67304dd3b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "automatic-data-processing-xstock",
+   "symbol": "adpx",
+   "name": "Automatic Data Processing xStock",
+   "platforms": {
+    "arbitrum-one": "0xb207a53f551bffaca2718911f30f86f888f42ebf",
+    "binance-smart-chain": "0xb207a53f551bffaca2718911f30f86f888f42ebf",
+    "ethereum": "0xb207a53f551bffaca2718911f30f86f888f42ebf",
+    "hyperevm": "0xb207a53f551bffaca2718911f30f86f888f42ebf",
+    "ink": "0xb207a53f551bffaca2718911f30f86f888f42ebf",
+    "optimistic-ethereum": "0xb207a53f551bffaca2718911f30f86f888f42ebf",
+    "solana": "XsCBDrb61PyQqTJp7uHhD4vj1MkD5UK6jpxUBbgG7i1",
+    "the-open-network": "EQAyoN1KG_ynGQ0u-d8XVgx8UABSnbekN8X4o30EtxgeopD1",
+    "x-layer": "0xb207a53f551bffaca2718911f30f86f888f42ebf",
+    "mantle": "0xb207a53f551bffaca2718911f30f86f888f42ebf"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-04T15:09:30Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "align-technology",
+ "symbol": "algn",
+ "name": "Align Technology",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178032/thumb/finnhub_logo20260911-1-x6p2uw.png?1789121610",
+  "small": "https://coin-images.coingecko.com/coins/images/102178032/small/finnhub_logo20260911-1-x6p2uw.png?1789121610",
+  "large": "https://coin-images.coingecko.com/coins/images/102178032/large/finnhub_logo20260911-1-x6p2uw.png?1789121610"
+ },
+ "web_slug": "align-technology",
+ "tokens": [
+  {
+   "id": "align-technology-inc-rstock",
+   "symbol": "ralgn",
+   "name": "Align Technology Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7ba97a0317ac8cb08f7bc99bff53ff3c3f8ec568",
+    "morph-l2": "0x637e544c546462af4a68b4f811dce9abc702dc12"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "align-technology-xstock",
+   "symbol": "algnx",
+   "name": "Align Technology xStock",
+   "platforms": {
+    "arbitrum-one": "0xef0c9de21450863f0f8b46f8d476f9ef8db69e39",
+    "binance-smart-chain": "0xef0c9de21450863f0f8b46f8d476f9ef8db69e39",
+    "ethereum": "0xef0c9de21450863f0f8b46f8d476f9ef8db69e39",
+    "hyperevm": "0xef0c9de21450863f0f8b46f8d476f9ef8db69e39",
+    "ink": "0xef0c9de21450863f0f8b46f8d476f9ef8db69e39",
+    "optimistic-ethereum": "0xef0c9de21450863f0f8b46f8d476f9ef8db69e39",
+    "solana": "XsmMYEkQRXZ9CodFfqGEwNvtqVZdsDLHoYqPVm2EpHX",
+    "the-open-network": "EQAKopv2iTjMxZuNhTQC4j0f5fmP_4nKl8rB0bzsmhUvnNno",
+    "x-layer": "0xef0c9de21450863f0f8b46f8d476f9ef8db69e39",
+    "mantle": "0xef0c9de21450863f0f8b46f8d476f9ef8db69e39"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-24T18:29:40Z"
+}

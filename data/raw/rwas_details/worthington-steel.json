@@ -1,0 +1,29 @@
+{
+ "id": "worthington-steel",
+ "symbol": "ws",
+ "name": "Worthington Steel",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173765/thumb/wson_160x160.png?1781494239",
+  "small": "https://coin-images.coingecko.com/coins/images/102173765/small/wson_160x160.png?1781494239",
+  "large": "https://coin-images.coingecko.com/coins/images/102173765/large/wson_160x160.png?1781494239"
+ },
+ "web_slug": "worthington-steel",
+ "tokens": [
+  {
+   "id": "worthington-steel-ondo-tokenized",
+   "symbol": "wson",
+   "name": "Worthington Steel (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x7f24e4f5dc9ce7d00170c91ce18326e01d702242",
+    "binance-smart-chain": "0x50e66edb7d0b79ee988f098754a27afaa643b4f5",
+    "solana": "ZpJpMhWKCr4m9ZzxApJJwDc5cHiHp2hG1RZdJyvondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T05:00:10Z"
+}

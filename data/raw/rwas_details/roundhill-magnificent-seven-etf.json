@@ -1,0 +1,30 @@
+{
+ "id": "roundhill-magnificent-seven-etf",
+ "symbol": "mags",
+ "name": "Roundhill Magnificent Seven ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175018/thumb/dinari-logo-green-with-margin.png?1785402914",
+  "small": "https://coin-images.coingecko.com/coins/images/102175018/small/dinari-logo-green-with-margin.png?1785402914",
+  "large": "https://coin-images.coingecko.com/coins/images/102175018/large/dinari-logo-green-with-margin.png?1785402914"
+ },
+ "web_slug": "roundhill-magnificent-seven-etf",
+ "tokens": [
+  {
+   "id": "roundhill-magnificent-seven-etf-dinari-tokenized-etf",
+   "symbol": "mags",
+   "name": "Roundhill Magnificent Seven ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x4e2d5dbfc4bb837bda7a47ee04bf2c4a73e9ef84",
+    "base": "0x9202818a13e0472e9db9fe7f8851e918b44e9b41",
+    "arbitrum-one": "0x77aa0c05f6c632537e8609c9d1b0e5ed9cbd13ac",
+    "avalanche": "0x6843cb79f3b44740d84c0203f61bad2d4c1f4ab2"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T14:47:00Z"
+}

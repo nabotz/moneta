@@ -1,0 +1,49 @@
+{
+ "id": "deckers-outdoor",
+ "symbol": "deck",
+ "name": "Deckers Outdoor",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177970/thumb/finnhub_logo20260911-1-u40ac2.png?1789121419",
+  "small": "https://coin-images.coingecko.com/coins/images/102177970/small/finnhub_logo20260911-1-u40ac2.png?1789121419",
+  "large": "https://coin-images.coingecko.com/coins/images/102177970/large/finnhub_logo20260911-1-u40ac2.png?1789121419"
+ },
+ "web_slug": "deckers-outdoor",
+ "tokens": [
+  {
+   "id": "deckers-outdoor-corporation-rstock",
+   "symbol": "rdeck",
+   "name": "Deckers Outdoor Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x748c928dab43cc6cc9bc82c322a9c370dc9a07e1",
+    "morph-l2": "0xea1e7574c5bb3d508b545fff3bf4b7964cd5c8ea"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "deckers-outdoor-xstock",
+   "symbol": "deckx",
+   "name": "Deckers Outdoor xStock",
+   "platforms": {
+    "arbitrum-one": "0xafd798910608fd531912f9262c2a5eb1ebe78e07",
+    "binance-smart-chain": "0xafd798910608fd531912f9262c2a5eb1ebe78e07",
+    "ethereum": "0xafd798910608fd531912f9262c2a5eb1ebe78e07",
+    "hyperevm": "0xafd798910608fd531912f9262c2a5eb1ebe78e07",
+    "ink": "0xafd798910608fd531912f9262c2a5eb1ebe78e07",
+    "optimistic-ethereum": "0xafd798910608fd531912f9262c2a5eb1ebe78e07",
+    "solana": "XsbahiFKw3f3pgsAwREvQZAdERbV1NGUjWnkzUaBz91",
+    "the-open-network": "EQCG-3QrICYmu_Eoc9PKlnJix5-5m_IQXV6XhseQINCtLVAR",
+    "x-layer": "0xafd798910608fd531912f9262c2a5eb1ebe78e07",
+    "mantle": "0xafd798910608fd531912f9262c2a5eb1ebe78e07"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-17T14:53:10Z"
+}

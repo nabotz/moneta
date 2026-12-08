@@ -1,0 +1,32 @@
+{
+ "id": "t-rex-2x-inverse-tesla-daily-target-etf",
+ "symbol": "tslz",
+ "name": "T-Rex 2x Inverse Tesla Daily Target ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175734/thumb/TSLZ.png?1787292430",
+  "small": "https://coin-images.coingecko.com/coins/images/102175734/small/TSLZ.png?1787292430",
+  "large": "https://coin-images.coingecko.com/coins/images/102175734/large/TSLZ.png?1787292430"
+ },
+ "web_slug": "t-rex-2x-inverse-tesla-daily-target-etf",
+ "tokens": [
+  {
+   "id": "tradr-2x-short-tsla-daily-etf-astock",
+   "symbol": "atslz",
+   "name": "Tradr 2X Short TSLA Daily ETF aStock",
+   "platforms": {
+    "arbitrum-one": "0x3f670133caa4d10cf726028a68602114c1a3f15c",
+    "monad": "0x3f670133caa4d10cf726028a68602114c1a3f15c",
+    "ethereum": "0x3f670133caa4d10cf726028a68602114c1a3f15c",
+    "base": "0x3f670133caa4d10cf726028a68602114c1a3f15c",
+    "robinhood": "0x3f670133caa4d10cf726028a68602114c1a3f15c",
+    "binance-smart-chain": "0x3f670133caa4d10cf726028a68602114c1a3f15c"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:00Z"
+}

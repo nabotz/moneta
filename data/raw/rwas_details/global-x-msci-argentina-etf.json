@@ -1,0 +1,29 @@
+{
+ "id": "global-x-msci-argentina-etf",
+ "symbol": "argt",
+ "name": "Global X MSCI Argentina ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173847/thumb/argton_160x160.png?1781494629",
+  "small": "https://coin-images.coingecko.com/coins/images/102173847/small/argton_160x160.png?1781494629",
+  "large": "https://coin-images.coingecko.com/coins/images/102173847/large/argton_160x160.png?1781494629"
+ },
+ "web_slug": "global-x-msci-argentina-etf",
+ "tokens": [
+  {
+   "id": "global-x-msci-argentina-etf-ondo-tokenized",
+   "symbol": "argton",
+   "name": "Global X MSCI Argentina ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xfb1b703b26957c344aab03bbe11ec9c23e9eddf5",
+    "binance-smart-chain": "0x2b08f1c28cb1ede3b11d397929f00215fa97ecfa",
+    "solana": "rki25TZmDh94spjeoyyGWjkVEYSzcVvaAbddXGuondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T16:16:20Z"
+}

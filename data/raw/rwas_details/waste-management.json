@@ -1,0 +1,63 @@
+{
+ "id": "waste-management",
+ "symbol": "wm",
+ "name": "Waste Management",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172452/thumb/wmon_160x160.png?1773420210",
+  "small": "https://coin-images.coingecko.com/coins/images/102172452/small/wmon_160x160.png?1773420210",
+  "large": "https://coin-images.coingecko.com/coins/images/102172452/large/wmon_160x160.png?1773420210"
+ },
+ "web_slug": "waste-management",
+ "tokens": [
+  {
+   "id": "waste-management-ondo-tokenized",
+   "symbol": "wmon",
+   "name": "Waste Management (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1fb5a8dcd70be750a97eaf8a47bbe74ab7d3183e",
+    "binance-smart-chain": "0xce0466bae0e867239719dc386ca84b1f3efe6914",
+    "solana": "FPvKvWzSzDZqgYmSZUetrkpUXSwo2VtpR4BynVYondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "waste-management-rstock",
+   "symbol": "rwm",
+   "name": "Waste Management Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb8a79a5964ffaf52a8e6071c516d920ea2c11086",
+    "morph-l2": "0x7e859bdaef30e1c249eadfc42a8d94b6a55443d9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "waste-management-xstock",
+   "symbol": "wmx",
+   "name": "Waste Management xStock",
+   "platforms": {
+    "arbitrum-one": "0x221bc716e3d7125ca6d8840ca9ac30d9ca3832d4",
+    "binance-smart-chain": "0x221bc716e3d7125ca6d8840ca9ac30d9ca3832d4",
+    "ethereum": "0x221bc716e3d7125ca6d8840ca9ac30d9ca3832d4",
+    "hyperevm": "0x221bc716e3d7125ca6d8840ca9ac30d9ca3832d4",
+    "ink": "0x221bc716e3d7125ca6d8840ca9ac30d9ca3832d4",
+    "optimistic-ethereum": "0x221bc716e3d7125ca6d8840ca9ac30d9ca3832d4",
+    "solana": "XscZ13Vr2dH9GV8vxVAgFsXz2YMoDCAz3QanuCcwsr5",
+    "the-open-network": "EQCPWR27Tykw5JfNCOXeqWnpx7QsWwCS3lmDrZwfGhtTJNKN",
+    "x-layer": "0x221bc716e3d7125ca6d8840ca9ac30d9ca3832d4",
+    "mantle": "0x221bc716e3d7125ca6d8840ca9ac30d9ca3832d4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:10Z"
+}

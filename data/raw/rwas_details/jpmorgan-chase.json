@@ -1,0 +1,110 @@
+{
+ "id": "jpmorgan-chase",
+ "symbol": "jpm",
+ "name": "JPMorgan Chase",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68602/thumb/jpmon_160x160.png?1756129944",
+  "small": "https://coin-images.coingecko.com/coins/images/68602/small/jpmon_160x160.png?1756129944",
+  "large": "https://coin-images.coingecko.com/coins/images/68602/large/jpmon_160x160.png?1756129944"
+ },
+ "web_slug": "jpmorgan-chase",
+ "tokens": [
+  {
+   "id": "jpmorgan-chase-ondo-tokenized-stock",
+   "symbol": "jpmon",
+   "name": "JPMorgan Chase (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x03c1ec4ca9dbb168e6db0def827c085999cbffaf",
+    "binance-smart-chain": "0x317bf42b43a394860718266dec445dcc9fd9da49",
+    "solana": "E5Gczsavxcomqf6Cw1sGCKLabL1xYD2FzKxVoB4ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "jpmorgan-chase-xstock",
+   "symbol": "jpmx",
+   "name": "JPMorgan Chase xStock",
+   "platforms": {
+    "arbitrum-one": "0xd9fc3e075d45254a1d834fea18af8041207dea0a",
+    "ethereum": "0xd9fc3e075d45254a1d834fea18af8041207dea0a",
+    "binance-smart-chain": "0xd9fc3e075d45254a1d834fea18af8041207dea0a",
+    "mantle": "0xd9fc3e075d45254a1d834fea18af8041207dea0a",
+    "solana": "XsMAqkcKsUewDrzVkait4e5u4y8REgtyS7jWgCpLV2C",
+    "the-open-network": "EQBWUD28L0CaFpHzFoYxifiNOUAnybaYSRL27i4fvOZNWUUx"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "jpmorgan-chase-bstocks-tokenized-stock",
+   "symbol": "jpmb",
+   "name": "JPMorgan Chase (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xbd49d695ba2cc46c8c603eb62afcd7fff4698281"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "jpmorgan-chase-co-robinhood-token",
+   "symbol": "jpm",
+   "name": "JPMorgan Chase & Co. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x07c44da0848960bff894f17584db8b2f60b2409e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "jpmorgan-rstock",
+   "symbol": "rjpm",
+   "name": "JPMorgan Chase Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4bf98e0d3dc54337a1bbda485b2b25595a194a71",
+    "morph-l2": "0xf1ded02059f878655538eefba5397fc9398e6acf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "jpmorgan-chase-dinari-tokenized-stock",
+   "symbol": "jpm",
+   "name": "JPMorgan Chase (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4026f916beda6ca2b347c44517a83f5efab3f569",
+    "base": "0x687838649383f180024435b96fe014b351854a2d",
+    "arbitrum-one": "0xe15602ceeb794feb4163b049fe82a1f8432781b2",
+    "avalanche": "0x12238085a3e57b2da3d173ed1b0c13e55baf3d76"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-jpmorgan-chase-xstock",
+   "symbol": "wjpmx",
+   "name": "Wrapped JPMorgan Chase xStock",
+   "platforms": {
+    "arbitrum-one": "0xab635f839f81a12dc8db8ab31006af14e26292fe"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "godaddy-inc",
+ "symbol": "gddy",
+ "name": "GoDaddy Inc.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178079/thumb/finnhub_logo20260911-1-sq7pc4.png?1789121759",
+  "small": "https://coin-images.coingecko.com/coins/images/102178079/small/finnhub_logo20260911-1-sq7pc4.png?1789121759",
+  "large": "https://coin-images.coingecko.com/coins/images/102178079/large/finnhub_logo20260911-1-sq7pc4.png?1789121759"
+ },
+ "web_slug": "godaddy-inc",
+ "tokens": [
+  {
+   "id": "godaddy-inc-rstock",
+   "symbol": "rgddy",
+   "name": "GoDaddy Inc. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5326683a07dc50b52c26ceffce23ef6b5f012218",
+    "morph-l2": "0x2612edc4919c12e5cb0e90c776ab9850e1e6f78c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "godaddy-xstock",
+   "symbol": "gddyx",
+   "name": "GoDaddy xStock",
+   "platforms": {
+    "arbitrum-one": "0x63b0507283b2a58ce149396afefc92fa38ea587c",
+    "binance-smart-chain": "0x63b0507283b2a58ce149396afefc92fa38ea587c",
+    "ethereum": "0x63b0507283b2a58ce149396afefc92fa38ea587c",
+    "hyperevm": "0x63b0507283b2a58ce149396afefc92fa38ea587c",
+    "ink": "0x63b0507283b2a58ce149396afefc92fa38ea587c",
+    "mantle": "0x63b0507283b2a58ce149396afefc92fa38ea587c",
+    "optimistic-ethereum": "0x63b0507283b2a58ce149396afefc92fa38ea587c",
+    "solana": "XsZLNUcjAVzNSbU5Z198ngop2mmoinZnw5ijBeMgWhW",
+    "the-open-network": "EQAGCv1lz-ei2Ukc3HhY2tEMC9mk6MVEKNoyzfmuOo0qCJ2H",
+    "x-layer": "0x63b0507283b2a58ce149396afefc92fa38ea587c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-23T12:07:30Z"
+}

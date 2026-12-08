@@ -1,0 +1,99 @@
+{
+ "id": "procter-gamble",
+ "symbol": "pg",
+ "name": "Procter & Gamble",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68593/thumb/pgon_160x160.png?1756129875",
+  "small": "https://coin-images.coingecko.com/coins/images/68593/small/pgon_160x160.png?1756129875",
+  "large": "https://coin-images.coingecko.com/coins/images/68593/large/pgon_160x160.png?1756129875"
+ },
+ "web_slug": "procter-gamble",
+ "tokens": [
+  {
+   "id": "procter-gamble-ondo-tokenized-stock",
+   "symbol": "pgon",
+   "name": "Procter & Gamble (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x339ce23a355ed6d513dd3e1462975c4ecd86823a",
+    "binance-smart-chain": "0x400f1e257f86d25578a0928c94dc95115f09d5c9",
+    "solana": "GZ8v4NdSG7CTRZqHMgNsTPRULeVi8CpdWd9wZY8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "procter-gamble-xstock",
+   "symbol": "pgx",
+   "name": "Procter & Gamble xStock",
+   "platforms": {
+    "arbitrum-one": "0xa90424d5d3e770e8644103ab503ed775dd1318fd",
+    "ethereum": "0xa90424d5d3e770e8644103ab503ed775dd1318fd",
+    "binance-smart-chain": "0xa90424d5d3e770e8644103ab503ed775dd1318fd",
+    "mantle": "0xa90424d5d3e770e8644103ab503ed775dd1318fd",
+    "solana": "XsYdjDjNUygZ7yGKfQaB6TxLh2gC6RRjzLtLAGJrhzV",
+    "the-open-network": "EQBGDL8J1dhHeH5vUvTb1bdtQaKRmj3oWG6iMwityBOa0B31"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "procter-gamble-dinari-tokenized-stock",
+   "symbol": "pg",
+   "name": "Procter & Gamble (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xaa88ab7413f909eef5bd69bb2a2b6f97dc6743b8",
+    "base": "0x437b5acc7d6f0eacb97431e649c61e98badb3f92",
+    "arbitrum-one": "0xb90e1ee5f4194388e71c11dc2a4eea16da391ce4",
+    "avalanche": "0x1bc1b7b658ed3af23eb1ee0a39ebb43ff23ae576"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "procter-gamble-rstock",
+   "symbol": "rpg",
+   "name": "Procter & Gamble Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb7d6e09894b0ebf6e52fc7cd231b9a372c8ac419",
+    "morph-l2": "0x682f4b2ba0276a8a42eccec13d6a6245f7b6c166"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "wrapped-procter-gamble-xstock",
+   "symbol": "wpgx",
+   "name": "Wrapped Procter & Gamble xStock",
+   "platforms": {
+    "arbitrum-one": "0x0afc19943fa98e9e9e90fc4ab4d4d3c13e162232"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "procter-gamble-stove-tokenized-stock",
+   "symbol": "pgs",
+   "name": "Procter & Gamble (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x2c176ce4518c33c0cce3fb76485dfeea19a4ac04",
+    "binance-smart-chain": "0xd05b93734333cee782c35446add0176cd1056591"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

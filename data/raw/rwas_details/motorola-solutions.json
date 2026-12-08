@@ -1,0 +1,49 @@
+{
+ "id": "motorola-solutions",
+ "symbol": "msi",
+ "name": "Motorola Solutions",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177460/thumb/MSI.png?1789117991",
+  "small": "https://coin-images.coingecko.com/coins/images/102177460/small/MSI.png?1789117991",
+  "large": "https://coin-images.coingecko.com/coins/images/102177460/large/MSI.png?1789117991"
+ },
+ "web_slug": "motorola-solutions",
+ "tokens": [
+  {
+   "id": "motorola-solutions-rstock",
+   "symbol": "rmsi",
+   "name": "Motorola Solutions Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x231d2da77e2c7ad62a00eb3b53782f73a5d8438b",
+    "morph-l2": "0xd629badcd670294f1a2bfffff39068544133c113"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "motorola-solutions-xstock",
+   "symbol": "msix",
+   "name": "Motorola Solutions xStock",
+   "platforms": {
+    "arbitrum-one": "0x511570341bb0077d837f734ff554c19c8e53de57",
+    "binance-smart-chain": "0x511570341bb0077d837f734ff554c19c8e53de57",
+    "ethereum": "0x511570341bb0077d837f734ff554c19c8e53de57",
+    "hyperevm": "0x511570341bb0077d837f734ff554c19c8e53de57",
+    "ink": "0x511570341bb0077d837f734ff554c19c8e53de57",
+    "optimistic-ethereum": "0x511570341bb0077d837f734ff554c19c8e53de57",
+    "solana": "Xsa1gZ38panjmJwh6cr9QQ1YpRBEzVfxrykWSsiWvJe",
+    "the-open-network": "EQCWI4KbitYsyDfeB05jhEzEwliqCIjEcSavSSpgPSMIPnpx",
+    "x-layer": "0x511570341bb0077d837f734ff554c19c8e53de57",
+    "mantle": "0x511570341bb0077d837f734ff554c19c8e53de57"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:41:50Z"
+}

@@ -1,0 +1,102 @@
+{
+ "id": "ge-vernova",
+ "symbol": "gev",
+ "name": "GE Vernova",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172496/thumb/gevon_160x160.png?1773507349",
+  "small": "https://coin-images.coingecko.com/coins/images/102172496/small/gevon_160x160.png?1773507349",
+  "large": "https://coin-images.coingecko.com/coins/images/102172496/large/gevon_160x160.png?1773507349"
+ },
+ "web_slug": "ge-vernova",
+ "tokens": [
+  {
+   "id": "ge-vernova-ondo-tokenized",
+   "symbol": "gevon",
+   "name": "GE Vernova (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa043fdc5a6e2e381e3532d5a97404b82fb7a0af8",
+    "binance-smart-chain": "0x2aea1d415d45ccf3eabe565d45dcaf4ea2035b9c",
+    "solana": "CgZSv89BL58ybWfWobANKEU8nV9jYfFw23G2DZEondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ge-vernova-bstocks-tokenized-stock",
+   "symbol": "gevb",
+   "name": "GE Vernova (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x5eadd95a428bc66698620c093eddd8a4b3165269"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "ge-vernova-rstock",
+   "symbol": "rgev",
+   "name": "GE Vernova Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x24e9817e28264c87ef5816da1b3d2e2a1f93f5a1",
+    "morph-l2": "0xbae24bd87054f47819a0ba7ba2c97a5c3aef5417"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ge-vernova-inc-robinhood-token",
+   "symbol": "gev",
+   "name": "GE Vernova Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x94b8aae43a1ccc08aa64b7d1f29b4d920af4a0c9"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ge-vernova-astock",
+   "symbol": "agev",
+   "name": "GE Vernova aStock",
+   "platforms": {
+    "arbitrum-one": "0xdbd41398c970a1649c7eec1d72c9d50e0aa3b095",
+    "robinhood": "0xdbd41398c970a1649c7eec1d72c9d50e0aa3b095",
+    "monad": "0xdbd41398c970a1649c7eec1d72c9d50e0aa3b095",
+    "ethereum": "0xdbd41398c970a1649c7eec1d72c9d50e0aa3b095",
+    "base": "0xdbd41398c970a1649c7eec1d72c9d50e0aa3b095",
+    "binance-smart-chain": "0xdbd41398c970a1649c7eec1d72c9d50e0aa3b095"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "ge-vernova-inc-xstock",
+   "symbol": "gevx",
+   "name": "GE Vernova Inc. xStock",
+   "platforms": {
+    "binance-smart-chain": "0x5fb4184f8b515b1c54d1bac839dcf81276d6b73e",
+    "ethereum": "0x5fb4184f8b515b1c54d1bac839dcf81276d6b73e",
+    "ink": "0x5fb4184f8b515b1c54d1bac839dcf81276d6b73e",
+    "optimistic-ethereum": "0x5fb4184f8b515b1c54d1bac839dcf81276d6b73e",
+    "solana": "XswXzAsMV9kebQjCVtr1btvrQgQ7C4C9kKgH4QYAVzw",
+    "the-open-network": "EQBZhec1Si8jYqTfzTwGHz09M58SSg-EbzdORBihkM8HsYLW",
+    "x-layer": "0x5fb4184f8b515b1c54d1bac839dcf81276d6b73e",
+    "mantle": "0x5fb4184f8b515b1c54d1bac839dcf81276d6b73e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

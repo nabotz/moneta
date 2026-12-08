@@ -1,0 +1,40 @@
+{
+ "id": "sea",
+ "symbol": "se",
+ "name": "Sea",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179417/thumb/SEc-icon-200.png?1791737292",
+  "small": "https://coin-images.coingecko.com/coins/images/102179417/small/SEc-icon-200.png?1791737292",
+  "large": "https://coin-images.coingecko.com/coins/images/102179417/large/SEc-icon-200.png?1791737292"
+ },
+ "web_slug": "sea",
+ "tokens": [
+  {
+   "id": "sea-limited-coinbase-tokenized-stock",
+   "symbol": "sec",
+   "name": "Sea Limited (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000003088798f6d0722aaac"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "sea-rstock",
+   "symbol": "rse",
+   "name": "Sea Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x383981de40b2992517c87d295b7aa194e3c0c866",
+    "morph-l2": "0x4c730fccae884801c8e2db2b5590ae71819ea464"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T03:47:20Z"
+}

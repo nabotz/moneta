@@ -1,0 +1,83 @@
+{
+ "id": "cipher-mining",
+ "symbol": "cifr",
+ "name": "Cipher Mining",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71573/thumb/cifron_160x160.webp?1768404416",
+  "small": "https://coin-images.coingecko.com/coins/images/71573/small/cifron_160x160.webp?1768404416",
+  "large": "https://coin-images.coingecko.com/coins/images/71573/large/cifron_160x160.webp?1768404416"
+ },
+ "web_slug": "cipher-mining",
+ "tokens": [
+  {
+   "id": "cipher-mining-ondo-tokenized-stock",
+   "symbol": "cifron",
+   "name": "Cipher Mining (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x24e5bc45d5b6cef6f38989ac33df587a3fc850cf",
+    "binance-smart-chain": "0xdad07d0ca26ed4109bc00893dbee3ed4ce8ce2a4",
+    "solana": "WNZBSkNBNP3Ct1pcFn6Fu4sZQFhnu48EsM9voCEondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "cipher-digital-rstock",
+   "symbol": "rcifr",
+   "name": "Cipher Mining Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x409b1c1c984b43ad2d5ee55af16d31edbb4214eb",
+    "morph-l2": "0x8ce220fe96c3d46d4e62d0f9f6957af540b229a4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cipher-digital-dinari-tokenized-stock",
+   "symbol": "cifr",
+   "name": "Cipher Digital (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x827e42a9862645b7acfc932affbffcfb6f18d3b7",
+    "base": "0x827e42a9862645b7acfc932affbffcfb6f18d3b7",
+    "arbitrum-one": "0x827e42a9862645b7acfc932affbffcfb6f18d3b7",
+    "avalanche": "0x827e42a9862645b7acfc932affbffcfb6f18d3b7"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "cipher-digital-inc-coinbase-tokenized-stock",
+   "symbol": "cifrc",
+   "name": "Cipher Digital Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000690275843b6e246286"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "cipher-digital-stove-tokenized-stock",
+   "symbol": "cifrs",
+   "name": "Cipher Digital (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x28fe93ca2587149bd2e527e08822e8e5c8d69b5a",
+    "binance-smart-chain": "0xccfb1c20f50c05297b5ca8797245e7faa66346ca",
+    "pharos": "0xf6d30c4ac2f2e2d8682db8e9019fb1881e80de5a"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

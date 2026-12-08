@@ -1,0 +1,42 @@
+{
+ "id": "ishares-msci-chile-etf",
+ "symbol": "ech",
+ "name": "iShares MSCI Chile ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172424/thumb/echon_160x160.png?1773395184",
+  "small": "https://coin-images.coingecko.com/coins/images/102172424/small/echon_160x160.png?1773395184",
+  "large": "https://coin-images.coingecko.com/coins/images/102172424/large/echon_160x160.png?1773395184"
+ },
+ "web_slug": "ishares-msci-chile-etf",
+ "tokens": [
+  {
+   "id": "ishares-msci-chile-etf-ondo-tokenized",
+   "symbol": "echon",
+   "name": "iShares MSCI Chile ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x74c8f41f57948bfd8aa0d48c882d69d12d1cc579",
+    "binance-smart-chain": "0x551f8db0da800c910e12cf991eac306714481685",
+    "solana": "BmXVAFyfpW7VuVYeWDtbFtLx7sek2mZt3BEsGgAondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-inc-msci-chile-capped-etf-rstock",
+   "symbol": "rech",
+   "name": "iShares MSCI Chile ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x74579f21a8181b8a3660626659b1eb4ed7efea0e",
+    "morph-l2": "0x968b3d27b0fe230a0ef1a7015a243d0a97ea1c86"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

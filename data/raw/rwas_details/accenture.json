@@ -1,0 +1,69 @@
+{
+ "id": "accenture",
+ "symbol": "acn",
+ "name": "Accenture",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68610/thumb/acnon_160x160.png?1756130072",
+  "small": "https://coin-images.coingecko.com/coins/images/68610/small/acnon_160x160.png?1756130072",
+  "large": "https://coin-images.coingecko.com/coins/images/68610/large/acnon_160x160.png?1756130072"
+ },
+ "web_slug": "accenture",
+ "tokens": [
+  {
+   "id": "accenture-ondo-tokenized-stock",
+   "symbol": "acnon",
+   "name": "Accenture (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xaba9ae731aad63335c604e5f6e6a5db2e05f549d",
+    "binance-smart-chain": "0x7af44d51d1fb88c5b74fc71d3cba649bb8099d14",
+    "solana": "12LxMMJYVSf4LoeqjFE47BQQNRciaH9E3nbDfjH4ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "accenture-xstock",
+   "symbol": "acnx",
+   "name": "Accenture xStock",
+   "platforms": {
+    "arbitrum-one": "0x03183ce31b1656b72a55fa6056e287f50c35bbeb",
+    "binance-smart-chain": "0x03183ce31b1656b72a55fa6056e287f50c35bbeb",
+    "ethereum": "0x03183ce31b1656b72a55fa6056e287f50c35bbeb",
+    "solana": "Xs5UJzmCRQ8DWZjskExdSQDnbE6iLkRu2jjrRAB1JSU"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "accenture-rstock",
+   "symbol": "racn",
+   "name": "Accenture Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc3432cbacb24b8d394140ef5277a129477ae7bb3",
+    "morph-l2": "0x5c00d3ad221ed04e2595894f4a9dfd14e4dc7968"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "wrapped-accenture-xstock",
+   "symbol": "wacnx",
+   "name": "Wrapped Accenture xStock",
+   "platforms": {
+    "arbitrum-one": "0xc262bea18cb810cc7715ee48fe3cbd3d79b4afe1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

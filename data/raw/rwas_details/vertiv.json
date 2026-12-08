@@ -1,0 +1,102 @@
+{
+ "id": "vertiv",
+ "symbol": "vrt",
+ "name": "Vertiv",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71476/thumb/vrton_160x160.png?1767892296",
+  "small": "https://coin-images.coingecko.com/coins/images/71476/small/vrton_160x160.png?1767892296",
+  "large": "https://coin-images.coingecko.com/coins/images/71476/large/vrton_160x160.png?1767892296"
+ },
+ "web_slug": "vertiv",
+ "tokens": [
+  {
+   "id": "vertiv-ondo-tokenized",
+   "symbol": "vrton",
+   "name": "Vertiv (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x0752163d221d3d5d4b6e98bd616b22bd2b453964",
+    "binance-smart-chain": "0x9cea8a7be1ab0320b709d368ad60d8500f55995f",
+    "solana": "MkN2TZSYTFBdMRLf9EVcfhstTwnazH8knd9hpepondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vertiv-holdings-rstock",
+   "symbol": "rvrt",
+   "name": "Vertiv Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x338f5fc60eeaedb18d616b3788c2a9a3f443c283",
+    "morph-l2": "0x0e4de29a92b9f9fe794b1b002f555ca55fb16428"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "vertiv-holdings-co-robinhood-token",
+   "symbol": "vrt",
+   "name": "Vertiv Holdings Co • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xfa78c12e6488814a0262e4e802749a4a737d5fb7"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "vertiv-astock",
+   "symbol": "avrt",
+   "name": "Vertiv aStock",
+   "platforms": {
+    "arbitrum-one": "0x0b45e5afea928030988704ef60995d8925b91cd6",
+    "monad": "0x0b45e5afea928030988704ef60995d8925b91cd6",
+    "ethereum": "0x0b45e5afea928030988704ef60995d8925b91cd6",
+    "base": "0x0b45e5afea928030988704ef60995d8925b91cd6",
+    "robinhood": "0x0b45e5afea928030988704ef60995d8925b91cd6",
+    "binance-smart-chain": "0x0b45e5afea928030988704ef60995d8925b91cd6"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "vertiv-holdings-co-xstock",
+   "symbol": "vrtx",
+   "name": "Vertiv Holdings Co xStock",
+   "platforms": {
+    "binance-smart-chain": "0x0a62db029ab8dc0b49b3e8159431728dbd23c7bf",
+    "ethereum": "0x0a62db029ab8dc0b49b3e8159431728dbd23c7bf",
+    "ink": "0x0a62db029ab8dc0b49b3e8159431728dbd23c7bf",
+    "optimistic-ethereum": "0x0a62db029ab8dc0b49b3e8159431728dbd23c7bf",
+    "solana": "XsLUiVEwYeoneKpgR1C2Q4DBUZhX4xDktSCfQqq8zmn",
+    "the-open-network": "EQDpZ8NU_8nlFbycO17fGaofmxifLwLedkOfbTSW6ah7_32E",
+    "x-layer": "0x0a62db029ab8dc0b49b3e8159431728dbd23c7bf",
+    "mantle": "0x0a62db029ab8dc0b49b3e8159431728dbd23c7bf"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "vertiv-holdings-co-coinbase-tokenized-stock",
+   "symbol": "vrtc",
+   "name": "Vertiv Holdings Co (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000b2e8dba585b1ffb158"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

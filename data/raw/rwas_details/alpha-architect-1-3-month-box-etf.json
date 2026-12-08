@@ -1,0 +1,30 @@
+{
+ "id": "alpha-architect-1-3-month-box-etf",
+ "symbol": "boxx",
+ "name": "Alpha Architect 1-3 Month Box ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174992/thumb/dinari-logo-green-with-margin.png?1785402822",
+  "small": "https://coin-images.coingecko.com/coins/images/102174992/small/dinari-logo-green-with-margin.png?1785402822",
+  "large": "https://coin-images.coingecko.com/coins/images/102174992/large/dinari-logo-green-with-margin.png?1785402822"
+ },
+ "web_slug": "alpha-architect-1-3-month-box-etf",
+ "tokens": [
+  {
+   "id": "alpha-architect-1-3-month-box-etf-dinari-tokenized-etf",
+   "symbol": "boxx",
+   "name": "Alpha Architect 1-3 Month Box ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x088828f0a8e2dc8511e957230f4681371451fa1d",
+    "base": "0xa70cc6f267e02a6e135fa2589432e6734a613eb3",
+    "arbitrum-one": "0xcd3246f6173217dbecf63ffab83d477b266679da",
+    "avalanche": "0x82167a3fafd08b9ea43e4ce3f67d5f5e4aef3b96"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-10-21T14:47:50Z"
+}

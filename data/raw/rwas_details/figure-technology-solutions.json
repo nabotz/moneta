@@ -1,0 +1,68 @@
+{
+ "id": "figure-technology-solutions",
+ "symbol": "figr",
+ "name": "Figure Technology Solutions",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71576/thumb/figron_160x160.webp?1768404918",
+  "small": "https://coin-images.coingecko.com/coins/images/71576/small/figron_160x160.webp?1768404918",
+  "large": "https://coin-images.coingecko.com/coins/images/71576/large/figron_160x160.webp?1768404918"
+ },
+ "web_slug": "figure-technology-solutions",
+ "tokens": [
+  {
+   "id": "figure-technology-solutions-ondo-tokenized-stock",
+   "symbol": "figron",
+   "name": "Figure Technology Solutions (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc2dbfe026f17e7bbc17a9e41f9b8d69531887d47",
+    "binance-smart-chain": "0x620477782cea4c4171165396f8014edef83a13da",
+    "solana": "ZmHxc6Gt27RJKxD2ay6UL4n9yQ7mKAq4XZQUeVhondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "figure-technology-solutions-rstock",
+   "symbol": "rfigr",
+   "name": "Figure Technology Solutions Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5cb212e68992808d76c145898be4d753cbf4c45c",
+    "morph-l2": "0x1b94fdeeb93606f9947009eb4553d7de45d7f81d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "fgrs-figure-tokenized-stock",
+   "symbol": "fgrs",
+   "name": "FGRS (Figure Tokenized Stock)",
+   "platforms": {
+    "provenance": "nfgrd"
+   },
+   "issuer_details": {
+    "id": "figure-markets-ecosystem",
+    "name": "Figure Technology Solutions, Inc."
+   }
+  },
+  {
+   "id": "figure-technology-solutions-stove-tokenized-stock",
+   "symbol": "figrs",
+   "name": "Figure Technology Solutions (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x51344cc44fc22687647c7e3b845b5064c7c097b6",
+    "pharos": "0x112ba0dbd7c9c2587ec44cc156a2d42e7fd6a963",
+    "binance-smart-chain": "0xbe5642257f0c80e1f226d13cfcbc3b936c650b54"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

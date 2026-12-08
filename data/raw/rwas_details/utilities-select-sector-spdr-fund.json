@@ -1,0 +1,28 @@
+{
+ "id": "utilities-select-sector-spdr-fund",
+ "symbol": "xlu",
+ "name": "Utilities Select Sector SPDR Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177329/thumb/ce78c6b643c54c28ddcf6fae6a5ccc1f.png?1789117558",
+  "small": "https://coin-images.coingecko.com/coins/images/102177329/small/ce78c6b643c54c28ddcf6fae6a5ccc1f.png?1789117558",
+  "large": "https://coin-images.coingecko.com/coins/images/102177329/large/ce78c6b643c54c28ddcf6fae6a5ccc1f.png?1789117558"
+ },
+ "web_slug": "utilities-select-sector-spdr-fund",
+ "tokens": [
+  {
+   "id": "utilities-select-sector-spdr-fund-rstock",
+   "symbol": "rxlu",
+   "name": "Utilities Select Sector SPDR Fund Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x25a7027a8874a0e5a8f5313fc652f1cfeea3a401",
+    "morph-l2": "0x7bfb90a7c04b19457dc71e3eccf4f629f9d3a036"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

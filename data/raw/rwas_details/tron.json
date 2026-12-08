@@ -1,0 +1,43 @@
+{
+ "id": "tron",
+ "symbol": "tron",
+ "name": "Tron",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175050/thumb/dinari-logo-green-with-margin.png?1785403027",
+  "small": "https://coin-images.coingecko.com/coins/images/102175050/small/dinari-logo-green-with-margin.png?1785403027",
+  "large": "https://coin-images.coingecko.com/coins/images/102175050/large/dinari-logo-green-with-margin.png?1785403027"
+ },
+ "web_slug": "tron",
+ "tokens": [
+  {
+   "id": "tron-dinari-tokenized-stock",
+   "symbol": "tron",
+   "name": "TRON (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x1018637a70acbabdbc5c46ae073d68a4307fd38e",
+    "base": "0x17a8ccfc0095c0094b7c3846ca17bc95499b1152",
+    "arbitrum-one": "0xcf7f175581cc9ce933a11bef5232d58a9d9252f3",
+    "avalanche": "0xa7bcc2fdfc857ba3d7112346cd0cf5c919c2053e"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "tron-xstock",
+   "symbol": "tronx",
+   "name": "Tron xStock",
+   "platforms": {
+    "ethereum": "0xecf59a3fd0224d33429920f8fa6de493abc4efc0",
+    "solana": "XsRrH4fDA27xfyDjpcwefvcBdHCXs34krUuaXGEXzqz"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

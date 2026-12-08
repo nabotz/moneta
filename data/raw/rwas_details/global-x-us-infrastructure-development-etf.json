@@ -1,0 +1,42 @@
+{
+ "id": "global-x-us-infrastructure-development-etf",
+ "symbol": "pave",
+ "name": "Global X US Infrastructure Development ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172415/thumb/paveon_160x160.png?1773392973",
+  "small": "https://coin-images.coingecko.com/coins/images/102172415/small/paveon_160x160.png?1773392973",
+  "large": "https://coin-images.coingecko.com/coins/images/102172415/large/paveon_160x160.png?1773392973"
+ },
+ "web_slug": "global-x-us-infrastructure-development-etf",
+ "tokens": [
+  {
+   "id": "global-x-us-infrastructure-development-etf-ondo-tokenized",
+   "symbol": "paveon",
+   "name": "Global X US Infrastructure Development ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd4c6cce0cadf2fe4c0af9ee6777989efd8fb7670",
+    "binance-smart-chain": "0x6f28cb07790c1049ecd7482d09fd13b977b47201",
+    "solana": "DsLQ18ooPjiHYuiuQ5Jz8PNCpVaKe3FhAYpvMxWondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "global-x-u-s-infrastructure-dev-etf-rstock",
+   "symbol": "rpave",
+   "name": "Global X US Infrastructure Development ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x62fa93f381beb14761e65fa86a3dc1058eacff1f",
+    "morph-l2": "0x80cbce3e31c427c1142a763ceec53b509a07f5b1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T12:06:00Z"
+}

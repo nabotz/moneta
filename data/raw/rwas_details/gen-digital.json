@@ -1,0 +1,49 @@
+{
+ "id": "gen-digital",
+ "symbol": "gen",
+ "name": "Gen Digital",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177950/thumb/finnhub_logo20260911-1-v9rqs9.png?1789121357",
+  "small": "https://coin-images.coingecko.com/coins/images/102177950/small/finnhub_logo20260911-1-v9rqs9.png?1789121357",
+  "large": "https://coin-images.coingecko.com/coins/images/102177950/large/finnhub_logo20260911-1-v9rqs9.png?1789121357"
+ },
+ "web_slug": "gen-digital",
+ "tokens": [
+  {
+   "id": "gen-digital-inc-rstock",
+   "symbol": "rgen",
+   "name": "Gen Digital Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa208174e880df0355a8223fc231b1f877160484d",
+    "morph-l2": "0x42d99a56ead5225ca2091f4bf05046070fda1d2b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "gen-digital-xstock",
+   "symbol": "genx",
+   "name": "Gen Digital xStock",
+   "platforms": {
+    "arbitrum-one": "0x1c59e4c97303e0c28bc79f097287af89b754cc63",
+    "binance-smart-chain": "0x1c59e4c97303e0c28bc79f097287af89b754cc63",
+    "ethereum": "0x1c59e4c97303e0c28bc79f097287af89b754cc63",
+    "hyperevm": "0x1c59e4c97303e0c28bc79f097287af89b754cc63",
+    "ink": "0x1c59e4c97303e0c28bc79f097287af89b754cc63",
+    "optimistic-ethereum": "0x1c59e4c97303e0c28bc79f097287af89b754cc63",
+    "solana": "Xso2H7vbDS6HVokLUecSG5GvWAZXjH7PEHAH9rAYXUP",
+    "the-open-network": "EQD_7TJW-uZLOG3rWLTLBk2k64T-Cv05Zw8Ne2pSYsfIsUB-",
+    "x-layer": "0x1c59e4c97303e0c28bc79f097287af89b754cc63",
+    "mantle": "0x1c59e4c97303e0c28bc79f097287af89b754cc63"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:40Z"
+}

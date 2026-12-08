@@ -1,0 +1,60 @@
+{
+ "id": "fair-isaac",
+ "symbol": "fico",
+ "name": "Fair Isaac",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177653/thumb/finnhub_logo20260911-1-tw78n5.png?1789120453",
+  "small": "https://coin-images.coingecko.com/coins/images/102177653/small/finnhub_logo20260911-1-tw78n5.png?1789120453",
+  "large": "https://coin-images.coingecko.com/coins/images/102177653/large/finnhub_logo20260911-1-tw78n5.png?1789120453"
+ },
+ "web_slug": "fair-isaac",
+ "tokens": [
+  {
+   "id": "fair-isaac-corporation-robinhood-token",
+   "symbol": "fico",
+   "name": "Fair Isaac Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xa48f22a46c0f1c46ca7d111cb6c137c271987180"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "fair-isaac-corporation-rstock",
+   "symbol": "rfico",
+   "name": "Fair Isaac Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc619db8e2f8fc787c3ea73d283e0987304d6b251"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "fair-isaac-xstock",
+   "symbol": "ficox",
+   "name": "Fair Isaac xStock",
+   "platforms": {
+    "arbitrum-one": "0x8b43fb77f5823f93470d37ac18909debef93ffa5",
+    "binance-smart-chain": "0x8b43fb77f5823f93470d37ac18909debef93ffa5",
+    "ethereum": "0x8b43fb77f5823f93470d37ac18909debef93ffa5",
+    "hyperevm": "0x8b43fb77f5823f93470d37ac18909debef93ffa5",
+    "ink": "0x8b43fb77f5823f93470d37ac18909debef93ffa5",
+    "optimistic-ethereum": "0x8b43fb77f5823f93470d37ac18909debef93ffa5",
+    "solana": "XsiZh3X1uThVm4bNh8PzyXVNe3v11oS6v2DCGdkboUL",
+    "the-open-network": "EQAelz8xEqLoMcjvLDHtckzsetb3T4HpAUi3mBCM3Uq7P0fF",
+    "x-layer": "0x8b43fb77f5823f93470d37ac18909debef93ffa5",
+    "mantle": "0x8b43fb77f5823f93470d37ac18909debef93ffa5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T20:16:10Z"
+}

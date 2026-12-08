@@ -1,0 +1,28 @@
+{
+ "id": "stellantis-n-v",
+ "symbol": "stla",
+ "name": "Stellantis N.V.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177865/thumb/finnhub_logo20260911-1-92sn8q.png?1789121100",
+  "small": "https://coin-images.coingecko.com/coins/images/102177865/small/finnhub_logo20260911-1-92sn8q.png?1789121100",
+  "large": "https://coin-images.coingecko.com/coins/images/102177865/large/finnhub_logo20260911-1-92sn8q.png?1789121100"
+ },
+ "web_slug": "stellantis-n-v",
+ "tokens": [
+  {
+   "id": "stellantis-n-v-rstock",
+   "symbol": "rstla",
+   "name": "Stellantis N.V. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5d88672bbaec87e2f2827c32dae796e9457de2d7",
+    "morph-l2": "0x5c4e7dbb5a9eab8a832dc29a4ffe6b134eb244ac"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T13:20:30Z"
+}

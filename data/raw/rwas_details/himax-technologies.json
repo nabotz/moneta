@@ -1,0 +1,42 @@
+{
+ "id": "himax-technologies",
+ "symbol": "himx",
+ "name": "Himax Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173769/thumb/himxon_160x160.png?1781494250",
+  "small": "https://coin-images.coingecko.com/coins/images/102173769/small/himxon_160x160.png?1781494250",
+  "large": "https://coin-images.coingecko.com/coins/images/102173769/large/himxon_160x160.png?1781494250"
+ },
+ "web_slug": "himax-technologies",
+ "tokens": [
+  {
+   "id": "himax-technologies-ondo-tokenized",
+   "symbol": "himxon",
+   "name": "Himax Technologies (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xabc32c14ce8502ff6b63adc2907b9458c06a6856",
+    "binance-smart-chain": "0x6cf3b84f0ba4d86d9f6987812a11db2c447d9483",
+    "solana": "aCx5G8ewGTSzozEn8KmSsr9cvfyFWzGnr22GjFXondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "himax-technologies-rstock",
+   "symbol": "rhimx",
+   "name": "Himax Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7c303586c5ea42631739d60a1fa61a639fd5f154",
+    "morph-l2": "0xde52a7b9127184d2882c9bde91970266710d23c9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

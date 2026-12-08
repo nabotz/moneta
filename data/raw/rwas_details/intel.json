@@ -1,0 +1,165 @@
+{
+ "id": "intel",
+ "symbol": "intc",
+ "name": "Intel",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176876/thumb/intcb.png?1788940550",
+  "small": "https://coin-images.coingecko.com/coins/images/102176876/small/intcb.png?1788940550",
+  "large": "https://coin-images.coingecko.com/coins/images/102176876/large/intcb.png?1788940550"
+ },
+ "web_slug": "intel",
+ "tokens": [
+  {
+   "id": "intel-tokenized-bstocks",
+   "symbol": "intcb",
+   "name": "Intel (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xe614e2fc6c787035ff51f452e8e826bfd32d5283"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "intel-xstock",
+   "symbol": "intcx",
+   "name": "Intel xStock",
+   "platforms": {
+    "arbitrum-one": "0xf8a80d1cb9cfd70d03d655d9df42339846f3b3c8",
+    "binance-smart-chain": "0xf8a80d1cb9cfd70d03d655d9df42339846f3b3c8",
+    "ethereum": "0xf8a80d1cb9cfd70d03d655d9df42339846f3b3c8",
+    "solana": "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "intel-ondo-tokenized-stock",
+   "symbol": "intcon",
+   "name": "Intel (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xfda09936dbd717368de0835ba441d9e62069d36f",
+    "binance-smart-chain": "0xa528caaa2f96090e379d43f90834c75df54d6e74",
+    "hyperevm": "0x7bf529bb5db370d679f33f4fe5420f48ee234bb7",
+    "solana": "cJpUMp5R7rZ6fGeLHbHhrRuJzK9mkyKDjZqNpT3ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "intel-rstock",
+   "symbol": "rintc",
+   "name": "Intel Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xafa43b4badfd062f5f1891a398a0579c904da776",
+    "morph-l2": "0x0bd910455188253d8903cfe33b17d9cf2122cb6c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "intel-robinhood-tokenized-stock",
+   "symbol": "intc",
+   "name": "Intel • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xc72b96e0e48ecd4dc75e1e45396e26300bc39681"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "intel-backpack-securities",
+   "symbol": "intc",
+   "name": "Intel (Backpack Securities)",
+   "platforms": {
+    "solana": "iNTCy1qTsUEZQe3DSocLz1ZXXai34Gdw8THQh5rxFaF"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "intel-corporation-coinbase-tokenized-stock",
+   "symbol": "intcc",
+   "name": "Intel Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000004aff16039ba04bdfbc"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "intel-dinari-tokenized-stock",
+   "symbol": "intc",
+   "name": "Intel (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xcd9acde5a1f5520eb9bc0345d9537a181847f530",
+    "base": "0x86820324b526cd5d389c75a6cab31a3406bdd934",
+    "arbitrum-one": "0x5be4ac666192f7aea38fdcdbd731d94c78ff1e39",
+    "avalanche": "0x9163a16b884c8413118ed76414ec648d1eba4703"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-intel-xstock",
+   "symbol": "wintcx",
+   "name": "Wrapped Intel xStock",
+   "platforms": {
+    "arbitrum-one": "0x6a2a68ca7fc793d8cea36326a6ec1ef7ac3d9742",
+    "x-layer": "0x33aa35b0271fffe2048cc093ab7fe60931786719"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "intel-astock",
+   "symbol": "aintc",
+   "name": "Intel aStock",
+   "platforms": {
+    "arbitrum-one": "0x126250964e05b9e34d025e9d3b309349cf92402a",
+    "robinhood": "0x126250964e05b9e34d025e9d3b309349cf92402a",
+    "monad": "0x126250964e05b9e34d025e9d3b309349cf92402a",
+    "ethereum": "0x126250964e05b9e34d025e9d3b309349cf92402a",
+    "base": "0x126250964e05b9e34d025e9d3b309349cf92402a",
+    "binance-smart-chain": "0x126250964e05b9e34d025e9d3b309349cf92402a"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "intel-stove-tokenized-stock",
+   "symbol": "intcs",
+   "name": "Intel (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xfc44f6399e2b248b1586f6641b1f0cd056bceee4",
+    "binance-smart-chain": "0x455bd4ad29823741d76f65a72139e93665504f83",
+    "pharos": "0x510bfddbc9136b498c6eb516d5d2e0d3c2aae246"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:30Z"
+}

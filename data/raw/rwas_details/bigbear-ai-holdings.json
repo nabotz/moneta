@@ -1,0 +1,42 @@
+{
+ "id": "bigbear-ai-holdings",
+ "symbol": "bbai",
+ "name": "BigBear.ai Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177048/thumb/93e53bd6160c78fd3f39916927565ac4.png?1789116664",
+  "small": "https://coin-images.coingecko.com/coins/images/102177048/small/93e53bd6160c78fd3f39916927565ac4.png?1789116664",
+  "large": "https://coin-images.coingecko.com/coins/images/102177048/large/93e53bd6160c78fd3f39916927565ac4.png?1789116664"
+ },
+ "web_slug": "bigbear-ai-holdings",
+ "tokens": [
+  {
+   "id": "bigbear-ai-holdings-rstock",
+   "symbol": "rbbai",
+   "name": "BigBear.ai Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf9492d165b1c23f994b90a8a97f76d2d02257d24",
+    "morph-l2": "0x49dc5b469c8d7222abdc247b87918b12140a416f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "bigbear-ai-holdings-ondo-tokenized-stocks",
+   "symbol": "bbaion",
+   "name": "BigBear.ai Holdings (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x1b8d3e59b31981385c066ee0916ec964628ff1f9",
+    "binance-smart-chain": "0x7ba995f1662a01f3be0dc299ce94bb7e9c7075f5",
+    "solana": "YXE7mph6XhsgnyezkMEcTuohSuWhbLWfwx2Hh6mondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

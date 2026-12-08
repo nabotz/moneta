@@ -1,0 +1,28 @@
+{
+ "id": "willis-towers-watson-plc",
+ "symbol": "wtw",
+ "name": "Willis Towers Watson plc",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177823/thumb/finnhub_logo20260911-1-dmn96n.png?1789120971",
+  "small": "https://coin-images.coingecko.com/coins/images/102177823/small/finnhub_logo20260911-1-dmn96n.png?1789120971",
+  "large": "https://coin-images.coingecko.com/coins/images/102177823/large/finnhub_logo20260911-1-dmn96n.png?1789120971"
+ },
+ "web_slug": "willis-towers-watson-plc",
+ "tokens": [
+  {
+   "id": "willis-towers-watson-plc-rstock",
+   "symbol": "rwtw",
+   "name": "Willis Towers Watson plc Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2291e01f2652726045acf5a1900d26821d08755b",
+    "morph-l2": "0xa116c3bd4c3ce7fa2ca09970e522a732d29a5b8a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-30T19:49:10Z"
+}

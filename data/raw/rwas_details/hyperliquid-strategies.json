@@ -1,0 +1,53 @@
+{
+ "id": "hyperliquid-strategies",
+ "symbol": "purr",
+ "name": "Hyperliquid Strategies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173848/thumb/purron_160x160.png?1781494632",
+  "small": "https://coin-images.coingecko.com/coins/images/102173848/small/purron_160x160.png?1781494632",
+  "large": "https://coin-images.coingecko.com/coins/images/102173848/large/purron_160x160.png?1781494632"
+ },
+ "web_slug": "hyperliquid-strategies",
+ "tokens": [
+  {
+   "id": "hyperliquid-strategies-ondo-tokenized",
+   "symbol": "purron",
+   "name": "Hyperliquid Strategies (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x211d1d372e6a782e9786b045004382834bdb224e",
+    "binance-smart-chain": "0x89cc700f308a4c59889fbf3286216554c53b0601",
+    "solana": "rsiKbHCdsvmExvDfkYWypAXFsqKz6V8XuoxbkHtondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "hyperliquid-strategies-inc-rstock",
+   "symbol": "rpurr",
+   "name": "Hyperliquid Strategies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8ad2e038005359cb2955292a3411a84516e99ed3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "hyperliquid-strategies-backpack-securities",
+   "symbol": "purr",
+   "name": "Hyperliquid Strategies (Backpack Securities)",
+   "platforms": {
+    "solana": "PURRaGKXwD9rdZw851PnRDBMuDGopxrDGCM6GMHA9vh"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:40Z"
+}

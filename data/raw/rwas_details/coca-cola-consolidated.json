@@ -1,0 +1,28 @@
+{
+ "id": "coca-cola-consolidated",
+ "symbol": "coke",
+ "name": "Coca-Cola Consolidated",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178086/thumb/finnhub_logo20260911-1-pk2zdd.png?1789121781",
+  "small": "https://coin-images.coingecko.com/coins/images/102178086/small/finnhub_logo20260911-1-pk2zdd.png?1789121781",
+  "large": "https://coin-images.coingecko.com/coins/images/102178086/large/finnhub_logo20260911-1-pk2zdd.png?1789121781"
+ },
+ "web_slug": "coca-cola-consolidated",
+ "tokens": [
+  {
+   "id": "coca-cola-consolidated-inc-rstock",
+   "symbol": "rcoke",
+   "name": "Coca-Cola Consolidated Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x02d59dba8ee15cb637b467038e7decf8c8756277",
+    "morph-l2": "0xd29cfb326b8ab08c999a1844ebdeeb02cd5924cd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:40Z"
+}

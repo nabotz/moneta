@@ -1,0 +1,62 @@
+{
+ "id": "allstate",
+ "symbol": "all",
+ "name": "Allstate",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177486/thumb/ALL.png?1789118078",
+  "small": "https://coin-images.coingecko.com/coins/images/102177486/small/ALL.png?1789118078",
+  "large": "https://coin-images.coingecko.com/coins/images/102177486/large/ALL.png?1789118078"
+ },
+ "web_slug": "allstate",
+ "tokens": [
+  {
+   "id": "allstate-rstock",
+   "symbol": "rall",
+   "name": "Allstate Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x83374f10815e5b9a8cff1d2b8c677ebffceebbf0",
+    "morph-l2": "0x49036eec74014f4a25eb8e2e4463917745ba87d5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "allstate-xstock",
+   "symbol": "allx",
+   "name": "Allstate xStock",
+   "platforms": {
+    "arbitrum-one": "0xd2acde8e0883fd38039d073ae69228c7e8e0ed0d",
+    "binance-smart-chain": "0xd2acde8e0883fd38039d073ae69228c7e8e0ed0d",
+    "ethereum": "0xd2acde8e0883fd38039d073ae69228c7e8e0ed0d",
+    "hyperevm": "0xd2acde8e0883fd38039d073ae69228c7e8e0ed0d",
+    "ink": "0xd2acde8e0883fd38039d073ae69228c7e8e0ed0d",
+    "optimistic-ethereum": "0xd2acde8e0883fd38039d073ae69228c7e8e0ed0d",
+    "solana": "Xs1kbMkmahb44LPLLdjscSYZ4c2HUu4WNfgk8P7ndQf",
+    "the-open-network": "EQAatS5XYm392s4MWYocNDp2RiW6pobZ2J4SdK56x6FAYabA",
+    "x-layer": "0xd2acde8e0883fd38039d073ae69228c7e8e0ed0d",
+    "mantle": "0xd2acde8e0883fd38039d073ae69228c7e8e0ed0d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "allstate-stove-tokenized-stock",
+   "symbol": "alls",
+   "name": "Allstate (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xe476c6eb81f50dc668dc9d906b83e85d62774e8b",
+    "binance-smart-chain": "0x16ce3f1e738d0e7a950714020b8ba809ddbde488"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:19:10Z"
+}

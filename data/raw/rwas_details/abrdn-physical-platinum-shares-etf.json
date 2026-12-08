@@ -1,0 +1,72 @@
+{
+ "id": "abrdn-physical-platinum-shares-etf",
+ "symbol": "pplt",
+ "name": "abrdn Physical Platinum Shares ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102171960/thumb/Ticker_PPLTx__Company_Name_Physical_Platinum_Shares_ETF__Size_64x64.png?1770653933",
+  "small": "https://coin-images.coingecko.com/coins/images/102171960/small/Ticker_PPLTx__Company_Name_Physical_Platinum_Shares_ETF__Size_64x64.png?1770653933",
+  "large": "https://coin-images.coingecko.com/coins/images/102171960/large/Ticker_PPLTx__Company_Name_Physical_Platinum_Shares_ETF__Size_64x64.png?1770653933"
+ },
+ "web_slug": "abrdn-physical-platinum-shares-etf",
+ "tokens": [
+  {
+   "id": "abrdn-physical-platinum-shares-xstock",
+   "symbol": "ppltx",
+   "name": "abrdn Physical Platinum Shares xStock",
+   "platforms": {
+    "ethereum": "0x8e9e4a8d7f1c65dcb42d9103832b27e75946055d",
+    "solana": "Xst6eFD4YT6sz9RLMysN9SyvaZWtraSdVJQGu5ZkAme",
+    "the-open-network": "EQDCSrwrZPe4ZW-OBU1vxxalRxDeozKl_mU9Onhj-amUwHD-"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "abrdn-physical-platinum-shares-etf-dinari-tokenized-etf",
+   "symbol": "pplt",
+   "name": "abrdn Physical Platinum Shares ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xe1230cff08164bd51c8b12fd0f203efa9496e3dc",
+    "base": "0x6278ee2a10d5ff703d8b2082ff55757598821e96",
+    "arbitrum-one": "0x3774a2e7c66bc9371424c3edc67503cadd7c882b",
+    "avalanche": "0xee5eb208426d7e0a61719b4ed9815c5b537786dc"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "abrdn-physical-platinum-shares-etf-ondo-tokenized",
+   "symbol": "pplton",
+   "name": "abrdn Physical Platinum Shares ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf1883461ec7bd883a3668749c5cf5f351080d059",
+    "binance-smart-chain": "0x3ec23f52f6573fc0587a0631dd8c3b107f6bcb35",
+    "solana": "DwRtkbsaQMGAS3oMeEGYh6M5vH4X9WECsQgqHjAondo",
+    "hyperevm": "0xb4c0eaf28ae7f667d9dabaa995f7a6e75e094770"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "abrdn-platinum-etf-trust-rstock",
+   "symbol": "rpplt",
+   "name": "abrdn Physical Platinum Shares ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd9a51dd514698a2c49e29c85281bc9a7c43871be",
+    "morph-l2": "0x3693ce2a6c7e7dd27f37eaae58b696364e0caec5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:10Z"
+}

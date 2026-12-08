@@ -1,0 +1,28 @@
+{
+ "id": "suncor-energy",
+ "symbol": "su",
+ "name": "Suncor Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177441/thumb/SU.png?1789117927",
+  "small": "https://coin-images.coingecko.com/coins/images/102177441/small/SU.png?1789117927",
+  "large": "https://coin-images.coingecko.com/coins/images/102177441/large/SU.png?1789117927"
+ },
+ "web_slug": "suncor-energy",
+ "tokens": [
+  {
+   "id": "suncor-energy-rstock",
+   "symbol": "rsu",
+   "name": "Suncor Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x00dd498ed1ff3994c922346a123f3ee56487367e",
+    "morph-l2": "0xa0745f22430125214417dba0075989ed51b9c3db"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-03T16:14:30Z"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "lightwave-logic",
+ "symbol": "lwlg",
+ "name": "Lightwave Logic",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177701/thumb/finnhub_logo20260911-1-wulj42.png?1789120597",
+  "small": "https://coin-images.coingecko.com/coins/images/102177701/small/finnhub_logo20260911-1-wulj42.png?1789120597",
+  "large": "https://coin-images.coingecko.com/coins/images/102177701/large/finnhub_logo20260911-1-wulj42.png?1789120597"
+ },
+ "web_slug": "lightwave-logic",
+ "tokens": [
+  {
+   "id": "lightwave-logic-rstock",
+   "symbol": "rlwlg",
+   "name": "Lightwave Logic Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x729c98828c35b23969afe798640fd5d543385185"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "lightwave-logic-ondo-tokenized",
+   "symbol": "lwlgon",
+   "name": "Lightwave Logic (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x5bc56f5a324bb572b934ced4448055e30ec11c0c",
+    "binance-smart-chain": "0x8ac67002282eea816afa0160d22a8d27f05ba07b",
+    "solana": "dKGNHXGsZL4GZ4UBTCjpPbaMerqe1EdZ7aFdCxHondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:40Z"
+}

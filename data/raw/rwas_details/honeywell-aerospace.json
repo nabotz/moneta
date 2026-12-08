@@ -1,0 +1,28 @@
+{
+ "id": "honeywell-aerospace",
+ "symbol": "hona",
+ "name": "Honeywell Aerospace",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "missing_thumb.png",
+  "small": "missing_small.png",
+  "large": "missing_large.png"
+ },
+ "web_slug": "honeywell-aerospace",
+ "tokens": [
+  {
+   "id": "honeywell-aerospace-rstock",
+   "symbol": "rhona",
+   "name": "Honeywell Aerospace Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe9211f8ecb2b4832dc58015cd4b78710c31b82a8",
+    "morph-l2": "0x2371c3066e172f78612d02442daa505ade325b06"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-24T18:13:00Z"
+}

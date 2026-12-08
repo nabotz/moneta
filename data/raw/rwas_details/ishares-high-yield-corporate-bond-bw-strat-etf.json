@@ -1,0 +1,29 @@
+{
+ "id": "ishares-high-yield-corporate-bond-bw-strat-etf",
+ "symbol": "hygw",
+ "name": "iShares High Yield Corporate Bond BW Strat ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174744/thumb/hygwon_160x160.png?1784769740",
+  "small": "https://coin-images.coingecko.com/coins/images/102174744/small/hygwon_160x160.png?1784769740",
+  "large": "https://coin-images.coingecko.com/coins/images/102174744/large/hygwon_160x160.png?1784769740"
+ },
+ "web_slug": "ishares-high-yield-corporate-bond-bw-strat-etf",
+ "tokens": [
+  {
+   "id": "ishares-high-yield-corporate-bond-buywrite-strategy-etf-ondo-tokenized-etf",
+   "symbol": "hygwon",
+   "name": "iShares High Yield Corporate Bond BuyWrite Strategy ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x67eb4e3f674484ca980de8eb953aa435de2f23cb",
+    "binance-smart-chain": "0x85b53a9344884ae428e0e15f05a1819d280d4be7",
+    "solana": "ZKzkbFi4n3NQmRA9i5T7jVPSN2XERwxfHUf4p2pondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T05:00:10Z"
+}

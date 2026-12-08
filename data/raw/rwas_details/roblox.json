@@ -1,0 +1,92 @@
+{
+ "id": "roblox",
+ "symbol": "rblx",
+ "name": "Roblox",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176930/thumb/RBLX.png?1789035818",
+  "small": "https://coin-images.coingecko.com/coins/images/102176930/small/RBLX.png?1789035818",
+  "large": "https://coin-images.coingecko.com/coins/images/102176930/large/RBLX.png?1789035818"
+ },
+ "web_slug": "roblox",
+ "tokens": [
+  {
+   "id": "roblox-robinhood-tokenized-stock",
+   "symbol": "rblx",
+   "name": "Roblox • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xf0c4bf4c582cb3836e98394b1d4e7b7281101be8"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "roblox-backpack-securities",
+   "symbol": "rblx",
+   "name": "Roblox (Backpack Securities)",
+   "platforms": {
+    "solana": "RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "roblox-corporation-coinbase-tokenized-stock",
+   "symbol": "rblxc",
+   "name": "Roblox Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000005bd7ae89b9e6189bb5"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "roblox-xstock",
+   "symbol": "rblxx",
+   "name": "Roblox xStock",
+   "platforms": {
+    "ethereum": "0x5d8da1417e3565eb02c9ca8cc588be5d8f65b1c5",
+    "solana": "Xss5RAku5EH6UViFdvW7ss9xQjwQLsrs2opPMhb3k43"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "roblox-dinari-tokenized-stock",
+   "symbol": "rblx",
+   "name": "Roblox (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x461ad31f69e694e2e20b2070d8be1105626110c3",
+    "base": "0xb51c78989fb8d1bf2c957dd0522235c92d0443a5",
+    "arbitrum-one": "0x6468cd2aa21a87b4e52d89b8dd123fbb5db101ed",
+    "avalanche": "0x7562a0076091db742fd4d328327669d2b8d644f9"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "roblox-rstock",
+   "symbol": "rrblx",
+   "name": "Roblox Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x93c1fd913ece21efe1dd353072a2a4403382c921",
+    "morph-l2": "0x204aca82ff67de933c0cecde51c9d4c4681e5586"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

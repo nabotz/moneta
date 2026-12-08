@@ -1,0 +1,49 @@
+{
+ "id": "phillips-66",
+ "symbol": "psx",
+ "name": "Phillips 66",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177445/thumb/PSX.png?1789117941",
+  "small": "https://coin-images.coingecko.com/coins/images/102177445/small/PSX.png?1789117941",
+  "large": "https://coin-images.coingecko.com/coins/images/102177445/large/PSX.png?1789117941"
+ },
+ "web_slug": "phillips-66",
+ "tokens": [
+  {
+   "id": "phillips-66-rstock",
+   "symbol": "rpsx",
+   "name": "Phillips 66 Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x35b2d31fcfd80c30bbc4c6b47d28d93022e79dec",
+    "morph-l2": "0x8475a9db8b1886492fb6f285999c09fb2c06dc8a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "phillips-66-xstock",
+   "symbol": "psxx",
+   "name": "Phillips 66 xStock",
+   "platforms": {
+    "arbitrum-one": "0xadad6f009a825c62fca74a643addae151506593f",
+    "binance-smart-chain": "0xadad6f009a825c62fca74a643addae151506593f",
+    "ethereum": "0xadad6f009a825c62fca74a643addae151506593f",
+    "hyperevm": "0xadad6f009a825c62fca74a643addae151506593f",
+    "ink": "0xadad6f009a825c62fca74a643addae151506593f",
+    "optimistic-ethereum": "0xadad6f009a825c62fca74a643addae151506593f",
+    "solana": "XsYvZVxiNdjuHQQzdCmf4TMSTBgvarV2gLi2akooV8V",
+    "the-open-network": "EQCudnfsh-xMtdjrkokm12CYBNnFJ0E4Z4_Y2zUR74Qh8rEx",
+    "x-layer": "0xadad6f009a825c62fca74a643addae151506593f",
+    "mantle": "0xadad6f009a825c62fca74a643addae151506593f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:30Z"
+}

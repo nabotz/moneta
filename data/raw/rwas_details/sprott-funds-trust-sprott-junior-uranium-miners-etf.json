@@ -1,0 +1,30 @@
+{
+ "id": "sprott-funds-trust-sprott-junior-uranium-miners-etf",
+ "symbol": "urnj",
+ "name": "Sprott Funds Trust Sprott Junior Uranium Miners ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175163/thumb/dinari-logo-green-with-margin.png?1785403426",
+  "small": "https://coin-images.coingecko.com/coins/images/102175163/small/dinari-logo-green-with-margin.png?1785403426",
+  "large": "https://coin-images.coingecko.com/coins/images/102175163/large/dinari-logo-green-with-margin.png?1785403426"
+ },
+ "web_slug": "sprott-funds-trust-sprott-junior-uranium-miners-etf",
+ "tokens": [
+  {
+   "id": "sprott-funds-trust-sprott-junior-uranium-miners-etf-dinari-tokenized-etf",
+   "symbol": "urnj",
+   "name": "Sprott Funds Trust Sprott Junior Uranium Miners ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xb1b82f6a3bd2985dca337d9ee3a816fe7859fb76",
+    "base": "0xf44fb4d41415e1a0d6953099f72a9f1c67204297",
+    "arbitrum-one": "0xe25ec9fc4851407265ced12d0872ba2006fb3b82",
+    "avalanche": "0xb1b82f6a3bd2985dca337d9ee3a816fe7859fb76"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:30Z"
+}

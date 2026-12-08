@@ -1,0 +1,53 @@
+{
+ "id": "duolingo",
+ "symbol": "duol",
+ "name": "Duolingo",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179172/thumb/DUOLc-icon-200.png?1791300340",
+  "small": "https://coin-images.coingecko.com/coins/images/102179172/small/DUOLc-icon-200.png?1791300340",
+  "large": "https://coin-images.coingecko.com/coins/images/102179172/large/DUOLc-icon-200.png?1791300340"
+ },
+ "web_slug": "duolingo",
+ "tokens": [
+  {
+   "id": "duolingo-inc-coinbase-tokenized-stock",
+   "symbol": "duolc",
+   "name": "Duolingo, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000a613d12deafbbb1db7"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "duolingo-rstock",
+   "symbol": "rduol",
+   "name": "Duolingo Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8d26d842c8b8d9b64f7651cab01de79602367827",
+    "morph-l2": "0x2181667c20c6584984ec24c85db97f79660cf106"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "duolingo-xstock",
+   "symbol": "duolx",
+   "name": "Duolingo xStock",
+   "platforms": {
+    "ethereum": "0x03d44b9bb0398e2be3c89417d51e615c3d461f5a",
+    "solana": "Xs1CqRVt2mGVfMSHf7M6cDhkjpw8HDF14XbQNzDnGg4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:00Z"
+}

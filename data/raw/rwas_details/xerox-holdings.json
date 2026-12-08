@@ -1,0 +1,53 @@
+{
+ "id": "xerox-holdings",
+ "symbol": "xrx",
+ "name": "Xerox Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178360/thumb/xerox.png?1789384981",
+  "small": "https://coin-images.coingecko.com/coins/images/102178360/small/xerox.png?1789384981",
+  "large": "https://coin-images.coingecko.com/coins/images/102178360/large/xerox.png?1789384981"
+ },
+ "web_slug": "xerox-holdings",
+ "tokens": [
+  {
+   "id": "xerox-holdings-corp-astock",
+   "symbol": "axrx",
+   "name": "Xerox Holdings Corp aStock",
+   "platforms": {
+    "arbitrum-one": "0x5c55e3da9d7bbfad6c5fdb4b6b4dac85c9d6e5c7",
+    "base": "0x5c55e3da9d7bbfad6c5fdb4b6b4dac85c9d6e5c7",
+    "ethereum": "0x5c55e3da9d7bbfad6c5fdb4b6b4dac85c9d6e5c7",
+    "monad": "0x5c55e3da9d7bbfad6c5fdb4b6b4dac85c9d6e5c7",
+    "binance-smart-chain": "0x5c55e3da9d7bbfad6c5fdb4b6b4dac85c9d6e5c7",
+    "robinhood": "0x5c55e3da9d7bbfad6c5fdb4b6b4dac85c9d6e5c7"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "xerox-xstock",
+   "symbol": "xrxx",
+   "name": "Xerox xStock",
+   "platforms": {
+    "arbitrum-one": "0x19b7680118fd54b8d52ef922afb3bbb13e3ad47f",
+    "binance-smart-chain": "0x19b7680118fd54b8d52ef922afb3bbb13e3ad47f",
+    "ethereum": "0x19b7680118fd54b8d52ef922afb3bbb13e3ad47f",
+    "hyperevm": "0x19b7680118fd54b8d52ef922afb3bbb13e3ad47f",
+    "ink": "0x19b7680118fd54b8d52ef922afb3bbb13e3ad47f",
+    "mantle": "0x19b7680118fd54b8d52ef922afb3bbb13e3ad47f",
+    "optimistic-ethereum": "0x19b7680118fd54b8d52ef922afb3bbb13e3ad47f",
+    "solana": "XsensupeZBdHxZtdnLptf1UfWpVyancWcit7qWFYZrJ",
+    "the-open-network": "EQDydJ5fwPRG6t4uPJqAwYIXyL2kMJfvZz7Zh8WYfMcbILoI",
+    "x-layer": "0x19b7680118fd54b8d52ef922afb3bbb13e3ad47f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:40Z"
+}

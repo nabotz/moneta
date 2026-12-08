@@ -1,0 +1,63 @@
+{
+ "id": "keysight-technologies",
+ "symbol": "keys",
+ "name": "Keysight Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173911/thumb/keyson_160x160.png?1781494500",
+  "small": "https://coin-images.coingecko.com/coins/images/102173911/small/keyson_160x160.png?1781494500",
+  "large": "https://coin-images.coingecko.com/coins/images/102173911/large/keyson_160x160.png?1781494500"
+ },
+ "web_slug": "keysight-technologies",
+ "tokens": [
+  {
+   "id": "keysight-technologies-ondo-tokenized",
+   "symbol": "keyson",
+   "name": "Keysight Technologies (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1e328bbcd67e1bbee198bb3f90e764812e6e0ac9",
+    "binance-smart-chain": "0x3de956d959726c448649354c6fbca92b82dc5ed7",
+    "solana": "jYcn4hHgyq1fS46YgecQY9N1gLU3sAxKA3DZVAPondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "keysight-technologies-rstock",
+   "symbol": "rkeys",
+   "name": "Keysight Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc8d5e0d0e5c63ea1003513c28ab608d5ce9a0bed",
+    "morph-l2": "0x1ecb78e9430944e6ce62bda0a170d087e3ad40fa"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "keysight-technologies-xstock",
+   "symbol": "keysx",
+   "name": "Keysight Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0x9c65f20b3e47ff274b241f6577ecaffa3e0dc593",
+    "binance-smart-chain": "0x9c65f20b3e47ff274b241f6577ecaffa3e0dc593",
+    "ethereum": "0x9c65f20b3e47ff274b241f6577ecaffa3e0dc593",
+    "hyperevm": "0x9c65f20b3e47ff274b241f6577ecaffa3e0dc593",
+    "ink": "0x9c65f20b3e47ff274b241f6577ecaffa3e0dc593",
+    "optimistic-ethereum": "0x9c65f20b3e47ff274b241f6577ecaffa3e0dc593",
+    "solana": "XsXzXSMoSdF3gczdPhECXHN3TwfkUpNkthUvpEJVbDn",
+    "the-open-network": "EQB7EzI92Wt92XiUIUH8FkM0_RZxjSe-6La0giQ6dFjK4d41",
+    "x-layer": "0x9c65f20b3e47ff274b241f6577ecaffa3e0dc593",
+    "mantle": "0x9c65f20b3e47ff274b241f6577ecaffa3e0dc593"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T08:37:00Z"
+}

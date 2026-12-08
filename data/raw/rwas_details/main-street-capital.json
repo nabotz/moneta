@@ -1,0 +1,43 @@
+{
+ "id": "main-street-capital",
+ "symbol": "main",
+ "name": "Main Street Capital",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175051/thumb/dinari-logo-green-with-margin.png?1785403030",
+  "small": "https://coin-images.coingecko.com/coins/images/102175051/small/dinari-logo-green-with-margin.png?1785403030",
+  "large": "https://coin-images.coingecko.com/coins/images/102175051/large/dinari-logo-green-with-margin.png?1785403030"
+ },
+ "web_slug": "main-street-capital",
+ "tokens": [
+  {
+   "id": "main-street-capital-dinari-tokenized-stock",
+   "symbol": "main",
+   "name": "Main Street Capital (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x562de1297b61365fc2857a723ac126782c0e184a",
+    "base": "0x468e46f6bbe84a659a303f8060721e1f77da0d5f",
+    "arbitrum-one": "0xf327bfb535b52bcf8a3b6555d50e3551114ccb3f",
+    "avalanche": "0x562de1297b61365fc2857a723ac126782c0e184a"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "main-street-capital-rstock",
+   "symbol": "rmain",
+   "name": "Main Street Capital Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3e800482542a63cc455498bdbc1499c1b76d6233",
+    "morph-l2": "0x49c166feaa93975014c59dfaa15ff289fff383eb"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-06T16:36:20Z"
+}

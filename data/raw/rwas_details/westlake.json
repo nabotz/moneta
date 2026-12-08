@@ -1,0 +1,42 @@
+{
+ "id": "westlake",
+ "symbol": "wlk",
+ "name": "Westlake",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173822/thumb/wlkon_160x160.png?1781494573",
+  "small": "https://coin-images.coingecko.com/coins/images/102173822/small/wlkon_160x160.png?1781494573",
+  "large": "https://coin-images.coingecko.com/coins/images/102173822/large/wlkon_160x160.png?1781494573"
+ },
+ "web_slug": "westlake",
+ "tokens": [
+  {
+   "id": "westlake-ondo-tokenized",
+   "symbol": "wlkon",
+   "name": "Westlake (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xead51ee313a7187fc1a155c381270c764da42770",
+    "binance-smart-chain": "0xb3d1a5f9bf92f18da643f2ada2f2cdfdae67e9d1",
+    "solana": "mrNSd1y72F7Dx2Uip4vidtsJKKd8iJatTKGX6Pvondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "westlake-corporation-rstock",
+   "symbol": "rwlk",
+   "name": "Westlake Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8e0df0647a4ff7f4d86d849799ff5a175797de2e",
+    "morph-l2": "0x41925453327b52133467e951b1fb141ab23fd6bd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T14:00:20Z"
+}

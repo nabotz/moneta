@@ -1,0 +1,30 @@
+{
+ "id": "state-street-spdr-nuveen-ice-high-yield-municipal-bond-etf",
+ "symbol": "hymb",
+ "name": "State Street SPDR Nuveen ICE High Yield Municipal Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174964/thumb/dinari-logo-green-with-margin.png?1785402722",
+  "small": "https://coin-images.coingecko.com/coins/images/102174964/small/dinari-logo-green-with-margin.png?1785402722",
+  "large": "https://coin-images.coingecko.com/coins/images/102174964/large/dinari-logo-green-with-margin.png?1785402722"
+ },
+ "web_slug": "state-street-spdr-nuveen-ice-high-yield-municipal-bond-etf",
+ "tokens": [
+  {
+   "id": "state-street-spdr-nuveen-ice-high-yield-municipal-bond-etf-dinari-tokenized-etf",
+   "symbol": "hymb",
+   "name": "State Street SPDR Nuveen ICE High Yield Municipal Bond ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x88cee7bf66435f6fdbb681a6a522f26598fe39a2",
+    "base": "0x7d3b1a25d7ad1d8c5bc79a93cc03fb1900b9bc6f",
+    "arbitrum-one": "0xef5713f65e32332b604e1096e68a6d78a0e927cf",
+    "avalanche": "0xa70c0ff84a02348732106a29ebfd736bbcd49573"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:00Z"
+}

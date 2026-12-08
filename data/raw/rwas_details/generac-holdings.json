@@ -1,0 +1,63 @@
+{
+ "id": "generac-holdings",
+ "symbol": "gnrc",
+ "name": "Generac Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178020/thumb/finnhub_logo20260911-1-isub9e.png?1789121573",
+  "small": "https://coin-images.coingecko.com/coins/images/102178020/small/finnhub_logo20260911-1-isub9e.png?1789121573",
+  "large": "https://coin-images.coingecko.com/coins/images/102178020/large/finnhub_logo20260911-1-isub9e.png?1789121573"
+ },
+ "web_slug": "generac-holdings",
+ "tokens": [
+  {
+   "id": "generac-holdings-inc-rstock",
+   "symbol": "rgnrc",
+   "name": "Generac Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf919372beae1320f13c89377984126b59224bac7",
+    "morph-l2": "0x676a7a6ebb9f263199c70d27f5c03f66257700f6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "generac-holdings-ondo-tokenized",
+   "symbol": "gnrcon",
+   "name": "Generac Holdings (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd120f60fec8189ed4a2346e10107b0f1f61354cb",
+    "binance-smart-chain": "0x237c9f794edaaa0071cdf64a41c25eb76771754b",
+    "solana": "eqzwohR9oCR6sravF4y5HyUwyvCDbnfSYqiiFrXondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "generac-xstock",
+   "symbol": "gnrcx",
+   "name": "Generac xStock",
+   "platforms": {
+    "arbitrum-one": "0xdd9a9feb64be689810fb2db010ba701bfe3aaf5d",
+    "binance-smart-chain": "0xdd9a9feb64be689810fb2db010ba701bfe3aaf5d",
+    "ethereum": "0xdd9a9feb64be689810fb2db010ba701bfe3aaf5d",
+    "hyperevm": "0xdd9a9feb64be689810fb2db010ba701bfe3aaf5d",
+    "ink": "0xdd9a9feb64be689810fb2db010ba701bfe3aaf5d",
+    "optimistic-ethereum": "0xdd9a9feb64be689810fb2db010ba701bfe3aaf5d",
+    "solana": "XsAiJ9xc1eBoVEz4npaJqySHLrpCoyo1oFfJJpYSXPW",
+    "the-open-network": "EQDATExCwJIxGZ9H_VVpeVxzhKkSkU2MPGBTBWQ-OvKXCRsh",
+    "x-layer": "0xdd9a9feb64be689810fb2db010ba701bfe3aaf5d",
+    "mantle": "0xdd9a9feb64be689810fb2db010ba701bfe3aaf5d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

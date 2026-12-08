@@ -1,0 +1,49 @@
+{
+ "id": "udr",
+ "symbol": "udr",
+ "name": "UDR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178027/thumb/finnhub_logo20260911-1-2tvu3w.png?1789121594",
+  "small": "https://coin-images.coingecko.com/coins/images/102178027/small/finnhub_logo20260911-1-2tvu3w.png?1789121594",
+  "large": "https://coin-images.coingecko.com/coins/images/102178027/large/finnhub_logo20260911-1-2tvu3w.png?1789121594"
+ },
+ "web_slug": "udr",
+ "tokens": [
+  {
+   "id": "udr-inc-rstock",
+   "symbol": "rudr",
+   "name": "UDR Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3dbd5c3da1da472cbfa7fc99045e0651efa080ab",
+    "morph-l2": "0x8576a5d7e6ef17b0d24a1573df164eab420aa3dd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "udr-xstock",
+   "symbol": "udrx",
+   "name": "UDR xStock",
+   "platforms": {
+    "arbitrum-one": "0x75d1977456f92c423b5930ea2a1f3806aecf2cc7",
+    "binance-smart-chain": "0x75d1977456f92c423b5930ea2a1f3806aecf2cc7",
+    "ethereum": "0x75d1977456f92c423b5930ea2a1f3806aecf2cc7",
+    "hyperevm": "0x75d1977456f92c423b5930ea2a1f3806aecf2cc7",
+    "ink": "0x75d1977456f92c423b5930ea2a1f3806aecf2cc7",
+    "optimistic-ethereum": "0x75d1977456f92c423b5930ea2a1f3806aecf2cc7",
+    "solana": "XstJ29hJ96UCddwezTPe9mXLiamEApRt85ChkTSRh5f",
+    "the-open-network": "EQBu0m2d3alLs5wGiYQLqo_rxpzHqTVimQMTWxN0AY6Nlo5z",
+    "x-layer": "0x75d1977456f92c423b5930ea2a1f3806aecf2cc7",
+    "mantle": "0x75d1977456f92c423b5930ea2a1f3806aecf2cc7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:47:50Z"
+}

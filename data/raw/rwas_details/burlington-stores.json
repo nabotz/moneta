@@ -1,0 +1,48 @@
+{
+ "id": "burlington-stores",
+ "symbol": "burl",
+ "name": "Burlington Stores",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177721/thumb/finnhub_logo20260911-1-g3cvqj.png?1789120655",
+  "small": "https://coin-images.coingecko.com/coins/images/102177721/small/finnhub_logo20260911-1-g3cvqj.png?1789120655",
+  "large": "https://coin-images.coingecko.com/coins/images/102177721/large/finnhub_logo20260911-1-g3cvqj.png?1789120655"
+ },
+ "web_slug": "burlington-stores",
+ "tokens": [
+  {
+   "id": "burlington-stores-rstock",
+   "symbol": "rburl",
+   "name": "Burlington Stores Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9996f33605484fd4c37feffff456ac49bfd7fbdd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "burlington-stores-xstock",
+   "symbol": "burlx",
+   "name": "Burlington Stores xStock",
+   "platforms": {
+    "arbitrum-one": "0xbbc5399873223b7b4aa877685e57837643e54ce4",
+    "binance-smart-chain": "0xbbc5399873223b7b4aa877685e57837643e54ce4",
+    "ethereum": "0xbbc5399873223b7b4aa877685e57837643e54ce4",
+    "hyperevm": "0xbbc5399873223b7b4aa877685e57837643e54ce4",
+    "ink": "0xbbc5399873223b7b4aa877685e57837643e54ce4",
+    "optimistic-ethereum": "0xbbc5399873223b7b4aa877685e57837643e54ce4",
+    "solana": "Xszn8sMqeBqfLDXAsDa9uEYo6WT3LYSD4jje2pGK6k5",
+    "the-open-network": "EQDg_H-rtCJK8V9722_3qeP8K9B28Pnb1-6PKyqyupLiNLIR",
+    "x-layer": "0xbbc5399873223b7b4aa877685e57837643e54ce4",
+    "mantle": "0xbbc5399873223b7b4aa877685e57837643e54ce4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-13T20:25:50Z"
+}

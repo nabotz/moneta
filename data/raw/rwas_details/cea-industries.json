@@ -1,0 +1,39 @@
+{
+ "id": "cea-industries",
+ "symbol": "bnc",
+ "name": "CEA Industries",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178415/thumb/CEA_bstock.png?1789526108",
+  "small": "https://coin-images.coingecko.com/coins/images/102178415/small/CEA_bstock.png?1789526108",
+  "large": "https://coin-images.coingecko.com/coins/images/102178415/large/CEA_bstock.png?1789526108"
+ },
+ "web_slug": "cea-industries",
+ "tokens": [
+  {
+   "id": "cea-industries-bstocks-tokenized-stock",
+   "symbol": "bncb",
+   "name": "CEA Industries (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x4902c5ebc598265ed2212b559b042de8a5eeec3f"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "cea-industries-rstock",
+   "symbol": "rbnc",
+   "name": "CEA Industries Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2200d4964639f98c3a37de293ae10fc55efe393a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

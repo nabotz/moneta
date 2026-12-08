@@ -1,0 +1,116 @@
+{
+ "id": "quantum-computing",
+ "symbol": "qubt",
+ "name": "Quantum Computing",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176929/thumb/QUBT.png?1789035785",
+  "small": "https://coin-images.coingecko.com/coins/images/102176929/small/QUBT.png?1789035785",
+  "large": "https://coin-images.coingecko.com/coins/images/102176929/large/QUBT.png?1789035785"
+ },
+ "web_slug": "quantum-computing",
+ "tokens": [
+  {
+   "id": "quantum-computing-backpack-securities",
+   "symbol": "qubt",
+   "name": "Quantum Computing (Backpack Securities)",
+   "platforms": {
+    "solana": "QUBTAD8C9bMU9LvmMNgKPhrmBGbHvxpu6vfWQtThxxw"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "quantum-computing-robinhood-tokenized-stock",
+   "symbol": "qubt",
+   "name": "Quantum Computing • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x59818904ab4ce163b3ce4ffb64f2d6ca02c434b4"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "quantum-computing-ondo-tokenized",
+   "symbol": "qubton",
+   "name": "Quantum Computing (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc95c9e3fa311664b5e744b3c2716547bec2ba7da",
+    "binance-smart-chain": "0x82e07c1017032cfd889b1ca81ebe722c4d4de825",
+    "solana": "E4YowrHx5wm4RtSjfuvTqtNH3Wf7NEj5tYZGD9Bondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "quantum-computing-rstock",
+   "symbol": "rqubt",
+   "name": "Quantum Computing Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x65636726185f0ca193eaa43840b24286df9218e3",
+    "morph-l2": "0x19ff47152ff9c0788e075f7c82a70ffaaa3f641c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "quantum-computing-inc-coinbase-tokenized-stock",
+   "symbol": "qubtc",
+   "name": "Quantum Computing Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000ca425ab42e07c35bc3"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "quantum-computing-inc-astock",
+   "symbol": "aqubt",
+   "name": "Quantum Computing Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x11917c87b177e134116d1a538acc9f832b76d0f2",
+    "robinhood": "0x11917c87b177e134116d1a538acc9f832b76d0f2",
+    "base": "0x11917c87b177e134116d1a538acc9f832b76d0f2",
+    "ethereum": "0x11917c87b177e134116d1a538acc9f832b76d0f2",
+    "monad": "0x11917c87b177e134116d1a538acc9f832b76d0f2",
+    "binance-smart-chain": "0x11917c87b177e134116d1a538acc9f832b76d0f2"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "quantum-computing-xstock",
+   "symbol": "qubtx",
+   "name": "Quantum Computing xStock",
+   "platforms": {
+    "arbitrum-one": "0xccf2c9bf9e97554080bf899105454419bfe8c930",
+    "binance-smart-chain": "0xccf2c9bf9e97554080bf899105454419bfe8c930",
+    "ethereum": "0xccf2c9bf9e97554080bf899105454419bfe8c930",
+    "hyperevm": "0xccf2c9bf9e97554080bf899105454419bfe8c930",
+    "ink": "0xccf2c9bf9e97554080bf899105454419bfe8c930",
+    "mantle": "0xccf2c9bf9e97554080bf899105454419bfe8c930",
+    "optimistic-ethereum": "0xccf2c9bf9e97554080bf899105454419bfe8c930",
+    "solana": "XsRJiWgqGJrDaidERfWfdZkaxdA4VPjVEqN6XFctpp3",
+    "the-open-network": "EQCy1Vpqb_CXG1wrx34BS7Mh5YYLHyK29F_-FeNfXPay337a",
+    "x-layer": "0xccf2c9bf9e97554080bf899105454419bfe8c930"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

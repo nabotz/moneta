@@ -1,0 +1,30 @@
+{
+ "id": "strategy-pp-fixed",
+ "symbol": "strk",
+ "name": "Strategy PP Fixed",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175052/thumb/dinari-logo-green-with-margin.png?1785403034",
+  "small": "https://coin-images.coingecko.com/coins/images/102175052/small/dinari-logo-green-with-margin.png?1785403034",
+  "large": "https://coin-images.coingecko.com/coins/images/102175052/large/dinari-logo-green-with-margin.png?1785403034"
+ },
+ "web_slug": "strategy-pp-fixed",
+ "tokens": [
+  {
+   "id": "strategy-strike-preferred-dinari-tokenized-stock",
+   "symbol": "strk",
+   "name": "Strategy Strike Preferred (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x068eb24ace80087a2012fb7c1dea0b09d4cc9959",
+    "base": "0x6974d0801753c8c8571a11e7837b0d0462ecb052",
+    "arbitrum-one": "0x9a3608d77caa0cb5a3a5e023ab252db61198e160",
+    "avalanche": "0xbbd1d186b035a28c4a6dcaf192a4c61f9a74bce1"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:59:10Z"
+}

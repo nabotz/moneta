@@ -1,0 +1,51 @@
+{
+ "id": "spacex-pre-ipo",
+ "symbol": "spacex",
+ "name": "SpaceX (Pre-IPO)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173109/thumb/prespax.jpg?1777878023",
+  "small": "https://coin-images.coingecko.com/coins/images/102173109/small/prespax.jpg?1777878023",
+  "large": "https://coin-images.coingecko.com/coins/images/102173109/large/prespax.jpg?1777878023"
+ },
+ "web_slug": "spacex-pre-ipo",
+ "tokens": [
+  {
+   "id": "spacex-republic-pre-ipo",
+   "symbol": "prespcx",
+   "name": "SpaceX (Republic Pre-IPO)",
+   "platforms": {
+    "solana": "4HtfQVWujUfTmZJbtDjSjdJPmqYyri4BpnipjqsD9HLS"
+   },
+   "issuer_details": {
+    "id": "republic-tokenized-pre-ipo-assets",
+    "name": "Republic"
+   }
+  },
+  {
+   "id": "spacex-prestocks-2",
+   "symbol": "spacex",
+   "name": "SpaceX PreStocks",
+   "platforms": {
+    "solana": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh"
+   },
+   "issuer_details": {
+    "id": "prestocks-ecosystem",
+    "name": "PreStocks"
+   }
+  },
+  {
+   "id": "tessera-spacex-tokenized-share",
+   "symbol": "tspacex",
+   "name": "SpaceX (Tessera Pre-IPO)",
+   "platforms": {
+    "solana": "TSPXcLV76s6V2zDiZQ18kBfcbnjaE2ZzNT3ga2Pd99v"
+   },
+   "issuer_details": {
+    "id": "tessera-tokenized-pre-ipo-assets",
+    "name": "Tessera Tokenized Pre-IPO Assets"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

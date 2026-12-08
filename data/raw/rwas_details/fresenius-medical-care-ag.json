@@ -1,0 +1,28 @@
+{
+ "id": "fresenius-medical-care-ag",
+ "symbol": "fms",
+ "name": "Fresenius Medical Care AG",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178024/thumb/finnhub_logo20260911-1-hrqyqx.png?1789121585",
+  "small": "https://coin-images.coingecko.com/coins/images/102178024/small/finnhub_logo20260911-1-hrqyqx.png?1789121585",
+  "large": "https://coin-images.coingecko.com/coins/images/102178024/large/finnhub_logo20260911-1-hrqyqx.png?1789121585"
+ },
+ "web_slug": "fresenius-medical-care-ag",
+ "tokens": [
+  {
+   "id": "fresenius-medical-care-ag-rstock",
+   "symbol": "rfms",
+   "name": "Fresenius Medical Care AG Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb60745d83e40b2eb7cebb69e65d9ec6272872d23",
+    "morph-l2": "0xbd5d1c546f68cfab3da729e93f260e34f75b9878"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-09-29T08:30:30Z"
+}

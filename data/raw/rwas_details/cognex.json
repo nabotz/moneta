@@ -1,0 +1,40 @@
+{
+ "id": "cognex",
+ "symbol": "cgnx",
+ "name": "Cognex",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177208/thumb/fafcec7f6133ea8c918708b5b1b1e6b9.png?1789117165",
+  "small": "https://coin-images.coingecko.com/coins/images/102177208/small/fafcec7f6133ea8c918708b5b1b1e6b9.png?1789117165",
+  "large": "https://coin-images.coingecko.com/coins/images/102177208/large/fafcec7f6133ea8c918708b5b1b1e6b9.png?1789117165"
+ },
+ "web_slug": "cognex",
+ "tokens": [
+  {
+   "id": "cognex-rstock",
+   "symbol": "rcgnx",
+   "name": "Cognex Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x36c293459ad342fa47bea0433adf55686bf7aa1f",
+    "morph-l2": "0xe90cc5997c53bc391c47882da985a102b1372b20"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cognex-corporation-coinbase-tokenized-stock",
+   "symbol": "cgnxc",
+   "name": "Cognex Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000002451af655ae942308d"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

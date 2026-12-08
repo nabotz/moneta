@@ -1,0 +1,86 @@
+{
+ "id": "proshares-ultrapro-short-qqq",
+ "symbol": "sqqq",
+ "name": "ProShares UltraPro Short QQQ",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179142/thumb/sqqqb.png?1791294123",
+  "small": "https://coin-images.coingecko.com/coins/images/102179142/small/sqqqb.png?1791294123",
+  "large": "https://coin-images.coingecko.com/coins/images/102179142/large/sqqqb.png?1791294123"
+ },
+ "web_slug": "proshares-ultrapro-short-qqq",
+ "tokens": [
+  {
+   "id": "proshares-ultrapro-short-qqq-bstocks-tokenized-stock",
+   "symbol": "sqqqb",
+   "name": "ProShares UltraPro Short QQQ (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x25e572b466d152604d9e6c3e53b432b978825342"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "proshares-ultrapro-short-qqq-etf-rstock",
+   "symbol": "rsqqq",
+   "name": "ProShares UltraPro Short QQQ Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0e24eadee70cbaaf5c5c6b395c68b87344180e5a",
+    "morph-l2": "0x171c8fe450b3fc6521d1548177107cd7c3b18dd0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "proshares-ultrapro-short-qqq-ondo-tokenized",
+   "symbol": "sqqqon",
+   "name": "ProShares UltraPro Short QQQ (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x0a00c19246fc41b2524d56c87ec44ce8b30ba0f8",
+    "binance-smart-chain": "0x17515b68378d86c38f394c666e79907da05dcba9",
+    "solana": "D1tu7Fnm3cCpKyyPXrqm5GXShPqMj7a2SEjjq9fondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "proshares-ultrapro-short-qqq-dinari-tokenized-etf",
+   "symbol": "sqqq",
+   "name": "ProShares UltraPro Short QQQ (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xd3787e0925f0703ffea59baa6a40295635d2db5b",
+    "base": "0xa750907a7193695525e15141a61ab014a4ed93e9",
+    "arbitrum-one": "0xa1a7493d94abd806912c7f2ca968ff4a067557df",
+    "avalanche": "0x970d2552aa8efdc5b8ad6317832f3cbd411d331a"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "proshares-ultrapro-short-qqq-astock",
+   "symbol": "asqqq",
+   "name": "ProShares UltraPro Short QQQ aStock",
+   "platforms": {
+    "arbitrum-one": "0x3d054231ed348b1c52684e2477f935fe06dafd85",
+    "monad": "0x3d054231ed348b1c52684e2477f935fe06dafd85",
+    "ethereum": "0x3d054231ed348b1c52684e2477f935fe06dafd85",
+    "base": "0x3d054231ed348b1c52684e2477f935fe06dafd85",
+    "robinhood": "0x3d054231ed348b1c52684e2477f935fe06dafd85",
+    "binance-smart-chain": "0x3d054231ed348b1c52684e2477f935fe06dafd85"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

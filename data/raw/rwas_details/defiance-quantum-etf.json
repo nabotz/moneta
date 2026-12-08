@@ -1,0 +1,46 @@
+{
+ "id": "defiance-quantum-etf",
+ "symbol": "qtum",
+ "name": "Defiance Quantum ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173902/thumb/qtumon_160x160.png?1781494469",
+  "small": "https://coin-images.coingecko.com/coins/images/102173902/small/qtumon_160x160.png?1781494469",
+  "large": "https://coin-images.coingecko.com/coins/images/102173902/large/qtumon_160x160.png?1781494469"
+ },
+ "web_slug": "defiance-quantum-etf",
+ "tokens": [
+  {
+   "id": "defiance-quantum-etf-ondo-tokenized",
+   "symbol": "qtumon",
+   "name": "Defiance Quantum ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x4c26bebd3ec5b0329f24dfed0de10a7ad205d8c3",
+    "binance-smart-chain": "0x467c7cf9af95765c1bd6542ffd516bf9603a19b9",
+    "solana": "iJAAwDNzJHbgKm5pksL3kXHc3zZewYm37dsZNCPondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "defiance-quantum-astock",
+   "symbol": "aqtum",
+   "name": "Defiance Quantum aStock",
+   "platforms": {
+    "arbitrum-one": "0x472a83495b50ce62b124cabfef7a7c0db067c1e7",
+    "monad": "0x472a83495b50ce62b124cabfef7a7c0db067c1e7",
+    "ethereum": "0x472a83495b50ce62b124cabfef7a7c0db067c1e7",
+    "base": "0x472a83495b50ce62b124cabfef7a7c0db067c1e7",
+    "robinhood": "0x472a83495b50ce62b124cabfef7a7c0db067c1e7",
+    "binance-smart-chain": "0x472a83495b50ce62b124cabfef7a7c0db067c1e7"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

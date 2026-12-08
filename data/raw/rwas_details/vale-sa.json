@@ -1,0 +1,40 @@
+{
+ "id": "vale-sa",
+ "symbol": "vale",
+ "name": "Vale SA",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177467/thumb/VALE.png?1789118014",
+  "small": "https://coin-images.coingecko.com/coins/images/102177467/small/VALE.png?1789118014",
+  "large": "https://coin-images.coingecko.com/coins/images/102177467/large/VALE.png?1789118014"
+ },
+ "web_slug": "vale-sa",
+ "tokens": [
+  {
+   "id": "vale-sa-rstock",
+   "symbol": "rvale",
+   "name": "Vale SA Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe6d86b9dba5597e30cf56f40996a442c94d4560b",
+    "morph-l2": "0x6aa32382084b4cbd1d0b278b3e9e2aa02afe69cf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "vale-s-a-coinbase-tokenized-stock",
+   "symbol": "valec",
+   "name": "Vale S.A. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000063376b142c0764b489"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

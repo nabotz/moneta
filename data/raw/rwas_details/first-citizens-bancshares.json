@@ -1,0 +1,49 @@
+{
+ "id": "first-citizens-bancshares",
+ "symbol": "fcnca",
+ "name": "First Citizens BancShares",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177840/thumb/finnhub_logo20260911-1-84ic6e.png?1789121023",
+  "small": "https://coin-images.coingecko.com/coins/images/102177840/small/finnhub_logo20260911-1-84ic6e.png?1789121023",
+  "large": "https://coin-images.coingecko.com/coins/images/102177840/large/finnhub_logo20260911-1-84ic6e.png?1789121023"
+ },
+ "web_slug": "first-citizens-bancshares",
+ "tokens": [
+  {
+   "id": "first-citizens-bancshares-inc-rstock",
+   "symbol": "rfcnca",
+   "name": "First Citizens BancShares Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5d6a98e2c8bf8ff7078a8c8205b8d0f653dc1125",
+    "morph-l2": "0x34ca78b5d344570aecd32a161900dfa184c34792"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "first-citizens-bancshares-xstock",
+   "symbol": "fcncax",
+   "name": "First Citizens BancShares xStock",
+   "platforms": {
+    "arbitrum-one": "0xaa05eff17edb2a99cf03e465fc3788ba273fad98",
+    "binance-smart-chain": "0xaa05eff17edb2a99cf03e465fc3788ba273fad98",
+    "ethereum": "0xaa05eff17edb2a99cf03e465fc3788ba273fad98",
+    "hyperevm": "0xaa05eff17edb2a99cf03e465fc3788ba273fad98",
+    "ink": "0xaa05eff17edb2a99cf03e465fc3788ba273fad98",
+    "optimistic-ethereum": "0xaa05eff17edb2a99cf03e465fc3788ba273fad98",
+    "solana": "XsccgtwEgwSxTh553v8iVLxNUrbHJfdnaJUjxgZfr48",
+    "the-open-network": "EQClWQenExOL8gd9mD0kvY8Op1EAX8V4FSjly_32CP6ROtuK",
+    "x-layer": "0xaa05eff17edb2a99cf03e465fc3788ba273fad98",
+    "mantle": "0xaa05eff17edb2a99cf03e465fc3788ba273fad98"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-30T20:05:10Z"
+}

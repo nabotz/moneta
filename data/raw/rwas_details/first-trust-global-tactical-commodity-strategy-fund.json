@@ -1,0 +1,42 @@
+{
+ "id": "first-trust-global-tactical-commodity-strategy-fund",
+ "symbol": "ftgc",
+ "name": "First Trust Global Tactical Commodity Strategy Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71422/thumb/ftgcon_160x160.png?1767881800",
+  "small": "https://coin-images.coingecko.com/coins/images/71422/small/ftgcon_160x160.png?1767881800",
+  "large": "https://coin-images.coingecko.com/coins/images/71422/large/ftgcon_160x160.png?1767881800"
+ },
+ "web_slug": "first-trust-global-tactical-commodity-strategy-fund",
+ "tokens": [
+  {
+   "id": "first-trust-global-tactical-commodity-strategy-fund-ondo-tokenized-stock",
+   "symbol": "ftgcon",
+   "name": "First Trust Global Tactical Commodity Strategy Fund (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xacf3fecaa787f268351a86409c3bd3b96ef924fb",
+    "binance-smart-chain": "0xe96f94e10f1265dcc15f83d251f1f6758d2cd67d",
+    "solana": "ivBnfPTyuHDNWmMSnbavckhJK6SHZW8h77nZKsEondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "synergetics-rstock",
+   "symbol": "rftgc",
+   "name": "First Trust Global Tactical Commodity Strategy Fund Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x076deeb35d3a1c79c7549a86ae3d181a2ff0ee19",
+    "morph-l2": "0xcddf584f775025eb9ff6cd05c31569ef5041a43a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

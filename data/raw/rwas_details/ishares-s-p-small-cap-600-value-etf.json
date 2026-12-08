@@ -1,0 +1,29 @@
+{
+ "id": "ishares-s-p-small-cap-600-value-etf",
+ "symbol": "ijs",
+ "name": "iShares S&P Small-Cap 600 Value ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173832/thumb/ijson_160x160.png?1781494674",
+  "small": "https://coin-images.coingecko.com/coins/images/102173832/small/ijson_160x160.png?1781494674",
+  "large": "https://coin-images.coingecko.com/coins/images/102173832/large/ijson_160x160.png?1781494674"
+ },
+ "web_slug": "ishares-s-p-small-cap-600-value-etf",
+ "tokens": [
+  {
+   "id": "ishares-s-p-small-cap-600-value-etf-ondo-tokenized",
+   "symbol": "ijson",
+   "name": "iShares S&P Small-Cap 600 Value ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc0e1f30e45da2dced2c35d89947c20bffba6f529",
+    "binance-smart-chain": "0x9609f804fd90440dd3f4afa1e0a4d57dfd580ce8",
+    "solana": "v34vtrbcjDswpFDixpVFThmUWeM1RTZwtWcp5FBondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T12:08:10Z"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "insmed",
+ "symbol": "insm",
+ "name": "Insmed",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177711/thumb/finnhub_logo20260911-1-1wu7pu.png?1789120628",
+  "small": "https://coin-images.coingecko.com/coins/images/102177711/small/finnhub_logo20260911-1-1wu7pu.png?1789120628",
+  "large": "https://coin-images.coingecko.com/coins/images/102177711/large/finnhub_logo20260911-1-1wu7pu.png?1789120628"
+ },
+ "web_slug": "insmed",
+ "tokens": [
+  {
+   "id": "insmed-rstock",
+   "symbol": "rinsm",
+   "name": "Insmed Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd5315fddbf2d9b9d3a6f046eead6553e9b34bb45"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "insmed-xstock",
+   "symbol": "insmx",
+   "name": "Insmed xStock",
+   "platforms": {
+    "arbitrum-one": "0x82843ca8e5ec457f4710ef2d22ff0993f49cf406",
+    "binance-smart-chain": "0x82843ca8e5ec457f4710ef2d22ff0993f49cf406",
+    "ethereum": "0x82843ca8e5ec457f4710ef2d22ff0993f49cf406",
+    "hyperevm": "0x82843ca8e5ec457f4710ef2d22ff0993f49cf406",
+    "ink": "0x82843ca8e5ec457f4710ef2d22ff0993f49cf406",
+    "optimistic-ethereum": "0x82843ca8e5ec457f4710ef2d22ff0993f49cf406",
+    "solana": "XsR6i1PnDGCbiV1KHsiMBdKz4MuDgpWHr3QSwC7zNMz",
+    "the-open-network": "EQDuw3IecOMRWcWQBD8j2VYl98dp77NXOSRGaHrUwifE-swz",
+    "x-layer": "0x82843ca8e5ec457f4710ef2d22ff0993f49cf406",
+    "mantle": "0x82843ca8e5ec457f4710ef2d22ff0993f49cf406"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "insmed-ondo-tokenized",
+   "symbol": "insmon",
+   "name": "Insmed (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x0431067992f312b40d30c476fc11f8afdd1e0e90",
+    "binance-smart-chain": "0xac0919d699ee1725d30d5ced86cfd553c33dc36a",
+    "solana": "WA4B7zirRCmz52ybWN1L3KkVtqjviyDnDpU81L7ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T09:09:30Z"
+}

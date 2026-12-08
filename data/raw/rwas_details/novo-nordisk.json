@@ -1,0 +1,96 @@
+{
+ "id": "novo-nordisk",
+ "symbol": "nvo",
+ "name": "Novo Nordisk",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68554/thumb/nvoon_160x160.png?1756105715",
+  "small": "https://coin-images.coingecko.com/coins/images/68554/small/nvoon_160x160.png?1756105715",
+  "large": "https://coin-images.coingecko.com/coins/images/68554/large/nvoon_160x160.png?1756105715"
+ },
+ "web_slug": "novo-nordisk",
+ "tokens": [
+  {
+   "id": "novo-nordisk-ondo-tokenized-stock",
+   "symbol": "nvoon",
+   "name": "Novo Nordisk (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x28151f5888833d3d767c4d6945a0ee50d1b193e3",
+    "binance-smart-chain": "0x08a513779f46ffb7a34f16094a94016d010128a8",
+    "solana": "GeV7S8vjP8qdYZpdGv2Xi6e7MUMCk8NAAp2z7g5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "novo-nordisk-xstock",
+   "symbol": "nvox",
+   "name": "Novo Nordisk xStock",
+   "platforms": {
+    "arbitrum-one": "0xf9523e369c5f55ad72dbaa75b0a9b92b3d8b147e",
+    "ethereum": "0xf9523e369c5f55ad72dbaa75b0a9b92b3d8b147e",
+    "binance-smart-chain": "0xf9523e369c5f55ad72dbaa75b0a9b92b3d8b147e",
+    "solana": "XsfAzPzYrYjd4Dpa9BU3cusBsvWfVB9gBcyGC87S57n"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "novo-nordisk-a-s-rstock",
+   "symbol": "rnvo",
+   "name": "Novo Nordisk Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0e49db0b454608762c05f28249b8e162692b0ece",
+    "morph-l2": "0x6a507964d3f3c564ac1b6871a4d59067b647a4bd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "novo-nordisk-a-s-coinbase-tokenized-stock",
+   "symbol": "nvoc",
+   "name": "Novo Nordisk A/S (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000008d5328e9208773dc58"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "novo-nordisk-dinari-tokenized-stock",
+   "symbol": "nvo",
+   "name": "Novo Nordisk (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xaf4f3936db16c6ca761c5801c44293c0a8b1b759",
+    "base": "0xf3feeabcc3a4a80ee6327c37d6ca58ef19662a3f",
+    "arbitrum-one": "0x1fc9b77d1bfd7b4b7da10a83204eabf069add42c",
+    "avalanche": "0xaf4f3936db16c6ca761c5801c44293c0a8b1b759"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-novo-nordisk-xstock",
+   "symbol": "wnvox",
+   "name": "Wrapped Novo Nordisk xStock",
+   "platforms": {
+    "arbitrum-one": "0x16e443aebc83e2089aa90431a1c0d311854eec69"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

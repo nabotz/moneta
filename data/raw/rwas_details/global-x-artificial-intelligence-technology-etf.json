@@ -1,0 +1,46 @@
+{
+ "id": "global-x-artificial-intelligence-technology-etf",
+ "symbol": "aiq",
+ "name": "Global X Artificial Intelligence & Technology ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173860/thumb/aiqon_160x160.png?1781494666",
+  "small": "https://coin-images.coingecko.com/coins/images/102173860/small/aiqon_160x160.png?1781494666",
+  "large": "https://coin-images.coingecko.com/coins/images/102173860/large/aiqon_160x160.png?1781494666"
+ },
+ "web_slug": "global-x-artificial-intelligence-technology-etf",
+ "tokens": [
+  {
+   "id": "global-x-artificial-intelligence-technology-etf-ondo-tokenized",
+   "symbol": "aiqon",
+   "name": "Global X Artificial Intelligence & Technology ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x2a5ae1bde731cb8732fd762073dd0bbe151360b9",
+    "binance-smart-chain": "0x333932f15e6e14f4a630163d3224548a721ddfa4",
+    "solana": "uwh6Z6c2F8WZfUSK1A8VBfA9AwJKN5T2bvQwVFLondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "global-x-ai-technology-astock",
+   "symbol": "aaiq",
+   "name": "Global X AI & Technology aStock",
+   "platforms": {
+    "arbitrum-one": "0x1d236e2ef49bf8b425a5d81332230fdfdaa20aee",
+    "robinhood": "0x1d236e2ef49bf8b425a5d81332230fdfdaa20aee",
+    "monad": "0x1d236e2ef49bf8b425a5d81332230fdfdaa20aee",
+    "ethereum": "0x1d236e2ef49bf8b425a5d81332230fdfdaa20aee",
+    "base": "0x1d236e2ef49bf8b425a5d81332230fdfdaa20aee",
+    "binance-smart-chain": "0x1d236e2ef49bf8b425a5d81332230fdfdaa20aee"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:00Z"
+}

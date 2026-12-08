@@ -1,0 +1,99 @@
+{
+ "id": "applied-materials",
+ "symbol": "amat",
+ "name": "Applied Materials",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175183/thumb/Amatb.png?1785456031",
+  "small": "https://coin-images.coingecko.com/coins/images/102175183/small/Amatb.png?1785456031",
+  "large": "https://coin-images.coingecko.com/coins/images/102175183/large/Amatb.png?1785456031"
+ },
+ "web_slug": "applied-materials",
+ "tokens": [
+  {
+   "id": "applied-materials-bstocks-tokenized-stock",
+   "symbol": "amatb",
+   "name": "Applied Materials (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xa304bd78e739c0f777202b3eb73ac3736d1df801"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "applied-materials-ondo-tokenized-stocks",
+   "symbol": "amaton",
+   "name": "Applied Materials (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x6be935eadc71c49c414b1175985946ee40365c67",
+    "binance-smart-chain": "0x5ecc352c4640f1d26bd231dbbd171f40f7d0eec6",
+    "solana": "7eRX747PSbVtGVx3qD5UFdkNM2BfTy86ikUiCMhondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "applied-materials-rstock",
+   "symbol": "ramat",
+   "name": "Applied Materials Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5d7b6fdb9c2eae10481467a1db7f0b10c761688f",
+    "morph-l2": "0x8612436fd98118b8051db31f1e313ce86d211677"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "applied-materials-robinhood-tokenized-stock",
+   "symbol": "amat",
+   "name": "Applied Materials • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x36046893810a7e7fce501229d57dc3fc8c8716d0"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "applied-materials-inc-xstock",
+   "symbol": "amatx",
+   "name": "Applied Materials, Inc. xStock",
+   "platforms": {
+    "binance-smart-chain": "0xe9fa01197b7e836982a1cab03fe591f7e331e313",
+    "ethereum": "0xe9fa01197b7e836982a1cab03fe591f7e331e313",
+    "ink": "0xe9fa01197b7e836982a1cab03fe591f7e331e313",
+    "optimistic-ethereum": "0xe9fa01197b7e836982a1cab03fe591f7e331e313",
+    "solana": "XsQZdaWUAGC4R3fgD2N1fupKvJfJq6YM51ccnsLUWFA",
+    "the-open-network": "EQAL2WHraj0GYa_8uuBk_pcmsAJCfhl0I-ni7dVm-Yahcoue",
+    "x-layer": "0xe9fa01197b7e836982a1cab03fe591f7e331e313",
+    "mantle": "0xe9fa01197b7e836982a1cab03fe591f7e331e313"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "applied-materials-stove-tokenized-stock",
+   "symbol": "amats",
+   "name": "Applied Materials (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x7052ed341a7696de8ba9253c0ab295b122109d5e",
+    "binance-smart-chain": "0xa45d5781d24731b57ec3423b172c91d0f92cee93",
+    "pharos": "0xc371db3e07b3c6fc785227367126be6b96be4a64"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

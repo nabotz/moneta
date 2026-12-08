@@ -1,0 +1,61 @@
+{
+ "id": "draftkings",
+ "symbol": "dkng",
+ "name": "DraftKings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178403/thumb/DKNG.png?1789482242",
+  "small": "https://coin-images.coingecko.com/coins/images/102178403/small/DKNG.png?1789482242",
+  "large": "https://coin-images.coingecko.com/coins/images/102178403/large/DKNG.png?1789482242"
+ },
+ "web_slug": "draftkings",
+ "tokens": [
+  {
+   "id": "draftkings-backpack-securities",
+   "symbol": "dkng",
+   "name": "DraftKings (Backpack Securities)",
+   "platforms": {
+    "solana": "DKNGQFNGQmoBdXSRGKJ8tTu7uPDasw5JDcfMmWniNfow"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "draftkings-rstock",
+   "symbol": "rdkng",
+   "name": "DraftKings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa4a8e220cd8506661a302cf5bda0c5fc077b8fce",
+    "morph-l2": "0xdce59b93805bd0c271901950281a8c59c50bc570"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "draftkings-xstock",
+   "symbol": "dkngx",
+   "name": "DraftKings xStock",
+   "platforms": {
+    "arbitrum-one": "0xfbf32f87bd0eaa8c8bb290cf1c5650648a36aa18",
+    "binance-smart-chain": "0xfbf32f87bd0eaa8c8bb290cf1c5650648a36aa18",
+    "ethereum": "0xfbf32f87bd0eaa8c8bb290cf1c5650648a36aa18",
+    "hyperevm": "0xfbf32f87bd0eaa8c8bb290cf1c5650648a36aa18",
+    "ink": "0xfbf32f87bd0eaa8c8bb290cf1c5650648a36aa18",
+    "optimistic-ethereum": "0xfbf32f87bd0eaa8c8bb290cf1c5650648a36aa18",
+    "solana": "XscCMVe1Qu2rk1YoCDJGwMLZkfVnd69xcPER4DJ8tpB",
+    "the-open-network": "EQAQj35_kbLZcDRjG9yHpV8ZNzohl2QcEY0PlpbIHGY-oy0_",
+    "x-layer": "0xfbf32f87bd0eaa8c8bb290cf1c5650648a36aa18",
+    "mantle": "0xfbf32f87bd0eaa8c8bb290cf1c5650648a36aa18"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "sp-funds-s-p-500-sharia-etf",
+ "symbol": "spus",
+ "name": "SP Funds S&P 500 Sharia ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174970/thumb/dinari-logo-green-with-margin.png?1785402744",
+  "small": "https://coin-images.coingecko.com/coins/images/102174970/small/dinari-logo-green-with-margin.png?1785402744",
+  "large": "https://coin-images.coingecko.com/coins/images/102174970/large/dinari-logo-green-with-margin.png?1785402744"
+ },
+ "web_slug": "sp-funds-s-p-500-sharia-etf",
+ "tokens": [
+  {
+   "id": "sp-funds-s-p-500-sharia-etf-dinari-tokenized-etf",
+   "symbol": "spus",
+   "name": "SP Funds S&P 500 Sharia ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xdf9be795fee855aaeb82dc112b0f27b62524a17b",
+    "base": "0x69fe3ee4f41e85a5431bb95bbe897f967845e5aa",
+    "arbitrum-one": "0x2594a6392832b341b76b60e8b00f42094e30b1b3",
+    "avalanche": "0x7ce79fdf5bbf74869c28c05f568b8422cffacd6e"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:10Z"
+}

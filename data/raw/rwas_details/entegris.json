@@ -1,0 +1,62 @@
+{
+ "id": "entegris",
+ "symbol": "entg",
+ "name": "Entegris",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173778/thumb/entgon_160x160.png?1781494276",
+  "small": "https://coin-images.coingecko.com/coins/images/102173778/small/entgon_160x160.png?1781494276",
+  "large": "https://coin-images.coingecko.com/coins/images/102173778/large/entgon_160x160.png?1781494276"
+ },
+ "web_slug": "entegris",
+ "tokens": [
+  {
+   "id": "entegris-ondo-tokenized",
+   "symbol": "entgon",
+   "name": "Entegris (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x44abf03ca01b8e7877bc3dbc37b132f6f25e9450",
+    "binance-smart-chain": "0xfb4a89a077b9020c7101b1af760beb708f37a416",
+    "solana": "awCwGaVNbYJH2SyQJzgE3mB54gxa6SQEZSKZaHQondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "entegris-rstock",
+   "symbol": "rentg",
+   "name": "Entegris Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa2b85f5c0d319a80064e13285da5eb7477ee40a9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "entegris-xstock",
+   "symbol": "entgx",
+   "name": "Entegris xStock",
+   "platforms": {
+    "arbitrum-one": "0xfbe44afa5928d738c70198126e46ec7629e60d0c",
+    "binance-smart-chain": "0xfbe44afa5928d738c70198126e46ec7629e60d0c",
+    "ethereum": "0xfbe44afa5928d738c70198126e46ec7629e60d0c",
+    "hyperevm": "0xfbe44afa5928d738c70198126e46ec7629e60d0c",
+    "ink": "0xfbe44afa5928d738c70198126e46ec7629e60d0c",
+    "optimistic-ethereum": "0xfbe44afa5928d738c70198126e46ec7629e60d0c",
+    "solana": "XsD6kFBZCYumf4awQ9tgFFh8m2HGJBtTFdLYt7HcwRr",
+    "the-open-network": "EQCAInehKPxqYqWxosTPoJ6UBkxRuz2YfyEr8qf7_Dxpbfdw",
+    "x-layer": "0xfbe44afa5928d738c70198126e46ec7629e60d0c",
+    "mantle": "0xfbe44afa5928d738c70198126e46ec7629e60d0c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:38:40Z"
+}

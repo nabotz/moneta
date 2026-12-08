@@ -1,0 +1,49 @@
+{
+ "id": "ferguson-enterprises",
+ "symbol": "ferg",
+ "name": "Ferguson Enterprises",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177520/thumb/FERG.png?1789118191",
+  "small": "https://coin-images.coingecko.com/coins/images/102177520/small/FERG.png?1789118191",
+  "large": "https://coin-images.coingecko.com/coins/images/102177520/large/FERG.png?1789118191"
+ },
+ "web_slug": "ferguson-enterprises",
+ "tokens": [
+  {
+   "id": "ferguson-rstock",
+   "symbol": "rferg",
+   "name": "Ferguson Enterprises Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2ef8258d2fcb6633cc53d86f1a87d1ac12e989c0",
+    "morph-l2": "0xd0d71c2d93e115ef03e5db61554daaf97cd91945"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ferguson-enterprises-xstock",
+   "symbol": "fergx",
+   "name": "Ferguson Enterprises xStock",
+   "platforms": {
+    "arbitrum-one": "0xf4a34970405440b64aee269a2b43a5041b5b61c8",
+    "binance-smart-chain": "0xf4a34970405440b64aee269a2b43a5041b5b61c8",
+    "ethereum": "0xf4a34970405440b64aee269a2b43a5041b5b61c8",
+    "hyperevm": "0xf4a34970405440b64aee269a2b43a5041b5b61c8",
+    "ink": "0xf4a34970405440b64aee269a2b43a5041b5b61c8",
+    "optimistic-ethereum": "0xf4a34970405440b64aee269a2b43a5041b5b61c8",
+    "solana": "XsfdW27Z6gk5otDjYw5R2ad7PP1dKoR1Qx2ayurRBGc",
+    "the-open-network": "EQCGkk3kL8jiohMgiuukJEd33TSfI4HoTeyC60egVroCc42G",
+    "x-layer": "0xf4a34970405440b64aee269a2b43a5041b5b61c8",
+    "mantle": "0xf4a34970405440b64aee269a2b43a5041b5b61c8"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-28T14:29:10Z"
+}

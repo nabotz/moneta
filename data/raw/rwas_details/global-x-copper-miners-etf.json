@@ -1,0 +1,69 @@
+{
+ "id": "global-x-copper-miners-etf",
+ "symbol": "copx",
+ "name": "Global X Copper Miners ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71424/thumb/copxon_160x160.png?1767882136",
+  "small": "https://coin-images.coingecko.com/coins/images/71424/small/copxon_160x160.png?1767882136",
+  "large": "https://coin-images.coingecko.com/coins/images/71424/large/copxon_160x160.png?1767882136"
+ },
+ "web_slug": "global-x-copper-miners-etf",
+ "tokens": [
+  {
+   "id": "global-x-copper-miners-etf-ondo-tokenized-etf",
+   "symbol": "copxon",
+   "name": "Global X Copper Miners ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x423a63dfe8d82cd9c6568c92210aa537d8ef6885",
+    "binance-smart-chain": "0xec93fe7ff4b09ca3ccafbc4cc9615e62be412780",
+    "solana": "X7j77hTmjZJbepkXXBcsEapM8qNgdfihkFj6CZ5ondo",
+    "hyperevm": "0x86e33197369a3560cee2ab6bb12376ac7b29f3dd"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "global-x-copper-miners-xstock",
+   "symbol": "copxx",
+   "name": "Global X Copper Miners xStock",
+   "platforms": {
+    "ethereum": "0x89bab39d627a9e34f0dc782c53457e80ee8fb9d9",
+    "solana": "XsybfiKkD4UmjkAGT2uR8X2sq9AWFtvGJM2KTffoALZ",
+    "the-open-network": "EQAXN7CnB4F_7QZmTaRzUOIoJU8yr3RgeHQw_CZKkoS7kSsn"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "global-x-copper-miners-etf-backpack-securities",
+   "symbol": "copx",
+   "name": "Global X Copper Miners ETF (Backpack Securities)",
+   "platforms": {
+    "solana": "CzLTZppPdZtTjyq3WGpHLstoc3GLhu7zH5Zg6xUa6Gv5"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "global-x-copper-miners-etf-rstock",
+   "symbol": "rcopx",
+   "name": "Global X Copper Miners ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xab30854f3fdc362c9094f04e38c01c408c5d9c37",
+    "morph-l2": "0x0da446a34e482314dec83a2119b37272d5cc1b94"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "methode-electronics",
+ "symbol": "mei",
+ "name": "Methode Electronics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173915/thumb/meion_160x160.png?1781494512",
+  "small": "https://coin-images.coingecko.com/coins/images/102173915/small/meion_160x160.png?1781494512",
+  "large": "https://coin-images.coingecko.com/coins/images/102173915/large/meion_160x160.png?1781494512"
+ },
+ "web_slug": "methode-electronics",
+ "tokens": [
+  {
+   "id": "methode-electronics-ondo-tokenized",
+   "symbol": "meion",
+   "name": "Methode Electronics (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x84601fdb21e3e892104e1fe4a8269e7aca7c0e1a",
+    "binance-smart-chain": "0x89c37104afcee9a72187e05d960a1e09763a126e",
+    "solana": "jiwgLgWJ8f6aEsM6hcSCrXLNnGpYfjmCVbqqAcwondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T02:01:00Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "moody-s",
+ "symbol": "mco",
+ "name": "Moody's",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177436/thumb/MCO.png?1789117911",
+  "small": "https://coin-images.coingecko.com/coins/images/102177436/small/MCO.png?1789117911",
+  "large": "https://coin-images.coingecko.com/coins/images/102177436/large/MCO.png?1789117911"
+ },
+ "web_slug": "moody-s",
+ "tokens": [
+  {
+   "id": "moody-s-rstock",
+   "symbol": "rmco",
+   "name": "Moody's Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd3fbf6b35584b9b4d21fa879ff8e0b36c612517a",
+    "morph-l2": "0x2694dabe7289ea4e755a14a674fa658229b73bf3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "moody-s-xstock",
+   "symbol": "mcox",
+   "name": "Moody's xStock",
+   "platforms": {
+    "arbitrum-one": "0x90424a0398141599a27cff5938a6a721c51a09fc",
+    "binance-smart-chain": "0x90424a0398141599a27cff5938a6a721c51a09fc",
+    "ethereum": "0x90424a0398141599a27cff5938a6a721c51a09fc",
+    "hyperevm": "0x90424a0398141599a27cff5938a6a721c51a09fc",
+    "ink": "0x90424a0398141599a27cff5938a6a721c51a09fc",
+    "optimistic-ethereum": "0x90424a0398141599a27cff5938a6a721c51a09fc",
+    "solana": "XseTVygt2sUPQsfYbYVMXzV1AeMRE6Usj9DEWwStMe3",
+    "the-open-network": "EQAFZXZgyybXzlEMnfrQF0G-phUliEgj15b6k3t43mBhniPm",
+    "x-layer": "0x90424a0398141599a27cff5938a6a721c51a09fc",
+    "mantle": "0x90424a0398141599a27cff5938a6a721c51a09fc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T16:11:40Z"
+}

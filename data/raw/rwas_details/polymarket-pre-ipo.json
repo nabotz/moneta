@@ -1,0 +1,27 @@
+{
+ "id": "polymarket-pre-ipo",
+ "symbol": "polymarket",
+ "name": "Polymarket (Pre-IPO)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172152/thumb/polymarket.png?1771923515",
+  "small": "https://coin-images.coingecko.com/coins/images/102172152/small/polymarket.png?1771923515",
+  "large": "https://coin-images.coingecko.com/coins/images/102172152/large/polymarket.png?1771923515"
+ },
+ "web_slug": "polymarket-pre-ipo",
+ "tokens": [
+  {
+   "id": "polymarket-prestocks",
+   "symbol": "polymarket",
+   "name": "Polymarket PreStocks",
+   "platforms": {
+    "solana": "Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP"
+   },
+   "issuer_details": {
+    "id": "prestocks-ecosystem",
+    "name": "PreStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

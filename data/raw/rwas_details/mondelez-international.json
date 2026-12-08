@@ -1,0 +1,49 @@
+{
+ "id": "mondelez-international",
+ "symbol": "mdlz",
+ "name": "Mondelez International",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177429/thumb/MDLZ.png?1789117888",
+  "small": "https://coin-images.coingecko.com/coins/images/102177429/small/MDLZ.png?1789117888",
+  "large": "https://coin-images.coingecko.com/coins/images/102177429/large/MDLZ.png?1789117888"
+ },
+ "web_slug": "mondelez-international",
+ "tokens": [
+  {
+   "id": "mondelez-international-rstock",
+   "symbol": "rmdlz",
+   "name": "Mondelez International Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5442690a1a3e7571f8f702b6860fbdcb22733fb1",
+    "morph-l2": "0xe094dfd5e1850a31b00e4ec58f48ca84e2440882"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mondelez-international-xstock",
+   "symbol": "mdlzx",
+   "name": "Mondelez International xStock",
+   "platforms": {
+    "arbitrum-one": "0xc567ec4e62c80cc60454d24456e45de0abc36243",
+    "binance-smart-chain": "0xc567ec4e62c80cc60454d24456e45de0abc36243",
+    "ethereum": "0xc567ec4e62c80cc60454d24456e45de0abc36243",
+    "hyperevm": "0xc567ec4e62c80cc60454d24456e45de0abc36243",
+    "ink": "0xc567ec4e62c80cc60454d24456e45de0abc36243",
+    "optimistic-ethereum": "0xc567ec4e62c80cc60454d24456e45de0abc36243",
+    "solana": "Xs3hGRD2NSyUUC1fjK5gKe8hXQgLoqxjR5WtYL1NBbg",
+    "the-open-network": "EQDytchFrTbD4ZeicM1ESUK8JNBP3phlleMg4VKxhIbthLFH",
+    "x-layer": "0xc567ec4e62c80cc60454d24456e45de0abc36243",
+    "mantle": "0xc567ec4e62c80cc60454d24456e45de0abc36243"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-01T05:13:10Z"
+}

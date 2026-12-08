@@ -1,0 +1,95 @@
+{
+ "id": "riot-platforms",
+ "symbol": "riot",
+ "name": "Riot Platforms",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68547/thumb/rioton_160x160.png?1756105446",
+  "small": "https://coin-images.coingecko.com/coins/images/68547/small/rioton_160x160.png?1756105446",
+  "large": "https://coin-images.coingecko.com/coins/images/68547/large/rioton_160x160.png?1756105446"
+ },
+ "web_slug": "riot-platforms",
+ "tokens": [
+  {
+   "id": "riot-platforms-ondo-tokenized-stock",
+   "symbol": "rioton",
+   "name": "Riot Platforms (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x21deafd91116fce9fe87c8f15bde03f99a309b72",
+    "binance-smart-chain": "0xc4a88a72b848255fd24da3c1ad6755d980535fb1",
+    "solana": "i6f3DvZBuLpnGSqS8x6WPeStJ7jNe5KewD6afD5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "riot-platforms-xstock",
+   "symbol": "riotx",
+   "name": "Riot Platforms xStock",
+   "platforms": {
+    "ethereum": "0x6ac47387f0a2798df4c4ee5bb31ab9517ac97cb8",
+    "solana": "Xs31mE5EiqjSHEaiX9QDKCN6NvSGCqpJ6f1FNq2wri5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "riot-platforms-rstock",
+   "symbol": "rriot",
+   "name": "Riot Platforms Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xca4f6710a7ba251433162954d77dfb23ab5d7c1d",
+    "morph-l2": "0x91696c4dbf944f5c4ef602fc66392518f61a05eb"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "riot-platforms-dinari-tokenized-stock",
+   "symbol": "riot",
+   "name": "Riot Platforms (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xcd7c6ed75151745c893dfc1dca1daa1d55034e67",
+    "base": "0xbd042b930d40326f18fc19693adabc9457d4af7f",
+    "arbitrum-one": "0x0b5ac0d7dcf6964609a12af4f6c6f3c257070193",
+    "avalanche": "0xf65228bbc8b94bf46fd268b6128debf9a1cde2f8"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "riot-platforms-inc-coinbase-tokenized-stock",
+   "symbol": "riotc",
+   "name": "Riot Platforms, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000bd0c7627b663c581a6"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "riot-platforms-stove-tokenized-stock",
+   "symbol": "riots",
+   "name": "Riot Platforms (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x15aad3402c9a26ee995c8d53d4bf89f58bbaa9e0",
+    "binance-smart-chain": "0xe844e937f540bffa0ff6c35722b02f30bccae7b0"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

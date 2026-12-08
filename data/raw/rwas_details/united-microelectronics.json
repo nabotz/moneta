@@ -1,0 +1,54 @@
+{
+ "id": "united-microelectronics",
+ "symbol": "umc",
+ "name": "United Microelectronics - ADR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177174/thumb/4969ac60633b0a4e34ca4f105e014ba7.png?1789117058",
+  "small": "https://coin-images.coingecko.com/coins/images/102177174/small/4969ac60633b0a4e34ca4f105e014ba7.png?1789117058",
+  "large": "https://coin-images.coingecko.com/coins/images/102177174/large/4969ac60633b0a4e34ca4f105e014ba7.png?1789117058"
+ },
+ "web_slug": "united-microelectronics",
+ "tokens": [
+  {
+   "id": "united-microelectronics-rstock",
+   "symbol": "rumc",
+   "name": "United Microelectronics Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x97923b63ca8062cfc2ddef8e306c29dc90dbdcdf",
+    "morph-l2": "0xd53d811c96504ad350f05e83f598d09bce65ca33"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "united-microelectronics-ondo-tokenized",
+   "symbol": "umcon",
+   "name": "United Microelectronics (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x9784508a0758cbb43ecb9b62f4cf4b1b3a36480c",
+    "binance-smart-chain": "0x318ddd4d03d84a40cf44772385a0cfb3d4394049",
+    "solana": "ieocA48cBX3oiVECgosMGxG649wnf7R8EkVrA5fondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "united-microelectronics-robinhood-tokenized-stock",
+   "symbol": "umc",
+   "name": "United Microelectronics • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x0e6e67ba88e7b5d9b67636a215c76779b948de79"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

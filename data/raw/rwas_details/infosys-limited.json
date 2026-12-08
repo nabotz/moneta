@@ -1,0 +1,40 @@
+{
+ "id": "infosys-limited",
+ "symbol": "infy",
+ "name": "Infosys Limited",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179460/thumb/INFYc-icon-200.png?1791884713",
+  "small": "https://coin-images.coingecko.com/coins/images/102179460/small/INFYc-icon-200.png?1791884713",
+  "large": "https://coin-images.coingecko.com/coins/images/102179460/large/INFYc-icon-200.png?1791884713"
+ },
+ "web_slug": "infosys-limited",
+ "tokens": [
+  {
+   "id": "infosys-limited-coinbase-tokenized-stock",
+   "symbol": "infyc",
+   "name": "Infosys Limited (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000f6b0417af5f52341fc"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "infosys-limited-rstock",
+   "symbol": "rinfy",
+   "name": "Infosys Limited Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9571fb58f41b7184370c3cd3783f29490b464b30",
+    "morph-l2": "0x297a633479885193f47af7881cc4179ad40dea70"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:00Z"
+}

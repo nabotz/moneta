@@ -1,0 +1,41 @@
+{
+ "id": "hesai-group",
+ "symbol": "hsai",
+ "name": "Hesai Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173837/thumb/hsaion_160x160.png?1781494599",
+  "small": "https://coin-images.coingecko.com/coins/images/102173837/small/hsaion_160x160.png?1781494599",
+  "large": "https://coin-images.coingecko.com/coins/images/102173837/large/hsaion_160x160.png?1781494599"
+ },
+ "web_slug": "hesai-group",
+ "tokens": [
+  {
+   "id": "hesai-group-ondo-tokenized",
+   "symbol": "hsaion",
+   "name": "Hesai Group (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xdc7e54dd476812f7cf1d77066f523afe50edab1b",
+    "binance-smart-chain": "0x847ef23a3f99af79a185ce033e1664165b846eea",
+    "solana": "nagL8iWMNLZVuKFk3bUGDaHyT5ZY4bNfUzsdtGHondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "hesai-group-coinbase-tokenized-stock",
+   "symbol": "hsaic",
+   "name": "Hesai Group (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000f3049f4aa834b23b64"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

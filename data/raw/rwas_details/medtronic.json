@@ -1,0 +1,68 @@
+{
+ "id": "medtronic",
+ "symbol": "mdt",
+ "name": "Medtronic",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55627/thumb/Ticker_MDT__Company_Name_Medtronic__size_200x200_2x.png?1746862451",
+  "small": "https://coin-images.coingecko.com/coins/images/55627/small/Ticker_MDT__Company_Name_Medtronic__size_200x200_2x.png?1746862451",
+  "large": "https://coin-images.coingecko.com/coins/images/55627/large/Ticker_MDT__Company_Name_Medtronic__size_200x200_2x.png?1746862451"
+ },
+ "web_slug": "medtronic",
+ "tokens": [
+  {
+   "id": "medtronic-xstock",
+   "symbol": "mdtx",
+   "name": "Medtronic xStock",
+   "platforms": {
+    "arbitrum-one": "0x0588e851ec0418d660bee81230d6c678daf21d46",
+    "binance-smart-chain": "0x0588e851ec0418d660bee81230d6c678daf21d46",
+    "ethereum": "0x0588e851ec0418d660bee81230d6c678daf21d46",
+    "solana": "XsDgw22qRLTv5Uwuzn6T63cW69exG41T6gwQhEK22u2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "medtronic-rstock",
+   "symbol": "rmdt",
+   "name": "Medtronic Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfe68975c73148ca4f4b16ae18218ac98e679eb4a",
+    "morph-l2": "0xeed3c7dab4687851456fcb41661be0a8823bd555"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "wrapped-medtronic-xstock",
+   "symbol": "wmdtx",
+   "name": "Wrapped Medtronic xStock",
+   "platforms": {
+    "arbitrum-one": "0x02c1b10e5329c4502469396b2ce9f200e60b4a77"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "medtronic-stove-tokenized-stock",
+   "symbol": "mdts",
+   "name": "Medtronic (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xdf6385cdfa2e173e13243628c3a47d23b4bbb1a8",
+    "binance-smart-chain": "0xea8d7cf21c69f4ba54966f9252bb88feb26ca65e"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

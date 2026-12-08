@@ -1,0 +1,42 @@
+{
+ "id": "franklin-high-yield-corporate-etf",
+ "symbol": "flhy",
+ "name": "Franklin High Yield Corporate ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172490/thumb/flhyon_160x160.png?1773507164",
+  "small": "https://coin-images.coingecko.com/coins/images/102172490/small/flhyon_160x160.png?1773507164",
+  "large": "https://coin-images.coingecko.com/coins/images/102172490/large/flhyon_160x160.png?1773507164"
+ },
+ "web_slug": "franklin-high-yield-corporate-etf",
+ "tokens": [
+  {
+   "id": "franklin-high-yield-corporate-etf-ondo-tokenized",
+   "symbol": "flhyon",
+   "name": "Franklin High Yield Corporate ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x54c1ff361b402f66c13107421e6a431c3375ef24",
+    "binance-smart-chain": "0x240eb4859b4537d250cf784cc758c404da5fe4bd",
+    "solana": "CZ3FxxSto7tsjkSkqMek1C5p3RCFFmkwKqW57nbondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "franklin-high-yield-corporate-etf-rstock",
+   "symbol": "rflhy",
+   "name": "Franklin High Yield Corporate ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfdb9a1664dcaa4298a92e0704de0f2f7b388f95a",
+    "morph-l2": "0x5f784bfe244f617cf8486e7f9bc7e0b125953152"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T16:25:30Z"
+}

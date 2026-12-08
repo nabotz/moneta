@@ -1,0 +1,39 @@
+{
+ "id": "proshares-ultra-vix-short-term-futures-etf",
+ "symbol": "uvxy",
+ "name": "ProShares Ultra VIX Short-Term Futures ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179672/thumb/UVXYB.png?1792546954",
+  "small": "https://coin-images.coingecko.com/coins/images/102179672/small/UVXYB.png?1792546954",
+  "large": "https://coin-images.coingecko.com/coins/images/102179672/large/UVXYB.png?1792546954"
+ },
+ "web_slug": "proshares-ultra-vix-short-term-futures-etf",
+ "tokens": [
+  {
+   "id": "proshares-ultra-vix-short-term-futures-etf-bstocks-tokenized-etf",
+   "symbol": "uvxyb",
+   "name": "ProShares Ultra VIX Short-Term Futures ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x63ba610118fff2d6b6052cb681dcfab78cea1aa9"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "proshares-ultra-vix-short-term-futures-etf-rstock",
+   "symbol": "ruvxy",
+   "name": "ProShares Ultra VIX Short-Term Futures ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd444b75c2020d01545c2618b36a8aa7c58e11ab5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

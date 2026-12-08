@@ -1,0 +1,44 @@
+{
+ "id": "alphabet-class-c",
+ "symbol": "goog",
+ "name": "Alphabet Class C",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176871/thumb/googleon.png?1788934734",
+  "small": "https://coin-images.coingecko.com/coins/images/102176871/small/googleon.png?1788934734",
+  "large": "https://coin-images.coingecko.com/coins/images/102176871/large/googleon.png?1788934734"
+ },
+ "web_slug": "alphabet-class-c",
+ "tokens": [
+  {
+   "id": "alphabet-class-c-ondo-tokenized-stock",
+   "symbol": "googon",
+   "name": "Alphabet Class C (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x36b90adcdc99be31bf39a3c031288baa0b457e10",
+    "binance-smart-chain": "0x817f1f6780f99bcaac394a59cb0261962df5da8b",
+    "solana": "jcA9zXHWuTuDFDDDDYJTNhersed1B5etkuB6X9Eondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "alphabet-class-c-dinari-tokenized-stock",
+   "symbol": "goog",
+   "name": "Alphabet Class C (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xb4627bdf101003d8e0bfbb8ef0f864fa818ac719",
+    "base": "0x529f561fe997fa24b0af3b63cc1968612fba3a87",
+    "arbitrum-one": "0xa5a3a5e1220f4f3f371d338cafefcc6681a861e6",
+    "avalanche": "0xb4627bdf101003d8e0bfbb8ef0f864fa818ac719"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

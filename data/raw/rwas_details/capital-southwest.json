@@ -1,0 +1,30 @@
+{
+ "id": "capital-southwest",
+ "symbol": "cswc",
+ "name": "Capital Southwest",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175115/thumb/dinari-logo-green-with-margin.png?1785403256",
+  "small": "https://coin-images.coingecko.com/coins/images/102175115/small/dinari-logo-green-with-margin.png?1785403256",
+  "large": "https://coin-images.coingecko.com/coins/images/102175115/large/dinari-logo-green-with-margin.png?1785403256"
+ },
+ "web_slug": "capital-southwest",
+ "tokens": [
+  {
+   "id": "capital-southwest-dinari-tokenized-stock",
+   "symbol": "cswc",
+   "name": "Capital Southwest (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x5ac30b0ff0dab87c7ac5e497bb58013f43bd59e5",
+    "base": "0x58085c054d7155ad72e0e29e39c7c06d3951db4d",
+    "arbitrum-one": "0x000421a97228fdfd6eed58e4d994672b62843b6c",
+    "avalanche": "0x5ac30b0ff0dab87c7ac5e497bb58013f43bd59e5"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-10-27T06:51:50Z"
+}

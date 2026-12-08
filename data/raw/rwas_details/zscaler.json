@@ -1,0 +1,61 @@
+{
+ "id": "zscaler",
+ "symbol": "zs",
+ "name": "Zscaler",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177237/thumb/8221114cb38674261cf27af5e00bc3c9.png?1789117258",
+  "small": "https://coin-images.coingecko.com/coins/images/102177237/small/8221114cb38674261cf27af5e00bc3c9.png?1789117258",
+  "large": "https://coin-images.coingecko.com/coins/images/102177237/large/8221114cb38674261cf27af5e00bc3c9.png?1789117258"
+ },
+ "web_slug": "zscaler",
+ "tokens": [
+  {
+   "id": "zscaler-robinhood-tokenized-stock",
+   "symbol": "zs",
+   "name": "Zscaler • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x7dc013eb55e436f30d7ed1afe4e36d6e45e3c3f7"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "zscaler-rstock",
+   "symbol": "rzs",
+   "name": "Zscaler Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x094e32b9167d8d01335f0be340ee06a8e7c68048",
+    "morph-l2": "0x18d2d50df8a913f2ae656356eb8f07cb03249228"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "zscaler-xstock",
+   "symbol": "zsx",
+   "name": "Zscaler xStock",
+   "platforms": {
+    "arbitrum-one": "0xfbdb13eca3c94c538d79a1cc3f309966920fb85b",
+    "mantle": "0xfbdb13eca3c94c538d79a1cc3f309966920fb85b",
+    "binance-smart-chain": "0xfbdb13eca3c94c538d79a1cc3f309966920fb85b",
+    "ethereum": "0xfbdb13eca3c94c538d79a1cc3f309966920fb85b",
+    "hyperevm": "0xfbdb13eca3c94c538d79a1cc3f309966920fb85b",
+    "ink": "0xfbdb13eca3c94c538d79a1cc3f309966920fb85b",
+    "optimistic-ethereum": "0xfbdb13eca3c94c538d79a1cc3f309966920fb85b",
+    "solana": "Xsb1a2VbaT6rLLq48qcgMQ1iPbs5fW2JZZURBxKfhY6",
+    "the-open-network": "EQBmJoNLTsIXdZyhFtdZikjcvWZeo2RxjCOGCOf12DC1Wf7R",
+    "x-layer": "0xfbdb13eca3c94c538d79a1cc3f309966920fb85b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:50Z"
+}

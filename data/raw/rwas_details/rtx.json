@@ -1,0 +1,63 @@
+{
+ "id": "rtx",
+ "symbol": "rtx",
+ "name": "RTX",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71464/thumb/rtxon_160x160.png?1767890843",
+  "small": "https://coin-images.coingecko.com/coins/images/71464/small/rtxon_160x160.png?1767890843",
+  "large": "https://coin-images.coingecko.com/coins/images/71464/large/rtxon_160x160.png?1767890843"
+ },
+ "web_slug": "rtx",
+ "tokens": [
+  {
+   "id": "rtx-ondo-tokenized",
+   "symbol": "rtxon",
+   "name": "RTX (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x67c5902f5210f62f37157cd9c735c693164c1378",
+    "binance-smart-chain": "0x44fde2c6bc2c2b54962c69fcef57a2a50121dbd7",
+    "solana": "12BvLZtzjdssAycxPeBQUjukhmgQpULAvy6SroYdondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "rtx-corporation-rstock",
+   "symbol": "rrtx",
+   "name": "RTX Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x681aa08d91a61062a1771dfe5a05baf28e88796a",
+    "morph-l2": "0xb18382b394ffcc2be371305d6a9032eec3941e68"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "rtx-xstock",
+   "symbol": "rtxx",
+   "name": "RTX xStock",
+   "platforms": {
+    "arbitrum-one": "0x5884f1e7c69be620f0c0ff218e43c9a898153b21",
+    "binance-smart-chain": "0x5884f1e7c69be620f0c0ff218e43c9a898153b21",
+    "ethereum": "0x5884f1e7c69be620f0c0ff218e43c9a898153b21",
+    "hyperevm": "0x5884f1e7c69be620f0c0ff218e43c9a898153b21",
+    "ink": "0x5884f1e7c69be620f0c0ff218e43c9a898153b21",
+    "optimistic-ethereum": "0x5884f1e7c69be620f0c0ff218e43c9a898153b21",
+    "solana": "XsN53tgjZA4QU8iuedPNHxxCbDqKcJqbrT1f8jBXzdC",
+    "the-open-network": "EQDNragZtSa3ojn-WBOvlnk0xo1LGa2S9aI95Vi5X4v5N0Ip",
+    "x-layer": "0x5884f1e7c69be620f0c0ff218e43c9a898153b21",
+    "mantle": "0x5884f1e7c69be620f0c0ff218e43c9a898153b21"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

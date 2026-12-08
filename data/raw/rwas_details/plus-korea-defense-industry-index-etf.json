@@ -1,0 +1,31 @@
+{
+ "id": "plus-korea-defense-industry-index-etf",
+ "symbol": "kdef",
+ "name": "PLUS Korea Defense Industry Index ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175135/thumb/dinari-logo-green-with-margin.png?1785403327",
+  "small": "https://coin-images.coingecko.com/coins/images/102175135/small/dinari-logo-green-with-margin.png?1785403327",
+  "large": "https://coin-images.coingecko.com/coins/images/102175135/large/dinari-logo-green-with-margin.png?1785403327"
+ },
+ "web_slug": "plus-korea-defense-industry-index-etf",
+ "tokens": [
+  {
+   "id": "plus-korea-defense-industry-index-etf-dinari-tokenized-etf",
+   "symbol": "kdef",
+   "name": "PLUS Korea Defense Industry Index ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xfd14a7869ed12eb5c46d336dd23565d3af2b5551",
+    "base": "0xfd14a7869ed12eb5c46d336dd23565d3af2b5551",
+    "arbitrum-one": "0xfd14a7869ed12eb5c46d336dd23565d3af2b5551",
+    "avalanche": "0xfd14a7869ed12eb5c46d336dd23565d3af2b5551",
+    "hyperevm": "0xfd14a7869ed12eb5c46d336dd23565d3af2b5551"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T01:45:30Z"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "franklin-ftse-south-korea-etf",
+ "symbol": "flkr",
+ "name": "Franklin FTSE South Korea ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175688/thumb/FLKR.png?1787292275",
+  "small": "https://coin-images.coingecko.com/coins/images/102175688/small/FLKR.png?1787292275",
+  "large": "https://coin-images.coingecko.com/coins/images/102175688/large/FLKR.png?1787292275"
+ },
+ "web_slug": "franklin-ftse-south-korea-etf",
+ "tokens": [
+  {
+   "id": "franklin-ftse-south-korea-astock",
+   "symbol": "aflkr",
+   "name": "Franklin FTSE South Korea aStock",
+   "platforms": {
+    "arbitrum-one": "0x4f9b7d336b1972dd4c93ca250121aacaa6b083aa",
+    "monad": "0x4f9b7d336b1972dd4c93ca250121aacaa6b083aa",
+    "ethereum": "0x4f9b7d336b1972dd4c93ca250121aacaa6b083aa",
+    "base": "0x4f9b7d336b1972dd4c93ca250121aacaa6b083aa",
+    "robinhood": "0x4f9b7d336b1972dd4c93ca250121aacaa6b083aa",
+    "binance-smart-chain": "0x4f9b7d336b1972dd4c93ca250121aacaa6b083aa"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:50Z"
+}

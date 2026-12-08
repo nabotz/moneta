@@ -1,0 +1,60 @@
+{
+ "id": "direxion-daily-msci-south-korea-bull-3x-etf",
+ "symbol": "koru",
+ "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174771/thumb/korub.png?1784798671",
+  "small": "https://coin-images.coingecko.com/coins/images/102174771/small/korub.png?1784798671",
+  "large": "https://coin-images.coingecko.com/coins/images/102174771/large/korub.png?1784798671"
+ },
+ "web_slug": "direxion-daily-msci-south-korea-bull-3x-etf",
+ "tokens": [
+  {
+   "id": "south-korea-bull-3x-etf-bstocks-tokenized-stock",
+   "symbol": "korub",
+   "name": "South Korea Bull 3X ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x1ffad32d69c5fead99f88c25ca0191edc3757636"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "direxion-daily-msci-south-korea-bull-3x-etf-rstock",
+   "symbol": "rkoru",
+   "name": "Direxion Daily MSCI South Korea Bull 3X ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd7814386beb96dee3a5d9a406c75be62410a687f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "korea-3x-long-etf-xstock",
+   "symbol": "korux",
+   "name": "Korea 3x Long ETF xStock",
+   "platforms": {
+    "arbitrum-one": "0xfe9e8fcd0990c9170254fe1d3c28f5cd730cd03b",
+    "binance-smart-chain": "0xfe9e8fcd0990c9170254fe1d3c28f5cd730cd03b",
+    "ethereum": "0xfe9e8fcd0990c9170254fe1d3c28f5cd730cd03b",
+    "hyperevm": "0xfe9e8fcd0990c9170254fe1d3c28f5cd730cd03b",
+    "ink": "0xfe9e8fcd0990c9170254fe1d3c28f5cd730cd03b",
+    "mantle": "0xfe9e8fcd0990c9170254fe1d3c28f5cd730cd03b",
+    "optimistic-ethereum": "0xfe9e8fcd0990c9170254fe1d3c28f5cd730cd03b",
+    "solana": "Xs2LakxmT2YycpcxRDCJ7crPbFf91JKdAAWnfzANFmt",
+    "the-open-network": "EQCUYLDz4sJ3lPQ5Q7WUyuoiwn9NErmETpK9JFKCB-0iFhQd",
+    "x-layer": "0xfe9e8fcd0990c9170254fe1d3c28f5cd730cd03b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

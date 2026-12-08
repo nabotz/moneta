@@ -1,0 +1,49 @@
+{
+ "id": "markel",
+ "symbol": "mkl",
+ "name": "Markel",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177838/thumb/finnhub_logo20260911-1-w32bpg.png?1789121017",
+  "small": "https://coin-images.coingecko.com/coins/images/102177838/small/finnhub_logo20260911-1-w32bpg.png?1789121017",
+  "large": "https://coin-images.coingecko.com/coins/images/102177838/large/finnhub_logo20260911-1-w32bpg.png?1789121017"
+ },
+ "web_slug": "markel",
+ "tokens": [
+  {
+   "id": "markel-group-inc-rstock",
+   "symbol": "rmkl",
+   "name": "Markel Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x930b18c1373005747411e359d6b6864c4305350e",
+    "morph-l2": "0xe9d8dd377e8c5ceb525572e02868e6463020d223"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "markel-xstock",
+   "symbol": "mklx",
+   "name": "Markel xStock",
+   "platforms": {
+    "arbitrum-one": "0x5f46cef6715bd8fc87e66e6890488e5af888f128",
+    "binance-smart-chain": "0x5f46cef6715bd8fc87e66e6890488e5af888f128",
+    "ethereum": "0x5f46cef6715bd8fc87e66e6890488e5af888f128",
+    "hyperevm": "0x5f46cef6715bd8fc87e66e6890488e5af888f128",
+    "ink": "0x5f46cef6715bd8fc87e66e6890488e5af888f128",
+    "optimistic-ethereum": "0x5f46cef6715bd8fc87e66e6890488e5af888f128",
+    "solana": "XsE44zHnRJVdk5vRpy2YvUPbbg4caoxihL8EKDatiCn",
+    "the-open-network": "EQCu1wQda9esPewobEoOhW6WROHSlbfSDE066wRqySBy17GG",
+    "x-layer": "0x5f46cef6715bd8fc87e66e6890488e5af888f128",
+    "mantle": "0x5f46cef6715bd8fc87e66e6890488e5af888f128"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-15T15:57:40Z"
+}

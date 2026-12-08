@@ -1,0 +1,49 @@
+{
+ "id": "eog-resources",
+ "symbol": "eog",
+ "name": "EOG Resources",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177442/thumb/EOG.png?1789117931",
+  "small": "https://coin-images.coingecko.com/coins/images/102177442/small/EOG.png?1789117931",
+  "large": "https://coin-images.coingecko.com/coins/images/102177442/large/EOG.png?1789117931"
+ },
+ "web_slug": "eog-resources",
+ "tokens": [
+  {
+   "id": "eog-resources-rstock",
+   "symbol": "reog",
+   "name": "EOG Resources Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9afe54bba01ea36a7c6767e44af17c301a52b107",
+    "morph-l2": "0xfe227abf0f7f83336d75a5a07316f205ade3f0fc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "eog-resources-xstock",
+   "symbol": "eogx",
+   "name": "EOG Resources xStock",
+   "platforms": {
+    "arbitrum-one": "0x46a42b582723e670d6accf11f745890379234b53",
+    "binance-smart-chain": "0x46a42b582723e670d6accf11f745890379234b53",
+    "ethereum": "0x46a42b582723e670d6accf11f745890379234b53",
+    "hyperevm": "0x46a42b582723e670d6accf11f745890379234b53",
+    "ink": "0x46a42b582723e670d6accf11f745890379234b53",
+    "optimistic-ethereum": "0x46a42b582723e670d6accf11f745890379234b53",
+    "solana": "XsfBx5h3LBhypgy7goD4i8nAfLU8ZZ5QBSQUtASRVox",
+    "the-open-network": "EQD5pEOPdCwPDXG-fDmU6GIaBCVY1JVYzXAYedR3UCMh89XM",
+    "x-layer": "0x46a42b582723e670d6accf11f745890379234b53",
+    "mantle": "0x46a42b582723e670d6accf11f745890379234b53"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T09:42:20Z"
+}

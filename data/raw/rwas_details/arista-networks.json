@@ -1,0 +1,115 @@
+{
+ "id": "arista-networks",
+ "symbol": "anet",
+ "name": "Arista Networks",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71406/thumb/aneton_160x160.png?1767875613",
+  "small": "https://coin-images.coingecko.com/coins/images/71406/small/aneton_160x160.png?1767875613",
+  "large": "https://coin-images.coingecko.com/coins/images/71406/large/aneton_160x160.png?1767875613"
+ },
+ "web_slug": "arista-networks",
+ "tokens": [
+  {
+   "id": "arista-networks-ondo-tokenized-stocks",
+   "symbol": "aneton",
+   "name": "Arista Networks (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x20e113e9235df6a2a9bfc6f244c2ccc380c8f546",
+    "binance-smart-chain": "0x538e2838f9ebc9b891399df4a8dcc42890d9dc20",
+    "solana": "Cq6QtvHpXbJWtFaiMhUDtHy8YVZ95gcD1oZ1cohondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "arista-networks-rstock",
+   "symbol": "ranet",
+   "name": "Arista Networks Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x022aa996eef50567fb3e0eb9c081ee265bc180a6",
+    "morph-l2": "0xa757cb8047b2c3543c73678bc66f25a557fd0720"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "arista-networks-robinhood-token",
+   "symbol": "anet",
+   "name": "Arista Networks • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x28babd556b60e53663b8615036479a29c2cdd1bf"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "arista-networks-astock",
+   "symbol": "aanet",
+   "name": "Arista Networks aStock",
+   "platforms": {
+    "arbitrum-one": "0xb8e03ad48dddc2e415715f6dbefb51839e756c25",
+    "monad": "0xb8e03ad48dddc2e415715f6dbefb51839e756c25",
+    "ethereum": "0xb8e03ad48dddc2e415715f6dbefb51839e756c25",
+    "base": "0xb8e03ad48dddc2e415715f6dbefb51839e756c25",
+    "robinhood": "0xb8e03ad48dddc2e415715f6dbefb51839e756c25",
+    "binance-smart-chain": "0xb8e03ad48dddc2e415715f6dbefb51839e756c25"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "arista-networks-inc-xstock",
+   "symbol": "anetx",
+   "name": "Arista Networks, Inc. xStock",
+   "platforms": {
+    "binance-smart-chain": "0x27ad5cc5242f4258030d81a5639098ce0a96820f",
+    "ethereum": "0x27ad5cc5242f4258030d81a5639098ce0a96820f",
+    "ink": "0x27ad5cc5242f4258030d81a5639098ce0a96820f",
+    "optimistic-ethereum": "0x27ad5cc5242f4258030d81a5639098ce0a96820f",
+    "solana": "XsrsM2RgtYxXqxmy4iWgxQJUkkHG1U5wzi74sVNUW8m",
+    "the-open-network": "EQDTAawjqPIPuTwiKJ7EBaP0s-iHYvKslEgRhXHVms5shHmt",
+    "x-layer": "0x27ad5cc5242f4258030d81a5639098ce0a96820f",
+    "mantle": "0x27ad5cc5242f4258030d81a5639098ce0a96820f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "arista-networks-stove-tokenized-stock",
+   "symbol": "anets",
+   "name": "Arista Networks (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xe400b3bdcea0dbd6253bb4a84e7505dba742e55b",
+    "binance-smart-chain": "0xb311b83467c86fd69ff7a4fdafa765330006c11a"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "arista-networks-inc-coinbase-tokenized-stock",
+   "symbol": "anetc",
+   "name": "Arista Networks, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000e71d4e45d1421251cb"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

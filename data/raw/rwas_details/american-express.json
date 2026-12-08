@@ -1,0 +1,70 @@
+{
+ "id": "american-express",
+ "symbol": "axp",
+ "name": "American Express",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68607/thumb/axpon_160x160.png?1756130045",
+  "small": "https://coin-images.coingecko.com/coins/images/68607/small/axpon_160x160.png?1756130045",
+  "large": "https://coin-images.coingecko.com/coins/images/68607/large/axpon_160x160.png?1756130045"
+ },
+ "web_slug": "american-express",
+ "tokens": [
+  {
+   "id": "american-express-ondo-tokenized-stock",
+   "symbol": "axpon",
+   "name": "American Express (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x2bc7ff0c5da9f1a4a51f96e77c5b0f7165dc06d2",
+    "binance-smart-chain": "0xd803f8777187d6dee1ea57854aeb957043fb1675",
+    "solana": "1WxT6NdK7uqpfXuKpALxL2n3f7Rq61XXeHA8UM4ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "american-express-rstock",
+   "symbol": "raxp",
+   "name": "American Express Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0b343dce5310f29164611562bde3895ebc24dfd6",
+    "morph-l2": "0xce57dfaff0f501a2769c5777fa5657cec5526fda"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "american-express-dinari-tokenized-stock",
+   "symbol": "axp",
+   "name": "American Express (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xecc2d44ee5cdcde5741b74d9ea180d5b0d79213c",
+    "base": "0x48189ec3fa6bf32974cec740810493408fbd4e5f",
+    "arbitrum-one": "0xc074f7406f36af6f11e481f7c3ff0d6612b52914",
+    "avalanche": "0x1ed694e96424538fe8838cee64019a704b75c35c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "american-express-xstock",
+   "symbol": "axpx",
+   "name": "American Express xStock",
+   "platforms": {
+    "ethereum": "0xb23767492d0ca6dc7221cbea45689a0410f388c4",
+    "solana": "XstYR6KGqZFchAuhHoEe4mL8W2kL9aqGW1EDBKRrmGB"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

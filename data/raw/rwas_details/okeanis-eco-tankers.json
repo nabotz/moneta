@@ -1,0 +1,29 @@
+{
+ "id": "okeanis-eco-tankers",
+ "symbol": "eco",
+ "name": "Okeanis Eco Tankers",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173821/thumb/ecoon_160x160.png?1781494570",
+  "small": "https://coin-images.coingecko.com/coins/images/102173821/small/ecoon_160x160.png?1781494570",
+  "large": "https://coin-images.coingecko.com/coins/images/102173821/large/ecoon_160x160.png?1781494570"
+ },
+ "web_slug": "okeanis-eco-tankers",
+ "tokens": [
+  {
+   "id": "okeanis-eco-tankers-ondo-tokenized",
+   "symbol": "ecoon",
+   "name": "Okeanis Eco Tankers (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd081b43e3c334b1a101981efc1d98f1e82df076e",
+    "binance-smart-chain": "0x660ab35be0f102a1d4d4b60a96ac3abfd345e038",
+    "solana": "mnYetf4bWKX8HihNk1XLNYj8BPPy9PdkDFPV97Zondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T20:46:30Z"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "power-integrations",
+ "symbol": "powi",
+ "name": "Power Integrations",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173762/thumb/powion_160x160.png?1781494231",
+  "small": "https://coin-images.coingecko.com/coins/images/102173762/small/powion_160x160.png?1781494231",
+  "large": "https://coin-images.coingecko.com/coins/images/102173762/large/powion_160x160.png?1781494231"
+ },
+ "web_slug": "power-integrations",
+ "tokens": [
+  {
+   "id": "power-integrations-ondo-tokenized",
+   "symbol": "powion",
+   "name": "Power Integrations (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xe172fb6b867f873db7cb2d7435b95a07e5defe81",
+    "binance-smart-chain": "0x5417b7cfdb8a187004067297ebf1491c8d6d5c09",
+    "solana": "ZifkbVBh94FSETjAfoLw587nxmGsYtXayAAUQgzondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T18:05:20Z"
+}

@@ -1,0 +1,120 @@
+{
+ "id": "bitmine-immersion-technologies",
+ "symbol": "bmnr",
+ "name": "BitMine Immersion Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175305/thumb/BMNRB.png?1786083822",
+  "small": "https://coin-images.coingecko.com/coins/images/102175305/small/BMNRB.png?1786083822",
+  "large": "https://coin-images.coingecko.com/coins/images/102175305/large/BMNRB.png?1786083822"
+ },
+ "web_slug": "bitmine-immersion-technologies",
+ "tokens": [
+  {
+   "id": "bitmine-immersion-technologies-bstocks-tokenized-stock",
+   "symbol": "bmnrb",
+   "name": "BitMine Immersion Technologies (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x3548da95a9effe481e8604664d75e95821e557f5"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "bitmine-immersion-technologies-ondo-tokenized-stocks",
+   "symbol": "bmnron",
+   "name": "BitMine Immersion Technologies (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x33483a58079b4225b10e57958ca28ad7b9cdbaf7",
+    "solana": "MYXqkDYbzr7vjXAz2BapR4AiYRXzoikGirrLoRzondo",
+    "binance-smart-chain": "0x52ad57a7ea642e99a892afc79e937b383f1b59e9",
+    "robinhood": "0x900f8970d2fae8060d06bb29234f629c837c3383"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "bitmine-xstock",
+   "symbol": "bmnrx",
+   "name": "Bitmine xStock",
+   "platforms": {
+    "ethereum": "0xaeb681b69e5094e04d11bcef51a71358a374c3ed",
+    "solana": "XsrBCwaH8c46xiqXBChzobgufRKxQxAWUWbndgBNzFn"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "bitmine-immersion-technologies-rstock",
+   "symbol": "rbmnr",
+   "name": "BitMine Immersion Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7e120a8ae6a6e14c13970adcf6fe8ad1df564900",
+    "morph-l2": "0x3ac1693d9b7c0bcb76fe2443d25e2f7a5551fb3f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "bitmine-immersion-technologies-inc-robinhood-token",
+   "symbol": "bmnr",
+   "name": "Bitmine Immersion Technologies, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x9a7842eded60b0fe1e03eec342c82a397c821ed0"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "wrapped-bitmine-xstock",
+   "symbol": "wbmnrx",
+   "name": "Wrapped Bitmine xStock",
+   "platforms": {
+    "x-layer": "0xdad5623b32c81aeaa75478fcfe934e9e97018c58",
+    "arbitrum-one": "0xdad5623b32c81aeaa75478fcfe934e9e97018c58"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "bitmine-immersion-technologies-inc-coinbase-tokenized-stock",
+   "symbol": "bmnrc",
+   "name": "BitMine Immersion Technologies, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000ea2df44a307cab279c"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "bitmine-immersion-technologies-dinari-tokenized-stock",
+   "symbol": "bmnr",
+   "name": "Bitmine Immersion Technologies (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xb7c153d774258588fbb978f3a2c4209dfd4944fb",
+    "base": "0xb213153e6e96071cd990ba2462a30ba3f2387ae0",
+    "arbitrum-one": "0x9d32f985bf0e46cb1bb98cb7647378653d543c1a",
+    "avalanche": "0xb7c153d774258588fbb978f3a2c4209dfd4944fb"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

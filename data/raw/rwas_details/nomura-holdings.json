@@ -1,0 +1,28 @@
+{
+ "id": "nomura-holdings",
+ "symbol": "nmr",
+ "name": "Nomura Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177821/thumb/finnhub_logo20260911-1-svps0o.png?1789120965",
+  "small": "https://coin-images.coingecko.com/coins/images/102177821/small/finnhub_logo20260911-1-svps0o.png?1789120965",
+  "large": "https://coin-images.coingecko.com/coins/images/102177821/large/finnhub_logo20260911-1-svps0o.png?1789120965"
+ },
+ "web_slug": "nomura-holdings",
+ "tokens": [
+  {
+   "id": "nomura-holdings-inc-rstock",
+   "symbol": "rnmr",
+   "name": "Nomura Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdd62d873d66f7aa06a2af2f13a76b52427799a50",
+    "morph-l2": "0x45dd528c2fa8b966d72f46ac742097e55483ad35"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T16:00:20Z"
+}

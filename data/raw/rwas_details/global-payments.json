@@ -1,0 +1,49 @@
+{
+ "id": "global-payments",
+ "symbol": "gpn",
+ "name": "Global Payments",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177863/thumb/finnhub_logo20260911-1-d6zbia.png?1789121093",
+  "small": "https://coin-images.coingecko.com/coins/images/102177863/small/finnhub_logo20260911-1-d6zbia.png?1789121093",
+  "large": "https://coin-images.coingecko.com/coins/images/102177863/large/finnhub_logo20260911-1-d6zbia.png?1789121093"
+ },
+ "web_slug": "global-payments",
+ "tokens": [
+  {
+   "id": "global-payments-inc-rstock",
+   "symbol": "rgpn",
+   "name": "Global Payments Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3003df0b3bc9518fc858a77cba2b2b988964fc21",
+    "morph-l2": "0x5ce890e3e63ed4004b7cdab8be1fa1099b285e33"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "global-payments-xstock",
+   "symbol": "gpnx",
+   "name": "Global Payments xStock",
+   "platforms": {
+    "arbitrum-one": "0xa6c7e611dbf501c949bc80fef3c55c6900463b83",
+    "binance-smart-chain": "0xa6c7e611dbf501c949bc80fef3c55c6900463b83",
+    "ethereum": "0xa6c7e611dbf501c949bc80fef3c55c6900463b83",
+    "hyperevm": "0xa6c7e611dbf501c949bc80fef3c55c6900463b83",
+    "ink": "0xa6c7e611dbf501c949bc80fef3c55c6900463b83",
+    "optimistic-ethereum": "0xa6c7e611dbf501c949bc80fef3c55c6900463b83",
+    "solana": "XsKbuY5Wyzz7Zzz6uxi69hHdxhrE53d746Sb1jBZyD1",
+    "the-open-network": "EQC98VIx0VoAd8-ZCaqtbeStLIQ5FoAz8N7yqNLTzsYDAYx6",
+    "x-layer": "0xa6c7e611dbf501c949bc80fef3c55c6900463b83",
+    "mantle": "0xa6c7e611dbf501c949bc80fef3c55c6900463b83"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-15T16:12:40Z"
+}

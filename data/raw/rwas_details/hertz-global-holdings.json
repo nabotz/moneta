@@ -1,0 +1,70 @@
+{
+ "id": "hertz-global-holdings",
+ "symbol": "htz",
+ "name": "Hertz Global Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178394/thumb/HTZ.png?1789474276",
+  "small": "https://coin-images.coingecko.com/coins/images/102178394/small/HTZ.png?1789474276",
+  "large": "https://coin-images.coingecko.com/coins/images/102178394/large/HTZ.png?1789474276"
+ },
+ "web_slug": "hertz-global-holdings",
+ "tokens": [
+  {
+   "id": "hertz-global-holdings-inc-common-stock-backpack-securities",
+   "symbol": "htz",
+   "name": "Hertz Global Holdings, Inc Common Stock (Backpack Securities)",
+   "platforms": {
+    "solana": "HTZsLG4zqaNvWMwXSLHH3GG5KyJpKwpBRsKVdMG6hvzP"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "hertz-global-holdings-inc-coinbase-tokenized-stock",
+   "symbol": "htzc",
+   "name": "Hertz Global Holdings, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000002601c5c94f435da168"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "hertz-global-holdings-ondo-tokenized-stock",
+   "symbol": "htzon",
+   "name": "Hertz Global Holdings (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x7e95779d2d7b4a654a4ac80cb6423ae8998cf1e7",
+    "binance-smart-chain": "0xb18c6a83490dddbc9a83b011173b5b2fb5dc1272",
+    "solana": "QApMAZTHvfhX2dTDzM8AMyAHVyhmPVwj4oY8Jveondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "hertz-global-holdings-inc-astock",
+   "symbol": "ahtz",
+   "name": "Hertz Global Holdings Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x9b76297343f272481f23dd0bbd4f20a9a227b392",
+    "robinhood": "0x9b76297343f272481f23dd0bbd4f20a9a227b392",
+    "base": "0x9b76297343f272481f23dd0bbd4f20a9a227b392",
+    "ethereum": "0x9b76297343f272481f23dd0bbd4f20a9a227b392",
+    "monad": "0x9b76297343f272481f23dd0bbd4f20a9a227b392",
+    "binance-smart-chain": "0x9b76297343f272481f23dd0bbd4f20a9a227b392"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

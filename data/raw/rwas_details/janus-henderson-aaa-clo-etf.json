@@ -1,0 +1,78 @@
+{
+ "id": "janus-henderson-aaa-clo-etf",
+ "symbol": "jaaa",
+ "name": "Janus Henderson AAA CLO ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175010/thumb/dinari-logo-green-with-margin.png?1785402885",
+  "small": "https://coin-images.coingecko.com/coins/images/102175010/small/dinari-logo-green-with-margin.png?1785402885",
+  "large": "https://coin-images.coingecko.com/coins/images/102175010/large/dinari-logo-green-with-margin.png?1785402885"
+ },
+ "web_slug": "janus-henderson-aaa-clo-etf",
+ "tokens": [
+  {
+   "id": "janus-henderson-aaa-clo-etf-dinari-tokenized-etf",
+   "symbol": "jaaa",
+   "name": "Janus Henderson AAA CLO ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x52f8e40d08feeb24d2d3521dd147cd9788d630ce",
+    "base": "0x9e18093caf330b7aac61cf885909772dfb1cc566",
+    "arbitrum-one": "0xb4c9a47952b6beaeb8e675d22c0f9547ff8f5326",
+    "avalanche": "0x869d0329295c4a33076f2bbbd8147db44bc3356b"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "janus-henderson-aaa-clo-etf-ondo-tokenized-etf",
+   "symbol": "jaaaon",
+   "name": "Janus Henderson AAA CLO ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x219a1b27baa08d72fac836665a3b752f3c9acbbc",
+    "binance-smart-chain": "0x84719a1082ed487c7eeac7d69885e3cc2009ea78",
+    "solana": "KZtqx9BJbpcGY7vdzhqPXM3ECKChxE5YhXaDiwRondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "janus-henderson-aaa-clo-etf-rstock",
+   "symbol": "rjaaa",
+   "name": "Janus Henderson AAA CLO ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x61a55e1c3c68346ddf522a7226da7a6cc593e910",
+    "morph-l2": "0xda416df651a92fb5b159f7bd993e64f4fa99f9f7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "janus-henderson-aaa-clo-xstock",
+   "symbol": "jaaax",
+   "name": "Janus Henderson AAA CLO xStock",
+   "platforms": {
+    "arbitrum-one": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71",
+    "binance-smart-chain": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71",
+    "ethereum": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71",
+    "hyperevm": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71",
+    "ink": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71",
+    "optimistic-ethereum": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71",
+    "solana": "XsEYQJtVa51Ww3y28jV1FwheMgmDj8BpxYiCPThcLWW",
+    "the-open-network": "EQC6zbhyBSjeXTfW40s9tKncwhOtW4QgOQU_87dAa9PEFHcg",
+    "x-layer": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71",
+    "mantle": "0x3bf2e3be4a829bb3a5f5be450ae4c8eb3488da71"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T17:48:00Z"
+}

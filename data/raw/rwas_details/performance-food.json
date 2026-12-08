@@ -1,0 +1,49 @@
+{
+ "id": "performance-food",
+ "symbol": "pfgc",
+ "name": "Performance Food",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177904/thumb/finnhub_logo20260911-1-z0p647.png?1789121218",
+  "small": "https://coin-images.coingecko.com/coins/images/102177904/small/finnhub_logo20260911-1-z0p647.png?1789121218",
+  "large": "https://coin-images.coingecko.com/coins/images/102177904/large/finnhub_logo20260911-1-z0p647.png?1789121218"
+ },
+ "web_slug": "performance-food",
+ "tokens": [
+  {
+   "id": "performance-food-group-company-rstock",
+   "symbol": "rpfgc",
+   "name": "Performance Food Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x85b60ff8fd51974aafd9206257aec985eba02d72",
+    "morph-l2": "0xdbc850cc5221eda7286513e2f3692bfe3116dba2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "performance-food-xstock",
+   "symbol": "pfgcx",
+   "name": "Performance Food xStock",
+   "platforms": {
+    "arbitrum-one": "0xa77d88b4c383042b0c1dc4d72d9d2ab21e30d44a",
+    "binance-smart-chain": "0xa77d88b4c383042b0c1dc4d72d9d2ab21e30d44a",
+    "ethereum": "0xa77d88b4c383042b0c1dc4d72d9d2ab21e30d44a",
+    "hyperevm": "0xa77d88b4c383042b0c1dc4d72d9d2ab21e30d44a",
+    "ink": "0xa77d88b4c383042b0c1dc4d72d9d2ab21e30d44a",
+    "optimistic-ethereum": "0xa77d88b4c383042b0c1dc4d72d9d2ab21e30d44a",
+    "solana": "XsTnXvRqrDisLoYpLDUowPx2HLhd6p44ZAbEKyGsL3g",
+    "the-open-network": "EQABrSvA5t3BNWdQYdR3bUyzsjvqIYAMWhzkAZWrA7JwuuC9",
+    "x-layer": "0xa77d88b4c383042b0c1dc4d72d9d2ab21e30d44a",
+    "mantle": "0xa77d88b4c383042b0c1dc4d72d9d2ab21e30d44a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:54:20Z"
+}

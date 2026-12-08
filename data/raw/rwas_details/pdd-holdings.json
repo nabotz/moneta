@@ -1,0 +1,81 @@
+{
+ "id": "pdd-holdings",
+ "symbol": "pdd",
+ "name": "PDD Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71455/thumb/pddon_160x160.png?1767890129",
+  "small": "https://coin-images.coingecko.com/coins/images/71455/small/pddon_160x160.png?1767890129",
+  "large": "https://coin-images.coingecko.com/coins/images/71455/large/pddon_160x160.png?1767890129"
+ },
+ "web_slug": "pdd-holdings",
+ "tokens": [
+  {
+   "id": "pdd-holdings-ondo-tokenized",
+   "symbol": "pddon",
+   "name": "PDD Holdings (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xcc40965d3621362c3ee1dd946ba98d6a708ea86b",
+    "binance-smart-chain": "0xf3e82ea164cb344b2b11bad4c24b0ea4f7ba4714",
+    "solana": "PnjETBCLC318DRejo9cMQKAmET9PvW8AEFGWMNtondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "pdd-holdings-bstocks-tokenized-stock",
+   "symbol": "pddb",
+   "name": "PDD Holdings (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x95b0409679b55c31772daa2fb4bee7b125b77521"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "pdd-holdings-rstock",
+   "symbol": "rpdd",
+   "name": "PDD Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7db0fb8a82a05929df12a952ee2fd55714d0f650",
+    "morph-l2": "0xbf58b8f0da282e5de81896d5214c7eacd2af21ea"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "pdd-holdings-inc-coinbase-tokenized-stock",
+   "symbol": "pddc",
+   "name": "PDD Holdings Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000c8a7223510467d8563"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "pdd-holdings-dinari-tokenized-stock",
+   "symbol": "pdd",
+   "name": "PDD Holdings (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x3a14bc97983e585f90d9bde7653ad31cff21821c",
+    "base": "0xd311c4e1ed03b65a6b4ce988ec3d1f8629c47a9c",
+    "arbitrum-one": "0xfa3441e0485487835bacdb49bc5670f88de9623e",
+    "avalanche": "0x3a14bc97983e585f90d9bde7653ad31cff21821c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

@@ -1,0 +1,77 @@
+{
+ "id": "lululemon",
+ "symbol": "lulu",
+ "name": "Lululemon Athletica",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176927/thumb/LULU.png?1789035585",
+  "small": "https://coin-images.coingecko.com/coins/images/102176927/small/LULU.png?1789035585",
+  "large": "https://coin-images.coingecko.com/coins/images/102176927/large/LULU.png?1789035585"
+ },
+ "web_slug": "lululemon",
+ "tokens": [
+  {
+   "id": "lululemon-robinhood-tokenized-stock",
+   "symbol": "lulu",
+   "name": "Lululemon • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x4e62068525ab11fe768e29dfd00ef909b9803016"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "lululemon-athletica-inc-backpack-securities",
+   "symbol": "lulu",
+   "name": "lululemon athletica inc. (Backpack Securities)",
+   "platforms": {
+    "solana": "LULUmT9VMttkfAJE236LXJcYJ2tTP7nunrSWR5G1BdS"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "lululemon-athletica-inc-rstock",
+   "symbol": "rlulu",
+   "name": "lululemon Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x522df239153e8c1aa2b5d291ee04cf2232b84120",
+    "morph-l2": "0xfc50d8414f09e22767cb01bdba446ad4d6686dcd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "lululemon-xstock",
+   "symbol": "lulux",
+   "name": "lululemon xStock",
+   "platforms": {
+    "ethereum": "0x847deb9c78fb00319bc7a006dff729c11428e537",
+    "solana": "XsDmtC5EpfzJoCzDN2SJP98xpCsSR2CqdZauJSvHNXT"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "lululemon-athletica-inc-coinbase-tokenized-stock",
+   "symbol": "luluc",
+   "name": "lululemon athletica inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000989dc22d3656717734"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

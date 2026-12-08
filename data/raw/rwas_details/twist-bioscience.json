@@ -1,0 +1,50 @@
+{
+ "id": "twist-bioscience",
+ "symbol": "twst",
+ "name": "Twist Bioscience",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179923/thumb/twston.png?1793357468",
+  "small": "https://coin-images.coingecko.com/coins/images/102179923/small/twston.png?1793357468",
+  "large": "https://coin-images.coingecko.com/coins/images/102179923/large/twston.png?1793357468"
+ },
+ "web_slug": "twist-bioscience",
+ "tokens": [
+  {
+   "id": "twist-bioscience-ondo-tokenized",
+   "symbol": "twston",
+   "name": "Twist Bioscience (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x9ba8789ab8a3ad1502814c375f0b18a03fc3634e",
+    "binance-smart-chain": "0x820f09c2ebe7852e14a1310008bf7af4d29d4f09",
+    "solana": "U3wHHv4MXUc3W3zpSfMhSLSjopQCJXqFjkuRUSaondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "twist-bioscience-xstock",
+   "symbol": "twstx",
+   "name": "Twist Bioscience xStock",
+   "platforms": {
+    "arbitrum-one": "0x04ee5c38ceb66133f7ec01401a7673b6475e950d",
+    "binance-smart-chain": "0x04ee5c38ceb66133f7ec01401a7673b6475e950d",
+    "ethereum": "0x04ee5c38ceb66133f7ec01401a7673b6475e950d",
+    "hyperevm": "0x04ee5c38ceb66133f7ec01401a7673b6475e950d",
+    "ink": "0x04ee5c38ceb66133f7ec01401a7673b6475e950d",
+    "optimistic-ethereum": "0x04ee5c38ceb66133f7ec01401a7673b6475e950d",
+    "solana": "XsMAsw5BADYr3m19HhYeXrG1qAieeP75DT8tKn42DFA",
+    "the-open-network": "EQDl1FhJPMlAPE8hpxtoJF5oa5mL-TjQW522Ki5owbZ-q3Hn",
+    "x-layer": "0x04ee5c38ceb66133f7ec01401a7673b6475e950d",
+    "mantle": "0x04ee5c38ceb66133f7ec01401a7673b6475e950d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:30Z"
+}

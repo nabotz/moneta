@@ -1,0 +1,43 @@
+{
+ "id": "nakamoto",
+ "symbol": "naka",
+ "name": "Nakamoto",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175087/thumb/dinari-logo-green-with-margin.png?1785403158",
+  "small": "https://coin-images.coingecko.com/coins/images/102175087/small/dinari-logo-green-with-margin.png?1785403158",
+  "large": "https://coin-images.coingecko.com/coins/images/102175087/large/dinari-logo-green-with-margin.png?1785403158"
+ },
+ "web_slug": "nakamoto",
+ "tokens": [
+  {
+   "id": "nakamoto-dinari-tokenized-stock",
+   "symbol": "naka",
+   "name": "Nakamoto (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xbd10df28b5f1956615536e0ff5eb9c65b232f8d9",
+    "base": "0x06dccf8014a74362f5a7858e6b2efcd32dcdb53e",
+    "arbitrum-one": "0xd235153f9b7144c6d86615070b64f2b1a2012e36",
+    "avalanche": "0xbd10df28b5f1956615536e0ff5eb9c65b232f8d9"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "nakamoto-rstock",
+   "symbol": "rnaka",
+   "name": "Nakamoto Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x79f25c7e64a2016ac905da30bc87380dff07b875",
+    "morph-l2": "0x38156ec07e3a57d285ce3c8c037962f281b0ba81"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:20Z"
+}

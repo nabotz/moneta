@@ -1,0 +1,48 @@
+{
+ "id": "alnylam-pharmaceuticals",
+ "symbol": "alny",
+ "name": "Alnylam Pharmaceuticals",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177561/thumb/bc84b701c57d0a2e3420dd8fa3924342.png?1789118324",
+  "small": "https://coin-images.coingecko.com/coins/images/102177561/small/bc84b701c57d0a2e3420dd8fa3924342.png?1789118324",
+  "large": "https://coin-images.coingecko.com/coins/images/102177561/large/bc84b701c57d0a2e3420dd8fa3924342.png?1789118324"
+ },
+ "web_slug": "alnylam-pharmaceuticals",
+ "tokens": [
+  {
+   "id": "alnylam-pharmaceuticals-rstock",
+   "symbol": "ralny",
+   "name": "Alnylam Pharmaceuticals Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1077823029d0664668e969b276fb989ae95bdc50"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "alnylam-pharmaceuticals-xstock",
+   "symbol": "alnyx",
+   "name": "Alnylam Pharmaceuticals xStock",
+   "platforms": {
+    "arbitrum-one": "0x9ce59fc950eda062492ceca15f2a13467fc388fe",
+    "binance-smart-chain": "0x9ce59fc950eda062492ceca15f2a13467fc388fe",
+    "ethereum": "0x9ce59fc950eda062492ceca15f2a13467fc388fe",
+    "hyperevm": "0x9ce59fc950eda062492ceca15f2a13467fc388fe",
+    "ink": "0x9ce59fc950eda062492ceca15f2a13467fc388fe",
+    "optimistic-ethereum": "0x9ce59fc950eda062492ceca15f2a13467fc388fe",
+    "solana": "Xs1asXCeRWVFLE3mun2UZhaY9VEDYfyjUhp5mjkjX7b",
+    "the-open-network": "EQA5p8SJaL394sD9JS8bIDnVAt6J4A-rPE3Xiwrbonr48Yej",
+    "x-layer": "0x9ce59fc950eda062492ceca15f2a13467fc388fe",
+    "mantle": "0x9ce59fc950eda062492ceca15f2a13467fc388fe"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T10:51:10Z"
+}

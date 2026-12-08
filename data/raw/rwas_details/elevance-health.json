@@ -1,0 +1,62 @@
+{
+ "id": "elevance-health",
+ "symbol": "elv",
+ "name": "Elevance Health",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177413/thumb/ELV.png?1789117836",
+  "small": "https://coin-images.coingecko.com/coins/images/102177413/small/ELV.png?1789117836",
+  "large": "https://coin-images.coingecko.com/coins/images/102177413/large/ELV.png?1789117836"
+ },
+ "web_slug": "elevance-health",
+ "tokens": [
+  {
+   "id": "elevance-health-rstock",
+   "symbol": "relv",
+   "name": "Elevance Health Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa4bd0832e853e36801b32341040a4d5a4b17b450",
+    "morph-l2": "0x8a04888f2efbe7f9e704df0f311aa188d9f1a34b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "elevance-health-xstock",
+   "symbol": "elvx",
+   "name": "Elevance Health xStock",
+   "platforms": {
+    "arbitrum-one": "0x7e495deac439596903374651122dc3c0508b075c",
+    "binance-smart-chain": "0x7e495deac439596903374651122dc3c0508b075c",
+    "ethereum": "0x7e495deac439596903374651122dc3c0508b075c",
+    "hyperevm": "0x7e495deac439596903374651122dc3c0508b075c",
+    "ink": "0x7e495deac439596903374651122dc3c0508b075c",
+    "optimistic-ethereum": "0x7e495deac439596903374651122dc3c0508b075c",
+    "solana": "XsJbC4TFupSLpxNwsfq9o1BB5tdTT7eZ3YNerVvE49H",
+    "the-open-network": "EQCsMIqMQauIkZE9MdS6tN8Y9mS0hZml_PfY1W_VZn6R57DA",
+    "x-layer": "0x7e495deac439596903374651122dc3c0508b075c",
+    "mantle": "0x7e495deac439596903374651122dc3c0508b075c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "elevance-health-stove-tokenized-stock",
+   "symbol": "elvs",
+   "name": "Elevance Health (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x97fa1d833f9918735eba53e1d391e3b46bb4d09d",
+    "binance-smart-chain": "0x902e1a2e833a9672ff1c86a69a4e82b52332fb03"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T14:38:20Z"
+}

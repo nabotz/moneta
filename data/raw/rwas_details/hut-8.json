@@ -1,0 +1,69 @@
+{
+ "id": "hut-8",
+ "symbol": "hut",
+ "name": "Hut 8",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173872/thumb/huton_160x160.png?1781494386",
+  "small": "https://coin-images.coingecko.com/coins/images/102173872/small/huton_160x160.png?1781494386",
+  "large": "https://coin-images.coingecko.com/coins/images/102173872/large/huton_160x160.png?1781494386"
+ },
+ "web_slug": "hut-8",
+ "tokens": [
+  {
+   "id": "hut-8-ondo-tokenized",
+   "symbol": "huton",
+   "name": "Hut 8 (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xdf3f2315d124f7f8b714ba031d6e69aa16a61fa2",
+    "binance-smart-chain": "0x3a82f1c847cc55e52e597fd81c63a812c6722541",
+    "solana": "f7iz4BQsnjw95EUyFiBKAnKgo7oBrycfzQdtmDwondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "hut-8-dinari-tokenized-stock",
+   "symbol": "hut",
+   "name": "Hut 8 (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x47db0ac0d6ad7765007f983184b12ae137f8ccac",
+    "base": "0x0400373ea12d84f578b8ab2c21556645333cc312",
+    "arbitrum-one": "0x808167ea744e02c6fec3f56636d19f3448b72981",
+    "avalanche": "0xff86288a6cfab16f6eab36e816ca72a134ba7ac4"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "hut-8-corp-rstock",
+   "symbol": "rhut",
+   "name": "Hut 8 Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5143b7e0ce8a8d4a974b36870566b3c282c4aafb",
+    "morph-l2": "0x13ca8c2708b8f0e024ce63fad92e1b1ae2553850"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "hut-8-corp-coinbase-tokenized-stock",
+   "symbol": "hutc",
+   "name": "Hut 8 Corp. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000006ee1c139a723872e09"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

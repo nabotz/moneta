@@ -1,0 +1,29 @@
+{
+ "id": "ishares-us-equity-factor-rotation-active-etf",
+ "symbol": "dynf",
+ "name": "iShares US Equity Factor Rotation Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173885/thumb/dynfon_160x160.png?1781494423",
+  "small": "https://coin-images.coingecko.com/coins/images/102173885/small/dynfon_160x160.png?1781494423",
+  "large": "https://coin-images.coingecko.com/coins/images/102173885/large/dynfon_160x160.png?1781494423"
+ },
+ "web_slug": "ishares-us-equity-factor-rotation-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-us-equity-factor-rotation-active-etf-ondo-tokenized",
+   "symbol": "dynfon",
+   "name": "iShares US Equity Factor Rotation Active ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa32847395b007ee4a40407e3dd2f8f9bf56ca6ab",
+    "binance-smart-chain": "0x96a1b43c8146e6d1f6e66b226a3c520cbe3d8a50",
+    "solana": "g7vMfs5FrR8JjieeGC3c9sJaYPp4G3jGPfF4tkyondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T09:00:30Z"
+}

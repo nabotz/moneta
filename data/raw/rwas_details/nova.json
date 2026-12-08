@@ -1,0 +1,42 @@
+{
+ "id": "nova",
+ "symbol": "nvmi",
+ "name": "Nova",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173841/thumb/nvmion_160x160.png?1781494611",
+  "small": "https://coin-images.coingecko.com/coins/images/102173841/small/nvmion_160x160.png?1781494611",
+  "large": "https://coin-images.coingecko.com/coins/images/102173841/large/nvmion_160x160.png?1781494611"
+ },
+ "web_slug": "nova",
+ "tokens": [
+  {
+   "id": "nova-ondo-tokenized",
+   "symbol": "nvmion",
+   "name": "Nova (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x80d04221ec124850c4b9ba8f625b9a12ad609200",
+    "binance-smart-chain": "0x8a5f83a4b3ad2b9604f53c4ddf8dce1329f9d433",
+    "solana": "nupQ2BuCfoVeCHVLRDhTjLJanaf5cxZ81KVFqs6ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "nova-ltd-rstock",
+   "symbol": "rnvmi",
+   "name": "Nova Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x10ac3382fefde6d286cbac5e99278a1fb6fc39c9",
+    "morph-l2": "0x7dcdb23119be7531691c43f42ed364b68aeb7add"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T13:09:30Z"
+}

@@ -1,0 +1,111 @@
+{
+ "id": "take-two-interactive-software",
+ "symbol": "ttwo",
+ "name": "Take-Two Interactive Software",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175225/thumb/backpack_securities.png?1788858675",
+  "small": "https://coin-images.coingecko.com/coins/images/102175225/small/backpack_securities.png?1788858675",
+  "large": "https://coin-images.coingecko.com/coins/images/102175225/large/backpack_securities.png?1788858675"
+ },
+ "web_slug": "take-two-interactive-software",
+ "tokens": [
+  {
+   "id": "take-two-interactive-software-backpack-securities",
+   "symbol": "ttwo",
+   "name": "Take-Two Interactive Software (Backpack Securities)",
+   "platforms": {
+    "solana": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "take-two-interactive-software-robinhood-tokenized-stock",
+   "symbol": "ttwo",
+   "name": "Take-Two Interactive Software • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x5e81213613b6b86eab4c6c50d718d34359459786"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "take-two-interactive-software-bstocks-tokenized-stock",
+   "symbol": "ttwob",
+   "name": "Take-Two Interactive Software (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x253905a715d855c99661edc73261134eded405be"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "take-two-interactive-software-inc-coinbase-tokenized-stock",
+   "symbol": "ttwoc",
+   "name": "Take-Two Interactive Software, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000f720c26062bc3067da"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "take-two-interactive-software-rstock",
+   "symbol": "rttwo",
+   "name": "Take-Two Interactive Software Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x060b5785d6a69bec0a043be8632537e9f6f338d6",
+    "morph-l2": "0x122fd501d5809a738e00e75c09a69ebf6ffafae1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "take-two-interactive-software-xstock",
+   "symbol": "ttwox",
+   "name": "Take-Two Interactive Software xStock",
+   "platforms": {
+    "arbitrum-one": "0x3234421fa54ddf0eb750ae04680cc0c4d2de2721",
+    "binance-smart-chain": "0x3234421fa54ddf0eb750ae04680cc0c4d2de2721",
+    "ethereum": "0x3234421fa54ddf0eb750ae04680cc0c4d2de2721",
+    "hyperevm": "0x3234421fa54ddf0eb750ae04680cc0c4d2de2721",
+    "ink": "0x3234421fa54ddf0eb750ae04680cc0c4d2de2721",
+    "optimistic-ethereum": "0x3234421fa54ddf0eb750ae04680cc0c4d2de2721",
+    "solana": "XssvmC28hqLgtT5kf8R8eAv3mejy4XftJ6MXB8QywTa",
+    "the-open-network": "EQA5ijFs4C-CBCdQ5ORlSKkQu11UQhrk4-GVUDH8Q-wYdMiW",
+    "x-layer": "0x3234421fa54ddf0eb750ae04680cc0c4d2de2721",
+    "mantle": "0x3234421fa54ddf0eb750ae04680cc0c4d2de2721"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "take-two-interactive-software-ondo-tokenized-stock",
+   "symbol": "ttwoon",
+   "name": "Take-Two Interactive Software (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x6c190f0b8f7525244c6dcf0363a1241a99509101",
+    "binance-smart-chain": "0xf095607f8ab6f8f813a1f93f70047ec2f0a8bd85",
+    "solana": "MM2WKTU2eNP2pwafKAhcPhWXjcPqrNtTodcND4Yondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

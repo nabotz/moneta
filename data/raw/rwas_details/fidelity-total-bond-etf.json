@@ -1,0 +1,31 @@
+{
+ "id": "fidelity-total-bond-etf",
+ "symbol": "fbnd",
+ "name": "Fidelity Total Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175140/thumb/dinari-logo-green-with-margin.png?1785403345",
+  "small": "https://coin-images.coingecko.com/coins/images/102175140/small/dinari-logo-green-with-margin.png?1785403345",
+  "large": "https://coin-images.coingecko.com/coins/images/102175140/large/dinari-logo-green-with-margin.png?1785403345"
+ },
+ "web_slug": "fidelity-total-bond-etf",
+ "tokens": [
+  {
+   "id": "fidelity-total-bond-etf-dinari-tokenized-etf",
+   "symbol": "fbnd",
+   "name": "Fidelity Total Bond ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x2c5c46fce70e366f8255ed2725b7f988b8433aec",
+    "base": "0x2c5c46fce70e366f8255ed2725b7f988b8433aec",
+    "arbitrum-one": "0x2c5c46fce70e366f8255ed2725b7f988b8433aec",
+    "avalanche": "0x2c5c46fce70e366f8255ed2725b7f988b8433aec",
+    "hyperevm": "0x2c5c46fce70e366f8255ed2725b7f988b8433aec"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-10-14T18:04:50Z"
+}

@@ -1,0 +1,101 @@
+{
+ "id": "direxion-daily-semi-bear-3x-etf",
+ "symbol": "soxs",
+ "name": "Direxion Daily Semi Bear 3X ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175191/thumb/SOXSB.png?1785458477",
+  "small": "https://coin-images.coingecko.com/coins/images/102175191/small/SOXSB.png?1785458477",
+  "large": "https://coin-images.coingecko.com/coins/images/102175191/large/SOXSB.png?1785458477"
+ },
+ "web_slug": "direxion-daily-semi-bear-3x-etf",
+ "tokens": [
+  {
+   "id": "direxion-semiconductor-bear-3x-etf-bstocks-tokenized-stock",
+   "symbol": "soxsb",
+   "name": "Direxion Semiconductor Bear 3X ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0xe28cd11c99af2df76bb8ada4cd0ef3904378280f"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "direxion-daily-semiconductor-bear-3x-shares-etf-rstock",
+   "symbol": "rsoxs",
+   "name": "Direxion Daily Semi Bear 3X ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x99e46324f2dbeddff40c6ccb1c10434b3c0cffd7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "direxion-daily-semi-bear-3x-etf-ondo-tokenized",
+   "symbol": "soxson",
+   "name": "Direxion Daily Semi Bear 3X ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x01eb2ee6ec05c304666210133b762088ff9965ac",
+    "binance-smart-chain": "0x335dd4112704f108b5ddd8f8a44bd9ed68522a80",
+    "solana": "ivnSAcjCqEtWYTKFbqYe8YoqRZqCBfT4BGP5G1nondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "direxion-daily-semiconductor-bear-3x-etf-dinari-tokenized-etf",
+   "symbol": "soxs",
+   "name": "Direxion Daily Semiconductor Bear 3X ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xc915b443261fc04cedbb3252d4b1d3c8785d7aed",
+    "base": "0xe07ad7ff472613d0bfd05e3456dd944be1d1c98b",
+    "arbitrum-one": "0x30cce6b905c8c3a78c6f8bd2e394c1f52c7d4cb6",
+    "avalanche": "0x5013413e2224c26a9f4d1f94c0ae99debfbc54ef"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "direxion-daily-semiconductor-bear-3x-etf-backpack-securities",
+   "symbol": "soxs",
+   "name": "Direxion Daily Semiconductor Bear 3X ETF (Backpack Securities)",
+   "platforms": {
+    "solana": "SoXSQS1y1d8UFUhJVr1WU9yUH5wnmok39GfRjASTnT4"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "3x-short-semiconductor-etf-xstock",
+   "symbol": "soxsx",
+   "name": "3x Short Semiconductor ETF xStock",
+   "platforms": {
+    "arbitrum-one": "0x0782a5fae365eba67a6f6b688e415211c618f8d4",
+    "binance-smart-chain": "0x0782a5fae365eba67a6f6b688e415211c618f8d4",
+    "ethereum": "0x0782a5fae365eba67a6f6b688e415211c618f8d4",
+    "hyperevm": "0x0782a5fae365eba67a6f6b688e415211c618f8d4",
+    "ink": "0x0782a5fae365eba67a6f6b688e415211c618f8d4",
+    "mantle": "0x0782a5fae365eba67a6f6b688e415211c618f8d4",
+    "optimistic-ethereum": "0x0782a5fae365eba67a6f6b688e415211c618f8d4",
+    "solana": "XsCucuUESBi3ZjRxmjwUzGYuf6ZrtZDUvK6XhRA4RR3",
+    "the-open-network": "EQBtK-4mVklU1q_aI8sPxa5t11O-293mrb8M1bhnnDrWxB6t",
+    "x-layer": "0x0782a5fae365eba67a6f6b688e415211c618f8d4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "sphere-entertainment",
+ "symbol": "sphr",
+ "name": "Sphere Entertainment",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176921/thumb/sphr_%281%29.png?1789034626",
+  "small": "https://coin-images.coingecko.com/coins/images/102176921/small/sphr_%281%29.png?1789034626",
+  "large": "https://coin-images.coingecko.com/coins/images/102176921/large/sphr_%281%29.png?1789034626"
+ },
+ "web_slug": "sphere-entertainment",
+ "tokens": [
+  {
+   "id": "sphere-entertainment-co-backpack-securities",
+   "symbol": "sphr",
+   "name": "Sphere Entertainment Co. (Backpack Securities)",
+   "platforms": {
+    "solana": "SPHRp8cZaSQBTp1KMNP4V1X821SXhXWt4Q2yLdyHzju"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

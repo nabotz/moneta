@@ -1,0 +1,30 @@
+{
+ "id": "amentum-holdings",
+ "symbol": "amtm",
+ "name": "Amentum Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175150/thumb/dinari-logo-green-with-margin.png?1785403380",
+  "small": "https://coin-images.coingecko.com/coins/images/102175150/small/dinari-logo-green-with-margin.png?1785403380",
+  "large": "https://coin-images.coingecko.com/coins/images/102175150/large/dinari-logo-green-with-margin.png?1785403380"
+ },
+ "web_slug": "amentum-holdings",
+ "tokens": [
+  {
+   "id": "amentum-holdings-dinari-tokenized-stock",
+   "symbol": "amtm",
+   "name": "Amentum Holdings (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x0583edfff1106dd843417b2e8fcffb64e02e96f9",
+    "base": "0x3f4364a3b35df9df12a5fb84b7692ea3df283250",
+    "arbitrum-one": "0x5a77defb2337f23e664469a09d77869c3baf2665",
+    "avalanche": "0xb98f1826493b7888f9234fd0630247abfadf1eb1"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:50Z"
+}

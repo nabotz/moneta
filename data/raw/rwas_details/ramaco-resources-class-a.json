@@ -1,0 +1,53 @@
+{
+ "id": "ramaco-resources-class-a",
+ "symbol": "metc",
+ "name": "Ramaco Resources Class A",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178350/thumb/ramaco.png?1789380536",
+  "small": "https://coin-images.coingecko.com/coins/images/102178350/small/ramaco.png?1789380536",
+  "large": "https://coin-images.coingecko.com/coins/images/102178350/large/ramaco.png?1789380536"
+ },
+ "web_slug": "ramaco-resources-class-a",
+ "tokens": [
+  {
+   "id": "ramaco-resources-inc-astock",
+   "symbol": "ametc",
+   "name": "Ramaco Resources Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x297df276f30a22c1f94eab7daf1e280e54bc439a",
+    "robinhood": "0x297df276f30a22c1f94eab7daf1e280e54bc439a",
+    "base": "0x297df276f30a22c1f94eab7daf1e280e54bc439a",
+    "ethereum": "0x297df276f30a22c1f94eab7daf1e280e54bc439a",
+    "monad": "0x297df276f30a22c1f94eab7daf1e280e54bc439a",
+    "binance-smart-chain": "0x297df276f30a22c1f94eab7daf1e280e54bc439a"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "ramaco-resources-xstock",
+   "symbol": "metcx",
+   "name": "Ramaco Resources xStock",
+   "platforms": {
+    "arbitrum-one": "0xc8c119606d13c780840b8ce48ed4ad8f3bde42f5",
+    "binance-smart-chain": "0xc8c119606d13c780840b8ce48ed4ad8f3bde42f5",
+    "ethereum": "0xc8c119606d13c780840b8ce48ed4ad8f3bde42f5",
+    "hyperevm": "0xc8c119606d13c780840b8ce48ed4ad8f3bde42f5",
+    "ink": "0xc8c119606d13c780840b8ce48ed4ad8f3bde42f5",
+    "mantle": "0xc8c119606d13c780840b8ce48ed4ad8f3bde42f5",
+    "optimistic-ethereum": "0xc8c119606d13c780840b8ce48ed4ad8f3bde42f5",
+    "solana": "Xs2UKGPTD9S19rXkSqwJ6ufxAtuCU9Ww3wQumk9MvCn",
+    "the-open-network": "EQCyBWjTCqNWV4QjbJC_UbEX_2HnPPP01Cyz91SEXLPY8-sC",
+    "x-layer": "0xc8c119606d13c780840b8ce48ed4ad8f3bde42f5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:40Z"
+}

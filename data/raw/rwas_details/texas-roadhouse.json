@@ -1,0 +1,49 @@
+{
+ "id": "texas-roadhouse",
+ "symbol": "txrh",
+ "name": "Texas Roadhouse",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178045/thumb/finnhub_logo20260911-1-enal2n.png?1789121650",
+  "small": "https://coin-images.coingecko.com/coins/images/102178045/small/finnhub_logo20260911-1-enal2n.png?1789121650",
+  "large": "https://coin-images.coingecko.com/coins/images/102178045/large/finnhub_logo20260911-1-enal2n.png?1789121650"
+ },
+ "web_slug": "texas-roadhouse",
+ "tokens": [
+  {
+   "id": "texas-roadhouse-inc-rstock",
+   "symbol": "rtxrh",
+   "name": "Texas Roadhouse Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xca81990dbcfe2b22a0df74d85881242a307db0bf",
+    "morph-l2": "0x75df029993dc370c84a3e4978f1ace829fc00b74"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "texas-roadhouse-xstock",
+   "symbol": "txrhx",
+   "name": "Texas Roadhouse xStock",
+   "platforms": {
+    "arbitrum-one": "0x013678d2039f27ac8531dd994411b6f6c502d889",
+    "binance-smart-chain": "0x013678d2039f27ac8531dd994411b6f6c502d889",
+    "ethereum": "0x013678d2039f27ac8531dd994411b6f6c502d889",
+    "hyperevm": "0x013678d2039f27ac8531dd994411b6f6c502d889",
+    "ink": "0x013678d2039f27ac8531dd994411b6f6c502d889",
+    "mantle": "0x013678d2039f27ac8531dd994411b6f6c502d889",
+    "optimistic-ethereum": "0x013678d2039f27ac8531dd994411b6f6c502d889",
+    "solana": "XsWFY8Ems96uFPnZJ1NwXsqeH6bczLQDDvvvab14crQ",
+    "the-open-network": "EQDMonYU9C2RMBrVgFq89UtaEkB8o2bjeb8r6U03U_xEUwsS",
+    "x-layer": "0x013678d2039f27ac8531dd994411b6f6c502d889"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-13T18:58:30Z"
+}

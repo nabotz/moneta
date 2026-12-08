@@ -1,0 +1,81 @@
+{
+ "id": "strategy-pp-variable",
+ "symbol": "strc",
+ "name": "Strategy PP Variable",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71033/thumb/Ticker_STRCx__Company_Name_Strategy_PP_Variable__size_200x200.png?1765380234",
+  "small": "https://coin-images.coingecko.com/coins/images/71033/small/Ticker_STRCx__Company_Name_Strategy_PP_Variable__size_200x200.png?1765380234",
+  "large": "https://coin-images.coingecko.com/coins/images/71033/large/Ticker_STRCx__Company_Name_Strategy_PP_Variable__size_200x200.png?1765380234"
+ },
+ "web_slug": "strategy-pp-variable",
+ "tokens": [
+  {
+   "id": "strategy-pp-variable-xstock",
+   "symbol": "strcx",
+   "name": "Strategy PP Variable xStock",
+   "platforms": {
+    "ethereum": "0x1aad217b8f78dba5e6693460e8470f8b1a3977f3",
+    "solana": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "strategy-stretch-preferred-ondo-tokenized",
+   "symbol": "strcon",
+   "name": "Strategy Stretch Preferred (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xecabe1ff8a9e1dc55899cf58dac8497ece5ae84c",
+    "binance-smart-chain": "0x71e9dc9debc18650bd2342b93623b88c2ad00c89",
+    "solana": "y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "strategy-inc-var-rt-ser-a-perp-stretch-preferred-stk-rstock",
+   "symbol": "rstrc",
+   "name": "Strategy PP Variable Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x04586dc15d791a9bc918f7183f0f1a3d490773c3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "strategy-stretch-preferred-dinari-tokenized-stock",
+   "symbol": "strc",
+   "name": "Strategy Stretch Preferred (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf583fbd1938f080ef0310e1a86ac42b50cad56d9",
+    "base": "0xca47fa9f4c55a8c2c83bfb872fd18d3c656795cf",
+    "arbitrum-one": "0x33075fa787ef4e319edd470cf00f2a3d04f3048f",
+    "avalanche": "0xa0242929502ad4c953f8aab811440cefac99f9c8"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "strategy-stretch-preferred-stock-backpack-securities",
+   "symbol": "strc",
+   "name": "Strategy Stretch Preferred Stock (Backpack Securities)",
+   "platforms": {
+    "solana": "STRCfnmWSabEJzhJdT1zNYv1Aub82Zf1JqeyzCHCsPT"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:20Z"
+}

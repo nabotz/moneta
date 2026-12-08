@@ -1,0 +1,49 @@
+{
+ "id": "ecolab",
+ "symbol": "ecl",
+ "name": "Ecolab",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177450/thumb/ECL.png?1789117957",
+  "small": "https://coin-images.coingecko.com/coins/images/102177450/small/ECL.png?1789117957",
+  "large": "https://coin-images.coingecko.com/coins/images/102177450/large/ECL.png?1789117957"
+ },
+ "web_slug": "ecolab",
+ "tokens": [
+  {
+   "id": "ecolab-rstock",
+   "symbol": "recl",
+   "name": "Ecolab Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x78614a21e8751e68fe4df62d33a452106b7ab998",
+    "morph-l2": "0x9dd7b87f3d8a76cd0632c6c8b52f1b9cfce1b581"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ecolab-xstock",
+   "symbol": "eclx",
+   "name": "Ecolab xStock",
+   "platforms": {
+    "arbitrum-one": "0xe3b2e4a76489d00905c48794a383b5c7ddd35a34",
+    "binance-smart-chain": "0xe3b2e4a76489d00905c48794a383b5c7ddd35a34",
+    "ethereum": "0xe3b2e4a76489d00905c48794a383b5c7ddd35a34",
+    "hyperevm": "0xe3b2e4a76489d00905c48794a383b5c7ddd35a34",
+    "ink": "0xe3b2e4a76489d00905c48794a383b5c7ddd35a34",
+    "optimistic-ethereum": "0xe3b2e4a76489d00905c48794a383b5c7ddd35a34",
+    "solana": "XsPPAW5wuUa1ALN1NstEkUAajbwycXTRxtWoLfFriy4",
+    "the-open-network": "EQDJwpzXEJrnGO322041SzZ5cU2uVqs68TddBKrmdfhi5lrt",
+    "x-layer": "0xe3b2e4a76489d00905c48794a383b5c7ddd35a34",
+    "mantle": "0xe3b2e4a76489d00905c48794a383b5c7ddd35a34"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-06T15:01:50Z"
+}

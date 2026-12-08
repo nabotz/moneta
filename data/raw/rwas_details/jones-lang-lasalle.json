@@ -1,0 +1,49 @@
+{
+ "id": "jones-lang-lasalle",
+ "symbol": "jll",
+ "name": "Jones Lang LaSalle",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177974/thumb/finnhub_logo20260911-1-s12cfw.png?1789121433",
+  "small": "https://coin-images.coingecko.com/coins/images/102177974/small/finnhub_logo20260911-1-s12cfw.png?1789121433",
+  "large": "https://coin-images.coingecko.com/coins/images/102177974/large/finnhub_logo20260911-1-s12cfw.png?1789121433"
+ },
+ "web_slug": "jones-lang-lasalle",
+ "tokens": [
+  {
+   "id": "jones-lang-lasalle-incorporated-rstock",
+   "symbol": "rjll",
+   "name": "Jones Lang LaSalle Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6ccd526f0ffd14703565f6669330b6c14a87ff8d",
+    "morph-l2": "0xd770872754150d98fe0d6bbe0f3020e657694f04"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "jones-lang-lasalle-xstock",
+   "symbol": "jllx",
+   "name": "Jones Lang LaSalle xStock",
+   "platforms": {
+    "arbitrum-one": "0x958cde73ca93020050c6eb8677b98c141bb575b2",
+    "binance-smart-chain": "0x958cde73ca93020050c6eb8677b98c141bb575b2",
+    "ethereum": "0x958cde73ca93020050c6eb8677b98c141bb575b2",
+    "hyperevm": "0x958cde73ca93020050c6eb8677b98c141bb575b2",
+    "ink": "0x958cde73ca93020050c6eb8677b98c141bb575b2",
+    "optimistic-ethereum": "0x958cde73ca93020050c6eb8677b98c141bb575b2",
+    "solana": "Xs8YQm9hLMTcTVSdPwBDLTFLpbcyxYBG4SGPXRp5s2y",
+    "the-open-network": "EQBq7Lxon4YlKqYDkrDGvnZuQJtqoWDXxcTwBVStENihand7",
+    "x-layer": "0x958cde73ca93020050c6eb8677b98c141bb575b2",
+    "mantle": "0x958cde73ca93020050c6eb8677b98c141bb575b2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-29T11:41:50Z"
+}

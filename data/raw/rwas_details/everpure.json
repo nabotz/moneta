@@ -1,0 +1,60 @@
+{
+ "id": "everpure",
+ "symbol": "p",
+ "name": "Everpure",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176307/thumb/Px.png?1787822475",
+  "small": "https://coin-images.coingecko.com/coins/images/102176307/small/Px.png?1787822475",
+  "large": "https://coin-images.coingecko.com/coins/images/102176307/large/Px.png?1787822475"
+ },
+ "web_slug": "everpure",
+ "tokens": [
+  {
+   "id": "everpure-robinhood-tokenized-stock",
+   "symbol": "p",
+   "name": "Everpure • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x1cdad396db64bda184d5182a97dd9b3c62100b7d"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "everpure-xstock",
+   "symbol": "px",
+   "name": "Everpure xStock",
+   "platforms": {
+    "arbitrum-one": "0x982b371bf69683065f2a32a4cf785751272aba9d",
+    "binance-smart-chain": "0x982b371bf69683065f2a32a4cf785751272aba9d",
+    "ethereum": "0x982b371bf69683065f2a32a4cf785751272aba9d",
+    "hyperevm": "0x982b371bf69683065f2a32a4cf785751272aba9d",
+    "ink": "0x982b371bf69683065f2a32a4cf785751272aba9d",
+    "optimistic-ethereum": "0x982b371bf69683065f2a32a4cf785751272aba9d",
+    "solana": "XsqSsaDYsEAFwRwcwchPc9J1zX21VtHiXGJjFt5Ph5t",
+    "the-open-network": "EQDwxwf1If6qhQi8HHJzGVZVp_gfZ5LTSDIl6bgBaUWiytIl",
+    "x-layer": "0x982b371bf69683065f2a32a4cf785751272aba9d",
+    "mantle": "0x982b371bf69683065f2a32a4cf785751272aba9d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "everpure-rstock",
+   "symbol": "rp",
+   "name": "Everpure Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd761d62e7dce6199feb78044020eded673cb3087"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

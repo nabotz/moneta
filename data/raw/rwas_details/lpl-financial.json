@@ -1,0 +1,48 @@
+{
+ "id": "lpl-financial",
+ "symbol": "lpla",
+ "name": "LPL Financial",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177684/thumb/finnhub_logo20260911-1-f9tjgm.png?1789120545",
+  "small": "https://coin-images.coingecko.com/coins/images/102177684/small/finnhub_logo20260911-1-f9tjgm.png?1789120545",
+  "large": "https://coin-images.coingecko.com/coins/images/102177684/large/finnhub_logo20260911-1-f9tjgm.png?1789120545"
+ },
+ "web_slug": "lpl-financial",
+ "tokens": [
+  {
+   "id": "lpl-financial-rstock",
+   "symbol": "rlpla",
+   "name": "LPL Financial Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb5ef8776a9d21db0434bba31fdb368b05c1bbea2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "lpl-financial-xstock",
+   "symbol": "lplax",
+   "name": "LPL Financial xStock",
+   "platforms": {
+    "arbitrum-one": "0x287021807476d1ae3df547de9516314c98d96e75",
+    "binance-smart-chain": "0x287021807476d1ae3df547de9516314c98d96e75",
+    "ethereum": "0x287021807476d1ae3df547de9516314c98d96e75",
+    "hyperevm": "0x287021807476d1ae3df547de9516314c98d96e75",
+    "ink": "0x287021807476d1ae3df547de9516314c98d96e75",
+    "optimistic-ethereum": "0x287021807476d1ae3df547de9516314c98d96e75",
+    "solana": "Xsk7doh3Qsz51GJdGFUdXcW4PFSKgfj1KGMy6jjbk6J",
+    "the-open-network": "EQCKnjBIcitjKAUwOgCT86hxilnVj138P_NBnQkXet6KRuko",
+    "x-layer": "0x287021807476d1ae3df547de9516314c98d96e75",
+    "mantle": "0x287021807476d1ae3df547de9516314c98d96e75"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-14T08:27:50Z"
+}

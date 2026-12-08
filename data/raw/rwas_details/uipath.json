@@ -1,0 +1,27 @@
+{
+ "id": "uipath",
+ "symbol": "path",
+ "name": "UiPath",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175364/thumb/PATH.png?1786131669",
+  "small": "https://coin-images.coingecko.com/coins/images/102175364/small/PATH.png?1786131669",
+  "large": "https://coin-images.coingecko.com/coins/images/102175364/large/PATH.png?1786131669"
+ },
+ "web_slug": "uipath",
+ "tokens": [
+  {
+   "id": "uipath-inc-robinhood-token",
+   "symbol": "path",
+   "name": "UiPath, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xfb2664f07b6aadd29ea7a59d8859b1aeb8645cda"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:12:40Z"
+}

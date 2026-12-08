@@ -1,0 +1,87 @@
+{
+ "id": "carvana",
+ "symbol": "cvna",
+ "name": "Carvana",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177070/thumb/12eb3b4e5aa1058987a31547eb727deb.png?1789116734",
+  "small": "https://coin-images.coingecko.com/coins/images/102177070/small/12eb3b4e5aa1058987a31547eb727deb.png?1789116734",
+  "large": "https://coin-images.coingecko.com/coins/images/102177070/large/12eb3b4e5aa1058987a31547eb727deb.png?1789116734"
+ },
+ "web_slug": "carvana",
+ "tokens": [
+  {
+   "id": "carvana-co-robinhood-token",
+   "symbol": "cvna",
+   "name": "Carvana Co. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xa4f319104089fe321dc8093c6e707d4fe190a988"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "carvana-rstock",
+   "symbol": "rcvna",
+   "name": "Carvana Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbcea9294781b49fec82bd4bd5dcc8a8acc7dffc0",
+    "morph-l2": "0xa44d78014c05f7e256e32d941288613043748f5e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "carvana-ondo-tokenized-stocks",
+   "symbol": "cvnaon",
+   "name": "Carvana (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xfe4ec50e0413148021d2f50d114cc44de6ffbf23",
+    "solana": "FGmUDXqA3AbWfo5b3NUcsvwoUFCF4tr9ea6uercondo",
+    "binance-smart-chain": "0xc145dc2ebdbe8ead1fecdebf46c76eb1fdd0104d"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "carvana-xstock",
+   "symbol": "cvnax",
+   "name": "Carvana xStock",
+   "platforms": {
+    "arbitrum-one": "0x3783c4704b2fb000b8426250661a3959441dec2c",
+    "binance-smart-chain": "0x3783c4704b2fb000b8426250661a3959441dec2c",
+    "ethereum": "0x3783c4704b2fb000b8426250661a3959441dec2c",
+    "hyperevm": "0x3783c4704b2fb000b8426250661a3959441dec2c",
+    "ink": "0x3783c4704b2fb000b8426250661a3959441dec2c",
+    "optimistic-ethereum": "0x3783c4704b2fb000b8426250661a3959441dec2c",
+    "solana": "Xs8YT2AdFmjuG2HFjcvVTpXPwneiKNHMrR49muHY7z9",
+    "the-open-network": "EQAhrVRvQA6U7yEI4OoIRyDG25E7YNjzcyrXhQaVvyjhqOy2",
+    "x-layer": "0x3783c4704b2fb000b8426250661a3959441dec2c",
+    "mantle": "0x3783c4704b2fb000b8426250661a3959441dec2c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "carvana-co-coinbase-tokenized-stock",
+   "symbol": "cvnac",
+   "name": "Carvana Co. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000ffb10718f880a48274"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

@@ -1,0 +1,130 @@
+{
+ "id": "anthropic",
+ "symbol": "ant",
+ "name": "Anthropic",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180104/thumb/ANTx.png?1793861573",
+  "small": "https://coin-images.coingecko.com/coins/images/102180104/small/ANTx.png?1793861573",
+  "large": "https://coin-images.coingecko.com/coins/images/102180104/large/ANTx.png?1793861573"
+ },
+ "web_slug": "anthropic",
+ "tokens": [
+  {
+   "id": "anthropic-xstock",
+   "symbol": "antx",
+   "name": "Anthropic xStock",
+   "platforms": {
+    "arbitrum-one": "0x909369940f22dc1c143ac78753a33f41597138b1",
+    "binance-smart-chain": "0x909369940f22dc1c143ac78753a33f41597138b1",
+    "ethereum": "0x909369940f22dc1c143ac78753a33f41597138b1",
+    "hyperevm": "0x909369940f22dc1c143ac78753a33f41597138b1",
+    "ink": "0x909369940f22dc1c143ac78753a33f41597138b1",
+    "mantle": "0x909369940f22dc1c143ac78753a33f41597138b1",
+    "monad": "0x909369940f22dc1c143ac78753a33f41597138b1",
+    "optimistic-ethereum": "0x909369940f22dc1c143ac78753a33f41597138b1",
+    "solana": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+    "the-open-network": "EQBfYiMWCUDvFdzfVt-0QcsUMOUTQlS6HdNKh429jsq4AkvH",
+    "x-layer": "0x909369940f22dc1c143ac78753a33f41597138b1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "anthropic-bstocks-tokenized-stock",
+   "symbol": "antb",
+   "name": "Anthropic (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x38dd26788cf2d901e3abf04efe3007d459d0fc53"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "anthropic-ondo-tokenized-stock",
+   "symbol": "anton",
+   "name": "Anthropic (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x43a0943893474f246aa58e9921d975ad60adee59",
+    "binance-smart-chain": "0x343ccbc9f8409f862008b7abebfff20ecf935c75",
+    "solana": "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "anthropic-eqx-tokenized-stock",
+   "symbol": "eqant",
+   "name": "Anthropic (EQX Tokenized Stock)",
+   "platforms": {
+    "hyperliquid": "0x1247a62c5c066fe47b0ee8db7b1b9136",
+    "hyperevm": "0x5fc54614bc8bc9ab519ff6ea8e0fd56e7859f242"
+   },
+   "issuer_details": {
+    "id": "eqx-ecosystem",
+    "name": "EQX SPC Ltd."
+   }
+  },
+  {
+   "id": "anthropic-pbc-robinhood-token",
+   "symbol": "ant",
+   "name": "Anthropic, PBC • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "anthropic-pbc-coinbase-tokenized-stock",
+   "symbol": "antc",
+   "name": "Anthropic, PBC (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000016e38fd364d271ba28"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "anthropic-pbc-anchored-tokenized-stock",
+   "symbol": "aant",
+   "name": "Anthropic PBC (Anchored Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x5614deffc4ed6e40f795fc79cdb415e52a6227e5",
+    "arbitrum-one": "0x5614deffc4ed6e40f795fc79cdb415e52a6227e5",
+    "base": "0x5614deffc4ed6e40f795fc79cdb415e52a6227e5",
+    "monad": "0x5614deffc4ed6e40f795fc79cdb415e52a6227e5",
+    "robinhood": "0x5614deffc4ed6e40f795fc79cdb415e52a6227e5"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "anthropic-stove-tokenized-stock",
+   "symbol": "ants",
+   "name": "Anthropic (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xc5a46ad2bf662abeee0ba8e8f4d8a97af21d1ed5",
+    "binance-smart-chain": "0xfc65722d22ea1b90cd9ae2a67e512821f319a0cf",
+    "pharos": "0xc3f52f2b3e3bf0ecaf2e60dfa95646dbaac1500c"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:30Z"
+}

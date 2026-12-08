@@ -1,0 +1,49 @@
+{
+ "id": "west-pharmaceutical-services",
+ "symbol": "wst",
+ "name": "West Pharmaceutical Services",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177830/thumb/finnhub_logo20260911-1-j0z7vi.png?1789120993",
+  "small": "https://coin-images.coingecko.com/coins/images/102177830/small/finnhub_logo20260911-1-j0z7vi.png?1789120993",
+  "large": "https://coin-images.coingecko.com/coins/images/102177830/large/finnhub_logo20260911-1-j0z7vi.png?1789120993"
+ },
+ "web_slug": "west-pharmaceutical-services",
+ "tokens": [
+  {
+   "id": "west-pharmaceutical-services-inc-rstock",
+   "symbol": "rwst",
+   "name": "West Pharmaceutical Services Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x402323282646e3e504807d4937fa7ecdd48d1734",
+    "morph-l2": "0x249345cf255b63b06b99c9fadf02d12f01f4afac"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "west-pharmaceutical-services-xstock",
+   "symbol": "wstx",
+   "name": "West Pharmaceutical Services xStock",
+   "platforms": {
+    "arbitrum-one": "0xaca636eba69011582eb6d2077436dd9bac27dcd8",
+    "binance-smart-chain": "0xaca636eba69011582eb6d2077436dd9bac27dcd8",
+    "ethereum": "0xaca636eba69011582eb6d2077436dd9bac27dcd8",
+    "hyperevm": "0xaca636eba69011582eb6d2077436dd9bac27dcd8",
+    "ink": "0xaca636eba69011582eb6d2077436dd9bac27dcd8",
+    "optimistic-ethereum": "0xaca636eba69011582eb6d2077436dd9bac27dcd8",
+    "solana": "XsptQPquxvzKZ7pZTXNhvtXRxFP8vvC6BmS6QL1PALe",
+    "the-open-network": "EQDUkGpAyPqhutESijyVNkRaiHE-nLsj8pRnhLXNEbJlwL9t",
+    "x-layer": "0xaca636eba69011582eb6d2077436dd9bac27dcd8",
+    "mantle": "0xaca636eba69011582eb6d2077436dd9bac27dcd8"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T17:50:50Z"
+}

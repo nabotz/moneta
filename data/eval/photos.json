@@ -1,0 +1,272 @@
+[
+ {
+  "id": "phone-apple-01",
+  "description": "Close-up of an iPhone standing on a desk, home screen lit",
+  "expectedAssetIds": ["apple"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=iPhone+front+screen&title=Special:MediaSearch&type=image",
+  "searchQuery": "iPhone smartphone front",
+  "category": "phones-laptops"
+ },
+ {
+  "id": "phone-samsung-01",
+  "description": "Samsung Galaxy phone held in hand, back panel visible",
+  "expectedAssetIds": ["samsung-electronics"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Samsung+Galaxy+smartphone&title=Special:MediaSearch&type=image",
+  "searchQuery": "Samsung Galaxy smartphone",
+  "category": "phones-laptops"
+ },
+ {
+  "id": "laptop-apple-01",
+  "description": "MacBook laptop open on a table with the desktop showing",
+  "expectedAssetIds": ["apple"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=MacBook+laptop&title=Special:MediaSearch&type=image",
+  "searchQuery": "MacBook laptop open",
+  "category": "phones-laptops"
+ },
+ {
+  "id": "laptop-dell-01",
+  "description": "Dell laptop on a work desk next to a notebook",
+  "expectedAssetIds": ["dell"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Dell+laptop&title=Special:MediaSearch&type=image",
+  "searchQuery": "Dell laptop",
+  "category": "phones-laptops"
+ },
+ {
+  "id": "console-playstation-01",
+  "description": "PlayStation 5 console and controller on a TV stand",
+  "expectedAssetIds": ["sony-group"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=PlayStation+5+console&title=Special:MediaSearch&type=image",
+  "searchQuery": "PlayStation console controller",
+  "category": "games-consoles"
+ },
+ {
+  "id": "console-xbox-01",
+  "description": "Xbox console with its controller resting on top",
+  "expectedAssetIds": ["microsoft"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Xbox+console&title=Special:MediaSearch&type=image",
+  "searchQuery": "Xbox console controller",
+  "category": "games-consoles"
+ },
+ {
+  "id": "drink-coca-cola-01",
+  "description": "Chilled Coca-Cola can on a table with condensation",
+  "expectedAssetIds": ["coca-cola"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Coca-Cola+can&title=Special:MediaSearch&type=image",
+  "searchQuery": "Coca-Cola can",
+  "category": "drinks-food"
+ },
+ {
+  "id": "drink-pepsi-01",
+  "description": "Pepsi bottle on a white background",
+  "expectedAssetIds": ["pepsico"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Pepsi+bottle&title=Special:MediaSearch&type=image",
+  "searchQuery": "Pepsi bottle",
+  "category": "drinks-food"
+ },
+ {
+  "id": "drink-starbucks-01",
+  "description": "Starbucks paper cup with the green logo facing the camera",
+  "expectedAssetIds": ["starbucks"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Starbucks+coffee+cup&title=Special:MediaSearch&type=image",
+  "searchQuery": "Starbucks coffee cup",
+  "category": "drinks-food"
+ },
+ {
+  "id": "food-mcdonalds-01",
+  "description": "McDonald's burger and fries on a tray",
+  "expectedAssetIds": ["mcdonald-s"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=McDonald%27s+burger+fries&title=Special:MediaSearch&type=image",
+  "searchQuery": "McDonald's burger fries",
+  "category": "drinks-food"
+ },
+ {
+  "id": "food-chipotle-01",
+  "description": "Burrito bowl from a fast-casual Mexican chain",
+  "expectedAssetIds": ["chipotle"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=burrito+bowl&title=Special:MediaSearch&type=image",
+  "searchQuery": "burrito bowl",
+  "category": "drinks-food"
+ },
+ {
+  "id": "food-donut-01",
+  "description": "Box of glazed doughnuts on a counter",
+  "expectedAssetIds": ["krispy-kreme"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=doughnuts+box&title=Special:MediaSearch&type=image",
+  "searchQuery": "doughnuts box glazed",
+  "category": "drinks-food"
+ },
+ {
+  "id": "car-tesla-01",
+  "description": "Tesla Model 3 parked on a street, front three-quarter view",
+  "expectedAssetIds": ["tesla"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Tesla+Model+3&title=Special:MediaSearch&type=image",
+  "searchQuery": "Tesla Model 3 car",
+  "category": "cars"
+ },
+ {
+  "id": "car-toyota-01",
+  "description": "Toyota sedan parked in a driveway",
+  "expectedAssetIds": ["toyota"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Toyota+sedan&title=Special:MediaSearch&type=image",
+  "searchQuery": "Toyota sedan car",
+  "category": "cars"
+ },
+ {
+  "id": "car-ford-01",
+  "description": "Ford pickup truck on a gravel road",
+  "expectedAssetIds": ["ford-motor"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Ford+pickup+truck&title=Special:MediaSearch&type=image",
+  "searchQuery": "Ford pickup truck",
+  "category": "cars"
+ },
+ {
+  "id": "car-nio-01",
+  "description": "Chinese electric SUV charging at a public charger",
+  "expectedAssetIds": ["nio", "tesla"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=electric+SUV+charging+station&title=Special:MediaSearch&type=image",
+  "searchQuery": "electric SUV charging station",
+  "category": "cars"
+ },
+ {
+  "id": "shoe-nike-01",
+  "description": "Pair of Nike running shoes photographed from above",
+  "expectedAssetIds": ["nike"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Nike+running+shoes&title=Special:MediaSearch&type=image",
+  "searchQuery": "Nike running shoes",
+  "category": "shoes-apparel"
+ },
+ {
+  "id": "shoe-sneaker-01",
+  "description": "Generic white sneakers with no visible brand",
+  "expectedAssetIds": [],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=white+sneakers&title=Special:MediaSearch&type=image",
+  "searchQuery": "white sneakers unbranded",
+  "category": "shoes-apparel"
+ },
+ {
+  "id": "apparel-leggings-01",
+  "description": "Athletic leggings folded on a plain surface",
+  "expectedAssetIds": ["lululemon"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=athletic+leggings&title=Special:MediaSearch&type=image",
+  "searchQuery": "athletic leggings yoga pants",
+  "category": "shoes-apparel"
+ },
+ {
+  "id": "apparel-jacket-01",
+  "description": "Outdoor waterproof jacket hanging on a hook",
+  "expectedAssetIds": ["deckers-outdoor"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=waterproof+outdoor+jacket&title=Special:MediaSearch&type=image",
+  "searchQuery": "waterproof jacket outdoor",
+  "category": "shoes-apparel"
+ },
+ {
+  "id": "payment-card-01",
+  "description": "Visa credit card held in front of a payment terminal",
+  "expectedAssetIds": ["visa"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=credit+card+payment+terminal&title=Special:MediaSearch&type=image",
+  "searchQuery": "credit card payment terminal",
+  "category": "payment-cards"
+ },
+ {
+  "id": "payment-card-02",
+  "description": "Contactless card tap on a card reader at a shop counter",
+  "expectedAssetIds": ["mastercard", "visa"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=contactless+payment+card+reader&title=Special:MediaSearch&type=image",
+  "searchQuery": "contactless payment card reader",
+  "category": "payment-cards"
+ },
+ {
+  "id": "jewelry-gold-01",
+  "description": "Gold chain necklace on a dark velvet display",
+  "expectedAssetIds": ["gold"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=gold+chain+necklace&title=Special:MediaSearch&type=image",
+  "searchQuery": "gold chain necklace",
+  "category": "jewelry"
+ },
+ {
+  "id": "jewelry-gold-bar-01",
+  "description": "Small gold bullion bar photographed flat",
+  "expectedAssetIds": ["gold"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=gold+bar+bullion&title=Special:MediaSearch&type=image",
+  "searchQuery": "gold bar bullion",
+  "category": "jewelry"
+ },
+ {
+  "id": "jewelry-silver-01",
+  "description": "Silver rings arranged on a jewellery tray",
+  "expectedAssetIds": ["silver"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=silver+rings+jewellery&title=Special:MediaSearch&type=image",
+  "searchQuery": "silver rings jewellery",
+  "category": "jewelry"
+ },
+ {
+  "id": "gadget-headphones-01",
+  "description": "Over-ear noise-cancelling headphones on a stand",
+  "expectedAssetIds": [],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=over-ear+headphones&title=Special:MediaSearch&type=image",
+  "searchQuery": "over-ear headphones",
+  "category": "phones-laptops"
+ },
+ {
+  "id": "gadget-camera-01",
+  "description": "Mirrorless camera with lens on a wooden table",
+  "expectedAssetIds": ["sony-group"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=mirrorless+camera+lens&title=Special:MediaSearch&type=image",
+  "searchQuery": "mirrorless camera lens",
+  "category": "phones-laptops"
+ },
+ {
+  "id": "generic-mug-01",
+  "description": "Plain ceramic mug with no brand, on a kitchen counter",
+  "expectedAssetIds": [],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=plain+ceramic+mug&title=Special:MediaSearch&type=image",
+  "searchQuery": "plain ceramic mug",
+  "category": "generic-fallback"
+ },
+ {
+  "id": "generic-cardboard-01",
+  "description": "Blank cardboard shipping box with no labels",
+  "expectedAssetIds": [],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=blank+cardboard+box&title=Special:MediaSearch&type=image",
+  "searchQuery": "blank cardboard box",
+  "category": "generic-fallback"
+ },
+ {
+  "id": "generic-tools-01",
+  "description": "Hand tools laid out on a workbench, no branding visible",
+  "expectedAssetIds": ["home-depot"],
+  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
+  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=hand+tools+workbench&title=Special:MediaSearch&type=image",
+  "searchQuery": "hand tools workbench",
+  "category": "generic-fallback"
+ }
+]

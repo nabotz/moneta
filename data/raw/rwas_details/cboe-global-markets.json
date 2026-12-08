@@ -1,0 +1,63 @@
+{
+ "id": "cboe-global-markets",
+ "symbol": "cboe",
+ "name": "Cboe Global Markets",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175126/thumb/dinari-logo-green-with-margin.png?1785403295",
+  "small": "https://coin-images.coingecko.com/coins/images/102175126/small/dinari-logo-green-with-margin.png?1785403295",
+  "large": "https://coin-images.coingecko.com/coins/images/102175126/large/dinari-logo-green-with-margin.png?1785403295"
+ },
+ "web_slug": "cboe-global-markets",
+ "tokens": [
+  {
+   "id": "cboe-global-markets-dinari-tokenized-stock",
+   "symbol": "cboe",
+   "name": "Cboe Global Markets (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x480d1a08a9d76420d0f534f3195e6911453c83dc",
+    "base": "0x480d1a08a9d76420d0f534f3195e6911453c83dc",
+    "arbitrum-one": "0x480d1a08a9d76420d0f534f3195e6911453c83dc",
+    "avalanche": "0x480d1a08a9d76420d0f534f3195e6911453c83dc"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "cboe-global-markets-xstock",
+   "symbol": "cboex",
+   "name": "Cboe Global Markets xStock",
+   "platforms": {
+    "arbitrum-one": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff",
+    "binance-smart-chain": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff",
+    "ethereum": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff",
+    "hyperevm": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff",
+    "ink": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff",
+    "optimistic-ethereum": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff",
+    "solana": "Xs8hNjccF7cCeFWhLNPSo1zMbikXMXsMr5fUkPrmjvF",
+    "the-open-network": "EQDrodW2AldYWiAd8T3t7J_EhCgnAuc2W4ixJvABgdnMTvCH",
+    "x-layer": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff",
+    "mantle": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "cboe-global-markets-inc-rstock",
+   "symbol": "rcboe",
+   "name": "Cboe Global Markets Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3b4c96ee220fb4649a65317d2cd8b3d53a679095"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T19:49:50Z"
+}

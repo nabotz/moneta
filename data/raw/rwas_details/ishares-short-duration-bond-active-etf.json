@@ -1,0 +1,29 @@
+{
+ "id": "ishares-short-duration-bond-active-etf",
+ "symbol": "near",
+ "name": "iShares Short Duration Bond Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176870/thumb/nearon.png?1788934488",
+  "small": "https://coin-images.coingecko.com/coins/images/102176870/small/nearon.png?1788934488",
+  "large": "https://coin-images.coingecko.com/coins/images/102176870/large/nearon.png?1788934488"
+ },
+ "web_slug": "ishares-short-duration-bond-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-short-duration-bond-active-etf-ondo-tokenized-etf",
+   "symbol": "nearon",
+   "name": "iShares Short Duration Bond Active ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x7e37ac5d67ebe99851193cd036d7725b6730c53d",
+    "binance-smart-chain": "0x031d85943ba7ca0304323195e7086a76c35366fb",
+    "solana": "bD6TafGhPo8NaeKEyge1DrZGAPB5wxK3x4fCpqjondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:10Z"
+}

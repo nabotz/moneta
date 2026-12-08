@@ -1,0 +1,62 @@
+{
+ "id": "lattice-semiconductor",
+ "symbol": "lscc",
+ "name": "Lattice Semiconductor",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173825/thumb/lsccon_160x160.png?1781494582",
+  "small": "https://coin-images.coingecko.com/coins/images/102173825/small/lsccon_160x160.png?1781494582",
+  "large": "https://coin-images.coingecko.com/coins/images/102173825/large/lsccon_160x160.png?1781494582"
+ },
+ "web_slug": "lattice-semiconductor",
+ "tokens": [
+  {
+   "id": "lattice-semiconductor-ondo-tokenized",
+   "symbol": "lsccon",
+   "name": "Lattice Semiconductor (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa0db1eca4aaebca03a3c04ed221b036dd3ccb025",
+    "binance-smart-chain": "0x80f03abcb2bd85237740dd69f87d2f5de3909012",
+    "solana": "nDetEKBEk9chztCXSYNrU5F63s2RCEQCxT7BhxDondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "lattice-semiconductor-xstock",
+   "symbol": "lsccx",
+   "name": "Lattice Semiconductor xStock",
+   "platforms": {
+    "arbitrum-one": "0xfe1b0ea3111e4fc3a0eb89034c7cea1482f95c62",
+    "binance-smart-chain": "0xfe1b0ea3111e4fc3a0eb89034c7cea1482f95c62",
+    "ethereum": "0xfe1b0ea3111e4fc3a0eb89034c7cea1482f95c62",
+    "hyperevm": "0xfe1b0ea3111e4fc3a0eb89034c7cea1482f95c62",
+    "ink": "0xfe1b0ea3111e4fc3a0eb89034c7cea1482f95c62",
+    "optimistic-ethereum": "0xfe1b0ea3111e4fc3a0eb89034c7cea1482f95c62",
+    "solana": "XsjaZAWtPNA1ZWqbPZxaDWtx1h9L23ucmRquwuSHQuf",
+    "the-open-network": "EQDGS31nBeCHYdUfPaKQI8IxCa9oZwUakQYskMQt7gp2ISb_",
+    "x-layer": "0xfe1b0ea3111e4fc3a0eb89034c7cea1482f95c62",
+    "mantle": "0xfe1b0ea3111e4fc3a0eb89034c7cea1482f95c62"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "lattice-semiconductor-rstock",
+   "symbol": "rlscc",
+   "name": "Lattice Semiconductor Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x986dfed6ff3a22b354d2cf6b12263da434fe6cba"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "red-cat-holdings",
+ "symbol": "rcat",
+ "name": "Red Cat Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176313/thumb/RCATx.png?1787822502",
+  "small": "https://coin-images.coingecko.com/coins/images/102176313/small/RCATx.png?1787822502",
+  "large": "https://coin-images.coingecko.com/coins/images/102176313/large/RCATx.png?1787822502"
+ },
+ "web_slug": "red-cat-holdings",
+ "tokens": [
+  {
+   "id": "red-cat-holdings-inc-robinhood-token",
+   "symbol": "rcat",
+   "name": "Red Cat Holdings, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xfde6b5d9bb419b10c23268c74e369abff39c0460"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "red-cat-xstock",
+   "symbol": "rcatx",
+   "name": "Red Cat xStock",
+   "platforms": {
+    "arbitrum-one": "0x1fd2d7adac24b3f9552bc967bffcdce3b92d31b8",
+    "binance-smart-chain": "0x1fd2d7adac24b3f9552bc967bffcdce3b92d31b8",
+    "ethereum": "0x1fd2d7adac24b3f9552bc967bffcdce3b92d31b8",
+    "hyperevm": "0x1fd2d7adac24b3f9552bc967bffcdce3b92d31b8",
+    "ink": "0x1fd2d7adac24b3f9552bc967bffcdce3b92d31b8",
+    "optimistic-ethereum": "0x1fd2d7adac24b3f9552bc967bffcdce3b92d31b8",
+    "solana": "Xs6yCfUGbkjcvivWr4crLR7pJGxEXspsuuUMhxNEEUw",
+    "the-open-network": "EQCdLb1qNCM1QMzF9YIg4VS-p2omLsJ3jGhNUarQhIaxoir2",
+    "x-layer": "0x1fd2d7adac24b3f9552bc967bffcdce3b92d31b8",
+    "mantle": "0x1fd2d7adac24b3f9552bc967bffcdce3b92d31b8"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

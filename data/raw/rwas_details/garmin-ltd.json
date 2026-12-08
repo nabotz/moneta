@@ -1,0 +1,28 @@
+{
+ "id": "garmin-ltd",
+ "symbol": "grmn",
+ "name": "Garmin Ltd.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177764/thumb/finnhub_logo20260911-1-6h7d1u.png?1789120786",
+  "small": "https://coin-images.coingecko.com/coins/images/102177764/small/finnhub_logo20260911-1-6h7d1u.png?1789120786",
+  "large": "https://coin-images.coingecko.com/coins/images/102177764/large/finnhub_logo20260911-1-6h7d1u.png?1789120786"
+ },
+ "web_slug": "garmin-ltd",
+ "tokens": [
+  {
+   "id": "garmin-ltd-rstock",
+   "symbol": "rgrmn",
+   "name": "Garmin Ltd. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc15412040e26fe1d5c3144de416c583b67da61fd",
+    "morph-l2": "0xc3416b49a38cf37812c6a6a55578116c0758e399"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T16:09:30Z"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "hive-digital-technologies",
+ "symbol": "hive",
+ "name": "HIVE Digital Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173923/thumb/hiveon_160x160.png?1781494532",
+  "small": "https://coin-images.coingecko.com/coins/images/102173923/small/hiveon_160x160.png?1781494532",
+  "large": "https://coin-images.coingecko.com/coins/images/102173923/large/hiveon_160x160.png?1781494532"
+ },
+ "web_slug": "hive-digital-technologies",
+ "tokens": [
+  {
+   "id": "hive-digital-technologies-ondo-tokenized",
+   "symbol": "hiveon",
+   "name": "HIVE Digital Technologies (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x823cf9cca5b8eae0ae08ff3c6cd5102d2859db4d",
+    "binance-smart-chain": "0x3f19a16a401a6af05150479ccb76ef2fb57b0df3",
+    "solana": "kTMQKHhnWPTvZsfiZfcdeHdG6dMgZV27wXSiC3Yondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:40Z"
+}

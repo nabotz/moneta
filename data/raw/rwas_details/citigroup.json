@@ -1,0 +1,63 @@
+{
+ "id": "citigroup",
+ "symbol": "c",
+ "name": "Citigroup",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177183/thumb/d0fdf0c325560e10576c65232b7d3bc2.png?1789117084",
+  "small": "https://coin-images.coingecko.com/coins/images/102177183/small/d0fdf0c325560e10576c65232b7d3bc2.png?1789117084",
+  "large": "https://coin-images.coingecko.com/coins/images/102177183/large/d0fdf0c325560e10576c65232b7d3bc2.png?1789117084"
+ },
+ "web_slug": "citigroup",
+ "tokens": [
+  {
+   "id": "citigroup-rstock",
+   "symbol": "rc",
+   "name": "Citigroup Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x06647c88d13f8a6290fc1912430bca797553e0f8",
+    "morph-l2": "0x78f7343320035f3411ae645f967f908da9d7d654"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "citigroup-ondo-tokenized-stock",
+   "symbol": "con",
+   "name": "Citigroup (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc46e7ef70d7cf8c17863a6b0b9be2af6a4c41abe",
+    "binance-smart-chain": "0x8ddb97556f6ae98b4d408c56b167139fe1cbe3e8",
+    "solana": "PjtfUiw6Hwd8PZ94EcUw8mBSYxp7SjjzSLeNTDKondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "citigroup-xstock",
+   "symbol": "cx",
+   "name": "Citigroup xStock",
+   "platforms": {
+    "arbitrum-one": "0xb9a403dc62154512c3b2b366aa2ca3e094ad3e60",
+    "binance-smart-chain": "0xb9a403dc62154512c3b2b366aa2ca3e094ad3e60",
+    "ethereum": "0xb9a403dc62154512c3b2b366aa2ca3e094ad3e60",
+    "hyperevm": "0xb9a403dc62154512c3b2b366aa2ca3e094ad3e60",
+    "ink": "0xb9a403dc62154512c3b2b366aa2ca3e094ad3e60",
+    "optimistic-ethereum": "0xb9a403dc62154512c3b2b366aa2ca3e094ad3e60",
+    "solana": "XsM1FstDXh1pA4uNXzvJdAop9SRJnnRdWt2o8A2mLpN",
+    "the-open-network": "EQB_Iuw_fWsEwG6H8VMlJPopzwIeik9rifrFVwx72d057wZC",
+    "x-layer": "0xb9a403dc62154512c3b2b366aa2ca3e094ad3e60",
+    "mantle": "0xb9a403dc62154512c3b2b366aa2ca3e094ad3e60"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

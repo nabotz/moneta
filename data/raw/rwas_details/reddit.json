@@ -1,0 +1,143 @@
+{
+ "id": "reddit",
+ "symbol": "rddt",
+ "name": "Reddit",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178435/thumb/reddit.png?1789563983",
+  "small": "https://coin-images.coingecko.com/coins/images/102178435/small/reddit.png?1789563983",
+  "large": "https://coin-images.coingecko.com/coins/images/102178435/large/reddit.png?1789563983"
+ },
+ "web_slug": "reddit",
+ "tokens": [
+  {
+   "id": "reddit-robinhood-tokenized-stock",
+   "symbol": "rddt",
+   "name": "Reddit • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x05b37fb53a299a1b874a619e1c4c404d52c36f4c"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "reddit-bstocks-tokenized-stock",
+   "symbol": "rddtb",
+   "name": "Reddit (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x41622a9125a22767df8c1dc79fc17299bac4bd0b"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "reddit-ondo-tokenized-stock",
+   "symbol": "rddton",
+   "name": "Reddit (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xa9431d354cfad3c6b76e50f0e73b43d48be80cd0",
+    "binance-smart-chain": "0x4da12f47578ef89c76179b760c778e70b668f80b",
+    "solana": "HXFrTf9v9NdjGUTnx4sojR3Cf92hoBsQFUxKTN7ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "reddit-backpack-securities",
+   "symbol": "rddt",
+   "name": "Reddit (Backpack Securities)",
+   "platforms": {
+    "solana": "RDDTGbhHwVXfyCvQMXzzowKjf5qrYBZAnehoXW83ooh"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "reddit-inc-coinbase-tokenized-stock",
+   "symbol": "rddtc",
+   "name": "Reddit, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000066242d4067724cb7a1"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "reddit-rstock",
+   "symbol": "rrddt",
+   "name": "Reddit Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb53007df9c0a317e4732c897f3e84d35bd690564",
+    "morph-l2": "0xcc7f6a504f997aff75a6fc3a2ae5732100aec67f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "reddit-dinari-tokenized-stock",
+   "symbol": "rddt",
+   "name": "Reddit (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xac20315350d7b59cbe846144f5eb8a6d1df1f5fc",
+    "base": "0xa17c0e96c8b5e39b6fd670f01d7f021f66b930cd",
+    "arbitrum-one": "0x97ec5dada8262bd922bffd54a93f5a11efe0b136",
+    "avalanche": "0xcfd31115179878659849381bd8b9405849bdc865"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "reddit-astock",
+   "symbol": "arddt",
+   "name": "Reddit aStock",
+   "platforms": {
+    "arbitrum-one": "0x167ef0d9ae3d001146865ec8aa4a7a78b048b615",
+    "monad": "0x167ef0d9ae3d001146865ec8aa4a7a78b048b615",
+    "ethereum": "0x167ef0d9ae3d001146865ec8aa4a7a78b048b615",
+    "base": "0x167ef0d9ae3d001146865ec8aa4a7a78b048b615",
+    "robinhood": "0x167ef0d9ae3d001146865ec8aa4a7a78b048b615",
+    "binance-smart-chain": "0x167ef0d9ae3d001146865ec8aa4a7a78b048b615"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "reddit-xstock",
+   "symbol": "rddtx",
+   "name": "Reddit xStock",
+   "platforms": {
+    "arbitrum-one": "0x52ce422d81e62a2c4bb87653d66f2235c73b152e",
+    "binance-smart-chain": "0x52ce422d81e62a2c4bb87653d66f2235c73b152e",
+    "ethereum": "0x52ce422d81e62a2c4bb87653d66f2235c73b152e",
+    "hyperevm": "0x52ce422d81e62a2c4bb87653d66f2235c73b152e",
+    "ink": "0x52ce422d81e62a2c4bb87653d66f2235c73b152e",
+    "optimistic-ethereum": "0x52ce422d81e62a2c4bb87653d66f2235c73b152e",
+    "solana": "XsXEEJX7WoXfre8ZqYx1M1yXnEwd1Ww3YhvfESA2DzE",
+    "the-open-network": "EQCYRaQUxpi55vGglBpFOEoG_AjcZ5IeM6-98gy5Z1sdnhZ3",
+    "x-layer": "0x52ce422d81e62a2c4bb87653d66f2235c73b152e",
+    "mantle": "0x52ce422d81e62a2c4bb87653d66f2235c73b152e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "guidewire-software",
+ "symbol": "gwre",
+ "name": "Guidewire Software",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177213/thumb/ed5255f2f68404486aa923fabe80bca5.png?1789117182",
+  "small": "https://coin-images.coingecko.com/coins/images/102177213/small/ed5255f2f68404486aa923fabe80bca5.png?1789117182",
+  "large": "https://coin-images.coingecko.com/coins/images/102177213/large/ed5255f2f68404486aa923fabe80bca5.png?1789117182"
+ },
+ "web_slug": "guidewire-software",
+ "tokens": [
+  {
+   "id": "guidewire-software-rstock",
+   "symbol": "rgwre",
+   "name": "Guidewire Software Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x22a679644855cecb16a1e6364a00d2dfc64f13d2",
+    "morph-l2": "0x36d621d921cbfeef07862ff74465e8b1b04b8731"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "guidewire-software-xstock",
+   "symbol": "gwrex",
+   "name": "Guidewire Software xStock",
+   "platforms": {
+    "arbitrum-one": "0x7d72510babc131d74440392c0f249aaa2bed3e7f",
+    "binance-smart-chain": "0x7d72510babc131d74440392c0f249aaa2bed3e7f",
+    "ethereum": "0x7d72510babc131d74440392c0f249aaa2bed3e7f",
+    "hyperevm": "0x7d72510babc131d74440392c0f249aaa2bed3e7f",
+    "ink": "0x7d72510babc131d74440392c0f249aaa2bed3e7f",
+    "mantle": "0x7d72510babc131d74440392c0f249aaa2bed3e7f",
+    "optimistic-ethereum": "0x7d72510babc131d74440392c0f249aaa2bed3e7f",
+    "solana": "Xs6w8aJhwu1d5jKbmScXoitaDEE7HWhyujhkELeh4B5",
+    "the-open-network": "EQD27xSyiNdEpSbuYpNeB41adZ71BkvfL9MoziL_wBafKgoW",
+    "x-layer": "0x7d72510babc131d74440392c0f249aaa2bed3e7f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "guidewire-software-stove-tokenized-stock",
+   "symbol": "gwres",
+   "name": "Guidewire Software (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xad8c63b7f0c7c935c7ae6daad723c4a372b4bc9d",
+    "binance-smart-chain": "0xd82e15905db346f89ea8fb0f9c623100f24bb96c"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-10-24T16:24:40Z"
+}

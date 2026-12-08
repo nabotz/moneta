@@ -1,0 +1,28 @@
+{
+ "id": "pentair-plc",
+ "symbol": "pnr",
+ "name": "Pentair plc",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178059/thumb/finnhub_logo20260911-1-sbuatx.png?1789121694",
+  "small": "https://coin-images.coingecko.com/coins/images/102178059/small/finnhub_logo20260911-1-sbuatx.png?1789121694",
+  "large": "https://coin-images.coingecko.com/coins/images/102178059/large/finnhub_logo20260911-1-sbuatx.png?1789121694"
+ },
+ "web_slug": "pentair-plc",
+ "tokens": [
+  {
+   "id": "pentair-plc-rstock",
+   "symbol": "rpnr",
+   "name": "Pentair plc Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x81814830ff41b4ef80103d27c714931c2e68554e",
+    "morph-l2": "0x6737d7d0b8b4443b1e00362965112552f260807e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T21:28:30Z"
+}

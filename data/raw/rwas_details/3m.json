@@ -1,0 +1,49 @@
+{
+ "id": "3m",
+ "symbol": "mmm",
+ "name": "3M",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177426/thumb/MMM.png?1789117878",
+  "small": "https://coin-images.coingecko.com/coins/images/102177426/small/MMM.png?1789117878",
+  "large": "https://coin-images.coingecko.com/coins/images/102177426/large/MMM.png?1789117878"
+ },
+ "web_slug": "3m",
+ "tokens": [
+  {
+   "id": "3m-rstock",
+   "symbol": "rmmm",
+   "name": "3M Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7a4db38b68a964efed8b8eda770fda84f3320195",
+    "morph-l2": "0x08be7f955e27cc6208cdd4eef8923f9e6b566319"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "3m-xstock",
+   "symbol": "mmmx",
+   "name": "3M xStock",
+   "platforms": {
+    "arbitrum-one": "0x707c6bc22b6cf83b930b0a68c3bb20a94836de71",
+    "binance-smart-chain": "0x707c6bc22b6cf83b930b0a68c3bb20a94836de71",
+    "ethereum": "0x707c6bc22b6cf83b930b0a68c3bb20a94836de71",
+    "hyperevm": "0x707c6bc22b6cf83b930b0a68c3bb20a94836de71",
+    "ink": "0x707c6bc22b6cf83b930b0a68c3bb20a94836de71",
+    "optimistic-ethereum": "0x707c6bc22b6cf83b930b0a68c3bb20a94836de71",
+    "solana": "XsTEo8W2L8JprN57bmJgatDT84z57ReJYizr5f32BfP",
+    "the-open-network": "EQA_ha51UcfVdlF9iHcW1vK0f2oXMRoy0hviYBY2sYJa4kdB",
+    "x-layer": "0x707c6bc22b6cf83b930b0a68c3bb20a94836de71",
+    "mantle": "0x707c6bc22b6cf83b930b0a68c3bb20a94836de71"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T13:46:30Z"
+}

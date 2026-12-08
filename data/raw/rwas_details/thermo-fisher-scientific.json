@@ -1,0 +1,69 @@
+{
+ "id": "thermo-fisher-scientific",
+ "symbol": "tmo",
+ "name": "Thermo Fisher Scientific",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55639/thumb/Ticker_TMO__Company_Name_Thermo_Fisher_Scientific__size_200x200_2x.png?1746863322",
+  "small": "https://coin-images.coingecko.com/coins/images/55639/small/Ticker_TMO__Company_Name_Thermo_Fisher_Scientific__size_200x200_2x.png?1746863322",
+  "large": "https://coin-images.coingecko.com/coins/images/55639/large/Ticker_TMO__Company_Name_Thermo_Fisher_Scientific__size_200x200_2x.png?1746863322"
+ },
+ "web_slug": "thermo-fisher-scientific",
+ "tokens": [
+  {
+   "id": "thermo-fisher-xstock",
+   "symbol": "tmox",
+   "name": "Thermo Fisher xStock",
+   "platforms": {
+    "arbitrum-one": "0xaf072f109a2c173d822a4fe9af311a1b18f83d19",
+    "binance-smart-chain": "0xaf072f109a2c173d822a4fe9af311a1b18f83d19",
+    "ethereum": "0xaf072f109a2c173d822a4fe9af311a1b18f83d19",
+    "solana": "Xs8drBWy3Sd5QY3aifG9kt9KFs2K3PGZmx7jWrsrk57"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "thermo-fisher-scientific-rstock",
+   "symbol": "rtmo",
+   "name": "Thermo Fisher Scientific Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2cf33b9f4d251a506fa4366d00625773d9aa74ea",
+    "morph-l2": "0x711733c913c897084cedcdf612746b83722c14f3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "thermo-fisher-scientific-ondo-tokenized-stock",
+   "symbol": "tmoon",
+   "name": "Thermo Fisher Scientific (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x60808f2a0d035e16f57e9043842bd1bfbda24fa2",
+    "binance-smart-chain": "0xbcf7d958791152128710565a5fc6f68342ed71c8",
+    "solana": "T699bgtXQw4CJ59rQ4VzLsupVQUzoL5RmuhHnKrondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "wrapped-thermo-fisher-xstock",
+   "symbol": "wtmox",
+   "name": "Wrapped Thermo Fisher xStock",
+   "platforms": {
+    "arbitrum-one": "0x89ea0284308deef33a22abd7ea33888b4349108c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

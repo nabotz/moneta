@@ -1,0 +1,27 @@
+{
+ "id": "abcellera-biologics",
+ "symbol": "abcl",
+ "name": "Abcellera Biologics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175455/thumb/ABCL.png?1786367560",
+  "small": "https://coin-images.coingecko.com/coins/images/102175455/small/ABCL.png?1786367560",
+  "large": "https://coin-images.coingecko.com/coins/images/102175455/large/ABCL.png?1786367560"
+ },
+ "web_slug": "abcellera-biologics",
+ "tokens": [
+  {
+   "id": "abcellera-biologics-inc-robinhood-token",
+   "symbol": "abcl",
+   "name": "AbCellera Biologics Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x3139d77ace0cbaa5bdfd38bd1f1911a794af0b0e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-07T00:25:20Z"
+}

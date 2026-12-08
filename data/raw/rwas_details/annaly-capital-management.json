@@ -1,0 +1,64 @@
+{
+ "id": "annaly-capital-management",
+ "symbol": "nly",
+ "name": "Annaly Capital Management.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174930/thumb/dinari-logo-green-with-margin.png?1785402602",
+  "small": "https://coin-images.coingecko.com/coins/images/102174930/small/dinari-logo-green-with-margin.png?1785402602",
+  "large": "https://coin-images.coingecko.com/coins/images/102174930/large/dinari-logo-green-with-margin.png?1785402602"
+ },
+ "web_slug": "annaly-capital-management",
+ "tokens": [
+  {
+   "id": "annaly-capital-management-dinari-tokenized-stock",
+   "symbol": "nly",
+   "name": "Annaly Capital Management. (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x2cad08360009226261ab4d32684aacdbbec3f8da",
+    "base": "0xb3358ab71f784910de0ca766ebdab527323731b9",
+    "arbitrum-one": "0x14297be295ab922458277be046e89f73382bdf8e",
+    "avalanche": "0xd7022905b3398c30504f4ac0f9421b2d9c4df39a"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "annaly-capital-management-inc-rstock",
+   "symbol": "rnly",
+   "name": "Annaly Capital Management. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x96d81700e6fa9eab6a65dc4c846f63ecd2445f63",
+    "morph-l2": "0x2f84d2d8ea184b1b1d21a1e8029c722dcae62428"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "annaly-capital-management-xstock",
+   "symbol": "nlyx",
+   "name": "Annaly Capital Management xStock",
+   "platforms": {
+    "arbitrum-one": "0xfa5cb298ac2eaf852699bb08309dc6f701de286f",
+    "binance-smart-chain": "0xfa5cb298ac2eaf852699bb08309dc6f701de286f",
+    "ethereum": "0xfa5cb298ac2eaf852699bb08309dc6f701de286f",
+    "hyperevm": "0xfa5cb298ac2eaf852699bb08309dc6f701de286f",
+    "ink": "0xfa5cb298ac2eaf852699bb08309dc6f701de286f",
+    "optimistic-ethereum": "0xfa5cb298ac2eaf852699bb08309dc6f701de286f",
+    "solana": "XsFzP3jXofHQ3GKPYoGfFNQQKyWrNcPR5Xgg8gbk9op",
+    "the-open-network": "EQDUOJlntDpbAd0M41afmxKAvY19_St80mqwnsTtothMfQgv",
+    "x-layer": "0xfa5cb298ac2eaf852699bb08309dc6f701de286f",
+    "mantle": "0xfa5cb298ac2eaf852699bb08309dc6f701de286f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-17T14:50:50Z"
+}

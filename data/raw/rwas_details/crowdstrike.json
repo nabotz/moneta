@@ -1,0 +1,106 @@
+{
+ "id": "crowdstrike",
+ "symbol": "crwd",
+ "name": "CrowdStrike",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179139/thumb/crwdb.png?1791293069",
+  "small": "https://coin-images.coingecko.com/coins/images/102179139/small/crwdb.png?1791293069",
+  "large": "https://coin-images.coingecko.com/coins/images/102179139/large/crwdb.png?1791293069"
+ },
+ "web_slug": "crowdstrike",
+ "tokens": [
+  {
+   "id": "crowdstrike-bstocks-tokenized-stock",
+   "symbol": "crwdb",
+   "name": "CrowdStrike (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x814981cf5df4a14d4d7328f9abf0d02e9ed54cd1"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "crowdstrike-xstock",
+   "symbol": "crwdx",
+   "name": "CrowdStrike xStock",
+   "platforms": {
+    "arbitrum-one": "0x214151022c2a5e380ab80cdac31f23ae554a7345",
+    "binance-smart-chain": "0x214151022c2a5e380ab80cdac31f23ae554a7345",
+    "ethereum": "0x214151022c2a5e380ab80cdac31f23ae554a7345",
+    "solana": "Xs7xXqkcK7K8urEqGg52SECi79dRp2cEKKuYjUePYDw"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "crowdstrike-ondo-tokenized-stocks",
+   "symbol": "crwdon",
+   "name": "CrowdStrike (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xcac9aafb2cf51645ae1ab4fb1f35f07d42437f80",
+    "binance-smart-chain": "0xe6837794fbc6dd024733a1a31f86061296fa2752",
+    "solana": "cdKfoNjbXgnSuxvoajhtH3uixfZhq1YXhQsS1Rwondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "crowdstrike-rstock",
+   "symbol": "rcrwd",
+   "name": "CrowdStrike Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x21fb5867d95eacac6836589425aa25c9d388dc1f",
+    "morph-l2": "0x9b9fe426866aad1c6ef53a48339c473da92683f5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "crowdstrike-holdings-robinhood-tokenized-stock",
+   "symbol": "crwd",
+   "name": "CrowdStrike Holdings • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xea72ecca2d0f6bfa1394dbbcff85b52cd4233931"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "wrapped-crowdstrike-xstock",
+   "symbol": "wcrwdx",
+   "name": "Wrapped CrowdStrike xStock",
+   "platforms": {
+    "arbitrum-one": "0xd71a6adbc40c2674591cdb11b8c7ae03a880b06e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "crowdstrike-stove-tokenized-stock",
+   "symbol": "crwds",
+   "name": "CrowdStrike (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x30ff5c0dafc2111e2430a04c85a816bdc56886db",
+    "binance-smart-chain": "0x3aa6132c46564690aab34e61525cf1ff9fdb4d28"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

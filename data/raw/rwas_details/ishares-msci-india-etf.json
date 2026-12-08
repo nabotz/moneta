@@ -1,0 +1,54 @@
+{
+ "id": "ishares-msci-india-etf",
+ "symbol": "inda",
+ "name": "iShares MSCI India ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172425/thumb/indaon_160x160.png?1773395244",
+  "small": "https://coin-images.coingecko.com/coins/images/102172425/small/indaon_160x160.png?1773395244",
+  "large": "https://coin-images.coingecko.com/coins/images/102172425/large/indaon_160x160.png?1773395244"
+ },
+ "web_slug": "ishares-msci-india-etf",
+ "tokens": [
+  {
+   "id": "ishares-msci-india-etf-robinhood-token",
+   "symbol": "inda",
+   "name": "iShares MSCI India ETF • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xacef2e09adb47ad6abebad9ff06689e60615c2b6"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ishares-msci-india-etf-ondo-tokenized",
+   "symbol": "indaon",
+   "name": "iShares MSCI India ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa6cdb19b22b03e03ea89e133a8a46adc3017aa6d",
+    "binance-smart-chain": "0xdb0748297fbef0b33df89e86519a0bd3adaf6459",
+    "solana": "DBNwt3FoYCKQWdfzxKFNZ4mzuz4Jz1iRzFf7HFzondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-msci-india-index-etf-rstock",
+   "symbol": "rinda",
+   "name": "iShares MSCI India ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8b365c1afcb3dd64c2e4f859e441b4200f2b402f",
+    "morph-l2": "0x967109af8d1455f1d63d49b077080bd803e4bbc3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

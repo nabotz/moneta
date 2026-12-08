@@ -1,0 +1,54 @@
+{
+ "id": "bilibili",
+ "symbol": "bili",
+ "name": "Bilibili",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71410/thumb/bilion_160x160.png?1767879051",
+  "small": "https://coin-images.coingecko.com/coins/images/71410/small/bilion_160x160.png?1767879051",
+  "large": "https://coin-images.coingecko.com/coins/images/71410/large/bilion_160x160.png?1767879051"
+ },
+ "web_slug": "bilibili",
+ "tokens": [
+  {
+   "id": "bilibili-ondo-tokenized-stocks",
+   "symbol": "bilion",
+   "name": "Bilibili (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x7e08ce07aca80cefe61ebbfa0cedfe5c7b07edb9",
+    "binance-smart-chain": "0x91fc7371d6de682a1e8cfcb4eb7da693312a03a4",
+    "solana": "14kLsQVmc64qZexYuR4XGop9y8BeMkd77pJUm1Rhondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "bilibili-inc-coinbase-tokenized-stock",
+   "symbol": "bilic",
+   "name": "Bilibili Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000ca7c6d1438e7245eb6"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "bilibili-rstock",
+   "symbol": "rbili",
+   "name": "Bilibili Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa992a35f4ecae8e8df9589657acdd451473f9fe2",
+    "morph-l2": "0x8215f49c568116672516389b2421f7f714aaeb23"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "quantumscape",
+ "symbol": "qs",
+ "name": "Quantumscape",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175066/thumb/dinari-logo-green-with-margin.png?1785403084",
+  "small": "https://coin-images.coingecko.com/coins/images/102175066/small/dinari-logo-green-with-margin.png?1785403084",
+  "large": "https://coin-images.coingecko.com/coins/images/102175066/large/dinari-logo-green-with-margin.png?1785403084"
+ },
+ "web_slug": "quantumscape",
+ "tokens": [
+  {
+   "id": "quantumscape-dinari-tokenized-stock",
+   "symbol": "qs",
+   "name": "Quantumscape (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8ccf411f200e11c5faf355b8509237352aa010db",
+    "base": "0xc80f8fa3f3612c680f2e03615d970e38e57d8deb",
+    "arbitrum-one": "0x2042cc1667fd2109afdd8b3e794611a1999232de",
+    "avalanche": "0xe7ed64e9ba778e0814f911f59ed14989151bc4d4"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

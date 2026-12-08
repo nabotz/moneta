@@ -1,0 +1,30 @@
+{
+ "id": "sp-funds-dow-jones-global-sukuk-etf",
+ "symbol": "spsk",
+ "name": "SP Funds Dow Jones Global Sukuk ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174969/thumb/dinari-logo-green-with-margin.png?1785402740",
+  "small": "https://coin-images.coingecko.com/coins/images/102174969/small/dinari-logo-green-with-margin.png?1785402740",
+  "large": "https://coin-images.coingecko.com/coins/images/102174969/large/dinari-logo-green-with-margin.png?1785402740"
+ },
+ "web_slug": "sp-funds-dow-jones-global-sukuk-etf",
+ "tokens": [
+  {
+   "id": "sp-funds-dow-jones-global-sukuk-etf-dinari-tokenized-etf",
+   "symbol": "spsk",
+   "name": "SP Funds Dow Jones Global Sukuk ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x9c879a1c2021bd0594750c148f37176395be0b8f",
+    "base": "0x9fd7bc3de3c1dd6041efbcbac43250da7b718a43",
+    "arbitrum-one": "0xa213072a726062aca3c07839b7e531f101740c5c",
+    "avalanche": "0x32b8db6e2b71a01c64d93cb7d3ed522ecba396af"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-30T17:29:20Z"
+}

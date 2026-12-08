@@ -1,0 +1,49 @@
+{
+ "id": "td-synnex",
+ "symbol": "snx",
+ "name": "TD Synnex",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176360/thumb/SNXx.png?1787822685",
+  "small": "https://coin-images.coingecko.com/coins/images/102176360/small/SNXx.png?1787822685",
+  "large": "https://coin-images.coingecko.com/coins/images/102176360/large/SNXx.png?1787822685"
+ },
+ "web_slug": "td-synnex",
+ "tokens": [
+  {
+   "id": "td-synnex-xstock",
+   "symbol": "snxx",
+   "name": "TD Synnex xStock",
+   "platforms": {
+    "arbitrum-one": "0xde7367e2fd16a1b48e1db160104ada7b0f990171",
+    "binance-smart-chain": "0xde7367e2fd16a1b48e1db160104ada7b0f990171",
+    "ethereum": "0xde7367e2fd16a1b48e1db160104ada7b0f990171",
+    "hyperevm": "0xde7367e2fd16a1b48e1db160104ada7b0f990171",
+    "ink": "0xde7367e2fd16a1b48e1db160104ada7b0f990171",
+    "optimistic-ethereum": "0xde7367e2fd16a1b48e1db160104ada7b0f990171",
+    "solana": "Xsh64eWgeLab2YtKPRy15Zj7tXrUncjVwszGW9F5tWG",
+    "the-open-network": "EQBXOozrq583tJvIHi7T0_awbGYSeycBiApItfNkojy0BgIe",
+    "x-layer": "0xde7367e2fd16a1b48e1db160104ada7b0f990171",
+    "mantle": "0xde7367e2fd16a1b48e1db160104ada7b0f990171"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "td-synnex-corporation-rstock",
+   "symbol": "rsnx",
+   "name": "TD Synnex Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb327b32a7a4044c7728750caeb3c4da5bca28ba0",
+    "morph-l2": "0xe61722a4abc37e2bd1568f4fc59bba354375a7fa"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T06:56:10Z"
+}

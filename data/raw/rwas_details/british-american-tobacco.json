@@ -1,0 +1,28 @@
+{
+ "id": "british-american-tobacco",
+ "symbol": "bti",
+ "name": "British American Tobacco",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177383/thumb/BTI.png?1789117737",
+  "small": "https://coin-images.coingecko.com/coins/images/102177383/small/BTI.png?1789117737",
+  "large": "https://coin-images.coingecko.com/coins/images/102177383/large/BTI.png?1789117737"
+ },
+ "web_slug": "british-american-tobacco",
+ "tokens": [
+  {
+   "id": "british-american-tobacco-rstock",
+   "symbol": "rbti",
+   "name": "British American Tobacco Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x44052ad98b6e6747c59e8dd20f5abbb091883890",
+    "morph-l2": "0x7e8025eb5ed00cdfc31d8e2c505188051c3ade85"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T14:01:40Z"
+}

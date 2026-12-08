@@ -1,0 +1,53 @@
+{
+ "id": "rocket",
+ "symbol": "rkt",
+ "name": "Rocket",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177610/thumb/0ce913c657e6b5d02e0431f2a69519b6.png?1789118477",
+  "small": "https://coin-images.coingecko.com/coins/images/102177610/small/0ce913c657e6b5d02e0431f2a69519b6.png?1789118477",
+  "large": "https://coin-images.coingecko.com/coins/images/102177610/large/0ce913c657e6b5d02e0431f2a69519b6.png?1789118477"
+ },
+ "web_slug": "rocket",
+ "tokens": [
+  {
+   "id": "rocket-rstock",
+   "symbol": "rrkt",
+   "name": "Rocket Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3c6600e38da4e28cd07a9796e7c3d40ff0eeaced"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "rocket-companies-inc-coinbase-tokenized-stock",
+   "symbol": "rktc",
+   "name": "Rocket Companies, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000000d3176ee4af1102d"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "rocket-stove-tokenized-stock",
+   "symbol": "rkts",
+   "name": "Rocket (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xab4698bd94405fe557db8938408dfdc85cc80630",
+    "binance-smart-chain": "0x9ec950cb239e31252289316b79f4ef8b25e1c184",
+    "pharos": "0x1694cfc431c8c84b5d2efd17e68a6b6798730c02"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

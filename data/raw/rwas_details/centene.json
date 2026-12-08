@@ -1,0 +1,48 @@
+{
+ "id": "centene",
+ "symbol": "cnc",
+ "name": "Centene",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177627/thumb/3a86174577ed4aa52caf25acdb28be2c.png?1789118530",
+  "small": "https://coin-images.coingecko.com/coins/images/102177627/small/3a86174577ed4aa52caf25acdb28be2c.png?1789118530",
+  "large": "https://coin-images.coingecko.com/coins/images/102177627/large/3a86174577ed4aa52caf25acdb28be2c.png?1789118530"
+ },
+ "web_slug": "centene",
+ "tokens": [
+  {
+   "id": "centene-rstock",
+   "symbol": "rcnc",
+   "name": "Centene Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf20498b178a40ec308d29b681b6b04c953a58eb1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "centene-xstock",
+   "symbol": "cncx",
+   "name": "Centene xStock",
+   "platforms": {
+    "arbitrum-one": "0x65f3d5c5cb7989130da4f84dbdc8b431670b1745",
+    "binance-smart-chain": "0x65f3d5c5cb7989130da4f84dbdc8b431670b1745",
+    "ethereum": "0x65f3d5c5cb7989130da4f84dbdc8b431670b1745",
+    "hyperevm": "0x65f3d5c5cb7989130da4f84dbdc8b431670b1745",
+    "ink": "0x65f3d5c5cb7989130da4f84dbdc8b431670b1745",
+    "optimistic-ethereum": "0x65f3d5c5cb7989130da4f84dbdc8b431670b1745",
+    "solana": "XsegJtRFtvC3qqhNYdN2QXxumd2fjvWQmithQZ33ehS",
+    "the-open-network": "EQDfuLJnTOU7u4UPadxmGBjSod05WVzlAjaFCcnRRVKDboGD",
+    "x-layer": "0x65f3d5c5cb7989130da4f84dbdc8b431670b1745",
+    "mantle": "0x65f3d5c5cb7989130da4f84dbdc8b431670b1745"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-02T17:20:40Z"
+}

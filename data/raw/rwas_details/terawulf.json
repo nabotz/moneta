@@ -1,0 +1,128 @@
+{
+ "id": "terawulf",
+ "symbol": "wulf",
+ "name": "Terawulf",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71469/thumb/wulfon_160x160.png?1767891803",
+  "small": "https://coin-images.coingecko.com/coins/images/71469/small/wulfon_160x160.png?1767891803",
+  "large": "https://coin-images.coingecko.com/coins/images/71469/large/wulfon_160x160.png?1767891803"
+ },
+ "web_slug": "terawulf",
+ "tokens": [
+  {
+   "id": "terawulf-ondo-tokenized",
+   "symbol": "wulfon",
+   "name": "Terawulf (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x110cae53912c2ed9bf279cd70b3b699e26c79e58",
+    "binance-smart-chain": "0xad56701d9e57957e28e546db7db508a16d4f86cc",
+    "solana": "exYfSJt6Fgfhfnp3bAD4roYy97hLF9npjYaLyEXondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "terawulf-xstock",
+   "symbol": "wulfx",
+   "name": "TeraWulf xStock",
+   "platforms": {
+    "ethereum": "0xc0c2150cf0870e2d7abc7cde17c20a542fafbb9b",
+    "solana": "XsuwUbQSzCJN2wZabD1Gxf1MER2Ypa7hMzVMYB2WawJ",
+    "arbitrum-one": "0xc0c2150cf0870e2d7abc7cde17c20a542fafbb9b",
+    "binance-smart-chain": "0xc0c2150cf0870e2d7abc7cde17c20a542fafbb9b",
+    "hyperevm": "0xc0c2150cf0870e2d7abc7cde17c20a542fafbb9b",
+    "ink": "0xc0c2150cf0870e2d7abc7cde17c20a542fafbb9b",
+    "optimistic-ethereum": "0xc0c2150cf0870e2d7abc7cde17c20a542fafbb9b",
+    "the-open-network": "EQDnacWRyhL1GVqpamtNtR1M9K99N7oNg3H8eMyIKWB_iA4y",
+    "x-layer": "0xc0c2150cf0870e2d7abc7cde17c20a542fafbb9b",
+    "mantle": "0xc0c2150cf0870e2d7abc7cde17c20a542fafbb9b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "terawulf-backpack-securities",
+   "symbol": "wulf",
+   "name": "TeraWulf (Backpack Securities)",
+   "platforms": {
+    "solana": "WULFeyfrj1VJKD9HhRTcW8R4g5HefUA11HDEdBv2WxD"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "terawulf-inc-robinhood-token",
+   "symbol": "wulf",
+   "name": "TeraWulf Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x348be1a8663f15edde5cdf8a96bb69078f7ab6fd"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "terawulf-rstock",
+   "symbol": "rwulf",
+   "name": "Terawulf Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x111ff68405317b447eb2bac84e440fa32f3b756a",
+    "morph-l2": "0xb9ce4082d331d5cbfbab7c3a964909ccab4cccbc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "terawulf-dinari-tokenized-stock",
+   "symbol": "wulf",
+   "name": "Terawulf (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc729ed87cc3e6cc8ff63e32239b4493242e28ce8",
+    "base": "0xc729ed87cc3e6cc8ff63e32239b4493242e28ce8",
+    "arbitrum-one": "0xc729ed87cc3e6cc8ff63e32239b4493242e28ce8",
+    "avalanche": "0xc729ed87cc3e6cc8ff63e32239b4493242e28ce8"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "terawulf-inc-coinbase-tokenized-stock",
+   "symbol": "wulfc",
+   "name": "TeraWulf Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000432a1d2bd864acec82"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "terawulf-stove-tokenized-stock",
+   "symbol": "wulfs",
+   "name": "TeraWulf (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x43fc326a508004fac9cd78520adf3c736ea26c88",
+    "binance-smart-chain": "0x6fe493090c5689924414b99d5c5d5024301d5ecf",
+    "pharos": "0x3ad5e97f9028022332261627282a5c9cee0e4b0a"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

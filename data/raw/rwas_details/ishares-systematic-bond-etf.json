@@ -1,0 +1,29 @@
+{
+ "id": "ishares-systematic-bond-etf",
+ "symbol": "sysb",
+ "name": "iShares Systematic Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174742/thumb/sysbon_160x160.png?1784768286",
+  "small": "https://coin-images.coingecko.com/coins/images/102174742/small/sysbon_160x160.png?1784768286",
+  "large": "https://coin-images.coingecko.com/coins/images/102174742/large/sysbon_160x160.png?1784768286"
+ },
+ "web_slug": "ishares-systematic-bond-etf",
+ "tokens": [
+  {
+   "id": "ishares-systematic-bond-etf-ondo-tokenized",
+   "symbol": "sysbon",
+   "name": "iShares Systematic Bond ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x8c2fefb7a5c26d44aa66ae3023d96af2ebacaebd",
+    "binance-smart-chain": "0xebe1408a7cce4f38de15467e5139c3d82e4641f8",
+    "solana": "5U9o49BoQNU6bBMswvmBs3R4GZmYSyrnTN4ncX4ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

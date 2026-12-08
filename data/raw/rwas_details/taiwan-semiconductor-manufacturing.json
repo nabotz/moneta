@@ -1,0 +1,120 @@
+{
+ "id": "taiwan-semiconductor-manufacturing",
+ "symbol": "tsm",
+ "name": "Taiwan Semiconductor Manufacturing - ADR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68598/thumb/tsmon_160x160.png?1756129915",
+  "small": "https://coin-images.coingecko.com/coins/images/68598/small/tsmon_160x160.png?1756129915",
+  "large": "https://coin-images.coingecko.com/coins/images/68598/large/tsmon_160x160.png?1756129915"
+ },
+ "web_slug": "taiwan-semiconductor-manufacturing",
+ "tokens": [
+  {
+   "id": "taiwan-semiconductor-manufacturing-ondo-tokenized-stock",
+   "symbol": "tsmon",
+   "name": "Taiwan Semiconductor Manufacturing (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x3cafdbfe682aec17d5ace2f97a2f3ab3dcf6a4a9",
+    "binance-smart-chain": "0xc37042a7a4fa510d8884a433762ab87257b91965",
+    "hyperevm": "0x3254cdffddeddb1f61b9ef6f67e178615ccb0e85",
+    "solana": "keybg184d4vyXeQdFqs4o99YsMg7xBthxTJ6Ky3ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "tsmc-bstocks-tokenized-stock",
+   "symbol": "tsmb",
+   "name": "TSMC (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xab78b89b5bb00236be0b4b20704cbfa04efc711c"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "tsmc-xstock",
+   "symbol": "tsmx",
+   "name": "TSMC xStock",
+   "platforms": {
+    "ethereum": "0x9e3bf4ecfc44eedd624f26656b6736a3f093b073",
+    "solana": "XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "taiwan-semiconductor-rstock",
+   "symbol": "rtsm",
+   "name": "Taiwan Semiconductor Manufacturing Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5a313745bc19509ec7bc8b7e2937e9f0bf0e2dcc",
+    "morph-l2": "0xbc370d30d75978d8d54dd66794b4d7feb7d4c419"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "taiwan-semiconductor-manufacturing-robinhood-tokenized-stock",
+   "symbol": "tsm",
+   "name": "Taiwan Semiconductor Manufacturing • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x58ffe4a942d3885baa22d7520691f611ef09e7aa"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "wrapped-tsmc-xstock",
+   "symbol": "wtsmx",
+   "name": "Wrapped TSMC xStock",
+   "platforms": {
+    "x-layer": "0x27d62249488fc66ecbb92c8da3f56f700b8e8501",
+    "arbitrum-one": "0x27d62249488fc66ecbb92c8da3f56f700b8e8501"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "taiwan-semiconductor-manufacturing-dinari-tokenized-stock",
+   "symbol": "tsm",
+   "name": "Taiwan Semiconductor Manufacturing (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x32d96cb21be0274d66d20e78bb9f35d66438c912",
+    "base": "0x11b5d2e647411ebb87ade3277e77133a930c2e18",
+    "arbitrum-one": "0xc40631e33d58a1fe2d689f2c27706cda2aefbdf6",
+    "avalanche": "0x32d96cb21be0274d66d20e78bb9f35d66438c912"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "taiwan-semiconductor-st0x-tokenized-stock",
+   "symbol": "wttsm",
+   "name": "Taiwan Semiconductor (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0x71c66449d2528e23514a9c197bfd55ae9db3b714"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

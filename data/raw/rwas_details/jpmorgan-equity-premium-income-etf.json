@@ -1,0 +1,27 @@
+{
+ "id": "jpmorgan-equity-premium-income-etf",
+ "symbol": "jepi",
+ "name": "JPMorgan Equity Premium Income ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177693/thumb/finnhub_logo20260911-1-lysfu0.png?1789120572",
+  "small": "https://coin-images.coingecko.com/coins/images/102177693/small/finnhub_logo20260911-1-lysfu0.png?1789120572",
+  "large": "https://coin-images.coingecko.com/coins/images/102177693/large/finnhub_logo20260911-1-lysfu0.png?1789120572"
+ },
+ "web_slug": "jpmorgan-equity-premium-income-etf",
+ "tokens": [
+  {
+   "id": "jpmorgan-equity-premium-income-etf-rstock",
+   "symbol": "rjepi",
+   "name": "JPMorgan Equity Premium Income ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0a902fa0be1e740955174be617058aea0780ad8a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:30Z"
+}

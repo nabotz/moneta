@@ -1,0 +1,49 @@
+{
+ "id": "weyerhaeuser",
+ "symbol": "wy",
+ "name": "Weyerhaeuser",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177922/thumb/finnhub_logo20260911-1-v9ajrf.png?1789121273",
+  "small": "https://coin-images.coingecko.com/coins/images/102177922/small/finnhub_logo20260911-1-v9ajrf.png?1789121273",
+  "large": "https://coin-images.coingecko.com/coins/images/102177922/large/finnhub_logo20260911-1-v9ajrf.png?1789121273"
+ },
+ "web_slug": "weyerhaeuser",
+ "tokens": [
+  {
+   "id": "weyerhaeuser-company-rstock",
+   "symbol": "rwy",
+   "name": "Weyerhaeuser Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9c31be882f2401e99972d3025e529af9984b6dc0",
+    "morph-l2": "0x0748c9a08b4e8afbfa41b54e938ee9f4beb0076a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "weyerhaeuser-xstock",
+   "symbol": "wyx",
+   "name": "Weyerhaeuser xStock",
+   "platforms": {
+    "arbitrum-one": "0xd49d9e668d5d4fb9153ef2c656c10a994d7d8c4b",
+    "binance-smart-chain": "0xd49d9e668d5d4fb9153ef2c656c10a994d7d8c4b",
+    "ethereum": "0xd49d9e668d5d4fb9153ef2c656c10a994d7d8c4b",
+    "hyperevm": "0xd49d9e668d5d4fb9153ef2c656c10a994d7d8c4b",
+    "ink": "0xd49d9e668d5d4fb9153ef2c656c10a994d7d8c4b",
+    "optimistic-ethereum": "0xd49d9e668d5d4fb9153ef2c656c10a994d7d8c4b",
+    "solana": "XsrTDXGz8cxi4s4vQrX63NhrtZZmPEFkgbsJQG7UERR",
+    "the-open-network": "EQB2ZV9Q0ZAfqS-_6Y5ahOoQ0KZhIVxtFxXKVE2PO-ObNB2r",
+    "x-layer": "0xd49d9e668d5d4fb9153ef2c656c10a994d7d8c4b",
+    "mantle": "0xd49d9e668d5d4fb9153ef2c656c10a994d7d8c4b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-13T15:13:50Z"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "schwab-us-reit-etf",
+ "symbol": "schh",
+ "name": "Schwab US REIT ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178920/thumb/SCHH.png?1790689157",
+  "small": "https://coin-images.coingecko.com/coins/images/102178920/small/SCHH.png?1790689157",
+  "large": "https://coin-images.coingecko.com/coins/images/102178920/large/SCHH.png?1790689157"
+ },
+ "web_slug": "schwab-us-reit-etf",
+ "tokens": [
+  {
+   "id": "schwab-u-s-reit-etf-backpack-securities",
+   "symbol": "schh",
+   "name": "Schwab U.S. REIT ETF (Backpack Securities)",
+   "platforms": {
+    "solana": "SCHHJ3jRdSjeFEVAaLrnYdx3Brphn92Ys7z1qkiCtPX"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

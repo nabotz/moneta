@@ -1,0 +1,42 @@
+{
+ "id": "direxion-daily-20-year-treasury-bull-3x-etf",
+ "symbol": "tmf",
+ "name": "Direxion Daily 20+ Year Treasury Bull 3X ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179702/thumb/tmfb.png?1792654713",
+  "small": "https://coin-images.coingecko.com/coins/images/102179702/small/tmfb.png?1792654713",
+  "large": "https://coin-images.coingecko.com/coins/images/102179702/large/tmfb.png?1792654713"
+ },
+ "web_slug": "direxion-daily-20-year-treasury-bull-3x-etf",
+ "tokens": [
+  {
+   "id": "direxion-daily-20-year-treasury-bull-3x-etf-bstocks-tokenized-etf",
+   "symbol": "tmfb",
+   "name": "Direxion Daily 20 Year Treasury Bull 3X ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x19568bf80e61e6272ff04403c4d5b09833cc7c54"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "direxion-daily-20-year-treasury-bull-3x-etf-dinari-tokenized-etf",
+   "symbol": "tmf",
+   "name": "Direxion Daily 20+ Year Treasury Bull 3X ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x6b2c2b5f4e1c174689a23b242b2d721260fe68e7",
+    "base": "0x9d841b8679e3af7873d10bc565116815327f5555",
+    "arbitrum-one": "0x61fbe2f7e000f709e973bf35d1f3b0f14f23f426",
+    "avalanche": "0x6b2c2b5f4e1c174689a23b242b2d721260fe68e7"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:10Z"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "franklin-us-treasury-bond-etf",
+ "symbol": "flgv",
+ "name": "Franklin US Treasury Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180311/thumb/flgvon_160x160.png?1794910224",
+  "small": "https://coin-images.coingecko.com/coins/images/102180311/small/flgvon_160x160.png?1794910224",
+  "large": "https://coin-images.coingecko.com/coins/images/102180311/large/flgvon_160x160.png?1794910224"
+ },
+ "web_slug": "franklin-us-treasury-bond-etf",
+ "tokens": [
+  {
+   "id": "franklin-us-treasury-bond-etf-ondo-tokenized-etf",
+   "symbol": "flgvon",
+   "name": "Franklin US Treasury Bond ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xfeebbddda97d26605050e85099e697fd9567d597",
+    "binance-smart-chain": "0xc939b2b442e79c6240a4f7c8b6cf6d71ec31bb2b",
+    "solana": "Q9JtighCHY2qJg6agoWhNzCKk6Xe5EuRehv2sz5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T18:35:10Z"
+}

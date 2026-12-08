@@ -1,0 +1,32 @@
+{
+ "id": "oruka-therapeutics",
+ "symbol": "orka",
+ "name": "Oruka Therapeutics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175709/thumb/ORKA.png?1787292346",
+  "small": "https://coin-images.coingecko.com/coins/images/102175709/small/ORKA.png?1787292346",
+  "large": "https://coin-images.coingecko.com/coins/images/102175709/large/ORKA.png?1787292346"
+ },
+ "web_slug": "oruka-therapeutics",
+ "tokens": [
+  {
+   "id": "oruka-therapeutics-inc-astock",
+   "symbol": "aorka",
+   "name": "Oruka Therapeutics Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x344fca3683cd01aa5833e67179f826080bda98fc",
+    "monad": "0x344fca3683cd01aa5833e67179f826080bda98fc",
+    "ethereum": "0x344fca3683cd01aa5833e67179f826080bda98fc",
+    "base": "0x344fca3683cd01aa5833e67179f826080bda98fc",
+    "robinhood": "0x344fca3683cd01aa5833e67179f826080bda98fc",
+    "binance-smart-chain": "0x344fca3683cd01aa5833e67179f826080bda98fc"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:40Z"
+}

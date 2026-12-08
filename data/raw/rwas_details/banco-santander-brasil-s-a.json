@@ -1,0 +1,28 @@
+{
+ "id": "banco-santander-brasil-s-a",
+ "symbol": "bsbr",
+ "name": "Banco Santander (Brasil) S.A.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177778/thumb/finnhub_logo20260911-1-hlfxqy.png?1789120833",
+  "small": "https://coin-images.coingecko.com/coins/images/102177778/small/finnhub_logo20260911-1-hlfxqy.png?1789120833",
+  "large": "https://coin-images.coingecko.com/coins/images/102177778/large/finnhub_logo20260911-1-hlfxqy.png?1789120833"
+ },
+ "web_slug": "banco-santander-brasil-s-a",
+ "tokens": [
+  {
+   "id": "banco-santander-brasil-s-a-rstock",
+   "symbol": "rbsbr",
+   "name": "Banco Santander (Brasil) S.A. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xcd5f2800f5f8a95218a8416687577a98e74d1805",
+    "morph-l2": "0x3e923596a7c42250b1d1a0e521a2127529c2cdce"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-30T00:36:40Z"
+}

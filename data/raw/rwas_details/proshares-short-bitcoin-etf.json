@@ -1,0 +1,28 @@
+{
+ "id": "proshares-short-bitcoin-etf",
+ "symbol": "biti",
+ "name": "ProShares Short Bitcoin ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177262/thumb/BITI.png?1789117338",
+  "small": "https://coin-images.coingecko.com/coins/images/102177262/small/BITI.png?1789117338",
+  "large": "https://coin-images.coingecko.com/coins/images/102177262/large/BITI.png?1789117338"
+ },
+ "web_slug": "proshares-short-bitcoin-etf",
+ "tokens": [
+  {
+   "id": "proshares-short-bitcoin-etf-rstock",
+   "symbol": "rbiti",
+   "name": "ProShares Short Bitcoin ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbfd9398fb53e56c73fc61f5c72dc52db040bf5de",
+    "morph-l2": "0xd3fcee70e2ab5e4c626142846eebbe7b2018b6df"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

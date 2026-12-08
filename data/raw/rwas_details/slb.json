@@ -1,0 +1,55 @@
+{
+ "id": "slb",
+ "symbol": "slb",
+ "name": "SLB",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173900/thumb/slbon_160x160.png?1781494463",
+  "small": "https://coin-images.coingecko.com/coins/images/102173900/small/slbon_160x160.png?1781494463",
+  "large": "https://coin-images.coingecko.com/coins/images/102173900/large/slbon_160x160.png?1781494463"
+ },
+ "web_slug": "slb",
+ "tokens": [
+  {
+   "id": "slb-ondo-tokenized",
+   "symbol": "slbon",
+   "name": "SLB (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xcea4290d6578f0253308304f7184ea2e8f5eb0e4",
+    "binance-smart-chain": "0xfadde620010736a5074a4269894cb52b0a9a91de",
+    "solana": "i7ZS13SF6BCKbzvLujp2UqLNMgM1XVnZ7A7wC6tondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "slb-ltd-rstock",
+   "symbol": "rslb",
+   "name": "SLB Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbeb52d23a809f4924f51b91ccb062bb87146778f",
+    "morph-l2": "0xfa69f0ad0a1c4658823dfe06527a2ca5156dd245"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "slb-ltd-stove-tokenized-stock",
+   "symbol": "slbs",
+   "name": "SLB Ltd (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x3480d6a08200ff005858fad0693ac9c57527eafb",
+    "binance-smart-chain": "0x06deab904082a65b8d90c77ac975e8b15007f61e"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T14:01:20Z"
+}

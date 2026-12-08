@@ -1,0 +1,28 @@
+{
+ "id": "royal-caribbean",
+ "symbol": "rcl",
+ "name": "Royal Caribbean",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177448/thumb/RCL.png?1789117950",
+  "small": "https://coin-images.coingecko.com/coins/images/102177448/small/RCL.png?1789117950",
+  "large": "https://coin-images.coingecko.com/coins/images/102177448/large/RCL.png?1789117950"
+ },
+ "web_slug": "royal-caribbean",
+ "tokens": [
+  {
+   "id": "royal-caribbean-rstock",
+   "symbol": "rrcl",
+   "name": "Royal Caribbean Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x472bc5b25f652c050cc25b5d38ef536e6d262f73",
+    "morph-l2": "0x43df1888439abdab211cba663295ce44e1d58e48"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:10Z"
+}

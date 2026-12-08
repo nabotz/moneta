@@ -1,0 +1,70 @@
+{
+ "id": "astrazeneca",
+ "symbol": "azn",
+ "name": "AstraZeneca",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55594/thumb/Ticker_AZN__Company_Name_astrazeneca__size_200x200_2x.png?1746809263",
+  "small": "https://coin-images.coingecko.com/coins/images/55594/small/Ticker_AZN__Company_Name_astrazeneca__size_200x200_2x.png?1746809263",
+  "large": "https://coin-images.coingecko.com/coins/images/55594/large/Ticker_AZN__Company_Name_astrazeneca__size_200x200_2x.png?1746809263"
+ },
+ "web_slug": "astrazeneca",
+ "tokens": [
+  {
+   "id": "astrazeneca-xstock",
+   "symbol": "aznx",
+   "name": "AstraZeneca xStock",
+   "platforms": {
+    "arbitrum-one": "0x5d642505fe1a28897eb3baba665f454755d8daa2",
+    "solana": "Xs3ZFkPYT2BN7qBMqf1j1bfTeTm1rFzEFSsQ1z3wAKU",
+    "binance-smart-chain": "0x5d642505fe1a28897eb3baba665f454755d8daa2",
+    "ethereum": "0x5d642505fe1a28897eb3baba665f454755d8daa2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "astrazeneca-plc-dinari-tokenized-stock",
+   "symbol": "azn",
+   "name": "AstraZeneca PLC (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x103d7c5c657cb92f4acec796da416d52a6a86bf6",
+    "base": "0xa9c380050b07f8c2bb38dc57bcdbe267cc794fe8",
+    "arbitrum-one": "0x44966bf47a494b36dfb407afb334a9226cdf90bc",
+    "avalanche": "0x706f91708008a093a53efbf3390027efe0a3d0eb"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "astrazeneca-rstock",
+   "symbol": "razn",
+   "name": "AstraZeneca Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa061d401ef97ca2aa3365ddfaa94870eaba62557",
+    "morph-l2": "0xd5c324a798296f31d0d4ca408ee0d0c488c3fdfa"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "wrapped-astrazeneca-xstock",
+   "symbol": "waznx",
+   "name": "Wrapped AstraZeneca xStock",
+   "platforms": {
+    "arbitrum-one": "0xb908feaeab7e671db697d77c3acfd8859e92a4e2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-07T22:40:30Z"
+}

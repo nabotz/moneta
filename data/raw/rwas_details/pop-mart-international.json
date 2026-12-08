@@ -1,0 +1,48 @@
+{
+ "id": "pop-mart-international",
+ "symbol": "9992.hk",
+ "name": "Pop Mart International",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178940/thumb/wpopmtx.png?1790738764",
+  "small": "https://coin-images.coingecko.com/coins/images/102178940/small/wpopmtx.png?1790738764",
+  "large": "https://coin-images.coingecko.com/coins/images/102178940/large/wpopmtx.png?1790738764"
+ },
+ "web_slug": "pop-mart-international",
+ "tokens": [
+  {
+   "id": "wrapped-pop-mart-international-xstock",
+   "symbol": "wpopmtx",
+   "name": "Wrapped Pop Mart International xStock",
+   "platforms": {
+    "x-layer": "0x4ebf5fd25b02022afad96e2fa25da54a246fded0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "pop-mart-international-xstock",
+   "symbol": "popmtx",
+   "name": "Pop Mart International xStock",
+   "platforms": {
+    "arbitrum-one": "0x3a0a47a9c2713a7049d1052cc8ebd39c41570580",
+    "binance-smart-chain": "0x3a0a47a9c2713a7049d1052cc8ebd39c41570580",
+    "ethereum": "0x3a0a47a9c2713a7049d1052cc8ebd39c41570580",
+    "hyperevm": "0x3a0a47a9c2713a7049d1052cc8ebd39c41570580",
+    "ink": "0x3a0a47a9c2713a7049d1052cc8ebd39c41570580",
+    "optimistic-ethereum": "0x3a0a47a9c2713a7049d1052cc8ebd39c41570580",
+    "solana": "XsyQU594M51pbhveG89CPanCJHPJt1tjLJroKMeHrmm",
+    "the-open-network": "EQBJj3oDrn6PIbf_rS20XAzuc4WUVBKpBk-CexFE2YRewJu4",
+    "x-layer": "0x3a0a47a9c2713a7049d1052cc8ebd39c41570580",
+    "mantle": "0x3a0a47a9c2713a7049d1052cc8ebd39c41570580"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "public-service-enterprise",
+ "symbol": "peg",
+ "name": "Public Service Enterprise",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176281/thumb/PEGx.png?1787822376",
+  "small": "https://coin-images.coingecko.com/coins/images/102176281/small/PEGx.png?1787822376",
+  "large": "https://coin-images.coingecko.com/coins/images/102176281/large/PEGx.png?1787822376"
+ },
+ "web_slug": "public-service-enterprise",
+ "tokens": [
+  {
+   "id": "public-service-enterprise-xstock",
+   "symbol": "pegx",
+   "name": "Public Service Enterprise xStock",
+   "platforms": {
+    "arbitrum-one": "0xb069e78610b5b1acc91b443b74a50a5e935d10f1",
+    "binance-smart-chain": "0xb069e78610b5b1acc91b443b74a50a5e935d10f1",
+    "ethereum": "0xb069e78610b5b1acc91b443b74a50a5e935d10f1",
+    "hyperevm": "0xb069e78610b5b1acc91b443b74a50a5e935d10f1",
+    "ink": "0xb069e78610b5b1acc91b443b74a50a5e935d10f1",
+    "optimistic-ethereum": "0xb069e78610b5b1acc91b443b74a50a5e935d10f1",
+    "solana": "XsUytoK53kCKfXC61Dn3ZM8sjyVBUpScF111pfMG69U",
+    "the-open-network": "EQDSNPNqtyr6HCH7mg2HHVJZeqjje-vsABCmI_vFsrf4jiNG",
+    "x-layer": "0xb069e78610b5b1acc91b443b74a50a5e935d10f1",
+    "mantle": "0xb069e78610b5b1acc91b443b74a50a5e935d10f1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "public-service-enterprise-group-rstock",
+   "symbol": "rpeg",
+   "name": "Public Service Enterprise Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x72777339acc393aeb881fd8c744068993daaed2b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-09-29T18:55:10Z"
+}

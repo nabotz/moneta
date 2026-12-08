@@ -1,0 +1,29 @@
+{
+ "id": "currenc-group-inc",
+ "symbol": "curr",
+ "name": "CURRENC Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173367/thumb/458ff28e-4484-4fd1-a2b2-7b8d5b78ac75-token-icon.png?1779207252",
+  "small": "https://coin-images.coingecko.com/coins/images/102173367/small/458ff28e-4484-4fd1-a2b2-7b8d5b78ac75-token-icon.png?1779207252",
+  "large": "https://coin-images.coingecko.com/coins/images/102173367/large/458ff28e-4484-4fd1-a2b2-7b8d5b78ac75-token-icon.png?1779207252"
+ },
+ "web_slug": "currenc-group-inc",
+ "tokens": [
+  {
+   "id": "currenc-group-inc",
+   "symbol": "curr",
+   "name": "CURRENC Group Inc.",
+   "platforms": {
+    "ethereum": "0x0885f310222f3c8d237b36861d1a84e551cd4aa3",
+    "avalanche": "0x787b8cad6f6539e90734780f370bfddf299713e1",
+    "solana": "Db7QEHL5keqhukiPFXo2zw6LXnkkyvToTBazge4aUZbG"
+   },
+   "issuer_details": {
+    "id": "securitize-ecosystem",
+    "name": "Securitize"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

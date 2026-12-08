@@ -1,0 +1,49 @@
+{
+ "id": "general-motors",
+ "symbol": "gm",
+ "name": "General Motors",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177440/thumb/GM.png?1789117924",
+  "small": "https://coin-images.coingecko.com/coins/images/102177440/small/GM.png?1789117924",
+  "large": "https://coin-images.coingecko.com/coins/images/102177440/large/GM.png?1789117924"
+ },
+ "web_slug": "general-motors",
+ "tokens": [
+  {
+   "id": "general-motors-rstock",
+   "symbol": "rgm",
+   "name": "General Motors Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb7967a4df235f9168b03c1c47894aa25fb850df4",
+    "morph-l2": "0x60afcf61e4f9f73a7d30537afef68ca2f0bc9e0e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "general-motors-xstock",
+   "symbol": "gmx",
+   "name": "General Motors xStock",
+   "platforms": {
+    "arbitrum-one": "0xcef8a7008310a15b1b1489d88b0e6fe51329b05a",
+    "binance-smart-chain": "0xcef8a7008310a15b1b1489d88b0e6fe51329b05a",
+    "ethereum": "0xcef8a7008310a15b1b1489d88b0e6fe51329b05a",
+    "hyperevm": "0xcef8a7008310a15b1b1489d88b0e6fe51329b05a",
+    "ink": "0xcef8a7008310a15b1b1489d88b0e6fe51329b05a",
+    "optimistic-ethereum": "0xcef8a7008310a15b1b1489d88b0e6fe51329b05a",
+    "solana": "XsSFgHPgZgYNSuz1ttNHNp8zUBBMZGngFcMMfKPK6JQ",
+    "the-open-network": "EQA57sNg67oVOUXl7ZPPDHuYg4boImSQb7f6F9AYQXlNN4qc",
+    "x-layer": "0xcef8a7008310a15b1b1489d88b0e6fe51329b05a",
+    "mantle": "0xcef8a7008310a15b1b1489d88b0e6fe51329b05a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T14:01:20Z"
+}

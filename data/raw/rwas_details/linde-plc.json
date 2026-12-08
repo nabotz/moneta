@@ -1,0 +1,68 @@
+{
+ "id": "linde-plc",
+ "symbol": "lin",
+ "name": "Linde plc",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68571/thumb/linon_160x160.png?1756106308",
+  "small": "https://coin-images.coingecko.com/coins/images/68571/small/linon_160x160.png?1756106308",
+  "large": "https://coin-images.coingecko.com/coins/images/68571/large/linon_160x160.png?1756106308"
+ },
+ "web_slug": "linde-plc",
+ "tokens": [
+  {
+   "id": "linde-plc-ondo-tokenized-stock",
+   "symbol": "linon",
+   "name": "Linde plc (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x01b19c68f8a9ee3a480da788ba401cfabdf19b93",
+    "solana": "Edik9MoFp8LAXS9HNu2gRFyihwYqDqv4ZmNmVT9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "linde-xstock",
+   "symbol": "linx",
+   "name": "Linde xStock",
+   "platforms": {
+    "arbitrum-one": "0x15059c599c16fd8f70b633ade165502d6402cd49",
+    "binance-smart-chain": "0x15059c599c16fd8f70b633ade165502d6402cd49",
+    "ethereum": "0x15059c599c16fd8f70b633ade165502d6402cd49",
+    "solana": "XsSr8anD1hkvNMu8XQiVcmiaTP7XGvYu7Q58LdmtE8Z"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "linde-rstock",
+   "symbol": "rlin",
+   "name": "Linde plc Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6090c04ddcc0902682b60b4b5f61f3f19001b356",
+    "morph-l2": "0x5da8f9bc6f83ee7246213f9cd05ee504d33c5654"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "wrapped-linde-xstock",
+   "symbol": "wlinx",
+   "name": "Wrapped Linde xStock",
+   "platforms": {
+    "arbitrum-one": "0x316ffea434348c2cb72024e62ae845770315351e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

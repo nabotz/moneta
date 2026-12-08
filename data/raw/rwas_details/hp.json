@@ -1,0 +1,73 @@
+{
+ "id": "hp",
+ "symbol": "hpq",
+ "name": "HP",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177681/thumb/finnhub_logo20260911-1-trflnf.png?1789120536",
+  "small": "https://coin-images.coingecko.com/coins/images/102177681/small/finnhub_logo20260911-1-trflnf.png?1789120536",
+  "large": "https://coin-images.coingecko.com/coins/images/102177681/large/finnhub_logo20260911-1-trflnf.png?1789120536"
+ },
+ "web_slug": "hp",
+ "tokens": [
+  {
+   "id": "hp-inc-rstock",
+   "symbol": "rhpq",
+   "name": "HP Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf652e2f48a991eadfc5b6186c36a8751e32767d4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "hp-xstock",
+   "symbol": "hpqx",
+   "name": "HP xStock",
+   "platforms": {
+    "arbitrum-one": "0x050fec51850555731caf24831e3452293669e87a",
+    "binance-smart-chain": "0x050fec51850555731caf24831e3452293669e87a",
+    "ethereum": "0x050fec51850555731caf24831e3452293669e87a",
+    "hyperevm": "0x050fec51850555731caf24831e3452293669e87a",
+    "ink": "0x050fec51850555731caf24831e3452293669e87a",
+    "optimistic-ethereum": "0x050fec51850555731caf24831e3452293669e87a",
+    "solana": "Xs23PmjqLoJvcLJ2LyMzi17HmkFua1yZsmcxWd4q8Zz",
+    "the-open-network": "EQCuGPiRdIXORrlwfa-3rkRYEU8hZrciGw5C7RrGTA8Tmfc8",
+    "x-layer": "0x050fec51850555731caf24831e3452293669e87a",
+    "mantle": "0x050fec51850555731caf24831e3452293669e87a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "hp-inc-coinbase-tokenized-stock",
+   "symbol": "hpqc",
+   "name": "HP Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000009a3602cf5d020afa98"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "hp-inc-stove-tokenized-stock",
+   "symbol": "hpqs",
+   "name": "HP Inc (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x772ff80bb64297de30f91ed0271c6bde7479cbd3",
+    "binance-smart-chain": "0x2ae51f3d827078e558ac3f94f9364764b1be7cf5"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

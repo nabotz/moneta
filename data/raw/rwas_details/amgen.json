@@ -1,0 +1,75 @@
+{
+ "id": "amgen",
+ "symbol": "amgn",
+ "name": "Amgen",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177245/thumb/43286d5fd0474fd2641d817da540983f.png?1789117284",
+  "small": "https://coin-images.coingecko.com/coins/images/102177245/small/43286d5fd0474fd2641d817da540983f.png?1789117284",
+  "large": "https://coin-images.coingecko.com/coins/images/102177245/large/43286d5fd0474fd2641d817da540983f.png?1789117284"
+ },
+ "web_slug": "amgen",
+ "tokens": [
+  {
+   "id": "amgen-rstock",
+   "symbol": "ramgn",
+   "name": "Amgen Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x88d5b0356c956384fd508e82e3aa84a76e5a820d",
+    "morph-l2": "0xf4deb5f0e1653a667c20930f056fd4f6f973e62b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "amgen-ondo-tokenized-stocks",
+   "symbol": "amgnon",
+   "name": "Amgen (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x1c5fa55eade69ae98571059332520f73733c2d82",
+    "binance-smart-chain": "0xfbdf0366f800cc79d6663da26bc0bf21fb455aa6",
+    "solana": "SS6AEWhzRrxhL2cXzKKjhFt3rCzmHHGKmFyugDTondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "amgen-xstock",
+   "symbol": "amgnx",
+   "name": "Amgen xStock",
+   "platforms": {
+    "arbitrum-one": "0xdcd6b813d01a45de8da9367b36cb02b2e570fdfd",
+    "binance-smart-chain": "0xdcd6b813d01a45de8da9367b36cb02b2e570fdfd",
+    "ethereum": "0xdcd6b813d01a45de8da9367b36cb02b2e570fdfd",
+    "hyperevm": "0xdcd6b813d01a45de8da9367b36cb02b2e570fdfd",
+    "ink": "0xdcd6b813d01a45de8da9367b36cb02b2e570fdfd",
+    "optimistic-ethereum": "0xdcd6b813d01a45de8da9367b36cb02b2e570fdfd",
+    "solana": "XsgKwBMbv8LDzEYRgbKtyqsub6QB56PQVzgTGbiGaNe",
+    "the-open-network": "EQDsHUrhcQgMvCvDU3a9lNHh3R9pg5rf8wFSBhAka7FI44Q2",
+    "x-layer": "0xdcd6b813d01a45de8da9367b36cb02b2e570fdfd",
+    "mantle": "0xdcd6b813d01a45de8da9367b36cb02b2e570fdfd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "amgen-inc-coinbase-tokenized-stock",
+   "symbol": "amgnc",
+   "name": "Amgen Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000049d38a179c97e33381"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

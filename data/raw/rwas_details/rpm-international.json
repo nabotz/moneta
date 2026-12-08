@@ -1,0 +1,49 @@
+{
+ "id": "rpm-international",
+ "symbol": "rpm",
+ "name": "RPM International",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178026/thumb/finnhub_logo20260911-1-cdoqzt.png?1789121591",
+  "small": "https://coin-images.coingecko.com/coins/images/102178026/small/finnhub_logo20260911-1-cdoqzt.png?1789121591",
+  "large": "https://coin-images.coingecko.com/coins/images/102178026/large/finnhub_logo20260911-1-cdoqzt.png?1789121591"
+ },
+ "web_slug": "rpm-international",
+ "tokens": [
+  {
+   "id": "rpm-international-inc-rstock",
+   "symbol": "rrpm",
+   "name": "RPM International Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xcc189ef1cbe1625c48afaea326f71b75125777ec",
+    "morph-l2": "0xe2ea6e39f7225f8cd0fb835b9d29035b3b319ed4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "rpm-international-xstock",
+   "symbol": "rpmx",
+   "name": "RPM International xStock",
+   "platforms": {
+    "arbitrum-one": "0x4f59465f8a978b1212475f605b444b42f794ba91",
+    "binance-smart-chain": "0x4f59465f8a978b1212475f605b444b42f794ba91",
+    "ethereum": "0x4f59465f8a978b1212475f605b444b42f794ba91",
+    "hyperevm": "0x4f59465f8a978b1212475f605b444b42f794ba91",
+    "ink": "0x4f59465f8a978b1212475f605b444b42f794ba91",
+    "optimistic-ethereum": "0x4f59465f8a978b1212475f605b444b42f794ba91",
+    "solana": "XsBGGtLnNqa87iTENkgtBV4itt6LNxz7osKS1nmnqTD",
+    "the-open-network": "EQCAfnOmza2_C6W8Zjbz4ndjhCLeLwhMaXTZvGsLJC1tu5q2",
+    "x-layer": "0x4f59465f8a978b1212475f605b444b42f794ba91",
+    "mantle": "0x4f59465f8a978b1212475f605b444b42f794ba91"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-14T05:00:20Z"
+}

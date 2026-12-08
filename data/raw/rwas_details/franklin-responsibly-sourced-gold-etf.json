@@ -1,0 +1,63 @@
+{
+ "id": "franklin-responsibly-sourced-gold-etf",
+ "symbol": "fgdl",
+ "name": "Franklin Responsibly Sourced Gold ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172492/thumb/fgdlon_160x160.png?1773507224",
+  "small": "https://coin-images.coingecko.com/coins/images/102172492/small/fgdlon_160x160.png?1773507224",
+  "large": "https://coin-images.coingecko.com/coins/images/102172492/large/fgdlon_160x160.png?1773507224"
+ },
+ "web_slug": "franklin-responsibly-sourced-gold-etf",
+ "tokens": [
+  {
+   "id": "franklin-responsibly-sourced-gold-etf-ondo-tokenized",
+   "symbol": "fgdlon",
+   "name": "Franklin Responsibly Sourced Gold ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1cb673005fc58447d881486919c14d8e7c741bb1",
+    "binance-smart-chain": "0xee0d57462f20434030b8262204c00c0ea0399c41",
+    "solana": "CYqLHM92EhmF83iNgfN4A1j2ckjsHigRvXu7xHCondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "franklin-responsibly-sourced-gold-etf-rstock",
+   "symbol": "rfgdl",
+   "name": "Franklin Responsibly Sourced Gold ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8ccddbe27b53adb75fe7490704ab3597036b3415",
+    "morph-l2": "0x6e0f3a6daafa924ba995d2d7106d422eec6cadc4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "franklin-responsibly-sourced-gold-etf-xstock",
+   "symbol": "fgdlx",
+   "name": "Franklin Responsibly Sourced Gold ETF xStock",
+   "platforms": {
+    "arbitrum-one": "0x3481a7c02a9b467630e77a7cce91a25396414c6d",
+    "binance-smart-chain": "0x3481a7c02a9b467630e77a7cce91a25396414c6d",
+    "ethereum": "0x3481a7c02a9b467630e77a7cce91a25396414c6d",
+    "hyperevm": "0x3481a7c02a9b467630e77a7cce91a25396414c6d",
+    "ink": "0x3481a7c02a9b467630e77a7cce91a25396414c6d",
+    "optimistic-ethereum": "0x3481a7c02a9b467630e77a7cce91a25396414c6d",
+    "solana": "XspurdrAqbRJMQfAUEfh88QxE3XbSWxQGu3GneJR6e3",
+    "the-open-network": "EQAFlsWgVWU1xZ2_nGmYjRjN_Q0UI3I9ddc_WiJwVEThx0nV",
+    "x-layer": "0x3481a7c02a9b467630e77a7cce91a25396414c6d",
+    "mantle": "0x3481a7c02a9b467630e77a7cce91a25396414c6d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T13:56:20Z"
+}

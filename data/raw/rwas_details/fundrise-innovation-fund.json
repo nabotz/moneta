@@ -1,0 +1,42 @@
+{
+ "id": "fundrise-innovation-fund",
+ "symbol": "vcx",
+ "name": "Fundrise Innovation Fund",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172730/thumb/VCXx.png?1775058038",
+  "small": "https://coin-images.coingecko.com/coins/images/102172730/small/VCXx.png?1775058038",
+  "large": "https://coin-images.coingecko.com/coins/images/102172730/large/VCXx.png?1775058038"
+ },
+ "web_slug": "fundrise-innovation-fund",
+ "tokens": [
+  {
+   "id": "fundrise-innovation-fund-llc-xstock",
+   "symbol": "vcxx",
+   "name": "Fundrise Innovation Fund, LLC xStock",
+   "platforms": {
+    "ethereum": "0xbac2588d2272ff6e5826e2882042fa2926039cba",
+    "solana": "Xs7UsqobM3EJgMeHwdAbmDBCZH1G5WTCjatpeYcCr8x"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "fundrise-innovation-fund-ondo-tokenized",
+   "symbol": "vcxon",
+   "name": "Fundrise Innovation Fund (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x8b935eb2c98b597577359def9b18b4ae1523e6cf",
+    "binance-smart-chain": "0xc8206bb42ec019f7e7ea060ed887e9f5bb53cbb0",
+    "solana": "esgtAV7yKf7Ei3Q92VmXcEGkoqY2UqCHzZvCWhgondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:56:40Z"
+}

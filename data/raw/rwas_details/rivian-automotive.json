@@ -1,0 +1,114 @@
+{
+ "id": "rivian-automotive",
+ "symbol": "rivn",
+ "name": "Rivian Automotive",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71463/thumb/rivnon_160x160.png?1767890637",
+  "small": "https://coin-images.coingecko.com/coins/images/71463/small/rivnon_160x160.png?1767890637",
+  "large": "https://coin-images.coingecko.com/coins/images/71463/large/rivnon_160x160.png?1767890637"
+ },
+ "web_slug": "rivian-automotive",
+ "tokens": [
+  {
+   "id": "rivian-automotive-robinhood-tokenized-stock",
+   "symbol": "rivn",
+   "name": "Rivian Automotive • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xb1bf26c1d20ff267a4f93550d1e0d06ac40a114b"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "rivian-automotive-ondo-tokenized",
+   "symbol": "rivnon",
+   "name": "Rivian Automotive (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x04d94914cd1d7ff749efedee764335777225b962",
+    "solana": "AXRsYFt7TXNQ3DcY6BkvRgPV6VsYMURyDtaeudjondo",
+    "hyperevm": "0x353d347bb7bc1c812e3a131d9b5193b3618029e5",
+    "binance-smart-chain": "0x277e1fa8704c5511fed7e30bc691f922aa30101b"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "rivian-automotive-backpack-securities",
+   "symbol": "rivn",
+   "name": "Rivian Automotive (Backpack Securities)",
+   "platforms": {
+    "solana": "RcZmt84VMJv9bDhKqmw1uWDahYrUT468VwAChTnfD8p"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "rivian-automotive-rstock",
+   "symbol": "rrivn",
+   "name": "Rivian Automotive Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe45c37c30e12a19f2024f7866f16de91211c9aac",
+    "morph-l2": "0xea1f52d25c39b8886bff052bf35fd008a998cd3d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "rivian-automotive-xstock",
+   "symbol": "rivnx",
+   "name": "Rivian Automotive xStock",
+   "platforms": {
+    "arbitrum-one": "0xe6a12d72ab88191147158f0d4cf3f614fc6441bc",
+    "binance-smart-chain": "0xe6a12d72ab88191147158f0d4cf3f614fc6441bc",
+    "ethereum": "0xe6a12d72ab88191147158f0d4cf3f614fc6441bc",
+    "hyperevm": "0xe6a12d72ab88191147158f0d4cf3f614fc6441bc",
+    "ink": "0xe6a12d72ab88191147158f0d4cf3f614fc6441bc",
+    "optimistic-ethereum": "0xe6a12d72ab88191147158f0d4cf3f614fc6441bc",
+    "solana": "XsoxDMY8s3ZV7zD4Yd87wAvURyxA8VXkd7w6HNuQkzj",
+    "the-open-network": "EQCI6gV4EhWKKDkydyprrkj_K5EMYwae2OqpZERQylyl8F5L",
+    "x-layer": "0xe6a12d72ab88191147158f0d4cf3f614fc6441bc",
+    "mantle": "0xe6a12d72ab88191147158f0d4cf3f614fc6441bc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "rivian-automotive-inc-coinbase-tokenized-stock",
+   "symbol": "rivnc",
+   "name": "Rivian Automotive, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000003e4249c65bd6c037d9"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "rivian-automotive-stove-tokenized-stock",
+   "symbol": "rivns",
+   "name": "Rivian Automotive (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xe65b3b4ed39feec5dbafb5cf3283f749fa2b8c83",
+    "pharos": "0xb68aa56412258f97ba127747cbb3ab95935f20d3",
+    "binance-smart-chain": "0xccae1ce84584ab7ef92fc03d3ee9c0a5d81556fa"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

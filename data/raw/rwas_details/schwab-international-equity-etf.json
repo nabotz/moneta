@@ -1,0 +1,28 @@
+{
+ "id": "schwab-international-equity-etf",
+ "symbol": "schf",
+ "name": "Schwab International Equity ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71030/thumb/Ticker_SCHFx__Company_Name_Schwab_International_Equity__size_200x200.png?1765377495",
+  "small": "https://coin-images.coingecko.com/coins/images/71030/small/Ticker_SCHFx__Company_Name_Schwab_International_Equity__size_200x200.png?1765377495",
+  "large": "https://coin-images.coingecko.com/coins/images/71030/large/Ticker_SCHFx__Company_Name_Schwab_International_Equity__size_200x200.png?1765377495"
+ },
+ "web_slug": "schwab-international-equity-etf",
+ "tokens": [
+  {
+   "id": "schwab-international-equity-xstock",
+   "symbol": "schfx",
+   "name": "Schwab International Equity xStock",
+   "platforms": {
+    "ethereum": "0xf6d87e523512704c29e9b7ca3e9e6226bdce3ea1",
+    "solana": "XsWAnFM77x6YvpdaZoos79R12o4Yj4r7EVkaTWddzhU"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T03:43:20Z"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "bullish",
+ "symbol": "blsh",
+ "name": "Bullish",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177268/thumb/BLSH.png?1789117358",
+  "small": "https://coin-images.coingecko.com/coins/images/102177268/small/BLSH.png?1789117358",
+  "large": "https://coin-images.coingecko.com/coins/images/102177268/large/BLSH.png?1789117358"
+ },
+ "web_slug": "bullish",
+ "tokens": [
+  {
+   "id": "bullish-rstock",
+   "symbol": "rblsh",
+   "name": "Bullish Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe8129a3e9d8d617b8f7ee7a91a693ee38c8fafb4",
+    "morph-l2": "0x22ec81482cafbcb8c4b98993f98e15603df6fc17"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "bullish-ondo-tokenized-stocks",
+   "symbol": "blshon",
+   "name": "Bullish (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x334ccd8df4013bac99af8c5c61d3605b315302a0",
+    "binance-smart-chain": "0xfbe22d27b6e153244882fd7bdfe7c6109918281b",
+    "solana": "A9PFmw9Hu8zzxDUoU351pio1E1XWBWBfWnjT9qoondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "bullish-dinari-tokenized-stock",
+   "symbol": "blsh",
+   "name": "Bullish (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x5b584a9ab9fb12f5105ee90ce6fd55def0bf6751",
+    "base": "0x09c431e1d1b1d00aab5a84fbcea90af80df2e862",
+    "arbitrum-one": "0x03fc8d0765e922ed584f046cf07761417a269bad",
+    "avalanche": "0xfc56be421dcedbb18078f9a0b6afeeb66bc3afb2"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "bullish-xstock",
+   "symbol": "blshx",
+   "name": "Bullish xStock",
+   "platforms": {
+    "ethereum": "0x38de7b9fc733def81525e65c1bf99722026489e2",
+    "solana": "XsRiRZg9NGkL3WEZZmqnxvxEoyeHG8LhgzMQF2HRE6F"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

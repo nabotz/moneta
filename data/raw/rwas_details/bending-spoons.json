@@ -1,0 +1,56 @@
+{
+ "id": "bending-spoons",
+ "symbol": "bsp",
+ "name": "Bending Spoons",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179918/thumb/bsbp.png?1793352032",
+  "small": "https://coin-images.coingecko.com/coins/images/102179918/small/bsbp.png?1793352032",
+  "large": "https://coin-images.coingecko.com/coins/images/102179918/large/bsbp.png?1793352032"
+ },
+ "web_slug": "bending-spoons",
+ "tokens": [
+  {
+   "id": "bending-spoons-bstocks-tokenized-stock",
+   "symbol": "bspb",
+   "name": "Bending Spoons (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xc895d166fe59841dc71003f80d7ef2f00f40a4be"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "bending-spoons-s-p-a-rstock",
+   "symbol": "rbsp",
+   "name": "Bending Spoons Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1fc17e25729b6b4a5e5956370b040c333bef79fb",
+    "morph-l2": "0x90d24a350d7f42dde0cb99b26665fe6cc4652f97"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "bending-spoons-xstock",
+   "symbol": "bspx",
+   "name": "Bending Spoons xStock",
+   "platforms": {
+    "ethereum": "0x7796f4e23a62ef3653829c21032a9e24beaf4cf5",
+    "binance-smart-chain": "0x7796f4e23a62ef3653829c21032a9e24beaf4cf5",
+    "arbitrum-one": "0x7796f4e23a62ef3653829c21032a9e24beaf4cf5",
+    "the-open-network": "EQDc3kRBwjDtV_KSm3FbgGNqU9OAPw03DsA13OWnWcThacjd",
+    "solana": "XsYMHtwJcWon5GkPHzdDbCCztKtKzEurJnbydxgjsqS"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

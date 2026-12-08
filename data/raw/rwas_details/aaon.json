@@ -1,0 +1,42 @@
+{
+ "id": "aaon",
+ "symbol": "aaon",
+ "name": "AAON",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173843/thumb/aaonon_160x160.png?1781494616",
+  "small": "https://coin-images.coingecko.com/coins/images/102173843/small/aaonon_160x160.png?1781494616",
+  "large": "https://coin-images.coingecko.com/coins/images/102173843/large/aaonon_160x160.png?1781494616"
+ },
+ "web_slug": "aaon",
+ "tokens": [
+  {
+   "id": "aaon-ondo-tokenized",
+   "symbol": "aaonon",
+   "name": "AAON (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x6e9c573e5b8a59cec47d8e317c148e4b0595fb39",
+    "binance-smart-chain": "0x0b61036b5182a29a228d8ed9e647a16f62bad1bc",
+    "solana": "nwPWRVFCbU3cdXWdJsuwomC5u459xPFdP2vYsmVondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "aaon-inc-rstock",
+   "symbol": "raaon",
+   "name": "AAON Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x02bc591ecb2d3854eb107e3aba92624408a9a09b",
+    "morph-l2": "0xaa252124f8f8f8d84d7354e3462b40e5d35302d6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

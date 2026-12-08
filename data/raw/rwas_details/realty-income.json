@@ -1,0 +1,49 @@
+{
+ "id": "realty-income",
+ "symbol": "o",
+ "name": "Realty Income",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177483/thumb/O.png?1789118067",
+  "small": "https://coin-images.coingecko.com/coins/images/102177483/small/O.png?1789118067",
+  "large": "https://coin-images.coingecko.com/coins/images/102177483/large/O.png?1789118067"
+ },
+ "web_slug": "realty-income",
+ "tokens": [
+  {
+   "id": "realty-income-rstock",
+   "symbol": "ro",
+   "name": "Realty Income Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x73beec783076ba40d94e2ea377c73ae6721992d0",
+    "morph-l2": "0x6050cd6fc892d399ba0d4ba2cd04633ac6cc36a2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "realty-income-xstock",
+   "symbol": "ox",
+   "name": "Realty Income xStock",
+   "platforms": {
+    "arbitrum-one": "0x96306a74f357aa25aa89bb2e6cf90bd860481ada",
+    "binance-smart-chain": "0x96306a74f357aa25aa89bb2e6cf90bd860481ada",
+    "ethereum": "0x96306a74f357aa25aa89bb2e6cf90bd860481ada",
+    "hyperevm": "0x96306a74f357aa25aa89bb2e6cf90bd860481ada",
+    "ink": "0x96306a74f357aa25aa89bb2e6cf90bd860481ada",
+    "optimistic-ethereum": "0x96306a74f357aa25aa89bb2e6cf90bd860481ada",
+    "solana": "XsyMphR2LaL2YBiorsZYFhdN96xKTSi64L3pmiAHLc3",
+    "the-open-network": "EQBs8xZJxOPx9HUTBwnKegyFttPMUPK9d39A0XcVE_1vnU-o",
+    "x-layer": "0x96306a74f357aa25aa89bb2e6cf90bd860481ada",
+    "mantle": "0x96306a74f357aa25aa89bb2e6cf90bd860481ada"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T13:04:20Z"
+}

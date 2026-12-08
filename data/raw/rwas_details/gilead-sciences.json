@@ -1,0 +1,61 @@
+{
+ "id": "gilead-sciences",
+ "symbol": "gild",
+ "name": "Gilead Sciences",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177376/thumb/GILD.png?1789117714",
+  "small": "https://coin-images.coingecko.com/coins/images/102177376/small/GILD.png?1789117714",
+  "large": "https://coin-images.coingecko.com/coins/images/102177376/large/GILD.png?1789117714"
+ },
+ "web_slug": "gilead-sciences",
+ "tokens": [
+  {
+   "id": "gilead-sciences-rstock",
+   "symbol": "rgild",
+   "name": "Gilead Sciences Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf8f4cafed2141240d1c51ed791bf9c61e36d05c8",
+    "morph-l2": "0xd53f90b1286329697815b4f2ebf6b9519f667a12"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "gilead-sciences-xstock",
+   "symbol": "gildx",
+   "name": "Gilead Sciences xStock",
+   "platforms": {
+    "arbitrum-one": "0x5bff193f267052d62b2e1cf319ce8305936b1f03",
+    "binance-smart-chain": "0x5bff193f267052d62b2e1cf319ce8305936b1f03",
+    "ethereum": "0x5bff193f267052d62b2e1cf319ce8305936b1f03",
+    "hyperevm": "0x5bff193f267052d62b2e1cf319ce8305936b1f03",
+    "ink": "0x5bff193f267052d62b2e1cf319ce8305936b1f03",
+    "optimistic-ethereum": "0x5bff193f267052d62b2e1cf319ce8305936b1f03",
+    "solana": "XsmAFboVqfDwGPgXfd7oCunvYAYSzzkuKE2BDRzwjGy",
+    "the-open-network": "EQDPVqQxiheV4ZK2XxoC6MmAc7hgSPzlyFN_bntmNsR1jm1E",
+    "x-layer": "0x5bff193f267052d62b2e1cf319ce8305936b1f03",
+    "mantle": "0x5bff193f267052d62b2e1cf319ce8305936b1f03"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "gilead-sciences-inc-coinbase-tokenized-stock",
+   "symbol": "gildc",
+   "name": "Gilead Sciences, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000acccfe56da68b19a0d"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

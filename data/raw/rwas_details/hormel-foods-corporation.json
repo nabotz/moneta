@@ -1,0 +1,49 @@
+{
+ "id": "hormel-foods-corporation",
+ "symbol": "hrl",
+ "name": "Hormel Foods Corporation",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178015/thumb/finnhub_logo20260911-1-2hsowc.png?1789121557",
+  "small": "https://coin-images.coingecko.com/coins/images/102178015/small/finnhub_logo20260911-1-2hsowc.png?1789121557",
+  "large": "https://coin-images.coingecko.com/coins/images/102178015/large/finnhub_logo20260911-1-2hsowc.png?1789121557"
+ },
+ "web_slug": "hormel-foods-corporation",
+ "tokens": [
+  {
+   "id": "hormel-foods-corporation-rstock",
+   "symbol": "rhrl",
+   "name": "Hormel Foods Corporation Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8b07530e9fd2b179a0f3bf04b38004475f8ad64e",
+    "morph-l2": "0x3a8f825ec93be65b376367fe9f2aa0443a594e38"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "hormel-foods-xstock",
+   "symbol": "hrlx",
+   "name": "Hormel Foods xStock",
+   "platforms": {
+    "arbitrum-one": "0x51494064481cba017ba920bf1058933e7c6a1bb4",
+    "binance-smart-chain": "0x51494064481cba017ba920bf1058933e7c6a1bb4",
+    "ethereum": "0x51494064481cba017ba920bf1058933e7c6a1bb4",
+    "hyperevm": "0x51494064481cba017ba920bf1058933e7c6a1bb4",
+    "ink": "0x51494064481cba017ba920bf1058933e7c6a1bb4",
+    "mantle": "0x51494064481cba017ba920bf1058933e7c6a1bb4",
+    "optimistic-ethereum": "0x51494064481cba017ba920bf1058933e7c6a1bb4",
+    "solana": "XsQMbNzqcJURkmjzmh7DMfhjPf7Effu5QS3fpBLtazr",
+    "the-open-network": "EQDObBMMhvRm1t2ql2FITz_TzJaQyque1wtelv4bhm6YYYKB",
+    "x-layer": "0x51494064481cba017ba920bf1058933e7c6a1bb4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T15:58:40Z"
+}

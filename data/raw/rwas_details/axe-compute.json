@@ -1,0 +1,27 @@
+{
+ "id": "axe-compute",
+ "symbol": "agpu",
+ "name": "Axe Compute",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178973/thumb/axe.jpg?1790818410",
+  "small": "https://coin-images.coingecko.com/coins/images/102178973/small/axe.jpg?1790818410",
+  "large": "https://coin-images.coingecko.com/coins/images/102178973/large/axe.jpg?1790818410"
+ },
+ "web_slug": "axe-compute",
+ "tokens": [
+  {
+   "id": "axe-compute-bstocks-tokenized-stock",
+   "symbol": "agpub",
+   "name": "Axe Compute (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xa455ae0f04a2b86eee47adca98985e61d14cbefb"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

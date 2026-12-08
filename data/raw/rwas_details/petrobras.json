@@ -1,0 +1,42 @@
+{
+ "id": "petrobras",
+ "symbol": "pbr",
+ "name": "Petrobras",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68545/thumb/pbron_160x160.png?1756105320",
+  "small": "https://coin-images.coingecko.com/coins/images/68545/small/pbron_160x160.png?1756105320",
+  "large": "https://coin-images.coingecko.com/coins/images/68545/large/pbron_160x160.png?1756105320"
+ },
+ "web_slug": "petrobras",
+ "tokens": [
+  {
+   "id": "petrobras-ondo-tokenized-stock",
+   "symbol": "pbron",
+   "name": "Petrobras (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xd08ddb436e731f32455fe302723ee0fd2e9e8706",
+    "binance-smart-chain": "0x2b1d5cdecc356530a746c5754231efaeaca64022",
+    "solana": "GRciFCqJ5y2hbiD6U5mGkohY65BZTXGuGUrCqf7ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "petroleo-brasileiro-sa-petrobras-rstock",
+   "symbol": "rpbr",
+   "name": "Petrobras Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc49af39ff3ba0c89ec5b869054a50b1b44cfc546",
+    "morph-l2": "0xaa142bfea4e5dbcf74c36d80fc0d27e271c6a1dd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

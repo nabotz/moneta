@@ -1,0 +1,30 @@
+{
+ "id": "vanguard-high-dividend-yield-etf",
+ "symbol": "vym",
+ "name": "Vanguard High Dividend Yield ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175028/thumb/dinari-logo-green-with-margin.png?1785402949",
+  "small": "https://coin-images.coingecko.com/coins/images/102175028/small/dinari-logo-green-with-margin.png?1785402949",
+  "large": "https://coin-images.coingecko.com/coins/images/102175028/large/dinari-logo-green-with-margin.png?1785402949"
+ },
+ "web_slug": "vanguard-high-dividend-yield-etf",
+ "tokens": [
+  {
+   "id": "vanguard-high-dividend-yield-etf-dinari-tokenized-etf",
+   "symbol": "vym",
+   "name": "Vanguard High Dividend Yield ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x953c58812357e5bf987cddb22ef019f35c6f914f",
+    "base": "0x1e362ec5a42f40528dcb0183f33eeb71f1efdcae",
+    "arbitrum-one": "0x90231513faf91b66563c924d9ede83f42f615dba",
+    "avalanche": "0xecccaa2032ba1426b090c55a5f42e68ddff6d33b"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

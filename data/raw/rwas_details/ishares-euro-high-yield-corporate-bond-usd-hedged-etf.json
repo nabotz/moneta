@@ -1,0 +1,29 @@
+{
+ "id": "ishares-euro-high-yield-corporate-bond-usd-hedged-etf",
+ "symbol": "euhy",
+ "name": "iShares Euro High Yield Corporate Bond USD Hedged ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173854/thumb/euhyon_160x160.png?1781494649",
+  "small": "https://coin-images.coingecko.com/coins/images/102173854/small/euhyon_160x160.png?1781494649",
+  "large": "https://coin-images.coingecko.com/coins/images/102173854/large/euhyon_160x160.png?1781494649"
+ },
+ "web_slug": "ishares-euro-high-yield-corporate-bond-usd-hedged-etf",
+ "tokens": [
+  {
+   "id": "ishares-euro-high-yield-corporate-bond-usd-hedged-etf-ondo-tokenized",
+   "symbol": "euhyon",
+   "name": "iShares Euro High Yield Corporate Bond USD Hedged ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x34b33399a629fed8edc216eeb76c8309024c8987",
+    "binance-smart-chain": "0x93eb8376ec73dd07f46ba7ae1ee9b0bbd937ad93",
+    "solana": "teUYhoQUgqsFp9ZwYBUHfuUHdVvbNx9N8spESGqondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T12:10:40Z"
+}

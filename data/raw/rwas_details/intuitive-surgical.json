@@ -1,0 +1,75 @@
+{
+ "id": "intuitive-surgical",
+ "symbol": "isrg",
+ "name": "Intuitive Surgical",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71428/thumb/isrgon_160x160.png?1767882550",
+  "small": "https://coin-images.coingecko.com/coins/images/71428/small/isrgon_160x160.png?1767882550",
+  "large": "https://coin-images.coingecko.com/coins/images/71428/large/isrgon_160x160.png?1767882550"
+ },
+ "web_slug": "intuitive-surgical",
+ "tokens": [
+  {
+   "id": "intuitive-surgical-ondo-tokenized-stock",
+   "symbol": "isrgon",
+   "name": "Intuitive Surgical (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x2691b13fca1e02322685b9554b5ae0f5f3f05c55",
+    "binance-smart-chain": "0x784584933c2192caa062e90d8140d94768ce62d8",
+    "solana": "1MGRpPrkhEsCm2GCWD3rsvEU77xTTLAzfKXeFgFondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "intuitive-surgical-rstock",
+   "symbol": "risrg",
+   "name": "Intuitive Surgical Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbe25a39c8bef9e1cbaa540fac332bcf8d4891f60",
+    "morph-l2": "0xaa91ea54992b5c34f8dc80a652fd85a0905f345c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "intuitive-surgical-xstock",
+   "symbol": "isrgx",
+   "name": "Intuitive Surgical xStock",
+   "platforms": {
+    "arbitrum-one": "0x2f8eb54f81898b40adcf8ce3d415dda9372015d7",
+    "binance-smart-chain": "0x2f8eb54f81898b40adcf8ce3d415dda9372015d7",
+    "ethereum": "0x2f8eb54f81898b40adcf8ce3d415dda9372015d7",
+    "hyperevm": "0x2f8eb54f81898b40adcf8ce3d415dda9372015d7",
+    "ink": "0x2f8eb54f81898b40adcf8ce3d415dda9372015d7",
+    "optimistic-ethereum": "0x2f8eb54f81898b40adcf8ce3d415dda9372015d7",
+    "solana": "XsgBcHP3frsQGHr5EoDdoPZMANk52Y4JPg5BYx98NwL",
+    "the-open-network": "EQCUOtnBSu3ix1JopzLdLrI26CjCrwYNktGInyRwTYEmJFs9",
+    "x-layer": "0x2f8eb54f81898b40adcf8ce3d415dda9372015d7",
+    "mantle": "0x2f8eb54f81898b40adcf8ce3d415dda9372015d7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "intuitive-surgical-inc-coinbase-tokenized-stock",
+   "symbol": "isrgc",
+   "name": "Intuitive Surgical, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000002f7bd112b645574214"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

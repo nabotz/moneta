@@ -1,0 +1,111 @@
+{
+ "id": "d-wave-quantum",
+ "symbol": "qbts",
+ "name": "D-Wave Quantum",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68541/thumb/qbtson_160x160.png?1756105094",
+  "small": "https://coin-images.coingecko.com/coins/images/68541/small/qbtson_160x160.png?1756105094",
+  "large": "https://coin-images.coingecko.com/coins/images/68541/large/qbtson_160x160.png?1756105094"
+ },
+ "web_slug": "d-wave-quantum",
+ "tokens": [
+  {
+   "id": "d-wave-quantum-ondo-tokenized-stock",
+   "symbol": "qbtson",
+   "name": "D-Wave Quantum (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x3807562a482b824c08a564dfefcc471806d3e00a",
+    "binance-smart-chain": "0x8c7bf0ed6bc778bde1489de1592c1aad3e66371d",
+    "solana": "hqJXutLF6f7DxStrWCrnZDfXzbNTZmvi3KheVi6ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "d-wave-quantum-rstock",
+   "symbol": "rqbts",
+   "name": "D-Wave Quantum Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfdd27509e47c283fdb31cfcceb6c1f022fb5aa2d",
+    "morph-l2": "0x394140fe84b3a297fa15a103b50efdfb389f15d7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "d-wave-quantum-robinhood-tokenized-stock",
+   "symbol": "qbts",
+   "name": "D-Wave Quantum • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xc583c60aef9dc401da72cec1b404743a93cea1cc"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "d-wave-quantum-dinari-tokenized-stock",
+   "symbol": "qbts",
+   "name": "D-Wave Quantum (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x653e68794227f860808b0bc1a31749e99a2cd441",
+    "base": "0x95b563211463b3616e79f47079be9b17e80cec56",
+    "arbitrum-one": "0xd3e2f024bf35ee17b55653260e8922e1fff27aad",
+    "avalanche": "0x653e68794227f860808b0bc1a31749e99a2cd441"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "d-wave-quantum-astock",
+   "symbol": "aqbts",
+   "name": "D-Wave Quantum aStock",
+   "platforms": {
+    "arbitrum-one": "0xdfa678fa8d208ed3125e84a184fb39f2a22817a4",
+    "monad": "0xdfa678fa8d208ed3125e84a184fb39f2a22817a4",
+    "ethereum": "0xdfa678fa8d208ed3125e84a184fb39f2a22817a4",
+    "base": "0xdfa678fa8d208ed3125e84a184fb39f2a22817a4",
+    "robinhood": "0xdfa678fa8d208ed3125e84a184fb39f2a22817a4",
+    "binance-smart-chain": "0xdfa678fa8d208ed3125e84a184fb39f2a22817a4"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "d-wave-quantum-stove-tokenized-stock",
+   "symbol": "qbtss",
+   "name": "D-Wave Quantum (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x198977e5bb53c43081360cad3e179dfe72283be8",
+    "binance-smart-chain": "0xab4546c2d86d27f4f1cd5714d86577bd00c10a4b"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "d-wave-quantum-inc-coinbase-tokenized-stock",
+   "symbol": "qbtsc",
+   "name": "D-Wave Quantum Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000000d46361d597f543d06"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

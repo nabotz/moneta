@@ -1,0 +1,42 @@
+{
+ "id": "ishares-tips-bond-etf",
+ "symbol": "tip",
+ "name": "iShares TIPS Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68542/thumb/tipon_160x160.png?1756105129",
+  "small": "https://coin-images.coingecko.com/coins/images/68542/small/tipon_160x160.png?1756105129",
+  "large": "https://coin-images.coingecko.com/coins/images/68542/large/tipon_160x160.png?1756105129"
+ },
+ "web_slug": "ishares-tips-bond-etf",
+ "tokens": [
+  {
+   "id": "ishares-tips-bond-etf-ondo-tokenized-etf",
+   "symbol": "tipon",
+   "name": "iShares TIPS Bond ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x2df38ca485d01fc15e4fd85847ed26b7ef871c1c",
+    "binance-smart-chain": "0x2ac26ec236df5d1d2ad1a6dd4e448a90e45dc35d",
+    "solana": "k6BPp2Xmf2TYgrZiUyWfUoZBKeqaDbvPoAVgSx2ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-tips-bond-etf-rstock",
+   "symbol": "rtip",
+   "name": "iShares TIPS Bond ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x18e6d70511310594dba7e50a8dc55eeeaf6d968d",
+    "morph-l2": "0x96bfcf8604ef54bc1aad9c8c7f561883ce7973ed"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

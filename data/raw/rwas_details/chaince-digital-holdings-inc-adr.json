@@ -1,0 +1,32 @@
+{
+ "id": "chaince-digital-holdings-inc-adr",
+ "symbol": "cd",
+ "name": "Chaince Digital Holdings Inc - ADR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178351/thumb/chaince.png?1789381428",
+  "small": "https://coin-images.coingecko.com/coins/images/102178351/small/chaince.png?1789381428",
+  "large": "https://coin-images.coingecko.com/coins/images/102178351/large/chaince.png?1789381428"
+ },
+ "web_slug": "chaince-digital-holdings-inc-adr",
+ "tokens": [
+  {
+   "id": "chaince-digital-holdings-inc-astock",
+   "symbol": "acd",
+   "name": "Chaince Digital Holdings Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0xa69b48373f8a34a6a53dbe188db3a664a4e6a7fc",
+    "robinhood": "0xa69b48373f8a34a6a53dbe188db3a664a4e6a7fc",
+    "base": "0xa69b48373f8a34a6a53dbe188db3a664a4e6a7fc",
+    "ethereum": "0xa69b48373f8a34a6a53dbe188db3a664a4e6a7fc",
+    "monad": "0xa69b48373f8a34a6a53dbe188db3a664a4e6a7fc",
+    "binance-smart-chain": "0xa69b48373f8a34a6a53dbe188db3a664a4e6a7fc"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:10Z"
+}

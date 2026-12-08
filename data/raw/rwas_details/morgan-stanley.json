@@ -1,0 +1,49 @@
+{
+ "id": "morgan-stanley",
+ "symbol": "ms",
+ "name": "Morgan Stanley",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177365/thumb/MS.png?1789117677",
+  "small": "https://coin-images.coingecko.com/coins/images/102177365/small/MS.png?1789117677",
+  "large": "https://coin-images.coingecko.com/coins/images/102177365/large/MS.png?1789117677"
+ },
+ "web_slug": "morgan-stanley",
+ "tokens": [
+  {
+   "id": "morgan-stanley-rstock",
+   "symbol": "rms",
+   "name": "Morgan Stanley Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc52ff9334e32f6d01e7510afe1f3ae56859b2ed1",
+    "morph-l2": "0x83a6e9d196cc8dd7d2e993e5017a55cc225eee2f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "morgan-stanley-xstock",
+   "symbol": "msx",
+   "name": "Morgan Stanley xStock",
+   "platforms": {
+    "arbitrum-one": "0xd8cd1c1ff337b2d4dc61b70aa8006e0eba401f58",
+    "binance-smart-chain": "0xd8cd1c1ff337b2d4dc61b70aa8006e0eba401f58",
+    "ethereum": "0xd8cd1c1ff337b2d4dc61b70aa8006e0eba401f58",
+    "hyperevm": "0xd8cd1c1ff337b2d4dc61b70aa8006e0eba401f58",
+    "ink": "0xd8cd1c1ff337b2d4dc61b70aa8006e0eba401f58",
+    "optimistic-ethereum": "0xd8cd1c1ff337b2d4dc61b70aa8006e0eba401f58",
+    "solana": "XsUucbjDLYbER4WNNffn1eQ9cDnAcFVfLgSZeLHPDZS",
+    "the-open-network": "EQCyPlEa9-S4XOTF0rCOZUV_xp1fz2ottXddm3rsSAqmp-Ay",
+    "x-layer": "0xd8cd1c1ff337b2d4dc61b70aa8006e0eba401f58",
+    "mantle": "0xd8cd1c1ff337b2d4dc61b70aa8006e0eba401f58"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

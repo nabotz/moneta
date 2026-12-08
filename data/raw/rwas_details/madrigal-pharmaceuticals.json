@@ -1,0 +1,49 @@
+{
+ "id": "madrigal-pharmaceuticals",
+ "symbol": "mdgl",
+ "name": "Madrigal Pharmaceuticals",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178065/thumb/finnhub_logo20260911-1-uan2bv.png?1789121714",
+  "small": "https://coin-images.coingecko.com/coins/images/102178065/small/finnhub_logo20260911-1-uan2bv.png?1789121714",
+  "large": "https://coin-images.coingecko.com/coins/images/102178065/large/finnhub_logo20260911-1-uan2bv.png?1789121714"
+ },
+ "web_slug": "madrigal-pharmaceuticals",
+ "tokens": [
+  {
+   "id": "madrigal-pharmaceuticals-inc-rstock",
+   "symbol": "rmdgl",
+   "name": "Madrigal Pharmaceuticals Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4864a9e7200ece229110695f2fea8a0978fbd06d",
+    "morph-l2": "0x1fbc9e03397d2b7c2f61eecec44bd4d1b292e545"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "madrigal-pharmaceuticals-xstock",
+   "symbol": "mdglx",
+   "name": "Madrigal Pharmaceuticals xStock",
+   "platforms": {
+    "arbitrum-one": "0x9e90ce16085ea1c58ad8689948c071c8799bcec5",
+    "binance-smart-chain": "0x9e90ce16085ea1c58ad8689948c071c8799bcec5",
+    "ethereum": "0x9e90ce16085ea1c58ad8689948c071c8799bcec5",
+    "hyperevm": "0x9e90ce16085ea1c58ad8689948c071c8799bcec5",
+    "ink": "0x9e90ce16085ea1c58ad8689948c071c8799bcec5",
+    "mantle": "0x9e90ce16085ea1c58ad8689948c071c8799bcec5",
+    "optimistic-ethereum": "0x9e90ce16085ea1c58ad8689948c071c8799bcec5",
+    "solana": "Xs6hbDwJ8wr1zoxLusdhY2Vxjfz5C2doLVgZdZGRqvz",
+    "the-open-network": "EQBwTdtwuWAOpMob83RHfpDOGmQX1T33uL8MUD-_izIEUhYg",
+    "x-layer": "0x9e90ce16085ea1c58ad8689948c071c8799bcec5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-05T16:36:50Z"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "kaspi-kz-jsc",
+ "symbol": "kspi",
+ "name": "Kaspi.kz JSC",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "missing_thumb.png",
+  "small": "missing_small.png",
+  "large": "missing_large.png"
+ },
+ "web_slug": "kaspi-kz-jsc",
+ "tokens": [
+  {
+   "id": "kaspi-kz-jsc-rstock",
+   "symbol": "rkspi",
+   "name": "Kaspi.kz JSC Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0f3b8d51ff4412ec77b87a15a33a83b4c1752eb3",
+    "morph-l2": "0xf680d622fed5f261501ce7f4b98a24abc57ebc9f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-02T14:57:10Z"
+}

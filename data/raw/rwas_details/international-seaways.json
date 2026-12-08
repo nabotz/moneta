@@ -1,0 +1,29 @@
+{
+ "id": "international-seaways",
+ "symbol": "insw",
+ "name": "International Seaways",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173818/thumb/inswon_160x160.png?1781494562",
+  "small": "https://coin-images.coingecko.com/coins/images/102173818/small/inswon_160x160.png?1781494562",
+  "large": "https://coin-images.coingecko.com/coins/images/102173818/large/inswon_160x160.png?1781494562"
+ },
+ "web_slug": "international-seaways",
+ "tokens": [
+  {
+   "id": "international-seaways-ondo-tokenized",
+   "symbol": "inswon",
+   "name": "International Seaways (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x3f696db88aca815c150feb9baaa9870f85b77494",
+    "binance-smart-chain": "0xe3316f5372559768e14bc7ffe983891a742987e7",
+    "solana": "mV5mof9x8nDirrHwT7g16MarvHbnRvz2zN2S4Cspyon"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T11:09:30Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "international-flavors-fragrances",
+ "symbol": "iff",
+ "name": "International Flavors & Fragrances",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177885/thumb/finnhub_logo20260911-1-9sewjv.png?1789121161",
+  "small": "https://coin-images.coingecko.com/coins/images/102177885/small/finnhub_logo20260911-1-9sewjv.png?1789121161",
+  "large": "https://coin-images.coingecko.com/coins/images/102177885/large/finnhub_logo20260911-1-9sewjv.png?1789121161"
+ },
+ "web_slug": "international-flavors-fragrances",
+ "tokens": [
+  {
+   "id": "international-flavors-fragrances-inc-rstock",
+   "symbol": "riff",
+   "name": "International Flavors & Fragrances Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7df2bb6e260301e3b69da159f488ddf153a3206c",
+    "morph-l2": "0xb0f0001be11e56addf1fc24fff0676b35f66d675"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "international-flavors-fragrances-xstock",
+   "symbol": "iffx",
+   "name": "International Flavors & Fragrances xStock",
+   "platforms": {
+    "arbitrum-one": "0xdfae653d721d8cbfb7ff7ab1dc56693cdfb480f5",
+    "binance-smart-chain": "0xdfae653d721d8cbfb7ff7ab1dc56693cdfb480f5",
+    "ethereum": "0xdfae653d721d8cbfb7ff7ab1dc56693cdfb480f5",
+    "hyperevm": "0xdfae653d721d8cbfb7ff7ab1dc56693cdfb480f5",
+    "ink": "0xdfae653d721d8cbfb7ff7ab1dc56693cdfb480f5",
+    "optimistic-ethereum": "0xdfae653d721d8cbfb7ff7ab1dc56693cdfb480f5",
+    "solana": "XsXhUW1Mcpff3vCZWb7v3USU5Zpg1nvFPyfzF3XD6NP",
+    "the-open-network": "EQCCDppWun2azozR2xmN1ZISd1tNBaKbTLwlx_HXrL7xvxpv",
+    "x-layer": "0xdfae653d721d8cbfb7ff7ab1dc56693cdfb480f5",
+    "mantle": "0xdfae653d721d8cbfb7ff7ab1dc56693cdfb480f5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-05T18:38:50Z"
+}

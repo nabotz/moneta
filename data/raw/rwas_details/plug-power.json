@@ -1,0 +1,42 @@
+{
+ "id": "plug-power",
+ "symbol": "plug",
+ "name": "Plug Power",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71458/thumb/plugon_160x160.png?1767890383",
+  "small": "https://coin-images.coingecko.com/coins/images/71458/small/plugon_160x160.png?1767890383",
+  "large": "https://coin-images.coingecko.com/coins/images/71458/large/plugon_160x160.png?1767890383"
+ },
+ "web_slug": "plug-power",
+ "tokens": [
+  {
+   "id": "plug-power-ondo-tokenized",
+   "symbol": "plugon",
+   "name": "Plug Power (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xe7ee911172bdd557b9ab6be7701f86bbc8fd772e",
+    "binance-smart-chain": "0x4752ae8f910b25e64e4406eaad50c1b4e8de7e6d",
+    "solana": "TnfswqdE1jAJ8sfnf5J7kSVLEH1cfpAYZ8MWmKfondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "plug-power-rstock",
+   "symbol": "rplug",
+   "name": "Plug Power Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc04cfd968d6faefcc96bade9174d9d2cf93b7da9",
+    "morph-l2": "0xcf52a47588a35f80740cdc4ebdbc2098a07df8cc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

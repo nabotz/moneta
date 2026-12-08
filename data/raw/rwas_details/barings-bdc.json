@@ -1,0 +1,30 @@
+{
+ "id": "barings-bdc",
+ "symbol": "bbdc",
+ "name": "Barings BDC",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175160/thumb/dinari-logo-green-with-margin.png?1785403415",
+  "small": "https://coin-images.coingecko.com/coins/images/102175160/small/dinari-logo-green-with-margin.png?1785403415",
+  "large": "https://coin-images.coingecko.com/coins/images/102175160/large/dinari-logo-green-with-margin.png?1785403415"
+ },
+ "web_slug": "barings-bdc",
+ "tokens": [
+  {
+   "id": "barings-bdc-dinari-tokenized-stock",
+   "symbol": "bbdc",
+   "name": "Barings BDC (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xbcbdb131c2b77c1d1a8e96143129a497d972f7b0",
+    "base": "0x4ed69956ecc12ec7faf14020057e68474dbc3edf",
+    "arbitrum-one": "0x985ece67eb9692c44fac25f2e22f64fe3e8d4db1",
+    "avalanche": "0xbcbdb131c2b77c1d1a8e96143129a497d972f7b0"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T08:30:50Z"
+}

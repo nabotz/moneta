@@ -1,0 +1,27 @@
+{
+ "id": "defiance-ai-power-infrastructure-etf",
+ "symbol": "aipo",
+ "name": "Defiance AI & Power Infrastructure ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177538/thumb/5c36a6eef95b498381714f61d891aff4.png?1789118249",
+  "small": "https://coin-images.coingecko.com/coins/images/102177538/small/5c36a6eef95b498381714f61d891aff4.png?1789118249",
+  "large": "https://coin-images.coingecko.com/coins/images/102177538/large/5c36a6eef95b498381714f61d891aff4.png?1789118249"
+ },
+ "web_slug": "defiance-ai-power-infrastructure-etf",
+ "tokens": [
+  {
+   "id": "defiance-ai-power-infrastructure-etf-rstock",
+   "symbol": "raipo",
+   "name": "Defiance AI & Power Infrastructure ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1ac13aba08aa9d19098d80116ba5c227ac54fb43"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-02T06:54:50Z"
+}

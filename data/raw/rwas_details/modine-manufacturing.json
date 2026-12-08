@@ -1,0 +1,40 @@
+{
+ "id": "modine-manufacturing",
+ "symbol": "mod",
+ "name": "Modine Manufacturing",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178055/thumb/finnhub_logo20260911-1-loz3ih.png?1789121682",
+  "small": "https://coin-images.coingecko.com/coins/images/102178055/small/finnhub_logo20260911-1-loz3ih.png?1789121682",
+  "large": "https://coin-images.coingecko.com/coins/images/102178055/large/finnhub_logo20260911-1-loz3ih.png?1789121682"
+ },
+ "web_slug": "modine-manufacturing",
+ "tokens": [
+  {
+   "id": "modine-manufacturing-co-robinhood-token",
+   "symbol": "mod",
+   "name": "Modine Manufacturing Co • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xc6cbad1016b38b797610c25e1dc7d95988b1f362"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "modine-manufacturing-company-rstock",
+   "symbol": "rmod",
+   "name": "Modine Manufacturing Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa8111ae8f926a47bf2ae309e2880dddd72af5e84",
+    "morph-l2": "0x32943a32b5ff9a8c83e312422594503b438f479e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

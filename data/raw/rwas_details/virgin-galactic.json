@@ -1,0 +1,41 @@
+{
+ "id": "virgin-galactic",
+ "symbol": "spce",
+ "name": "Virgin Galactic",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177127/thumb/93e231d4280732d70c8314449bd1f764.png?1789116914",
+  "small": "https://coin-images.coingecko.com/coins/images/102177127/small/93e231d4280732d70c8314449bd1f764.png?1789116914",
+  "large": "https://coin-images.coingecko.com/coins/images/102177127/large/93e231d4280732d70c8314449bd1f764.png?1789116914"
+ },
+ "web_slug": "virgin-galactic",
+ "tokens": [
+  {
+   "id": "virgin-galactic-rstock",
+   "symbol": "rspce",
+   "name": "Virgin Galactic Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1152c930e38064853ae0289429d44b1e1988fbdf",
+    "morph-l2": "0x72d865649f0a2d995c8d974f623bf16c48f32ee8"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "virgin-galactic-xstock",
+   "symbol": "spcex",
+   "name": "Virgin Galactic xStock",
+   "platforms": {
+    "ethereum": "0x7f8ba411ecbc0a135d669d5eae5d15b0ca0b0ea1",
+    "solana": "Xsgrm4D6VBTfDx5bs7GNdjtmWDgZ8V79r3YpsYwf5py"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

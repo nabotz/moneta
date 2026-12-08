@@ -1,0 +1,41 @@
+{
+ "id": "target",
+ "symbol": "tgt",
+ "name": "Target",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177481/thumb/TGT.png?1789118061",
+  "small": "https://coin-images.coingecko.com/coins/images/102177481/small/TGT.png?1789118061",
+  "large": "https://coin-images.coingecko.com/coins/images/102177481/large/TGT.png?1789118061"
+ },
+ "web_slug": "target",
+ "tokens": [
+  {
+   "id": "target-rstock",
+   "symbol": "rtgt",
+   "name": "Target Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5b0baa23c8200266b5777c62a660b4b58e2a30f5",
+    "morph-l2": "0x8f29fe20e04ddd15055574d6d0bc53ff1824f9b1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "target-xstock",
+   "symbol": "tgtx",
+   "name": "Target xStock",
+   "platforms": {
+    "ethereum": "0xab6a44ad34d083f463fa6f64d0619f11eb2cb48d",
+    "solana": "XsjXR5jf4d4GNpJXwLvEBTMwK3ZYro2qZGgvUCzyJrx"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T06:05:40Z"
+}

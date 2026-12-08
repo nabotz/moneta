@@ -1,0 +1,54 @@
+{
+ "id": "celestica",
+ "symbol": "cls",
+ "name": "Celestica",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177516/thumb/CLS.png?1789118177",
+  "small": "https://coin-images.coingecko.com/coins/images/102177516/small/CLS.png?1789118177",
+  "large": "https://coin-images.coingecko.com/coins/images/102177516/large/CLS.png?1789118177"
+ },
+ "web_slug": "celestica",
+ "tokens": [
+  {
+   "id": "celestica-rstock",
+   "symbol": "rcls",
+   "name": "Celestica Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd3f52891daf56d7cdc70b54d255b45acb6f09c1f",
+    "morph-l2": "0x5c13824183caedee8eb13e9bf0ef85139f0304e6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "celestica-ondo-tokenized",
+   "symbol": "clson",
+   "name": "Celestica (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1630281079ebac2e873fb1f1cb41df3d0e451e23",
+    "binance-smart-chain": "0x7b695132b165cb6703f0212bbb1e91a782526156",
+    "solana": "eL1buL9zFxFhfRbjMfyPu2q9HSAJkUUnHVUgkPdondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "celestica-inc-robinhood-token",
+   "symbol": "cls",
+   "name": "Celestica, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xbf449977089c718c004a66c554b26b94ef3ad4de"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

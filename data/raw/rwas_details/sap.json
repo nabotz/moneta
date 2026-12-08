@@ -1,0 +1,54 @@
+{
+ "id": "sap",
+ "symbol": "sap",
+ "name": "SAP",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179416/thumb/SAPc-icon-200.png?1791737205",
+  "small": "https://coin-images.coingecko.com/coins/images/102179416/small/SAPc-icon-200.png?1791737205",
+  "large": "https://coin-images.coingecko.com/coins/images/102179416/large/SAPc-icon-200.png?1791737205"
+ },
+ "web_slug": "sap",
+ "tokens": [
+  {
+   "id": "sap-se-coinbase-tokenized-stock",
+   "symbol": "sapc",
+   "name": "SAP SE (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000da6f64c306234127e0"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "sap-ondo-tokenized",
+   "symbol": "sapon",
+   "name": "SAP (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xcafd1c0ee8b392cb446e3e745a4adeff7a861995",
+    "binance-smart-chain": "0x111f6f2b9f1c5f3ec841690e1deec606086727da",
+    "solana": "bjbrNi96mXAzgvxSuGJ2SRJ5U4N8agbG7wUAKAjondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "sap-se-rstock",
+   "symbol": "rsap",
+   "name": "SAP Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x08f1b9ca8ff7f4da543b61a21702bf2323a18c65",
+    "morph-l2": "0x2f3689ea3cb1229557c37f64934f75fb968aa8e8"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:13:40Z"
+}

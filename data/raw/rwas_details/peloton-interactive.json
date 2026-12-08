@@ -1,0 +1,27 @@
+{
+ "id": "peloton-interactive",
+ "symbol": "pton",
+ "name": "Peloton Interactive",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179196/thumb/PTONc-icon-200.png?1791301542",
+  "small": "https://coin-images.coingecko.com/coins/images/102179196/small/PTONc-icon-200.png?1791301542",
+  "large": "https://coin-images.coingecko.com/coins/images/102179196/large/PTONc-icon-200.png?1791301542"
+ },
+ "web_slug": "peloton-interactive",
+ "tokens": [
+  {
+   "id": "peloton-interactive-inc-coinbase-tokenized-stock",
+   "symbol": "ptonc",
+   "name": "Peloton Interactive, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000009272a491812842aa84"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-10-22T14:07:00Z"
+}

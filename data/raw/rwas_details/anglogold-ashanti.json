@@ -1,0 +1,28 @@
+{
+ "id": "anglogold-ashanti",
+ "symbol": "au",
+ "name": "AngloGold Ashanti",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177522/thumb/AU.png?1789118197",
+  "small": "https://coin-images.coingecko.com/coins/images/102177522/small/AU.png?1789118197",
+  "large": "https://coin-images.coingecko.com/coins/images/102177522/large/AU.png?1789118197"
+ },
+ "web_slug": "anglogold-ashanti",
+ "tokens": [
+  {
+   "id": "anglogold-ashanti-rstock",
+   "symbol": "rau",
+   "name": "AngloGold Ashanti Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7fd1c7a6eaae4744cc5599b6c966cfec9f6435cc",
+    "morph-l2": "0x2933709f1aa9300ca3c02a36679cf01516177f41"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T14:57:20Z"
+}

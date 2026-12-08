@@ -1,0 +1,60 @@
+{
+ "id": "direxion-daily-mu-bull-2x-shares",
+ "symbol": "muu",
+ "name": "Direxion Daily MU Bull 2X Shares",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174770/thumb/muub.png?1784798377",
+  "small": "https://coin-images.coingecko.com/coins/images/102174770/small/muub.png?1784798377",
+  "large": "https://coin-images.coingecko.com/coins/images/102174770/large/muub.png?1784798377"
+ },
+ "web_slug": "direxion-daily-mu-bull-2x-shares",
+ "tokens": [
+  {
+   "id": "direxion-mu-bull-2x-etf-bstocks-tokenized-stock",
+   "symbol": "muub",
+   "name": "Direxion MU Bull 2X ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x0bb3fa77e0809f42948e435f04883c25415e8263"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "direxion-daily-mu-bull-2x-shares-rstock",
+   "symbol": "rmuu",
+   "name": "Direxion Daily MU Bull 2X Shares Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfab63a14a5407cb0ad3918b7beb91c2d35a97d5c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "micron-2x-long-etf-xstock",
+   "symbol": "muux",
+   "name": "Micron 2x Long ETF xStock",
+   "platforms": {
+    "arbitrum-one": "0x485012aebb4827b01cf307a055406c90f3ce19e5",
+    "binance-smart-chain": "0x485012aebb4827b01cf307a055406c90f3ce19e5",
+    "ethereum": "0x485012aebb4827b01cf307a055406c90f3ce19e5",
+    "hyperevm": "0x485012aebb4827b01cf307a055406c90f3ce19e5",
+    "ink": "0x485012aebb4827b01cf307a055406c90f3ce19e5",
+    "mantle": "0x485012aebb4827b01cf307a055406c90f3ce19e5",
+    "optimistic-ethereum": "0x485012aebb4827b01cf307a055406c90f3ce19e5",
+    "solana": "XsjZG9MgLMECjzSSxq3G7rabDceoaDqhN4C4zwce4i8",
+    "the-open-network": "EQA_Nmup-tBq16gK9RxlPEkSL3xBGo9rxQLZ_AB7UnWQnuH-",
+    "x-layer": "0x485012aebb4827b01cf307a055406c90f3ce19e5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

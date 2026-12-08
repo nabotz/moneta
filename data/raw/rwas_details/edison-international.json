@@ -1,0 +1,49 @@
+{
+ "id": "edison-international",
+ "symbol": "eix",
+ "name": "Edison International",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177809/thumb/finnhub_logo20260911-1-osvuq7.png?1789120928",
+  "small": "https://coin-images.coingecko.com/coins/images/102177809/small/finnhub_logo20260911-1-osvuq7.png?1789120928",
+  "large": "https://coin-images.coingecko.com/coins/images/102177809/large/finnhub_logo20260911-1-osvuq7.png?1789120928"
+ },
+ "web_slug": "edison-international",
+ "tokens": [
+  {
+   "id": "edison-international-rstock",
+   "symbol": "reix",
+   "name": "Edison International Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa6d647b9dd3df517a10261dccc80a85b94273d6b",
+    "morph-l2": "0x5a80e52383079ebbeaadc38e22d0b1fbc4aed350"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "edison-international-xstock",
+   "symbol": "eixx",
+   "name": "Edison International xStock",
+   "platforms": {
+    "arbitrum-one": "0x7ea34b6f09724b2d831b081bf495e33075721b81",
+    "binance-smart-chain": "0x7ea34b6f09724b2d831b081bf495e33075721b81",
+    "ethereum": "0x7ea34b6f09724b2d831b081bf495e33075721b81",
+    "hyperevm": "0x7ea34b6f09724b2d831b081bf495e33075721b81",
+    "ink": "0x7ea34b6f09724b2d831b081bf495e33075721b81",
+    "optimistic-ethereum": "0x7ea34b6f09724b2d831b081bf495e33075721b81",
+    "solana": "Xsm4TwT5UtCCjkcrj2eMZDPNCTdBeJacMmRCrxoXpZ8",
+    "the-open-network": "EQADHkGTci-4RrIgP5B1X3zRraibDTDeSpkRQUgQF_jkutGi",
+    "x-layer": "0x7ea34b6f09724b2d831b081bf495e33075721b81",
+    "mantle": "0x7ea34b6f09724b2d831b081bf495e33075721b81"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-10T09:56:50Z"
+}

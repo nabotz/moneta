@@ -1,0 +1,49 @@
+{
+ "id": "sempra",
+ "symbol": "sre",
+ "name": "Sempra",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177476/thumb/SRE.png?1789118044",
+  "small": "https://coin-images.coingecko.com/coins/images/102177476/small/SRE.png?1789118044",
+  "large": "https://coin-images.coingecko.com/coins/images/102177476/large/SRE.png?1789118044"
+ },
+ "web_slug": "sempra",
+ "tokens": [
+  {
+   "id": "sempra-energy-rstock",
+   "symbol": "rsre",
+   "name": "Sempra Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe710acb093e2da8335fde427becfe824857c4a2d",
+    "morph-l2": "0xbd1abbd4998d042d654c08853bfe49896a7607b8"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "sempra-xstock",
+   "symbol": "srex",
+   "name": "Sempra xStock",
+   "platforms": {
+    "arbitrum-one": "0xa5b35b537cfa2bf7e14e5bb7b97b37db05e06c3b",
+    "binance-smart-chain": "0xa5b35b537cfa2bf7e14e5bb7b97b37db05e06c3b",
+    "ethereum": "0xa5b35b537cfa2bf7e14e5bb7b97b37db05e06c3b",
+    "hyperevm": "0xa5b35b537cfa2bf7e14e5bb7b97b37db05e06c3b",
+    "ink": "0xa5b35b537cfa2bf7e14e5bb7b97b37db05e06c3b",
+    "optimistic-ethereum": "0xa5b35b537cfa2bf7e14e5bb7b97b37db05e06c3b",
+    "solana": "XsbicvsCUHE9ja8gTsjzruDxQTKeyij94i3phx3NuNf",
+    "the-open-network": "EQBfMRvSbTO9CnneOum7zyzcAdW0R_ls1PrTbYLXo408pB3W",
+    "x-layer": "0xa5b35b537cfa2bf7e14e5bb7b97b37db05e06c3b",
+    "mantle": "0xa5b35b537cfa2bf7e14e5bb7b97b37db05e06c3b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T10:37:30Z"
+}

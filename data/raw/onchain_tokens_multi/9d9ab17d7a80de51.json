@@ -1,0 +1,782 @@
+[
+ {
+  "id": "solana_Xs4BPW5YU7RsXMmCt6CyDphWH3YLtyaXDXEzZDmj33G",
+  "type": "token",
+  "attributes": {
+   "address": "Xs4BPW5YU7RsXMmCt6CyDphWH3YLtyaXDXEzZDmj33G",
+   "name": "MSCI xStock",
+   "symbol": "MSCIx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176235/large/MSCIx.png?1787822189",
+   "coingecko_coin_id": "msci-xstock",
+   "total_supply": "1578584829641.0",
+   "normalized_total_supply": "15785.84829641",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsTJV8FFx22kv41kMcuHawx8eoDybUnLxiiEscw317x",
+  "type": "token",
+  "attributes": {
+   "address": "XsTJV8FFx22kv41kMcuHawx8eoDybUnLxiiEscw317x",
+   "name": "CBRE xStock",
+   "symbol": "CBREx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102175951/large/CBREx.png?1787821027",
+   "coingecko_coin_id": "cbre-xstock",
+   "total_supply": "7456135246892.0",
+   "normalized_total_supply": "74561.35246892",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsBKXQehs7BBCZ8YbJ8X5B37BE1ymf9KyMJwbj6Jpoy",
+  "type": "token",
+  "attributes": {
+   "address": "XsBKXQehs7BBCZ8YbJ8X5B37BE1ymf9KyMJwbj6Jpoy",
+   "name": "Teledyne Technologies xStock",
+   "symbol": "TDYx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176382/large/TDYx.png?1787822774",
+   "coingecko_coin_id": "teledyne-technologies-xstock",
+   "total_supply": "1630037817915.0",
+   "normalized_total_supply": "16300.37817915",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_gbHFTMkuMQUy5xrgoCBdaQ2XYvNyjWAYcnRPh9Condo",
+  "type": "token",
+  "attributes": {
+   "address": "gbHFTMkuMQUy5xrgoCBdaQ2XYvNyjWAYcnRPh9Condo",
+   "name": "Opera (Ondo Tokenized)",
+   "symbol": "OPRAon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/71453/large/opraon_160x160.png?1767890056",
+   "coingecko_coin_id": "opera-ondo-tokenized",
+   "total_supply": "138521191.0",
+   "normalized_total_supply": "0.138521191",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_YwZcfm1Cd5fpfK7h7KYkZBMUGG6c5NePeb2xM4Hondo",
+  "type": "token",
+  "attributes": {
+   "address": "YwZcfm1Cd5fpfK7h7KYkZBMUGG6c5NePeb2xM4Hondo",
+   "name": "BioNTech (Ondo Tokenized)",
+   "symbol": "BNTXon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102179926/large/bion.png?1793358376",
+   "coingecko_coin_id": "biontech-se-ondo-tokenized",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs1xSyecLzT2u188qGFs1JTBXeE9RmBX1pc11o5X6U2",
+  "type": "token",
+  "attributes": {
+   "address": "Xs1xSyecLzT2u188qGFs1JTBXeE9RmBX1pc11o5X6U2",
+   "name": "Woodward xStock",
+   "symbol": "WWDx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176460/large/WWDx.png?1787823051",
+   "coingecko_coin_id": "woodward-xstock",
+   "total_supply": "2997590120349.0",
+   "normalized_total_supply": "29975.90120349",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XszMPpjvc5nyynUGktkn7JkqkfFYxunE29Rxi4Vo8C5",
+  "type": "token",
+  "attributes": {
+   "address": "XszMPpjvc5nyynUGktkn7JkqkfFYxunE29Rxi4Vo8C5",
+   "name": "The Kraft Heinz xStock",
+   "symbol": "KHCx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176182/large/KHCx.png?1787821987",
+   "coingecko_coin_id": "the-kraft-heinz-xstock",
+   "total_supply": "41411603767949.0",
+   "normalized_total_supply": "414116.03767949",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsGhGG2TNXuJLFL5q7pAomKtMVc2YvVqs4G1hyBZLfw",
+  "type": "token",
+  "attributes": {
+   "address": "XsGhGG2TNXuJLFL5q7pAomKtMVc2YvVqs4G1hyBZLfw",
+   "name": "MetLife xStock",
+   "symbol": "METx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176222/large/METx.png?1787822136",
+   "coingecko_coin_id": "metlife-xstock",
+   "total_supply": "9659647327191.0",
+   "normalized_total_supply": "96596.47327191",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_nupQ2BuCfoVeCHVLRDhTjLJanaf5cxZ81KVFqs6ondo",
+  "type": "token",
+  "attributes": {
+   "address": "nupQ2BuCfoVeCHVLRDhTjLJanaf5cxZ81KVFqs6ondo",
+   "name": "Nova (Ondo Tokenized)",
+   "symbol": "NVMIon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173841/large/nvmion_160x160.png?1781494611",
+   "coingecko_coin_id": "nova-ondo-tokenized",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Z7G1bRFYH47se4g1ppqSgtMzeJs4JjzzFPmt7iAondo",
+  "type": "token",
+  "attributes": {
+   "address": "Z7G1bRFYH47se4g1ppqSgtMzeJs4JjzzFPmt7iAondo",
+   "name": "nVent Electric (Ondo Tokenized)",
+   "symbol": "NVTon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173754/large/nvton_160x160.png?1781494208",
+   "coingecko_coin_id": "nvent-electric-ondo-tokenized",
+   "total_supply": "1707587367.0",
+   "normalized_total_supply": "1.707587367",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_mmy8WbFRNrjoDsPGqpYmzQAVu7PfGhMCdSRLxZLondo",
+  "type": "token",
+  "attributes": {
+   "address": "mmy8WbFRNrjoDsPGqpYmzQAVu7PfGhMCdSRLxZLondo",
+   "name": "Nordic American Tankers (Ondo Tokenized)",
+   "symbol": "NATon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173820/large/naton_160x160.png?1781494568",
+   "coingecko_coin_id": "nordic-american-tankers-ondo-tokenized",
+   "total_supply": "9267870383.0",
+   "normalized_total_supply": "9.267870383",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_iJtKb1CWnWdgJhs7HgSZvLmSJABGGMc97QeuG7tondo",
+  "type": "token",
+  "attributes": {
+   "address": "iJtKb1CWnWdgJhs7HgSZvLmSJABGGMc97QeuG7tondo",
+   "name": "Skyworks Solutions (Ondo Tokenized)",
+   "symbol": "SWKSon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173903/large/swkson_160x160.png?1781494472",
+   "coingecko_coin_id": "skyworks-solutions-ondo-tokenized",
+   "total_supply": "1112280340.0",
+   "normalized_total_supply": "1.11228034",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_mFyszXnJf8BFR8H4o33pCZS1T36BH9LjtG3gTpdondo",
+  "type": "token",
+  "attributes": {
+   "address": "mFyszXnJf8BFR8H4o33pCZS1T36BH9LjtG3gTpdondo",
+   "name": "Scorpio Tankers (Ondo Tokenized)",
+   "symbol": "STNGon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173816/large/stngon_160x160.png?1781494555",
+   "coingecko_coin_id": "scorpio-tankers-ondo-tokenized",
+   "total_supply": "367547281.0",
+   "normalized_total_supply": "0.367547281",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_go6DXMdM5zHTC9G16BwAYA8rKwGRhy9M5uudNdBondo",
+  "type": "token",
+  "attributes": {
+   "address": "go6DXMdM5zHTC9G16BwAYA8rKwGRhy9M5uudNdBondo",
+   "name": "Iridium Communications (Ondo Tokenized)",
+   "symbol": "IRDMon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173892/large/irdmon_160x160.png?1781494440",
+   "coingecko_coin_id": "iridium-communications-ondo-tokenized",
+   "total_supply": "1414466515.0",
+   "normalized_total_supply": "1.414466515",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsQMbNzqcJURkmjzmh7DMfhjPf7Effu5QS3fpBLtazr",
+  "type": "token",
+  "attributes": {
+   "address": "XsQMbNzqcJURkmjzmh7DMfhjPf7Effu5QS3fpBLtazr",
+   "name": "Hormel Foods xStock",
+   "symbol": "HRLx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178667/large/HRLx.png?1790152680",
+   "coingecko_coin_id": "hormel-foods-xstock",
+   "total_supply": "46086832618432.0",
+   "normalized_total_supply": "460868.32618432",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_gtKc3PtKfUH7vbvYLJ1HCRXCpQK1Wpgevn8e6gUondo",
+  "type": "token",
+  "attributes": {
+   "address": "gtKc3PtKfUH7vbvYLJ1HCRXCpQK1Wpgevn8e6gUondo",
+   "name": "Leonardo DRS (Ondo Tokenized)",
+   "symbol": "DRSon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173893/large/drson_160x160.png?1781494443",
+   "coingecko_coin_id": "leonardo-drs-ondo-tokenized",
+   "total_supply": "5552774.0",
+   "normalized_total_supply": "0.005552774",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xsf3NfLggzL9WXy4yaxJB3866ehq7y7sQxohwAkNiEu",
+  "type": "token",
+  "attributes": {
+   "address": "Xsf3NfLggzL9WXy4yaxJB3866ehq7y7sQxohwAkNiEu",
+   "name": "Leonardo DRS xStock",
+   "symbol": "DRSx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178648/large/DRSx.png?1790152614",
+   "coingecko_coin_id": "leonardo-drs-xstock",
+   "total_supply": "36115593844631.0",
+   "normalized_total_supply": "361155.93844631",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_fTuoE9pWbVK7EUpUEENBn8Vu226T7kF3YJBTRLPondo",
+  "type": "token",
+  "attributes": {
+   "address": "fTuoE9pWbVK7EUpUEENBn8Vu226T7kF3YJBTRLPondo",
+   "name": "Cleveland-Cliffs (Ondo Tokenized)",
+   "symbol": "CLFon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173876/large/clfon_160x160.png?1781494397",
+   "coingecko_coin_id": "cleveland-cliffs-ondo-tokenized",
+   "total_supply": "6009155060.0",
+   "normalized_total_supply": "6.00915506",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_eSu547weHVErV8nax42PyJzPT8JodhBfXLDp5vyondo",
+  "type": "token",
+  "attributes": {
+   "address": "eSu547weHVErV8nax42PyJzPT8JodhBfXLDp5vyondo",
+   "name": "Kopin (Ondo Tokenized)",
+   "symbol": "KOPNon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173808/large/kopnon_160x160.png?1781494362",
+   "coingecko_coin_id": "kopin-ondo-tokenized",
+   "total_supply": "10104715317.0",
+   "normalized_total_supply": "10.104715317",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_jiwgLgWJ8f6aEsM6hcSCrXLNnGpYfjmCVbqqAcwondo",
+  "type": "token",
+  "attributes": {
+   "address": "jiwgLgWJ8f6aEsM6hcSCrXLNnGpYfjmCVbqqAcwondo",
+   "name": "Methode Electronics (Ondo Tokenized)",
+   "symbol": "MEIon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173915/large/meion_160x160.png?1781494512",
+   "coingecko_coin_id": "methode-electronics-ondo-tokenized",
+   "total_supply": "3717060984.0",
+   "normalized_total_supply": "3.717060984",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs12SMK4MA7sLVS8eTged2pXns736u3qe2a1a9io6he",
+  "type": "token",
+  "attributes": {
+   "address": "Xs12SMK4MA7sLVS8eTged2pXns736u3qe2a1a9io6he",
+   "name": "PPL xStock",
+   "symbol": "PPLx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176297/large/PPLx.png?1787822442",
+   "coingecko_coin_id": "ppl-xstock",
+   "total_supply": "27606776980992.0",
+   "normalized_total_supply": "276067.76980992",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_mPAqB3y5N7fWmEh1BoVtrLhZKBkQe7LjBCrYUNbondo",
+  "type": "token",
+  "attributes": {
+   "address": "mPAqB3y5N7fWmEh1BoVtrLhZKBkQe7LjBCrYUNbondo",
+   "name": "Teekay Tankers (Ondo Tokenized)",
+   "symbol": "TNKon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173817/large/tnkon_160x160.png?1781494558",
+   "coingecko_coin_id": "teekay-tankers-ondo-tokenized",
+   "total_supply": "241655264.0",
+   "normalized_total_supply": "0.241655264",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_mV5mof9x8nDirrHwT7g16MarvHbnRvz2zN2S4Cspyon",
+  "type": "token",
+  "attributes": {
+   "address": "mV5mof9x8nDirrHwT7g16MarvHbnRvz2zN2S4Cspyon",
+   "name": "International Seaways (Ondo Tokenized)",
+   "symbol": "INSWon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173818/large/inswon_160x160.png?1781494562",
+   "coingecko_coin_id": "international-seaways-ondo-tokenized",
+   "total_supply": "100004407.0",
+   "normalized_total_supply": "0.100004407",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs1CqRVt2mGVfMSHf7M6cDhkjpw8HDF14XbQNzDnGg4",
+  "type": "token",
+  "attributes": {
+   "address": "Xs1CqRVt2mGVfMSHf7M6cDhkjpw8HDF14XbQNzDnGg4",
+   "name": "Duolingo xStock",
+   "symbol": "DUOLx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/69629/large/Ticker_DUOLx__Company_Name_Duolingo__size_200x200.png?1759233568",
+   "coingecko_coin_id": "duolingo-xstock",
+   "total_supply": "10562439584534.0",
+   "normalized_total_supply": "105624.39584534",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsG6o69zE7mQCeFf6utyMx9Q89cJjGV4vTwi3wFHrkN",
+  "type": "token",
+  "attributes": {
+   "address": "XsG6o69zE7mQCeFf6utyMx9Q89cJjGV4vTwi3wFHrkN",
+   "name": "Intercontinental Exchange xStock",
+   "symbol": "ICEx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176151/large/ICEx.png?1787821862",
+   "coingecko_coin_id": "intercontinental-exchange-xstock",
+   "total_supply": "5743700677005.0",
+   "normalized_total_supply": "57437.00677005",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsNor8pbicnexAYvgvq3p8EXwyRj9UzjYu92ZnrJLqC",
+  "type": "token",
+  "attributes": {
+   "address": "XsNor8pbicnexAYvgvq3p8EXwyRj9UzjYu92ZnrJLqC",
+   "name": "Yum Brands xStock",
+   "symbol": "YUMx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176470/large/YUMx.png?1787823091",
+   "coingecko_coin_id": "yum-brands-xstock",
+   "total_supply": "6663850778426.0",
+   "normalized_total_supply": "66638.50778426",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xstp4CYu1181rhhi7w32Lj6wQZ2VDjFhQNKZwZARk5G",
+  "type": "token",
+  "attributes": {
+   "address": "Xstp4CYu1181rhhi7w32Lj6wQZ2VDjFhQNKZwZARk5G",
+   "name": "Digital Realty Trust xStock",
+   "symbol": "DLRx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176032/large/DLRx.png?1787821354",
+   "coingecko_coin_id": "digital-realty-trust-xstock",
+   "total_supply": "3073849227695.0",
+   "normalized_total_supply": "30738.49227695",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsZygGhZ5GWq1TMrbBAibrH5Par33cKxrtZAuTQ9r9o",
+  "type": "token",
+  "attributes": {
+   "address": "XsZygGhZ5GWq1TMrbBAibrH5Par33cKxrtZAuTQ9r9o",
+   "name": "Unity Software xStock",
+   "symbol": "Ux",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178715/large/Ux.png?1790152851",
+   "coingecko_coin_id": "unity-software-xstock",
+   "total_supply": "20468631949128.0",
+   "normalized_total_supply": "204686.31949128",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsLw8Pw975zbR4QPQkAorVYM6qQq21jSztyDoskVz5x",
+  "type": "token",
+  "attributes": {
+   "address": "XsLw8Pw975zbR4QPQkAorVYM6qQq21jSztyDoskVz5x",
+   "name": "The Hartford Insurance xStock",
+   "symbol": "HIGx",
+   "decimals": 8,
+   "image_url": "missing_large.png",
+   "coingecko_coin_id": "the-hartford-insurance-xstock",
+   "total_supply": "7618490666881.0",
+   "normalized_total_supply": "76184.90666881",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs7U7QD6amUpjuEZ1VM3rx5TSrKtJ3r7xU1aRcTHhw8",
+  "type": "token",
+  "attributes": {
+   "address": "Xs7U7QD6amUpjuEZ1VM3rx5TSrKtJ3r7xU1aRcTHhw8",
+   "name": "Assurant xStock",
+   "symbol": "AIZx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102175886/large/AIZx.png?1787820761",
+   "coingecko_coin_id": "assurant-xstock",
+   "total_supply": "3202202696038.0",
+   "normalized_total_supply": "32022.02696038",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ }
+]

@@ -1,0 +1,39 @@
+{
+ "id": "rumble",
+ "symbol": "rum",
+ "name": "Rumble",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178792/thumb/RUM.png?1790313609",
+  "small": "https://coin-images.coingecko.com/coins/images/102178792/small/RUM.png?1790313609",
+  "large": "https://coin-images.coingecko.com/coins/images/102178792/large/RUM.png?1790313609"
+ },
+ "web_slug": "rumble",
+ "tokens": [
+  {
+   "id": "rum-group-inc-backpack-securities",
+   "symbol": "rum",
+   "name": "RUM Group Inc. (Backpack Securities)",
+   "platforms": {
+    "solana": "RUMsPfFZFnN1ZmGANwP7FNMJMjKH4m9RiMePrtVtLe7"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "rum-group-inc-coinbase-tokenized-stock",
+   "symbol": "rumc",
+   "name": "RUM Group Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000000f28146eb28ea2835b"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

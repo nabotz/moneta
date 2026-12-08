@@ -1,0 +1,28 @@
+{
+ "id": "ase-technology",
+ "symbol": "asx",
+ "name": "ASE Technology - ADR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177428/thumb/ASX.png?1789117885",
+  "small": "https://coin-images.coingecko.com/coins/images/102177428/small/ASX.png?1789117885",
+  "large": "https://coin-images.coingecko.com/coins/images/102177428/large/ASX.png?1789117885"
+ },
+ "web_slug": "ase-technology",
+ "tokens": [
+  {
+   "id": "ase-technology-rstock",
+   "symbol": "rasx",
+   "name": "ASE Technology Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7f69d85c171c24a6ce4986e3b7210a2e4ceff617",
+    "morph-l2": "0xd0ee41f50e2d4ed8091cda3dfa407b4f1db2d2ea"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

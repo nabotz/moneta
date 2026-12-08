@@ -1,0 +1,107 @@
+{
+ "id": "wendy-s",
+ "symbol": "wen",
+ "name": "Wendy's",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178983/thumb/42387.jpg?1790820965",
+  "small": "https://coin-images.coingecko.com/coins/images/102178983/small/42387.jpg?1790820965",
+  "large": "https://coin-images.coingecko.com/coins/images/102178983/large/42387.jpg?1790820965"
+ },
+ "web_slug": "wendy-s",
+ "tokens": [
+  {
+   "id": "wendy-s-bstocks-tokenized-stock",
+   "symbol": "wenb",
+   "name": "Wendy’s (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xded1c5fb38c262beb9cff1e1116eff3c5bf278cd"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "the-wendy-s-company-backpack-securities",
+   "symbol": "wen",
+   "name": "The Wendy's Company (Backpack Securities)",
+   "platforms": {
+    "solana": "WENAZ2WyPbmgvUcKfQ8hyMDfBQP9bZ65hsZ5KTFrRGZ"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "wendy-s-st0x-tokenized-stock",
+   "symbol": "wtwen",
+   "name": "Wendy's (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0x31fa821f8b1bdea7db357ec9622d1a2f6afe903d"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  },
+  {
+   "id": "wendy-s-astock",
+   "symbol": "awen",
+   "name": "Wendy's aStock",
+   "platforms": {
+    "arbitrum-one": "0x4644fd1eab16a21969b4c16be8a2d5c986033f2a",
+    "monad": "0x4644fd1eab16a21969b4c16be8a2d5c986033f2a",
+    "ethereum": "0x4644fd1eab16a21969b4c16be8a2d5c986033f2a",
+    "base": "0x4644fd1eab16a21969b4c16be8a2d5c986033f2a",
+    "robinhood": "0x4644fd1eab16a21969b4c16be8a2d5c986033f2a",
+    "binance-smart-chain": "0x4644fd1eab16a21969b4c16be8a2d5c986033f2a"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "wendy-s-co-coinbase-tokenized-stock",
+   "symbol": "wenc",
+   "name": "Wendy's Co (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000044e3cd7a0e1028e57a"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "wendy-s-ondo-tokenized-stock",
+   "symbol": "wenon",
+   "name": "Wendy's (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x613518b520241f90c3e023bb6006c63a5019ca7b",
+    "binance-smart-chain": "0x79ed7f4d9668e8e7aaadd12a711d19064840b9a5",
+    "solana": "QwJ619MuDRvT1f29RH7tMdaqsUnaSNcvBEJAZkHondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "wendy-s-xstock",
+   "symbol": "wenx",
+   "name": "Wendy's xStock",
+   "platforms": {
+    "ethereum": "0xfeee18422f8f1cd6193c12aafad7123dbff15517",
+    "solana": "Xs4uNhvBDAcp2mz3g9XR5q3vzLgmF1ANWxJgWk2d5u3"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

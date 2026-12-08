@@ -1,0 +1,63 @@
+{
+ "id": "ametek",
+ "symbol": "ame",
+ "name": "AMETEK",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173812/thumb/ameon_160x160.png?1781494544",
+  "small": "https://coin-images.coingecko.com/coins/images/102173812/small/ameon_160x160.png?1781494544",
+  "large": "https://coin-images.coingecko.com/coins/images/102173812/large/ameon_160x160.png?1781494544"
+ },
+ "web_slug": "ametek",
+ "tokens": [
+  {
+   "id": "ametek-ondo-tokenized",
+   "symbol": "ameon",
+   "name": "AMETEK (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x113fae6e1103a4c09250c8697a6a4be6ca987d06",
+    "binance-smart-chain": "0x7a5bd36047a9d15c90fa79b0654de8dd9d6ebbb1",
+    "solana": "ko48myqhBuXyL9WAp6pTzHWsdKsGKSditJVoGTSondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ametek-rstock",
+   "symbol": "rame",
+   "name": "AMETEK Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa9c8174eb63fe9a366886af2772c7f20cd8d5b0b",
+    "morph-l2": "0xd2c9a16a8be6b72c5891545f5c7b071a37ad9635"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ametek-xstock",
+   "symbol": "amex",
+   "name": "AMETEK xStock",
+   "platforms": {
+    "arbitrum-one": "0x0d9caf20e33fcb7adf6cb95c3f9bb012fdb2fd97",
+    "binance-smart-chain": "0x0d9caf20e33fcb7adf6cb95c3f9bb012fdb2fd97",
+    "ethereum": "0x0d9caf20e33fcb7adf6cb95c3f9bb012fdb2fd97",
+    "hyperevm": "0x0d9caf20e33fcb7adf6cb95c3f9bb012fdb2fd97",
+    "ink": "0x0d9caf20e33fcb7adf6cb95c3f9bb012fdb2fd97",
+    "optimistic-ethereum": "0x0d9caf20e33fcb7adf6cb95c3f9bb012fdb2fd97",
+    "solana": "XsVNxwvuQghf6TYBmCck75ddYD3KiWozujR8C67bPXC",
+    "the-open-network": "EQDjdLqvaVOGnn7tS5Bm20LTyDm37xK1owgg4Y6zCS_XUL4K",
+    "x-layer": "0x0d9caf20e33fcb7adf6cb95c3f9bb012fdb2fd97",
+    "mantle": "0x0d9caf20e33fcb7adf6cb95c3f9bb012fdb2fd97"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T20:55:20Z"
+}

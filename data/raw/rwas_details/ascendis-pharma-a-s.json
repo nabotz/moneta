@@ -1,0 +1,28 @@
+{
+ "id": "ascendis-pharma-a-s",
+ "symbol": "asnd",
+ "name": "Ascendis Pharma A/S",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177911/thumb/finnhub_logo20260911-1-i5kqhb.png?1789121240",
+  "small": "https://coin-images.coingecko.com/coins/images/102177911/small/finnhub_logo20260911-1-i5kqhb.png?1789121240",
+  "large": "https://coin-images.coingecko.com/coins/images/102177911/large/finnhub_logo20260911-1-i5kqhb.png?1789121240"
+ },
+ "web_slug": "ascendis-pharma-a-s",
+ "tokens": [
+  {
+   "id": "ascendis-pharma-a-s-rstock",
+   "symbol": "rasnd",
+   "name": "Ascendis Pharma A/S Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa1b39d1b7aed0a2c485f1a3d47bbd6e7d162b3ac",
+    "morph-l2": "0xa47c36843d0ad417debcd79d105d2d5bf0bea778"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-09-19T03:47:00Z"
+}

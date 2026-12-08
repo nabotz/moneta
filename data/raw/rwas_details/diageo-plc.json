@@ -1,0 +1,28 @@
+{
+ "id": "diageo-plc",
+ "symbol": "deo",
+ "name": "Diageo plc",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177766/thumb/finnhub_logo20260911-1-qxh3i1.png?1789120792",
+  "small": "https://coin-images.coingecko.com/coins/images/102177766/small/finnhub_logo20260911-1-qxh3i1.png?1789120792",
+  "large": "https://coin-images.coingecko.com/coins/images/102177766/large/finnhub_logo20260911-1-qxh3i1.png?1789120792"
+ },
+ "web_slug": "diageo-plc",
+ "tokens": [
+  {
+   "id": "diageo-plc-rstock",
+   "symbol": "rdeo",
+   "name": "Diageo plc Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3cc1cd65d734f31d614f5104439a421caafef41b",
+    "morph-l2": "0x7d36d428be6fb2fc36075db90c7ec4d9684e004d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-12T15:47:30Z"
+}

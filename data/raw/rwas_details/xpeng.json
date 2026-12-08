@@ -1,0 +1,43 @@
+{
+ "id": "xpeng",
+ "symbol": "xpev",
+ "name": "Xpeng",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178057/thumb/finnhub_logo20260911-1-uzdlwa.png?1789121688",
+  "small": "https://coin-images.coingecko.com/coins/images/102178057/small/finnhub_logo20260911-1-uzdlwa.png?1789121688",
+  "large": "https://coin-images.coingecko.com/coins/images/102178057/large/finnhub_logo20260911-1-uzdlwa.png?1789121688"
+ },
+ "web_slug": "xpeng",
+ "tokens": [
+  {
+   "id": "xpeng-inc-rstock",
+   "symbol": "rxpev",
+   "name": "Xpeng Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc0f3dc3e7471e0b5a412145e03c0f8409906808c",
+    "morph-l2": "0x632f12e769d3cba1c21eb6513d48374fd8ee3123"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "xpeng-dinari-tokenized-stock",
+   "symbol": "xpev",
+   "name": "Xpeng (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xb0c20cfd6fa4e621cacde5809d71361a8eabd63d",
+    "base": "0x41a25c97cbe66d6045aacf44b0bcc5f9f4f5cd18",
+    "arbitrum-one": "0x098caf220f99cf20416c49f848ae47e66d636009",
+    "avalanche": "0xb0c20cfd6fa4e621cacde5809d71361a8eabd63d"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

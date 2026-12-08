@@ -1,0 +1,642 @@
+{
+ "invesco-qqq-etf": {
+  "netAssetsUsd": 462400000000,
+  "expenseRatio": 0.0018,
+  "dividendYield": 0.0045,
+  "leveraged": false,
+  "sectors": [
+   {
+    "sector": "Information Technology",
+    "weight": 0.521
+   },
+   {
+    "sector": "Communication Services",
+    "weight": 0.154
+   },
+   {
+    "sector": "Consumer Discretionary",
+    "weight": 0.115
+   },
+   {
+    "sector": "Consumer Staples",
+    "weight": 0.07
+   },
+   {
+    "sector": "Healthcare",
+    "weight": 0.052
+   },
+   {
+    "sector": "Industrials",
+    "weight": 0.034
+   },
+   {
+    "sector": "Utilities",
+    "weight": 0.012
+   },
+   {
+    "sector": "Materials",
+    "weight": 0.011
+   },
+   {
+    "sector": "Energy",
+    "weight": 0.005
+   },
+   {
+    "sector": "Financials",
+    "weight": 0.002
+   }
+  ],
+  "holdings": [
+   {
+    "symbol": "AAPL",
+    "name": "Apple Inc",
+    "weight": 0.0863,
+    "assetId": "apple"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia Corp",
+    "weight": 0.0616,
+    "assetId": "nvidia"
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft Corp",
+    "weight": 0.0596,
+    "assetId": "microsoft"
+   },
+   {
+    "symbol": "AMZN",
+    "name": "Amazon.Com Inc",
+    "weight": 0.0477,
+    "assetId": "amazon"
+   },
+   {
+    "symbol": "MU",
+    "name": "Micron Technology Inc",
+    "weight": 0.0378,
+    "assetId": "micron-technology"
+   },
+   {
+    "symbol": "TSLA",
+    "name": "Tesla Inc",
+    "weight": 0.0376,
+    "assetId": "tesla"
+   },
+   {
+    "symbol": "AMD",
+    "name": "Advanced Micro Devices Inc",
+    "weight": 0.0348,
+    "assetId": "amd"
+   },
+   {
+    "symbol": "META",
+    "name": "Meta Platforms Inc Class A",
+    "weight": 0.0324,
+    "assetId": "meta-platforms"
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet Inc Class A",
+    "weight": 0.0288,
+    "assetId": "alphabet-class-a"
+   },
+   {
+    "symbol": "WMT",
+    "name": "Walmart Inc",
+    "weight": 0.0287,
+    "assetId": "walmart"
+   },
+   {
+    "symbol": "SPCX",
+    "name": "SPCX",
+    "weight": 0.0279,
+    "assetId": "spacex"
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom Inc",
+    "weight": 0.0273,
+    "assetId": "broadcom"
+   },
+   {
+    "symbol": "GOOG",
+    "name": "Alphabet Inc Class C",
+    "weight": 0.0269,
+    "assetId": "alphabet-class-c"
+   },
+   {
+    "symbol": "COST",
+    "name": "Costco Wholesale Corp",
+    "weight": 0.0225,
+    "assetId": "costco"
+   },
+   {
+    "symbol": "PLTR",
+    "name": "PLTR",
+    "weight": 0.0197,
+    "assetId": "palantir-technologies"
+   },
+   {
+    "symbol": "CSCO",
+    "name": "Cisco Systems Inc",
+    "weight": 0.0186,
+    "assetId": "cisco-systems"
+   },
+   {
+    "symbol": "PANW",
+    "name": "Palo Alto Networks Inc",
+    "weight": 0.0153,
+    "assetId": "palo-alto-networks"
+   },
+   {
+    "symbol": "INTC",
+    "name": "Intel Corp",
+    "weight": 0.0148,
+    "assetId": "intel"
+   },
+   {
+    "symbol": "AMAT",
+    "name": "Applied Materials Inc",
+    "weight": 0.0122,
+    "assetId": "applied-materials"
+   },
+   {
+    "symbol": "AMGN",
+    "name": "Amgen Inc",
+    "weight": 0.0121,
+    "assetId": "amgen"
+   },
+   {
+    "symbol": "TXN",
+    "name": "Texas Instruments Inc",
+    "weight": 0.0121,
+    "assetId": "texas-instruments"
+   },
+   {
+    "symbol": "NFLX",
+    "name": "Netflix Inc",
+    "weight": 0.0117,
+    "assetId": "netflix"
+   },
+   {
+    "symbol": "LRCX",
+    "name": "Lam Research Corp",
+    "weight": 0.0116,
+    "assetId": "lam-research"
+   },
+   {
+    "symbol": "CRWD",
+    "name": "Crowdstrike Holdings Inc Class A",
+    "weight": 0.0114,
+    "assetId": "crowdstrike"
+   },
+   {
+    "symbol": "LIN",
+    "name": "Linde Plc",
+    "weight": 0.0112,
+    "assetId": "linde-plc"
+   },
+   {
+    "symbol": "GILD",
+    "name": "Gilead Sciences Inc",
+    "weight": 0.01,
+    "assetId": "gilead-sciences"
+   },
+   {
+    "symbol": "PEP",
+    "name": "Pepsico Inc",
+    "weight": 0.009,
+    "assetId": "pepsico"
+   },
+   {
+    "symbol": "KLAC",
+    "name": "Kla Corp",
+    "weight": 0.0089,
+    "assetId": "kla"
+   },
+   {
+    "symbol": "TMUS",
+    "name": "T-Mobile Us Inc",
+    "weight": 0.0087,
+    "assetId": "t-mobile-us"
+   },
+   {
+    "symbol": "QCOM",
+    "name": "Qualcomm Inc",
+    "weight": 0.0081,
+    "assetId": "qualcomm"
+   },
+   {
+    "symbol": "SHOP",
+    "name": "SHOP",
+    "weight": 0.008,
+    "assetId": "shopify"
+   },
+   {
+    "symbol": "ADI",
+    "name": "Analog Devices Inc",
+    "weight": 0.0079,
+    "assetId": "analog-devices"
+   },
+   {
+    "symbol": "ISRG",
+    "name": "Intuitive Surgical Inc",
+    "weight": 0.0069,
+    "assetId": "intuitive-surgical"
+   },
+   {
+    "symbol": "VRTX",
+    "name": "Vertex Pharmaceuticals Inc",
+    "weight": 0.0064,
+    "assetId": "vertex-pharmaceuticals"
+   },
+   {
+    "symbol": "MRVL",
+    "name": "Marvell Technology Inc",
+    "weight": 0.0063,
+    "assetId": "marvell-technology"
+   },
+   {
+    "symbol": "STX",
+    "name": "Seagate Technology Holdings Plc",
+    "weight": 0.0061,
+    "assetId": "seagate"
+   },
+   {
+    "symbol": "APP",
+    "name": "Applovin Corp Ordinary Shares Class A",
+    "weight": 0.006,
+    "assetId": "applovin"
+   },
+   {
+    "symbol": "ADP",
+    "name": "Automatic Data Processing Inc",
+    "weight": 0.0059
+   },
+   {
+    "symbol": "SBUX",
+    "name": "Starbucks Corp",
+    "weight": 0.0058,
+    "assetId": "starbucks"
+   },
+   {
+    "symbol": "ASML",
+    "name": "Asml Holding Nv Adr",
+    "weight": 0.0057,
+    "assetId": "asml-holding-nv"
+   },
+   {
+    "symbol": "WDC",
+    "name": "Western Digital Corp",
+    "weight": 0.0054,
+    "assetId": "western-digital"
+   },
+   {
+    "symbol": "BKNG",
+    "name": "Booking Holdings Inc",
+    "weight": 0.0053,
+    "assetId": "booking"
+   },
+   {
+    "symbol": "MAR",
+    "name": "Marriott International Inc Class A",
+    "weight": 0.0052,
+    "assetId": "marriott-international"
+   },
+   {
+    "symbol": "FTNT",
+    "name": "Fortinet Inc",
+    "weight": 0.005,
+    "assetId": "fortinet"
+   },
+   {
+    "symbol": "SNDK",
+    "name": "Sandisk Corp Ordinary Shares",
+    "weight": 0.0049,
+    "assetId": "sandisk"
+   },
+   {
+    "symbol": "MRNA",
+    "name": "Moderna Inc",
+    "weight": 0.0047,
+    "assetId": "moderna"
+   },
+   {
+    "symbol": "REGN",
+    "name": "Regeneron Pharmaceuticals Inc",
+    "weight": 0.0047,
+    "assetId": "regeneron-pharmaceuticals"
+   },
+   {
+    "symbol": "CSX",
+    "name": "Csx Corp",
+    "weight": 0.0045
+   },
+   {
+    "symbol": "CEG",
+    "name": "Constellation Energy Corp",
+    "weight": 0.0043,
+    "assetId": "constellation-energy"
+   },
+   {
+    "symbol": "CMCSA",
+    "name": "Comcast Corp Class A",
+    "weight": 0.0042,
+    "assetId": "comcast"
+   },
+   {
+    "symbol": "CTAS",
+    "name": "Cintas Corp",
+    "weight": 0.0042
+   },
+   {
+    "symbol": "ADBE",
+    "name": "Adobe Inc",
+    "weight": 0.0041,
+    "assetId": "adobe"
+   },
+   {
+    "symbol": "MNST",
+    "name": "Monster Beverage Corp",
+    "weight": 0.004
+   },
+   {
+    "symbol": "MDLZ",
+    "name": "Mondelez International Inc Class A",
+    "weight": 0.004
+   },
+   {
+    "symbol": "CDNS",
+    "name": "Cadence Design Systems Inc",
+    "weight": 0.0039
+   },
+   {
+    "symbol": "SNPS",
+    "name": "Synopsys Inc",
+    "weight": 0.0038,
+    "assetId": "synopsys"
+   },
+   {
+    "symbol": "ABNB",
+    "name": "Airbnb Inc Ordinary Shares Class A",
+    "weight": 0.0036,
+    "assetId": "airbnb"
+   },
+   {
+    "symbol": "MELI",
+    "name": "Mercadolibre Inc",
+    "weight": 0.0036,
+    "assetId": "mercadolibre"
+   },
+   {
+    "symbol": "ORLY",
+    "name": "O'Reilly Automotive Inc",
+    "weight": 0.0035
+   },
+   {
+    "symbol": "INTU",
+    "name": "Intuit Inc",
+    "weight": 0.0035,
+    "assetId": "intuit"
+   },
+   {
+    "symbol": "HON",
+    "name": "Honeywell International Inc",
+    "weight": 0.0035,
+    "assetId": "honeywell"
+   },
+   {
+    "symbol": "ARM",
+    "name": "Arm Holdings Plc Adr",
+    "weight": 0.0035,
+    "assetId": "arm-holdings-plc"
+   },
+   {
+    "symbol": "AEP",
+    "name": "American Electric Power Co Inc",
+    "weight": 0.0033,
+    "assetId": "american-electric-power"
+   },
+   {
+    "symbol": "DASH",
+    "name": "Doordash Inc Ordinary Shares Class A",
+    "weight": 0.0033
+   },
+   {
+    "symbol": "MPWR",
+    "name": "Monolithic Power Systems Inc",
+    "weight": 0.0031,
+    "assetId": "monolithic-power-systems"
+   },
+   {
+    "symbol": "ROST",
+    "name": "Ross Stores Inc",
+    "weight": 0.0031
+   },
+   {
+    "symbol": "NXPI",
+    "name": "Nxp Semiconductors Nv",
+    "weight": 0.0031,
+    "assetId": "nxp-semiconductors"
+   },
+   {
+    "symbol": "DDOG",
+    "name": "Datadog Inc Class A",
+    "weight": 0.0029,
+    "assetId": "datadog"
+   },
+   {
+    "symbol": "FAST",
+    "name": "Fastenal Co",
+    "weight": 0.0028
+   },
+   {
+    "symbol": "PDD",
+    "name": "Pdd Holdings Inc Adr",
+    "weight": 0.0027,
+    "assetId": "pdd-holdings"
+   },
+   {
+    "symbol": "PCAR",
+    "name": "Paccar Inc",
+    "weight": 0.0027
+   },
+   {
+    "symbol": "IDXX",
+    "name": "Idexx Laboratories Inc",
+    "weight": 0.0026
+   },
+   {
+    "symbol": "HONA",
+    "name": "Honeywell Aerospace Inc",
+    "weight": 0.0025
+   },
+   {
+    "symbol": "LITE",
+    "name": "Lumentum Holdings Inc",
+    "weight": 0.0025,
+    "assetId": "lumentum"
+   },
+   {
+    "symbol": "CCEP",
+    "name": "Coca-Cola Europacific Partners Plc",
+    "weight": 0.0024
+   },
+   {
+    "symbol": "FANG",
+    "name": "Diamondback Energy Inc",
+    "weight": 0.0024
+   },
+   {
+    "symbol": "ADSK",
+    "name": "Autodesk Inc",
+    "weight": 0.0024
+   },
+   {
+    "symbol": "XEL",
+    "name": "Xcel Energy Inc",
+    "weight": 0.0024
+   },
+   {
+    "symbol": "PYPL",
+    "name": "Paypal Holdings Inc",
+    "weight": 0.0023,
+    "assetId": "paypal"
+   },
+   {
+    "symbol": "BKR",
+    "name": "Baker Hughes Co Class A",
+    "weight": 0.0023
+   },
+   {
+    "symbol": "KDP",
+    "name": "Keurig Dr Pepper Inc",
+    "weight": 0.0022
+   },
+   {
+    "symbol": "EXC",
+    "name": "Exelon Corp",
+    "weight": 0.0022
+   },
+   {
+    "symbol": "ROP",
+    "name": "Roper Technologies Inc",
+    "weight": 0.0022
+   },
+   {
+    "symbol": "TTWO",
+    "name": "Take-Two Interactive Software Inc",
+    "weight": 0.0021,
+    "assetId": "take-two-interactive-software"
+   },
+   {
+    "symbol": "NA",
+    "name": "Ferrovial Nv",
+    "weight": 0.0021
+   },
+   {
+    "symbol": "PAYX",
+    "name": "Paychex Inc",
+    "weight": 0.0019
+   },
+   {
+    "symbol": "TRI",
+    "name": "Thomson Reuters Corp",
+    "weight": 0.0019
+   },
+   {
+    "symbol": "TER",
+    "name": "Teradyne Inc",
+    "weight": 0.0018,
+    "assetId": "teradyne"
+   },
+   {
+    "symbol": "ODFL",
+    "name": "Old Dominion Freight Line Inc Ordinary Shares",
+    "weight": 0.0018
+   },
+   {
+    "symbol": "GEHC",
+    "name": "Ge Healthcare Technologies Inc Common Stock",
+    "weight": 0.0018
+   },
+   {
+    "symbol": "ALAB",
+    "name": "Astera Labs Inc",
+    "weight": 0.0017,
+    "assetId": "astera-labs"
+   },
+   {
+    "symbol": "WDAY",
+    "name": "Workday Inc Class A",
+    "weight": 0.0016,
+    "assetId": "workday"
+   },
+   {
+    "symbol": "RKLB",
+    "name": "Rocket Lab Corp",
+    "weight": 0.0016,
+    "assetId": "rocket-lab"
+   },
+   {
+    "symbol": "MCHP",
+    "name": "Microchip Technology Inc",
+    "weight": 0.0016
+   },
+   {
+    "symbol": "DXCM",
+    "name": "Dexcom Inc",
+    "weight": 0.0015,
+    "assetId": "dexcom"
+   },
+   {
+    "symbol": "MSTR",
+    "name": "Strategy Inc Class A",
+    "weight": 0.0014,
+    "assetId": "microstrategy"
+   },
+   {
+    "symbol": "CPRT",
+    "name": "Copart Inc",
+    "weight": 0.0013,
+    "assetId": "copart"
+   },
+   {
+    "symbol": "AXON",
+    "name": "Axon Enterprise Inc",
+    "weight": 0.0013,
+    "assetId": "axon-enterprise"
+   },
+   {
+    "symbol": "NA",
+    "name": "E-Mini Nasdaq 100 Future Dec 26",
+    "weight": 0.0013
+   },
+   {
+    "symbol": "CRWV",
+    "name": "Coreweave Inc Ordinary Shares Class A",
+    "weight": 0.0011,
+    "assetId": "coreweave"
+   },
+   {
+    "symbol": "NBIS",
+    "name": "Nebius Group Nv Shs Class-A-",
+    "weight": 0.0011,
+    "assetId": "nebius-group"
+   },
+   {
+    "symbol": "ALNY",
+    "name": "Alnylam Pharmaceuticals Inc",
+    "weight": 0.001,
+    "assetId": "alnylam-pharmaceuticals"
+   },
+   {
+    "symbol": "NA",
+    "name": "Cash",
+    "weight": 0.0004
+   }
+  ],
+  "updatedAt": "2026-12-04T00:01:00.000Z"
+ }
+}

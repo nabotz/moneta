@@ -1,0 +1,63 @@
+{
+ "id": "firefly-aerospace",
+ "symbol": "fly",
+ "name": "Firefly Aerospace",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178924/thumb/FLY.png?1790689185",
+  "small": "https://coin-images.coingecko.com/coins/images/102178924/small/FLY.png?1790689185",
+  "large": "https://coin-images.coingecko.com/coins/images/102178924/large/FLY.png?1790689185"
+ },
+ "web_slug": "firefly-aerospace",
+ "tokens": [
+  {
+   "id": "firefly-aerospace-backpack-securities",
+   "symbol": "fly",
+   "name": "Firefly Aerospace (Backpack Securities)",
+   "platforms": {
+    "solana": "FLYRq3en8r2Z69gN3KyAnDrvnitEJNkwPYY7favinHeD"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "firefly-aerospace-rstock",
+   "symbol": "rfly",
+   "name": "Firefly Aerospace Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x024d54bee1dfef9ad96ab56f722653ee9f3e3b7f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "firefly-aerospace-inc-robinhood-token",
+   "symbol": "fly",
+   "name": "Firefly Aerospace Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x03bc731ffb162cdd7b98d3c6542bfc291126075d"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "firefly-aerospace-inc-coinbase-tokenized-stock",
+   "symbol": "flyc",
+   "name": "Firefly Aerospace Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000004fc7a0c25178a0d633"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

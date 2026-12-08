@@ -1,0 +1,27 @@
+{
+ "id": "anthropic-pre-ipo",
+ "symbol": "anthropic",
+ "name": "Anthropic (Pre-IPO)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/69479/thumb/anthropic.png?1758715980",
+  "small": "https://coin-images.coingecko.com/coins/images/69479/small/anthropic.png?1758715980",
+  "large": "https://coin-images.coingecko.com/coins/images/69479/large/anthropic.png?1758715980"
+ },
+ "web_slug": "anthropic-pre-ipo",
+ "tokens": [
+  {
+   "id": "anthropic-prestocks-2",
+   "symbol": "anthropic",
+   "name": "Anthropic PreStocks",
+   "platforms": {
+    "solana": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw"
+   },
+   "issuer_details": {
+    "id": "prestocks-ecosystem",
+    "name": "PreStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

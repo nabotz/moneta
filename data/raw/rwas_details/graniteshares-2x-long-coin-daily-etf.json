@@ -1,0 +1,27 @@
+{
+ "id": "graniteshares-2x-long-coin-daily-etf",
+ "symbol": "conl",
+ "name": "GraniteShares 2x Long COIN Daily ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177581/thumb/b21464f656914ad4400c1623dfcf2c2a.png?1789118387",
+  "small": "https://coin-images.coingecko.com/coins/images/102177581/small/b21464f656914ad4400c1623dfcf2c2a.png?1789118387",
+  "large": "https://coin-images.coingecko.com/coins/images/102177581/large/b21464f656914ad4400c1623dfcf2c2a.png?1789118387"
+ },
+ "web_slug": "graniteshares-2x-long-coin-daily-etf",
+ "tokens": [
+  {
+   "id": "graniteshares-2x-long-coin-daily-etf-rstock",
+   "symbol": "rconl",
+   "name": "GraniteShares 2x Long COIN Daily ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x98871f7682d7a2a31889b17d46e3a47cb078dc6e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

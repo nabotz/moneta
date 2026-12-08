@@ -1,0 +1,97 @@
+{
+ "id": "abbott",
+ "symbol": "abt",
+ "name": "Abbott",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68552/thumb/abton_160x160.png?1756105660",
+  "small": "https://coin-images.coingecko.com/coins/images/68552/small/abton_160x160.png?1756105660",
+  "large": "https://coin-images.coingecko.com/coins/images/68552/large/abton_160x160.png?1756105660"
+ },
+ "web_slug": "abbott",
+ "tokens": [
+  {
+   "id": "abbott-ondo-tokenized-stock",
+   "symbol": "abton",
+   "name": "Abbott (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x3859385363f7bb4dfe42811ccf3f294fcd41dd1d",
+    "binance-smart-chain": "0x5a20886b575058dd7299785f0ea9b1172942a3e0",
+    "solana": "129gRoHKhVg7CvPMrqVsEB4uYZo6zV4yDZX6NBg9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "abbott-xstock",
+   "symbol": "abtx",
+   "name": "Abbott xStock",
+   "platforms": {
+    "arbitrum-one": "0x89233399708c18ac6887f90a2b4cd8ba5fedd06e",
+    "binance-smart-chain": "0x89233399708c18ac6887f90a2b4cd8ba5fedd06e",
+    "ethereum": "0x89233399708c18ac6887f90a2b4cd8ba5fedd06e",
+    "solana": "XsHtf5RpxsQ7jeJ9ivNewouZKJHbPxhPoEy6yYvULr7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "abbott-laboratories-dinari-tokenized-stock",
+   "symbol": "abt",
+   "name": "Abbott Laboratories (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x97673d6be983ae675aea9ad3ad4473d01062abbf",
+    "base": "0x1a60ef81d9863bf5e6eb0666664d516b53c06403",
+    "arbitrum-one": "0x0947f651947efc92d602d084d4a465e23b09d3aa",
+    "avalanche": "0x45591301a193070548ff599b34850696d35ca725"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "abbott-laboratories-rstock",
+   "symbol": "rabt",
+   "name": "Abbott Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8bc727c6b33bfe0d80cc114ca299dd48e5cd1ab8",
+    "morph-l2": "0x8073f23a1cfb6f49fbd8d263fff235c1970bdd26"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "wrapped-abbott-xstock",
+   "symbol": "wabtx",
+   "name": "Wrapped Abbott xStock",
+   "platforms": {
+    "arbitrum-one": "0xd812b37181ae89801e4bb3f49e4c1faf11fc0b57"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "abbott-laboratories-stove-tokenized-stock",
+   "symbol": "abts",
+   "name": "Abbott Laboratories (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x56246bad18ad4ca39c56e26c9f3942fca7be04df",
+    "binance-smart-chain": "0xd82d25f8d47af1ab13ef707b10210132bf3c2240"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

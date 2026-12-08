@@ -1,0 +1,40 @@
+{
+ "id": "invesco-nasdaq-100-etf",
+ "symbol": "qqqm",
+ "name": "Invesco NASDAQ 100 ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177254/thumb/f24c46d247c5931034f1f21e46a822f8.png?1789117312",
+  "small": "https://coin-images.coingecko.com/coins/images/102177254/small/f24c46d247c5931034f1f21e46a822f8.png?1789117312",
+  "large": "https://coin-images.coingecko.com/coins/images/102177254/large/f24c46d247c5931034f1f21e46a822f8.png?1789117312"
+ },
+ "web_slug": "invesco-nasdaq-100-etf",
+ "tokens": [
+  {
+   "id": "invesco-nasdaq-100-etf-rstock",
+   "symbol": "rqqqm",
+   "name": "Invesco NASDAQ 100 ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa9d1e5d49161f8b1c4bd0e36a8211ccf7b5f3f85",
+    "morph-l2": "0xb3b0ffc3b4190b972046df5d0f47792b8294d849"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "invesco-nasdaq-100-st0x-tokenized-etf",
+   "symbol": "wtqqqm",
+   "name": "Invesco NASDAQ 100 (ST0x Tokenized ETF)",
+   "platforms": {
+    "base": "0x823ff7bbde2869aae73a6cd53e7f614442836757"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

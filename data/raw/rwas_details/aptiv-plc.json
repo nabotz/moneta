@@ -1,0 +1,28 @@
+{
+ "id": "aptiv-plc",
+ "symbol": "aptv",
+ "name": "Aptiv PLC",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178052/thumb/finnhub_logo20260911-1-iwowzb.png?1789121672",
+  "small": "https://coin-images.coingecko.com/coins/images/102178052/small/finnhub_logo20260911-1-iwowzb.png?1789121672",
+  "large": "https://coin-images.coingecko.com/coins/images/102178052/large/finnhub_logo20260911-1-iwowzb.png?1789121672"
+ },
+ "web_slug": "aptiv-plc",
+ "tokens": [
+  {
+   "id": "aptiv-plc-rstock",
+   "symbol": "raptv",
+   "name": "Aptiv PLC Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xaa7e38393e9b3fafc0d8f7caea361b6b1932cf9b",
+    "morph-l2": "0x58e6ca875b8f243c4dfa21abf072f1653ecb76ee"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T16:35:40Z"
+}

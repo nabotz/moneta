@@ -1,0 +1,32 @@
+{
+ "id": "spdr-bridgewater-all-weather-etf",
+ "symbol": "allw",
+ "name": "SPDR Bridgewater All Weather ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175667/thumb/ALLW.png?1787292206",
+  "small": "https://coin-images.coingecko.com/coins/images/102175667/small/ALLW.png?1787292206",
+  "large": "https://coin-images.coingecko.com/coins/images/102175667/large/ALLW.png?1787292206"
+ },
+ "web_slug": "spdr-bridgewater-all-weather-etf",
+ "tokens": [
+  {
+   "id": "spdr-bridgewater-all-weather-astock",
+   "symbol": "aallw",
+   "name": "SPDR Bridgewater All Weather aStock",
+   "platforms": {
+    "arbitrum-one": "0x057a4712d82d83909b149f6e4390e5298ffdeb3c",
+    "monad": "0x057a4712d82d83909b149f6e4390e5298ffdeb3c",
+    "ethereum": "0x057a4712d82d83909b149f6e4390e5298ffdeb3c",
+    "base": "0x057a4712d82d83909b149f6e4390e5298ffdeb3c",
+    "robinhood": "0x057a4712d82d83909b149f6e4390e5298ffdeb3c",
+    "binance-smart-chain": "0x057a4712d82d83909b149f6e4390e5298ffdeb3c"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:00Z"
+}

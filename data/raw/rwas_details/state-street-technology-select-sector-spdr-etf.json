@@ -1,0 +1,57 @@
+{
+ "id": "state-street-technology-select-sector-spdr-etf",
+ "symbol": "xlk",
+ "name": "State Street Technology Select Sector SPDR ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177328/thumb/cb1cad014cc29496bb13a347b6d456ea.png?1789117555",
+  "small": "https://coin-images.coingecko.com/coins/images/102177328/small/cb1cad014cc29496bb13a347b6d456ea.png?1789117555",
+  "large": "https://coin-images.coingecko.com/coins/images/102177328/large/cb1cad014cc29496bb13a347b6d456ea.png?1789117555"
+ },
+ "web_slug": "state-street-technology-select-sector-spdr-etf",
+ "tokens": [
+  {
+   "id": "the-technology-select-sector-spdr-fund-rstock",
+   "symbol": "rxlk",
+   "name": "State Street Technology Select Sector SPDR ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x35035809e0e5bd0880ec9e8547ec281f081b09ea",
+    "morph-l2": "0xb2e7dd1ecd0135c7d6e0fe1af0c172065ab81574"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "state-street-technology-select-sector-spdr-etf-robinhood-tokenized-stock",
+   "symbol": "xlk",
+   "name": "State Street Technology Select Sector SPDR ETF • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x15cd20759ce7f3285c29a319de2d1a2e098c6f43"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "technology-select-sector-spdr-astock",
+   "symbol": "axlk",
+   "name": "Technology Select Sector SPDR aStock",
+   "platforms": {
+    "arbitrum-one": "0xf63ad58f1d4d1276ea0de2490689942303d2d446",
+    "monad": "0xf63ad58f1d4d1276ea0de2490689942303d2d446",
+    "ethereum": "0xf63ad58f1d4d1276ea0de2490689942303d2d446",
+    "base": "0xf63ad58f1d4d1276ea0de2490689942303d2d446",
+    "robinhood": "0xf63ad58f1d4d1276ea0de2490689942303d2d446",
+    "binance-smart-chain": "0xf63ad58f1d4d1276ea0de2490689942303d2d446"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

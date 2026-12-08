@@ -1,0 +1,49 @@
+{
+ "id": "fidelity-national-financial",
+ "symbol": "fnf",
+ "name": "Fidelity National Financial",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178014/thumb/finnhub_logo20260911-1-qgl9hh.png?1789121554",
+  "small": "https://coin-images.coingecko.com/coins/images/102178014/small/finnhub_logo20260911-1-qgl9hh.png?1789121554",
+  "large": "https://coin-images.coingecko.com/coins/images/102178014/large/finnhub_logo20260911-1-qgl9hh.png?1789121554"
+ },
+ "web_slug": "fidelity-national-financial",
+ "tokens": [
+  {
+   "id": "fidelity-national-financial-inc-rstock",
+   "symbol": "rfnf",
+   "name": "Fidelity National Financial Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xeb84f864e15a4b5d29fb5469df71e9e49e4b4558",
+    "morph-l2": "0x832327ad14b37a811f3aa2b1e661f55652f8cc9c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "fidelity-national-financial-xstock",
+   "symbol": "fnfx",
+   "name": "Fidelity National Financial xStock",
+   "platforms": {
+    "arbitrum-one": "0x041895170558e9025f87815b8ce58b23ce57ad88",
+    "binance-smart-chain": "0x041895170558e9025f87815b8ce58b23ce57ad88",
+    "ethereum": "0x041895170558e9025f87815b8ce58b23ce57ad88",
+    "hyperevm": "0x041895170558e9025f87815b8ce58b23ce57ad88",
+    "ink": "0x041895170558e9025f87815b8ce58b23ce57ad88",
+    "optimistic-ethereum": "0x041895170558e9025f87815b8ce58b23ce57ad88",
+    "solana": "XsPH7DxK5rGBdoFSSCpU6HgJZp1mKpRTVnsKQUN1j8B",
+    "the-open-network": "EQAWKhnzMuFYGSb-tOJMBAxE06EMp4Y7qrDSwLqEZvuLDESv",
+    "x-layer": "0x041895170558e9025f87815b8ce58b23ce57ad88",
+    "mantle": "0x041895170558e9025f87815b8ce58b23ce57ad88"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T09:07:50Z"
+}

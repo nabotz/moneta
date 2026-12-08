@@ -1,0 +1,27 @@
+{
+ "id": "direxion-daily-small-cap-bear-3x-shares-etf",
+ "symbol": "tza",
+ "name": "Direxion Daily Small Cap Bear 3X Shares ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177169/thumb/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117043",
+  "small": "https://coin-images.coingecko.com/coins/images/102177169/small/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117043",
+  "large": "https://coin-images.coingecko.com/coins/images/102177169/large/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117043"
+ },
+ "web_slug": "direxion-daily-small-cap-bear-3x-shares-etf",
+ "tokens": [
+  {
+   "id": "direxion-daily-small-cap-bear-3x-shares-etf-rstock",
+   "symbol": "rtza",
+   "name": "Direxion Daily Small Cap Bear 3X Shares ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa3f2c91656e373c207d59b0e7a2d43e12624d4ab"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

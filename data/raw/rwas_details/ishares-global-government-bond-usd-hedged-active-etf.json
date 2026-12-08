@@ -1,0 +1,29 @@
+{
+ "id": "ishares-global-government-bond-usd-hedged-active-etf",
+ "symbol": "ggov",
+ "name": "iShares Global Government Bond USD Hedged Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173857/thumb/ggovon_160x160.png?1781494657",
+  "small": "https://coin-images.coingecko.com/coins/images/102173857/small/ggovon_160x160.png?1781494657",
+  "large": "https://coin-images.coingecko.com/coins/images/102173857/large/ggovon_160x160.png?1781494657"
+ },
+ "web_slug": "ishares-global-government-bond-usd-hedged-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-global-government-bond-usd-hedged-active-etf-ondo-tokenized",
+   "symbol": "ggovon",
+   "name": "iShares Global Government Bond USD Hedged Active ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xfbd7880ebc5c2b1b871a8ce188c05311015139f4",
+    "binance-smart-chain": "0x8dd51e233e2344498f876c231a3bd962e9750a6c",
+    "solana": "tzuC3sZnHg7spuAFhdCqivx9qtJg15qUBUpCJx1ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T13:59:30Z"
+}

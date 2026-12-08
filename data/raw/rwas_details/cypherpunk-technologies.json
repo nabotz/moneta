@@ -1,0 +1,54 @@
+{
+ "id": "cypherpunk-technologies",
+ "symbol": "cyph",
+ "name": "Cypherpunk Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178975/thumb/CYPHB.jpg?1790819040",
+  "small": "https://coin-images.coingecko.com/coins/images/102178975/small/CYPHB.jpg?1790819040",
+  "large": "https://coin-images.coingecko.com/coins/images/102178975/large/CYPHB.jpg?1790819040"
+ },
+ "web_slug": "cypherpunk-technologies",
+ "tokens": [
+  {
+   "id": "cypherpunk-technologies-bstocks-tokenized-stock",
+   "symbol": "cyphb",
+   "name": "Cypherpunk Technologies (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x0393c28065c54e48b45bdb05eff5c401cf891da1"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "cypherpunk-technologies-backpack-securities",
+   "symbol": "cyph",
+   "name": "Cypherpunk Technologies (Backpack Securities)",
+   "platforms": {
+    "solana": "CYPHuMmCL1GxJWa2tsPhLKykC7GrHJTCHwbXD4g5uawK"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "cypherpunk-technologies-dinari-tokenized-stock",
+   "symbol": "cyph",
+   "name": "Cypherpunk Technologies (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xe5b19b10d3cd669f8e743fee6a5328a2ad59f26e",
+    "base": "0x6ad16e5efa5ea6181267af50f00868a31d42f2df",
+    "arbitrum-one": "0xc4ab69e24de1bf7b1ffc0a5eb71a6fd42ef0c14b",
+    "avalanche": "0xe5b19b10d3cd669f8e743fee6a5328a2ad59f26e"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

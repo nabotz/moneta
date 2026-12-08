@@ -1,0 +1,61 @@
+{
+ "id": "dow",
+ "symbol": "dow",
+ "name": "Dow",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177674/thumb/finnhub_logo20260911-1-vnnrre.png?1789120515",
+  "small": "https://coin-images.coingecko.com/coins/images/102177674/small/finnhub_logo20260911-1-vnnrre.png?1789120515",
+  "large": "https://coin-images.coingecko.com/coins/images/102177674/large/finnhub_logo20260911-1-vnnrre.png?1789120515"
+ },
+ "web_slug": "dow",
+ "tokens": [
+  {
+   "id": "dow-inc-rstock",
+   "symbol": "rdow",
+   "name": "Dow Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x75a43d802a439574292883d0ef6d3d0579e4886b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "dow-xstock",
+   "symbol": "dowx",
+   "name": "Dow xStock",
+   "platforms": {
+    "arbitrum-one": "0x2e6ef35624eb900e7e537fc45f523cff49d274b4",
+    "binance-smart-chain": "0x2e6ef35624eb900e7e537fc45f523cff49d274b4",
+    "ethereum": "0x2e6ef35624eb900e7e537fc45f523cff49d274b4",
+    "hyperevm": "0x2e6ef35624eb900e7e537fc45f523cff49d274b4",
+    "ink": "0x2e6ef35624eb900e7e537fc45f523cff49d274b4",
+    "optimistic-ethereum": "0x2e6ef35624eb900e7e537fc45f523cff49d274b4",
+    "solana": "XsKWMeTN8wmhrkoWKy6tXAj6476Guj8zonzQu7jivqP",
+    "the-open-network": "EQD8y7xxTYo9Q4o1JP1PX2BL6NQIl352IwtOCh2lJ1QkRtW4",
+    "x-layer": "0x2e6ef35624eb900e7e537fc45f523cff49d274b4",
+    "mantle": "0x2e6ef35624eb900e7e537fc45f523cff49d274b4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "dow-inc-stove-tokenized-stock",
+   "symbol": "dows",
+   "name": "Dow Inc (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xdc0bd30e37b4762723b38e3205e437e2fdab9c42",
+    "binance-smart-chain": "0x9a381c8ab7956bbb8aaef00a682f91d7e7ffbfa7"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-10-27T14:02:20Z"
+}

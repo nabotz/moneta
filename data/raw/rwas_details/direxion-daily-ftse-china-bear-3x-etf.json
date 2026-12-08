@@ -1,0 +1,43 @@
+{
+ "id": "direxion-daily-ftse-china-bear-3x-etf",
+ "symbol": "yang",
+ "name": "Direxion Daily FTSE China Bear 3X ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177163/thumb/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117027",
+  "small": "https://coin-images.coingecko.com/coins/images/102177163/small/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117027",
+  "large": "https://coin-images.coingecko.com/coins/images/102177163/large/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117027"
+ },
+ "web_slug": "direxion-daily-ftse-china-bear-3x-etf",
+ "tokens": [
+  {
+   "id": "direxion-daily-ftse-china-bear-3x-shares-etf-rstock",
+   "symbol": "ryang",
+   "name": "Direxion Daily FTSE China Bear 3X ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x471fc3eae6e0ec60170aec0a25e81461efad114a",
+    "morph-l2": "0xdbc60337ab49507c99f3dd15adc26a1eaa8dcebe"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "direxion-daily-ftse-china-bear-3x-etf-dinari-tokenized-etf",
+   "symbol": "yang",
+   "name": "Direxion Daily FTSE China Bear 3X ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xec6d237a7ffe8f3de609694d559d333307c4e4fe",
+    "base": "0xf7424b6acb4528d8c7b81ef71c294b99c21a3604",
+    "arbitrum-one": "0xefdc39cd87e0b2b0eac0582ec647f286f88722d5",
+    "avalanche": "0x0fefbe6e5ee6d237aeff27f37b396144b5c5b7a9"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T03:32:00Z"
+}

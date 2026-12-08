@@ -1,0 +1,103 @@
+{
+ "id": "spdr-gold-shares",
+ "symbol": "gld",
+ "name": "SPDR Gold Shares",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71467/thumb/gldon_160x160.png?1767891536",
+  "small": "https://coin-images.coingecko.com/coins/images/71467/small/gldon_160x160.png?1767891536",
+  "large": "https://coin-images.coingecko.com/coins/images/71467/large/gldon_160x160.png?1767891536"
+ },
+ "web_slug": "spdr-gold-shares",
+ "tokens": [
+  {
+   "id": "spdr-gold-shares-ondo-tokenized",
+   "symbol": "gldon",
+   "name": "SPDR Gold Shares (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x423d42e505e64f99b6e277eb7ed324cc5606f139",
+    "binance-smart-chain": "0xfa9a1e901085e269f6d428f79cd5252d8b919344",
+    "solana": "hWfiw4mcxT8rnNFkk6fsCQSxoxgZ9yVhB6tyeVcondo",
+    "hyperevm": "0x95febdd6f447b5278c9b98743b4254eb02c6ea1d"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "gold-xstock",
+   "symbol": "gldx",
+   "name": "Gold xStock",
+   "platforms": {
+    "arbitrum-one": "0x2380f2673c640fb67e2d6b55b44c62f0e0e69da9",
+    "ethereum": "0x2380f2673c640fb67e2d6b55b44c62f0e0e69da9",
+    "binance-smart-chain": "0x2380f2673c640fb67e2d6b55b44c62f0e0e69da9",
+    "solana": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "spdr-gold-shares-robinhood-token",
+   "symbol": "gld",
+   "name": "SPDR Gold Shares • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xc9a981fee1f9dec688bb123ccdecc63d0debfc4e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "spdr-gold-shares-rstock",
+   "symbol": "rgld",
+   "name": "SPDR Gold Shares Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3c42b785e4a0314ca55d7dfa927062482e2af597",
+    "morph-l2": "0xc7582b9da6506bd0c748377ef885ccc12b5967e6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "spdr-gold-trust-dinari-tokenized-etf",
+   "symbol": "gld",
+   "name": "SPDR Gold Trust (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x43c72ea1736072f42f785e704e5244cc5b9a6779",
+    "base": "0xf3ec90ea681561ce77120976bcfe985f83d182d8",
+    "arbitrum-one": "0xbe8e3f4d5bd6ee0175359982cc91dafa3cf72502",
+    "avalanche": "0xe7e6c5d49ab25913d7352d600eed3c85525c8894",
+    "hyperevm": "0xe7e6c5d49ab25913d7352d600eed3c85525c8894"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "spdr-gold-shares-astock",
+   "symbol": "agld",
+   "name": "SPDR Gold Shares aStock",
+   "platforms": {
+    "arbitrum-one": "0x3e4a2f26fc4f92d92d7cd1e49ddade32869d00a4",
+    "monad": "0x3e4a2f26fc4f92d92d7cd1e49ddade32869d00a4",
+    "ethereum": "0x3e4a2f26fc4f92d92d7cd1e49ddade32869d00a4",
+    "base": "0x3e4a2f26fc4f92d92d7cd1e49ddade32869d00a4",
+    "robinhood": "0x3e4a2f26fc4f92d92d7cd1e49ddade32869d00a4",
+    "binance-smart-chain": "0x3e4a2f26fc4f92d92d7cd1e49ddade32869d00a4"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

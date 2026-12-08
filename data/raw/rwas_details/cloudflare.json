@@ -1,0 +1,75 @@
+{
+ "id": "cloudflare",
+ "symbol": "net",
+ "name": "Cloudflare",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173767/thumb/neton_160x160.png?1781494245",
+  "small": "https://coin-images.coingecko.com/coins/images/102173767/small/neton_160x160.png?1781494245",
+  "large": "https://coin-images.coingecko.com/coins/images/102173767/large/neton_160x160.png?1781494245"
+ },
+ "web_slug": "cloudflare",
+ "tokens": [
+  {
+   "id": "cloudflare-ondo-tokenized",
+   "symbol": "neton",
+   "name": "Cloudflare (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x4f5a3b3e184b1424816d9107448314ba0aad63e1",
+    "binance-smart-chain": "0xfeb0793eea97585eb3a541f3fd53450d225b2b87",
+    "solana": "ZtAY65FCh3YB9H1wkbjRxxY5nXt9VfuTTz3Mzbuondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "cloudflare-inc-robinhood-token",
+   "symbol": "net",
+   "name": "Cloudflare, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x116f00968269b7bfbad4109ce591d6e74c0601d4"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "cloudflare-rstock",
+   "symbol": "rnet",
+   "name": "Cloudflare Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x320981e217aa26eb72c35b291898bc8a4011274f",
+    "morph-l2": "0x21ceb45c0a173b6fd9a0d23b381eaf8bee24f991"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cloudflare-xstock",
+   "symbol": "netx",
+   "name": "Cloudflare xStock",
+   "platforms": {
+    "arbitrum-one": "0x995db25f900e38851cf4e67a05960e66f774530d",
+    "binance-smart-chain": "0x995db25f900e38851cf4e67a05960e66f774530d",
+    "ethereum": "0x995db25f900e38851cf4e67a05960e66f774530d",
+    "hyperevm": "0x995db25f900e38851cf4e67a05960e66f774530d",
+    "ink": "0x995db25f900e38851cf4e67a05960e66f774530d",
+    "optimistic-ethereum": "0x995db25f900e38851cf4e67a05960e66f774530d",
+    "solana": "XsR3LAMkzuPP8DnfYaiB2grTWqkBVy286gjJVErK1bi",
+    "the-open-network": "EQDLs2isEzn-nDaGVyJtHIPWpvJ8VC_tOUgmeT3RJ_J8Z5IR",
+    "x-layer": "0x995db25f900e38851cf4e67a05960e66f774530d",
+    "mantle": "0x995db25f900e38851cf4e67a05960e66f774530d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

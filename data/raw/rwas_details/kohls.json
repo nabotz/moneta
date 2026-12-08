@@ -1,0 +1,39 @@
+{
+ "id": "kohls",
+ "symbol": "kss",
+ "name": "Kohls",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179177/thumb/KSSc-icon-200.png?1791300357",
+  "small": "https://coin-images.coingecko.com/coins/images/102179177/small/KSSc-icon-200.png?1791300357",
+  "large": "https://coin-images.coingecko.com/coins/images/102179177/large/KSSc-icon-200.png?1791300357"
+ },
+ "web_slug": "kohls",
+ "tokens": [
+  {
+   "id": "kohl-s-corporation-robinhood-token",
+   "symbol": "kss",
+   "name": "Kohl's Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x12e3c047bf9aecaf9ddc98c05c31bfd1dd043993"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "kohl-s-corporation-coinbase-tokenized-stock",
+   "symbol": "kssc",
+   "name": "Kohl's Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000105a1f43ff3605c5de"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T06:32:10Z"
+}

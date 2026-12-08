@@ -1,0 +1,49 @@
+{
+ "id": "nasdaq-inc",
+ "symbol": "ndaq",
+ "name": "Nasdaq Inc.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177507/thumb/NDAQ.png?1789118148",
+  "small": "https://coin-images.coingecko.com/coins/images/102177507/small/NDAQ.png?1789118148",
+  "large": "https://coin-images.coingecko.com/coins/images/102177507/large/NDAQ.png?1789118148"
+ },
+ "web_slug": "nasdaq-inc",
+ "tokens": [
+  {
+   "id": "nasdaq-rstock",
+   "symbol": "rndaq",
+   "name": "Nasdaq Inc. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdaeb8da545d234110ac6217d037d1738d2e72c87",
+    "morph-l2": "0xd95efdcdcca81d6a708047517b044742c1073148"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "nasdaq-inc-xstock",
+   "symbol": "ndaqx",
+   "name": "Nasdaq Inc. xStock",
+   "platforms": {
+    "arbitrum-one": "0x378958e63e196e29047db1f9899b1c3b52375cfb",
+    "binance-smart-chain": "0x378958e63e196e29047db1f9899b1c3b52375cfb",
+    "ethereum": "0x378958e63e196e29047db1f9899b1c3b52375cfb",
+    "hyperevm": "0x378958e63e196e29047db1f9899b1c3b52375cfb",
+    "ink": "0x378958e63e196e29047db1f9899b1c3b52375cfb",
+    "optimistic-ethereum": "0x378958e63e196e29047db1f9899b1c3b52375cfb",
+    "solana": "XsLSwcujLXXgCPZWPZKRsksbZrWupPMNKmg6A71g2Ba",
+    "the-open-network": "EQBBw5WIOsCjvddD5hXb80uyRKtP7WeO-5SguiJmMWbIS9cs",
+    "x-layer": "0x378958e63e196e29047db1f9899b1c3b52375cfb",
+    "mantle": "0x378958e63e196e29047db1f9899b1c3b52375cfb"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T16:18:10Z"
+}

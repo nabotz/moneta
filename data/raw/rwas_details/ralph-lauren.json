@@ -1,0 +1,48 @@
+{
+ "id": "ralph-lauren",
+ "symbol": "rl",
+ "name": "Ralph Lauren",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177687/thumb/finnhub_logo20260911-1-xpmw5n.png?1789120554",
+  "small": "https://coin-images.coingecko.com/coins/images/102177687/small/finnhub_logo20260911-1-xpmw5n.png?1789120554",
+  "large": "https://coin-images.coingecko.com/coins/images/102177687/large/finnhub_logo20260911-1-xpmw5n.png?1789120554"
+ },
+ "web_slug": "ralph-lauren",
+ "tokens": [
+  {
+   "id": "ralph-lauren-rstock",
+   "symbol": "rrl",
+   "name": "Ralph Lauren Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb6d449e962ec81367aecb18448eb3389e76f5ea7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ralph-lauren-xstock",
+   "symbol": "rlx",
+   "name": "Ralph Lauren xStock",
+   "platforms": {
+    "arbitrum-one": "0x858364eff838f2efa51a6ba51eb7e4a7697b3c2e",
+    "binance-smart-chain": "0x858364eff838f2efa51a6ba51eb7e4a7697b3c2e",
+    "ethereum": "0x858364eff838f2efa51a6ba51eb7e4a7697b3c2e",
+    "hyperevm": "0x858364eff838f2efa51a6ba51eb7e4a7697b3c2e",
+    "ink": "0x858364eff838f2efa51a6ba51eb7e4a7697b3c2e",
+    "optimistic-ethereum": "0x858364eff838f2efa51a6ba51eb7e4a7697b3c2e",
+    "solana": "XstJ1deKwoZVAzj1oF14s7g8ZPLumJKyiQXysym5duM",
+    "the-open-network": "EQBCPi3hliC5kWrD4wqquxXbfWddc0ETc6AeVknrZN-y_87y",
+    "x-layer": "0x858364eff838f2efa51a6ba51eb7e4a7697b3c2e",
+    "mantle": "0x858364eff838f2efa51a6ba51eb7e4a7697b3c2e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-08T10:56:50Z"
+}

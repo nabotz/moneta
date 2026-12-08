@@ -1,0 +1,49 @@
+{
+ "id": "fastenal",
+ "symbol": "fast",
+ "name": "Fastenal",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177492/thumb/FAST.png?1789118098",
+  "small": "https://coin-images.coingecko.com/coins/images/102177492/small/FAST.png?1789118098",
+  "large": "https://coin-images.coingecko.com/coins/images/102177492/large/FAST.png?1789118098"
+ },
+ "web_slug": "fastenal",
+ "tokens": [
+  {
+   "id": "fastenal-rstock",
+   "symbol": "rfast",
+   "name": "Fastenal Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdabe4508a0e7c0c979f6b32dd2e9bfb2d20c77e0",
+    "morph-l2": "0x2d2c3b783415e6bd2e3154c682f7cb7564353090"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "fastenal-xstock",
+   "symbol": "fastx",
+   "name": "Fastenal xStock",
+   "platforms": {
+    "arbitrum-one": "0x8d8595b2f7a8a402b021f4e3c5c8923effd3cb47",
+    "binance-smart-chain": "0x8d8595b2f7a8a402b021f4e3c5c8923effd3cb47",
+    "ethereum": "0x8d8595b2f7a8a402b021f4e3c5c8923effd3cb47",
+    "hyperevm": "0x8d8595b2f7a8a402b021f4e3c5c8923effd3cb47",
+    "ink": "0x8d8595b2f7a8a402b021f4e3c5c8923effd3cb47",
+    "optimistic-ethereum": "0x8d8595b2f7a8a402b021f4e3c5c8923effd3cb47",
+    "solana": "Xs58AdBQTkqkejRvfMrGMQMML1m5xMQKVfKgPmqNhwg",
+    "the-open-network": "EQCYR-xif48XJ_oEOlL9FQK-UnRav5bsxzl6LAgsZ8FH9vs3",
+    "x-layer": "0x8d8595b2f7a8a402b021f4e3c5c8923effd3cb47",
+    "mantle": "0x8d8595b2f7a8a402b021f4e3c5c8923effd3cb47"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-25T15:53:40Z"
+}

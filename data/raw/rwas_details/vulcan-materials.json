@@ -1,0 +1,48 @@
+{
+ "id": "vulcan-materials",
+ "symbol": "vmc",
+ "name": "Vulcan Materials",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177608/thumb/a59f8e7f3353772fc714cb05c2dc3ccf.png?1789118471",
+  "small": "https://coin-images.coingecko.com/coins/images/102177608/small/a59f8e7f3353772fc714cb05c2dc3ccf.png?1789118471",
+  "large": "https://coin-images.coingecko.com/coins/images/102177608/large/a59f8e7f3353772fc714cb05c2dc3ccf.png?1789118471"
+ },
+ "web_slug": "vulcan-materials",
+ "tokens": [
+  {
+   "id": "vulcan-materials-rstock",
+   "symbol": "rvmc",
+   "name": "Vulcan Materials Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x001e4b7f8714fbe801531dfad0cd9fcfa3f95abf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "vulcan-materials-xstock",
+   "symbol": "vmcx",
+   "name": "Vulcan Materials xStock",
+   "platforms": {
+    "arbitrum-one": "0xd77c9d0dc1c37a6cc8e9a8c2cba1ab44c39bdc65",
+    "binance-smart-chain": "0xd77c9d0dc1c37a6cc8e9a8c2cba1ab44c39bdc65",
+    "ethereum": "0xd77c9d0dc1c37a6cc8e9a8c2cba1ab44c39bdc65",
+    "hyperevm": "0xd77c9d0dc1c37a6cc8e9a8c2cba1ab44c39bdc65",
+    "ink": "0xd77c9d0dc1c37a6cc8e9a8c2cba1ab44c39bdc65",
+    "optimistic-ethereum": "0xd77c9d0dc1c37a6cc8e9a8c2cba1ab44c39bdc65",
+    "solana": "XsAtnoftgxL6kJErDeCL8m2e364mAYgEbSfSKxi4ctJ",
+    "the-open-network": "EQAR0hEnQtmCQex_Ff1PXZfZXYBXL7Um6CFtES8ghyZ0z2Lk",
+    "x-layer": "0xd77c9d0dc1c37a6cc8e9a8c2cba1ab44c39bdc65",
+    "mantle": "0xd77c9d0dc1c37a6cc8e9a8c2cba1ab44c39bdc65"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-17T15:19:40Z"
+}

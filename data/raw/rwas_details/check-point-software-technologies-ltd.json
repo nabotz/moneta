@@ -1,0 +1,28 @@
+{
+ "id": "check-point-software-technologies-ltd",
+ "symbol": "chkp",
+ "name": "Check Point Software Technologies Ltd.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177995/thumb/finnhub_logo20260911-1-3o6qef.png?1789121497",
+  "small": "https://coin-images.coingecko.com/coins/images/102177995/small/finnhub_logo20260911-1-3o6qef.png?1789121497",
+  "large": "https://coin-images.coingecko.com/coins/images/102177995/large/finnhub_logo20260911-1-3o6qef.png?1789121497"
+ },
+ "web_slug": "check-point-software-technologies-ltd",
+ "tokens": [
+  {
+   "id": "check-point-software-technologies-ltd-rstock",
+   "symbol": "rchkp",
+   "name": "Check Point Software Technologies Ltd. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x649260bfb42dd8455ab3d07d6aeba1f29715cfc4",
+    "morph-l2": "0x8a337eeaaeee9792ec898e3cf4899a38c0a9614d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:30Z"
+}

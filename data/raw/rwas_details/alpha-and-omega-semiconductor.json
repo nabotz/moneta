@@ -1,0 +1,29 @@
+{
+ "id": "alpha-and-omega-semiconductor",
+ "symbol": "aosl",
+ "name": "Alpha and Omega Semiconductor",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173781/thumb/aoslon_160x160.png?1781494285",
+  "small": "https://coin-images.coingecko.com/coins/images/102173781/small/aoslon_160x160.png?1781494285",
+  "large": "https://coin-images.coingecko.com/coins/images/102173781/large/aoslon_160x160.png?1781494285"
+ },
+ "web_slug": "alpha-and-omega-semiconductor",
+ "tokens": [
+  {
+   "id": "alpha-and-omega-semiconductor-ondo-tokenized",
+   "symbol": "aoslon",
+   "name": "Alpha and Omega Semiconductor (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x55025c1e2acfe5a7092cf32f7a4f351a9fd21e1c",
+    "binance-smart-chain": "0x55b8cc618c4209a97250dff926d3d708814d36aa",
+    "solana": "b98FynyBEkdhP4Y3QUvKG36nms4oMsxEZUrCBMvondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T05:00:10Z"
+}

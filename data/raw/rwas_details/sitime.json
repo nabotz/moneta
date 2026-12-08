@@ -1,0 +1,28 @@
+{
+ "id": "sitime",
+ "symbol": "sitm",
+ "name": "SiTime",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177093/thumb/24b5798ca287cd68cd25890e5ae6ea5f.png?1789116807",
+  "small": "https://coin-images.coingecko.com/coins/images/102177093/small/24b5798ca287cd68cd25890e5ae6ea5f.png?1789116807",
+  "large": "https://coin-images.coingecko.com/coins/images/102177093/large/24b5798ca287cd68cd25890e5ae6ea5f.png?1789116807"
+ },
+ "web_slug": "sitime",
+ "tokens": [
+  {
+   "id": "sitime-rstock",
+   "symbol": "rsitm",
+   "name": "SiTime Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1479bb3a2e2065762023873c21a22530383caf9d",
+    "morph-l2": "0x59f0da85b0d15812a21e355aa42972d5c70798b2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

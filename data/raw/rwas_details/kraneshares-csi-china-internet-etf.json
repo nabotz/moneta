@@ -1,0 +1,57 @@
+{
+ "id": "kraneshares-csi-china-internet-etf",
+ "symbol": "kweb",
+ "name": "KraneShares CSI China Internet ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177138/thumb/c62d2428ac3a625ce4bd33b2e501172e.png?1789116949",
+  "small": "https://coin-images.coingecko.com/coins/images/102177138/small/c62d2428ac3a625ce4bd33b2e501172e.png?1789116949",
+  "large": "https://coin-images.coingecko.com/coins/images/102177138/large/c62d2428ac3a625ce4bd33b2e501172e.png?1789116949"
+ },
+ "web_slug": "kraneshares-csi-china-internet-etf",
+ "tokens": [
+  {
+   "id": "kraneshares-csi-china-internet-etf-rstock",
+   "symbol": "rkweb",
+   "name": "KraneShares CSI China Internet ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x313af07c2a9267b9f9a09e9aec4be33b41695e14",
+    "morph-l2": "0xecf5ea4357594a3013f07382c9e6264f634905db"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "kraneshares-csi-china-internet-etf-ondo-tokenized",
+   "symbol": "kwebon",
+   "name": "KraneShares CSI China Internet ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xeaa2287290544ed9f481012aa348619a4d2f9e51",
+    "binance-smart-chain": "0x7437203800140ba7d9081dde8cef09ee40e3bf03",
+    "solana": "DVPSYdqWPLvNa8afnEqa3B9eDfTTWpGyUZeXvdMondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "kraneshares-csi-china-internet-etf-dinari-tokenized-etf",
+   "symbol": "kweb",
+   "name": "KraneShares CSI China Internet ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xf6a7e06b2ac7cf8a65200f370b277263c36c1dc5",
+    "base": "0xe991c1c657dc47ee1d01135c1dad63f971b8d7ce",
+    "arbitrum-one": "0xd7320c1bb67c7f9edab5bad536a7fbf0cb75dae3",
+    "avalanche": "0xf6a7e06b2ac7cf8a65200f370b277263c36c1dc5"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

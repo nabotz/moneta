@@ -1,0 +1,59 @@
+{
+ "id": "cameco",
+ "symbol": "ccj",
+ "name": "Cameco",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173877/thumb/ccjon_160x160.png?1781494400",
+  "small": "https://coin-images.coingecko.com/coins/images/102173877/small/ccjon_160x160.png?1781494400",
+  "large": "https://coin-images.coingecko.com/coins/images/102173877/large/ccjon_160x160.png?1781494400"
+ },
+ "web_slug": "cameco",
+ "tokens": [
+  {
+   "id": "cameco-ondo-tokenized",
+   "symbol": "ccjon",
+   "name": "Cameco (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa9f9be37b19f261ab067c5f7deda2c969ec66944",
+    "binance-smart-chain": "0xa75f08b9a91439daac9cc7072857cc0a98cf527a",
+    "solana": "fVPj4hHHVEeUrzVnad5fvxFEPGAXD5X6wkw1Xjdondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "cameco-rstock",
+   "symbol": "rccj",
+   "name": "Cameco Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7de57827ff4e6e74fa086172ffeec0353955b7a4",
+    "morph-l2": "0xd2e262c05242b541161e22b65ab0269ef726f841"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cameco-astock",
+   "symbol": "accj",
+   "name": "Cameco aStock",
+   "platforms": {
+    "arbitrum-one": "0xdaba319970c3502e152088e45e5a803e78cf51d8",
+    "monad": "0xdaba319970c3502e152088e45e5a803e78cf51d8",
+    "ethereum": "0xdaba319970c3502e152088e45e5a803e78cf51d8",
+    "base": "0xdaba319970c3502e152088e45e5a803e78cf51d8",
+    "robinhood": "0xdaba319970c3502e152088e45e5a803e78cf51d8",
+    "binance-smart-chain": "0xdaba319970c3502e152088e45e5a803e78cf51d8"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

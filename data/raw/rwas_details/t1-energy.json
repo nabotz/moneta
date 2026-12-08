@@ -1,0 +1,48 @@
+{
+ "id": "t1-energy",
+ "symbol": "te",
+ "name": "T1 Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176385/thumb/TEx.png?1787822786",
+  "small": "https://coin-images.coingecko.com/coins/images/102176385/small/TEx.png?1787822786",
+  "large": "https://coin-images.coingecko.com/coins/images/102176385/large/TEx.png?1787822786"
+ },
+ "web_slug": "t1-energy",
+ "tokens": [
+  {
+   "id": "t1-energy-inc-robinhood-token",
+   "symbol": "te",
+   "name": "T1 Energy Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xb1969f6604ca1ae7a2cd3f1827876e914594ca2d"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "t1-energy-xstock",
+   "symbol": "tex",
+   "name": "T1 Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0x05f7ef3228b53ff9feb2dbb7617989c1ede6f7a8",
+    "binance-smart-chain": "0x05f7ef3228b53ff9feb2dbb7617989c1ede6f7a8",
+    "ethereum": "0x05f7ef3228b53ff9feb2dbb7617989c1ede6f7a8",
+    "hyperevm": "0x05f7ef3228b53ff9feb2dbb7617989c1ede6f7a8",
+    "ink": "0x05f7ef3228b53ff9feb2dbb7617989c1ede6f7a8",
+    "optimistic-ethereum": "0x05f7ef3228b53ff9feb2dbb7617989c1ede6f7a8",
+    "solana": "XsEn37JjZxj3m9YayAyCCJFaQKBPZc6aUEiLEus5igu",
+    "the-open-network": "EQDu0-AM_L_DOG92auAgTTO-RErecvXhOpVSlA7PmubVmFun",
+    "x-layer": "0x05f7ef3228b53ff9feb2dbb7617989c1ede6f7a8",
+    "mantle": "0x05f7ef3228b53ff9feb2dbb7617989c1ede6f7a8"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T01:05:00Z"
+}

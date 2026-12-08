@@ -1,0 +1,106 @@
+{
+ "id": "adobe",
+ "symbol": "adbe",
+ "name": "Adobe",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178976/thumb/bstocks_adbeb_64.jpg?1790819338",
+  "small": "https://coin-images.coingecko.com/coins/images/102178976/small/bstocks_adbeb_64.jpg?1790819338",
+  "large": "https://coin-images.coingecko.com/coins/images/102178976/large/bstocks_adbeb_64.jpg?1790819338"
+ },
+ "web_slug": "adobe",
+ "tokens": [
+  {
+   "id": "adobe-bstocks-tokenized-stock",
+   "symbol": "adbeb",
+   "name": "Adobe (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x65c0249d49e3231540fd0db0a1ae9259e6eaaf57"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "adobe-ondo-tokenized-stock",
+   "symbol": "adbeon",
+   "name": "Adobe (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x7042a8ffc7c7049684bfbc2fcb41b72380755a43",
+    "binance-smart-chain": "0xcb22db0ecb6fe58b7b47db443dcfdfdfbf729cef",
+    "solana": "12Rh6JhfW4X5fKP16bbUdb4pcVCKDHFB48x8GG33ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "adobe-inc-coinbase-tokenized-stock",
+   "symbol": "adbec",
+   "name": "Adobe Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000034533ed3961f222cd4"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "adobe-rstock",
+   "symbol": "radbe",
+   "name": "Adobe Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0dab3b3909b6335f218d40fa25e29653727ec4dd",
+    "morph-l2": "0xfe43cd296e894a741f8c6ac671c6e84135041550"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "adobe-inc-robinhood-token",
+   "symbol": "adbe",
+   "name": "Adobe Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x232b8ed6377be97813853b0ac104c4cda8378d1b"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "adobe-dinari-tokenized-stock",
+   "symbol": "adbe",
+   "name": "Adobe (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x5d7bb43885988eb8bfb9d854077e7ccfd6bf8c50",
+    "base": "0xf20c96fffbda91b07f78592c1c887ba922ce9b7f",
+    "arbitrum-one": "0x289594b223ab31832726eb99871fa99adac583e5",
+    "avalanche": "0x09b787e54b4860fe33006dea526b42a8aaffb257"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "adobe-xstock",
+   "symbol": "adbex",
+   "name": "Adobe xStock",
+   "platforms": {
+    "ethereum": "0x16e0b579be45baae54ceddd52e742b6457a7fe12",
+    "solana": "XsDZMGEU8zadWFCkTtPBoPWYcUX3JHVmghnwf2Mve2q"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "restaurant-brands-international",
+ "symbol": "qsr",
+ "name": "Restaurant Brands International",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177672/thumb/finnhub_logo20260911-1-yxyr1q.png?1789120509",
+  "small": "https://coin-images.coingecko.com/coins/images/102177672/small/finnhub_logo20260911-1-yxyr1q.png?1789120509",
+  "large": "https://coin-images.coingecko.com/coins/images/102177672/large/finnhub_logo20260911-1-yxyr1q.png?1789120509"
+ },
+ "web_slug": "restaurant-brands-international",
+ "tokens": [
+  {
+   "id": "restaurant-brands-international-rstock",
+   "symbol": "rqsr",
+   "name": "Restaurant Brands International Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x723faf66f4caa67caf8b6a10dcbe86e4645fc475"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "restaurant-brands-international-xstock",
+   "symbol": "qsrx",
+   "name": "Restaurant Brands International xStock",
+   "platforms": {
+    "arbitrum-one": "0xc6437a260bf2b7e9d9e402b2ef7e9a84d3622046",
+    "binance-smart-chain": "0xc6437a260bf2b7e9d9e402b2ef7e9a84d3622046",
+    "ethereum": "0xc6437a260bf2b7e9d9e402b2ef7e9a84d3622046",
+    "hyperevm": "0xc6437a260bf2b7e9d9e402b2ef7e9a84d3622046",
+    "ink": "0xc6437a260bf2b7e9d9e402b2ef7e9a84d3622046",
+    "optimistic-ethereum": "0xc6437a260bf2b7e9d9e402b2ef7e9a84d3622046",
+    "solana": "XsG3eLvLbHwYQP3r7tSznE6bEvcA2Ko1TpYwbyD6RQk",
+    "the-open-network": "EQBYp66iOuqQLMLsCOpEFnSNUNvKEoIevxncCBl8gQjXoqU4",
+    "x-layer": "0xc6437a260bf2b7e9d9e402b2ef7e9a84d3622046",
+    "mantle": "0xc6437a260bf2b7e9d9e402b2ef7e9a84d3622046"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T07:04:40Z"
+}

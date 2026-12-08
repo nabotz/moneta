@@ -1,0 +1,27 @@
+{
+ "id": "tema-photonics-optical-etf",
+ "symbol": "lazr",
+ "name": "Tema Photonics & Optical ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177642/thumb/579f8b176beecdc6e89f42a622f087ff.png?1789118666",
+  "small": "https://coin-images.coingecko.com/coins/images/102177642/small/579f8b176beecdc6e89f42a622f087ff.png?1789118666",
+  "large": "https://coin-images.coingecko.com/coins/images/102177642/large/579f8b176beecdc6e89f42a622f087ff.png?1789118666"
+ },
+ "web_slug": "tema-photonics-optical-etf",
+ "tokens": [
+  {
+   "id": "tema-photonics-optical-etf-rstock",
+   "symbol": "rlazr",
+   "name": "Tema Photonics & Optical ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x95cf393d4ad166f5a585461021ae42132e5fbccf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-06T16:51:50Z"
+}

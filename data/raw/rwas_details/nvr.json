@@ -1,0 +1,49 @@
+{
+ "id": "nvr",
+ "symbol": "nvr",
+ "name": "NVR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177913/thumb/finnhub_logo20260911-1-3msgzd.png?1789121246",
+  "small": "https://coin-images.coingecko.com/coins/images/102177913/small/finnhub_logo20260911-1-3msgzd.png?1789121246",
+  "large": "https://coin-images.coingecko.com/coins/images/102177913/large/finnhub_logo20260911-1-3msgzd.png?1789121246"
+ },
+ "web_slug": "nvr",
+ "tokens": [
+  {
+   "id": "nvr-inc-rstock",
+   "symbol": "rnvr",
+   "name": "NVR Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x982dcfd59dc6bc925a359efc140f2975d615805b",
+    "morph-l2": "0xa5dcad4f4845ce231c340bf9b597955a36b2c760"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "nvr-xstock",
+   "symbol": "nvrx",
+   "name": "NVR xStock",
+   "platforms": {
+    "arbitrum-one": "0xd580bec1fa67535a889bb25114635d4f1e739ba3",
+    "binance-smart-chain": "0xd580bec1fa67535a889bb25114635d4f1e739ba3",
+    "ethereum": "0xd580bec1fa67535a889bb25114635d4f1e739ba3",
+    "hyperevm": "0xd580bec1fa67535a889bb25114635d4f1e739ba3",
+    "ink": "0xd580bec1fa67535a889bb25114635d4f1e739ba3",
+    "mantle": "0xd580bec1fa67535a889bb25114635d4f1e739ba3",
+    "optimistic-ethereum": "0xd580bec1fa67535a889bb25114635d4f1e739ba3",
+    "solana": "Xso5KNztULjrQZQGzJQEwGcwBLSneMDpunzSu243URw",
+    "the-open-network": "EQBDsjWHLZIbnM7RWsM0tiDF6YtofmoLdaxl19EPywSfl8Xg",
+    "x-layer": "0xd580bec1fa67535a889bb25114635d4f1e739ba3"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T15:44:20Z"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "rollins",
+ "symbol": "rol",
+ "name": "Rollins",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177685/thumb/finnhub_logo20260911-1-wtniv9.png?1789120548",
+  "small": "https://coin-images.coingecko.com/coins/images/102177685/small/finnhub_logo20260911-1-wtniv9.png?1789120548",
+  "large": "https://coin-images.coingecko.com/coins/images/102177685/large/finnhub_logo20260911-1-wtniv9.png?1789120548"
+ },
+ "web_slug": "rollins",
+ "tokens": [
+  {
+   "id": "rollins-rstock",
+   "symbol": "rrol",
+   "name": "Rollins Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd3be732981cceea790d48412f1c2ab313c2891eb"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "rollins-xstock",
+   "symbol": "rolx",
+   "name": "Rollins xStock",
+   "platforms": {
+    "arbitrum-one": "0x17d4c17b892b663b24df264200434c28f6f5e5ff",
+    "binance-smart-chain": "0x17d4c17b892b663b24df264200434c28f6f5e5ff",
+    "ethereum": "0x17d4c17b892b663b24df264200434c28f6f5e5ff",
+    "hyperevm": "0x17d4c17b892b663b24df264200434c28f6f5e5ff",
+    "ink": "0x17d4c17b892b663b24df264200434c28f6f5e5ff",
+    "optimistic-ethereum": "0x17d4c17b892b663b24df264200434c28f6f5e5ff",
+    "solana": "XsY112rrZJhJE1J1Z8BTSk135spPGHuGRCfnvr5pSdQ",
+    "the-open-network": "EQB3XJiw0pfhTtyuSGoIXpvQBE7qQ0zQKqRUhhejF7TfiEWI",
+    "x-layer": "0x17d4c17b892b663b24df264200434c28f6f5e5ff",
+    "mantle": "0x17d4c17b892b663b24df264200434c28f6f5e5ff"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-06T17:55:50Z"
+}

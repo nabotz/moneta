@@ -1,0 +1,62 @@
+{
+ "id": "agnc-investment-corp",
+ "symbol": "agnc",
+ "name": "AGNC Investment Corp.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178046/thumb/finnhub_logo20260911-1-pn7ms8.png?1789121653",
+  "small": "https://coin-images.coingecko.com/coins/images/102178046/small/finnhub_logo20260911-1-pn7ms8.png?1789121653",
+  "large": "https://coin-images.coingecko.com/coins/images/102178046/large/finnhub_logo20260911-1-pn7ms8.png?1789121653"
+ },
+ "web_slug": "agnc-investment-corp",
+ "tokens": [
+  {
+   "id": "agnc-investment-corp-rstock",
+   "symbol": "ragnc",
+   "name": "AGNC Investment Corp. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1760d21b56168127ebd9ed01da927ca9d90f27ad",
+    "morph-l2": "0x71a8513679f9cc0b9e0dee0897b9c818dc2396d9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "agnc-investment-xstock",
+   "symbol": "agncx",
+   "name": "AGNC Investment xStock",
+   "platforms": {
+    "arbitrum-one": "0xc9fa9d22fd52a634f395260e921aa06044e19d09",
+    "binance-smart-chain": "0xc9fa9d22fd52a634f395260e921aa06044e19d09",
+    "ethereum": "0xc9fa9d22fd52a634f395260e921aa06044e19d09",
+    "hyperevm": "0xc9fa9d22fd52a634f395260e921aa06044e19d09",
+    "ink": "0xc9fa9d22fd52a634f395260e921aa06044e19d09",
+    "mantle": "0xc9fa9d22fd52a634f395260e921aa06044e19d09",
+    "optimistic-ethereum": "0xc9fa9d22fd52a634f395260e921aa06044e19d09",
+    "solana": "XsycyYwi9Kekp26jyGg3x5Fo1JDRr3XnTJmVaf5CRUb",
+    "the-open-network": "EQBRvh7clQEkY085rkr8k0eOmcIiTUVVwiYinIh3H0YeFQzH",
+    "x-layer": "0xc9fa9d22fd52a634f395260e921aa06044e19d09"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "agnc-investment-corp-stove-tokenized-stock",
+   "symbol": "agncs",
+   "name": "AGNC Investment Corp (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x8940edd694594706cb4e7575fab40203a56294d1",
+    "binance-smart-chain": "0x1f696469b2200e7626f7ce1646400a95ea127820"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-06T00:54:30Z"
+}

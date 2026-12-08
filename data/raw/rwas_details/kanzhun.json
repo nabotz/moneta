@@ -1,0 +1,42 @@
+{
+ "id": "kanzhun",
+ "symbol": "bz",
+ "name": "Kanzhun",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71436/thumb/bzon_160x160.png?1767883251",
+  "small": "https://coin-images.coingecko.com/coins/images/71436/small/bzon_160x160.png?1767883251",
+  "large": "https://coin-images.coingecko.com/coins/images/71436/large/bzon_160x160.png?1767883251"
+ },
+ "web_slug": "kanzhun",
+ "tokens": [
+  {
+   "id": "kanzhun-ondo-tokenized-stock",
+   "symbol": "bzon",
+   "name": "Kanzhun (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x858e985126543b5a066c4e8a5dab0249c1d683f7",
+    "binance-smart-chain": "0xc2c7fcddc37f6737ca2481ebda6b81ee279fe20c",
+    "solana": "doPqjCxi6UkANkvMz5fSuYGEo5PGppVpTZMeB5vondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "kanzhun-rstock",
+   "symbol": "rbz",
+   "name": "Kanzhun Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xaeddb066615935a26a00df941ae36e94aa262b42",
+    "morph-l2": "0xc3a09042ea7805983efe826232f71f056ea76ea7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:48:50Z"
+}

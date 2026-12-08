@@ -1,0 +1,30 @@
+{
+ "id": "marqeta",
+ "symbol": "mq",
+ "name": "Marqeta",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175166/thumb/dinari-logo-green-with-margin.png?1785403437",
+  "small": "https://coin-images.coingecko.com/coins/images/102175166/small/dinari-logo-green-with-margin.png?1785403437",
+  "large": "https://coin-images.coingecko.com/coins/images/102175166/large/dinari-logo-green-with-margin.png?1785403437"
+ },
+ "web_slug": "marqeta",
+ "tokens": [
+  {
+   "id": "marqeta-dinari-tokenized-stock",
+   "symbol": "mq",
+   "name": "Marqeta (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xd01df9d21aa4580761725b304e3a85ff80cbbd01",
+    "base": "0xd01df9d21aa4580761725b304e3a85ff80cbbd01",
+    "arbitrum-one": "0xd01df9d21aa4580761725b304e3a85ff80cbbd01",
+    "avalanche": "0xd01df9d21aa4580761725b304e3a85ff80cbbd01"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T17:18:20Z"
+}

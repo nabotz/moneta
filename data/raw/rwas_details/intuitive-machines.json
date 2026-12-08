@@ -1,0 +1,66 @@
+{
+ "id": "intuitive-machines",
+ "symbol": "lunr",
+ "name": "Intuitive Machines",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172416/thumb/lunron_160x160.png?1773393077",
+  "small": "https://coin-images.coingecko.com/coins/images/102172416/small/lunron_160x160.png?1773393077",
+  "large": "https://coin-images.coingecko.com/coins/images/102172416/large/lunron_160x160.png?1773393077"
+ },
+ "web_slug": "intuitive-machines",
+ "tokens": [
+  {
+   "id": "intuitive-machines-ondo-tokenized",
+   "symbol": "lunron",
+   "name": "Intuitive Machines (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x58a2edf0169ede82904e47a0e2a3a4008edebb60",
+    "binance-smart-chain": "0xa3b7b7cfeb023a6c4f444f5ca9a3fc85809ece15",
+    "solana": "DiDWPZ7vQXfpaeQ8BX68XuDYeiQLv7diDxdeUpaondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "intuitive-machines-rstock",
+   "symbol": "rlunr",
+   "name": "Intuitive Machines Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa651e444f39594c1f5718fbc5c4d6bf11e5cb15f",
+    "morph-l2": "0xb2e24bb3e75dfe1877dbcea40598cc9652ce8d90"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "intuitive-machines-robinhood-tokenized-stock",
+   "symbol": "lunr",
+   "name": "Intuitive Machines • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xa5d4968421ba94814be3b136b15cf422101ac1a3"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "intuitive-machines-inc-coinbase-tokenized-stock",
+   "symbol": "lunrc",
+   "name": "Intuitive Machines, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000674e1325dbdf06b309"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:40Z"
+}

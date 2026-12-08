@@ -1,0 +1,27 @@
+{
+ "id": "navan",
+ "symbol": "navn",
+ "name": "Navan",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175423/thumb/NAVN.png?1786299132",
+  "small": "https://coin-images.coingecko.com/coins/images/102175423/small/NAVN.png?1786299132",
+  "large": "https://coin-images.coingecko.com/coins/images/102175423/large/NAVN.png?1786299132"
+ },
+ "web_slug": "navan",
+ "tokens": [
+  {
+   "id": "navan-inc-robinhood-token",
+   "symbol": "navn",
+   "name": "Navan, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xf7181b63fdb858558a74ba96bc42732684cd7965"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T00:16:20Z"
+}

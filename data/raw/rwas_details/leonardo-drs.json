@@ -1,0 +1,63 @@
+{
+ "id": "leonardo-drs",
+ "symbol": "drs",
+ "name": "Leonardo DRS",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173893/thumb/drson_160x160.png?1781494443",
+  "small": "https://coin-images.coingecko.com/coins/images/102173893/small/drson_160x160.png?1781494443",
+  "large": "https://coin-images.coingecko.com/coins/images/102173893/large/drson_160x160.png?1781494443"
+ },
+ "web_slug": "leonardo-drs",
+ "tokens": [
+  {
+   "id": "leonardo-drs-ondo-tokenized",
+   "symbol": "drson",
+   "name": "Leonardo DRS (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x448550de96bcbef1d8ccd755b5bc842f58485b46",
+    "binance-smart-chain": "0x2a0a317660f497d4c4836d1ef5faf5970e69437b",
+    "solana": "gtKc3PtKfUH7vbvYLJ1HCRXCpQK1Wpgevn8e6gUondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "leonardo-drs-inc-rstock",
+   "symbol": "rdrs",
+   "name": "Leonardo DRS Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xaee86e5880468b5665bf2a2ab53860ca2ce53ae0",
+    "morph-l2": "0xf382409b6702ad89ec535c08f344ce32bf015bad"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "leonardo-drs-xstock",
+   "symbol": "drsx",
+   "name": "Leonardo DRS xStock",
+   "platforms": {
+    "arbitrum-one": "0x4efb7f42a381a115fe375438e85da301d6fd1b71",
+    "binance-smart-chain": "0x4efb7f42a381a115fe375438e85da301d6fd1b71",
+    "ethereum": "0x4efb7f42a381a115fe375438e85da301d6fd1b71",
+    "hyperevm": "0x4efb7f42a381a115fe375438e85da301d6fd1b71",
+    "ink": "0x4efb7f42a381a115fe375438e85da301d6fd1b71",
+    "mantle": "0x4efb7f42a381a115fe375438e85da301d6fd1b71",
+    "optimistic-ethereum": "0x4efb7f42a381a115fe375438e85da301d6fd1b71",
+    "solana": "Xsf3NfLggzL9WXy4yaxJB3866ehq7y7sQxohwAkNiEu",
+    "the-open-network": "EQCSDgFyTv-SzVbyboyLD665Hj9GbxhDq5PuwGWnYrWjHxzX",
+    "x-layer": "0x4efb7f42a381a115fe375438e85da301d6fd1b71"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T15:49:10Z"
+}

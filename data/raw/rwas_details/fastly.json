@@ -1,0 +1,28 @@
+{
+ "id": "fastly",
+ "symbol": "fsly",
+ "name": "Fastly",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177175/thumb/62d2c674d41df84e4e5e7faa1ca2ad5e.png?1789117061",
+  "small": "https://coin-images.coingecko.com/coins/images/102177175/small/62d2c674d41df84e4e5e7faa1ca2ad5e.png?1789117061",
+  "large": "https://coin-images.coingecko.com/coins/images/102177175/large/62d2c674d41df84e4e5e7faa1ca2ad5e.png?1789117061"
+ },
+ "web_slug": "fastly",
+ "tokens": [
+  {
+   "id": "fastly-rstock",
+   "symbol": "rfsly",
+   "name": "Fastly Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xcb95307d25d7e7fdb1d361f79a6be160e95dfb15",
+    "morph-l2": "0xdfabb2b7040036e12062254b0182a3121a8d081b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T18:10:40Z"
+}

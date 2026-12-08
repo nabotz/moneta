@@ -1,0 +1,57 @@
+{
+ "id": "ishares-msci-emerging-markets-etf",
+ "symbol": "eem",
+ "name": "iShares MSCI Emerging Markets ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68550/thumb/eemon_160x160.png?1756105571",
+  "small": "https://coin-images.coingecko.com/coins/images/68550/small/eemon_160x160.png?1756105571",
+  "large": "https://coin-images.coingecko.com/coins/images/68550/large/eemon_160x160.png?1756105571"
+ },
+ "web_slug": "ishares-msci-emerging-markets-etf",
+ "tokens": [
+  {
+   "id": "ishares-msci-emerging-markets-etf-ondo-tokenized-etf",
+   "symbol": "eemon",
+   "name": "iShares MSCI Emerging Markets ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x77a1a02e4a888ada8620b93c30de8a41e621126c",
+    "binance-smart-chain": "0x00c81d35eddf44c75d4db9e07bdcdc236eb0ebcf",
+    "solana": "916SDKz7y5ZcEZC9CtnQ5Djs1Y8Yv3UAPb6bak8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-msci-emerging-markets-etf-dinari-tokenized-etf",
+   "symbol": "eem",
+   "name": "iShares MSCI Emerging Markets ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xf0e9e98ef4b78ddfbbfafba519345d877eb7a81e",
+    "base": "0x0709f6caceefd70b867ed3ea278b911238eb7f6f",
+    "arbitrum-one": "0x5b041a4e76b08c5afc1e0b9a789cbfab5ebec993",
+    "avalanche": "0x2b3cf592a5084287ff5e0dd3169951b3a953b5a4"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "ishares-msci-emerging-markets-etf-rstock",
+   "symbol": "reem",
+   "name": "iShares MSCI Emerging Markets ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8f3f46c7ab3ac12c304e2f06bd89f9cceedef893",
+    "morph-l2": "0x61678392352bf3351016aee408ac3ec91824eaf1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

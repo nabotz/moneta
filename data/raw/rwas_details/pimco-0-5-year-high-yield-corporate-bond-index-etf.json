@@ -1,0 +1,42 @@
+{
+ "id": "pimco-0-5-year-high-yield-corporate-bond-index-etf",
+ "symbol": "hys",
+ "name": "PIMCO 0-5 Year High Yield Corporate Bond Index ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172435/thumb/hyson_160x160.png?1773419262",
+  "small": "https://coin-images.coingecko.com/coins/images/102172435/small/hyson_160x160.png?1773419262",
+  "large": "https://coin-images.coingecko.com/coins/images/102172435/large/hyson_160x160.png?1773419262"
+ },
+ "web_slug": "pimco-0-5-year-high-yield-corporate-bond-index-etf",
+ "tokens": [
+  {
+   "id": "pimco-0-5-year-high-yield-corporate-bond-index-etf-ondo-tokenized",
+   "symbol": "hyson",
+   "name": "PIMCO 0-5 Year High Yield Corporate Bond Index ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xec169f9ac2161723a2d4febd9748bb529d6c12b5",
+    "binance-smart-chain": "0x75e9d68e99e76714ed1a7663ab48ba3aabd7a6c5",
+    "solana": "CsN1Tyz467bSFLPGd6MJyZhPNtwDaWZtX8ixHWyondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "pimco-etf-trust-0-5-yr-high-yld-corp-bd-idx-etf-rstock",
+   "symbol": "rhys",
+   "name": "PIMCO 0-5 Year High Yield Corporate Bond Index ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6904d54b17867e6ff8ed345d6c22ed0aa474d5ad",
+    "morph-l2": "0x7e057476a53720039143e05d0d2b58e6847222ed"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T16:10:20Z"
+}

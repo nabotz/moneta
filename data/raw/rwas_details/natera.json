@@ -1,0 +1,62 @@
+{
+ "id": "natera",
+ "symbol": "ntra",
+ "name": "Natera",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177633/thumb/5b47e4f8e7dba69a709ae4fd7a6ab1da.png?1789118549",
+  "small": "https://coin-images.coingecko.com/coins/images/102177633/small/5b47e4f8e7dba69a709ae4fd7a6ab1da.png?1789118549",
+  "large": "https://coin-images.coingecko.com/coins/images/102177633/large/5b47e4f8e7dba69a709ae4fd7a6ab1da.png?1789118549"
+ },
+ "web_slug": "natera",
+ "tokens": [
+  {
+   "id": "natera-rstock",
+   "symbol": "rntra",
+   "name": "Natera Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x98f5c68932d7177c1683af17e2e64a4b9729a9a7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "natera-xstock",
+   "symbol": "ntrax",
+   "name": "Natera xStock",
+   "platforms": {
+    "arbitrum-one": "0xac747963ef64d40608232b0dae40a67aac2fc6a5",
+    "binance-smart-chain": "0xac747963ef64d40608232b0dae40a67aac2fc6a5",
+    "ethereum": "0xac747963ef64d40608232b0dae40a67aac2fc6a5",
+    "hyperevm": "0xac747963ef64d40608232b0dae40a67aac2fc6a5",
+    "ink": "0xac747963ef64d40608232b0dae40a67aac2fc6a5",
+    "optimistic-ethereum": "0xac747963ef64d40608232b0dae40a67aac2fc6a5",
+    "solana": "Xsw75QJKjhyvcSFDnqrtXn7amNhCVgeoaoo3rp3sDak",
+    "the-open-network": "EQDZIlxS8sRI2fH5oaU2ny1RIkoLTwtbyfhNZm0xy-Kf7gcF",
+    "x-layer": "0xac747963ef64d40608232b0dae40a67aac2fc6a5",
+    "mantle": "0xac747963ef64d40608232b0dae40a67aac2fc6a5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "natera-ondo-tokenized",
+   "symbol": "ntraon",
+   "name": "Natera (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x3f5331ec2b6dfd249be361f4626eae442d1e5432",
+    "binance-smart-chain": "0x452248f839755c7b777bbc0f6aa49d7f05eb8020",
+    "solana": "e6aqDTAJ7hoPHLsZwb4mthh2ktusriQBqERnCe6ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

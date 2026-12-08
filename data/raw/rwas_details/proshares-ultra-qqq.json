@@ -1,0 +1,27 @@
+{
+ "id": "proshares-ultra-qqq",
+ "symbol": "qld",
+ "name": "ProShares Ultra QQQ",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177594/thumb/3142323203579e73915207ddf7ab9ca0.png?1789118428",
+  "small": "https://coin-images.coingecko.com/coins/images/102177594/small/3142323203579e73915207ddf7ab9ca0.png?1789118428",
+  "large": "https://coin-images.coingecko.com/coins/images/102177594/large/3142323203579e73915207ddf7ab9ca0.png?1789118428"
+ },
+ "web_slug": "proshares-ultra-qqq",
+ "tokens": [
+  {
+   "id": "proshares-ultra-qqq-rstock",
+   "symbol": "rqld",
+   "name": "ProShares Ultra QQQ Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x39334177e238f3d562609f2f674882b7cc94b597"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

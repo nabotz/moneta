@@ -1,0 +1,49 @@
+{
+ "id": "bwx-technologies",
+ "symbol": "bwxt",
+ "name": "BWX Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177205/thumb/8219ff0bba4db2bc169d60060a4cb701.png?1789117156",
+  "small": "https://coin-images.coingecko.com/coins/images/102177205/small/8219ff0bba4db2bc169d60060a4cb701.png?1789117156",
+  "large": "https://coin-images.coingecko.com/coins/images/102177205/large/8219ff0bba4db2bc169d60060a4cb701.png?1789117156"
+ },
+ "web_slug": "bwx-technologies",
+ "tokens": [
+  {
+   "id": "bwx-technologies-rstock",
+   "symbol": "rbwxt",
+   "name": "BWX Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xad38fb99662551cf0361dff1b38165bdcbfe31f6",
+    "morph-l2": "0xa253e2753c39566ac3df6abec451211820aa5fcf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "bwx-technologies-xstock",
+   "symbol": "bwxtx",
+   "name": "BWX Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0xd66c91211925caf1dcf694adb5fc9b13ffa92a0d",
+    "binance-smart-chain": "0xd66c91211925caf1dcf694adb5fc9b13ffa92a0d",
+    "ethereum": "0xd66c91211925caf1dcf694adb5fc9b13ffa92a0d",
+    "hyperevm": "0xd66c91211925caf1dcf694adb5fc9b13ffa92a0d",
+    "ink": "0xd66c91211925caf1dcf694adb5fc9b13ffa92a0d",
+    "optimistic-ethereum": "0xd66c91211925caf1dcf694adb5fc9b13ffa92a0d",
+    "solana": "XsVpsBVdjW8SWAu4jAjqJ9qnGYzBmUzNDRcG6uiZ9xo",
+    "the-open-network": "EQCP7AobstmnSCZpTMwngnQ5QIBt2qznU19y6j5aZvL8_nH1",
+    "x-layer": "0xd66c91211925caf1dcf694adb5fc9b13ffa92a0d",
+    "mantle": "0xd66c91211925caf1dcf694adb5fc9b13ffa92a0d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:53:00Z"
+}

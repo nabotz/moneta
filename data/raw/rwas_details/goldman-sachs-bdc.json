@@ -1,0 +1,30 @@
+{
+ "id": "goldman-sachs-bdc",
+ "symbol": "gsbd",
+ "name": "Goldman Sachs BDC",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175047/thumb/dinari-logo-green-with-margin.png?1785403016",
+  "small": "https://coin-images.coingecko.com/coins/images/102175047/small/dinari-logo-green-with-margin.png?1785403016",
+  "large": "https://coin-images.coingecko.com/coins/images/102175047/large/dinari-logo-green-with-margin.png?1785403016"
+ },
+ "web_slug": "goldman-sachs-bdc",
+ "tokens": [
+  {
+   "id": "goldman-sachs-bdc-dinari-tokenized-stock",
+   "symbol": "gsbd",
+   "name": "Goldman Sachs BDC (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x83cbda1ee1153e8ba5b7ef9d59235b8bf2e7e349",
+    "base": "0x466fcda954f79258691a2912e508570f10294100",
+    "arbitrum-one": "0x780325f2bf21701096257f54eebfc7360839480b",
+    "avalanche": "0x83cbda1ee1153e8ba5b7ef9d59235b8bf2e7e349"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:20Z"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "lennar",
+ "symbol": "len",
+ "name": "Lennar",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177686/thumb/finnhub_logo20260911-1-7a13de.png?1789120551",
+  "small": "https://coin-images.coingecko.com/coins/images/102177686/small/finnhub_logo20260911-1-7a13de.png?1789120551",
+  "large": "https://coin-images.coingecko.com/coins/images/102177686/large/finnhub_logo20260911-1-7a13de.png?1789120551"
+ },
+ "web_slug": "lennar",
+ "tokens": [
+  {
+   "id": "lennar-corp-rstock",
+   "symbol": "rlen",
+   "name": "Lennar Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x79665d474b2aa9aecec5c9be67f33962255622f5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "lennar-xstock",
+   "symbol": "lenx",
+   "name": "Lennar xStock",
+   "platforms": {
+    "arbitrum-one": "0xfbb16f9b1d1de8a26220688dbca936c05f5a67c2",
+    "binance-smart-chain": "0xfbb16f9b1d1de8a26220688dbca936c05f5a67c2",
+    "ethereum": "0xfbb16f9b1d1de8a26220688dbca936c05f5a67c2",
+    "hyperevm": "0xfbb16f9b1d1de8a26220688dbca936c05f5a67c2",
+    "ink": "0xfbb16f9b1d1de8a26220688dbca936c05f5a67c2",
+    "optimistic-ethereum": "0xfbb16f9b1d1de8a26220688dbca936c05f5a67c2",
+    "solana": "XsHjfVcciZyPmujpSYXKGyQZ3k4yyzxnUXE6CYdZ3AD",
+    "the-open-network": "EQAX1dTOncNn4lJGP7aWqgB1YSdDVIWXXowa1D86c_alG2ec",
+    "x-layer": "0xfbb16f9b1d1de8a26220688dbca936c05f5a67c2",
+    "mantle": "0xfbb16f9b1d1de8a26220688dbca936c05f5a67c2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

@@ -1,0 +1,77 @@
+{
+ "id": "verizon",
+ "symbol": "vz",
+ "name": "Verizon",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177337/thumb/VZ.png?1789117585",
+  "small": "https://coin-images.coingecko.com/coins/images/102177337/small/VZ.png?1789117585",
+  "large": "https://coin-images.coingecko.com/coins/images/102177337/large/VZ.png?1789117585"
+ },
+ "web_slug": "verizon",
+ "tokens": [
+  {
+   "id": "verizon-rstock",
+   "symbol": "rvz",
+   "name": "Verizon Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa81cfe62b2a0e16e85300ed3ad414f43038375f3",
+    "morph-l2": "0x06773b45fc44aee7646569d84a762fdeda734484"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "verizon-ondo-tokenized",
+   "symbol": "vzon",
+   "name": "Verizon (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x0e3d889d5b857c3e6eb361b9c9ae35bb7ddbd254",
+    "binance-smart-chain": "0xa3b089c886e6d721f49def8e050f3b9d4362560b",
+    "solana": "igu1coP6n3GPaWmbd8J9Z7UAyLpV254uQFFNfydondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "verizon-communications-xstock",
+   "symbol": "vzx",
+   "name": "Verizon Communications xStock",
+   "platforms": {
+    "arbitrum-one": "0xf793cbc8e167b25050dd9543f5ae429095ad60f9",
+    "binance-smart-chain": "0xf793cbc8e167b25050dd9543f5ae429095ad60f9",
+    "ethereum": "0xf793cbc8e167b25050dd9543f5ae429095ad60f9",
+    "hyperevm": "0xf793cbc8e167b25050dd9543f5ae429095ad60f9",
+    "ink": "0xf793cbc8e167b25050dd9543f5ae429095ad60f9",
+    "optimistic-ethereum": "0xf793cbc8e167b25050dd9543f5ae429095ad60f9",
+    "solana": "Xs4VKGG8TTan8UN3mC1ufsDMamBtBLE4Ahfkyv2tfuy",
+    "the-open-network": "EQAAZVJgBtj-ccA9evk6OEnsV6Jvt_utQB33PlNdMR3LADVh",
+    "x-layer": "0xf793cbc8e167b25050dd9543f5ae429095ad60f9",
+    "mantle": "0xf793cbc8e167b25050dd9543f5ae429095ad60f9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "verizon-stove-tokenized-stock",
+   "symbol": "vzs",
+   "name": "Verizon (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x365898ad4531fb2154a6ebd2e4317198ab06e599",
+    "pharos": "0xa83f1b437046f7b17055949ba4647ec6758d20dd",
+    "binance-smart-chain": "0xbf1c04623a3b9fbda928f65d4e95e8109ebbd6e5"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

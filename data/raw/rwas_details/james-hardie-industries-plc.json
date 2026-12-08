@@ -1,0 +1,28 @@
+{
+ "id": "james-hardie-industries-plc",
+ "symbol": "jhx",
+ "name": "James Hardie Industries plc",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177992/thumb/finnhub_logo20260911-1-eb1nl6.png?1789121488",
+  "small": "https://coin-images.coingecko.com/coins/images/102177992/small/finnhub_logo20260911-1-eb1nl6.png?1789121488",
+  "large": "https://coin-images.coingecko.com/coins/images/102177992/large/finnhub_logo20260911-1-eb1nl6.png?1789121488"
+ },
+ "web_slug": "james-hardie-industries-plc",
+ "tokens": [
+  {
+   "id": "james-hardie-industries-plc-rstock",
+   "symbol": "rjhx",
+   "name": "James Hardie Industries plc Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb388573a381ed5a4f53f44461ad5e9fc5c8aab97",
+    "morph-l2": "0xf3f3286206d0a192858f52d22f1f5b59711b7d5c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:50Z"
+}

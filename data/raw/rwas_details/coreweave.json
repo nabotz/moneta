@@ -1,0 +1,114 @@
+{
+ "id": "coreweave",
+ "symbol": "crwv",
+ "name": "CoreWeave",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174775/thumb/coreweave.png?1784798895",
+  "small": "https://coin-images.coingecko.com/coins/images/102174775/small/coreweave.png?1784798895",
+  "large": "https://coin-images.coingecko.com/coins/images/102174775/large/coreweave.png?1784798895"
+ },
+ "web_slug": "coreweave",
+ "tokens": [
+  {
+   "id": "coreweave-bstocks-tokenized-stock",
+   "symbol": "crwvb",
+   "name": "CoreWeave (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x33e7317e17838fee56b10fe8d0b9ca6ca3090c95"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "coreweave-ondo-tokenized",
+   "symbol": "crwvon",
+   "name": "CoreWeave (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x66908813cd7676269494b2c6f6dbab8b4f9e95df",
+    "binance-smart-chain": "0x76e39171cb665a35981e744e2ceb7012f76caeac",
+    "solana": "BfPGpgNyxe6rjAru1EJarjSBAcCABuMF5L32v7nondo",
+    "hyperevm": "0xd616ddc3a9e13e12533d7124d5bd94b53fb60a3f"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "coreweave-robinhood-tokenized-stock",
+   "symbol": "crwv",
+   "name": "CoreWeave • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x5f10a1c971b69e47e059e1dc91901b59b3fb49c3"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "coreweave-rstock",
+   "symbol": "rcrwv",
+   "name": "CoreWeave Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3621153439c995084cd0e359a5f5239de41811eb",
+    "morph-l2": "0x837a290550fe6de10aa2d21d3f513e6151f12249"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "coreweave-inc-coinbase-tokenized-stock",
+   "symbol": "crwvc",
+   "name": "CoreWeave, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000f111184a74720787e6"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "coreweave-xstock",
+   "symbol": "crwvx",
+   "name": "CoreWeave xStock",
+   "platforms": {
+    "arbitrum-one": "0x16314d1032e6476c9451d1f02ba365a249ff36c7",
+    "binance-smart-chain": "0x16314d1032e6476c9451d1f02ba365a249ff36c7",
+    "ethereum": "0x16314d1032e6476c9451d1f02ba365a249ff36c7",
+    "hyperevm": "0x16314d1032e6476c9451d1f02ba365a249ff36c7",
+    "ink": "0x16314d1032e6476c9451d1f02ba365a249ff36c7",
+    "optimistic-ethereum": "0x16314d1032e6476c9451d1f02ba365a249ff36c7",
+    "solana": "Xs3trfdPXSZuxBJsgau6HRfu8SdrCirkwHpPNgSpJz9",
+    "the-open-network": "EQAeTyNkYJnczwDDM9QC3pKcjHbSR-LTWI5cyAXoY64ohDKd",
+    "x-layer": "0x16314d1032e6476c9451d1f02ba365a249ff36c7",
+    "mantle": "0x16314d1032e6476c9451d1f02ba365a249ff36c7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "coreweave-stove-tokenized-stock",
+   "symbol": "crwvs",
+   "name": "CoreWeave (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x0b74771b2c856eac5dd0b38a7643fdfa58b271c1",
+    "binance-smart-chain": "0x9e13b2c00b5c4c13248354b5d52b559fb404e2a4",
+    "pharos": "0xf40cbedcbb9ebd7f7dc01db3edc01df8b6b853f9"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

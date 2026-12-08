@@ -1,0 +1,28 @@
+{
+ "id": "klarna-group-plc",
+ "symbol": "klar",
+ "name": "Klarna Group PLC",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178012/thumb/finnhub_logo20260911-1-9xucsd.png?1789121548",
+  "small": "https://coin-images.coingecko.com/coins/images/102178012/small/finnhub_logo20260911-1-9xucsd.png?1789121548",
+  "large": "https://coin-images.coingecko.com/coins/images/102178012/large/finnhub_logo20260911-1-9xucsd.png?1789121548"
+ },
+ "web_slug": "klarna-group-plc",
+ "tokens": [
+  {
+   "id": "klarna-group-plc-rstock",
+   "symbol": "rklar",
+   "name": "Klarna Group PLC Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfe277960a060d3319c366c17a203e39b59d2454f",
+    "morph-l2": "0x156f06fc063c22000493755bb595bd14f71d42b5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T19:10:00Z"
+}

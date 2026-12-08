@@ -1,0 +1,27 @@
+{
+ "id": "banco-santander-sa",
+ "symbol": "san",
+ "name": "Banco Santander SA",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179457/thumb/SANc-icon-200.png?1791884704",
+  "small": "https://coin-images.coingecko.com/coins/images/102179457/small/SANc-icon-200.png?1791884704",
+  "large": "https://coin-images.coingecko.com/coins/images/102179457/large/SANc-icon-200.png?1791884704"
+ },
+ "web_slug": "banco-santander-sa",
+ "tokens": [
+  {
+   "id": "banco-santander-s-a-coinbase-tokenized-stock",
+   "symbol": "sanc",
+   "name": "Banco Santander, S.A. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000017bb66e9301e913a99"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T01:41:20Z"
+}

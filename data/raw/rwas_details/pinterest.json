@@ -1,0 +1,75 @@
+{
+ "id": "pinterest",
+ "symbol": "pins",
+ "name": "Pinterest",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71457/thumb/pinson_160x160.png?1767890343",
+  "small": "https://coin-images.coingecko.com/coins/images/71457/small/pinson_160x160.png?1767890343",
+  "large": "https://coin-images.coingecko.com/coins/images/71457/large/pinson_160x160.png?1767890343"
+ },
+ "web_slug": "pinterest",
+ "tokens": [
+  {
+   "id": "pinterest-ondo-tokenized",
+   "symbol": "pinson",
+   "name": "Pinterest (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc017c622cd05698580e2decd0f97d4a17dab70f9",
+    "binance-smart-chain": "0xcfd1f0df84300ea1a4e2ba5238043a2fa5a7237c",
+    "solana": "sxyg1VTSzy5zYANUK7hntNtmFAWoXGJq95AcHuVondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "pinterest-rstock",
+   "symbol": "rpins",
+   "name": "Pinterest Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa3e516462143a8422fc626a61d3baa71e4b07808",
+    "morph-l2": "0x15d6bed5dfa2dd2b391e1c32a1b064f14b260a87"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "pinterest-xstock",
+   "symbol": "pinsx",
+   "name": "Pinterest xStock",
+   "platforms": {
+    "arbitrum-one": "0x85093041471382fe01517ab00ce897d7189db5d3",
+    "binance-smart-chain": "0x85093041471382fe01517ab00ce897d7189db5d3",
+    "ethereum": "0x85093041471382fe01517ab00ce897d7189db5d3",
+    "hyperevm": "0x85093041471382fe01517ab00ce897d7189db5d3",
+    "ink": "0x85093041471382fe01517ab00ce897d7189db5d3",
+    "optimistic-ethereum": "0x85093041471382fe01517ab00ce897d7189db5d3",
+    "solana": "XswgfhwvyLQ6ZdNsrwBGkBVpqXzQPpDykCDBmiti1o5",
+    "the-open-network": "EQB5M-fXSNvw00e5OCYdS1zGjDKl5duWTFkHoO1xffiAn4Mm",
+    "x-layer": "0x85093041471382fe01517ab00ce897d7189db5d3",
+    "mantle": "0x85093041471382fe01517ab00ce897d7189db5d3"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "pinterest-inc-coinbase-tokenized-stock",
+   "symbol": "pinsc",
+   "name": "Pinterest, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000001dfd8c413ecd6ec630"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T02:46:40Z"
+}

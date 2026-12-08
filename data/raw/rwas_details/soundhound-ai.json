@@ -1,0 +1,83 @@
+{
+ "id": "soundhound-ai",
+ "symbol": "soun",
+ "name": "SoundHound AI",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71466/thumb/sounon_160x160.png?1767891383",
+  "small": "https://coin-images.coingecko.com/coins/images/71466/small/sounon_160x160.png?1767891383",
+  "large": "https://coin-images.coingecko.com/coins/images/71466/large/sounon_160x160.png?1767891383"
+ },
+ "web_slug": "soundhound-ai",
+ "tokens": [
+  {
+   "id": "soundhound-ai-inc-robinhood-token",
+   "symbol": "soun",
+   "name": "SoundHound AI, Inc • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x6e3dfd9f7e1649baa14d25cac18c94d62db10a54"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "soundhound-ai-ondo-tokenized",
+   "symbol": "sounon",
+   "name": "SoundHound AI (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x966db065199a3edea2228c6e5eb6ac49ff251acc",
+    "binance-smart-chain": "0xedcf71b2e2217064038adcb54a3c3a5fc3488ef1",
+    "solana": "vE2qArmjto6VfeMngyGAnzp2ipLYeXsxiARDnnXondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "soundhound-ai-rstock",
+   "symbol": "rsoun",
+   "name": "SoundHound AI Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9c5a6386476a9f0d42fa2f8f0c3cb1d1806abd71",
+    "morph-l2": "0x9ee290c61b51acb811b5b97f7058cfca1a3e67e2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "soundhound-ai-inc-coinbase-tokenized-stock",
+   "symbol": "sounc",
+   "name": "SoundHound AI, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000002137743d4a01fe4e88"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "soundhound-ai-inc-astock",
+   "symbol": "asoun",
+   "name": "SoundHound AI Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x3197fb576b8daa0a5a9c1c5923e91a4d41d25d71",
+    "robinhood": "0x3197fb576b8daa0a5a9c1c5923e91a4d41d25d71",
+    "base": "0x3197fb576b8daa0a5a9c1c5923e91a4d41d25d71",
+    "ethereum": "0x3197fb576b8daa0a5a9c1c5923e91a4d41d25d71",
+    "monad": "0x3197fb576b8daa0a5a9c1c5923e91a4d41d25d71",
+    "binance-smart-chain": "0x3197fb576b8daa0a5a9c1c5923e91a4d41d25d71"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

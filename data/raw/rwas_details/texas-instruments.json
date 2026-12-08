@@ -1,0 +1,76 @@
+{
+ "id": "texas-instruments",
+ "symbol": "txn",
+ "name": "Texas Instruments",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71470/thumb/txnon_160x160.png?1767891853",
+  "small": "https://coin-images.coingecko.com/coins/images/71470/small/txnon_160x160.png?1767891853",
+  "large": "https://coin-images.coingecko.com/coins/images/71470/large/txnon_160x160.png?1767891853"
+ },
+ "web_slug": "texas-instruments",
+ "tokens": [
+  {
+   "id": "texas-instruments-ondo-tokenized",
+   "symbol": "txnon",
+   "name": "Texas Instruments (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x58fc9d573ea773ef9a25c3de66f990b87ee5f50e",
+    "binance-smart-chain": "0xca3a5c955f1f01f20aacf9501b03e4aa235e478b",
+    "solana": "81xLFvCzFaUM3KDxSHC75pXu3RPCeSeCbmGBY8aondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "texas-instruments-rstock",
+   "symbol": "rtxn",
+   "name": "Texas Instruments Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6daf2fc6fc8a2cd82db1cb53f3fa0b51ec56829a",
+    "morph-l2": "0xab00e9ae751248c3863bdd8dc847af353edaed39"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "texas-instruments-xstock",
+   "symbol": "txnx",
+   "name": "Texas Instruments xStock",
+   "platforms": {
+    "arbitrum-one": "0xce6d41dca96b4ebe560721df729dbcba46a87ac7",
+    "binance-smart-chain": "0xce6d41dca96b4ebe560721df729dbcba46a87ac7",
+    "ethereum": "0xce6d41dca96b4ebe560721df729dbcba46a87ac7",
+    "hyperevm": "0xce6d41dca96b4ebe560721df729dbcba46a87ac7",
+    "ink": "0xce6d41dca96b4ebe560721df729dbcba46a87ac7",
+    "optimistic-ethereum": "0xce6d41dca96b4ebe560721df729dbcba46a87ac7",
+    "solana": "XsU4fHhJEFcrwNh4RYuHmWdaoCfsrWKEm4UEs3zTJwH",
+    "the-open-network": "EQD_PNA2yhq7OatcVLjoh7SByY4kNO_QVkD0B5panPm4ogQz",
+    "x-layer": "0xce6d41dca96b4ebe560721df729dbcba46a87ac7",
+    "mantle": "0xce6d41dca96b4ebe560721df729dbcba46a87ac7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "texas-instruments-stove-tokenized-stock",
+   "symbol": "txns",
+   "name": "Texas Instruments (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xe8d9456465f394df4c182000f923928dd5b1aee1",
+    "binance-smart-chain": "0xe4ef17582f648b109ef8c19188a83aa72f35bb43"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

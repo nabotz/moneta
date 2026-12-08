@@ -1,0 +1,49 @@
+{
+ "id": "bridgebio-pharma",
+ "symbol": "bbio",
+ "name": "BridgeBio Pharma",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177934/thumb/finnhub_logo20260911-1-ebjnpt.png?1789121307",
+  "small": "https://coin-images.coingecko.com/coins/images/102177934/small/finnhub_logo20260911-1-ebjnpt.png?1789121307",
+  "large": "https://coin-images.coingecko.com/coins/images/102177934/large/finnhub_logo20260911-1-ebjnpt.png?1789121307"
+ },
+ "web_slug": "bridgebio-pharma",
+ "tokens": [
+  {
+   "id": "bridgebio-pharma-inc-rstock",
+   "symbol": "rbbio",
+   "name": "BridgeBio Pharma Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x183e63f490ef108549890f6b8e3ddc351fe3cb7d",
+    "morph-l2": "0x4ca7aaf29238095b4aa47d9857bca47a1012e24a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "bridgebio-pharma-xstock",
+   "symbol": "bbiox",
+   "name": "BridgeBio Pharma xStock",
+   "platforms": {
+    "arbitrum-one": "0x1a7ad9dc7e1dc6873c7c47504aad8c99b86ce114",
+    "binance-smart-chain": "0x1a7ad9dc7e1dc6873c7c47504aad8c99b86ce114",
+    "ethereum": "0x1a7ad9dc7e1dc6873c7c47504aad8c99b86ce114",
+    "hyperevm": "0x1a7ad9dc7e1dc6873c7c47504aad8c99b86ce114",
+    "ink": "0x1a7ad9dc7e1dc6873c7c47504aad8c99b86ce114",
+    "mantle": "0x1a7ad9dc7e1dc6873c7c47504aad8c99b86ce114",
+    "optimistic-ethereum": "0x1a7ad9dc7e1dc6873c7c47504aad8c99b86ce114",
+    "solana": "XsbJzb2V963yBoCKjRJqSLbNUeBsqy6uV4dVnCnNp4q",
+    "the-open-network": "EQA0nNWgqJp-W6prqM1wogzJfiJPzVlRLV8CBWwHGt6ML4nX",
+    "x-layer": "0x1a7ad9dc7e1dc6873c7c47504aad8c99b86ce114"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-16T13:41:20Z"
+}

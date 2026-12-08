@@ -1,0 +1,48 @@
+{
+ "id": "carpenter-technology",
+ "symbol": "crs",
+ "name": "Carpenter Technology",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177673/thumb/finnhub_logo20260911-1-ndydt9.png?1789120512",
+  "small": "https://coin-images.coingecko.com/coins/images/102177673/small/finnhub_logo20260911-1-ndydt9.png?1789120512",
+  "large": "https://coin-images.coingecko.com/coins/images/102177673/large/finnhub_logo20260911-1-ndydt9.png?1789120512"
+ },
+ "web_slug": "carpenter-technology",
+ "tokens": [
+  {
+   "id": "carpenter-technology-rstock",
+   "symbol": "rcrs",
+   "name": "Carpenter Technology Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf21a2d37632ebc7264f2d944a99d59f285d53cff"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "carpenter-technology-xstock",
+   "symbol": "crsx",
+   "name": "Carpenter Technology xStock",
+   "platforms": {
+    "arbitrum-one": "0x7fedac22a2e1369eb3d850cce752067dbb93588f",
+    "binance-smart-chain": "0x7fedac22a2e1369eb3d850cce752067dbb93588f",
+    "ethereum": "0x7fedac22a2e1369eb3d850cce752067dbb93588f",
+    "hyperevm": "0x7fedac22a2e1369eb3d850cce752067dbb93588f",
+    "ink": "0x7fedac22a2e1369eb3d850cce752067dbb93588f",
+    "optimistic-ethereum": "0x7fedac22a2e1369eb3d850cce752067dbb93588f",
+    "solana": "Xs8FjYWcxTREaUj5hv77f4M2UCreGfP7HegLvqzX56X",
+    "the-open-network": "EQCRtj8vt0PMjEUD0UVywdV7p16QoadwqSAmiy-sNw7QOaPJ",
+    "x-layer": "0x7fedac22a2e1369eb3d850cce752067dbb93588f",
+    "mantle": "0x7fedac22a2e1369eb3d850cce752067dbb93588f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-28T12:46:00Z"
+}

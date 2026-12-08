@@ -1,0 +1,150 @@
+{
+ "id": "salesforce",
+ "symbol": "crm",
+ "name": "Salesforce",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68603/thumb/crmon_160x160.png?1756129951",
+  "small": "https://coin-images.coingecko.com/coins/images/68603/small/crmon_160x160.png?1756129951",
+  "large": "https://coin-images.coingecko.com/coins/images/68603/large/crmon_160x160.png?1756129951"
+ },
+ "web_slug": "salesforce",
+ "tokens": [
+  {
+   "id": "salesforce-ondo-tokenized-stock",
+   "symbol": "crmon",
+   "name": "Salesforce (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x55720ef5b023fd043ae5f8d2e526030207978950",
+    "binance-smart-chain": "0xd04a2bb053277721a8321d7441eed5b42fdf7250",
+    "solana": "7D7ukbcnUNYt7Et5vtsDZhAy28MKu9pkHka1Hp9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "salesforce-bstocks-tokenized-stock",
+   "symbol": "crmb",
+   "name": "Salesforce (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x8c433eca1be0e2a357015602f63751c768f6f643"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "salesforce-xstock",
+   "symbol": "crmx",
+   "name": "Salesforce xStock",
+   "platforms": {
+    "arbitrum-one": "0x4a4073f2eaf299a1be22254dcd2c41727f6f54a2",
+    "binance-smart-chain": "0x4a4073f2eaf299a1be22254dcd2c41727f6f54a2",
+    "ethereum": "0x4a4073f2eaf299a1be22254dcd2c41727f6f54a2",
+    "solana": "XsczbcQ3zfcgAEt9qHQES8pxKAVG5rujPSHQEXi4kaN"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "salesforce-inc-robinhood-token",
+   "symbol": "crm",
+   "name": "Salesforce, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xd95b44124e475743a7589e68f3d74008a5536d44"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "salesforce-rstock",
+   "symbol": "rcrm",
+   "name": "Salesforce Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xcfceb3fd88fa3148cf4d96725b9ebdf077421fe9",
+    "morph-l2": "0xa097456c10769bf3aba2447a91b3c4f9a96f440c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "salesforce-dinari-tokenized-stock",
+   "symbol": "crm",
+   "name": "Salesforce (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x5a4e74e74b379dc55ca726001ae6f0b449ea29bf",
+    "base": "0x10a4aaa5ecf0518ddca2f08202de67c72ba1311e",
+    "arbitrum-one": "0x983944d227fe8f2deb9978932b2d05eeb547c6e6",
+    "avalanche": "0x0f77e2e597b9a4b8232d501a92f2c1e77eb0bb22"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "salesforce-astock",
+   "symbol": "acrm",
+   "name": "Salesforce aStock",
+   "platforms": {
+    "arbitrum-one": "0x8339d77b003589cf90f17729595afe05ad951ac5",
+    "monad": "0x8339d77b003589cf90f17729595afe05ad951ac5",
+    "ethereum": "0x8339d77b003589cf90f17729595afe05ad951ac5",
+    "base": "0x8339d77b003589cf90f17729595afe05ad951ac5",
+    "robinhood": "0x8339d77b003589cf90f17729595afe05ad951ac5",
+    "binance-smart-chain": "0x8339d77b003589cf90f17729595afe05ad951ac5"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "wrapped-salesforce-xstock",
+   "symbol": "wcrmx",
+   "name": "Wrapped Salesforce xStock",
+   "platforms": {
+    "arbitrum-one": "0xc6b6b8d50a6673c04c495e30b411da5a7adf39f5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "salesforce-stove-tokenized-stock",
+   "symbol": "crms",
+   "name": "Salesforce (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x543da28081a04a9613ec80566d6f0310992c6b3e",
+    "binance-smart-chain": "0xa223c83472a80cb71430809b8517b90e2e36b6e9"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "salesforce-inc-coinbase-tokenized-stock",
+   "symbol": "crmc",
+   "name": "Salesforce, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000006432a3a7991e718dbb"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

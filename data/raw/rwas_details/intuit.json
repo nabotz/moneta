@@ -1,0 +1,87 @@
+{
+ "id": "intuit",
+ "symbol": "intu",
+ "name": "Intuit",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68619/thumb/intuon_160x160.png?1756130237",
+  "small": "https://coin-images.coingecko.com/coins/images/68619/small/intuon_160x160.png?1756130237",
+  "large": "https://coin-images.coingecko.com/coins/images/68619/large/intuon_160x160.png?1756130237"
+ },
+ "web_slug": "intuit",
+ "tokens": [
+  {
+   "id": "intuit-ondo-tokenized-stock",
+   "symbol": "intuon",
+   "name": "Intuit (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x6cc0afd51ce4cb6920b775f3d6376ab82b9a93bb",
+    "binance-smart-chain": "0x6e3e077a6c0e3c27fd6d00b97387d9b7bd451bab",
+    "solana": "CozoH5HBTyyeYSQxHcWpGzd4Sq5XBaKzBzvTtN3ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "intuit-rstock",
+   "symbol": "rintu",
+   "name": "Intuit Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe6ba10d68455eec1a4eb19d6a2ce8e7dc90ccc27",
+    "morph-l2": "0x325e4e412d00c33491ebcee3d14e214be6349e80"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "intuit-robinhood-tokenized-stock",
+   "symbol": "intu",
+   "name": "Intuit • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x56d23bee5f41a7120170b0c603dae30128e460e9"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "intuit-xstock",
+   "symbol": "intux",
+   "name": "Intuit xStock",
+   "platforms": {
+    "arbitrum-one": "0x714b99933ba569e3982e4381990c354410f21a50",
+    "binance-smart-chain": "0x714b99933ba569e3982e4381990c354410f21a50",
+    "ethereum": "0x714b99933ba569e3982e4381990c354410f21a50",
+    "hyperevm": "0x714b99933ba569e3982e4381990c354410f21a50",
+    "ink": "0x714b99933ba569e3982e4381990c354410f21a50",
+    "optimistic-ethereum": "0x714b99933ba569e3982e4381990c354410f21a50",
+    "solana": "XsfodJMz7SyMNsSgATVDcbuMiQDqQoAiRTL1xuyHNUn",
+    "the-open-network": "EQCtXQiGF5POq5KiSk807K1If9f5CDDtJjnjc5uvDvFifvuM",
+    "x-layer": "0x714b99933ba569e3982e4381990c354410f21a50",
+    "mantle": "0x714b99933ba569e3982e4381990c354410f21a50"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "intuit-inc-coinbase-tokenized-stock",
+   "symbol": "intuc",
+   "name": "Intuit Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000989432cd85947ee845"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "kraneshares-sse-star-market-50-index-etf",
+ "symbol": "kstr",
+ "name": "KraneShares SSE STAR Market 50 Index ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179703/thumb/KSTRB.png?1792654991",
+  "small": "https://coin-images.coingecko.com/coins/images/102179703/small/KSTRB.png?1792654991",
+  "large": "https://coin-images.coingecko.com/coins/images/102179703/large/KSTRB.png?1792654991"
+ },
+ "web_slug": "kraneshares-sse-star-market-50-index-etf",
+ "tokens": [
+  {
+   "id": "kraneshares-star-market-50-etf-bstocks-tokenized-etf",
+   "symbol": "kstrb",
+   "name": "KraneShares STAR Market 50 ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x5f1668b592cdf695b0c8e643a5a0078bb94cd80c"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "kraneshares-sse-star-market-50-index-etf-rstock",
+   "symbol": "rkstr",
+   "name": "KraneShares SSE STAR Market 50 Index ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xad152d3aaa669c97b3b701f1ae2a866dbe9d3e36"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

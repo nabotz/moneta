@@ -1,0 +1,61 @@
+{
+ "id": "l3harris-technologies",
+ "symbol": "lhx",
+ "name": "L3Harris Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177482/thumb/LHX.png?1789118064",
+  "small": "https://coin-images.coingecko.com/coins/images/102177482/small/LHX.png?1789118064",
+  "large": "https://coin-images.coingecko.com/coins/images/102177482/large/LHX.png?1789118064"
+ },
+ "web_slug": "l3harris-technologies",
+ "tokens": [
+  {
+   "id": "l3harris-technologies-inc-robinhood-token",
+   "symbol": "lhx",
+   "name": "L3Harris Technologies, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x48d60243c66437c6ac3c2495be94747aed5dfe25"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "l3harris-technologies-rstock",
+   "symbol": "rlhx",
+   "name": "L3Harris Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2a0326c5e4b62d2877506a778095fd213760cbf0",
+    "morph-l2": "0x5e7a88c8a54221541362adb696eedaaede20cbc5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "l3harris-technologies-xstock",
+   "symbol": "lhxx",
+   "name": "L3Harris Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0xe4c07cd434516bca3eb7445f6ca646f877682bfc",
+    "binance-smart-chain": "0xe4c07cd434516bca3eb7445f6ca646f877682bfc",
+    "ethereum": "0xe4c07cd434516bca3eb7445f6ca646f877682bfc",
+    "hyperevm": "0xe4c07cd434516bca3eb7445f6ca646f877682bfc",
+    "ink": "0xe4c07cd434516bca3eb7445f6ca646f877682bfc",
+    "optimistic-ethereum": "0xe4c07cd434516bca3eb7445f6ca646f877682bfc",
+    "solana": "XssE4tb3kc3f5V5cRL6dsuffP9wDm915W4bAsyNf62A",
+    "the-open-network": "EQB1RK7aHKD1I4ce7TueQApLPTDua7Qt_ULV4yvrtGHfkAId",
+    "x-layer": "0xe4c07cd434516bca3eb7445f6ca646f877682bfc",
+    "mantle": "0xe4c07cd434516bca3eb7445f6ca646f877682bfc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-07T17:11:30Z"
+}

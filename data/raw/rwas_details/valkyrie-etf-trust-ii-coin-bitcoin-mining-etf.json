@@ -1,0 +1,30 @@
+{
+ "id": "valkyrie-etf-trust-ii-coin-bitcoin-mining-etf",
+ "symbol": "wgmi",
+ "name": "Valkyrie ETF Trust II Coin Bitcoin Mining ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174925/thumb/dinari-logo-green-with-margin.png?1785402583",
+  "small": "https://coin-images.coingecko.com/coins/images/102174925/small/dinari-logo-green-with-margin.png?1785402583",
+  "large": "https://coin-images.coingecko.com/coins/images/102174925/large/dinari-logo-green-with-margin.png?1785402583"
+ },
+ "web_slug": "valkyrie-etf-trust-ii-coin-bitcoin-mining-etf",
+ "tokens": [
+  {
+   "id": "valkyrie-etf-trust-ii-coin-bitcoin-mining-etf-dinari-tokenized-etf",
+   "symbol": "wgmi",
+   "name": "Valkyrie ETF Trust II Coin Bitcoin Mining ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xe125520f2c36294f1dfc25e98838b2e64f549508",
+    "base": "0xe125520f2c36294f1dfc25e98838b2e64f549508",
+    "arbitrum-one": "0x1820872e193d48f59ec1b9383da6404b58e7b803",
+    "avalanche": "0xe125520f2c36294f1dfc25e98838b2e64f549508"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:00Z"
+}

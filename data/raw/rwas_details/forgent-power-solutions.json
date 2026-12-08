@@ -1,0 +1,56 @@
+{
+ "id": "forgent-power-solutions",
+ "symbol": "fps",
+ "name": "Forgent Power Solutions",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173813/thumb/fpson_160x160.png?1781494547",
+  "small": "https://coin-images.coingecko.com/coins/images/102173813/small/fpson_160x160.png?1781494547",
+  "large": "https://coin-images.coingecko.com/coins/images/102173813/large/fpson_160x160.png?1781494547"
+ },
+ "web_slug": "forgent-power-solutions",
+ "tokens": [
+  {
+   "id": "forgent-power-solutions-ondo-tokenized",
+   "symbol": "fpson",
+   "name": "Forgent Power Solutions (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x410e7d6b6303e531753d4fbe3e50e35efbcff53c",
+    "binance-smart-chain": "0xd8daffd168651470cd5397a5d670dd5f8e4b02f5",
+    "solana": "m3XghfWMqmVE81LKLVxd1FVCKjqYAUxH8bMHGhzondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "forgent-power-solutions-forgent-corp-rstock",
+   "symbol": "rfps",
+   "name": "Forgent Power Solutions Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5ca61175e7124366cf9b635aad503489639be549",
+    "morph-l2": "0xf2068b843b1491d77b47accce2725f641922c697"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "forgent-power-solutions-stove-tokenized-stock",
+   "symbol": "fpss",
+   "name": "Forgent Power Solutions (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xfc6b4054af94839b305ca4a97b0b6d64d9b04ad1",
+    "binance-smart-chain": "0x02ef84766a08a8c0f297bb2c3ff2a034a0c071d1",
+    "pharos": "0x3c1df3aa510f4a428cb76385acddf4470b9756bc"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "the-cooper-companies",
+ "symbol": "coo",
+ "name": "The Cooper Companies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177996/thumb/finnhub_logo20260911-1-fryjpn.png?1789121500",
+  "small": "https://coin-images.coingecko.com/coins/images/102177996/small/finnhub_logo20260911-1-fryjpn.png?1789121500",
+  "large": "https://coin-images.coingecko.com/coins/images/102177996/large/finnhub_logo20260911-1-fryjpn.png?1789121500"
+ },
+ "web_slug": "the-cooper-companies",
+ "tokens": [
+  {
+   "id": "the-cooper-companies-inc-rstock",
+   "symbol": "rcoo",
+   "name": "The Cooper Companies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbda448d75136162066181c1a4fcd8aa01f1fd5bd",
+    "morph-l2": "0xc694a1ced95c39ab78979c2f4c22509640e5637e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "the-cooper-companies-xstock",
+   "symbol": "coox",
+   "name": "The Cooper Companies xStock",
+   "platforms": {
+    "arbitrum-one": "0x6655a43472c21583bd1590ab66fa670a27d7bb7e",
+    "binance-smart-chain": "0x6655a43472c21583bd1590ab66fa670a27d7bb7e",
+    "ethereum": "0x6655a43472c21583bd1590ab66fa670a27d7bb7e",
+    "hyperevm": "0x6655a43472c21583bd1590ab66fa670a27d7bb7e",
+    "ink": "0x6655a43472c21583bd1590ab66fa670a27d7bb7e",
+    "optimistic-ethereum": "0x6655a43472c21583bd1590ab66fa670a27d7bb7e",
+    "solana": "XsWetupD7QGe8e5fXsJAPHYFXFTUdYVjT44hJMsVDtY",
+    "the-open-network": "EQAUw6nkCBjYmwbD6BV0fFNcfz5Ts4qcZWLm1MSGUIanR2bM",
+    "x-layer": "0x6655a43472c21583bd1590ab66fa670a27d7bb7e",
+    "mantle": "0x6655a43472c21583bd1590ab66fa670a27d7bb7e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-07T18:17:30Z"
+}

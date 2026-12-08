@@ -1,0 +1,30 @@
+{
+ "id": "new-mountain-finance",
+ "symbol": "nmfc",
+ "name": "New Mountain Finance",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175113/thumb/dinari-logo-green-with-margin.png?1785403250",
+  "small": "https://coin-images.coingecko.com/coins/images/102175113/small/dinari-logo-green-with-margin.png?1785403250",
+  "large": "https://coin-images.coingecko.com/coins/images/102175113/large/dinari-logo-green-with-margin.png?1785403250"
+ },
+ "web_slug": "new-mountain-finance",
+ "tokens": [
+  {
+   "id": "new-mountain-finance-dinari-tokenized-stock",
+   "symbol": "nmfc",
+   "name": "New Mountain Finance (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xe8802d382718e0c2076bb10830da2cddb7b199f5",
+    "base": "0x92c81e1352a7f1e59c4df6f7a342b82d9d51b3b3",
+    "arbitrum-one": "0xf50e312c0bf6ee02a639f2a25d06f7013e492665",
+    "avalanche": "0xe8802d382718e0c2076bb10830da2cddb7b199f5"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:50Z"
+}

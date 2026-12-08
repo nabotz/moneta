@@ -1,0 +1,29 @@
+{
+ "id": "franklin-us-equity-bitcoin-drip-index-etf",
+ "symbol": "fbeq",
+ "name": "Franklin US Equity Bitcoin Drip Index ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180297/thumb/fbeqon_160x160.png?1794898433",
+  "small": "https://coin-images.coingecko.com/coins/images/102180297/small/fbeqon_160x160.png?1794898433",
+  "large": "https://coin-images.coingecko.com/coins/images/102180297/large/fbeqon_160x160.png?1794898433"
+ },
+ "web_slug": "franklin-us-equity-bitcoin-drip-index-etf",
+ "tokens": [
+  {
+   "id": "franklin-us-equity-bitcoin-drip-index-etf-ondo-tokenized-etf",
+   "symbol": "fbeqon",
+   "name": "Franklin US Equity Bitcoin DRIP Index ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x7fa8725e25b0c005a22499461aaa3f1b1c2962fe",
+    "binance-smart-chain": "0x2429a99b26630f3b71799ecc8d007390cae95273",
+    "solana": "foyZp6T4LDjUnv5fpC1syw1oCEDtqE5EtwvWnARondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T18:35:10Z"
+}

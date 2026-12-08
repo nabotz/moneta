@@ -1,0 +1,73 @@
+{
+ "id": "digitalOcean-holdings",
+ "symbol": "docn",
+ "name": "DigitalOcean Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177211/thumb/aa25972dc6862e1cad4756f9ca7b11a9.png?1789117175",
+  "small": "https://coin-images.coingecko.com/coins/images/102177211/small/aa25972dc6862e1cad4756f9ca7b11a9.png?1789117175",
+  "large": "https://coin-images.coingecko.com/coins/images/102177211/large/aa25972dc6862e1cad4756f9ca7b11a9.png?1789117175"
+ },
+ "web_slug": "digitalOcean-holdings",
+ "tokens": [
+  {
+   "id": "digitalocean-holdings-inc-robinhood-token",
+   "symbol": "docn",
+   "name": "DigitalOcean Holdings, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xc02f12b9fe9e707079ec0d546f3050d3f6c1f8bd"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "digitalocean-rstock",
+   "symbol": "rdocn",
+   "name": "DigitalOcean Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc0c671c9dfe2279d0b2a84cb54fb9fdaa4397966",
+    "morph-l2": "0x2552336a8043be06917196987d21efbbd69254d0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "digitalocean-xstock",
+   "symbol": "docnx",
+   "name": "DigitalOcean xStock",
+   "platforms": {
+    "arbitrum-one": "0xed258844f20a0162d476d98cf370508088755c29",
+    "binance-smart-chain": "0xed258844f20a0162d476d98cf370508088755c29",
+    "ethereum": "0xed258844f20a0162d476d98cf370508088755c29",
+    "hyperevm": "0xed258844f20a0162d476d98cf370508088755c29",
+    "ink": "0xed258844f20a0162d476d98cf370508088755c29",
+    "mantle": "0xed258844f20a0162d476d98cf370508088755c29",
+    "optimistic-ethereum": "0xed258844f20a0162d476d98cf370508088755c29",
+    "solana": "XsKJGRCayh5LQ6bsET8ZVip8BaRZbWmj9fjSnCcy9P6",
+    "the-open-network": "EQCdO-jz8MuLtBre5dYaMc-O6xhDOiWpzLj7uhrinL8cLQEn",
+    "x-layer": "0xed258844f20a0162d476d98cf370508088755c29"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "digitalocean-holdings-inc-coinbase-tokenized-stock",
+   "symbol": "docnc",
+   "name": "DigitalOcean Holdings, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000005befa57b9b871e737"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T09:22:00Z"
+}

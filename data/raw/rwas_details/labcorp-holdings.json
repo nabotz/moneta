@@ -1,0 +1,28 @@
+{
+ "id": "labcorp-holdings",
+ "symbol": "lh",
+ "name": "Labcorp Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177855/thumb/finnhub_logo20260911-1-4o433u.png?1789121069",
+  "small": "https://coin-images.coingecko.com/coins/images/102177855/small/finnhub_logo20260911-1-4o433u.png?1789121069",
+  "large": "https://coin-images.coingecko.com/coins/images/102177855/large/finnhub_logo20260911-1-4o433u.png?1789121069"
+ },
+ "web_slug": "labcorp-holdings",
+ "tokens": [
+  {
+   "id": "labcorp-laboratory-corporation-of-america-holdings-rstock",
+   "symbol": "rlh",
+   "name": "Labcorp Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x999ecf74e62877ac48dd731170c14e21b271384f",
+    "morph-l2": "0x39553ce1665a8816c89d5fa3148b0a10e1e20738"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T08:50:40Z"
+}

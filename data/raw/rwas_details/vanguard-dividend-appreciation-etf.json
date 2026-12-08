@@ -1,0 +1,30 @@
+{
+ "id": "vanguard-dividend-appreciation-etf",
+ "symbol": "vig",
+ "name": "Vanguard Dividend Appreciation ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175027/thumb/dinari-logo-green-with-margin.png?1785402946",
+  "small": "https://coin-images.coingecko.com/coins/images/102175027/small/dinari-logo-green-with-margin.png?1785402946",
+  "large": "https://coin-images.coingecko.com/coins/images/102175027/large/dinari-logo-green-with-margin.png?1785402946"
+ },
+ "web_slug": "vanguard-dividend-appreciation-etf",
+ "tokens": [
+  {
+   "id": "vanguard-dividend-appreciation-etf-dinari-tokenized-etf",
+   "symbol": "vig",
+   "name": "Vanguard Dividend Appreciation ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x6d9053c8834e8124193dbbca37c0bb053e3e6f20",
+    "base": "0x88a13bbbd39c141c54dabb89701213b134b00af6",
+    "arbitrum-one": "0xbfc0f411e94dd2627577caa9084c86a378fae38f",
+    "avalanche": "0x18a64b100fd50a0da9e0a9c88eb92320afdc719c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T09:00:10Z"
+}

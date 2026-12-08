@@ -1,0 +1,41 @@
+{
+ "id": "wolfspeed",
+ "symbol": "wolf",
+ "name": "Wolfspeed",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173761/thumb/wolfon_160x160.png?1781494228",
+  "small": "https://coin-images.coingecko.com/coins/images/102173761/small/wolfon_160x160.png?1781494228",
+  "large": "https://coin-images.coingecko.com/coins/images/102173761/large/wolfon_160x160.png?1781494228"
+ },
+ "web_slug": "wolfspeed",
+ "tokens": [
+  {
+   "id": "wolfspeed-ondo-tokenized",
+   "symbol": "wolfon",
+   "name": "Wolfspeed (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x995584539633f7d28757b6329a42439bd8aecede",
+    "binance-smart-chain": "0x55b56cc2cdcbc2c58668f72663be7599a46ed79f",
+    "solana": "Zfb5PTVfGa8AV6VxrTQJuP8CjMXFPMVkVVNpcAWondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "wolfspeed-inc-coinbase-tokenized-stock",
+   "symbol": "wolfc",
+   "name": "Wolfspeed, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000008df9bc22db1d7da2a5"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

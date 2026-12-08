@@ -1,0 +1,65 @@
+{
+ "id": "celsius",
+ "symbol": "celh",
+ "name": "Celsius",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177207/thumb/a201a8601844a2744cad97ff1ed7272a.png?1789117162",
+  "small": "https://coin-images.coingecko.com/coins/images/102177207/small/a201a8601844a2744cad97ff1ed7272a.png?1789117162",
+  "large": "https://coin-images.coingecko.com/coins/images/102177207/large/a201a8601844a2744cad97ff1ed7272a.png?1789117162"
+ },
+ "web_slug": "celsius",
+ "tokens": [
+  {
+   "id": "celsius-holdings-rstock",
+   "symbol": "rcelh",
+   "name": "Celsius Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc11272b0949a5c95e49c08e00523e8fb7eeb2e50",
+    "morph-l2": "0x3d19cb39e65b027edc2b29663d69c85a89b313b0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "celsius-robinhood-tokenized-stock",
+   "symbol": "celh",
+   "name": "Celsius • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x8cf07c5a878945185d327aaa6e33faa95f95e7bf"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "celsius-holdings-inc-coinbase-tokenized-stock",
+   "symbol": "celhc",
+   "name": "Celsius Holdings, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000004161b4168d03841511"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "celsius-holdings-stove-tokenized-stock",
+   "symbol": "celhs",
+   "name": "Celsius Holdings (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x21bf7e5c61e0531838d7cc7a62ab92ed3761c137",
+    "binance-smart-chain": "0x0b14d9f8a94dd56b6f6b25fc53b2e23f0afc46ac"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:40Z"
+}

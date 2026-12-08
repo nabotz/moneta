@@ -1,0 +1,100 @@
+{
+ "id": "hewlett-packard-enterprise",
+ "symbol": "hpe",
+ "name": "Hewlett Packard Enterprise",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178977/thumb/bstocks_hpeb_64.jpg?1790819748",
+  "small": "https://coin-images.coingecko.com/coins/images/102178977/small/bstocks_hpeb_64.jpg?1790819748",
+  "large": "https://coin-images.coingecko.com/coins/images/102178977/large/bstocks_hpeb_64.jpg?1790819748"
+ },
+ "web_slug": "hewlett-packard-enterprise",
+ "tokens": [
+  {
+   "id": "hewlett-packard-bstocks-tokenized-stock",
+   "symbol": "hpeb",
+   "name": "Hewlett Packard (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xd56eb30d2ea7b5866dc0066d33bbaab36f7e8860"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "hewlett-packard-enterprise-company-robinhood-token",
+   "symbol": "hpe",
+   "name": "Hewlett Packard Enterprise Company • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x59dd09d4900c2e4b5f75b7c0d4e6796fcc234cb1"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "hewlett-packard-enterprise-ondo-tokenized",
+   "symbol": "hpeon",
+   "name": "Hewlett Packard Enterprise (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xe67abca57e1504a26bd2ed209f2e0c09543fd7eb",
+    "binance-smart-chain": "0x492e678c1ea048c70edc635047cdbb87ff5362a2",
+    "solana": "axbgKgUMscTJ34DjA69kBJuf6UYq4Pzb8B8numYondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "hewlett-packard-enterprise-rstock",
+   "symbol": "rhpe",
+   "name": "Hewlett Packard Enterprise Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x30528b36af78b116897dca7d7b32e40c2126b5ec",
+    "morph-l2": "0x46d664f5eafae728fb25345ade5255a58521f827"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "hewlett-packard-enterprise-xstock",
+   "symbol": "hpex",
+   "name": "Hewlett Packard Enterprise xStock",
+   "platforms": {
+    "arbitrum-one": "0x9bcaaeab34fef9bcffc7a99c81c9bd15a2d299f1",
+    "binance-smart-chain": "0x9bcaaeab34fef9bcffc7a99c81c9bd15a2d299f1",
+    "ethereum": "0x9bcaaeab34fef9bcffc7a99c81c9bd15a2d299f1",
+    "hyperevm": "0x9bcaaeab34fef9bcffc7a99c81c9bd15a2d299f1",
+    "ink": "0x9bcaaeab34fef9bcffc7a99c81c9bd15a2d299f1",
+    "optimistic-ethereum": "0x9bcaaeab34fef9bcffc7a99c81c9bd15a2d299f1",
+    "solana": "Xszp97B7zgeyNUFkymHdxXp3Y5KTZ1rzd2bAL9TW34t",
+    "the-open-network": "EQB3BOovn0quFiJgXjrN2w0hHlC3SqSrQKPCgYiehS93wpPh",
+    "x-layer": "0x9bcaaeab34fef9bcffc7a99c81c9bd15a2d299f1",
+    "mantle": "0x9bcaaeab34fef9bcffc7a99c81c9bd15a2d299f1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "hewlett-packard-enterprise-stove-tokenized-stock",
+   "symbol": "hpes",
+   "name": "Hewlett Packard Enterprise (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x63f26a3cd8893118096edad79ae14183fa3fd955",
+    "binance-smart-chain": "0xb90619a9d0ef6f4833b74bd0523e35ab22ff18c8"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

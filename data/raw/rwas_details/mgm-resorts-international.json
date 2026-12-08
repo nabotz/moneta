@@ -1,0 +1,61 @@
+{
+ "id": "mgm-resorts-international",
+ "symbol": "mgm",
+ "name": "MGM Resorts International",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178279/thumb/MGM.png?1789233654",
+  "small": "https://coin-images.coingecko.com/coins/images/102178279/small/MGM.png?1789233654",
+  "large": "https://coin-images.coingecko.com/coins/images/102178279/large/MGM.png?1789233654"
+ },
+ "web_slug": "mgm-resorts-international",
+ "tokens": [
+  {
+   "id": "mgm-resorts-international-backpack-securities",
+   "symbol": "mgm",
+   "name": "MGM Resorts International (Backpack Securities)",
+   "platforms": {
+    "solana": "MGMuubtUEirmkhfEQdmGUh4pr7HuUdMWcZXFtpPbVJD"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "mgm-resorts-international-rstock",
+   "symbol": "rmgm",
+   "name": "MGM Resorts International Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe935c89d8b135380e7a6a4c25879c595f74d4287",
+    "morph-l2": "0x3dbc71b0d1c0adc270f56552646c7910280a96a8"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mgm-resorts-international-xstock",
+   "symbol": "mgmx",
+   "name": "MGM Resorts International xStock",
+   "platforms": {
+    "arbitrum-one": "0xd67019c50d6c26da108eb6327b100132177ceccd",
+    "binance-smart-chain": "0xd67019c50d6c26da108eb6327b100132177ceccd",
+    "ethereum": "0xd67019c50d6c26da108eb6327b100132177ceccd",
+    "hyperevm": "0xd67019c50d6c26da108eb6327b100132177ceccd",
+    "ink": "0xd67019c50d6c26da108eb6327b100132177ceccd",
+    "mantle": "0xd67019c50d6c26da108eb6327b100132177ceccd",
+    "optimistic-ethereum": "0xd67019c50d6c26da108eb6327b100132177ceccd",
+    "solana": "Xs2hW1n8cBJAKUtDxZjJtFZBaxqTwczJY6n6XY8eV4o",
+    "the-open-network": "EQBpqoeopGFXQJWCvCbHqWEfigB7gDy709tVIXgjp0GABXNk",
+    "x-layer": "0xd67019c50d6c26da108eb6327b100132177ceccd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

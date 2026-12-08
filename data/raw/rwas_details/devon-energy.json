@@ -1,0 +1,62 @@
+{
+ "id": "devon-energy",
+ "symbol": "dvn",
+ "name": "Devon Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177494/thumb/DVN.png?1789118105",
+  "small": "https://coin-images.coingecko.com/coins/images/102177494/small/DVN.png?1789118105",
+  "large": "https://coin-images.coingecko.com/coins/images/102177494/large/DVN.png?1789118105"
+ },
+ "web_slug": "devon-energy",
+ "tokens": [
+  {
+   "id": "devon-energy-rstock",
+   "symbol": "rdvn",
+   "name": "Devon Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6b25e9cdec221c9a3a555af25fae68d5f15aa109",
+    "morph-l2": "0x56958f185cde86c3d62fb578b8b562666ea8fe48"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "devon-energy-xstock",
+   "symbol": "dvnx",
+   "name": "Devon Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0x384557a6946952b37aad045b189c3c1fe9f6fb53",
+    "binance-smart-chain": "0x384557a6946952b37aad045b189c3c1fe9f6fb53",
+    "ethereum": "0x384557a6946952b37aad045b189c3c1fe9f6fb53",
+    "hyperevm": "0x384557a6946952b37aad045b189c3c1fe9f6fb53",
+    "ink": "0x384557a6946952b37aad045b189c3c1fe9f6fb53",
+    "optimistic-ethereum": "0x384557a6946952b37aad045b189c3c1fe9f6fb53",
+    "solana": "Xs8WNVWbYNsHsqEu9WTb9AazMfG7wFxFat11V6mVK1x",
+    "the-open-network": "EQCZqmPdyMKA4HXkHGJUzROAgj60awHSMXEUcuPUIDps3rSD",
+    "x-layer": "0x384557a6946952b37aad045b189c3c1fe9f6fb53",
+    "mantle": "0x384557a6946952b37aad045b189c3c1fe9f6fb53"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "devon-energy-stove-tokenized-stock",
+   "symbol": "dvns",
+   "name": "Devon Energy (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x93bbfd5d9d394bc722af4d1c39981fd7ff52c691",
+    "binance-smart-chain": "0x325464121cbd7bec42f1e11ddbbe4e741852febb"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T20:42:00Z"
+}

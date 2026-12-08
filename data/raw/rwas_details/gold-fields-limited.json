@@ -1,0 +1,28 @@
+{
+ "id": "gold-fields-limited",
+ "symbol": "gfi",
+ "name": "Gold Fields Limited",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177806/thumb/finnhub_logo20260911-1-ydiehw.png?1789120919",
+  "small": "https://coin-images.coingecko.com/coins/images/102177806/small/finnhub_logo20260911-1-ydiehw.png?1789120919",
+  "large": "https://coin-images.coingecko.com/coins/images/102177806/large/finnhub_logo20260911-1-ydiehw.png?1789120919"
+ },
+ "web_slug": "gold-fields-limited",
+ "tokens": [
+  {
+   "id": "gold-fields-limited-rstock",
+   "symbol": "rgfi",
+   "name": "Gold Fields Limited Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf86875e7594f2f4c6a92b25307c2655105a3ab7c",
+    "morph-l2": "0x85eb11043f6e9f5410e59d75d9e9eb4295b0dadc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T16:24:00Z"
+}

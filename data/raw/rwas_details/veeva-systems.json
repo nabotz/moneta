@@ -1,0 +1,49 @@
+{
+ "id": "veeva-systems",
+ "symbol": "veev",
+ "name": "Veeva Systems",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177235/thumb/7015a0f6b79067cb12b6313627e01b08.png?1789117252",
+  "small": "https://coin-images.coingecko.com/coins/images/102177235/small/7015a0f6b79067cb12b6313627e01b08.png?1789117252",
+  "large": "https://coin-images.coingecko.com/coins/images/102177235/large/7015a0f6b79067cb12b6313627e01b08.png?1789117252"
+ },
+ "web_slug": "veeva-systems",
+ "tokens": [
+  {
+   "id": "veeva-systems-rstock",
+   "symbol": "rveev",
+   "name": "Veeva Systems Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb075458c0a3175cdd9982c938bc0fbb932afd0c7",
+    "morph-l2": "0xc315945601c0f9066243f85181e28fe83cf77f4e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "veeva-systems-xstock",
+   "symbol": "veevx",
+   "name": "Veeva Systems xStock",
+   "platforms": {
+    "arbitrum-one": "0x5f07e31067e20d6f192128bd3c4aae64a8ab01dd",
+    "binance-smart-chain": "0x5f07e31067e20d6f192128bd3c4aae64a8ab01dd",
+    "ethereum": "0x5f07e31067e20d6f192128bd3c4aae64a8ab01dd",
+    "hyperevm": "0x5f07e31067e20d6f192128bd3c4aae64a8ab01dd",
+    "ink": "0x5f07e31067e20d6f192128bd3c4aae64a8ab01dd",
+    "optimistic-ethereum": "0x5f07e31067e20d6f192128bd3c4aae64a8ab01dd",
+    "solana": "XspuRH5i611hbZjGtYsiaLmhnGya23UU4jnwADWr9yV",
+    "the-open-network": "EQApDpQhY_LRtUnaMq9Xe1Y1sFKIkAT9D8iHdTMZoXEnplHF",
+    "x-layer": "0x5f07e31067e20d6f192128bd3c4aae64a8ab01dd",
+    "mantle": "0x5f07e31067e20d6f192128bd3c4aae64a8ab01dd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

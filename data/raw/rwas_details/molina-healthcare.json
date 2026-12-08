@@ -1,0 +1,28 @@
+{
+ "id": "molina-healthcare",
+ "symbol": "moh",
+ "name": "Molina Healthcare",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178043/thumb/finnhub_logo20260911-1-sho8k4.png?1789121644",
+  "small": "https://coin-images.coingecko.com/coins/images/102178043/small/finnhub_logo20260911-1-sho8k4.png?1789121644",
+  "large": "https://coin-images.coingecko.com/coins/images/102178043/large/finnhub_logo20260911-1-sho8k4.png?1789121644"
+ },
+ "web_slug": "molina-healthcare",
+ "tokens": [
+  {
+   "id": "molina-healthcare-inc-rstock",
+   "symbol": "rmoh",
+   "name": "Molina Healthcare Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0d8b78d44d08eef16f5850f3426baba1eb279005",
+    "morph-l2": "0xa47db77a22b2d1b07822908cc24ca408a7a82b4d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T17:38:30Z"
+}

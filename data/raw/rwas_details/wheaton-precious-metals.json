@@ -1,0 +1,28 @@
+{
+ "id": "wheaton-precious-metals",
+ "symbol": "wpm",
+ "name": "Wheaton Precious Metals",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177493/thumb/WPM.png?1789118101",
+  "small": "https://coin-images.coingecko.com/coins/images/102177493/small/WPM.png?1789118101",
+  "large": "https://coin-images.coingecko.com/coins/images/102177493/large/WPM.png?1789118101"
+ },
+ "web_slug": "wheaton-precious-metals",
+ "tokens": [
+  {
+   "id": "wheaton-precious-metals-rstock",
+   "symbol": "rwpm",
+   "name": "Wheaton Precious Metals Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x39f90d9c0a9a108946f1777a46413867a616e142",
+    "morph-l2": "0x5caf9260da9d1f303e4b270c36c7547c5ad3a6ad"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T10:28:40Z"
+}

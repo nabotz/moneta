@@ -1,0 +1,32 @@
+{
+ "id": "xponential-fitness",
+ "symbol": "xpof",
+ "name": "Xponential Fitness",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178341/thumb/axpof.png?1789377385",
+  "small": "https://coin-images.coingecko.com/coins/images/102178341/small/axpof.png?1789377385",
+  "large": "https://coin-images.coingecko.com/coins/images/102178341/large/axpof.png?1789377385"
+ },
+ "web_slug": "xponential-fitness",
+ "tokens": [
+  {
+   "id": "xponential-fitness-inc-astock",
+   "symbol": "axpof",
+   "name": "Xponential Fitness Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x5d04786d76a9ea0c91c6a2f25fd4922846527c4c",
+    "robinhood": "0x5d04786d76a9ea0c91c6a2f25fd4922846527c4c",
+    "base": "0x5d04786d76a9ea0c91c6a2f25fd4922846527c4c",
+    "ethereum": "0x5d04786d76a9ea0c91c6a2f25fd4922846527c4c",
+    "monad": "0x5d04786d76a9ea0c91c6a2f25fd4922846527c4c",
+    "binance-smart-chain": "0x5d04786d76a9ea0c91c6a2f25fd4922846527c4c"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:40Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "franklin-focused-growth-etf",
+ "symbol": "ffog",
+ "name": "Franklin Focused Growth ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172489/thumb/ffogon_160x160.png?1773507122",
+  "small": "https://coin-images.coingecko.com/coins/images/102172489/small/ffogon_160x160.png?1773507122",
+  "large": "https://coin-images.coingecko.com/coins/images/102172489/large/ffogon_160x160.png?1773507122"
+ },
+ "web_slug": "franklin-focused-growth-etf",
+ "tokens": [
+  {
+   "id": "franklin-focused-growth-etf-ondo-tokenized",
+   "symbol": "ffogon",
+   "name": "Franklin Focused Growth ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x70b4082f4e3f9067db9a2aa7520c77719e8626ee",
+    "binance-smart-chain": "0xea130432a9fee9ca1a7eda84028650d38bd0e232",
+    "solana": "CYAwMGyuNSDu7NpuccNwcxMNS5Bu9akxU2Jooyiondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "franklin-focused-growth-etf-rstock",
+   "symbol": "rffog",
+   "name": "Franklin Focused Growth ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3903214873283b6bef2df8313ede3d6a4300f8e3",
+    "morph-l2": "0x532962db5fe836ca64dd87762bfc8ec089bef176"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T05:00:20Z"
+}

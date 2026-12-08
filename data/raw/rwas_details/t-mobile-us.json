@@ -1,0 +1,42 @@
+{
+ "id": "t-mobile-us",
+ "symbol": "tmus",
+ "name": "T-Mobile US",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177339/thumb/TMUS.png?1789117592",
+  "small": "https://coin-images.coingecko.com/coins/images/102177339/small/TMUS.png?1789117592",
+  "large": "https://coin-images.coingecko.com/coins/images/102177339/large/TMUS.png?1789117592"
+ },
+ "web_slug": "t-mobile-us",
+ "tokens": [
+  {
+   "id": "t-mobile-us-rstock",
+   "symbol": "rtmus",
+   "name": "T-Mobile US Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x978555129b8c3efbb7f1dfa11812c45cd7cbbafc",
+    "morph-l2": "0x9397c458261f4be3ac6d7770fde49cb5546df356"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "t-mobile-us-ondo-tokenized-stock",
+   "symbol": "tmuson",
+   "name": "T-Mobile US (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xdeb3c23f93349229823a006657cfe1a6552b6340",
+    "binance-smart-chain": "0x2588f20bad92da8dcce7fac8311b5f8ab4690e43",
+    "solana": "pDY4GPJfZcNETPG7myXeafQfgJqqVkn81bMYDyfondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

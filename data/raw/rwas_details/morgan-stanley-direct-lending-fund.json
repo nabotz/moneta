@@ -1,0 +1,30 @@
+{
+ "id": "morgan-stanley-direct-lending-fund",
+ "symbol": "msdl",
+ "name": "Morgan Stanley Direct Lending Fund",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175057/thumb/dinari-logo-green-with-margin.png?1785403051",
+  "small": "https://coin-images.coingecko.com/coins/images/102175057/small/dinari-logo-green-with-margin.png?1785403051",
+  "large": "https://coin-images.coingecko.com/coins/images/102175057/large/dinari-logo-green-with-margin.png?1785403051"
+ },
+ "web_slug": "morgan-stanley-direct-lending-fund",
+ "tokens": [
+  {
+   "id": "morgan-stanley-direct-lending-fund-dinari-tokenized-stock",
+   "symbol": "msdl",
+   "name": "Morgan Stanley Direct Lending Fund (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xcc0aa2e94b81ee481d26a5424f6051947021e647",
+    "base": "0x8f8f5684d6509c955333e64ff2120b5f6c73cd4f",
+    "arbitrum-one": "0xf68095b2cf02a46ca001cc33296d7c61f79db53a",
+    "avalanche": "0xcc0aa2e94b81ee481d26a5424f6051947021e647"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T01:45:30Z"
+}

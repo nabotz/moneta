@@ -1,0 +1,102 @@
+{
+ "id": "ishares-silver-trust",
+ "symbol": "slv",
+ "name": "iShares Silver Trust",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68651/thumb/slvon_160x160.png?1756156286",
+  "small": "https://coin-images.coingecko.com/coins/images/68651/small/slvon_160x160.png?1756156286",
+  "large": "https://coin-images.coingecko.com/coins/images/68651/large/slvon_160x160.png?1756156286"
+ },
+ "web_slug": "ishares-silver-trust",
+ "tokens": [
+  {
+   "id": "ishares-silver-trust-ondo-tokenized-stock",
+   "symbol": "slvon",
+   "name": "iShares Silver Trust (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf3e4872e6a4cf365888d93b6146a2baa7348f1a4",
+    "binance-smart-chain": "0x8b872732b07be325a8803cdb480d9d20b6f8d11b",
+    "solana": "iy11ytbSGcUnrjE6Lfv78TFqxKyUESfku1FugS9ondo",
+    "hyperevm": "0xd53d98d13d93c817011645442c2e4d46e499b460"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-silver-trust-xstock",
+   "symbol": "slvx",
+   "name": "iShares Silver Trust xStock",
+   "platforms": {
+    "ethereum": "0x4833e7f4f0460f4b72a3a5879a6c9841bcc5b58b",
+    "solana": "XsxAd6okt8y1RRK6gNg7iJaqiWNiq5Md5EDf3ZrF2dm",
+    "the-open-network": "EQCSOAdQ-z0b73WkoIHKvsEW8ArnbVtRfOhPIumG5Ppt8Wm6"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "ishares-silver-trust-robinhood-tokenized-stock",
+   "symbol": "slv",
+   "name": "iShares Silver Trust • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x411efb0e7f985935daec3d4c3ebaea0d0ad7d89f"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ishares-silver-trust-rstock",
+   "symbol": "rslv",
+   "name": "iShares Silver Trust Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc3820f3a9fd36885a0a5e1a9a54aa201b0383d93",
+    "morph-l2": "0xc43ae09f24903da0bfa84b043b90ff4f80c89705"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ishares-silver-trust-dinari-tokenized-etf",
+   "symbol": "slv",
+   "name": "iShares Silver Trust (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x73aaf1c699b189b24c7e4d7f06bbe6647de1e9e0",
+    "base": "0x45ddb88a59fb834b43bfe064c7b70a714c78b6d6",
+    "arbitrum-one": "0xcc7ffe5e5b172e56eac98d9e77ab9f5436831e94",
+    "avalanche": "0x73aaf1c699b189b24c7e4d7f06bbe6647de1e9e0",
+    "hyperevm": "0x73aaf1c699b189b24c7e4d7f06bbe6647de1e9e0"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "ishares-silver-trust-astock",
+   "symbol": "aslv",
+   "name": "iShares Silver Trust aStock",
+   "platforms": {
+    "arbitrum-one": "0xa6d6d48d778539103d379a66697acc22dd7b1d3c",
+    "monad": "0xa6d6d48d778539103d379a66697acc22dd7b1d3c",
+    "ethereum": "0xa6d6d48d778539103d379a66697acc22dd7b1d3c",
+    "base": "0xa6d6d48d778539103d379a66697acc22dd7b1d3c",
+    "robinhood": "0xa6d6d48d778539103d379a66697acc22dd7b1d3c",
+    "binance-smart-chain": "0xa6d6d48d778539103d379a66697acc22dd7b1d3c"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

@@ -1,0 +1,113 @@
+{
+ "id": "applied-digital",
+ "symbol": "apld",
+ "name": "Applied Digital",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172478/thumb/apldon_160x160.png?1773506743",
+  "small": "https://coin-images.coingecko.com/coins/images/102172478/small/apldon_160x160.png?1773506743",
+  "large": "https://coin-images.coingecko.com/coins/images/102172478/large/apldon_160x160.png?1773506743"
+ },
+ "web_slug": "applied-digital",
+ "tokens": [
+  {
+   "id": "applied-digital-ondo-tokenized",
+   "symbol": "apldon",
+   "name": "Applied Digital (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x318dcb4f07c3e6ccecc12a252100fb3bf76eeb02",
+    "binance-smart-chain": "0x18de24acb876c0b8392d9c55583bb21c0355980b",
+    "solana": "B6WqvLGXdGqpw7qgxeb5EGiRZEYo2apWpQybjYuondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "applied-digital-rstock",
+   "symbol": "rapld",
+   "name": "Applied Digital Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2a5cef6c3f18c8467f8d27a0ee9fd975c3ce5804",
+    "morph-l2": "0x06ebcbf3c9bb01e26a50be2b212e77aa9f2cc3d0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "applied-digital-robinhood-tokenized-stock",
+   "symbol": "apld",
+   "name": "Applied Digital • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xb8dbf92f9741c9ac1c32115e78581f23509916fd"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "applied-digital-dinari-tokenized-stock",
+   "symbol": "apld",
+   "name": "Applied Digital (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x005b3d7a44e5bab3bd4df66fd71cc7089af5c776",
+    "base": "0x005b3d7a44e5bab3bd4df66fd71cc7089af5c776",
+    "arbitrum-one": "0x005b3d7a44e5bab3bd4df66fd71cc7089af5c776",
+    "avalanche": "0x005b3d7a44e5bab3bd4df66fd71cc7089af5c776"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "applied-digital-corporation-xstock",
+   "symbol": "apldx",
+   "name": "Applied Digital Corporation xStock",
+   "platforms": {
+    "binance-smart-chain": "0x9f7371f5b85443ee59457468ede9d244a71c08d6",
+    "ethereum": "0x9f7371f5b85443ee59457468ede9d244a71c08d6",
+    "ink": "0x9f7371f5b85443ee59457468ede9d244a71c08d6",
+    "optimistic-ethereum": "0x9f7371f5b85443ee59457468ede9d244a71c08d6",
+    "solana": "Xs2ZEuDVSQkNnXHqfqEYKVShLHpecyKfdfpEYwiHtQE",
+    "the-open-network": "EQAjc7kGD26n76tBtCxbztNNyHRn1vud2-R3_euj8A0zLH9j",
+    "x-layer": "0x9f7371f5b85443ee59457468ede9d244a71c08d6",
+    "mantle": "0x9f7371f5b85443ee59457468ede9d244a71c08d6"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "applied-digital-corporation-coinbase-tokenized-stock",
+   "symbol": "apldc",
+   "name": "Applied Digital Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000007cbdf8fa3861e51721"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "applied-digital-stove-tokenized-stock",
+   "symbol": "aplds",
+   "name": "Applied Digital (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x3d75cf806b82a86fa1074889232e7d8be7761586",
+    "binance-smart-chain": "0x06126572d868e37b5c580e87a07b9e0d8e209c83"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:40Z"
+}

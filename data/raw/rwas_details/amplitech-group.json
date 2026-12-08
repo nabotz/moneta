@@ -1,0 +1,27 @@
+{
+ "id": "amplitech-group",
+ "symbol": "ampg",
+ "name": "AmpliTech Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177695/thumb/finnhub_logo20260911-1-15nn9p.png?1789120578",
+  "small": "https://coin-images.coingecko.com/coins/images/102177695/small/finnhub_logo20260911-1-15nn9p.png?1789120578",
+  "large": "https://coin-images.coingecko.com/coins/images/102177695/large/finnhub_logo20260911-1-15nn9p.png?1789120578"
+ },
+ "web_slug": "amplitech-group",
+ "tokens": [
+  {
+   "id": "amplitech-group-rstock",
+   "symbol": "rampg",
+   "name": "AmpliTech Group Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2522ebd6ef3ce8189214a2ed420d39990be02d6d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-03T19:46:50Z"
+}

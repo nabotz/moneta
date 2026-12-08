@@ -1,0 +1,27 @@
+{
+ "id": "liquidia",
+ "symbol": "lqda",
+ "name": "Liquidia",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177694/thumb/finnhub_logo20260911-1-j04d6r.png?1789120575",
+  "small": "https://coin-images.coingecko.com/coins/images/102177694/small/finnhub_logo20260911-1-j04d6r.png?1789120575",
+  "large": "https://coin-images.coingecko.com/coins/images/102177694/large/finnhub_logo20260911-1-j04d6r.png?1789120575"
+ },
+ "web_slug": "liquidia",
+ "tokens": [
+  {
+   "id": "liquidia-rstock",
+   "symbol": "rlqda",
+   "name": "Liquidia Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb27abd21683c54c8dff5a38f281120ddd13f3cb6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-18T04:27:10Z"
+}

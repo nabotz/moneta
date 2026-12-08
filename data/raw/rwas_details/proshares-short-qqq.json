@@ -1,0 +1,42 @@
+{
+ "id": "proshares-short-qqq",
+ "symbol": "psq",
+ "name": "ProShares Short QQQ",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71459/thumb/psqon_160x160.png?1767890433",
+  "small": "https://coin-images.coingecko.com/coins/images/71459/small/psqon_160x160.png?1767890433",
+  "large": "https://coin-images.coingecko.com/coins/images/71459/large/psqon_160x160.png?1767890433"
+ },
+ "web_slug": "proshares-short-qqq",
+ "tokens": [
+  {
+   "id": "proshares-short-qqq-ondo-tokenized",
+   "symbol": "psqon",
+   "name": "ProShares Short QQQ (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x9ebd34d99cc3a45b39cafc14ad7994263fa2be56",
+    "binance-smart-chain": "0x3802dc739ef9e226f36421a9c15efa519153bbbe",
+    "solana": "qKtU9A7ij34XmtxaSzYfxCpkgAZzzFsqnUb2kW2ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "proshares-short-qqq-rstock",
+   "symbol": "rpsq",
+   "name": "ProShares Short QQQ Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0db1f239a4f49770c6786bb3a18eddf534755085",
+    "morph-l2": "0x677b9657cfa0dc749f8fd45dcad2f779b1a6504d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

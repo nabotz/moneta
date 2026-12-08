@@ -1,0 +1,40 @@
+{
+ "id": "kinross-gold",
+ "symbol": "kgc",
+ "name": "Kinross Gold",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177630/thumb/0efe79b5ee85cf2fcfbdc88abcf30ab5.png?1789118539",
+  "small": "https://coin-images.coingecko.com/coins/images/102177630/small/0efe79b5ee85cf2fcfbdc88abcf30ab5.png?1789118539",
+  "large": "https://coin-images.coingecko.com/coins/images/102177630/large/0efe79b5ee85cf2fcfbdc88abcf30ab5.png?1789118539"
+ },
+ "web_slug": "kinross-gold",
+ "tokens": [
+  {
+   "id": "kinross-gold-rstock",
+   "symbol": "rkgc",
+   "name": "Kinross Gold Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7256278c765e9d2a929045130bffeb8fa482694b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "kinross-gold-stove-tokenized-stock",
+   "symbol": "kgcs",
+   "name": "Kinross Gold (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x52aa81f3b22142b68fbbb1495d3c5b30f1eacbfa",
+    "binance-smart-chain": "0x519b93a8d358a6606965a711cad47e796d5c71f6"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T14:51:30Z"
+}

@@ -1,0 +1,138 @@
+{
+ "id": "hims-hers-health",
+ "symbol": "hims",
+ "name": "Hims & Hers Health",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68553/thumb/himson_160x160.png?1756105686",
+  "small": "https://coin-images.coingecko.com/coins/images/68553/small/himson_160x160.png?1756105686",
+  "large": "https://coin-images.coingecko.com/coins/images/68553/large/himson_160x160.png?1756105686"
+ },
+ "web_slug": "hims-hers-health",
+ "tokens": [
+  {
+   "id": "hims-hers-health-ondo-tokenized-stock",
+   "symbol": "himson",
+   "name": "Hims & Hers Health (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xca468554e5c0423ee858fe3942c9568c51fcaa79",
+    "binance-smart-chain": "0x4693f6f5ef257381a28afd0673e64d8b32d5c6ad",
+    "solana": "bdh3njeo19d2TBLAKTGvCWdSoArfVw8uZBAJHY4ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "hims-hers-health-inc-robinhood-token",
+   "symbol": "hims",
+   "name": "Hims & Hers Health, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xccee82fe024c36fa15e1005ede3e9e4787e23d09"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "hims-hers-bstocks-tokenized-stock",
+   "symbol": "himsb",
+   "name": "Hims & Hers (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xee6f4bcc88c2c8583d5a65c7d0c877b464100711"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "hims-hers-health-backpack-securities",
+   "symbol": "hims",
+   "name": "Hims & Hers Health (Backpack Securities)",
+   "platforms": {
+    "solana": "HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "hims-hers-health-inc-coinbase-tokenized-stock",
+   "symbol": "himsc",
+   "name": "Hims & Hers Health, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000043a599976181bcf336"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "hims-hers-health-rstock",
+   "symbol": "rhims",
+   "name": "Hims & Hers Health Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfcffe2634e941690d2d2095be127930ee620bb3e",
+    "morph-l2": "0x5ce5affc9108547d6adc28750fff4135f594be13"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "hims-hers-health-dinari-tokenized-stock",
+   "symbol": "hims",
+   "name": "Hims & Hers Health (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc36f40fa944aa288c781c635929167efa37f4a1f",
+    "base": "0x273bd79d47bbbdff5e6ee973570465f5f66a556f",
+    "arbitrum-one": "0xd43b7db03807fb040cf4503618202d5f51a3513b",
+    "avalanche": "0xbfb211b276788551f4531d120e0bdb5151102f69"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "hims-hers-xstock",
+   "symbol": "himsx",
+   "name": "Hims & Hers xStock",
+   "platforms": {
+    "arbitrum-one": "0x55600dfb3943a2db1a49b250e1e9114e4ad2174f",
+    "binance-smart-chain": "0x55600dfb3943a2db1a49b250e1e9114e4ad2174f",
+    "ethereum": "0x55600dfb3943a2db1a49b250e1e9114e4ad2174f",
+    "hyperevm": "0x55600dfb3943a2db1a49b250e1e9114e4ad2174f",
+    "ink": "0x55600dfb3943a2db1a49b250e1e9114e4ad2174f",
+    "optimistic-ethereum": "0x55600dfb3943a2db1a49b250e1e9114e4ad2174f",
+    "solana": "XsprHSJzwz3qmHcEf7j7WcUk6hMUL4sPLuAdWaSY1oh",
+    "the-open-network": "EQCYieHucMd0T83OI_Z-81lFpHHUqta5vt-1Nm9BRqDpm4rz",
+    "x-layer": "0x55600dfb3943a2db1a49b250e1e9114e4ad2174f",
+    "mantle": "0x55600dfb3943a2db1a49b250e1e9114e4ad2174f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "hims-hers-health-stove-tokenized-stock",
+   "symbol": "himss",
+   "name": "Hims & Hers Health (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xe968432c1e62af95f4157321791e3f32ebe97b3c"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

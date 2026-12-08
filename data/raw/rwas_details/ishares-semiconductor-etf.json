@@ -1,0 +1,102 @@
+{
+ "id": "ishares-semiconductor-etf",
+ "symbol": "soxx",
+ "name": "iShares Semiconductor ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180449/thumb/bstock.png?1795693878",
+  "small": "https://coin-images.coingecko.com/coins/images/102180449/small/bstock.png?1795693878",
+  "large": "https://coin-images.coingecko.com/coins/images/102180449/large/bstock.png?1795693878"
+ },
+ "web_slug": "ishares-semiconductor-etf",
+ "tokens": [
+  {
+   "id": "ishares-semiconductor-etf-bstocks-tokenized-etf",
+   "symbol": "soxxb",
+   "name": "iShares Semiconductor ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0xcd1e9a6d7416674347c44e7a95b1f5954540fffd"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "ishares-semiconductor-etf-ondo-tokenized",
+   "symbol": "soxxon",
+   "name": "iShares Semiconductor ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1fe2126bc05e4bb0468c4a198e930c889e1054a3",
+    "binance-smart-chain": "0x2a3cbf64c8181db4a25d41d4d7a7db9984c59dac",
+    "solana": "EN5pHc1LccUSojxb7kkyQi7v7iJN5RpDq6qz3DHondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-semiconductor-etf-rstock",
+   "symbol": "rsoxx",
+   "name": "iShares Semiconductor ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8e4ad4ee23d909aefcc50a93ff367c36881c6fc0",
+    "morph-l2": "0x9f1ca6071302b9c8d59168b5de90a2bda146e524"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ishares-semiconductor-etf-robinhood-tokenized-stock",
+   "symbol": "soxx",
+   "name": "iShares Semiconductor ETF • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x75742c18bc1f1c5c5f448f4c9d9c6f66dafaaa38"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ishares-semiconductor-etf-dinari-tokenized-etf",
+   "symbol": "soxx",
+   "name": "iShares Semiconductor ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x15f752b2054b96b3b272fc30c34aa0900a3ce264",
+    "base": "0x846ac02b11e3de779563bb1f90db7d148a7f978b",
+    "arbitrum-one": "0xc5050b23d4441f80023ec8847db0b7d1ed0868da",
+    "avalanche": "0xc6acdf4c2eac11cf6c9d988d1c6717fe5bc12177"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "ishares-semiconductor-xstock",
+   "symbol": "soxxx",
+   "name": "iShares Semiconductor xStock",
+   "platforms": {
+    "arbitrum-one": "0x7b14968d19a6c051d6613716ea71f2dade46db9c",
+    "binance-smart-chain": "0x7b14968d19a6c051d6613716ea71f2dade46db9c",
+    "ethereum": "0x7b14968d19a6c051d6613716ea71f2dade46db9c",
+    "hyperevm": "0x7b14968d19a6c051d6613716ea71f2dade46db9c",
+    "ink": "0x7b14968d19a6c051d6613716ea71f2dade46db9c",
+    "optimistic-ethereum": "0x7b14968d19a6c051d6613716ea71f2dade46db9c",
+    "solana": "XsEsHeiNZf88sABxu74TPuXbQThdaQGdzPVZUBicjtQ",
+    "the-open-network": "EQAlRmhZqHFpH2tRL0h0E49mG1rJo6DcsGW1MW_z0SZVMaMX",
+    "x-layer": "0x7b14968d19a6c051d6613716ea71f2dade46db9c",
+    "mantle": "0x7b14968d19a6c051d6613716ea71f2dade46db9c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

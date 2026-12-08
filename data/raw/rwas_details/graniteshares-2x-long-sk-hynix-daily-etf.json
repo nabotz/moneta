@@ -1,0 +1,39 @@
+{
+ "id": "graniteshares-2x-long-sk-hynix-daily-etf",
+ "symbol": "skuu",
+ "name": "GraniteShares 2x Long SK Hynix Daily ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179920/thumb/skuub.png?1793352765",
+  "small": "https://coin-images.coingecko.com/coins/images/102179920/small/skuub.png?1793352765",
+  "large": "https://coin-images.coingecko.com/coins/images/102179920/large/skuub.png?1793352765"
+ },
+ "web_slug": "graniteshares-2x-long-sk-hynix-daily-etf",
+ "tokens": [
+  {
+   "id": "graniteshares-2x-long-sk-hynix-daily-etf-bstocks-tokenized-etf",
+   "symbol": "skuub",
+   "name": "GraniteShares 2x Long SK Hynix Daily ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x97e8cfe35467d7ad6ed672d519e466200fb394d0"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "graniteshares-2x-long-sk-hynix-daily-etf-rstock",
+   "symbol": "rskuu",
+   "name": "GraniteShares 2x Long SK Hynix Daily ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x80c06e513edaa011323fbd2b0396d7edc8ca12ba"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:10Z"
+}

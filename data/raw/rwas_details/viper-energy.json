@@ -1,0 +1,49 @@
+{
+ "id": "viper-energy",
+ "symbol": "vnom",
+ "name": "Viper Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177954/thumb/finnhub_logo20260911-1-d18lku.png?1789121369",
+  "small": "https://coin-images.coingecko.com/coins/images/102177954/small/finnhub_logo20260911-1-d18lku.png?1789121369",
+  "large": "https://coin-images.coingecko.com/coins/images/102177954/large/finnhub_logo20260911-1-d18lku.png?1789121369"
+ },
+ "web_slug": "viper-energy",
+ "tokens": [
+  {
+   "id": "viper-energy-inc-rstock",
+   "symbol": "rvnom",
+   "name": "Viper Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x26148ab1dca032485317f3818ab9a4c9a21188fd",
+    "morph-l2": "0x70f7ebcc189038d4b6a71e0209766fb745aac090"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "viper-energy-xstock",
+   "symbol": "vnomx",
+   "name": "Viper Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0xf7d9260f004283c386ba5706ee035561560ffa97",
+    "binance-smart-chain": "0xf7d9260f004283c386ba5706ee035561560ffa97",
+    "ethereum": "0xf7d9260f004283c386ba5706ee035561560ffa97",
+    "hyperevm": "0xf7d9260f004283c386ba5706ee035561560ffa97",
+    "ink": "0xf7d9260f004283c386ba5706ee035561560ffa97",
+    "mantle": "0xf7d9260f004283c386ba5706ee035561560ffa97",
+    "optimistic-ethereum": "0xf7d9260f004283c386ba5706ee035561560ffa97",
+    "solana": "XsW8ts3iGPo8pxif5eFMv1Rnx6xE5Yw57Zhz2xYdhYL",
+    "the-open-network": "EQDLqQDcgLG5BZLdpYRF8Nt_PsEr-6C1CqA2CQq8DaM4eOUT",
+    "x-layer": "0xf7d9260f004283c386ba5706ee035561560ffa97"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-17T18:19:00Z"
+}

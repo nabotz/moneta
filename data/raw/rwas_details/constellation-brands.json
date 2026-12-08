@@ -1,0 +1,60 @@
+{
+ "id": "constellation-brands",
+ "symbol": "stz",
+ "name": "Constellation Brands",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177676/thumb/finnhub_logo20260911-1-tsk77p.png?1789120521",
+  "small": "https://coin-images.coingecko.com/coins/images/102177676/small/finnhub_logo20260911-1-tsk77p.png?1789120521",
+  "large": "https://coin-images.coingecko.com/coins/images/102177676/large/finnhub_logo20260911-1-tsk77p.png?1789120521"
+ },
+ "web_slug": "constellation-brands",
+ "tokens": [
+  {
+   "id": "constellation-brands-rstock",
+   "symbol": "rstz",
+   "name": "Constellation Brands Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2e2cc8e3525bb2f93343b4c6fa08b64d8816cbcb"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "constellation-brands-xstock",
+   "symbol": "stzx",
+   "name": "Constellation Brands xStock",
+   "platforms": {
+    "arbitrum-one": "0xedeacbee9c1f9c66d769c3e38a5f2b7a7d4b0420",
+    "binance-smart-chain": "0xedeacbee9c1f9c66d769c3e38a5f2b7a7d4b0420",
+    "ethereum": "0xedeacbee9c1f9c66d769c3e38a5f2b7a7d4b0420",
+    "hyperevm": "0xedeacbee9c1f9c66d769c3e38a5f2b7a7d4b0420",
+    "ink": "0xedeacbee9c1f9c66d769c3e38a5f2b7a7d4b0420",
+    "optimistic-ethereum": "0xedeacbee9c1f9c66d769c3e38a5f2b7a7d4b0420",
+    "solana": "Xs6eATub8cqKdztx4asCRFMSzMwtNqAUWiDaUPXxUtD",
+    "the-open-network": "EQAT5yckHxYPwM6414rY9-cSPxuUZUoEuWAhDOBXkLO9Oe-T",
+    "x-layer": "0xedeacbee9c1f9c66d769c3e38a5f2b7a7d4b0420",
+    "mantle": "0xedeacbee9c1f9c66d769c3e38a5f2b7a7d4b0420"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "constellation-brands-inc-coinbase-tokenized-stock",
+   "symbol": "stzc",
+   "name": "Constellation Brands, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000001ac12227a8ae0ef3ac"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-10-16T15:11:30Z"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "anduril-pre-ipo",
+ "symbol": "anduril",
+ "name": "Anduril (Pre-IPO)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/69478/thumb/anduril.png?1758715579",
+  "small": "https://coin-images.coingecko.com/coins/images/69478/small/anduril.png?1758715579",
+  "large": "https://coin-images.coingecko.com/coins/images/69478/large/anduril.png?1758715579"
+ },
+ "web_slug": "anduril-pre-ipo",
+ "tokens": [
+  {
+   "id": "anduril-prestocks-2",
+   "symbol": "anduril",
+   "name": "Anduril PreStocks",
+   "platforms": {
+    "solana": "PresTj4Yc2bAR197Er7wz4UUKSfqt6FryBEdAriBoQB"
+   },
+   "issuer_details": {
+    "id": "prestocks-ecosystem",
+    "name": "PreStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

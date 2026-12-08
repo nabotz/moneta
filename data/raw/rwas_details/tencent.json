@@ -1,0 +1,48 @@
+{
+ "id": "tencent",
+ "symbol": "700.hk",
+ "name": "Tencent",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180520/thumb/tencent.png?1796211109",
+  "small": "https://coin-images.coingecko.com/coins/images/102180520/small/tencent.png?1796211109",
+  "large": "https://coin-images.coingecko.com/coins/images/102180520/large/tencent.png?1796211109"
+ },
+ "web_slug": "tencent",
+ "tokens": [
+  {
+   "id": "tencent-bstocks-tokenized-stock",
+   "symbol": "tencentb",
+   "name": "Tencent (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x05296f8ede17a56ff900213b5a973f280f94a599"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "tencent-xstock",
+   "symbol": "tcentx",
+   "name": "Tencent xStock",
+   "platforms": {
+    "arbitrum-one": "0xfa15e42c18cf57aeef4b1bac1cee7754af7cfe42",
+    "binance-smart-chain": "0xfa15e42c18cf57aeef4b1bac1cee7754af7cfe42",
+    "ethereum": "0xfa15e42c18cf57aeef4b1bac1cee7754af7cfe42",
+    "hyperevm": "0xfa15e42c18cf57aeef4b1bac1cee7754af7cfe42",
+    "ink": "0xfa15e42c18cf57aeef4b1bac1cee7754af7cfe42",
+    "optimistic-ethereum": "0xfa15e42c18cf57aeef4b1bac1cee7754af7cfe42",
+    "solana": "XsXb7KCxcxTi6hqWfYyEe1kpTwtiCeU5TJbEz8N7RWn",
+    "the-open-network": "EQD_7Df-pmYDdipO6PP_x3G798LV12yeR-C8qgxq7nHFo4up",
+    "x-layer": "0xfa15e42c18cf57aeef4b1bac1cee7754af7cfe42",
+    "mantle": "0xfa15e42c18cf57aeef4b1bac1cee7754af7cfe42"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

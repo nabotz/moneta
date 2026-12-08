@@ -1,0 +1,49 @@
+{
+ "id": "f5",
+ "symbol": "ffiv",
+ "name": "F5",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177844/thumb/finnhub_logo20260911-1-h23uql.png?1789121035",
+  "small": "https://coin-images.coingecko.com/coins/images/102177844/small/finnhub_logo20260911-1-h23uql.png?1789121035",
+  "large": "https://coin-images.coingecko.com/coins/images/102177844/large/finnhub_logo20260911-1-h23uql.png?1789121035"
+ },
+ "web_slug": "f5",
+ "tokens": [
+  {
+   "id": "f5-inc-rstock-2",
+   "symbol": "rffiv",
+   "name": "F5 Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x724b96e9d5419cf99ff0a77a778047523b96481d",
+    "morph-l2": "0x38d9f39fd8c4f8c446a37a27e932da9fbc70602c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "f5-xstock",
+   "symbol": "ffivx",
+   "name": "F5 xStock",
+   "platforms": {
+    "arbitrum-one": "0x310e9d4efa5652e8e79a66f5563ad48b230a6024",
+    "binance-smart-chain": "0x310e9d4efa5652e8e79a66f5563ad48b230a6024",
+    "ethereum": "0x310e9d4efa5652e8e79a66f5563ad48b230a6024",
+    "hyperevm": "0x310e9d4efa5652e8e79a66f5563ad48b230a6024",
+    "ink": "0x310e9d4efa5652e8e79a66f5563ad48b230a6024",
+    "optimistic-ethereum": "0x310e9d4efa5652e8e79a66f5563ad48b230a6024",
+    "solana": "XspZSVf3tmPqV7QXqNzCjmvv11nnAtQ4n4YwPxykt3U",
+    "the-open-network": "EQBs7PpEB8ZtPyikP2y9c57ck0BAYQHbNtM7Um-dIPNG3yfb",
+    "x-layer": "0x310e9d4efa5652e8e79a66f5563ad48b230a6024",
+    "mantle": "0x310e9d4efa5652e8e79a66f5563ad48b230a6024"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T13:26:00Z"
+}

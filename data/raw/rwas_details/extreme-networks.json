@@ -1,0 +1,29 @@
+{
+ "id": "extreme-networks",
+ "symbol": "extr",
+ "name": "Extreme Networks",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173918/thumb/extron_160x160.png?1781494518",
+  "small": "https://coin-images.coingecko.com/coins/images/102173918/small/extron_160x160.png?1781494518",
+  "large": "https://coin-images.coingecko.com/coins/images/102173918/large/extron_160x160.png?1781494518"
+ },
+ "web_slug": "extreme-networks",
+ "tokens": [
+  {
+   "id": "extreme-networks-ondo-tokenized",
+   "symbol": "extron",
+   "name": "Extreme Networks (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x04c8381e17b6a9245abbf2e62c544eaee4030d1b",
+    "binance-smart-chain": "0x1eada1306df72a5607827416c1a1307d7056dfff",
+    "solana": "js1cCZRNx8ircYiQJuhBNMnsA9owr6ZLYx6z2uNondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T19:16:20Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "brookfield-asset-management",
+ "symbol": "bam",
+ "name": "Brookfield Asset Management",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177745/thumb/finnhub_logo20260911-1-cr70j5.png?1789120729",
+  "small": "https://coin-images.coingecko.com/coins/images/102177745/small/finnhub_logo20260911-1-cr70j5.png?1789120729",
+  "large": "https://coin-images.coingecko.com/coins/images/102177745/large/finnhub_logo20260911-1-cr70j5.png?1789120729"
+ },
+ "web_slug": "brookfield-asset-management",
+ "tokens": [
+  {
+   "id": "brookfield-asset-management-ltd-rstock",
+   "symbol": "rbam",
+   "name": "Brookfield Asset Management Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe6284933cbeb070838d25b694e50dec8f97b204f",
+    "morph-l2": "0x8dbc8bbeb65011c216aa471c9ea3273f4e34d672"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "brookfield-asset-management-xstock",
+   "symbol": "bamx",
+   "name": "Brookfield Asset Management xStock",
+   "platforms": {
+    "arbitrum-one": "0xd629f4cf39b225edcd94c075dd17bcf37fa2c068",
+    "binance-smart-chain": "0xd629f4cf39b225edcd94c075dd17bcf37fa2c068",
+    "ethereum": "0xd629f4cf39b225edcd94c075dd17bcf37fa2c068",
+    "hyperevm": "0xd629f4cf39b225edcd94c075dd17bcf37fa2c068",
+    "ink": "0xd629f4cf39b225edcd94c075dd17bcf37fa2c068",
+    "optimistic-ethereum": "0xd629f4cf39b225edcd94c075dd17bcf37fa2c068",
+    "solana": "XsLdXScusw7mCSATbp7bWKfyBR1RVWEEayKgRcmJ8dZ",
+    "the-open-network": "EQDb2ldpym9Nvm-ZH-UIsvnxykZ6VA9NX1YbnV6qPa_3_o8p",
+    "x-layer": "0xd629f4cf39b225edcd94c075dd17bcf37fa2c068",
+    "mantle": "0xd629f4cf39b225edcd94c075dd17bcf37fa2c068"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-06T16:59:10Z"
+}

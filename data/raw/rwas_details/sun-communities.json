@@ -1,0 +1,49 @@
+{
+ "id": "sun-communities",
+ "symbol": "sui",
+ "name": "Sun Communities",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177976/thumb/finnhub_logo20260911-1-5nquw7.png?1789121439",
+  "small": "https://coin-images.coingecko.com/coins/images/102177976/small/finnhub_logo20260911-1-5nquw7.png?1789121439",
+  "large": "https://coin-images.coingecko.com/coins/images/102177976/large/finnhub_logo20260911-1-5nquw7.png?1789121439"
+ },
+ "web_slug": "sun-communities",
+ "tokens": [
+  {
+   "id": "sun-communities-inc-rstock",
+   "symbol": "rsui",
+   "name": "Sun Communities Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4fa431d83f729ad5ba54d00d5c6f38aefc32c2b8",
+    "morph-l2": "0xbf5e24b0331b831fb2229f98a67a01816236d005"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "sun-communities-xstock",
+   "symbol": "suix",
+   "name": "Sun Communities xStock",
+   "platforms": {
+    "arbitrum-one": "0x89c87b91352e05c1a4dc917aa0790cede828c5c7",
+    "binance-smart-chain": "0x89c87b91352e05c1a4dc917aa0790cede828c5c7",
+    "ethereum": "0x89c87b91352e05c1a4dc917aa0790cede828c5c7",
+    "hyperevm": "0x89c87b91352e05c1a4dc917aa0790cede828c5c7",
+    "ink": "0x89c87b91352e05c1a4dc917aa0790cede828c5c7",
+    "optimistic-ethereum": "0x89c87b91352e05c1a4dc917aa0790cede828c5c7",
+    "solana": "XsWaSDd1S6YhQfsnTquL5ht2TGHe3mabeZ2Kvfpjsnc",
+    "the-open-network": "EQDA8lbSLSdGXNn0GYNhyhx-hoVyOZmh_WJnCm2D5YRmxmqd",
+    "x-layer": "0x89c87b91352e05c1a4dc917aa0790cede828c5c7",
+    "mantle": "0x89c87b91352e05c1a4dc917aa0790cede828c5c7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-31T20:20:40Z"
+}

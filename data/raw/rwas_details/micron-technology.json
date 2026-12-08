@@ -1,0 +1,161 @@
+{
+ "id": "micron-technology",
+ "symbol": "mu",
+ "name": "Micron Technology",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173741/thumb/micron-technology-tokenized-bStocks-mub.png?1781196189",
+  "small": "https://coin-images.coingecko.com/coins/images/102173741/small/micron-technology-tokenized-bStocks-mub.png?1781196189",
+  "large": "https://coin-images.coingecko.com/coins/images/102173741/large/micron-technology-tokenized-bStocks-mub.png?1781196189"
+ },
+ "web_slug": "micron-technology",
+ "tokens": [
+  {
+   "id": "micron-technology-bstock",
+   "symbol": "mub",
+   "name": "Micron Technology (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xcdf2f3e0fa43c47a6662a91c9e4a7c5f69762699"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "micron-technology-ondo-tokenized-stock",
+   "symbol": "muon",
+   "name": "Micron Technology (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x050362ab1072cb2ce74d74770e22a3203ad04ee5",
+    "binance-smart-chain": "0x8b6acf6041a81567f012ff6a4c6d96d5818d74bf",
+    "hyperevm": "0x0f8e33f5cdefae9c2e59de8fb61fed347046d046",
+    "solana": "Fz9edBpaURPPzpKVRR1A8PENYDEgHqwx5D5th28ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "micron-technology-rstock",
+   "symbol": "rmu",
+   "name": "Micron Technology Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x548cc634a64301a346f174071a90efa93dae4eb3",
+    "morph-l2": "0x3dc7cdda37851f31830c383df29bbe9d79d5ebfd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "micron-technology-backpack-securities",
+   "symbol": "mu",
+   "name": "Micron Technology (Backpack Securities)",
+   "platforms": {
+    "solana": "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "micron-technology-eqx-tokenized-stock",
+   "symbol": "eqmu",
+   "name": "Micron Technology (EQX Tokenized Stock)",
+   "platforms": {
+    "hyperliquid": "0x61c8a247686d0e6e2589b0b3d8a54055",
+    "hyperevm": "0x9164fd5f67fe4188ff79675182183512bc37d66d"
+   },
+   "issuer_details": {
+    "id": "eqx-ecosystem",
+    "name": "EQX SPC Ltd."
+   }
+  },
+  {
+   "id": "micron-technology-inc-coinbase-tokenized-stock",
+   "symbol": "muc",
+   "name": "Micron Technology Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000fd2f87532b90095211"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "wrapped-micron-technology-xstock",
+   "symbol": "wmux",
+   "name": "Wrapped Micron Technology xStock",
+   "platforms": {
+    "monad": "0xe2047ee3bddb5c99ae428ab83df63f8730698e30"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "micron-technology-robinhood-tokenized-stock",
+   "symbol": "mu",
+   "name": "Micron Technology • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xff080c8ce2e5feadaca0da81314ae59d232d4afd"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "micron-technology-astock",
+   "symbol": "amu",
+   "name": "Micron Technology aStock",
+   "platforms": {
+    "arbitrum-one": "0xc54ce75193a68602bc01ffd2b112da3948eb14a7",
+    "monad": "0xc54ce75193a68602bc01ffd2b112da3948eb14a7",
+    "ethereum": "0xc54ce75193a68602bc01ffd2b112da3948eb14a7",
+    "base": "0xc54ce75193a68602bc01ffd2b112da3948eb14a7",
+    "robinhood": "0xc54ce75193a68602bc01ffd2b112da3948eb14a7",
+    "binance-smart-chain": "0xc54ce75193a68602bc01ffd2b112da3948eb14a7"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "micron-technology-xstock",
+   "symbol": "mux",
+   "name": "Micron Technology xStock",
+   "platforms": {
+    "ethereum": "0xf6a873bae4ba1b304e45df52a4b7d176e1c6a8c4",
+    "solana": "XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav",
+    "hyperliquid": "0x6679db5a5be138456cf95b1fc7e870a5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "micron-technology-stove-tokenized-stock",
+   "symbol": "mus",
+   "name": "Micron Technology (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x9a140f6aa3b5899bd2b7616e15d83e33e5070f94",
+    "binance-smart-chain": "0x257a61f0178911df9ab1ca3f9735bce67efa3591",
+    "pharos": "0x6601d13e9befb91e4b141f360c10bf9e9685dc91"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:30Z"
+}

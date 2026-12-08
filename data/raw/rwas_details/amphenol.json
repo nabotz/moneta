@@ -1,0 +1,78 @@
+{
+ "id": "amphenol",
+ "symbol": "aph",
+ "name": "Amphenol",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177372/thumb/APH.png?1789117701",
+  "small": "https://coin-images.coingecko.com/coins/images/102177372/small/APH.png?1789117701",
+  "large": "https://coin-images.coingecko.com/coins/images/102177372/large/APH.png?1789117701"
+ },
+ "web_slug": "amphenol",
+ "tokens": [
+  {
+   "id": "amphenol-rstock",
+   "symbol": "raph",
+   "name": "Amphenol Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xff5dee7dd0aeec64747fd0f5503ab7645eaa9881",
+    "morph-l2": "0x4f25c3dcb37885c0149a6f6e4e108b307813c404"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "amphenol-ondo-tokenized",
+   "symbol": "aphon",
+   "name": "Amphenol (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd9c1b5df94063177cf168680b695a417919ae1ae",
+    "binance-smart-chain": "0x70afc3a600f843d2018df16b0b316e4bc9c603e9",
+    "solana": "fFTZ9Jckm2X811mdqRBS4ckMz5bRAJVjH4Jwofwondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "amphenol-dinari-tokenized-stock",
+   "symbol": "aph",
+   "name": "Amphenol (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x1de1d8ee8c42ff3231fd89d478efcfb4726540d7",
+    "base": "0x6deb2d3553aa37f23ea7e11ee3e47107a4944636",
+    "arbitrum-one": "0x84d4167dbaf2dd8a2ead40563460a9fc8f80587a",
+    "avalanche": "0xca90994a982c4919c4c948c5d8bf3da60dcfdffd"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "amphenol-xstock",
+   "symbol": "aphx",
+   "name": "Amphenol xStock",
+   "platforms": {
+    "arbitrum-one": "0x7848475161802da675c321b250e0b25658fdf96c",
+    "binance-smart-chain": "0x7848475161802da675c321b250e0b25658fdf96c",
+    "ethereum": "0x7848475161802da675c321b250e0b25658fdf96c",
+    "hyperevm": "0x7848475161802da675c321b250e0b25658fdf96c",
+    "ink": "0x7848475161802da675c321b250e0b25658fdf96c",
+    "optimistic-ethereum": "0x7848475161802da675c321b250e0b25658fdf96c",
+    "solana": "XsvqNba1k4wF5ZEZ6Nrx8AXUDkKzAFuj4HaVDEemyYH",
+    "the-open-network": "EQCBTq2pigswuS4KPCdfwCmOZpginsK-lersNfuvE3GBIT12",
+    "x-layer": "0x7848475161802da675c321b250e0b25658fdf96c",
+    "mantle": "0x7848475161802da675c321b250e0b25658fdf96c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:41:50Z"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "brookfield-renewable-corporation",
+ "symbol": "bepc",
+ "name": "Brookfield Renewable Corporation",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178037/thumb/finnhub_logo20260911-1-1edj3y.png?1789121625",
+  "small": "https://coin-images.coingecko.com/coins/images/102178037/small/finnhub_logo20260911-1-1edj3y.png?1789121625",
+  "large": "https://coin-images.coingecko.com/coins/images/102178037/large/finnhub_logo20260911-1-1edj3y.png?1789121625"
+ },
+ "web_slug": "brookfield-renewable-corporation",
+ "tokens": [
+  {
+   "id": "brookfield-renewable-corporation-rstock",
+   "symbol": "rbepc",
+   "name": "Brookfield Renewable Corporation Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x518fdf57b1259b856f1cdf569fc2259cd8b0eef2",
+    "morph-l2": "0x897ca7eb75011b4db7607f8a93f7be22aa776625"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-09-15T14:31:40Z"
+}

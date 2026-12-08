@@ -1,0 +1,57 @@
+{
+ "id": "ishares-ethereum-trust",
+ "symbol": "etha",
+ "name": "iShares Ethereum Trust",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172422/thumb/ethaon_160x160.png?1773394777",
+  "small": "https://coin-images.coingecko.com/coins/images/102172422/small/ethaon_160x160.png?1773394777",
+  "large": "https://coin-images.coingecko.com/coins/images/102172422/large/ethaon_160x160.png?1773394777"
+ },
+ "web_slug": "ishares-ethereum-trust",
+ "tokens": [
+  {
+   "id": "ishares-ethereum-trust-ondo-tokenized",
+   "symbol": "ethaon",
+   "name": "iShares Ethereum Trust (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x98284fbc11edd7540e29b896a49817bbe52ddcbd",
+    "solana": "LitNUakTges74cjDJm6HHfFNKGPdySkp3MWSYzYondo",
+    "binance-smart-chain": "0x04b16ff1f9673146f68aa5d5f57aa45adcf068e1"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-ethereum-trust-etf-rstock",
+   "symbol": "retha",
+   "name": "iShares Ethereum Trust Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3c2c9c01fca2e8595d9b6306387395eaded098ae",
+    "morph-l2": "0xaf54b8cc698448bfaa6f32c51e5342045e8c1ded"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ishares-ethereum-trust-etf-dinari-tokenized-etf",
+   "symbol": "etha",
+   "name": "iShares Ethereum Trust ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x56be37ff55b186c9be2dca186519c96425ba3bd6",
+    "base": "0xab274df53b9ca19a9bf9d389fe63c71335fd6a52",
+    "arbitrum-one": "0x37cad1518d70976245bb52aa4f34e0ba4aef6814",
+    "avalanche": "0x56be37ff55b186c9be2dca186519c96425ba3bd6"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T09:22:10Z"
+}

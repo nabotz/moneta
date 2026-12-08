@@ -1,0 +1,27 @@
+{
+ "id": "weride",
+ "symbol": "wrd",
+ "name": "WeRide",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179464/thumb/WRDc-icon-200.png?1791884725",
+  "small": "https://coin-images.coingecko.com/coins/images/102179464/small/WRDc-icon-200.png?1791884725",
+  "large": "https://coin-images.coingecko.com/coins/images/102179464/large/WRDc-icon-200.png?1791884725"
+ },
+ "web_slug": "weride",
+ "tokens": [
+  {
+   "id": "weride-inc-coinbase-tokenized-stock",
+   "symbol": "wrdc",
+   "name": "WeRide Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000e88efe88d8ade3f0da"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T04:22:00Z"
+}

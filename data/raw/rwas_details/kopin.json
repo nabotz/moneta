@@ -1,0 +1,29 @@
+{
+ "id": "kopin",
+ "symbol": "kopn",
+ "name": "Kopin",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173808/thumb/kopnon_160x160.png?1781494362",
+  "small": "https://coin-images.coingecko.com/coins/images/102173808/small/kopnon_160x160.png?1781494362",
+  "large": "https://coin-images.coingecko.com/coins/images/102173808/large/kopnon_160x160.png?1781494362"
+ },
+ "web_slug": "kopin",
+ "tokens": [
+  {
+   "id": "kopin-ondo-tokenized",
+   "symbol": "kopnon",
+   "name": "Kopin (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd569ff7f1560f71874bc52d4728fb2921e3dce05",
+    "binance-smart-chain": "0xed5615c5280e897241b9e4f019562a581cd49390",
+    "solana": "eSu547weHVErV8nax42PyJzPT8JodhBfXLDp5vyondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T15:00:10Z"
+}

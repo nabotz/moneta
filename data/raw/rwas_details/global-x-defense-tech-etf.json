@@ -1,0 +1,29 @@
+{
+ "id": "global-x-defense-tech-etf",
+ "symbol": "shld",
+ "name": "Global X Defense Tech ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173849/thumb/shldon_160x160.png?1781494634",
+  "small": "https://coin-images.coingecko.com/coins/images/102173849/small/shldon_160x160.png?1781494634",
+  "large": "https://coin-images.coingecko.com/coins/images/102173849/large/shldon_160x160.png?1781494634"
+ },
+ "web_slug": "global-x-defense-tech-etf",
+ "tokens": [
+  {
+   "id": "global-x-defense-tech-etf-ondo-tokenized",
+   "symbol": "shldon",
+   "name": "Global X Defense Tech ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xfb4aa24c9c4e65f82d57d268da8a65a0de0dc43b",
+    "binance-smart-chain": "0xe5ca1585c6053ee891027fd0a2548cb3b27d7f01",
+    "solana": "siVse6kjZb9ihaXHaqoG3mhHyTPEnNCkvSDTheoondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

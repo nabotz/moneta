@@ -1,0 +1,73 @@
+{
+ "id": "openai-pre-ipo",
+ "symbol": "openai",
+ "name": "OpenAI (Pre-IPO)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173503/thumb/preopaireal.png?1779848125",
+  "small": "https://coin-images.coingecko.com/coins/images/102173503/small/preopaireal.png?1779848125",
+  "large": "https://coin-images.coingecko.com/coins/images/102173503/large/preopaireal.png?1779848125"
+ },
+ "web_slug": "openai-pre-ipo",
+ "tokens": [
+  {
+   "id": "openai-republic-pre-ipo",
+   "symbol": "preopai",
+   "name": "OpenAI (Republic Pre-IPO)",
+   "platforms": {
+    "solana": "8jo8yuaQj2t48rKKUy5V7txxVihDo1Ayb2HvuBwSisS3"
+   },
+   "issuer_details": {
+    "id": "republic-tokenized-pre-ipo-assets",
+    "name": "Republic"
+   }
+  },
+  {
+   "id": "openai-ondo-private-market-note",
+   "symbol": "opaipon",
+   "name": "OpenAI (Ondo Private Market Note)",
+   "platforms": {
+    "ethereum": "0x1201dcfc7c0b2ce46c7604bf104234ab42a56bbd"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "openai-prestocks-2",
+   "symbol": "openai",
+   "name": "OpenAI PreStocks",
+   "platforms": {
+    "solana": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF"
+   },
+   "issuer_details": {
+    "id": "prestocks-ecosystem",
+    "name": "PreStocks"
+   }
+  },
+  {
+   "id": "openai-tessera-pre-ipo",
+   "symbol": "topenai",
+   "name": "OpenAI (Tessera Pre-IPO)",
+   "platforms": {
+    "solana": "oPAiAikWTaFj9RYoRFD35ccfwhnMcB3ThgBZRHSkjTZ"
+   },
+   "issuer_details": {
+    "id": "tessera-tokenized-pre-ipo-assets",
+    "name": "Tessera Tokenized Pre-IPO Assets"
+   }
+  },
+  {
+   "id": "openai-gate-pre-ipo",
+   "symbol": "openai",
+   "name": "OpenAI (Gate Pre-IPO)",
+   "platforms": {},
+   "issuer_details": {
+    "id": "gate-ecosystem",
+    "name": "Gate"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:30Z"
+}

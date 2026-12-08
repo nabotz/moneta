@@ -1,0 +1,29 @@
+{
+ "id": "fuelcell-energy",
+ "symbol": "fcel",
+ "name": "FuelCell Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173801/thumb/fcelon_160x160.png?1781494342",
+  "small": "https://coin-images.coingecko.com/coins/images/102173801/small/fcelon_160x160.png?1781494342",
+  "large": "https://coin-images.coingecko.com/coins/images/102173801/large/fcelon_160x160.png?1781494342"
+ },
+ "web_slug": "fuelcell-energy",
+ "tokens": [
+  {
+   "id": "fuelcell-energy-ondo-tokenized",
+   "symbol": "fcelon",
+   "name": "FuelCell Energy (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb71c4ebb4edbad867290206239c19dbb59ed55e1",
+    "binance-smart-chain": "0x47bfe4921bd74c66c6b0c35c517abdfb5e3bafb3",
+    "solana": "dYDS22uTX8CtiyixnXY9fMVGAkxbemVAjbCaWVbondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

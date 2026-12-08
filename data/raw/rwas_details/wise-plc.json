@@ -1,0 +1,28 @@
+{
+ "id": "wise-plc",
+ "symbol": "wse",
+ "name": "Wise plc",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178038/thumb/finnhub_logo20260911-1-r4r7nm.png?1789121628",
+  "small": "https://coin-images.coingecko.com/coins/images/102178038/small/finnhub_logo20260911-1-r4r7nm.png?1789121628",
+  "large": "https://coin-images.coingecko.com/coins/images/102178038/large/finnhub_logo20260911-1-r4r7nm.png?1789121628"
+ },
+ "web_slug": "wise-plc",
+ "tokens": [
+  {
+   "id": "wise-plc-rstock",
+   "symbol": "rwse",
+   "name": "Wise plc Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd4ee957cd78376e5914377542029dd58d4abd2b9",
+    "morph-l2": "0xf60b7c027b2f29aa1e298c4e3741c81cd4b09583"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-13T01:15:40Z"
+}

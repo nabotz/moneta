@@ -1,0 +1,69 @@
+{
+ "id": "booking",
+ "symbol": "bkng",
+ "name": "Booking",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175031/thumb/dinari-logo-green-with-margin.png?1785402960",
+  "small": "https://coin-images.coingecko.com/coins/images/102175031/small/dinari-logo-green-with-margin.png?1785402960",
+  "large": "https://coin-images.coingecko.com/coins/images/102175031/large/dinari-logo-green-with-margin.png?1785402960"
+ },
+ "web_slug": "booking",
+ "tokens": [
+  {
+   "id": "booking-holdings-dinari-tokenized-stock",
+   "symbol": "bkng",
+   "name": "Booking Holdings (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x9bd2fab0a55c129b3a926d000c66b2ccd77d4f8d",
+    "base": "0xce3512446206252b8e4cb08e062a936301752220",
+    "arbitrum-one": "0x5ade59a34c9fc42be1b6aa023680213f78e4e3cf",
+    "avalanche": "0x3d14d01c8ba177e6e8bcd923f9cb75323913c112"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "booking-holdings-rstock",
+   "symbol": "rbkng",
+   "name": "Booking Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x792f5c85256c02c0f95babc49794d670a9a66a57",
+    "morph-l2": "0xd767012661c5c8a490ebc9696f36ae8ae9b4395e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "booking-xstock",
+   "symbol": "bkngx",
+   "name": "Booking xStock",
+   "platforms": {
+    "ethereum": "0xa8a25db6cf17fa097f1dbbc9c841892456898ff3",
+    "solana": "XseQvfvuDT3KHKiwPNW1gcjfHbFjEMVTV5NJzDdNQmu"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "booking-holdings-stove-tokenized-stock",
+   "symbol": "bkngs",
+   "name": "Booking Holdings (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x735c2c0c7ebb9bbf0ccee7b227f80a957b6e861c",
+    "binance-smart-chain": "0xb911d4fb72a97bf7afab20434ef72eaf9c878149"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:40Z"
+}

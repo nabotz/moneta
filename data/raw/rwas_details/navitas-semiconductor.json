@@ -1,0 +1,53 @@
+{
+ "id": "navitas-semiconductor",
+ "symbol": "nvts",
+ "name": "Navitas Semiconductor",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173878/thumb/nvtson_160x160.png?1781494403",
+  "small": "https://coin-images.coingecko.com/coins/images/102173878/small/nvtson_160x160.png?1781494403",
+  "large": "https://coin-images.coingecko.com/coins/images/102173878/large/nvtson_160x160.png?1781494403"
+ },
+ "web_slug": "navitas-semiconductor",
+ "tokens": [
+  {
+   "id": "navitas-semiconductor-ondo-tokenized",
+   "symbol": "nvtson",
+   "name": "Navitas Semiconductor (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x2d9fc6c5dd136658ab6190f356ae3186c4daa7d5",
+    "binance-smart-chain": "0xb56b7c2f9988448790b0f78697f405ab5e8597e6",
+    "solana": "fXXYmrdSAwVmtNo1ZwrkxVep7BxTsusGzmUZJSPondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "navitas-semiconductor-robinhood-tokenized-stock",
+   "symbol": "nvts",
+   "name": "Navitas Semiconductor • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xbe6702d7b70315376dc48a3293f24f0982f86386"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "navitas-semiconductor-corporation-coinbase-tokenized-stock",
+   "symbol": "nvtsc",
+   "name": "Navitas Semiconductor Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000002a0ec8f8861ce98983"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

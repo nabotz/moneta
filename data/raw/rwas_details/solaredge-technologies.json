@@ -1,0 +1,42 @@
+{
+ "id": "solaredge-technologies",
+ "symbol": "sedg",
+ "name": "SolarEdge Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172442/thumb/sedgon_160x160.png?1773419776",
+  "small": "https://coin-images.coingecko.com/coins/images/102172442/small/sedgon_160x160.png?1773419776",
+  "large": "https://coin-images.coingecko.com/coins/images/102172442/large/sedgon_160x160.png?1773419776"
+ },
+ "web_slug": "solaredge-technologies",
+ "tokens": [
+  {
+   "id": "solaredge-technologies-ondo-tokenized",
+   "symbol": "sedgon",
+   "name": "SolarEdge Technologies (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x8e82a0d7347329703fb6c6a745b1c2b3abb1658c",
+    "binance-smart-chain": "0x8755c5c39b1aa9053a83ac731242a2cf4d04b0fe",
+    "solana": "EAwP9LGNjTkQ2YeKE6CGKqBYtrJ6APFvRe7KCMmondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "solaredge-technologies-rstock",
+   "symbol": "rsedg",
+   "name": "SolarEdge Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1453fb331b4cfadd7ac5558e80a09712b3623837",
+    "morph-l2": "0x37528aa61241a6174dd67256640b65a4453d49ba"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

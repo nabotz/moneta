@@ -1,0 +1,81 @@
+{
+ "id": "constellation-energy",
+ "symbol": "ceg",
+ "name": "Constellation Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71575/thumb/cegon_160x160.webp?1768404796",
+  "small": "https://coin-images.coingecko.com/coins/images/71575/small/cegon_160x160.webp?1768404796",
+  "large": "https://coin-images.coingecko.com/coins/images/71575/large/cegon_160x160.webp?1768404796"
+ },
+ "web_slug": "constellation-energy",
+ "tokens": [
+  {
+   "id": "constellation-energy-ondo-tokenized-stock",
+   "symbol": "cegon",
+   "name": "Constellation Energy (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x060505527c83e8bfeb9b4ff08248b82e688800f1",
+    "binance-smart-chain": "0x65d84f0990b7394209d591380c2952c83d778aa3",
+    "solana": "7NWHifsBnn9DimUeNnsHdEXkTZhXmJTiXxcCngBondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "constellation-energy-corporation-xstock",
+   "symbol": "cegx",
+   "name": "Constellation Energy Corporation xStock",
+   "platforms": {
+    "ethereum": "0x7636244bab612264e1b2dfd4ba6e26d0311b1eb7",
+    "solana": "Xssu2cDLdZXZYrq17frTVrb3meumRCAzEf7pXyxoWVN",
+    "ink": "0x7636244bab612264e1b2dfd4ba6e26d0311b1eb7",
+    "the-open-network": "EQBo_AHjWr03UpnU9WMgzLpN-RQH2iK0ZwXZR6aNXF9DTANw"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "constellation-energy-corporation-robinhood-token",
+   "symbol": "ceg",
+   "name": "Constellation Energy Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xae517a2903e68bd929dfd15be875f8369d53e94a"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "constellation-energy-rstock",
+   "symbol": "rceg",
+   "name": "Constellation Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4f80c685167ca4ea978cce6fd28af43963067a8a",
+    "morph-l2": "0x8ec3ffb015e5eca20f0f38bb0e14a747d614bd36"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "constellation-energy-st0x-tokenized-stock",
+   "symbol": "wtceg",
+   "name": "Constellation Energy (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0x3af952888cd89dad3e8af67cf4b7e740b36829c3"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

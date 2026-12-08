@@ -1,0 +1,49 @@
+{
+ "id": "msci",
+ "symbol": "msci",
+ "name": "MSCI",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177519/thumb/MSCI.png?1789118187",
+  "small": "https://coin-images.coingecko.com/coins/images/102177519/small/MSCI.png?1789118187",
+  "large": "https://coin-images.coingecko.com/coins/images/102177519/large/MSCI.png?1789118187"
+ },
+ "web_slug": "msci",
+ "tokens": [
+  {
+   "id": "msci-inc-rstock",
+   "symbol": "rmsci",
+   "name": "MSCI Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5ce2469fdacda30ffba5c9ae8d132cd08f7ad772",
+    "morph-l2": "0xba311b9e324ff7dff39ce6b5ded9d589dd3f0882"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "msci-xstock",
+   "symbol": "mscix",
+   "name": "MSCI xStock",
+   "platforms": {
+    "arbitrum-one": "0x9b58e45c3177e3466f57ef73e265ad98ac40f823",
+    "binance-smart-chain": "0x9b58e45c3177e3466f57ef73e265ad98ac40f823",
+    "ethereum": "0x9b58e45c3177e3466f57ef73e265ad98ac40f823",
+    "hyperevm": "0x9b58e45c3177e3466f57ef73e265ad98ac40f823",
+    "ink": "0x9b58e45c3177e3466f57ef73e265ad98ac40f823",
+    "optimistic-ethereum": "0x9b58e45c3177e3466f57ef73e265ad98ac40f823",
+    "solana": "Xs4BPW5YU7RsXMmCt6CyDphWH3YLtyaXDXEzZDmj33G",
+    "the-open-network": "EQCe8MmHuWldy9nqo1mRqi59znYR_s4K2Q3Sx9zO6FOIKDXJ",
+    "x-layer": "0x9b58e45c3177e3466f57ef73e265ad98ac40f823",
+    "mantle": "0x9b58e45c3177e3466f57ef73e265ad98ac40f823"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:40Z"
+}

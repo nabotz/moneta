@@ -1,0 +1,44 @@
+{
+ "id": "serve-robotics",
+ "symbol": "serv",
+ "name": "Serve Robotics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178352/thumb/serve.png?1789383427",
+  "small": "https://coin-images.coingecko.com/coins/images/102178352/small/serve.png?1789383427",
+  "large": "https://coin-images.coingecko.com/coins/images/102178352/large/serve.png?1789383427"
+ },
+ "web_slug": "serve-robotics",
+ "tokens": [
+  {
+   "id": "serve-robotics-inc-astock",
+   "symbol": "aserv",
+   "name": "Serve Robotics Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x1076356059c5fe9fad3a053c4c84a32efd116274",
+    "robinhood": "0x1076356059c5fe9fad3a053c4c84a32efd116274",
+    "base": "0x1076356059c5fe9fad3a053c4c84a32efd116274",
+    "ethereum": "0x1076356059c5fe9fad3a053c4c84a32efd116274",
+    "monad": "0x1076356059c5fe9fad3a053c4c84a32efd116274",
+    "binance-smart-chain": "0x1076356059c5fe9fad3a053c4c84a32efd116274"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "serve-robotics-inc-coinbase-tokenized-stock",
+   "symbol": "servc",
+   "name": "Serve Robotics Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000001a114de6d32433f3c0"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:40Z"
+}

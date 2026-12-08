@@ -1,0 +1,27 @@
+{
+ "id": "leverage-shares-2x-short-spacex-daily-etf",
+ "symbol": "sspc",
+ "name": "Leverage Shares 2X Short SpaceX Daily ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177531/thumb/57b4e3c59a252e4099f6fd763fadcce3.png?1789118228",
+  "small": "https://coin-images.coingecko.com/coins/images/102177531/small/57b4e3c59a252e4099f6fd763fadcce3.png?1789118228",
+  "large": "https://coin-images.coingecko.com/coins/images/102177531/large/57b4e3c59a252e4099f6fd763fadcce3.png?1789118228"
+ },
+ "web_slug": "leverage-shares-2x-short-spacex-daily-etf",
+ "tokens": [
+  {
+   "id": "leverage-shares-2x-short-spacex-daily-etf-rstock",
+   "symbol": "rsspc",
+   "name": "Leverage Shares 2X Short SpaceX Daily ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa8af3173cb3bf3aad0ebef0f273dec7303c7ab38"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:30Z"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "lincoln-electric",
+ "symbol": "leco",
+ "name": "Lincoln Electric",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173811/thumb/lecoon_160x160.png?1781494541",
+  "small": "https://coin-images.coingecko.com/coins/images/102173811/small/lecoon_160x160.png?1781494541",
+  "large": "https://coin-images.coingecko.com/coins/images/102173811/large/lecoon_160x160.png?1781494541"
+ },
+ "web_slug": "lincoln-electric",
+ "tokens": [
+  {
+   "id": "lincoln-electric-ondo-tokenized",
+   "symbol": "lecoon",
+   "name": "Lincoln Electric (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd62c0bf1e1dd6f4fee1b3d042a9e479ad1fb1bcb",
+    "binance-smart-chain": "0x43807bf4ce06f4fbb4fa8deac37bf274aea324da",
+    "solana": "kmppRwWb2odH6D4JWj8Lq9WshMyyUeCYssWQFhiondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "lincoln-electric-xstock",
+   "symbol": "lecox",
+   "name": "Lincoln Electric xStock",
+   "platforms": {
+    "arbitrum-one": "0xfcd20501af3268360625431aa677c2c8607a1067",
+    "binance-smart-chain": "0xfcd20501af3268360625431aa677c2c8607a1067",
+    "ethereum": "0xfcd20501af3268360625431aa677c2c8607a1067",
+    "hyperevm": "0xfcd20501af3268360625431aa677c2c8607a1067",
+    "ink": "0xfcd20501af3268360625431aa677c2c8607a1067",
+    "optimistic-ethereum": "0xfcd20501af3268360625431aa677c2c8607a1067",
+    "solana": "Xs7wdJdbcu1oR36AvumDgFLPiHmhpF9GEHQT6h16zAf",
+    "the-open-network": "EQCkfJLisI1XGY5_Fcrtl69BI1PWXpnZ_XOWM1SANoy60WAW",
+    "x-layer": "0xfcd20501af3268360625431aa677c2c8607a1067",
+    "mantle": "0xfcd20501af3268360625431aa677c2c8607a1067"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "lincoln-electric-holdings-inc-rstock",
+   "symbol": "rleco",
+   "name": "Lincoln Electric Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x496b0c595e2b34bd36ce11465a8dbbbb13bd2516",
+    "morph-l2": "0x00ae4f125e879039d461cce32857e225fd1f9439"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T05:02:20Z"
+}

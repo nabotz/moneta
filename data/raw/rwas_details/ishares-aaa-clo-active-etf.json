@@ -1,0 +1,58 @@
+{
+ "id": "ishares-aaa-clo-active-etf",
+ "symbol": "cloa",
+ "name": "iShares AAA CLO Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71578/thumb/cloaon_160x160.webp?1768405146",
+  "small": "https://coin-images.coingecko.com/coins/images/71578/small/cloaon_160x160.webp?1768405146",
+  "large": "https://coin-images.coingecko.com/coins/images/71578/large/cloaon_160x160.webp?1768405146"
+ },
+ "web_slug": "ishares-aaa-clo-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-aaa-clo-active-etf-ondo-tokenized-stock",
+   "symbol": "cloaon",
+   "name": "iShares AAA CLO Active ETF (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8cefd49b703de9c0486d9bf6cb559f0895268ee8",
+    "binance-smart-chain": "0x4ef383f521e803863a33fca8f3f861e53ef9ef9b",
+    "solana": "t71FyTYHVkPAb5g48adDHmkVxXYbUuP2eq6jDZLondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "blackrock-etf-trust-ii-ishares-aaa-clo-active-etf-dinari-tokenized-etf",
+   "symbol": "cloa",
+   "name": "BlackRock ETF Trust II iShares AAA CLO Active ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x5fa77434c3d3664a66b121c26e06d54db61611ca",
+    "base": "0x5fa77434c3d3664a66b121c26e06d54db61611ca",
+    "arbitrum-one": "0x5fa77434c3d3664a66b121c26e06d54db61611ca",
+    "avalanche": "0x5fa77434c3d3664a66b121c26e06d54db61611ca",
+    "hyperevm": "0x5fa77434c3d3664a66b121c26e06d54db61611ca"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "ishares-aaa-clo-active-etf-rstock",
+   "symbol": "rcloa",
+   "name": "iShares AAA CLO Active ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3e3e2f04ce986872f59ab6b0502f0e0d6f16942c",
+    "morph-l2": "0x6e5a8737f82854e73d42bf2e998995653fd1d187"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T05:00:30Z"
+}

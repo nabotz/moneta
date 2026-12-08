@@ -1,0 +1,54 @@
+{
+ "id": "sellas-life-sciences-group",
+ "symbol": "sls",
+ "name": "Sellas Life Sciences Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175008/thumb/dinari-logo-green-with-margin.png?1785402878",
+  "small": "https://coin-images.coingecko.com/coins/images/102175008/small/dinari-logo-green-with-margin.png?1785402878",
+  "large": "https://coin-images.coingecko.com/coins/images/102175008/large/dinari-logo-green-with-margin.png?1785402878"
+ },
+ "web_slug": "sellas-life-sciences-group",
+ "tokens": [
+  {
+   "id": "sellas-life-sciences-group-dinari-tokenized-stock",
+   "symbol": "sls",
+   "name": "Sellas Life Sciences Group (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x425d441366481c8cb57fcbab5b1487058f4b7789",
+    "base": "0xeb5d81a49d798955c95345accfa063ba17071764",
+    "arbitrum-one": "0x10a5f1b37067c8a43720ea2454cf9392966bffea",
+    "avalanche": "0x2aa93be7b88708c87be469ab892691f5aded4db4"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "sellas-life-sciences-group-inc-robinhood-token",
+   "symbol": "sls",
+   "name": "SELLAS Life Sciences Group, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x285b231728c7e4333799183df1094d775246a535"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "sellas-life-sciences-group-inc-coinbase-tokenized-stock",
+   "symbol": "slsc",
+   "name": "SELLAS Life Sciences Group, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000000c431e2a7c0ce7ea31"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-06T09:51:30Z"
+}

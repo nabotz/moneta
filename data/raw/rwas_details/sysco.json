@@ -1,0 +1,48 @@
+{
+ "id": "sysco",
+ "symbol": "syy",
+ "name": "Sysco",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177593/thumb/a78b2593721e3997b511d3e068840e37.png?1789118425",
+  "small": "https://coin-images.coingecko.com/coins/images/102177593/small/a78b2593721e3997b511d3e068840e37.png?1789118425",
+  "large": "https://coin-images.coingecko.com/coins/images/102177593/large/a78b2593721e3997b511d3e068840e37.png?1789118425"
+ },
+ "web_slug": "sysco",
+ "tokens": [
+  {
+   "id": "sysco-corp-rstock",
+   "symbol": "rsyy",
+   "name": "Sysco Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8466465e7a332f1ebb28d9be5f074e13b141621d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "sysco-xstock",
+   "symbol": "syyx",
+   "name": "Sysco xStock",
+   "platforms": {
+    "arbitrum-one": "0x27ff2d53a2d8bc9a28adfa24c9e05c2fd415b7e1",
+    "binance-smart-chain": "0x27ff2d53a2d8bc9a28adfa24c9e05c2fd415b7e1",
+    "ethereum": "0x27ff2d53a2d8bc9a28adfa24c9e05c2fd415b7e1",
+    "hyperevm": "0x27ff2d53a2d8bc9a28adfa24c9e05c2fd415b7e1",
+    "ink": "0x27ff2d53a2d8bc9a28adfa24c9e05c2fd415b7e1",
+    "optimistic-ethereum": "0x27ff2d53a2d8bc9a28adfa24c9e05c2fd415b7e1",
+    "solana": "XszobR4az4oYsssmwsFov326662q84g7UPXzRgrGvfS",
+    "the-open-network": "EQCV4x8J8bDZAVAuOflg9_INq82dnNoUEAdXgw8H1vafvifQ",
+    "x-layer": "0x27ff2d53a2d8bc9a28adfa24c9e05c2fd415b7e1",
+    "mantle": "0x27ff2d53a2d8bc9a28adfa24c9e05c2fd415b7e1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-20T14:34:40Z"
+}

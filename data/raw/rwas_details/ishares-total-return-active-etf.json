@@ -1,0 +1,29 @@
+{
+ "id": "ishares-total-return-active-etf",
+ "symbol": "brtr",
+ "name": "iShares Total Return Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173889/thumb/brtron_160x160.png?1781494432",
+  "small": "https://coin-images.coingecko.com/coins/images/102173889/small/brtron_160x160.png?1781494432",
+  "large": "https://coin-images.coingecko.com/coins/images/102173889/large/brtron_160x160.png?1781494432"
+ },
+ "web_slug": "ishares-total-return-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-total-return-active-etf-ondo-tokenized",
+   "symbol": "brtron",
+   "name": "iShares Total Return Active ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x3d45d340a30f49f036142e5e4d8993b9ad4e3f9a",
+    "binance-smart-chain": "0x463196cc72cbad2d1ac1896cde0766bfbbd64443",
+    "solana": "gPwmyo4BM4qgYYCTVgA4eJmzsnYNVMUJYBecYkCondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

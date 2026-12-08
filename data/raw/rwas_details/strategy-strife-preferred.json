@@ -1,0 +1,30 @@
+{
+ "id": "strategy-strife-preferred",
+ "symbol": "strf",
+ "name": "Strategy Strife Preferred",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175137/thumb/dinari-logo-green-with-margin.png?1785403335",
+  "small": "https://coin-images.coingecko.com/coins/images/102175137/small/dinari-logo-green-with-margin.png?1785403335",
+  "large": "https://coin-images.coingecko.com/coins/images/102175137/large/dinari-logo-green-with-margin.png?1785403335"
+ },
+ "web_slug": "strategy-strife-preferred",
+ "tokens": [
+  {
+   "id": "strategy-strife-preferred-dinari-tokenized-stock",
+   "symbol": "strf",
+   "name": "Strategy Strife Preferred (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x5eb9bfb2d152ca1b7af2979fbec625133e329417",
+    "base": "0x8936145946e1b97eca9d9713f58e1a1721e77e14",
+    "arbitrum-one": "0x6f00c3503368af730b9eef55e9f7feefae7ef9c2",
+    "avalanche": "0xa940cad10eb6769bf09bfa569b5712690db3d446"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

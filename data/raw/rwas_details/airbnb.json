@@ -1,0 +1,88 @@
+{
+ "id": "airbnb",
+ "symbol": "abnb",
+ "name": "Airbnb",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68565/thumb/abnbon_160x160.png?1756106088",
+  "small": "https://coin-images.coingecko.com/coins/images/68565/small/abnbon_160x160.png?1756106088",
+  "large": "https://coin-images.coingecko.com/coins/images/68565/large/abnbon_160x160.png?1756106088"
+ },
+ "web_slug": "airbnb",
+ "tokens": [
+  {
+   "id": "airbnb-ondo-tokenized-stock",
+   "symbol": "abnbon",
+   "name": "Airbnb (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xb035c3d5083bdc80074f380aebc9fcb68aba0a28",
+    "binance-smart-chain": "0xef80743f78d98fc2b47a2253b293152ce8b879ba",
+    "solana": "128qNYovdGv2YqayErcJgU7gDwbNVX1VuoxbtWz8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "airbnb-rstock",
+   "symbol": "rabnb",
+   "name": "Airbnb Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf6e17746aa392d659eb4d4ffdc5b86f2b02397a7",
+    "morph-l2": "0xb966cede91220a9f670763168817f965e6909f9d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "airbnb-xstock",
+   "symbol": "abnbx",
+   "name": "Airbnb xStock",
+   "platforms": {
+    "arbitrum-one": "0xc1566b43ee3d9f507c75435c5eea81de7e7515f3",
+    "mantle": "0xc1566b43ee3d9f507c75435c5eea81de7e7515f3",
+    "binance-smart-chain": "0xc1566b43ee3d9f507c75435c5eea81de7e7515f3",
+    "ethereum": "0xc1566b43ee3d9f507c75435c5eea81de7e7515f3",
+    "hyperevm": "0xc1566b43ee3d9f507c75435c5eea81de7e7515f3",
+    "ink": "0xc1566b43ee3d9f507c75435c5eea81de7e7515f3",
+    "optimistic-ethereum": "0xc1566b43ee3d9f507c75435c5eea81de7e7515f3",
+    "solana": "XscSc1zjbVizEnhCzzehJ9fzztm3WRKdn9pjmriKDuN",
+    "the-open-network": "EQAVcYgsbbGFhGn-rGUAVCShJUcBy0_qSu62lEgIqrGTL0vN",
+    "x-layer": "0xc1566b43ee3d9f507c75435c5eea81de7e7515f3"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "airbnb-inc-coinbase-tokenized-stock",
+   "symbol": "abnbc",
+   "name": "Airbnb, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000045beafafbe0dc7664"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "airbnb-stove-tokenized-stock",
+   "symbol": "abnbs",
+   "name": "Airbnb (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x232981dae490fbbec78d55c2d7f1a733759d9dee",
+    "binance-smart-chain": "0xe863a5e44e8303eb4624a950880528f2d53fec11"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

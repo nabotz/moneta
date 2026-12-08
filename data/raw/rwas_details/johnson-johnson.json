@@ -1,0 +1,122 @@
+{
+ "id": "johnson-johnson",
+ "symbol": "jnj",
+ "name": "Johnson & Johnson",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55620/thumb/Ticker_JNJ__Company_Name_johnson-johnson__size_200x200_2x.png?1746861691",
+  "small": "https://coin-images.coingecko.com/coins/images/55620/small/Ticker_JNJ__Company_Name_johnson-johnson__size_200x200_2x.png?1746861691",
+  "large": "https://coin-images.coingecko.com/coins/images/55620/large/Ticker_JNJ__Company_Name_johnson-johnson__size_200x200_2x.png?1746861691"
+ },
+ "web_slug": "johnson-johnson",
+ "tokens": [
+  {
+   "id": "johnson-johnson-xstock",
+   "symbol": "jnjx",
+   "name": "Johnson & Johnson xStock",
+   "platforms": {
+    "arbitrum-one": "0xdb0482cfad4789798623e64b15eeba01b16e917c",
+    "ethereum": "0xdb0482cfad4789798623e64b15eeba01b16e917c",
+    "binance-smart-chain": "0xdb0482cfad4789798623e64b15eeba01b16e917c",
+    "mantle": "0xdb0482cfad4789798623e64b15eeba01b16e917c",
+    "solana": "XsGVi5eo1Dh2zUpic4qACcjuWGjNv8GCt3dm5XcX6Dn",
+    "the-open-network": "EQAk3GT-G1fD3P3VKOGfcxsSyPHawr8GHFoOOgOrNRp55SC-"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "johnson-johnson-robinhood-token",
+   "symbol": "jnj",
+   "name": "Johnson & Johnson • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x03dfbbe0ac4e7bcdafd08ed41a400326b77d8c80"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "johnson-johnson-backpack-securities",
+   "symbol": "jnj",
+   "name": "Johnson & Johnson (Backpack Securities)",
+   "platforms": {
+    "solana": "JNJg1znKdF712Phe7L7z52AATAvEjEytBdN2w8Lnh1Y"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "johnson-johnson-ondo-tokenized-stock",
+   "symbol": "jnjon",
+   "name": "Johnson & Johnson (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xdd0e1e6162666a210905ffe8d368661b313c00e9",
+    "binance-smart-chain": "0xd1f799cb9f5d0a02951b0755beced6c43882712f",
+    "solana": "KUXt7LzHWSQXp5eyqMZRxWjAP6yM8BUh4LRHwiwondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "johnson-johnson-dinari-tokenized-stock",
+   "symbol": "jnj",
+   "name": "Johnson & Johnson (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x97e4db79d2924f1c5ce2a821e7d5b111f9925e70",
+    "base": "0xab754c3998ba88e789329f250d90ea35fc87aea6",
+    "arbitrum-one": "0x50e2b96f958133cbda56d1a62d156e812fe97828",
+    "avalanche": "0x6e60710690274a39cd53c0b1591a56e4dbdb9285"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "johnson-johnson-rstock",
+   "symbol": "rjnj",
+   "name": "Johnson & Johnson Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8fcd49a3019d52fe0d58e680a0a023e233ef2894",
+    "morph-l2": "0x2f5f46ee0027ee6bc070afb10c8a95eeea75e1dd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "wrapped-johnson-johnson-xstock",
+   "symbol": "wjnjx",
+   "name": "Wrapped Johnson & Johnson xStock",
+   "platforms": {
+    "arbitrum-one": "0xcdb53a7cba9ec6d55dfe8f58bd6772826722d7bd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "johnson-johnson-coinbase-tokenized-stock",
+   "symbol": "jnjc",
+   "name": "Johnson & Johnson (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000090658e3f9b29e2f5c2"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

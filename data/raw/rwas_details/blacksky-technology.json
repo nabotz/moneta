@@ -1,0 +1,28 @@
+{
+ "id": "blacksky-technology",
+ "symbol": "bksy",
+ "name": "BlackSky Technology",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177204/thumb/45f730ed58da0c15440c77f849e60b54.png?1789117153",
+  "small": "https://coin-images.coingecko.com/coins/images/102177204/small/45f730ed58da0c15440c77f849e60b54.png?1789117153",
+  "large": "https://coin-images.coingecko.com/coins/images/102177204/large/45f730ed58da0c15440c77f849e60b54.png?1789117153"
+ },
+ "web_slug": "blacksky-technology",
+ "tokens": [
+  {
+   "id": "blacksky-technology-rstock",
+   "symbol": "rbksy",
+   "name": "BlackSky Technology Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9260782e7b8e3a391d1e8d777f7a33acb064072d",
+    "morph-l2": "0x21d40f807d0af61dd96325c2b7d06bcb3b3f8418"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T16:07:50Z"
+}

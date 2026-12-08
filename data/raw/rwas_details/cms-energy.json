@@ -1,0 +1,48 @@
+{
+ "id": "cms-energy",
+ "symbol": "cms",
+ "name": "CMS Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177689/thumb/finnhub_logo20260911-1-kuldim.png?1789120560",
+  "small": "https://coin-images.coingecko.com/coins/images/102177689/small/finnhub_logo20260911-1-kuldim.png?1789120560",
+  "large": "https://coin-images.coingecko.com/coins/images/102177689/large/finnhub_logo20260911-1-kuldim.png?1789120560"
+ },
+ "web_slug": "cms-energy",
+ "tokens": [
+  {
+   "id": "cms-energy-rstock",
+   "symbol": "rcms",
+   "name": "CMS Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x70722bd85bd674f542f0baceae6a9ec361d0a71d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cms-energy-xstock",
+   "symbol": "cmsx",
+   "name": "CMS Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0xd7c595a1c093bd21284e1acc036f37cdd429e536",
+    "binance-smart-chain": "0xd7c595a1c093bd21284e1acc036f37cdd429e536",
+    "ethereum": "0xd7c595a1c093bd21284e1acc036f37cdd429e536",
+    "hyperevm": "0xd7c595a1c093bd21284e1acc036f37cdd429e536",
+    "ink": "0xd7c595a1c093bd21284e1acc036f37cdd429e536",
+    "optimistic-ethereum": "0xd7c595a1c093bd21284e1acc036f37cdd429e536",
+    "solana": "Xs6Udev3M1atxRjjXCjAg24BdjYuLs6Qj7eTh7XjEjW",
+    "the-open-network": "EQCfR2j8lwhpNrrN9H7WfikcOnc0HdO0FwUGjNvuoiGnBNV7",
+    "x-layer": "0xd7c595a1c093bd21284e1acc036f37cdd429e536",
+    "mantle": "0xd7c595a1c093bd21284e1acc036f37cdd429e536"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-25T13:40:40Z"
+}

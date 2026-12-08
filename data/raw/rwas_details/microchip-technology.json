@@ -1,0 +1,62 @@
+{
+ "id": "microchip-technology",
+ "symbol": "mchp",
+ "name": "Microchip Technology",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177504/thumb/MCHP.png?1789118138",
+  "small": "https://coin-images.coingecko.com/coins/images/102177504/small/MCHP.png?1789118138",
+  "large": "https://coin-images.coingecko.com/coins/images/102177504/large/MCHP.png?1789118138"
+ },
+ "web_slug": "microchip-technology",
+ "tokens": [
+  {
+   "id": "microchip-technology-rstock",
+   "symbol": "rmchp",
+   "name": "Microchip Technology Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x75f93d95da04d5c7e2972968c6e98123bc5ce6a3",
+    "morph-l2": "0xb17c2c19c75c792d344502b91c784ad307bd3271"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "microchip-technology-xstock",
+   "symbol": "mchpx",
+   "name": "Microchip Technology xStock",
+   "platforms": {
+    "arbitrum-one": "0xc943e8d7c75ed4ab4e3f52df0f0573b83df5f046",
+    "binance-smart-chain": "0xc943e8d7c75ed4ab4e3f52df0f0573b83df5f046",
+    "ethereum": "0xc943e8d7c75ed4ab4e3f52df0f0573b83df5f046",
+    "hyperevm": "0xc943e8d7c75ed4ab4e3f52df0f0573b83df5f046",
+    "ink": "0xc943e8d7c75ed4ab4e3f52df0f0573b83df5f046",
+    "optimistic-ethereum": "0xc943e8d7c75ed4ab4e3f52df0f0573b83df5f046",
+    "solana": "Xs9GioXYhWaR1Pt7HLiNRgkHynWdPPWcdZWdUCHkZNj",
+    "the-open-network": "EQClrwNwm7B3TRc6zjMBCvmhONZgqm2mBLbvvmpN0vyTQNLN",
+    "x-layer": "0xc943e8d7c75ed4ab4e3f52df0f0573b83df5f046",
+    "mantle": "0xc943e8d7c75ed4ab4e3f52df0f0573b83df5f046"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "microchip-technology-stove-tokenized-stock",
+   "symbol": "mchps",
+   "name": "Microchip Technology (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x3ef4c8e22a3442a6d9870ab5eb89c0db027d74f2",
+    "binance-smart-chain": "0x4cc6791a4e099ce6bc5d3469586c9f4156f71a87"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

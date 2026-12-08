@@ -1,0 +1,63 @@
+{
+ "id": "talen-energy",
+ "symbol": "tln",
+ "name": "Talen Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71582/thumb/tlnon_160x160.webp?1768405587",
+  "small": "https://coin-images.coingecko.com/coins/images/71582/small/tlnon_160x160.webp?1768405587",
+  "large": "https://coin-images.coingecko.com/coins/images/71582/large/tlnon_160x160.webp?1768405587"
+ },
+ "web_slug": "talen-energy",
+ "tokens": [
+  {
+   "id": "talen-energy-ondo-tokenized-stock",
+   "symbol": "tlnon",
+   "name": "Talen Energy (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc80c91bc6215e1333ea98314b8671d6e26c58470",
+    "binance-smart-chain": "0xbbe4dfe7a349fb72aec6f52d5cd9bdd78ae8f313",
+    "solana": "RTb54gpqAx6RpLAHRGnqQ3ciQ845CHqhg21ZzEJondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "talen-energy-rstock",
+   "symbol": "rtln",
+   "name": "Talen Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf5de8683e342d8f50c3d10b2d4eac4e07aa4475b",
+    "morph-l2": "0x33f72ea3f323065b880b979713fc83e130072f44"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "talen-energy-xstock",
+   "symbol": "tlnx",
+   "name": "Talen Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0xc5f341f934a35d5d086930586f2d75e1ed2939ff",
+    "binance-smart-chain": "0xc5f341f934a35d5d086930586f2d75e1ed2939ff",
+    "ethereum": "0xc5f341f934a35d5d086930586f2d75e1ed2939ff",
+    "hyperevm": "0xc5f341f934a35d5d086930586f2d75e1ed2939ff",
+    "ink": "0xc5f341f934a35d5d086930586f2d75e1ed2939ff",
+    "optimistic-ethereum": "0xc5f341f934a35d5d086930586f2d75e1ed2939ff",
+    "solana": "Xs8yLZVjsYmQ5Tu4e5JDVQeo4cbRRDCVERgtSGJFn3q",
+    "the-open-network": "EQCQcrh53aMHcixiTeBbaxrI0fkCxWLa2g3litGH5Izh8nW6",
+    "x-layer": "0xc5f341f934a35d5d086930586f2d75e1ed2939ff",
+    "mantle": "0xc5f341f934a35d5d086930586f2d75e1ed2939ff"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "poet-technologies",
+ "symbol": "poet",
+ "name": "POET Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177702/thumb/finnhub_logo20260911-1-thb91v.png?1789120600",
+  "small": "https://coin-images.coingecko.com/coins/images/102177702/small/finnhub_logo20260911-1-thb91v.png?1789120600",
+  "large": "https://coin-images.coingecko.com/coins/images/102177702/large/finnhub_logo20260911-1-thb91v.png?1789120600"
+ },
+ "web_slug": "poet-technologies",
+ "tokens": [
+  {
+   "id": "poet-technologies-rstock",
+   "symbol": "rpoet",
+   "name": "POET Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x79ccacc14f7fde321a6fd696acbcfeba84dfd089"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "poet-technologies-robinhood-tokenized-stock",
+   "symbol": "poet",
+   "name": "POET Technologies • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xcf6b2d875361be807eafa57458c80f28521f9333"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

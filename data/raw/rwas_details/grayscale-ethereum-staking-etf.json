@@ -1,0 +1,30 @@
+{
+ "id": "grayscale-ethereum-staking-etf",
+ "symbol": "ethe",
+ "name": "Grayscale Ethereum Staking ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174961/thumb/dinari-logo-green-with-margin.png?1785402710",
+  "small": "https://coin-images.coingecko.com/coins/images/102174961/small/dinari-logo-green-with-margin.png?1785402710",
+  "large": "https://coin-images.coingecko.com/coins/images/102174961/large/dinari-logo-green-with-margin.png?1785402710"
+ },
+ "web_slug": "grayscale-ethereum-staking-etf",
+ "tokens": [
+  {
+   "id": "grayscale-ethereum-staking-etf-dinari-tokenized-etf",
+   "symbol": "ethe",
+   "name": "Grayscale Ethereum Staking ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x4e4016eb5014468f3dba5883c70f9997026ea11e",
+    "base": "0x5aa9bd9364cc3644bb7f35f092283dae7fd17e11",
+    "arbitrum-one": "0x4cb894d1a5fc353ec18ba50cb087b88f6f73121f",
+    "avalanche": "0x796f2ff606af9d6a6a83955bbf8936bfc7a83042"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-17T15:52:30Z"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "nokia",
+ "symbol": "nok",
+ "name": "Nokia",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174585/thumb/nokb-bstocks.png?1784149016",
+  "small": "https://coin-images.coingecko.com/coins/images/102174585/small/nokb-bstocks.png?1784149016",
+  "large": "https://coin-images.coingecko.com/coins/images/102174585/large/nokb-bstocks.png?1784149016"
+ },
+ "web_slug": "nokia",
+ "tokens": [
+  {
+   "id": "nokia-bstocks-tokenized-stock",
+   "symbol": "nokb",
+   "name": "Nokia (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x7c4d7a180d737dd5a70d8065a90e6746a69c37ea"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "nokia-rstock",
+   "symbol": "rnok",
+   "name": "Nokia Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd6b02ba503474bc02f09d6dfbcce73a0bf97462e",
+    "morph-l2": "0x0a9bd3550a2cd6b2e83715a2a68e463475d41b81"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "nokia-ondo-tokenized",
+   "symbol": "nokon",
+   "name": "Nokia (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x01e7eaf05be1d0c2d1834fc65080188376026d07",
+    "binance-smart-chain": "0xe9518cb0010c717db69001f1418eff9e97330137",
+    "solana": "amE2ANm5dyG6RTkJHdtzvWcuR8ChBZCEm5Jiqwdondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "nokia-corporation-coinbase-tokenized-stock",
+   "symbol": "nokc",
+   "name": "Nokia Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000005ac674f707e357409c"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

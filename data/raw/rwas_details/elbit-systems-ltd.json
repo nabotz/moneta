@@ -1,0 +1,28 @@
+{
+ "id": "elbit-systems-ltd",
+ "symbol": "eslt",
+ "name": "Elbit Systems Ltd",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177793/thumb/finnhub_logo20260911-1-fusx90.png?1789120876",
+  "small": "https://coin-images.coingecko.com/coins/images/102177793/small/finnhub_logo20260911-1-fusx90.png?1789120876",
+  "large": "https://coin-images.coingecko.com/coins/images/102177793/large/finnhub_logo20260911-1-fusx90.png?1789120876"
+ },
+ "web_slug": "elbit-systems-ltd",
+ "tokens": [
+  {
+   "id": "elbit-systems-ltd-rstock",
+   "symbol": "reslt",
+   "name": "Elbit Systems Ltd Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb018d3e95f6b2cc2e93903046705a941dfae648b",
+    "morph-l2": "0x332b0a4488e86f354aea7afdfe5ff20b455a1b9d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-03T14:57:50Z"
+}

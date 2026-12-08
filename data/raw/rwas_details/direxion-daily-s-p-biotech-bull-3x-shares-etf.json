@@ -1,0 +1,28 @@
+{
+ "id": "direxion-daily-s-p-biotech-bull-3x-shares-etf",
+ "symbol": "labu",
+ "name": "Direxion Daily S&P Biotech Bull 3x Shares ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177172/thumb/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117052",
+  "small": "https://coin-images.coingecko.com/coins/images/102177172/small/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117052",
+  "large": "https://coin-images.coingecko.com/coins/images/102177172/large/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117052"
+ },
+ "web_slug": "direxion-daily-s-p-biotech-bull-3x-shares-etf",
+ "tokens": [
+  {
+   "id": "direxion-daily-s-p-biotech-bull-3x-shares-etf-rstock",
+   "symbol": "rlabu",
+   "name": "Direxion Daily S&P Biotech Bull 3x Shares ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf0392bfe6d427fcaaeb7803df5fde3166be6110c",
+    "morph-l2": "0xb927906a42bf11895047da1adaf43f1689be4903"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T19:53:30Z"
+}

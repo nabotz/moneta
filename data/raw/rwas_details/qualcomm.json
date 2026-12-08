@@ -1,0 +1,112 @@
+{
+ "id": "qualcomm",
+ "symbol": "qcom",
+ "name": "Qualcomm",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174371/thumb/qcomb-bstocks.png?1783454170",
+  "small": "https://coin-images.coingecko.com/coins/images/102174371/small/qcomb-bstocks.png?1783454170",
+  "large": "https://coin-images.coingecko.com/coins/images/102174371/large/qcomb-bstocks.png?1783454170"
+ },
+ "web_slug": "qualcomm",
+ "tokens": [
+  {
+   "id": "qualcomm-bstocks-tokenized-stock",
+   "symbol": "qcomb",
+   "name": "Qualcomm (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x5f7a56e877b9130608bf8be962621011182fefe1"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "qualcomm-ondo-tokenized-stock",
+   "symbol": "qcomon",
+   "name": "Qualcomm (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xe3419710c1f77d44b4dab02316d3f048818c4e59",
+    "binance-smart-chain": "0xfbd4d681c92ead6af0e49950c8b2e47eeacbb2db",
+    "solana": "hrmX7MV5hifoaBVjnrdpz698yABxrbBNAcWtWo9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "qualcomm-rstock",
+   "symbol": "rqcom",
+   "name": "Qualcomm Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9382ed4f9024ee0dd3d48fbd474b2735b8e2dbba",
+    "morph-l2": "0xc809971d09c3f8ba9ba26dcc633a1309b56fc908"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "qualcomm-robinhood-tokenized-stock",
+   "symbol": "qcom",
+   "name": "Qualcomm • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x0f17206447090e464c277571124dd2688e48aea9"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "qualcomm-xstock",
+   "symbol": "qcomx",
+   "name": "Qualcomm xStock",
+   "platforms": {
+    "arbitrum-one": "0x2d73ed3b4f20bd8f9abe92786740ba79e9fa0ef6",
+    "binance-smart-chain": "0x2d73ed3b4f20bd8f9abe92786740ba79e9fa0ef6",
+    "ethereum": "0x2d73ed3b4f20bd8f9abe92786740ba79e9fa0ef6",
+    "hyperevm": "0x2d73ed3b4f20bd8f9abe92786740ba79e9fa0ef6",
+    "ink": "0x2d73ed3b4f20bd8f9abe92786740ba79e9fa0ef6",
+    "optimistic-ethereum": "0x2d73ed3b4f20bd8f9abe92786740ba79e9fa0ef6",
+    "solana": "XsUUG8bjFN2KvzLTpzavvEKdAjMAeLTZiTeAQJ9uhvB",
+    "the-open-network": "EQD5fLRUmBvmTjFKP-w1p7WHVvbU6-xwbE-hoqbZdsi3To2R",
+    "x-layer": "0x2d73ed3b4f20bd8f9abe92786740ba79e9fa0ef6",
+    "mantle": "0x2d73ed3b4f20bd8f9abe92786740ba79e9fa0ef6"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "qualcomm-stove-tokenized-stock",
+   "symbol": "qcoms",
+   "name": "Qualcomm (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x55a90d44cbe48a43a49edb50b3fcb5677aaf18e7",
+    "binance-smart-chain": "0x3606c3175f151aa9699c54021a441470c66d81bc"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "qualcomm-incorporated-coinbase-tokenized-stock",
+   "symbol": "qcomc",
+   "name": "Qualcomm Incorporated (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000005672d78eff30d24665"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

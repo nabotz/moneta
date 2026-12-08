@@ -1,0 +1,27 @@
+{
+ "id": "palatin-technologies",
+ "symbol": "ptn",
+ "name": "Palatin Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176689/thumb/PTN.png?1788502660",
+  "small": "https://coin-images.coingecko.com/coins/images/102176689/small/PTN.png?1788502660",
+  "large": "https://coin-images.coingecko.com/coins/images/102176689/large/PTN.png?1788502660"
+ },
+ "web_slug": "palatin-technologies",
+ "tokens": [
+  {
+   "id": "palatin-technologies-inc-common-stock-backpack-securities",
+   "symbol": "ptn",
+   "name": "Palatin Technologies, Inc. Common Stock (Backpack Securities)",
+   "platforms": {
+    "solana": "PTNzAfFAB4LvoUQEUUGrFMyUoRLExMYjH6CcfyQfsVP"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

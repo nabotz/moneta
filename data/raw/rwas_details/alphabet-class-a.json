@@ -1,0 +1,195 @@
+{
+ "id": "alphabet-class-a",
+ "symbol": "googl",
+ "name": "Alphabet Class A",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174363/thumb/googlb-bstocks.png?1783451303",
+  "small": "https://coin-images.coingecko.com/coins/images/102174363/small/googlb-bstocks.png?1783451303",
+  "large": "https://coin-images.coingecko.com/coins/images/102174363/large/googlb-bstocks.png?1783451303"
+ },
+ "web_slug": "alphabet-class-a",
+ "tokens": [
+  {
+   "id": "alphabet-bstocks-tokenized-stock",
+   "symbol": "googlb",
+   "name": "Alphabet (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x3f53de71c126bdabae20f9cd64848d317f6c3238"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "alphabet-xstock",
+   "symbol": "googlx",
+   "name": "Alphabet xStock",
+   "platforms": {
+    "arbitrum-one": "0xe92f673ca36c5e2efd2de7628f815f84807e803f",
+    "mantle": "0xe92f673ca36c5e2efd2de7628f815f84807e803f",
+    "ethereum": "0xe92f673ca36c5e2efd2de7628f815f84807e803f",
+    "binance-smart-chain": "0xe92f673ca36c5e2efd2de7628f815f84807e803f",
+    "solana": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+    "the-open-network": "EQALwJzXnxFjckNsurCi9O2kVg_0b1KdtjOSfvOedlY37iZc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "alphabet-class-a-ondo-tokenized-stock",
+   "symbol": "googlon",
+   "name": "Alphabet Class A (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xba47214edd2bb43099611b208f75e4b42fdcfedc",
+    "binance-smart-chain": "0x091fc7778e6932d4009b087b191d1ee3bac5729a",
+    "hyperevm": "0x4d34798f18eb747f7225663f0553ea2d880cf75d",
+    "solana": "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo",
+    "robinhood": "0xe10cc5f0cd0c90322ebeb33e7757b2c9090146dc"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "alphabet-rstock",
+   "symbol": "rgoogl",
+   "name": "Alphabet Class A Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xca1942edeb697a85af98ef8c74c4910fe9587afb",
+    "morph-l2": "0x8b2601d03d4e1b678e3ce87ed4ea507145ff872a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "alphabet-coinbase-tokenized-stock",
+   "symbol": "googlc",
+   "name": "Alphabet (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000002d0ba3164cc74f58b7"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "alphabet-class-a-robinhood-tokenized-stock",
+   "symbol": "googl",
+   "name": "Alphabet Class A • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "alphabet-class-a-eqx-tokenized-stock",
+   "symbol": "eqgoog",
+   "name": "Alphabet Class A (EQX Tokenized Stock)",
+   "platforms": {
+    "hyperliquid": "0xb91b6d60d85d9c7d85d2d0d96898612b",
+    "hyperevm": "0x4720b40c89ff3a74c6be8ea34cf40fae5eaced79"
+   },
+   "issuer_details": {
+    "id": "eqx-ecosystem",
+    "name": "EQX SPC Ltd."
+   }
+  },
+  {
+   "id": "wrapped-alphabet-xstock",
+   "symbol": "wgooglx",
+   "name": "Wrapped Alphabet xStock",
+   "platforms": {
+    "arbitrum-one": "0x1630f08370917e79df0b7572395a5e907508bbbc",
+    "x-layer": "0xf8c5308f80e459bb53d9ebe689854d9cbb2caa6f",
+    "mantle": "0x1630f08370917e79df0b7572395a5e907508bbbc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "alphabet-backpack-securities",
+   "symbol": "googl",
+   "name": "Alphabet (Backpack Securities)",
+   "platforms": {
+    "solana": "GooGLMvZtJZXHdNZy95RUrAMCCKxV6ghK3qE5ddBgVm5"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "alphabet-dinari-tokenized-stock",
+   "symbol": "googl",
+   "name": "Alphabet (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x12dd3f826cf73e30203476b2988bcaefcc3ac68c",
+    "base": "0x1a4dfa04a5c8f85ecad6ffd3c211051f8a43e280",
+    "arbitrum-one": "0x8e50d11a54cff859b202b7fe5225353be0646410",
+    "avalanche": "0x7024f993a0781169e064346396c5f6139dc6d98a",
+    "hyperevm": "0x7024f993a0781169e064346396c5f6139dc6d98a"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "alphabet-class-a-securitize-tokenized-stock",
+   "symbol": "googl",
+   "name": "Alphabet Class A (Securitize Tokenized Stock)",
+   "platforms": {
+    "solana": "2qXFRgxeYUkc19JBAzRvZZReAhVTWFd31m9qM2C3a2GK"
+   },
+   "issuer_details": {
+    "id": "securitize-ecosystem",
+    "name": "Securitize"
+   }
+  },
+  {
+   "id": "alphabet-astock",
+   "symbol": "agoogl",
+   "name": "Alphabet aStock",
+   "platforms": {
+    "arbitrum-one": "0xbde676cdf5564ef64ccd8555aa9b56867d8d1ad5",
+    "monad": "0xbde676cdf5564ef64ccd8555aa9b56867d8d1ad5",
+    "ethereum": "0xbde676cdf5564ef64ccd8555aa9b56867d8d1ad5",
+    "base": "0xbde676cdf5564ef64ccd8555aa9b56867d8d1ad5",
+    "robinhood": "0xbde676cdf5564ef64ccd8555aa9b56867d8d1ad5",
+    "binance-smart-chain": "0xbde676cdf5564ef64ccd8555aa9b56867d8d1ad5"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "alphabet-a-stove-tokenized-stock",
+   "symbol": "googls",
+   "name": "Alphabet-A (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xbb7dd7e3ec6de8a16f8845690993da4a0a9388ab",
+    "binance-smart-chain": "0x94a49f4e6ef436687ddbfc703895989a028d50ce",
+    "pharos": "0x649235983fdf2adcf5ad2e779e58c55b433a5971"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:30Z"
+}

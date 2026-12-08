@@ -1,0 +1,30 @@
+{
+ "id": "blackstone-secured-lending-fund",
+ "symbol": "bxsl",
+ "name": "Blackstone Secured Lending Fund",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175043/thumb/dinari-logo-green-with-margin.png?1785403002",
+  "small": "https://coin-images.coingecko.com/coins/images/102175043/small/dinari-logo-green-with-margin.png?1785403002",
+  "large": "https://coin-images.coingecko.com/coins/images/102175043/large/dinari-logo-green-with-margin.png?1785403002"
+ },
+ "web_slug": "blackstone-secured-lending-fund",
+ "tokens": [
+  {
+   "id": "blackstone-secured-lending-fund-dinari-tokenized-stock",
+   "symbol": "bxsl",
+   "name": "Blackstone Secured Lending Fund (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x7b009aa94261777347bd4677d2304ce0453f8e00",
+    "base": "0xb96c664e124f5e5716b6e72af6167b2f5bdbf03e",
+    "arbitrum-one": "0x40ef49cb09a4bb5a4fd946971dba1aa0ba35de0e",
+    "avalanche": "0x7b009aa94261777347bd4677d2304ce0453f8e00"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T08:30:50Z"
+}

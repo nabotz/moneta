@@ -1,0 +1,49 @@
+{
+ "id": "regency-centers",
+ "symbol": "reg",
+ "name": "Regency Centers",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177981/thumb/finnhub_logo20260911-1-f1hhxe.png?1789121454",
+  "small": "https://coin-images.coingecko.com/coins/images/102177981/small/finnhub_logo20260911-1-f1hhxe.png?1789121454",
+  "large": "https://coin-images.coingecko.com/coins/images/102177981/large/finnhub_logo20260911-1-f1hhxe.png?1789121454"
+ },
+ "web_slug": "regency-centers",
+ "tokens": [
+  {
+   "id": "regency-centers-corporation-rstock",
+   "symbol": "rreg",
+   "name": "Regency Centers Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc70b9404a3acb677b2013fcc8f3a01f1cafd88e4",
+    "morph-l2": "0x5a575c49d8bbb91bec2f54a00eb7b182d059c1b9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "regency-centers-xstock",
+   "symbol": "regx",
+   "name": "Regency Centers xStock",
+   "platforms": {
+    "arbitrum-one": "0xd1d32d11319471c4c0b00f95ad34cf0855184dd2",
+    "binance-smart-chain": "0xd1d32d11319471c4c0b00f95ad34cf0855184dd2",
+    "ethereum": "0xd1d32d11319471c4c0b00f95ad34cf0855184dd2",
+    "hyperevm": "0xd1d32d11319471c4c0b00f95ad34cf0855184dd2",
+    "ink": "0xd1d32d11319471c4c0b00f95ad34cf0855184dd2",
+    "optimistic-ethereum": "0xd1d32d11319471c4c0b00f95ad34cf0855184dd2",
+    "solana": "XsJzAzVt6H498zDafSaWj3htVDYQPmh23jUAM2Rt2qn",
+    "the-open-network": "EQCJZ8iV2kd2OhllbWhJQRzvdaDEpC89hNCe0LglQFzhiIOc",
+    "x-layer": "0xd1d32d11319471c4c0b00f95ad34cf0855184dd2",
+    "mantle": "0xd1d32d11319471c4c0b00f95ad34cf0855184dd2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T11:49:10Z"
+}

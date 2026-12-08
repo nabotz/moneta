@@ -1,0 +1,43 @@
+{
+ "id": "jersey-mike-s-subs",
+ "symbol": "jmke",
+ "name": "Jersey Mike's Subs",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175179/thumb/JMKEx.png?1785403630",
+  "small": "https://coin-images.coingecko.com/coins/images/102175179/small/JMKEx.png?1785403630",
+  "large": "https://coin-images.coingecko.com/coins/images/102175179/large/JMKEx.png?1785403630"
+ },
+ "web_slug": "jersey-mike-s-subs",
+ "tokens": [
+  {
+   "id": "jersey-mike-s-subs-xstock",
+   "symbol": "jmkex",
+   "name": "Jersey Mike's Subs xStock",
+   "platforms": {
+    "ethereum": "0x97fcf4dd5275ab0de96420cbe36e4c947d5d8edf",
+    "binance-smart-chain": "0x97fcf4dd5275ab0de96420cbe36e4c947d5d8edf",
+    "arbitrum-one": "0x97fcf4dd5275ab0de96420cbe36e4c947d5d8edf",
+    "solana": "XsBeB5z2oA2fvaVim3rRbqHV4Cxxz9nNCjqoUtFooXY",
+    "the-open-network": "EQDTADTUzO_BdDcTdfKYiztl4ygtIOQbCEKr2Lqqa7JHx0l7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "jersey-mike-s-subs-rstock",
+   "symbol": "rjmke",
+   "name": "Jersey Mike's Subs Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x79c6c7f1e88d40c598bce386549e83cea75c121f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:40Z"
+}

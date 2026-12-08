@@ -1,0 +1,29 @@
+{
+ "id": "vanguard-energy-etf",
+ "symbol": "vde",
+ "name": "Vanguard Energy ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173896/thumb/vdeon_160x160.png?1781494452",
+  "small": "https://coin-images.coingecko.com/coins/images/102173896/small/vdeon_160x160.png?1781494452",
+  "large": "https://coin-images.coingecko.com/coins/images/102173896/large/vdeon_160x160.png?1781494452"
+ },
+ "web_slug": "vanguard-energy-etf",
+ "tokens": [
+  {
+   "id": "vanguard-energy-etf-ondo-tokenized",
+   "symbol": "vdeon",
+   "name": "Vanguard Energy ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x241aa03de25bd3a6b6254258bef7f287af94b93c",
+    "binance-smart-chain": "0x9e23662f540c6bc117adf91230730d9b2fdf5643",
+    "solana": "hKVpWfYwP1VJ9BcBTPRcovcSpEkvnaN8eXwFoCMondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

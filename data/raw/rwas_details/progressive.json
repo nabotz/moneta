@@ -1,0 +1,49 @@
+{
+ "id": "progressive",
+ "symbol": "pgr",
+ "name": "Progressive",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177391/thumb/PGR.png?1789117763",
+  "small": "https://coin-images.coingecko.com/coins/images/102177391/small/PGR.png?1789117763",
+  "large": "https://coin-images.coingecko.com/coins/images/102177391/large/PGR.png?1789117763"
+ },
+ "web_slug": "progressive",
+ "tokens": [
+  {
+   "id": "progressive-rstock",
+   "symbol": "rpgr",
+   "name": "Progressive Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfb512de589144174e3b1988e905eca88575a4d12",
+    "morph-l2": "0xb95ddd6ea356850af648c09b5a73b91ab4f2267b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "progressive-xstock",
+   "symbol": "pgrx",
+   "name": "Progressive xStock",
+   "platforms": {
+    "arbitrum-one": "0x75b6dcd603314bcd8b3683e526d63193cf7d7bae",
+    "binance-smart-chain": "0x75b6dcd603314bcd8b3683e526d63193cf7d7bae",
+    "ethereum": "0x75b6dcd603314bcd8b3683e526d63193cf7d7bae",
+    "hyperevm": "0x75b6dcd603314bcd8b3683e526d63193cf7d7bae",
+    "ink": "0x75b6dcd603314bcd8b3683e526d63193cf7d7bae",
+    "optimistic-ethereum": "0x75b6dcd603314bcd8b3683e526d63193cf7d7bae",
+    "solana": "XsGDHfnSNxofQ2qXzcty9r4HB5HFszUCrQhjN7mbEcw",
+    "the-open-network": "EQACxF7IsbHLzhKM2eETnRm7YJJGw4qxDzw_V9lPfNscW8DA",
+    "x-layer": "0x75b6dcd603314bcd8b3683e526d63193cf7d7bae",
+    "mantle": "0x75b6dcd603314bcd8b3683e526d63193cf7d7bae"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-13T15:39:20Z"
+}

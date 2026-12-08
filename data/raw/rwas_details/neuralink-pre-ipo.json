@@ -1,0 +1,27 @@
+{
+ "id": "neuralink-pre-ipo",
+ "symbol": "neuralink",
+ "name": "Neuralink (Pre-IPO)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68044/thumb/neuralink.png?1792723249",
+  "small": "https://coin-images.coingecko.com/coins/images/68044/small/neuralink.png?1792723249",
+  "large": "https://coin-images.coingecko.com/coins/images/68044/large/neuralink.png?1792723249"
+ },
+ "web_slug": "neuralink-pre-ipo",
+ "tokens": [
+  {
+   "id": "neuralink-prestocks",
+   "symbol": "neural",
+   "name": "Neuralink PreStocks",
+   "platforms": {
+    "solana": "PrekqLJvJ3qVdXmBGDiexvwUTF4rLFDa6HWS4HJbw9S"
+   },
+   "issuer_details": {
+    "id": "prestocks-ecosystem",
+    "name": "PreStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

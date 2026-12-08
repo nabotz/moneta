@@ -1,0 +1,32 @@
+{
+ "id": "petco-health-and-wellness-company",
+ "symbol": "woof",
+ "name": "Petco Health and Wellness Company",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178333/thumb/awoof.png?1789373638",
+  "small": "https://coin-images.coingecko.com/coins/images/102178333/small/awoof.png?1789373638",
+  "large": "https://coin-images.coingecko.com/coins/images/102178333/large/awoof.png?1789373638"
+ },
+ "web_slug": "petco-health-and-wellness-company",
+ "tokens": [
+  {
+   "id": "petco-health-and-wellness-company-inc-astock",
+   "symbol": "awoof",
+   "name": "Petco Health and Wellness Company Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x2f5d2eace3890e5e53dd4e5462ba252c3746feef",
+    "robinhood": "0x2f5d2eace3890e5e53dd4e5462ba252c3746feef",
+    "base": "0x2f5d2eace3890e5e53dd4e5462ba252c3746feef",
+    "ethereum": "0x2f5d2eace3890e5e53dd4e5462ba252c3746feef",
+    "monad": "0x2f5d2eace3890e5e53dd4e5462ba252c3746feef",
+    "binance-smart-chain": "0x2f5d2eace3890e5e53dd4e5462ba252c3746feef"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:40Z"
+}

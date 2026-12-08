@@ -1,0 +1,42 @@
+{
+ "id": "ishares-flexible-income-active-etf",
+ "symbol": "binc",
+ "name": "iShares Flexible Income Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71433/thumb/bincon_160x160.png?1767883050",
+  "small": "https://coin-images.coingecko.com/coins/images/71433/small/bincon_160x160.png?1767883050",
+  "large": "https://coin-images.coingecko.com/coins/images/71433/large/bincon_160x160.png?1767883050"
+ },
+ "web_slug": "ishares-flexible-income-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-flexible-income-active-etf-ondo-tokenized-etf",
+   "symbol": "bincon",
+   "name": "iShares Flexible Income Active ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x88703c1e71f44a2d329c99e8e112f7a4e7dd6312",
+    "binance-smart-chain": "0x940f442746d9ae699e63c378d52c4494ea02684f",
+    "solana": "mhZ69E1vDnAsQJXAwarLYSX5tmgeMajXBJ2rXAcondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-flexible-income-active-etf-rstock",
+   "symbol": "rbinc",
+   "name": "iShares Flexible Income Active ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd07fd54fd9b800dc602f2c142ec75901516f2b0e",
+    "morph-l2": "0x4c53d96f55e53e1454c557322133459258234e2e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "ishares-msci-eafe-etf",
+ "symbol": "efa",
+ "name": "iShares MSCI EAFE ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68555/thumb/efaon_160x160.png?1756105748",
+  "small": "https://coin-images.coingecko.com/coins/images/68555/small/efaon_160x160.png?1756105748",
+  "large": "https://coin-images.coingecko.com/coins/images/68555/large/efaon_160x160.png?1756105748"
+ },
+ "web_slug": "ishares-msci-eafe-etf",
+ "tokens": [
+  {
+   "id": "ishares-msci-eafe-etf-ondo-tokenized-etf",
+   "symbol": "efaon",
+   "name": "iShares MSCI EAFE ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x4111b60bc87f2bd1e81e783e271d7f0ec6ee088b",
+    "binance-smart-chain": "0x38b9a53bfdc5dba58a29bd6992341927c2fca637",
+    "solana": "AbvryMGnaba9oADMZk8Vp2Av6MtczsncGyfWaC4ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-msci-eafe-etf-rstock",
+   "symbol": "refa",
+   "name": "iShares MSCI EAFE ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x94a77ba22e001603c8215292ab1307962314eb32",
+    "morph-l2": "0x4d5ab7b3c7552ddb12c72c6118725cbb94e5888f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

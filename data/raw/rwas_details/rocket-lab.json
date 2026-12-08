@@ -1,0 +1,148 @@
+{
+ "id": "rocket-lab",
+ "symbol": "rklb",
+ "name": "Rocket Lab",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174593/thumb/rklbb-bstocks.png?1784151033",
+  "small": "https://coin-images.coingecko.com/coins/images/102174593/small/rklbb-bstocks.png?1784151033",
+  "large": "https://coin-images.coingecko.com/coins/images/102174593/large/rklbb-bstocks.png?1784151033"
+ },
+ "web_slug": "rocket-lab",
+ "tokens": [
+  {
+   "id": "rocket-lab-bstocks-tokenized-stock",
+   "symbol": "rklbb",
+   "name": "Rocket Lab (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xc8da12cbcce7c45180692a6420b0076e03a5179a"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "rocket-lab-ondo-tokenized",
+   "symbol": "rklbon",
+   "name": "Rocket Lab (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x36e3b8d9aad0e51ac08e56a75a8f6005bf68535b",
+    "binance-smart-chain": "0xb4d695569236273745b4cd54b539b1b9cc1513af",
+    "solana": "E9VQY3VnrpVSekFByzRmfeK1kxgM3UiKCoVVbdUondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "rocket-lab-rstock",
+   "symbol": "rrklb",
+   "name": "Rocket Lab Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc18cd51b629960a9c73405eead4939f5b529f43c",
+    "morph-l2": "0x472bcedd59ca2a3360ef73eb102c594bb768ad52"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "rocket-lab-backpack-securities",
+   "symbol": "rklb",
+   "name": "Rocket Lab (Backpack Securities)",
+   "platforms": {
+    "solana": "RKLBnAXGqv31iZomqsuAWkQm1aqC7JwwvbCfzGdqAhz"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "rocket-lab-corporation-robinhood-tokenized-stock",
+   "symbol": "rklb",
+   "name": "Rocket Lab Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x3b14c39e89d60d627b42a1a4ca45b5bb45fc12e2"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "rocket-lab-dinari-tokenized-stock",
+   "symbol": "rklb",
+   "name": "Rocket Lab (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc3260a0e1dd1f7ac6508ae29cb00f4fa4b544ba7",
+    "base": "0xa26a3903cbba4e6c2c757d7601fbc569efc479ef",
+    "arbitrum-one": "0xe3b82cfbfeda73dc6870d76090061bc3c97d25ac",
+    "avalanche": "0x421ff0997aa7e403715611dde8f977915beafdee"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "rocket-lab-corporation-coinbase-tokenized-stock",
+   "symbol": "rklbc",
+   "name": "Rocket Lab Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000e8e50cbbb9a3861a3c"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "rocket-lab-astock",
+   "symbol": "arklb",
+   "name": "Rocket Lab aStock",
+   "platforms": {
+    "arbitrum-one": "0x8bce7712ca1efc613ce73f9471ad2388dac09413",
+    "monad": "0x8bce7712ca1efc613ce73f9471ad2388dac09413",
+    "ethereum": "0x8bce7712ca1efc613ce73f9471ad2388dac09413",
+    "base": "0x8bce7712ca1efc613ce73f9471ad2388dac09413",
+    "robinhood": "0x8bce7712ca1efc613ce73f9471ad2388dac09413",
+    "binance-smart-chain": "0x8bce7712ca1efc613ce73f9471ad2388dac09413"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "rocket-lab-xstock",
+   "symbol": "rklbx",
+   "name": "Rocket Lab xStock",
+   "platforms": {
+    "ethereum": "0xe17ce7dd2afb6da3488fd9ef2558523d569e17b4",
+    "solana": "XsKSh3QDynp6oms9yHjZXbZo3pKzUBoqUFKPHS2g9Bh"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "rocket-lab-stove-tokenized-stock",
+   "symbol": "rklbs",
+   "name": "Rocket Lab (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x427fd382710f5bc3bee6c8789b89dd521ac4aa9d",
+    "binance-smart-chain": "0xb6fe3e5c95ff1df4d304430fe4d535cf6beb1519"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

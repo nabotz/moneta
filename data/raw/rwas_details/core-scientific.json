@@ -1,0 +1,56 @@
+{
+ "id": "core-scientific",
+ "symbol": "corz",
+ "name": "Core Scientific",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173871/thumb/corzon_160x160.png?1781494383",
+  "small": "https://coin-images.coingecko.com/coins/images/102173871/small/corzon_160x160.png?1781494383",
+  "large": "https://coin-images.coingecko.com/coins/images/102173871/large/corzon_160x160.png?1781494383"
+ },
+ "web_slug": "core-scientific",
+ "tokens": [
+  {
+   "id": "core-scientific-ondo-tokenized",
+   "symbol": "corzon",
+   "name": "Core Scientific (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xddaf7945093ad7457228c185783fdf6ab25022b2",
+    "binance-smart-chain": "0x25ed86472cf3012607dc6576c58e6432968255c2",
+    "solana": "f4ucqqnktrkdDAnwqcAAiA9Lggz6NAHJ3zFwipnondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "core-scientific-dinari-tokenized-stock",
+   "symbol": "corz",
+   "name": "Core Scientific (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x14c7729439919ad384ea5547d30484242d73ff05",
+    "base": "0xbe0cd23592261951602a17cbb414ead175563e7c",
+    "arbitrum-one": "0x8473ada3bb03ee5f6cbf8b27d54481ec05ad3e1f",
+    "avalanche": "0x1c0e7bb8003e1ff66dbc978aa3b36034aa8502f3"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "core-scientific-inc-coinbase-tokenized-stock",
+   "symbol": "corzc",
+   "name": "Core Scientific, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000001aaa9010cd65f82c5e"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

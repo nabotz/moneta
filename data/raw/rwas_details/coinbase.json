@@ -1,0 +1,163 @@
+{
+ "id": "coinbase",
+ "symbol": "coin",
+ "name": "Coinbase",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55602/thumb/Ticker_COIN__Company_Name_Coinbase__size_200x200_2x.png?1746858187",
+  "small": "https://coin-images.coingecko.com/coins/images/55602/small/Ticker_COIN__Company_Name_Coinbase__size_200x200_2x.png?1746858187",
+  "large": "https://coin-images.coingecko.com/coins/images/55602/large/Ticker_COIN__Company_Name_Coinbase__size_200x200_2x.png?1746858187"
+ },
+ "web_slug": "coinbase",
+ "tokens": [
+  {
+   "id": "coinbase-xstock",
+   "symbol": "coinx",
+   "name": "Coinbase xStock",
+   "platforms": {
+    "arbitrum-one": "0x364f210f430ec2448fc68a49203040f6124096f0",
+    "ethereum": "0x364f210f430ec2448fc68a49203040f6124096f0",
+    "binance-smart-chain": "0x364f210f430ec2448fc68a49203040f6124096f0",
+    "solana": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "coinbase-bstocks-tokenized-stock",
+   "symbol": "coinb",
+   "name": "Coinbase (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x585bde7c54abb5ccd7791f923d6c2187635f3952"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "coinbase-ondo-tokenized-stock",
+   "symbol": "coinon",
+   "name": "Coinbase (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf042cfa86cf1d598a75bdb55c3507a1f39f9493b",
+    "binance-smart-chain": "0xf8589b526fdd65f7f301c605a6e04f0f1b4b3620",
+    "hyperevm": "0x639bcd00422facaca534063e3d860e8fcf78b46f",
+    "solana": "5u6KDiNJXxX4rGMfYT4BApZQC5CuDNrG6MHkwp1ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "coinbase-robinhood-tokenized-stock",
+   "symbol": "coin",
+   "name": "Coinbase • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x6330d8c3178a418788df01a47479c0ce7ccf450b"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "coinbase-rstock",
+   "symbol": "rcoin",
+   "name": "Coinbase Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x412ab56d122343de6abeaccec646699bacd85601",
+    "morph-l2": "0xd78384a5cb05e90b3ef367f125b28929a56bcf78"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "coinbase-global-inc-st0x",
+   "symbol": "wtcoin",
+   "name": "Coinbase Global Inc ST0x",
+   "platforms": {
+    "base": "0x5cda0e1ca4ce2af96315f7f8963c85399c172204"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  },
+  {
+   "id": "coinbase-global-dinari-tokenized-stock",
+   "symbol": "coin",
+   "name": "Coinbase Global (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xd71b200bf061509b85df50cc0d8cdee8818a4577",
+    "base": "0xa559c1a28874bea40056e61cfee29b051b7d8c9d",
+    "arbitrum-one": "0x46b979440ac257151ee5a5bc9597b76386907fa1",
+    "avalanche": "0x7ee2c4be439b9571fabc520de92ad05582492a3d"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-coinbase-xstock",
+   "symbol": "wcoinx",
+   "name": "Wrapped Coinbase xStock",
+   "platforms": {
+    "arbitrum-one": "0x3a98e79cdc7d8b2716a8696e25af028e429f11da",
+    "x-layer": "0x44c7ed7ffdf8465c9d27f60aec845eed3d49d56e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "coinbase-global-astock",
+   "symbol": "acoin",
+   "name": "Coinbase Global aStock",
+   "platforms": {
+    "arbitrum-one": "0xd8c1dae1c55b2fa349f78ce34553e075aad6b8a2",
+    "monad": "0xd8c1dae1c55b2fa349f78ce34553e075aad6b8a2",
+    "ethereum": "0xd8c1dae1c55b2fa349f78ce34553e075aad6b8a2",
+    "base": "0xd8c1dae1c55b2fa349f78ce34553e075aad6b8a2",
+    "robinhood": "0xd8c1dae1c55b2fa349f78ce34553e075aad6b8a2",
+    "binance-smart-chain": "0xd8c1dae1c55b2fa349f78ce34553e075aad6b8a2"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "coinbase-global-backpack-securities",
+   "symbol": "coin",
+   "name": "Coinbase (Backpack Securities)",
+   "platforms": {
+    "solana": "CoiNzDC8qN2NiBy4ExBPHyVRFNq8J3Pvubq4HurSiVNq"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "coinbase-stove-tokenized-stock",
+   "symbol": "coins",
+   "name": "Coinbase (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x2d06fc3711fb2bd7e716fb5fd6193a9ada5b82cb"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

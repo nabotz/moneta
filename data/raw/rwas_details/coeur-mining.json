@@ -1,0 +1,63 @@
+{
+ "id": "coeur-mining",
+ "symbol": "cde",
+ "name": "Coeur Mining",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177939/thumb/finnhub_logo20260911-1-xx9cqt.png?1789121323",
+  "small": "https://coin-images.coingecko.com/coins/images/102177939/small/finnhub_logo20260911-1-xx9cqt.png?1789121323",
+  "large": "https://coin-images.coingecko.com/coins/images/102177939/large/finnhub_logo20260911-1-xx9cqt.png?1789121323"
+ },
+ "web_slug": "coeur-mining",
+ "tokens": [
+  {
+   "id": "coeur-mining-inc-rstock",
+   "symbol": "rcde",
+   "name": "Coeur Mining Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd3eb3f52645a78bff1ca9a9538109b3e4c992ae2",
+    "morph-l2": "0x03074f7367a7e913a79d7fbc73519890f6dcb85b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "coeur-mining-xstock",
+   "symbol": "cdex",
+   "name": "Coeur Mining xStock",
+   "platforms": {
+    "arbitrum-one": "0x769621695d9c1b8d1c88c9b973fcac6f2067a0a3",
+    "binance-smart-chain": "0x769621695d9c1b8d1c88c9b973fcac6f2067a0a3",
+    "ethereum": "0x769621695d9c1b8d1c88c9b973fcac6f2067a0a3",
+    "hyperevm": "0x769621695d9c1b8d1c88c9b973fcac6f2067a0a3",
+    "ink": "0x769621695d9c1b8d1c88c9b973fcac6f2067a0a3",
+    "mantle": "0x769621695d9c1b8d1c88c9b973fcac6f2067a0a3",
+    "optimistic-ethereum": "0x769621695d9c1b8d1c88c9b973fcac6f2067a0a3",
+    "solana": "Xst5zttaWoyT8Td5jNhxwVQ1ku4bSRv8EVJe3SHoGdc",
+    "the-open-network": "EQDfx7zZwYFYaCihDfaLkyNS2T_mdrW2uuuRaFc26s85h00B",
+    "x-layer": "0x769621695d9c1b8d1c88c9b973fcac6f2067a0a3"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "coeur-mining-stove-tokenized-stock",
+   "symbol": "cdes",
+   "name": "Coeur Mining (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xcf385c0a8f0ef1f81fc895de147d8380aad0a70c",
+    "pharos": "0x5f492b2689463522bd7e3b5dc55e60a4be533251",
+    "binance-smart-chain": "0x90fc14948825516cb01428461e17e30aa6381d30"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

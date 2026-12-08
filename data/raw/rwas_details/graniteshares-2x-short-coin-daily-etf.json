@@ -1,0 +1,32 @@
+{
+ "id": "graniteshares-2x-short-coin-daily-etf",
+ "symbol": "coni",
+ "name": "GraniteShares 2x Short COIN Daily ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175680/thumb/CONI.png?1787292248",
+  "small": "https://coin-images.coingecko.com/coins/images/102175680/small/CONI.png?1787292248",
+  "large": "https://coin-images.coingecko.com/coins/images/102175680/large/CONI.png?1787292248"
+ },
+ "web_slug": "graniteshares-2x-short-coin-daily-etf",
+ "tokens": [
+  {
+   "id": "graniteshares-2x-short-coin-daily-etf-astock",
+   "symbol": "aconi",
+   "name": "GraniteShares 2x Short COIN Daily ETF aStock",
+   "platforms": {
+    "arbitrum-one": "0x2c82e424f8b36352bae1bcd585c82938b8b78ec8",
+    "monad": "0x2c82e424f8b36352bae1bcd585c82938b8b78ec8",
+    "ethereum": "0x2c82e424f8b36352bae1bcd585c82938b8b78ec8",
+    "base": "0x2c82e424f8b36352bae1bcd585c82938b8b78ec8",
+    "robinhood": "0x2c82e424f8b36352bae1bcd585c82938b8b78ec8",
+    "binance-smart-chain": "0x2c82e424f8b36352bae1bcd585c82938b8b78ec8"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:10Z"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "groupon-inc-common-stock",
+ "symbol": "grpn",
+ "name": "Groupon Inc Common Stock",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178339/thumb/agrpn.png?1789376674",
+  "small": "https://coin-images.coingecko.com/coins/images/102178339/small/agrpn.png?1789376674",
+  "large": "https://coin-images.coingecko.com/coins/images/102178339/large/agrpn.png?1789376674"
+ },
+ "web_slug": "groupon-inc-common-stock",
+ "tokens": [
+  {
+   "id": "groupon-inc-astock",
+   "symbol": "agrpn",
+   "name": "Groupon Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x8eee4aab4acbe84182c0f2cdbc906e39c6b076e8",
+    "robinhood": "0x8eee4aab4acbe84182c0f2cdbc906e39c6b076e8",
+    "base": "0x8eee4aab4acbe84182c0f2cdbc906e39c6b076e8",
+    "ethereum": "0x8eee4aab4acbe84182c0f2cdbc906e39c6b076e8",
+    "monad": "0x8eee4aab4acbe84182c0f2cdbc906e39c6b076e8",
+    "binance-smart-chain": "0x8eee4aab4acbe84182c0f2cdbc906e39c6b076e8"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:30Z"
+}

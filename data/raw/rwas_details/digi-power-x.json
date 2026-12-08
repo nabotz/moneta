@@ -1,0 +1,29 @@
+{
+ "id": "digi-power-x",
+ "symbol": "dgxx",
+ "name": "Digi Power X",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173920/thumb/dgxxon_160x160.png?1781494523",
+  "small": "https://coin-images.coingecko.com/coins/images/102173920/small/dgxxon_160x160.png?1781494523",
+  "large": "https://coin-images.coingecko.com/coins/images/102173920/large/dgxxon_160x160.png?1781494523"
+ },
+ "web_slug": "digi-power-x",
+ "tokens": [
+  {
+   "id": "digi-power-x-ondo-tokenized",
+   "symbol": "dgxxon",
+   "name": "Digi Power X (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc76e008965b2f0e37896f52a2feee66ef2926ae8",
+    "binance-smart-chain": "0x09f5a6ee1b46787dd252827e40502c4980a0285d",
+    "solana": "jwCKwGoJfx1p4K5XCwqPrq1xyJU1g26Tmf6UcDcondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

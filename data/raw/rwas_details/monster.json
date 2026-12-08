@@ -1,0 +1,52 @@
+{
+ "id": "monster",
+ "symbol": "mnst",
+ "name": "Monster",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177420/thumb/MNST.png?1789117859",
+  "small": "https://coin-images.coingecko.com/coins/images/102177420/small/MNST.png?1789117859",
+  "large": "https://coin-images.coingecko.com/coins/images/102177420/large/MNST.png?1789117859"
+ },
+ "web_slug": "monster",
+ "tokens": [
+  {
+   "id": "monster-beverage-rstock",
+   "symbol": "rmnst",
+   "name": "Monster Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3f5a8d1c894ec1fc6d61ec5e25f3a63f59d6105b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "monster-xstock",
+   "symbol": "mnstx",
+   "name": "Monster xStock",
+   "platforms": {
+    "ethereum": "0x8499b26bbfc8c3830a37b92e47df2d7cbc0154e9",
+    "solana": "XsyusqQvb8RDULsY9szwvUv2CxrDKa642w7kecZPdRM"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "monster-beverage-corporation-coinbase-tokenized-stock",
+   "symbol": "mnstc",
+   "name": "Monster Beverage Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000005bcde0a6926919fef9"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:40Z"
+}

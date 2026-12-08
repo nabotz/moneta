@@ -1,0 +1,30 @@
+{
+ "id": "veon",
+ "symbol": "veon",
+ "name": "VEON",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175089/thumb/dinari-logo-green-with-margin.png?1785403165",
+  "small": "https://coin-images.coingecko.com/coins/images/102175089/small/dinari-logo-green-with-margin.png?1785403165",
+  "large": "https://coin-images.coingecko.com/coins/images/102175089/large/dinari-logo-green-with-margin.png?1785403165"
+ },
+ "web_slug": "veon",
+ "tokens": [
+  {
+   "id": "veon-dinari-tokenized-stock",
+   "symbol": "veon",
+   "name": "VEON (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x3f70d83e039e32b2ea46ec2456f8f49b9df1d198",
+    "base": "0x952398138ba324e554dc2052492fe696609bf985",
+    "arbitrum-one": "0x873ad591ad77818049819af80e3f9f6b925283bb",
+    "avalanche": "0xc0b90d09668e287d1d7f1cb92762a060c31f5493"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:39:20Z"
+}

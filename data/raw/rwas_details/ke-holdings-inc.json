@@ -1,0 +1,28 @@
+{
+ "id": "ke-holdings-inc",
+ "symbol": "beke",
+ "name": "KE Holdings Inc.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177897/thumb/finnhub_logo20260911-1-35h7zg.png?1789121198",
+  "small": "https://coin-images.coingecko.com/coins/images/102177897/small/finnhub_logo20260911-1-35h7zg.png?1789121198",
+  "large": "https://coin-images.coingecko.com/coins/images/102177897/large/finnhub_logo20260911-1-35h7zg.png?1789121198"
+ },
+ "web_slug": "ke-holdings-inc",
+ "tokens": [
+  {
+   "id": "ke-holdings-inc-rstock",
+   "symbol": "rbeke",
+   "name": "KE Holdings Inc. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x535f2be30651c651ce212f7d159e357f660d3f14",
+    "morph-l2": "0x42221da7f664531fd74a14f2a90e05e11f51c572"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-22T14:09:40Z"
+}

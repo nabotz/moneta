@@ -1,0 +1,73 @@
+{
+ "id": "cognizant-technology-solutions",
+ "symbol": "ctsh",
+ "name": "Cognizant Technology Solutions",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177671/thumb/finnhub_logo20260911-1-faex4a.png?1789120506",
+  "small": "https://coin-images.coingecko.com/coins/images/102177671/small/finnhub_logo20260911-1-faex4a.png?1789120506",
+  "large": "https://coin-images.coingecko.com/coins/images/102177671/large/finnhub_logo20260911-1-faex4a.png?1789120506"
+ },
+ "web_slug": "cognizant-technology-solutions",
+ "tokens": [
+  {
+   "id": "cognizant-technology-solutions-corporation-class-a-robinhood-token",
+   "symbol": "ctsh",
+   "name": "Cognizant Technology Solutions Corporation Class A • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x63d5a3b6939a33f1e75d8bcd85759858239600db"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "cognizant-rstock",
+   "symbol": "rctsh",
+   "name": "Cognizant Technology Solutions Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4d2bf68068f5f9c8e8df16b1789c5262e8f4c5c3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cognizant-technology-solutions-xstock",
+   "symbol": "ctshx",
+   "name": "Cognizant Technology Solutions xStock",
+   "platforms": {
+    "arbitrum-one": "0x853c65ef470689195a52ffcb85874b901a181b58",
+    "binance-smart-chain": "0x853c65ef470689195a52ffcb85874b901a181b58",
+    "ethereum": "0x853c65ef470689195a52ffcb85874b901a181b58",
+    "hyperevm": "0x853c65ef470689195a52ffcb85874b901a181b58",
+    "ink": "0x853c65ef470689195a52ffcb85874b901a181b58",
+    "optimistic-ethereum": "0x853c65ef470689195a52ffcb85874b901a181b58",
+    "solana": "XsMNmV7wVizphwXgMtXTVhLDpqmKPdfoYPK3JTXXnYW",
+    "the-open-network": "EQC3AI7ulGLAvyX2fZOpyqshjo44HnDkRoYmCXCsTPfEcBOl",
+    "x-layer": "0x853c65ef470689195a52ffcb85874b901a181b58",
+    "mantle": "0x853c65ef470689195a52ffcb85874b901a181b58"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "cognizant-stove-tokenized-stock",
+   "symbol": "ctshs",
+   "name": "Cognizant (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xae2356cafa3d7c8b170f7378e0ef29c3164b8df1",
+    "binance-smart-chain": "0xbfecb5aa51c62b9f6241128790b5288ed0a739b1"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T20:34:40Z"
+}

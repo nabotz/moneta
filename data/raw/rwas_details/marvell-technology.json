@@ -1,0 +1,136 @@
+{
+ "id": "marvell-technology",
+ "symbol": "mrvl",
+ "name": "Marvell Technology",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68560/thumb/mrvlon_160x160.png?1756105919",
+  "small": "https://coin-images.coingecko.com/coins/images/68560/small/mrvlon_160x160.png?1756105919",
+  "large": "https://coin-images.coingecko.com/coins/images/68560/large/mrvlon_160x160.png?1756105919"
+ },
+ "web_slug": "marvell-technology",
+ "tokens": [
+  {
+   "id": "marvell-technology-ondo-tokenized-stock",
+   "symbol": "mrvlon",
+   "name": "Marvell Technology (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf404e5f887dbd5508e16a1198fcdd5de1a4296b8",
+    "binance-smart-chain": "0x1501ec83ffef405b4331cc4f73277a40fb0c627d",
+    "solana": "FovBwhoV5KQjZCdhoM6jgXYwXLX3F8vgAfvmLH7ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "marvell-xstock",
+   "symbol": "mrvlx",
+   "name": "Marvell xStock",
+   "platforms": {
+    "arbitrum-one": "0xeaad46f4146ded5a47b55aa7f6c48c191deaec88",
+    "binance-smart-chain": "0xeaad46f4146ded5a47b55aa7f6c48c191deaec88",
+    "ethereum": "0xeaad46f4146ded5a47b55aa7f6c48c191deaec88",
+    "solana": "XsuxRGDzbLjnJ72v74b7p9VY6N66uYgTCyfwwRjVCJA"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "marvell-technology-bstocks-tokenized-stock",
+   "symbol": "mrvlb",
+   "name": "Marvell Technology (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x16cd4fe7e8880ecc3ba222795229e20489fc2c76"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "marvell-technology-rstock",
+   "symbol": "rmrvl",
+   "name": "Marvell Technology Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0ee2b4c14e7d3016db60a25241d656a7cfb1d12b",
+    "morph-l2": "0x86c03a4d544df4df380fb12cc034adaa3e48b765"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "marvell-technology-robinhood-tokenized-stock",
+   "symbol": "mrvl",
+   "name": "Marvell Technology • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x62fd0668e10d8b72339be2dcf7643001688ff13b"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "marvell-technology-backpack-securities",
+   "symbol": "mrvl",
+   "name": "Marvell Technology (Backpack Securities)",
+   "platforms": {
+    "solana": "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "marvell-technology-inc-coinbase-tokenized-stock",
+   "symbol": "mrvlc",
+   "name": "Marvell Technology, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000ec3c4c7395cc609813"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "marvell-technology-astock",
+   "symbol": "amrvl",
+   "name": "Marvell Technology aStock",
+   "platforms": {
+    "arbitrum-one": "0x870e3495f5d7f0872ad7c0fbdd163016ae9122b5",
+    "monad": "0x870e3495f5d7f0872ad7c0fbdd163016ae9122b5",
+    "ethereum": "0x870e3495f5d7f0872ad7c0fbdd163016ae9122b5",
+    "base": "0x870e3495f5d7f0872ad7c0fbdd163016ae9122b5",
+    "robinhood": "0x870e3495f5d7f0872ad7c0fbdd163016ae9122b5",
+    "binance-smart-chain": "0x870e3495f5d7f0872ad7c0fbdd163016ae9122b5"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "marvell-technology-stove-tokenized-stock",
+   "symbol": "mrvls",
+   "name": "Marvell Technology (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xc36990f829f8c3c6cef431ea39874d07c01cc830",
+    "pharos": "0xb83cd6281157c37aa1e1bf0179d203f86324885e",
+    "binance-smart-chain": "0x32333a385a796577bd2cdfaa6e7d20a1244977eb"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "b2gold",
+ "symbol": "btg",
+ "name": "B2Gold",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71407/thumb/btgon_160x160.png?1767875934",
+  "small": "https://coin-images.coingecko.com/coins/images/71407/small/btgon_160x160.png?1767875934",
+  "large": "https://coin-images.coingecko.com/coins/images/71407/large/btgon_160x160.png?1767875934"
+ },
+ "web_slug": "b2gold",
+ "tokens": [
+  {
+   "id": "b2gold-ondo-tokenized-stocks",
+   "symbol": "btgon",
+   "name": "B2Gold (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8ac6ad49b3344024834f373f3ca491f22ceb952e",
+    "binance-smart-chain": "0xe2ac868f2fd097086d83bc939248e5ae08d35da4",
+    "solana": "cBnVXDyZgaaLZM18wAmqsUKnRUFAEJWbq6VuUoaondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "b2gold-rstock",
+   "symbol": "rbtg",
+   "name": "B2Gold Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2a20cbca71a815413d9978f67a565afcbc014faf",
+    "morph-l2": "0x26a39aaa40d8e1e911893fd33f6d45d837668ba3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T05:00:30Z"
+}

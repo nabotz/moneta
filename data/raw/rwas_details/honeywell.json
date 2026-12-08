@@ -1,0 +1,68 @@
+{
+ "id": "honeywell",
+ "symbol": "hon",
+ "name": "Honeywell",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55649/thumb/Ticker_HON__Company_Name_SP500__size_200x200_2x.png?1746864269",
+  "small": "https://coin-images.coingecko.com/coins/images/55649/small/Ticker_HON__Company_Name_SP500__size_200x200_2x.png?1746864269",
+  "large": "https://coin-images.coingecko.com/coins/images/55649/large/Ticker_HON__Company_Name_SP500__size_200x200_2x.png?1746864269"
+ },
+ "web_slug": "honeywell",
+ "tokens": [
+  {
+   "id": "honeywell-xstock",
+   "symbol": "honx",
+   "name": "Honeywell xStock",
+   "platforms": {
+    "arbitrum-one": "0x62a48560861b0b451654bfffdb5be6e47aa8ff1b",
+    "binance-smart-chain": "0x62a48560861b0b451654bfffdb5be6e47aa8ff1b",
+    "ethereum": "0x62a48560861b0b451654bfffdb5be6e47aa8ff1b",
+    "solana": "XsRbLZthfABAPAfumWNEJhPyiKDW6TvDVeAeW7oKqA2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "wrapped-honeywell-xstock",
+   "symbol": "whonx",
+   "name": "Wrapped Honeywell xStock",
+   "platforms": {
+    "arbitrum-one": "0xbd1b73b2e89967e83507b500d798998200a53380"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "honeywell-rstock",
+   "symbol": "rhon",
+   "name": "Honeywell Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x57336a3faa727ba1de52efd80b1f628342397b0f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "honeywell-stove-tokenized-stock",
+   "symbol": "hons",
+   "name": "Honeywell (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x973e4f41bc37993b34192edddbfa721ad24f12b7",
+    "pharos": "0x9285c3364f182abff051b4788526f6e8a0ad5b71",
+    "binance-smart-chain": "0xe0271327c4f2666a8ae92974e872a23201813eb7"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

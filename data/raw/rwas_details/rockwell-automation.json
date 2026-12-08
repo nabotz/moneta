@@ -1,0 +1,75 @@
+{
+ "id": "rockwell-automation",
+ "symbol": "rok",
+ "name": "Rockwell Automation",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173804/thumb/rokon_160x160.png?1781494351",
+  "small": "https://coin-images.coingecko.com/coins/images/102173804/small/rokon_160x160.png?1781494351",
+  "large": "https://coin-images.coingecko.com/coins/images/102173804/large/rokon_160x160.png?1781494351"
+ },
+ "web_slug": "rockwell-automation",
+ "tokens": [
+  {
+   "id": "rockwell-automation-ondo-tokenized",
+   "symbol": "rokon",
+   "name": "Rockwell Automation (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x4ef7a9145e7b3c92e23a97fb41a9f4e9856288cb",
+    "binance-smart-chain": "0x95f7423c51eab71cbd00ca855b0b2b2153f14184",
+    "solana": "e83tWWrVsVk1hRGNz5BCwNr9TMBNWixmoUhWgYcondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "rockwell-automation-rstock",
+   "symbol": "rrok",
+   "name": "Rockwell Automation Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa86c344dcaf361a1799eb8e164fa5159e4eb9fce",
+    "morph-l2": "0xd931aae0bc9e903db70dee006de6bbf7febf0fdf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "rockwell-automation-xstock",
+   "symbol": "rokx",
+   "name": "Rockwell Automation xStock",
+   "platforms": {
+    "arbitrum-one": "0xe4f484e5ca6d6f06a5e5b8c9d2870921e8fbc814",
+    "binance-smart-chain": "0xe4f484e5ca6d6f06a5e5b8c9d2870921e8fbc814",
+    "ethereum": "0xe4f484e5ca6d6f06a5e5b8c9d2870921e8fbc814",
+    "hyperevm": "0xe4f484e5ca6d6f06a5e5b8c9d2870921e8fbc814",
+    "ink": "0xe4f484e5ca6d6f06a5e5b8c9d2870921e8fbc814",
+    "optimistic-ethereum": "0xe4f484e5ca6d6f06a5e5b8c9d2870921e8fbc814",
+    "solana": "XsnR8Rtrd8yFDGP3g2HwLdGiw58UcXjggXzgkL3pNYz",
+    "the-open-network": "EQBPvINtVkfKQU1WQCHealr4MmW-D3cGbEh7WMm1aiDS8I14",
+    "x-layer": "0xe4f484e5ca6d6f06a5e5b8c9d2870921e8fbc814",
+    "mantle": "0xe4f484e5ca6d6f06a5e5b8c9d2870921e8fbc814"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "rockwell-automation-inc-coinbase-tokenized-stock",
+   "symbol": "rokc",
+   "name": "Rockwell Automation, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000252c42b75f49dacf59"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

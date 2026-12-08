@@ -1,0 +1,40 @@
+{
+ "id": "viasat",
+ "symbol": "vsat",
+ "name": "Viasat ",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178187/thumb/finnhub_logo20260911-1-xeoq3h.png?1789122107",
+  "small": "https://coin-images.coingecko.com/coins/images/102178187/small/finnhub_logo20260911-1-xeoq3h.png?1789122107",
+  "large": "https://coin-images.coingecko.com/coins/images/102178187/large/finnhub_logo20260911-1-xeoq3h.png?1789122107"
+ },
+ "web_slug": "viasat",
+ "tokens": [
+  {
+   "id": "viasat-inc-robinhood-token",
+   "symbol": "vsat",
+   "name": "ViaSat, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x26dcbfb34fc83cabd6990f449674efdc6097ff85"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "viasat-inc-rstock",
+   "symbol": "rvsat",
+   "name": "Viasat Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x59148471b02fa8cede8824f8e1a5c1e389520a17",
+    "morph-l2": "0x84afde1d56058e58f45f8df9b78e40c507574dda"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T23:31:10Z"
+}

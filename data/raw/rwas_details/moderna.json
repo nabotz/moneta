@@ -1,0 +1,140 @@
+{
+ "id": "moderna",
+ "symbol": "mrna",
+ "name": "Moderna",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179140/thumb/mrnab.png?1791293265",
+  "small": "https://coin-images.coingecko.com/coins/images/102179140/small/mrnab.png?1791293265",
+  "large": "https://coin-images.coingecko.com/coins/images/102179140/large/mrnab.png?1791293265"
+ },
+ "web_slug": "moderna",
+ "tokens": [
+  {
+   "id": "moderna-bstocks-tokenized-stock",
+   "symbol": "mrnab",
+   "name": "Moderna (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x5fd86da9b05abe396fe9d02a4a213a7c00556503"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "moderna-inc-robinhood-token",
+   "symbol": "mrna",
+   "name": "Moderna, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x43b07d15ce533bec5476d70c22a78a1b2b662155"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "moderna-xstock",
+   "symbol": "mrnax",
+   "name": "Moderna xStock",
+   "platforms": {
+    "arbitrum-one": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
+    "mantle": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
+    "binance-smart-chain": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
+    "ethereum": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
+    "hyperevm": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
+    "ink": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
+    "optimistic-ethereum": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
+    "solana": "XsViHjyRbiSBskjizb1gszGTmZqtAH8TuqwJ7sB5AcP",
+    "the-open-network": "EQBkB3FguvJgTBDYy34ub-3vLYgxeSewafw4AZuNVIcUhqqc",
+    "x-layer": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "moderna-ondo-tokenized",
+   "symbol": "mrnaon",
+   "name": "Moderna (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa2c1c0b4683a871187d4565eb63abf9aef5947ee",
+    "binance-smart-chain": "0x01486675da0764ee780ea7cb65c33062e9b2d28c",
+    "solana": "14VP7DvCAdBCc5XGNZkPt6zhtPzJrWWS64Koxtxyondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "moderna-rstock",
+   "symbol": "rmrna",
+   "name": "Moderna Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xde6e5549cea3f8f64564324851cfedbc3b076ec5",
+    "morph-l2": "0x62b4b31a52ea11e2082a358c0a8a8afc980a5ef5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "moderna-inc-coinbase-tokenized-stock",
+   "symbol": "mrnac",
+   "name": "Moderna, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000e215e9b76ecba02468"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "moderna-backpack-securities",
+   "symbol": "mrna",
+   "name": "Moderna (Backpack Securities)",
+   "platforms": {
+    "solana": "MRNAzXzhNcaEXJPibHEn8cd4vyekCDiivTyEwswLUCT"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "moderna-inc-astock",
+   "symbol": "amrna",
+   "name": "Moderna Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0xda230a7ec7aff66e62ff3e225c3d9c42093c23ae",
+    "monad": "0xda230a7ec7aff66e62ff3e225c3d9c42093c23ae",
+    "ethereum": "0xda230a7ec7aff66e62ff3e225c3d9c42093c23ae",
+    "base": "0xda230a7ec7aff66e62ff3e225c3d9c42093c23ae",
+    "robinhood": "0xda230a7ec7aff66e62ff3e225c3d9c42093c23ae",
+    "binance-smart-chain": "0xda230a7ec7aff66e62ff3e225c3d9c42093c23ae"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "moderna-stove-tokenized-stock",
+   "symbol": "mrnas",
+   "name": "Moderna (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x39f29e930d5178606e53015890beb39cd50ea8a9"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

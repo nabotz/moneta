@@ -1,0 +1,49 @@
+{
+ "id": "apa",
+ "symbol": "apa",
+ "name": "APA",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178063/thumb/finnhub_logo20260911-1-hs5oea.png?1789121707",
+  "small": "https://coin-images.coingecko.com/coins/images/102178063/small/finnhub_logo20260911-1-hs5oea.png?1789121707",
+  "large": "https://coin-images.coingecko.com/coins/images/102178063/large/finnhub_logo20260911-1-hs5oea.png?1789121707"
+ },
+ "web_slug": "apa",
+ "tokens": [
+  {
+   "id": "apa-corporation-rstock",
+   "symbol": "rapa",
+   "name": "APA Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x379dcc02717200af72a50fff85aeae43ad215d1c",
+    "morph-l2": "0xb6ef218e819702ce40b9e5afb5e182242b3a4cce"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "apa-xstock",
+   "symbol": "apax",
+   "name": "APA xStock",
+   "platforms": {
+    "arbitrum-one": "0x6006d2029f25549774d0684aa14b250e3e81c83e",
+    "binance-smart-chain": "0x6006d2029f25549774d0684aa14b250e3e81c83e",
+    "ethereum": "0x6006d2029f25549774d0684aa14b250e3e81c83e",
+    "hyperevm": "0x6006d2029f25549774d0684aa14b250e3e81c83e",
+    "ink": "0x6006d2029f25549774d0684aa14b250e3e81c83e",
+    "optimistic-ethereum": "0x6006d2029f25549774d0684aa14b250e3e81c83e",
+    "solana": "Xs5b8FFins32GgTH2FURV3Y873yA85jc4kZ6r8H9YyR",
+    "the-open-network": "EQBbbwWoDl-oxYt72S_2ot5YGzKJygPHDMgjEWC62olDXCHa",
+    "x-layer": "0x6006d2029f25549774d0684aa14b250e3e81c83e",
+    "mantle": "0x6006d2029f25549774d0684aa14b250e3e81c83e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T20:40:10Z"
+}

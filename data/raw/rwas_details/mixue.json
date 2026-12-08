@@ -1,0 +1,36 @@
+{
+ "id": "mixue",
+ "symbol": "2097.hk",
+ "name": "Mixue",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176223/thumb/MIXUx.png?1787822140",
+  "small": "https://coin-images.coingecko.com/coins/images/102176223/small/MIXUx.png?1787822140",
+  "large": "https://coin-images.coingecko.com/coins/images/102176223/large/MIXUx.png?1787822140"
+ },
+ "web_slug": "mixue",
+ "tokens": [
+  {
+   "id": "mixue-xstock",
+   "symbol": "mixux",
+   "name": "Mixue xStock",
+   "platforms": {
+    "arbitrum-one": "0x8fa39ff32b316e2296630aa05bdd6a4a2e4b7598",
+    "binance-smart-chain": "0x8fa39ff32b316e2296630aa05bdd6a4a2e4b7598",
+    "ethereum": "0x8fa39ff32b316e2296630aa05bdd6a4a2e4b7598",
+    "hyperevm": "0x8fa39ff32b316e2296630aa05bdd6a4a2e4b7598",
+    "ink": "0x8fa39ff32b316e2296630aa05bdd6a4a2e4b7598",
+    "optimistic-ethereum": "0x8fa39ff32b316e2296630aa05bdd6a4a2e4b7598",
+    "solana": "Xs85byjTdWv5Z3YpUqyJjeRaZsxQDz81skYjQKdPDZc",
+    "the-open-network": "EQBpf3S4FVr6IgWYPYCUZo-YzbUzLJV0SJRQ0juLMAnHDOJC",
+    "x-layer": "0x8fa39ff32b316e2296630aa05bdd6a4a2e4b7598",
+    "mantle": "0x8fa39ff32b316e2296630aa05bdd6a4a2e4b7598"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-02T14:54:10Z"
+}

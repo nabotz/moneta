@@ -1,0 +1,76 @@
+{
+ "id": "nextera-energy",
+ "symbol": "nee",
+ "name": "NextEra Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71446/thumb/neeon_160x160.png?1767889812",
+  "small": "https://coin-images.coingecko.com/coins/images/71446/small/neeon_160x160.png?1767889812",
+  "large": "https://coin-images.coingecko.com/coins/images/71446/large/neeon_160x160.png?1767889812"
+ },
+ "web_slug": "nextera-energy",
+ "tokens": [
+  {
+   "id": "nextera-energy-ondo-tokenized",
+   "symbol": "neeon",
+   "name": "NextEra Energy (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf46ba88694cd7933ca28be84ee787ad5732e856b",
+    "binance-smart-chain": "0xe9d43f7e6b2237e8873a7003b3f43c6b03160be5",
+    "solana": "t7eN6cGwRMFaZvsNW2SmVwkedmHtDdrxA4ycNE5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "nextera-energy-rstock",
+   "symbol": "rnee",
+   "name": "NextEra Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd5bc195a8f19cf12f59c05fd3266cf39a3306706",
+    "morph-l2": "0x920765f41a513814265bc6aee56b6c920da15f0a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "nextera-energy-xstock",
+   "symbol": "neex",
+   "name": "NextEra Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0x838724754537372051fca62302e346355c7cb4dc",
+    "binance-smart-chain": "0x838724754537372051fca62302e346355c7cb4dc",
+    "ethereum": "0x838724754537372051fca62302e346355c7cb4dc",
+    "hyperevm": "0x838724754537372051fca62302e346355c7cb4dc",
+    "ink": "0x838724754537372051fca62302e346355c7cb4dc",
+    "optimistic-ethereum": "0x838724754537372051fca62302e346355c7cb4dc",
+    "solana": "Xs4f5EbxL1bB89N7ADF7smF8fXxifJa3t6SexZufBWA",
+    "the-open-network": "EQCJsASGQqszVByo9qU4rMi_XVdOST-KpaHn_ToAnNpkit2f",
+    "x-layer": "0x838724754537372051fca62302e346355c7cb4dc",
+    "mantle": "0x838724754537372051fca62302e346355c7cb4dc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "nextera-energy-stove-tokenized-stock",
+   "symbol": "nees",
+   "name": "NextEra Energy (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xfbb80703eefb6c98d3ee68f7c6439cbee23d0d15",
+    "binance-smart-chain": "0xff97b9284a14c82d3e581f98a30614da652745fe"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

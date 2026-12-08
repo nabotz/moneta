@@ -1,0 +1,30 @@
+{
+ "id": "sp-funds-s-p-global-reit-sharia-etf",
+ "symbol": "spre",
+ "name": "SP Funds S&P Global REIT Sharia ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174971/thumb/dinari-logo-green-with-margin.png?1785402748",
+  "small": "https://coin-images.coingecko.com/coins/images/102174971/small/dinari-logo-green-with-margin.png?1785402748",
+  "large": "https://coin-images.coingecko.com/coins/images/102174971/large/dinari-logo-green-with-margin.png?1785402748"
+ },
+ "web_slug": "sp-funds-s-p-global-reit-sharia-etf",
+ "tokens": [
+  {
+   "id": "sp-funds-s-p-global-reit-sharia-etf-dinari-tokenized-etf",
+   "symbol": "spre",
+   "name": "SP Funds S&P Global REIT Sharia ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xd094ac2ac896c1467969dde708e4929cae71d18b",
+    "base": "0x53064a5923b95e99848fe71f883623445b42ffa2",
+    "arbitrum-one": "0xe4566c67069d2520cfad60a37b2d0a2055b93eb3",
+    "avalanche": "0xe13bd63e57524241bc7c002968d4a7d58e5df6cc"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T09:34:30Z"
+}

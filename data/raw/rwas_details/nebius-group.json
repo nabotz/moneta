@@ -1,0 +1,116 @@
+{
+ "id": "nebius-group",
+ "symbol": "nbis",
+ "name": "Nebius Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174367/thumb/nbisb-bstocks.png?1783453205",
+  "small": "https://coin-images.coingecko.com/coins/images/102174367/small/nbisb-bstocks.png?1783453205",
+  "large": "https://coin-images.coingecko.com/coins/images/102174367/large/nbisb-bstocks.png?1783453205"
+ },
+ "web_slug": "nebius-group",
+ "tokens": [
+  {
+   "id": "nebius-bstocks-tokenized-stock",
+   "symbol": "nbisb",
+   "name": "Nebius (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xe256bc2a4f5297f8ba6f043f180a46300ecbcbb1"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "nebius-group-ondo-tokenized",
+   "symbol": "nbison",
+   "name": "Nebius Group (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xe4babaa960ba7d37860f3fe00d7b95d3868e8edc",
+    "binance-smart-chain": "0xee268780473e7a0e47bac41547c6e01512555a16",
+    "solana": "DiRshqNDE68bWbGdLHm1GwQ76MvWQG3af6w1NdQondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "nebius-rstock",
+   "symbol": "rnbis",
+   "name": "Nebius Group Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb9ed8f34a0b5bf06ee9687a0208dcd708f38e633",
+    "morph-l2": "0x565ac9fca4f65d3d2c8f01dbe48bc21b35ec5c7e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "nebius-group-robinhood-tokenized-stock",
+   "symbol": "nbis",
+   "name": "Nebius Group • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x9d9c6684f596f66a64c030b93a886d51fd4d7931"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "nebius-group-n-v-backpack-securities",
+   "symbol": "nbis",
+   "name": "Nebius Group N.V. (Backpack Securities)",
+   "platforms": {
+    "solana": "NBiSF3UaVUFtRzHwAfxyHsBCAZWGEKnMpewAE4oh7BG"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "nebius-group-astock",
+   "symbol": "anbis",
+   "name": "Nebius Group aStock",
+   "platforms": {
+    "arbitrum-one": "0x822594e4bc4c8237e77e5620744d3f383e77d4fe",
+    "robinhood": "0x822594e4bc4c8237e77e5620744d3f383e77d4fe",
+    "monad": "0x822594e4bc4c8237e77e5620744d3f383e77d4fe",
+    "ethereum": "0x822594e4bc4c8237e77e5620744d3f383e77d4fe",
+    "base": "0x822594e4bc4c8237e77e5620744d3f383e77d4fe",
+    "binance-smart-chain": "0x822594e4bc4c8237e77e5620744d3f383e77d4fe"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "nebius-xstock",
+   "symbol": "nbisx",
+   "name": "Nebius xStock",
+   "platforms": {
+    "arbitrum-one": "0x0361d9e8a923d0fe9b8877d9bc9f38abffb46f74",
+    "binance-smart-chain": "0x0361d9e8a923d0fe9b8877d9bc9f38abffb46f74",
+    "ethereum": "0x0361d9e8a923d0fe9b8877d9bc9f38abffb46f74",
+    "hyperevm": "0x0361d9e8a923d0fe9b8877d9bc9f38abffb46f74",
+    "ink": "0x0361d9e8a923d0fe9b8877d9bc9f38abffb46f74",
+    "optimistic-ethereum": "0x0361d9e8a923d0fe9b8877d9bc9f38abffb46f74",
+    "solana": "Xsii5eERa2sKFyTHQqdYxpxL5xoUSLVurzHeqBEMBho",
+    "the-open-network": "EQCT4hLYJ4QxT1Orz4X1_-NGWm52u0cL09eZwRvdd62SNKMz",
+    "x-layer": "0x0361d9e8a923d0fe9b8877d9bc9f38abffb46f74",
+    "mantle": "0x0361d9e8a923d0fe9b8877d9bc9f38abffb46f74"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:30Z"
+}

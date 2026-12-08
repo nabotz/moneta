@@ -1,0 +1,30 @@
+{
+ "id": "aci-worldwide",
+ "symbol": "aciw",
+ "name": "ACI Worldwide",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175042/thumb/dinari-logo-green-with-margin.png?1785402998",
+  "small": "https://coin-images.coingecko.com/coins/images/102175042/small/dinari-logo-green-with-margin.png?1785402998",
+  "large": "https://coin-images.coingecko.com/coins/images/102175042/large/dinari-logo-green-with-margin.png?1785402998"
+ },
+ "web_slug": "aci-worldwide",
+ "tokens": [
+  {
+   "id": "aci-worldwide-dinari-tokenized-stock",
+   "symbol": "aciw",
+   "name": "ACI Worldwide (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8ba7169694799c467ecee98dbb9e90448fd38c53",
+    "base": "0x8ba7169694799c467ecee98dbb9e90448fd38c53",
+    "arbitrum-one": "0x8ba7169694799c467ecee98dbb9e90448fd38c53",
+    "avalanche": "0x8ba7169694799c467ecee98dbb9e90448fd38c53"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T14:20:20Z"
+}

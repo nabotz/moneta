@@ -1,0 +1,49 @@
+{
+ "id": "texas-pacific-land",
+ "symbol": "tpl",
+ "name": "Texas Pacific Land",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177818/thumb/finnhub_logo20260911-1-fjapgi.png?1789120955",
+  "small": "https://coin-images.coingecko.com/coins/images/102177818/small/finnhub_logo20260911-1-fjapgi.png?1789120955",
+  "large": "https://coin-images.coingecko.com/coins/images/102177818/large/finnhub_logo20260911-1-fjapgi.png?1789120955"
+ },
+ "web_slug": "texas-pacific-land",
+ "tokens": [
+  {
+   "id": "texas-pacific-land-corporation-rstock",
+   "symbol": "rtpl",
+   "name": "Texas Pacific Land Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x317bcc70369f2ad4727c793d5051c3f694b8006d",
+    "morph-l2": "0x2a6c350f91203708d3675d04ee21e0e812218ad5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "texas-pacific-land-xstock",
+   "symbol": "tplx",
+   "name": "Texas Pacific Land xStock",
+   "platforms": {
+    "arbitrum-one": "0x6c045bfd262bf5e5af067bb5280e044bcbb574fd",
+    "binance-smart-chain": "0x6c045bfd262bf5e5af067bb5280e044bcbb574fd",
+    "ethereum": "0x6c045bfd262bf5e5af067bb5280e044bcbb574fd",
+    "hyperevm": "0x6c045bfd262bf5e5af067bb5280e044bcbb574fd",
+    "ink": "0x6c045bfd262bf5e5af067bb5280e044bcbb574fd",
+    "optimistic-ethereum": "0x6c045bfd262bf5e5af067bb5280e044bcbb574fd",
+    "solana": "XsNpiekiQLb87S2VqmaYjez6sNSrjoK78nCPAF8uaCF",
+    "the-open-network": "EQCxD19tgqMrfXs08d6AxhpdLC9DI1EFMX_xPT_DmVs_UkEl",
+    "x-layer": "0x6c045bfd262bf5e5af067bb5280e044bcbb574fd",
+    "mantle": "0x6c045bfd262bf5e5af067bb5280e044bcbb574fd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T19:57:00Z"
+}

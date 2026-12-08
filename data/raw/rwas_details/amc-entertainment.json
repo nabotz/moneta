@@ -1,0 +1,105 @@
+{
+ "id": "amc-entertainment",
+ "symbol": "amc",
+ "name": "AMC Entertainment",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178974/thumb/amcb.jpg?1790818784",
+  "small": "https://coin-images.coingecko.com/coins/images/102178974/small/amcb.jpg?1790818784",
+  "large": "https://coin-images.coingecko.com/coins/images/102178974/large/amcb.jpg?1790818784"
+ },
+ "web_slug": "amc-entertainment",
+ "tokens": [
+  {
+   "id": "amc-entertainment-holdings-inc-robinhood-token",
+   "symbol": "amc",
+   "name": "AMC Entertainment Holdings, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x05a3d1cd21d0c88145e82600e62e7e496e0f222b"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "amc-entertainment-holdings-bstocks-tokenized-stock",
+   "symbol": "amcb",
+   "name": "AMC Entertainment Holdings (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x96e7d606e229448ef817a7f35fd7394c3e15d00c"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "amc-entertainment-backpack-securities",
+   "symbol": "amc",
+   "name": "AMC Entertainment (Backpack Securities)",
+   "platforms": {
+    "solana": "AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "amc-entertainment-ondo-tokenized-stocks",
+   "symbol": "amcon",
+   "name": "AMC Entertainment (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x592643a667633bca51cb2387c98b6de6ce549a45",
+    "binance-smart-chain": "0x1d7b5e06fdbe4fd33f5c64c081e32b5d539751d0",
+    "solana": "C9xNaNujcF1a5fidWAAFReFYqhLRVbyk4yPyGqzondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "amc-entertainment-rstock",
+   "symbol": "ramc",
+   "name": "AMC Entertainment Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x467011f8fec3b76d0e0eac249b7b5476f129a7fd",
+    "morph-l2": "0xd46d6959c13f6a0ae3269857fe07b36d1998cacf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "amc-entertainment-holdings-dinari-tokenized-stock",
+   "symbol": "amc",
+   "name": "AMC ENTERTAINMENT HOLDINGS (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x800ee7b69dce0f6649bb0c879b468a665b1a44ce",
+    "base": "0xfdaf8d69fa9931f00b92e14bc4233cb438b24980",
+    "arbitrum-one": "0x28bf1c9ee2eb746a2d61a0bec97a344028171d6c",
+    "avalanche": "0xb970ed047600e24e2428cbef20e074e5a593ce1b"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "amc-entertainment-holdings-inc-coinbase-tokenized-stock",
+   "symbol": "amcc",
+   "name": "AMC Entertainment Holdings, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000cd7e6b8042cb7c2bb5"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

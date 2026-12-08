@@ -1,0 +1,30 @@
+{
+ "id": "carlyle-secured-lending",
+ "symbol": "cgbd",
+ "name": "Carlyle Secured Lending",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175092/thumb/dinari-logo-green-with-margin.png?1785403175",
+  "small": "https://coin-images.coingecko.com/coins/images/102175092/small/dinari-logo-green-with-margin.png?1785403175",
+  "large": "https://coin-images.coingecko.com/coins/images/102175092/large/dinari-logo-green-with-margin.png?1785403175"
+ },
+ "web_slug": "carlyle-secured-lending",
+ "tokens": [
+  {
+   "id": "carlyle-secured-lending-dinari-tokenized-stock",
+   "symbol": "cgbd",
+   "name": "Carlyle Secured Lending (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x90b28056c357276c0560a4a9fcb7f30b3e6c2acc",
+    "base": "0x68661d4fc9d373fca0fba0c025af3a2a2123940d",
+    "arbitrum-one": "0x67e097cd4f932ed3275eee812ed737b5dc882520",
+    "avalanche": "0x90b28056c357276c0560a4a9fcb7f30b3e6c2acc"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-08-12T04:01:10Z"
+}

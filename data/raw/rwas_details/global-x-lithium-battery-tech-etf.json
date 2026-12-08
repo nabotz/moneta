@@ -1,0 +1,42 @@
+{
+ "id": "global-x-lithium-battery-tech-etf",
+ "symbol": "lit",
+ "name": "Global X Lithium & Battery Tech ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173851/thumb/liton_160x160.png?1781494640",
+  "small": "https://coin-images.coingecko.com/coins/images/102173851/small/liton_160x160.png?1781494640",
+  "large": "https://coin-images.coingecko.com/coins/images/102173851/large/liton_160x160.png?1781494640"
+ },
+ "web_slug": "global-x-lithium-battery-tech-etf",
+ "tokens": [
+  {
+   "id": "global-x-lithium-battery-tech-etf-ondo-tokenized",
+   "symbol": "liton",
+   "name": "Global X Lithium & Battery Tech ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x3eb4293b73080214012def05244ec291094c6c14",
+    "binance-smart-chain": "0xfd7778d5d4e804b5b512471df36d60c465199a52",
+    "solana": "syb82jXkHWbcWgxoRqrvAcoCdsAb3y1fnCYo561ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "global-x-lithium-battery-tech-etf-rstock",
+   "symbol": "rlit",
+   "name": "Global X Lithium & Battery Tech ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5f02ee60f8babcb4f7432731a2b8e719251618b2",
+    "morph-l2": "0x2a8a7af61e2904504243cf81529d4f558632f455"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:31:10Z"
+}

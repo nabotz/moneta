@@ -1,0 +1,43 @@
+{
+ "id": "shell",
+ "symbol": "shel",
+ "name": "Shell",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175167/thumb/dinari-logo-green-with-margin.png?1785403440",
+  "small": "https://coin-images.coingecko.com/coins/images/102175167/small/dinari-logo-green-with-margin.png?1785403440",
+  "large": "https://coin-images.coingecko.com/coins/images/102175167/large/dinari-logo-green-with-margin.png?1785403440"
+ },
+ "web_slug": "shell",
+ "tokens": [
+  {
+   "id": "shell-dinari-tokenized-stock",
+   "symbol": "shel",
+   "name": "Shell (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x3b08dc547cd35e84381823ced2c440b99fdecf82",
+    "base": "0x1ab39ab68efb874327c48aec577df05a81392c20",
+    "arbitrum-one": "0x4896872230338da3c44e50630a354983b4d32e26",
+    "avalanche": "0x751d24d3b6657328623d88bc196efaf11ff1bb29"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "shell-rstock",
+   "symbol": "rshel",
+   "name": "Shell Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf589a0b24cf34935f5325dd5d751d66c00c738c9",
+    "morph-l2": "0x9935f73f91f10334f5b87a5b066ba5788c79ca48"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "invesco-exchange-traded-fund-trust-invesco-water-resources-etf",
+ "symbol": "pho",
+ "name": "Invesco Exchange-Traded Fund Trust Invesco Water Resources ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174945/thumb/dinari-logo-green-with-margin.png?1785402654",
+  "small": "https://coin-images.coingecko.com/coins/images/102174945/small/dinari-logo-green-with-margin.png?1785402654",
+  "large": "https://coin-images.coingecko.com/coins/images/102174945/large/dinari-logo-green-with-margin.png?1785402654"
+ },
+ "web_slug": "invesco-exchange-traded-fund-trust-invesco-water-resources-etf",
+ "tokens": [
+  {
+   "id": "invesco-exchange-traded-fund-trust-invesco-water-resources-etf-dinari-tokenized-etf",
+   "symbol": "pho",
+   "name": "Invesco Exchange-Traded Fund Trust Invesco Water Resources ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x251530c7f24d6904a31425b9afa24b0e1e5aafde",
+    "base": "0xcc69d36075d563d010d829db7a9caa50b3487bb0",
+    "arbitrum-one": "0xad6a646c1b262586ef3a8b6c6304e7c9218ecac4",
+    "avalanche": "0xb4a0d418a150c2deb96970277332e032c79d0832"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

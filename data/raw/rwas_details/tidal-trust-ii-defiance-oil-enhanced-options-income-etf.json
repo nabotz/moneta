@@ -1,0 +1,30 @@
+{
+ "id": "tidal-trust-ii-defiance-oil-enhanced-options-income-etf",
+ "symbol": "usoy",
+ "name": "Tidal Trust II Defiance Oil Enhanced Options Income ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175075/thumb/dinari-logo-green-with-margin.png?1785403115",
+  "small": "https://coin-images.coingecko.com/coins/images/102175075/small/dinari-logo-green-with-margin.png?1785403115",
+  "large": "https://coin-images.coingecko.com/coins/images/102175075/large/dinari-logo-green-with-margin.png?1785403115"
+ },
+ "web_slug": "tidal-trust-ii-defiance-oil-enhanced-options-income-etf",
+ "tokens": [
+  {
+   "id": "tidal-trust-ii-defiance-oil-enhanced-options-income-etf-dinari-tokenized-etf",
+   "symbol": "usoy",
+   "name": "Tidal Trust II Defiance Oil Enhanced Options Income ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xb9ed2ebe38f0daaddf276908d79347525b84fa31",
+    "base": "0x886f894f6bc8aee578aa8d5204bb9b6b4a5ef76b",
+    "arbitrum-one": "0x537143d1c0ab158b6b76a26121fc8747b6c4308b",
+    "avalanche": "0xb9ed2ebe38f0daaddf276908d79347525b84fa31"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:00Z"
+}

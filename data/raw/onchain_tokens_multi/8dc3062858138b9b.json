@@ -1,0 +1,782 @@
+[
+ {
+  "id": "solana_XsKq6Ac27X857u18jH8MrWQ3bEA5ZfUSGriawpyu8xw",
+  "type": "token",
+  "attributes": {
+   "address": "XsKq6Ac27X857u18jH8MrWQ3bEA5ZfUSGriawpyu8xw",
+   "name": "United Airlines xStock",
+   "symbol": "UALx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176408/large/UALx.png?1787822865",
+   "coingecko_coin_id": "united-airlines-xstock",
+   "total_supply": "9555533757966.0",
+   "normalized_total_supply": "95555.33757966",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsKfV36es7HHpJFKrDqaaXSFC1dwsrwLit4N67JH5LV",
+  "type": "token",
+  "attributes": {
+   "address": "XsKfV36es7HHpJFKrDqaaXSFC1dwsrwLit4N67JH5LV",
+   "name": "Affirm xStock",
+   "symbol": "AFRMx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178613/large/AFRMx.png?1790152486",
+   "coingecko_coin_id": "affirm-xstock",
+   "total_supply": "17453413476518.0",
+   "normalized_total_supply": "174534.13476518",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XszH3SckdYS1Kbyj9wcmjttt9Lp8jMgU39rGL8b9Wcp",
+  "type": "token",
+  "attributes": {
+   "address": "XszH3SckdYS1Kbyj9wcmjttt9Lp8jMgU39rGL8b9Wcp",
+   "name": "Docusign xStock",
+   "symbol": "DOCUx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178645/large/DOCUx.png?1790152603",
+   "coingecko_coin_id": "docusign-xstock",
+   "total_supply": "12361904549293.0",
+   "normalized_total_supply": "123619.04549293",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsWV8voFNehNEbuBW8cEAMWwjicXCYskUT4616PFZ6a",
+  "type": "token",
+  "attributes": {
+   "address": "XsWV8voFNehNEbuBW8cEAMWwjicXCYskUT4616PFZ6a",
+   "name": "Tyson Foods xStock",
+   "symbol": "TSNx",
+   "decimals": 8,
+   "image_url": "missing_large.png",
+   "coingecko_coin_id": "tyson-foods-xstock",
+   "total_supply": "17502801791956.0",
+   "normalized_total_supply": "175028.01791956",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs58AdBQTkqkejRvfMrGMQMML1m5xMQKVfKgPmqNhwg",
+  "type": "token",
+  "attributes": {
+   "address": "Xs58AdBQTkqkejRvfMrGMQMML1m5xMQKVfKgPmqNhwg",
+   "name": "Fastenal xStock",
+   "symbol": "FASTx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176082/large/FASTx.png?1787821575",
+   "coingecko_coin_id": "fastenal-xstock",
+   "total_supply": "16892391448506.0",
+   "normalized_total_supply": "168923.91448506",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsyQipBmDKeSy78zCSMp4BY91Cd46Dx3q4eBoSqbBDX",
+  "type": "token",
+  "attributes": {
+   "address": "XsyQipBmDKeSy78zCSMp4BY91Cd46Dx3q4eBoSqbBDX",
+   "name": "PureCycle Technologies xStock",
+   "symbol": "PCTx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178696/large/PCTx.png?1790152783",
+   "coingecko_coin_id": "purecycle-technologies-xstock",
+   "total_supply": "624490563320128.0",
+   "normalized_total_supply": "6244905.63320128",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs6eATub8cqKdztx4asCRFMSzMwtNqAUWiDaUPXxUtD",
+  "type": "token",
+  "attributes": {
+   "address": "Xs6eATub8cqKdztx4asCRFMSzMwtNqAUWiDaUPXxUtD",
+   "name": "Constellation Brands xStock",
+   "symbol": "STZx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176371/large/STZx.png?1787822730",
+   "coingecko_coin_id": "constellation-brands-xstock",
+   "total_supply": "7299597440804.0",
+   "normalized_total_supply": "72995.97440804",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XswJRi3vQhng81dGRXnaUjpyCzM89pwvYyHveT2xzEB",
+  "type": "token",
+  "attributes": {
+   "address": "XswJRi3vQhng81dGRXnaUjpyCzM89pwvYyHveT2xzEB",
+   "name": "Exelon xStock",
+   "symbol": "EXCx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176075/large/EXCx.png?1787821546",
+   "coingecko_coin_id": "exelon-xstock",
+   "total_supply": "21846307076903.0",
+   "normalized_total_supply": "218463.07076903",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsGFoZFgiRxDk49QCAQUArX84V88t7Bz3fsExp7HLuX",
+  "type": "token",
+  "attributes": {
+   "address": "XsGFoZFgiRxDk49QCAQUArX84V88t7Bz3fsExp7HLuX",
+   "name": "Westinghouse Air Brake Technologies xStock",
+   "symbol": "WABx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176440/large/WABx.png?1787822974",
+   "coingecko_coin_id": "westinghouse-air-brake-technologies-xstock",
+   "total_supply": "4087341593993.0",
+   "normalized_total_supply": "40873.41593993",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsLsExw7d7cjbN65GwQzS7HaDxCtyE3rjywcNXqEtxL",
+  "type": "token",
+  "attributes": {
+   "address": "XsLsExw7d7cjbN65GwQzS7HaDxCtyE3rjywcNXqEtxL",
+   "name": "Nutanix xStock",
+   "symbol": "NTNXx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176260/large/NTNXx.png?1787822294",
+   "coingecko_coin_id": "nutanix-xstock",
+   "total_supply": "19039936431888.0",
+   "normalized_total_supply": "190399.36431888",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsfdW27Z6gk5otDjYw5R2ad7PP1dKoR1Qx2ayurRBGc",
+  "type": "token",
+  "attributes": {
+   "address": "XsfdW27Z6gk5otDjYw5R2ad7PP1dKoR1Qx2ayurRBGc",
+   "name": "Ferguson Enterprises xStock",
+   "symbol": "FERGx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176087/large/FERGx.png?1787821596",
+   "coingecko_coin_id": "ferguson-enterprises-xstock",
+   "total_supply": "4256039389624.0",
+   "normalized_total_supply": "42560.39389624",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsH9yfX7GuRbCDnNvD4A7x8gvMc8sc8Htz1fQd7VYWw",
+  "type": "token",
+  "attributes": {
+   "address": "XsH9yfX7GuRbCDnNvD4A7x8gvMc8sc8Htz1fQd7VYWw",
+   "name": "CF Industries xStock",
+   "symbol": "CFx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102175958/large/CFx.png?1787821058",
+   "coingecko_coin_id": "cf-industries-xstock",
+   "total_supply": "7983235171010.0",
+   "normalized_total_supply": "79832.3517101",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsxaiepK535fVqavwRvJVTC64KaCLTtCgQT5jpR3rJt",
+  "type": "token",
+  "attributes": {
+   "address": "XsxaiepK535fVqavwRvJVTC64KaCLTtCgQT5jpR3rJt",
+   "name": "Medline xStock",
+   "symbol": "MDLNx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176219/large/MDLNx.png?1787822124",
+   "coingecko_coin_id": "medline-xstock",
+   "total_supply": "44415868673050.0",
+   "normalized_total_supply": "444158.6867305",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsCbNmXqgaDVDTpXaATSrki9ATKwu1wzfhcYwPriMns",
+  "type": "token",
+  "attributes": {
+   "address": "XsCbNmXqgaDVDTpXaATSrki9ATKwu1wzfhcYwPriMns",
+   "name": "Roper Technologies xStock",
+   "symbol": "ROPx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176329/large/ROPx.png?1787822567",
+   "coingecko_coin_id": "roper-technologies-xstock",
+   "total_supply": "2308075989901.0",
+   "normalized_total_supply": "23080.75989901",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsbPN4VFi14geuC8D2Tb2u37kQM83VSkfMUyvXsWWoC",
+  "type": "token",
+  "attributes": {
+   "address": "XsbPN4VFi14geuC8D2Tb2u37kQM83VSkfMUyvXsWWoC",
+   "name": "Crown Castle xStock",
+   "symbol": "CCIx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102175953/large/CCIx.png?1787821038",
+   "coingecko_coin_id": "crown-castle-xstock",
+   "total_supply": "7065889418830.0",
+   "normalized_total_supply": "70658.8941883",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsQ2JJPzG5EMvkRPSshA1mmpVvGPKBNYQmvuEnzpJhZ",
+  "type": "token",
+  "attributes": {
+   "address": "XsQ2JJPzG5EMvkRPSshA1mmpVvGPKBNYQmvuEnzpJhZ",
+   "name": "Aflac xStock",
+   "symbol": "AFLx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102175882/large/AFLx.png?1787820745",
+   "coingecko_coin_id": "aflac-xstock",
+   "total_supply": "8332342310894.0",
+   "normalized_total_supply": "83323.42310894",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs9bwo2tkrKRJxr9787rKj2bKcQUMFNtbzruYTrxdst",
+  "type": "token",
+  "attributes": {
+   "address": "Xs9bwo2tkrKRJxr9787rKj2bKcQUMFNtbzruYTrxdst",
+   "name": "Las Vegas Sands xStock",
+   "symbol": "LVSx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176209/large/LVSx.png?1787822081",
+   "coingecko_coin_id": "las-vegas-sands-xstock",
+   "total_supply": "25264994338266.0",
+   "normalized_total_supply": "252649.94338266",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs2AVjDnFK6ShEvX6QfSFodHpy8znSBhimB4kvTFTa1",
+  "type": "token",
+  "attributes": {
+   "address": "Xs2AVjDnFK6ShEvX6QfSFodHpy8znSBhimB4kvTFTa1",
+   "name": "IDEXX Laboratories xStock",
+   "symbol": "IDXXx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176152/large/IDXXx.png?1787821866",
+   "coingecko_coin_id": "idexx-laboratories-xstock",
+   "total_supply": "1427881893949.0",
+   "normalized_total_supply": "14278.81893949",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsY112rrZJhJE1J1Z8BTSk135spPGHuGRCfnvr5pSdQ",
+  "type": "token",
+  "attributes": {
+   "address": "XsY112rrZJhJE1J1Z8BTSk135spPGHuGRCfnvr5pSdQ",
+   "name": "Rollins xStock",
+   "symbol": "ROLx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176328/large/ROLx.png?1787822563",
+   "coingecko_coin_id": "rollins-xstock",
+   "total_supply": "28169795516542.0",
+   "normalized_total_supply": "281697.95516542",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs2zWfkYjSCCW4fdC1L36rz77YzTcQtji7ewjWPvuWW",
+  "type": "token",
+  "attributes": {
+   "address": "Xs2zWfkYjSCCW4fdC1L36rz77YzTcQtji7ewjWPvuWW",
+   "name": "Tapestry xStock",
+   "symbol": "TPRx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176393/large/TPRx.png?1787822818",
+   "coingecko_coin_id": "tapestry-xstock",
+   "total_supply": "7995842400658.0",
+   "normalized_total_supply": "79958.42400658",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XszobR4az4oYsssmwsFov326662q84g7UPXzRgrGvfS",
+  "type": "token",
+  "attributes": {
+   "address": "XszobR4az4oYsssmwsFov326662q84g7UPXzRgrGvfS",
+   "name": "Sysco xStock",
+   "symbol": "SYYx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176378/large/SYYx.png?1787822758",
+   "coingecko_coin_id": "sysco-xstock",
+   "total_supply": "12404703943557.0",
+   "normalized_total_supply": "124047.03943557",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs8FjYWcxTREaUj5hv77f4M2UCreGfP7HegLvqzX56X",
+  "type": "token",
+  "attributes": {
+   "address": "Xs8FjYWcxTREaUj5hv77f4M2UCreGfP7HegLvqzX56X",
+   "name": "Carpenter Technology xStock",
+   "symbol": "CRSx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176002/large/CRSx.png?1787821227",
+   "coingecko_coin_id": "carpenter-technology-xstock",
+   "total_supply": "3153400312136.0",
+   "normalized_total_supply": "31534.00312136",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsptQPquxvzKZ7pZTXNhvtXRxFP8vvC6BmS6QL1PALe",
+  "type": "token",
+  "attributes": {
+   "address": "XsptQPquxvzKZ7pZTXNhvtXRxFP8vvC6BmS6QL1PALe",
+   "name": "West Pharmaceutical Services xStock",
+   "symbol": "WSTx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176458/large/WSTx.png?1787823043",
+   "coingecko_coin_id": "west-pharmaceutical-services-xstock",
+   "total_supply": "2808423531845.0",
+   "normalized_total_supply": "28084.23531845",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsWaSDd1S6YhQfsnTquL5ht2TGHe3mabeZ2Kvfpjsnc",
+  "type": "token",
+  "attributes": {
+   "address": "XsWaSDd1S6YhQfsnTquL5ht2TGHe3mabeZ2Kvfpjsnc",
+   "name": "Sun Communities xStock",
+   "symbol": "SUIx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176372/large/SUIx.png?1787822734",
+   "coingecko_coin_id": "sun-communities-xstock",
+   "total_supply": "14167248757871.0",
+   "normalized_total_supply": "141672.48757871",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsNufzbQz3zzhuGTSBi73Rds6wo1ghjn74ooK7ZbLVX",
+  "type": "token",
+  "attributes": {
+   "address": "XsNufzbQz3zzhuGTSBi73Rds6wo1ghjn74ooK7ZbLVX",
+   "name": "Cincinnati Financial xStock",
+   "symbol": "CINFx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102175965/large/CINFx.png?1787821086",
+   "coingecko_coin_id": "cincinnati-financial-xstock",
+   "total_supply": "4408627555579.0",
+   "normalized_total_supply": "44086.27555579",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsS6AVyq5YpDA5yCUYuwxvkk5hvKvFxAt5tUJik9Y5H",
+  "type": "token",
+  "attributes": {
+   "address": "XsS6AVyq5YpDA5yCUYuwxvkk5hvKvFxAt5tUJik9Y5H",
+   "name": "International Paper xStock",
+   "symbol": "IPx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176160/large/IPx.png?1787821896",
+   "coingecko_coin_id": "international-paper-xstock",
+   "total_supply": "27626462068659.0",
+   "normalized_total_supply": "276264.62068659",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsbJzb2V963yBoCKjRJqSLbNUeBsqy6uV4dVnCnNp4q",
+  "type": "token",
+  "attributes": {
+   "address": "XsbJzb2V963yBoCKjRJqSLbNUeBsqy6uV4dVnCnNp4q",
+   "name": "BridgeBio Pharma xStock",
+   "symbol": "BBIOx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178627/large/BBIOx.png?1790152537",
+   "coingecko_coin_id": "bridgebio-pharma-xstock",
+   "total_supply": "13371449441523.0",
+   "normalized_total_supply": "133714.49441523",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsVuEGU83SBvgQiuynK2qtinyPVyKukoTCACdJg2767",
+  "type": "token",
+  "attributes": {
+   "address": "XsVuEGU83SBvgQiuynK2qtinyPVyKukoTCACdJg2767",
+   "name": "HF Sinclair xStock",
+   "symbol": "DINOx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178642/large/DINOx.png?1790152593",
+   "coingecko_coin_id": "hf-sinclair-xstock",
+   "total_supply": "11041453145631.0",
+   "normalized_total_supply": "110414.53145631",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs7pKrTAgPBaXjiZbGm8QQK36GRRX1Vsh7pTndjhxng",
+  "type": "token",
+  "attributes": {
+   "address": "Xs7pKrTAgPBaXjiZbGm8QQK36GRRX1Vsh7pTndjhxng",
+   "name": "GFL Environmental xStock",
+   "symbol": "GFLx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178659/large/GFLx.png?1790152652",
+   "coingecko_coin_id": "gfl-environmental-xstock",
+   "total_supply": "21532371870430.0",
+   "normalized_total_supply": "215323.7187043",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsRifLZvp2XvCpPFQNK6XGTjHSL7sTZmmGyEs4NLAV2",
+  "type": "token",
+  "attributes": {
+   "address": "XsRifLZvp2XvCpPFQNK6XGTjHSL7sTZmmGyEs4NLAV2",
+   "name": "Ally Financial xStock",
+   "symbol": "ALLYx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102175893/large/ALLYx.png?1787820791",
+   "coingecko_coin_id": "ally-financial-xstock",
+   "total_supply": "23824036248164.0",
+   "normalized_total_supply": "238240.36248164",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ }
+]

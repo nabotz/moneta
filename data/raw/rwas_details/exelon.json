@@ -1,0 +1,63 @@
+{
+ "id": "exelon",
+ "symbol": "exc",
+ "name": "Exelon",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177513/thumb/EXC.png?1789118167",
+  "small": "https://coin-images.coingecko.com/coins/images/102177513/small/EXC.png?1789118167",
+  "large": "https://coin-images.coingecko.com/coins/images/102177513/large/EXC.png?1789118167"
+ },
+ "web_slug": "exelon",
+ "tokens": [
+  {
+   "id": "exelon-rstock",
+   "symbol": "rexc",
+   "name": "Exelon Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc0be06d7668bbb19bdb294937bceb4b7ea70bea4",
+    "morph-l2": "0xba6446bea65da27c4c3dcc05a2ee474cc1d4be87"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "exelon-xstock",
+   "symbol": "excx",
+   "name": "Exelon xStock",
+   "platforms": {
+    "arbitrum-one": "0x0a83469837ac8993a9f4f6582deb7dbf14e83f6d",
+    "binance-smart-chain": "0x0a83469837ac8993a9f4f6582deb7dbf14e83f6d",
+    "ethereum": "0x0a83469837ac8993a9f4f6582deb7dbf14e83f6d",
+    "hyperevm": "0x0a83469837ac8993a9f4f6582deb7dbf14e83f6d",
+    "ink": "0x0a83469837ac8993a9f4f6582deb7dbf14e83f6d",
+    "optimistic-ethereum": "0x0a83469837ac8993a9f4f6582deb7dbf14e83f6d",
+    "solana": "XswJRi3vQhng81dGRXnaUjpyCzM89pwvYyHveT2xzEB",
+    "the-open-network": "EQBoPfO22De9ZH8WG-RKCOjE6kNwE5T2Zck_jYTeXqkvXO_D",
+    "x-layer": "0x0a83469837ac8993a9f4f6582deb7dbf14e83f6d",
+    "mantle": "0x0a83469837ac8993a9f4f6582deb7dbf14e83f6d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "exelon-stove-tokenized-stock",
+   "symbol": "excs",
+   "name": "Exelon (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x4fa86ff926a90253601d76151950faa9689390e4",
+    "binance-smart-chain": "0x28a2c6dcc5ba9f0fd64c99ae1aa9c008021e910b",
+    "pharos": "0x06bfa921f4e08eb70f4c8f188444c323d57a5655"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-10-31T10:57:20Z"
+}

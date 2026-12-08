@@ -1,0 +1,74 @@
+{
+ "id": "global-x-robotics-artificial-intelligence-etf",
+ "symbol": "botz",
+ "name": "Global X Robotics & Artificial Intelligence ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173850/thumb/botzon_160x160.png?1781494637",
+  "small": "https://coin-images.coingecko.com/coins/images/102173850/small/botzon_160x160.png?1781494637",
+  "large": "https://coin-images.coingecko.com/coins/images/102173850/large/botzon_160x160.png?1781494637"
+ },
+ "web_slug": "global-x-robotics-artificial-intelligence-etf",
+ "tokens": [
+  {
+   "id": "global-x-robotics-artificial-intelligence-etf-ondo-tokenized",
+   "symbol": "botzon",
+   "name": "Global X Robotics & Artificial Intelligence ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x7abec847a3f9820397c82e1dad231721bf5a6732",
+    "binance-smart-chain": "0xb42f5597eadd424de67b46fe5d1ec4b61367a4e5",
+    "solana": "soLM6jRVdG1PdurSAQDz5qRtwWxXPM6EBvwrkBjondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "global-x-robotics-artificial-intelligence-thematic-etf-rstock",
+   "symbol": "rbotz",
+   "name": "Global X Robotics & Artificial Intelligence ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbd43cdb86adaaba557efaaba49c53347bb963ed3",
+    "morph-l2": "0x46f090b954e259e937a678be1dd2c6b50e02b440"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "global-x-funds-global-x-robotics-artificial-intelligence-etf-dinari-tokenized-etf",
+   "symbol": "botz",
+   "name": "Global X Funds Global X Robotics & Artificial Intelligence ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x387f496bb9412f79c83b12c452729c5ed94b15b1",
+    "base": "0x504c2d7eac2b7f5084160d17eef4f01bb043d18d",
+    "arbitrum-one": "0xba28d0d28a2bcbf34b9339b7230dcf8068e2f323",
+    "avalanche": "0xaa353fefc1b8ca05fa699543b374d03567eafe7c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "global-x-robotics-ai-astock",
+   "symbol": "abotz",
+   "name": "Global X Robotics & AI aStock",
+   "platforms": {
+    "arbitrum-one": "0xfd8ae3a6e660efdfce2ae9bdcdcb81c9a959a846",
+    "monad": "0xfd8ae3a6e660efdfce2ae9bdcdcb81c9a959a846",
+    "ethereum": "0xfd8ae3a6e660efdfce2ae9bdcdcb81c9a959a846",
+    "base": "0xfd8ae3a6e660efdfce2ae9bdcdcb81c9a959a846",
+    "robinhood": "0xfd8ae3a6e660efdfce2ae9bdcdcb81c9a959a846",
+    "binance-smart-chain": "0xfd8ae3a6e660efdfce2ae9bdcdcb81c9a959a846"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

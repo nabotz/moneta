@@ -1,0 +1,103 @@
+{
+ "id": "robostrategy",
+ "symbol": "bot",
+ "name": "RoboStrategy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174238/thumb/rwY4c-Zc_400x400.jpg?1782650086",
+  "small": "https://coin-images.coingecko.com/coins/images/102174238/small/rwY4c-Zc_400x400.jpg?1782650086",
+  "large": "https://coin-images.coingecko.com/coins/images/102174238/large/rwY4c-Zc_400x400.jpg?1782650086"
+ },
+ "web_slug": "robostrategy",
+ "tokens": [
+  {
+   "id": "robostrategy-backpack-securities",
+   "symbol": "bot",
+   "name": "RoboStrategy (Backpack Securities)",
+   "platforms": {
+    "solana": "BoTx8y9ynfdxf5ZjWtCoBVkff52qKA82ysaLU8ZM6d8T"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "robostrategy-bstocks-tokenized-stock",
+   "symbol": "botb",
+   "name": "RoboStrategy (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xd16c99b3f877b22a5dd42eef2fa77bd403306685"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "robostrategy-ondo-tokenized",
+   "symbol": "boton",
+   "name": "RoboStrategy (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x0e05ba0756c504b69aaa642f7379cd1af7c63969",
+    "binance-smart-chain": "0xc43ae29afe58bf90da6fe3edd570c2e735fb2850",
+    "solana": "b8UDyp3Yx19rcdaBUNegoojyUdhPpiPQ46bFrtQQQon"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "robostrategy-inc-astock",
+   "symbol": "abot",
+   "name": "RoboStrategy Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x5f3b897deea4ea0cb6aefe50bd2ae556cf6f4b63",
+    "base": "0x5f3b897deea4ea0cb6aefe50bd2ae556cf6f4b63",
+    "ethereum": "0x5f3b897deea4ea0cb6aefe50bd2ae556cf6f4b63",
+    "monad": "0x5f3b897deea4ea0cb6aefe50bd2ae556cf6f4b63",
+    "binance-smart-chain": "0x5f3b897deea4ea0cb6aefe50bd2ae556cf6f4b63",
+    "robinhood": "0x5f3b897deea4ea0cb6aefe50bd2ae556cf6f4b63"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "robostrategy-xstock",
+   "symbol": "botx",
+   "name": "RoboStrategy xStock",
+   "platforms": {
+    "arbitrum-one": "0x1f2c8792148e4dc81a86109504810f2d5f2f26e4",
+    "binance-smart-chain": "0x1f2c8792148e4dc81a86109504810f2d5f2f26e4",
+    "ethereum": "0x1f2c8792148e4dc81a86109504810f2d5f2f26e4",
+    "hyperevm": "0x1f2c8792148e4dc81a86109504810f2d5f2f26e4",
+    "ink": "0x1f2c8792148e4dc81a86109504810f2d5f2f26e4",
+    "optimistic-ethereum": "0x1f2c8792148e4dc81a86109504810f2d5f2f26e4",
+    "solana": "Xsi8P9r7ZWDBBnBj9JTfnKWqyKNV19X2CQPWQsGdjnS",
+    "the-open-network": "EQAh7VEMciQp530YBbBDSVw9XNtjB8XSTlnwfn_MVmWz2f6t",
+    "x-layer": "0x1f2c8792148e4dc81a86109504810f2d5f2f26e4",
+    "mantle": "0x1f2c8792148e4dc81a86109504810f2d5f2f26e4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "robostrategy-rstock",
+   "symbol": "rbot",
+   "name": "RoboStrategy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb5db2fd746ba6dbd95dada18297c4305bf64d27c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

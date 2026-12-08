@@ -1,0 +1,62 @@
+{
+ "id": "ttm-technologies",
+ "symbol": "ttmi",
+ "name": "TTM Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177727/thumb/finnhub_logo20260911-1-el1rvf.png?1789120673",
+  "small": "https://coin-images.coingecko.com/coins/images/102177727/small/finnhub_logo20260911-1-el1rvf.png?1789120673",
+  "large": "https://coin-images.coingecko.com/coins/images/102177727/large/finnhub_logo20260911-1-el1rvf.png?1789120673"
+ },
+ "web_slug": "ttm-technologies",
+ "tokens": [
+  {
+   "id": "ttm-technologies-rstock",
+   "symbol": "rttmi",
+   "name": "TTM Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x93bbd2c73e180f1e0142a1a4b19021faa0e3b056"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ttm-technologies-ondo-tokenized",
+   "symbol": "ttmion",
+   "name": "TTM Technologies (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xdebb8e6f581655759e3d64f769247a007af0ae36",
+    "binance-smart-chain": "0xf400b05ad5a791c65acc3f905e5ade5f1b653c8c",
+    "solana": "kWmjV2XdK5tbV6kZrM8grS6EGFmuH5i5HFW3YyLondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ttm-technologies-xstock",
+   "symbol": "ttmix",
+   "name": "TTM Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0xe1c691e2366c26ec357444daadde253fbed85d70",
+    "binance-smart-chain": "0xe1c691e2366c26ec357444daadde253fbed85d70",
+    "ethereum": "0xe1c691e2366c26ec357444daadde253fbed85d70",
+    "hyperevm": "0xe1c691e2366c26ec357444daadde253fbed85d70",
+    "ink": "0xe1c691e2366c26ec357444daadde253fbed85d70",
+    "mantle": "0xe1c691e2366c26ec357444daadde253fbed85d70",
+    "optimistic-ethereum": "0xe1c691e2366c26ec357444daadde253fbed85d70",
+    "solana": "Xs1PSc6DL1cdDPTbyJevgYYU7uA1wiJQESzrpWM7JRv",
+    "the-open-network": "EQBgk0en2Ly5lgACKzeJhDvVBV7qDQbzlnszw_tyewRZJsdk",
+    "x-layer": "0xe1c691e2366c26ec357444daadde253fbed85d70"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

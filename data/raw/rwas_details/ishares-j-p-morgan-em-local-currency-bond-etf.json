@@ -1,0 +1,29 @@
+{
+ "id": "ishares-j-p-morgan-em-local-currency-bond-etf",
+ "symbol": "lemb",
+ "name": "iShares J.P. Morgan EM Local Currency Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173855/thumb/lembon_160x160.png?1781494652",
+  "small": "https://coin-images.coingecko.com/coins/images/102173855/small/lembon_160x160.png?1781494652",
+  "large": "https://coin-images.coingecko.com/coins/images/102173855/large/lembon_160x160.png?1781494652"
+ },
+ "web_slug": "ishares-j-p-morgan-em-local-currency-bond-etf",
+ "tokens": [
+  {
+   "id": "ishares-j-p-morgan-em-local-currency-bond-etf-ondo-tokenized",
+   "symbol": "lembon",
+   "name": "iShares J.P. Morgan EM Local Currency Bond ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd9e7c53205048f83859815852616cd65d87aa83e",
+    "binance-smart-chain": "0x653156b9a46e21906dddc82414871bbdb0261319",
+    "solana": "teZfcA6zpP476eKzED1daqBWDtuwbk9e2Ejk2cpondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T15:45:50Z"
+}

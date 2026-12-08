@@ -1,0 +1,48 @@
+{
+ "id": "roper-technologies",
+ "symbol": "rop",
+ "name": "Roper Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177613/thumb/05ed28c63a5d8f5457397332d5673958.png?1789118486",
+  "small": "https://coin-images.coingecko.com/coins/images/102177613/small/05ed28c63a5d8f5457397332d5673958.png?1789118486",
+  "large": "https://coin-images.coingecko.com/coins/images/102177613/large/05ed28c63a5d8f5457397332d5673958.png?1789118486"
+ },
+ "web_slug": "roper-technologies",
+ "tokens": [
+  {
+   "id": "roper-technologies-rstock",
+   "symbol": "rrop",
+   "name": "Roper Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x367da70938176bd1621979ccfb0c22d041d3c5ea"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "roper-technologies-xstock",
+   "symbol": "ropx",
+   "name": "Roper Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0x0bf897240c444ced24cf8e18cb76700b3596d944",
+    "binance-smart-chain": "0x0bf897240c444ced24cf8e18cb76700b3596d944",
+    "ethereum": "0x0bf897240c444ced24cf8e18cb76700b3596d944",
+    "hyperevm": "0x0bf897240c444ced24cf8e18cb76700b3596d944",
+    "ink": "0x0bf897240c444ced24cf8e18cb76700b3596d944",
+    "optimistic-ethereum": "0x0bf897240c444ced24cf8e18cb76700b3596d944",
+    "solana": "XsCbNmXqgaDVDTpXaATSrki9ATKwu1wzfhcYwPriMns",
+    "the-open-network": "EQC9wD8XpOVQ4dBEMy2AutHpRZtVgPGCeZVGcDlzmP_QoLtN",
+    "x-layer": "0x0bf897240c444ced24cf8e18cb76700b3596d944",
+    "mantle": "0x0bf897240c444ced24cf8e18cb76700b3596d944"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-31T14:13:30Z"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "global-x-s-p-500-covered-call-etf",
+ "symbol": "xyld",
+ "name": "Global X S&P 500 Covered Call ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173830/thumb/xyldon_160x160.png?1781494680",
+  "small": "https://coin-images.coingecko.com/coins/images/102173830/small/xyldon_160x160.png?1781494680",
+  "large": "https://coin-images.coingecko.com/coins/images/102173830/large/xyldon_160x160.png?1781494680"
+ },
+ "web_slug": "global-x-s-p-500-covered-call-etf",
+ "tokens": [
+  {
+   "id": "global-x-s-p-500-covered-call-etf-ondo-tokenized",
+   "symbol": "xyldon",
+   "name": "Global X S&P 500 Covered Call ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x034c9ffec64597e0a0622ca5b9eaf00839052e0a",
+    "binance-smart-chain": "0x1fe12abdf560c753acbc63533519d74801e04958",
+    "solana": "wCr7YFeYDWyYSebsoMY75g8c9pguGeVB3rT6kYjondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T18:35:20Z"
+}

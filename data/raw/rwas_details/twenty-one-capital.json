@@ -1,0 +1,42 @@
+{
+ "id": "twenty-one-capital",
+ "symbol": "xxi",
+ "name": "Twenty One Capital",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175012/thumb/dinari-logo-green-with-margin.png?1785402892",
+  "small": "https://coin-images.coingecko.com/coins/images/102175012/small/dinari-logo-green-with-margin.png?1785402892",
+  "large": "https://coin-images.coingecko.com/coins/images/102175012/large/dinari-logo-green-with-margin.png?1785402892"
+ },
+ "web_slug": "twenty-one-capital",
+ "tokens": [
+  {
+   "id": "twenty-one-capital-dinari-tokenized-stock",
+   "symbol": "xxi",
+   "name": "Twenty One Capital (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x0a4af150d228f52220669ebc79fd7b90d7e5fa1b",
+    "base": "0x13dd287e5d5fe3b9c81caf1e0e25e8299c3bb2c4",
+    "arbitrum-one": "0x9e52fd0c9ba81cf4fa3719c71e6e5282ef3bd3f8",
+    "avalanche": "0x77695f942f3ebfa5a92c0dad6a5e9a4612ea30fe"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "twenty-one-capital-inc-coinbase-tokenized-stock",
+   "symbol": "xxic",
+   "name": "Twenty One Capital, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000115bf2283265fb04db"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:50Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "ishares-russell-2000-value-etf",
+ "symbol": "iwn",
+ "name": "iShares Russell 2000 Value ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68540/thumb/iwnon_160x160.png?1756105013",
+  "small": "https://coin-images.coingecko.com/coins/images/68540/small/iwnon_160x160.png?1756105013",
+  "large": "https://coin-images.coingecko.com/coins/images/68540/large/iwnon_160x160.png?1756105013"
+ },
+ "web_slug": "ishares-russell-2000-value-etf",
+ "tokens": [
+  {
+   "id": "ishares-russell-2000-value-etf-ondo-tokenized-etf",
+   "symbol": "iwnon",
+   "name": "iShares Russell 2000 Value ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x9dcf7f739b8c0270e2fc0cc8d0dabe355a150dba",
+    "binance-smart-chain": "0xf54b94ea21e1da5d51ef00fd4502225e5394f874",
+    "solana": "DX7g7WNjDpVzNK9CG81v7wb6ZbiNzYfkdzH2Xs5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-russell-2000-value-etf-rstock",
+   "symbol": "riwn",
+   "name": "iShares Russell 2000 Value ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x440d26ea7d1a07baf3de19926ba2cb3b6e8a2a3a",
+    "morph-l2": "0x0e22ef7ef9cc30534f6eb6e63e009098394d645d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T18:26:40Z"
+}

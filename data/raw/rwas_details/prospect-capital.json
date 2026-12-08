@@ -1,0 +1,30 @@
+{
+ "id": "prospect-capital",
+ "symbol": "psec",
+ "name": "Prospect Capital",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175099/thumb/dinari-logo-green-with-margin.png?1785403200",
+  "small": "https://coin-images.coingecko.com/coins/images/102175099/small/dinari-logo-green-with-margin.png?1785403200",
+  "large": "https://coin-images.coingecko.com/coins/images/102175099/large/dinari-logo-green-with-margin.png?1785403200"
+ },
+ "web_slug": "prospect-capital",
+ "tokens": [
+  {
+   "id": "prospect-capital-dinari-tokenized-stock",
+   "symbol": "psec",
+   "name": "Prospect Capital (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x9e43e16b727630d765ae50d89198dc3192fa55d5",
+    "base": "0x492c12d7da7b82644d22a89849fb77843f2465cb",
+    "arbitrum-one": "0x236e09e5eac020a8f3ad5178ed6a57a9d2ad6043",
+    "avalanche": "0x9e43e16b727630d765ae50d89198dc3192fa55d5"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T02:51:40Z"
+}

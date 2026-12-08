@@ -1,0 +1,68 @@
+$ npx tsx scripts/data/build-catalog.ts --from-samples
+• build-catalog (from samples)
+  asset universe: 743 assets (docs/samples/rwas_universe.json)
+  sample token TQQQx (tqqq-xstock) has no catalog asset — skipped
+  sample token DRAMx (storage-etf-roundhill-xstock) has no catalog asset — skipped
+  sample token tSpaceX (tessera-spacex-tokenized-share) has no catalog asset — skipped
+  issuer tokens: 10 assets with a sampled token list
+  onchain liquidity: 30 sampled mints (offline)
+  mint info: cache only (--from-samples makes no network calls)
+! 5 mint(s) have no cached mint info — run without --offline once to fill data/raw/solana_token_programs.json
+  mint info: 7 cached, 0 fetched this run
+✓ wrote 743 entries → data/catalog.json
+  by type: {"stock":500,"etf":241,"commodity":2}
+  on Solana: 5 · buyable (≥ $100.000): 4
+  issuers: {"xStocks":2,"Ondo Finance":1,"Backpack Securities":2}
+  token programs: {"token-2022":5}
+  leveraged ETFs: 47 of 241
+  sample rows:
+  {"id":"1-800-flowers-com","symbol":"FLWS","name":"1-800-Flowers.Com","type":"stock","aliases":[],"solana":null}
+  {"id":"2x-bitcoin-strategy-etf","symbol":"BITX","name":"2x Bitcoin Strategy ETF","type":"etf","aliases":[],"solana":null,"leveraged":true}
+  {"id":"2x-ether-etf","symbol":"ETHU","name":"2x Ether ETF","type":"etf","aliases":[],"solana":null,"leveraged":true}
+  curation report → data/raw/curation_report.md
+
+$ npx tsx scripts/data/validate-aliases.ts --from-samples
+• validate-aliases (sample universe, 743 known ids)
+  aliases: 248 · covered assets: 153
+✓ all alias ids exist
+✓ no duplicate alias keys
+✓ 248 aliases (≥ 150)
+  sample: "AAPL" → apple (Apple)
+  sample: "AirPods" → apple (Apple)
+  sample: "Apple Watch" → apple (Apple)
+
+$ npx tsx scripts/data/validate-themes.ts --from-samples
+• validate-themes (sample universe, 743 known ids)
+✓ 16 themes · 186 keywords · 16 unique names · all assetIds valid
+  sample: tech-gadgets → invesco-qqq-etf, apple, microsoft, nvidia, amd (18 keywords)
+  sample: everyday-shopping → spdr-s-p-500-etf-trust, walmart, costco, procter-gamble (13 keywords)
+  sample: jewelry → gold, silver (11 keywords)
+
+$ npx tsx scripts/data/build-etf-profiles.ts --from-samples
+• build-etf-profiles (from samples)
+✓ wrote 1 ETF profiles → data/etf_profiles.json
+  buyable ETFs in catalog: 241 · cached: 0 · sample: 1 · live calls: 0
+  on the free tier (25/day) rerun tomorrow — cached symbols are skipped
+  holdings mapped to catalog ids: 74/103
+  leveraged profiles: 0
+  sample: invesco-qqq-etf → expenseRatio=0.0018 leveraged=false holdings=103 top=AAPL
+
+$ npx tsx scripts/data/fetch-eval-photos.ts --check
+• fetch-eval-photos --check (offline manifest validation)
+✓ 30 scenes · 8 categories · 4 no-brand · all ids valid
+  sample: phone-apple-01 → [apple] Close-up of an iPhone standing on a desk, home screen lit
+  sample: phone-samsung-01 → [samsung-electronics] Samsung Galaxy phone held in hand, back panel visible
+  sample: laptop-apple-01 → [apple] MacBook laptop open on a table with the desktop showing
+
+$ npx tsc -p scripts/data/tsconfig.json
+(no output = clean)
+
+$ npx vitest run scripts/data packages/shared
+ RUN  v5.1.2 C:/Users/nabotz/orca/workspaces/Longtail/t4-data
+
+
+ Test Files  2 passed (2)
+      Tests  29 passed (29)
+   Start at  18:45:11
+   Duration  356ms (import 71%, transform 14%, tests 11%, worker 3%)
+

@@ -1,0 +1,27 @@
+{
+ "id": "ishares-biotechnology-etf",
+ "symbol": "ibb",
+ "name": "iShares Biotechnology ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177602/thumb/8451f374b779397f0d62e12709781c82.png?1789118452",
+  "small": "https://coin-images.coingecko.com/coins/images/102177602/small/8451f374b779397f0d62e12709781c82.png?1789118452",
+  "large": "https://coin-images.coingecko.com/coins/images/102177602/large/8451f374b779397f0d62e12709781c82.png?1789118452"
+ },
+ "web_slug": "ishares-biotechnology-etf",
+ "tokens": [
+  {
+   "id": "ishares-biotechnology-etf-rstock",
+   "symbol": "ribb",
+   "name": "iShares Biotechnology ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe8b375a7171bbbfe5df5d171cd6e1fbc5a00b3c0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "skyworks-solutions",
+ "symbol": "swks",
+ "name": "Skyworks Solutions",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173903/thumb/swkson_160x160.png?1781494472",
+  "small": "https://coin-images.coingecko.com/coins/images/102173903/small/swkson_160x160.png?1781494472",
+  "large": "https://coin-images.coingecko.com/coins/images/102173903/large/swkson_160x160.png?1781494472"
+ },
+ "web_slug": "skyworks-solutions",
+ "tokens": [
+  {
+   "id": "skyworks-solutions-ondo-tokenized",
+   "symbol": "swkson",
+   "name": "Skyworks Solutions (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc15f11599828b0afb0c071994679ef9e685f9e2e",
+    "binance-smart-chain": "0x7bd821eaad82cb92c1ea64dac1f3bb2e787e959a",
+    "solana": "iJtKb1CWnWdgJhs7HgSZvLmSJABGGMc97QeuG7tondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "skyworks-solutions-inc-rstock",
+   "symbol": "rswks",
+   "name": "Skyworks Solutions Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1b6fc15e1c34b730f8ff1a154cbef81754871506",
+    "morph-l2": "0x2d66a8c9b7e69daa378294528d1425db5abe303b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T12:04:10Z"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "novavax",
+ "symbol": "nvax",
+ "name": "Novavax",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179190/thumb/NVAXc-icon-200.png?1791300894",
+  "small": "https://coin-images.coingecko.com/coins/images/102179190/small/NVAXc-icon-200.png?1791300894",
+  "large": "https://coin-images.coingecko.com/coins/images/102179190/large/NVAXc-icon-200.png?1791300894"
+ },
+ "web_slug": "novavax",
+ "tokens": [
+  {
+   "id": "novavax-inc-coinbase-tokenized-stock",
+   "symbol": "nvaxc",
+   "name": "Novavax Inc (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000c597c476fcf9aed3a8"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-10-22T14:10:40Z"
+}

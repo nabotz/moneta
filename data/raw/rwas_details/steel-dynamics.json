@@ -1,0 +1,75 @@
+{
+ "id": "steel-dynamics",
+ "symbol": "stld",
+ "name": "Steel Dynamics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173824/thumb/stldon_160x160.png?1781494579",
+  "small": "https://coin-images.coingecko.com/coins/images/102173824/small/stldon_160x160.png?1781494579",
+  "large": "https://coin-images.coingecko.com/coins/images/102173824/large/stldon_160x160.png?1781494579"
+ },
+ "web_slug": "steel-dynamics",
+ "tokens": [
+  {
+   "id": "steel-dynamics-ondo-tokenized",
+   "symbol": "stldon",
+   "name": "Steel Dynamics (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf9d5af26e1b96625dbc86609463a06602be42966",
+    "binance-smart-chain": "0x90eaa91af0b4559f1f270258bb5cddfafbb62da9",
+    "solana": "n7DwzSkv1SBkcA9qj8LU9sZ9sRn72Z6spU2w2b9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "steel-dynamics-rstock",
+   "symbol": "rstld",
+   "name": "Steel Dynamics Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe7098600d4d2005cf0e4fae3e2b48c5d73186231"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "steel-dynamics-xstock",
+   "symbol": "stldx",
+   "name": "Steel Dynamics xStock",
+   "platforms": {
+    "arbitrum-one": "0xf6cd1a8591109a9ba85c8c5d05f025230a0583eb",
+    "binance-smart-chain": "0xf6cd1a8591109a9ba85c8c5d05f025230a0583eb",
+    "ethereum": "0xf6cd1a8591109a9ba85c8c5d05f025230a0583eb",
+    "hyperevm": "0xf6cd1a8591109a9ba85c8c5d05f025230a0583eb",
+    "ink": "0xf6cd1a8591109a9ba85c8c5d05f025230a0583eb",
+    "optimistic-ethereum": "0xf6cd1a8591109a9ba85c8c5d05f025230a0583eb",
+    "solana": "Xsw7mKDicsyZ7dgSMfFxhX5nbgat3uG9V1nCxDy6Gvp",
+    "the-open-network": "EQC5o-uMr4anNcXXqDpomGThYQ3MSL3kVgM8EltYC1ASC9na",
+    "x-layer": "0xf6cd1a8591109a9ba85c8c5d05f025230a0583eb",
+    "mantle": "0xf6cd1a8591109a9ba85c8c5d05f025230a0583eb"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "steel-dynamics-stove-tokenized-stock",
+   "symbol": "stlds",
+   "name": "Steel Dynamics (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x94986c51ca52ddd6f0825ae58390700b39729c86",
+    "binance-smart-chain": "0xa3d8172f48dc8bb7336f57526336acd6f8139ec3"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T15:42:50Z"
+}

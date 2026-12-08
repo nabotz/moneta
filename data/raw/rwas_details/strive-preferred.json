@@ -1,0 +1,77 @@
+{
+ "id": "strive-preferred",
+ "symbol": "sata",
+ "name": "Strive Preferred",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175175/thumb/dinari-logo-green-with-margin.png?1785403468",
+  "small": "https://coin-images.coingecko.com/coins/images/102175175/small/dinari-logo-green-with-margin.png?1785403468",
+  "large": "https://coin-images.coingecko.com/coins/images/102175175/large/dinari-logo-green-with-margin.png?1785403468"
+ },
+ "web_slug": "strive-preferred",
+ "tokens": [
+  {
+   "id": "strive-series-a-preferred-dinari-tokenized-stock",
+   "symbol": "sata",
+   "name": "Strive Series A Preferred (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc445d35f74f8cd24a596d4db8228840d0a938f6d",
+    "base": "0xc445d35f74f8cd24a596d4db8228840d0a938f6d",
+    "arbitrum-one": "0xc445d35f74f8cd24a596d4db8228840d0a938f6d",
+    "avalanche": "0xc445d35f74f8cd24a596d4db8228840d0a938f6d"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "strive-preferred-ondo-tokenized",
+   "symbol": "sataon",
+   "name": "Strive Preferred (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x141196732ce4bb20010e4149704c0f278d5d3cea",
+    "binance-smart-chain": "0x732823512ba98d1bcde471ca023ee2a0c9f117b7",
+    "solana": "vZVGEJfSM1hS4XdFVAZL2Fr1cbPzJty9vWyax68ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "strive-inc-perp-pfd-ser-a-var-rate-rstock",
+   "symbol": "rsata",
+   "name": "Strive Preferred Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4158e251e9b982aa1546d8ac66ef8ed230c45422"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "strive-inc-series-a-preferred-xstock",
+   "symbol": "satax",
+   "name": "Strive, Inc. Series A Preferred xStock",
+   "platforms": {
+    "arbitrum-one": "0x7c7445a40926152b8d24abdb9020e219d3d3380a",
+    "binance-smart-chain": "0x7c7445a40926152b8d24abdb9020e219d3d3380a",
+    "ethereum": "0x7c7445a40926152b8d24abdb9020e219d3d3380a",
+    "hyperevm": "0x7c7445a40926152b8d24abdb9020e219d3d3380a",
+    "ink": "0x7c7445a40926152b8d24abdb9020e219d3d3380a",
+    "optimistic-ethereum": "0x7c7445a40926152b8d24abdb9020e219d3d3380a",
+    "solana": "XsAxB3xLnt7xto5ChiSbVNHBoXcXzKuzS7FieiNYwtY",
+    "the-open-network": "EQACpO5AgrnmFIHJ3Ec5fkjoxRXdOdRV6oS_32Gh5MV7RmFf",
+    "x-layer": "0x7c7445a40926152b8d24abdb9020e219d3d3380a",
+    "mantle": "0x7c7445a40926152b8d24abdb9020e219d3d3380a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

@@ -1,0 +1,57 @@
+{
+ "id": "jd-com",
+ "symbol": "jd",
+ "name": "JD.com",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68573/thumb/jdon_160x160.png?1756106373",
+  "small": "https://coin-images.coingecko.com/coins/images/68573/small/jdon_160x160.png?1756106373",
+  "large": "https://coin-images.coingecko.com/coins/images/68573/large/jdon_160x160.png?1756106373"
+ },
+ "web_slug": "jd-com",
+ "tokens": [
+  {
+   "id": "jd-com-ondo-tokenized-stock",
+   "symbol": "jdon",
+   "name": "JD.com (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xdeb6b89088ca9b7d7756087c8a0f7c6df46f319c",
+    "binance-smart-chain": "0xe92be960ae64f6a914ca77014cac9e56de7f36c1",
+    "solana": "E1aUS5nyv7kaBzdQzPVJW5zfaMgoUJpKYzdnFS2ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "jd-com-rstock",
+   "symbol": "rjd",
+   "name": "JD.com Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x64b17f404a0a67795f5362411c74069a44a49407",
+    "morph-l2": "0xa0092ba0cfabd214b38117eb5595d385f6c2c2e3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "jd-com-dinari-tokenized-stock",
+   "symbol": "jd",
+   "name": "JD.com (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x6c46e3620c8540d462fae22157f1c81d3b842edf",
+    "base": "0xe495869c1c7111a27c969ea4d59569cbd3c2aaed",
+    "arbitrum-one": "0xa8687073db442b62ee4e4936529062f88b1ae008",
+    "avalanche": "0x6c46e3620c8540d462fae22157f1c81d3b842edf"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

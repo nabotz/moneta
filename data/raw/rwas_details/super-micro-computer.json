@@ -1,0 +1,116 @@
+{
+ "id": "super-micro-computer",
+ "symbol": "smci",
+ "name": "Super Micro Computer",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68559/thumb/smcion_160x160.png?1756105887",
+  "small": "https://coin-images.coingecko.com/coins/images/68559/small/smcion_160x160.png?1756105887",
+  "large": "https://coin-images.coingecko.com/coins/images/68559/large/smcion_160x160.png?1756105887"
+ },
+ "web_slug": "super-micro-computer",
+ "tokens": [
+  {
+   "id": "super-micro-computer-ondo-tokenized-stock",
+   "symbol": "smcion",
+   "name": "Super Micro Computer (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x2ca12a3f9635fd69c21580def14f25c210ca9612",
+    "binance-smart-chain": "0xc142ba8ccd36d80c3a001342fb83e4c3d218a873",
+    "solana": "jLca79XzcewRuBZyaJxVxuKpUHcEix1X4CP1RP9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "super-micro-computer-bstocks-tokenized-stock",
+   "symbol": "smcib",
+   "name": "Super Micro Computer (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x387dea1d2772d716d081a29116f3effa0ffe1f36"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "super-micro-computer-rstock",
+   "symbol": "rsmci",
+   "name": "Super Micro Computer Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa81bb1f785d2fa02284bde4d01a057def801cdf8",
+    "morph-l2": "0x9e1ccb15d04fb60a06238163419e6f66fbda569e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "super-micro-computer-robinhood-tokenized-stock",
+   "symbol": "smci",
+   "name": "Super Micro Computer • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xc01aa1fecec0605b13bc84874ff7256c0f5f562a"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "super-micro-computer-astock",
+   "symbol": "asmci",
+   "name": "Super Micro Computer aStock",
+   "platforms": {
+    "arbitrum-one": "0xfd38813a547b30155914383919cebe83a98435fa",
+    "monad": "0xfd38813a547b30155914383919cebe83a98435fa",
+    "ethereum": "0xfd38813a547b30155914383919cebe83a98435fa",
+    "base": "0xfd38813a547b30155914383919cebe83a98435fa",
+    "robinhood": "0xfd38813a547b30155914383919cebe83a98435fa",
+    "binance-smart-chain": "0xfd38813a547b30155914383919cebe83a98435fa"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "super-micro-computer-inc-xstock",
+   "symbol": "smcix",
+   "name": "Super Micro Computer, Inc. xStock",
+   "platforms": {
+    "binance-smart-chain": "0x39c31fc6038490ea4bf8a21ca18cd18f33b8d3fb",
+    "ethereum": "0x39c31fc6038490ea4bf8a21ca18cd18f33b8d3fb",
+    "ink": "0x39c31fc6038490ea4bf8a21ca18cd18f33b8d3fb",
+    "optimistic-ethereum": "0x39c31fc6038490ea4bf8a21ca18cd18f33b8d3fb",
+    "solana": "XsMxAoJP47FQGLsVUvSS2QfBaHdNsd7DRU6nWRL8RSa",
+    "the-open-network": "EQBUnMP_D7XWxjzDA0fl7HILnxMKP4FKnrPBTmT8Y8Ugo82a",
+    "x-layer": "0x39c31fc6038490ea4bf8a21ca18cd18f33b8d3fb",
+    "mantle": "0x39c31fc6038490ea4bf8a21ca18cd18f33b8d3fb"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "super-micro-computer-stove-tokenized-stock",
+   "symbol": "smcis",
+   "name": "Super Micro Computer (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x4449fa2df1c81742453020ed7b7f844e69bb722b",
+    "pharos": "0xa6b600c19c03fb595f85951dc1032011a3fd65f4",
+    "binance-smart-chain": "0x0745e1fa1667d35eff2df58cf855f6ef36158b93"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

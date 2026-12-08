@@ -1,0 +1,32 @@
+{
+ "id": "newegg-commerce",
+ "symbol": "negg",
+ "name": "Newegg Commerce",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178346/thumb/anegg.png?1789379329",
+  "small": "https://coin-images.coingecko.com/coins/images/102178346/small/anegg.png?1789379329",
+  "large": "https://coin-images.coingecko.com/coins/images/102178346/large/anegg.png?1789379329"
+ },
+ "web_slug": "newegg-commerce",
+ "tokens": [
+  {
+   "id": "newegg-commerce-inc-astock",
+   "symbol": "anegg",
+   "name": "Newegg Commerce Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x6031e48580fd0d8ed23d6a9ad89b69758adcf7b2",
+    "robinhood": "0x6031e48580fd0d8ed23d6a9ad89b69758adcf7b2",
+    "base": "0x6031e48580fd0d8ed23d6a9ad89b69758adcf7b2",
+    "ethereum": "0x6031e48580fd0d8ed23d6a9ad89b69758adcf7b2",
+    "monad": "0x6031e48580fd0d8ed23d6a9ad89b69758adcf7b2",
+    "binance-smart-chain": "0x6031e48580fd0d8ed23d6a9ad89b69758adcf7b2"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:30Z"
+}

@@ -1,0 +1,94 @@
+{
+ "id": "figma-ord-shs",
+ "symbol": "fig",
+ "name": "Figma",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68656/thumb/figon_160x160.png?1756156375",
+  "small": "https://coin-images.coingecko.com/coins/images/68656/small/figon_160x160.png?1756156375",
+  "large": "https://coin-images.coingecko.com/coins/images/68656/large/figon_160x160.png?1756156375"
+ },
+ "web_slug": "figma-ord-shs",
+ "tokens": [
+  {
+   "id": "figma-ord-shs-ondo-tokenized-stock",
+   "symbol": "figon",
+   "name": "Figma Ord Shs (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x073e7a0669833d356fa88ca65cc6d454efaaa3c5",
+    "binance-smart-chain": "0x93fac02b22b6743423381d163aec418178019b7a",
+    "solana": "aLDdFsr3VTUQaHFK6yNvQxztvxQ8nxW4AMuSGC7ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "figma-rstock",
+   "symbol": "rfig",
+   "name": "Figma Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8f0525be57819539f5bceb6b890ca9595f38b579",
+    "morph-l2": "0x97b3bf500356510859ab6d06215401cea32766b0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "figma-inc-robinhood-token",
+   "symbol": "fig",
+   "name": "Figma, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x41f4267525a8aff329540ef24fd83d9044758b33"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "figma-dinari-tokenized-stock",
+   "symbol": "fig",
+   "name": "Figma (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4a94cdeb7d958b1a6182c646059899964ecd5b66",
+    "base": "0x499b346c0d8f1f4cdb8b335fa723bda19c690fb6",
+    "arbitrum-one": "0xd78940db580d9e18bea4cc61512166c411950f04",
+    "avalanche": "0x09a2b2e71dc7dcbab8d43d1efc09448c11896cc5"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "figma-xstock",
+   "symbol": "figx",
+   "name": "Figma xStock",
+   "platforms": {
+    "ethereum": "0x3c313d234d0c6c876f6c21ba2ec1f26823247be2",
+    "solana": "XssfYT48PeXG2EmNdEaVtQcveNhxYnM42KTqdjmiBS9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "figma-inc-coinbase-tokenized-stock",
+   "symbol": "figc",
+   "name": "Figma, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000003fa80315bfd87efed8"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

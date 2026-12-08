@@ -1,0 +1,42 @@
+{
+ "id": "opera",
+ "symbol": "opra",
+ "name": "Opera",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71453/thumb/opraon_160x160.png?1767890056",
+  "small": "https://coin-images.coingecko.com/coins/images/71453/small/opraon_160x160.png?1767890056",
+  "large": "https://coin-images.coingecko.com/coins/images/71453/large/opraon_160x160.png?1767890056"
+ },
+ "web_slug": "opera",
+ "tokens": [
+  {
+   "id": "opera-ondo-tokenized",
+   "symbol": "opraon",
+   "name": "Opera (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb40afd1d55ea61fc1a6fbe093b817b673c8e78d7",
+    "binance-smart-chain": "0x88672043905bdd272df55a5a7bb1b7e1e693cbc5",
+    "solana": "gbHFTMkuMQUy5xrgoCBdaQ2XYvNyjWAYcnRPh9Condo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "opera-rstock",
+   "symbol": "ropra",
+   "name": "Opera Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6b370f28b2191c3b282736e36954afa818226de0",
+    "morph-l2": "0x2e7f205884709bd89a28d6132c91b139fe8ca9bb"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T18:16:30Z"
+}

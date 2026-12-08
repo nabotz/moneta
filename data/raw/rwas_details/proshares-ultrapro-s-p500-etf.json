@@ -1,0 +1,28 @@
+{
+ "id": "proshares-ultrapro-s-p500-etf",
+ "symbol": "upro",
+ "name": "ProShares UltraPro S&P500 ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177166/thumb/1067d8d2836f009992ab7939668f3736.png?1789117035",
+  "small": "https://coin-images.coingecko.com/coins/images/102177166/small/1067d8d2836f009992ab7939668f3736.png?1789117035",
+  "large": "https://coin-images.coingecko.com/coins/images/102177166/large/1067d8d2836f009992ab7939668f3736.png?1789117035"
+ },
+ "web_slug": "proshares-ultrapro-s-p500-etf",
+ "tokens": [
+  {
+   "id": "proshares-ultrapro-s-p500-etf-rstock",
+   "symbol": "rupro",
+   "name": "ProShares UltraPro S&P500 ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3bac3e119b0cc954593a40057670009f71befb40",
+    "morph-l2": "0xe0563727abf19849ac3d11d5c0c706e2e0889922"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

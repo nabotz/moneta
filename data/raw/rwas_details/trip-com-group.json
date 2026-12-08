@@ -1,0 +1,42 @@
+{
+ "id": "trip-com-group",
+ "symbol": "tcom",
+ "name": "Trip.com Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71584/thumb/tcomon_160x160.webp?1768406201",
+  "small": "https://coin-images.coingecko.com/coins/images/71584/small/tcomon_160x160.webp?1768406201",
+  "large": "https://coin-images.coingecko.com/coins/images/71584/large/tcomon_160x160.webp?1768406201"
+ },
+ "web_slug": "trip-com-group",
+ "tokens": [
+  {
+   "id": "trip-com-group-ondo-tokenized-stock",
+   "symbol": "tcomon",
+   "name": "Trip.com Group (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x398f7f759380f3d309b9fc0e6cb3d36e0d67818d",
+    "binance-smart-chain": "0x6459303f58244ff1e7a42b90aa3782dfb6ca6969",
+    "solana": "9PMjLqd8zPdKkJUXarnit5t7tPL3cCscwHzy7ATondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "trip-com-rstock",
+   "symbol": "rtcom",
+   "name": "Trip.com Group Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2bdffefc6877bf0e2df31cf24b13306df0dd0453",
+    "morph-l2": "0x364c365406025bfcafef234d289580a9dc34424e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

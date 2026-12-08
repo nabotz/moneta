@@ -1,0 +1,28 @@
+{
+ "id": "proshares-bitcoin-etf",
+ "symbol": "bito",
+ "name": "ProShares Bitcoin ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177261/thumb/BITO.png?1789117335",
+  "small": "https://coin-images.coingecko.com/coins/images/102177261/small/BITO.png?1789117335",
+  "large": "https://coin-images.coingecko.com/coins/images/102177261/large/BITO.png?1789117335"
+ },
+ "web_slug": "proshares-bitcoin-etf",
+ "tokens": [
+  {
+   "id": "proshares-bitcoin-etf-rstock",
+   "symbol": "rbito",
+   "name": "ProShares Bitcoin ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc51e586296c90165b958e7753a061298d9788494",
+    "morph-l2": "0x147909cfc5f4a4f33e93604997eb23b52710ecf5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

@@ -1,0 +1,127 @@
+{
+ "id": "walmart",
+ "symbol": "wmt",
+ "name": "Walmart",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55643/thumb/Ticker_WMT__Company_Name_Walmart__size_200x200_2x.png?1746863900",
+  "small": "https://coin-images.coingecko.com/coins/images/55643/small/Ticker_WMT__Company_Name_Walmart__size_200x200_2x.png?1746863900",
+  "large": "https://coin-images.coingecko.com/coins/images/55643/large/Ticker_WMT__Company_Name_Walmart__size_200x200_2x.png?1746863900"
+ },
+ "web_slug": "walmart",
+ "tokens": [
+  {
+   "id": "walmart-xstock",
+   "symbol": "wmtx",
+   "name": "Walmart xStock",
+   "platforms": {
+    "arbitrum-one": "0x7aefc9965699fbea943e03264d96e50cd4a97b21",
+    "ethereum": "0x7aefc9965699fbea943e03264d96e50cd4a97b21",
+    "binance-smart-chain": "0x7aefc9965699fbea943e03264d96e50cd4a97b21",
+    "solana": "Xs151QeqTCiuKtinzfRATnUESM2xTU6V9Wy8Vy538ci"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "walmart-rstock",
+   "symbol": "rwmt",
+   "name": "Walmart Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4c1d3d120cf1f0fcaf954d20b384d29c3fe8d23a",
+    "morph-l2": "0x13edb05326e83d460dd18848c103ce62098d4efb"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "walmart-ondo-tokenized-stock",
+   "symbol": "wmton",
+   "name": "Walmart (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x82106347ddbb23ce44cf4ce4053ef1adf8b9323b",
+    "binance-smart-chain": "0xa7d1e886acf66ec0656df2decb4b7c893a3bab4c",
+    "solana": "LZddqAqKqJW9oMZSjTxCUmbmzBRQtv9gMkD9hZ3ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "walmart-astock",
+   "symbol": "awmt",
+   "name": "Walmart aStock",
+   "platforms": {
+    "arbitrum-one": "0xbdcd7e902861094164d4b4048ac62d3897a32721",
+    "monad": "0xbdcd7e902861094164d4b4048ac62d3897a32721",
+    "ethereum": "0xbdcd7e902861094164d4b4048ac62d3897a32721",
+    "base": "0xbdcd7e902861094164d4b4048ac62d3897a32721",
+    "robinhood": "0xbdcd7e902861094164d4b4048ac62d3897a32721",
+    "binance-smart-chain": "0xbdcd7e902861094164d4b4048ac62d3897a32721"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "walmart-dinari-tokenized-stock",
+   "symbol": "wmt",
+   "name": "Walmart (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x75ab7f65f44c340ccac2fd80d4911130eb0b8e43",
+    "base": "0xf4b9df3d24bde5db32e2ae8fa1ce5fbeb9432849",
+    "arbitrum-one": "0x8339fb479ae6c920eb2dd8b8e259bb65100b86cf",
+    "avalanche": "0x75ab7f65f44c340ccac2fd80d4911130eb0b8e43"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-walmart-xstock",
+   "symbol": "wwmtx",
+   "name": "Wrapped Walmart xStock",
+   "platforms": {
+    "arbitrum-one": "0xa24d9c43d64c76acd962003647fd43a85eb44db8"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "walmart-inc-coinbase-tokenized-stock",
+   "symbol": "wmtc",
+   "name": "Walmart Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000008a7508619c717a7106"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "walmart-stove-tokenized-stock",
+   "symbol": "wmts",
+   "name": "Walmart (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x93ea3b15f26d0411e05d4777f3f4258cf3503500",
+    "binance-smart-chain": "0x8a9da5fb6805d8008ac3eb5ea43d21bdcb3839bb",
+    "pharos": "0xf2da5b5533f1c80789330c59a77f89847734f0c1"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

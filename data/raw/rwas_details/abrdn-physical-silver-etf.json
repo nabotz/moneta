@@ -1,0 +1,30 @@
+{
+ "id": "abrdn-physical-silver-etf",
+ "symbol": "sivr",
+ "name": "abrdn Physical Silver ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174960/thumb/dinari-logo-green-with-margin.png?1785402707",
+  "small": "https://coin-images.coingecko.com/coins/images/102174960/small/dinari-logo-green-with-margin.png?1785402707",
+  "large": "https://coin-images.coingecko.com/coins/images/102174960/large/dinari-logo-green-with-margin.png?1785402707"
+ },
+ "web_slug": "abrdn-physical-silver-etf",
+ "tokens": [
+  {
+   "id": "abrdn-physical-silver-etf-dinari-tokenized-etf",
+   "symbol": "sivr",
+   "name": "abrdn Physical Silver ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xe36fb561dcc177492da42a6ba5fd4a9d0987bfe2",
+    "base": "0x2b98ba07619c3ee14854983a83fe1f0aecff19c8",
+    "arbitrum-one": "0x1adedd1fe0237858d151ec043b218fe6d2b9bf2a",
+    "avalanche": "0x296f68e3896d5603c39169f116f84373f245ad72"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

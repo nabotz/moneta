@@ -1,0 +1,63 @@
+{
+ "id": "union-pacific-corporation",
+ "symbol": "unp",
+ "name": "Union Pacific Corporation",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172444/thumb/unpon_160x160.png?1773419860",
+  "small": "https://coin-images.coingecko.com/coins/images/102172444/small/unpon_160x160.png?1773419860",
+  "large": "https://coin-images.coingecko.com/coins/images/102172444/large/unpon_160x160.png?1773419860"
+ },
+ "web_slug": "union-pacific-corporation",
+ "tokens": [
+  {
+   "id": "union-pacific-corporation-ondo-tokenized",
+   "symbol": "unpon",
+   "name": "Union Pacific Corporation (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x39930751d4569f7dd45d1ba46e82cd3680ec2e0a",
+    "binance-smart-chain": "0xfe9aa194e3c4604f3872f220eb41c33a287fcd90",
+    "solana": "EvsME8gdnEwPLbTnhrGVDwrY35zBuB8hEGCq59Hondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "union-pacific-xstock",
+   "symbol": "unpx",
+   "name": "Union Pacific xStock",
+   "platforms": {
+    "arbitrum-one": "0x515b52734277509f1fa66adf671532428f18f4dd",
+    "binance-smart-chain": "0x515b52734277509f1fa66adf671532428f18f4dd",
+    "ethereum": "0x515b52734277509f1fa66adf671532428f18f4dd",
+    "hyperevm": "0x515b52734277509f1fa66adf671532428f18f4dd",
+    "ink": "0x515b52734277509f1fa66adf671532428f18f4dd",
+    "optimistic-ethereum": "0x515b52734277509f1fa66adf671532428f18f4dd",
+    "solana": "Xsehrw5hHiQ16Vfxxctj8ewUhtRCzbCrBYS278ctAAy",
+    "the-open-network": "EQDc3WvG9C7SpEVNh6rwwvPucn0ZC3ZxvKiNKha02jwQDcRe",
+    "x-layer": "0x515b52734277509f1fa66adf671532428f18f4dd",
+    "mantle": "0x515b52734277509f1fa66adf671532428f18f4dd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "union-pacific-rstock",
+   "symbol": "runp",
+   "name": "Union Pacific Corporation Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc00d791442d104a5acf0fa929565708207b387fc",
+    "morph-l2": "0x5c6c7324ed6f0a1be18c8e2e12a4ae5e2738aa56"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T16:15:10Z"
+}

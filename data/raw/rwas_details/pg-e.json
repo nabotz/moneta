@@ -1,0 +1,77 @@
+{
+ "id": "pg-e",
+ "symbol": "pcg",
+ "name": "PG&E",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71456/thumb/pcgon_160x160.png?1767890294",
+  "small": "https://coin-images.coingecko.com/coins/images/71456/small/pcgon_160x160.png?1767890294",
+  "large": "https://coin-images.coingecko.com/coins/images/71456/large/pcgon_160x160.png?1767890294"
+ },
+ "web_slug": "pg-e",
+ "tokens": [
+  {
+   "id": "pg-e-ondo-tokenized",
+   "symbol": "pcgon",
+   "name": "PG&E (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x193fdf644451cc394b28b9cec2f5d32e2b4de515",
+    "binance-smart-chain": "0x47b36ddb9dd12a8411f78226f55e8c3f0d65481f",
+    "solana": "UP5s1srLaHDc4SwJqLPa3A48x5R7ofN3hZWxWEZondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "pg-e-corp-rstock",
+   "symbol": "rpcg",
+   "name": "PG&E Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x02de9e77823f2fd34aaac268824475d8de896d68",
+    "morph-l2": "0xcb2868d19a599659ebea439cc49a459eaa6f876b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "pg-e-xstock",
+   "symbol": "pcgx",
+   "name": "PG&E xStock",
+   "platforms": {
+    "arbitrum-one": "0xf2b72c4b56ddad85216eb881186a6719e44008f0",
+    "binance-smart-chain": "0xf2b72c4b56ddad85216eb881186a6719e44008f0",
+    "ethereum": "0xf2b72c4b56ddad85216eb881186a6719e44008f0",
+    "hyperevm": "0xf2b72c4b56ddad85216eb881186a6719e44008f0",
+    "ink": "0xf2b72c4b56ddad85216eb881186a6719e44008f0",
+    "optimistic-ethereum": "0xf2b72c4b56ddad85216eb881186a6719e44008f0",
+    "solana": "XsPq3VY73br4wpgi2a4b3jAdvuhstpknXVJ2fA4vNmk",
+    "the-open-network": "EQBouzLlAEj0A31sV2vtc253pfkTyBKehNUs42c0rNFGOOKH",
+    "x-layer": "0xf2b72c4b56ddad85216eb881186a6719e44008f0",
+    "mantle": "0xf2b72c4b56ddad85216eb881186a6719e44008f0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "pg-e-corp-stove-tokenized-stock",
+   "symbol": "pcgs",
+   "name": "PG&E Corp (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x60d4678cde19f6bdfa476caace6dca14b76cc489",
+    "binance-smart-chain": "0x73f909fc67dc672bfa3ac26824cda0e513022b7d",
+    "pharos": "0x574055e0dfbc47a7ca4fe32f4e83cbfcac17d377"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:10Z"
+}

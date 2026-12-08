@@ -1,0 +1,99 @@
+{
+ "id": "coherent",
+ "symbol": "cohr",
+ "name": "Coherent",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175306/thumb/COHRB.png?1786084098",
+  "small": "https://coin-images.coingecko.com/coins/images/102175306/small/COHRB.png?1786084098",
+  "large": "https://coin-images.coingecko.com/coins/images/102175306/large/COHRB.png?1786084098"
+ },
+ "web_slug": "coherent",
+ "tokens": [
+  {
+   "id": "coherent-bstocks-tokenized-stock",
+   "symbol": "cohrb",
+   "name": "Coherent (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x5131859a059b2446abeefe0f5d313b3c54ff3d36"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "coherent-ondo-tokenized",
+   "symbol": "cohron",
+   "name": "Coherent (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x2b7727076b9c9b1834a2f95b81f12eedd30db9f1",
+    "binance-smart-chain": "0x0585756aafb241b0f8a9df62db26c566091bde0b",
+    "solana": "BXMkru8ded26p71gJ3AMMwJmwZaYYfQjRo8vbZzondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "coherent-rstock",
+   "symbol": "rcohr",
+   "name": "Coherent Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc0f92951471c10781fb8cb0bde5957c6c8c32c49",
+    "morph-l2": "0xb12604ac30baa0d5fa3cf57fb7d71445bdd80878"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "coherent-corp-robinhood-token",
+   "symbol": "cohr",
+   "name": "Coherent Corp. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x92f9f459f1a9a5ad266b182be7bffd1c6c666894"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "coherent-backpack-securities",
+   "symbol": "cohr",
+   "name": "Coherent (Backpack Securities)",
+   "platforms": {
+    "solana": "CoHRpXjDRHiZ1EJKi6z5ugwpF8tcoCdWfdtMYgXGcR5X"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "coherent-xstock",
+   "symbol": "cohrx",
+   "name": "Coherent xStock",
+   "platforms": {
+    "arbitrum-one": "0x8bb9f6047997bf5fd679c6649833f8d89503ae6e",
+    "binance-smart-chain": "0x8bb9f6047997bf5fd679c6649833f8d89503ae6e",
+    "ethereum": "0x8bb9f6047997bf5fd679c6649833f8d89503ae6e",
+    "hyperevm": "0x8bb9f6047997bf5fd679c6649833f8d89503ae6e",
+    "ink": "0x8bb9f6047997bf5fd679c6649833f8d89503ae6e",
+    "optimistic-ethereum": "0x8bb9f6047997bf5fd679c6649833f8d89503ae6e",
+    "solana": "XsipFyePxrgwZJrX4s26RJ25cqwpkfn6ec8JLy26w5b",
+    "the-open-network": "EQDJJztk5qhXlERIjZ2WtDix68h314a0tzUiJVlbTqUwz6Kw",
+    "x-layer": "0x8bb9f6047997bf5fd679c6649833f8d89503ae6e",
+    "mantle": "0x8bb9f6047997bf5fd679c6649833f8d89503ae6e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

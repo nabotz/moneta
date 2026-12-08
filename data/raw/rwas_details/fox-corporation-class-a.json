@@ -1,0 +1,28 @@
+{
+ "id": "fox-corporation-class-a",
+ "symbol": "foxa",
+ "name": "Fox Corporation (Class A)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177848/thumb/finnhub_logo20260911-1-2qc1p4.png?1789121048",
+  "small": "https://coin-images.coingecko.com/coins/images/102177848/small/finnhub_logo20260911-1-2qc1p4.png?1789121048",
+  "large": "https://coin-images.coingecko.com/coins/images/102177848/large/finnhub_logo20260911-1-2qc1p4.png?1789121048"
+ },
+ "web_slug": "fox-corporation-class-a",
+ "tokens": [
+  {
+   "id": "fox-corporation-class-a-rstock",
+   "symbol": "rfoxa",
+   "name": "Fox Corporation (Class A) Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfb55f7d0a589174e67356ecc8e082aff3a4fb294",
+    "morph-l2": "0x99ea8b045d1af633881dcec0430cfa5454bffc44"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T10:01:20Z"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "the-toronto-dominion-bank",
+ "symbol": "td",
+ "name": "The Toronto-Dominion Bank",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177371/thumb/TD.png?1789117698",
+  "small": "https://coin-images.coingecko.com/coins/images/102177371/small/TD.png?1789117698",
+  "large": "https://coin-images.coingecko.com/coins/images/102177371/large/TD.png?1789117698"
+ },
+ "web_slug": "the-toronto-dominion-bank",
+ "tokens": [
+  {
+   "id": "the-toronto-dominion-bank-rstock",
+   "symbol": "rtd",
+   "name": "The Toronto-Dominion Bank Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x14244b4280f92a89f62c2b4d2b4957f9b58b3a25",
+    "morph-l2": "0x488a7cb86142aadc07596ab3a291db2d112b6903"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T10:57:40Z"
+}

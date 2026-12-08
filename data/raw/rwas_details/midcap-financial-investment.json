@@ -1,0 +1,30 @@
+{
+ "id": "midcap-financial-investment",
+ "symbol": "mfic",
+ "name": "MidCap Financial Investment",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175059/thumb/dinari-logo-green-with-margin.png?1785403058",
+  "small": "https://coin-images.coingecko.com/coins/images/102175059/small/dinari-logo-green-with-margin.png?1785403058",
+  "large": "https://coin-images.coingecko.com/coins/images/102175059/large/dinari-logo-green-with-margin.png?1785403058"
+ },
+ "web_slug": "midcap-financial-investment",
+ "tokens": [
+  {
+   "id": "midcap-financial-investment-dinari-tokenized-stock",
+   "symbol": "mfic",
+   "name": "MidCap Financial Investment (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x77932854e78ea4ae4310a8d23a98d53ca182a310",
+    "base": "0x96927746509a4bc8c51eae31d52c7a42d28c9225",
+    "arbitrum-one": "0x4d44ec9cec499a2e070cb475d7f0cdfed97a842e",
+    "avalanche": "0x77932854e78ea4ae4310a8d23a98d53ca182a310"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-14T11:08:20Z"
+}

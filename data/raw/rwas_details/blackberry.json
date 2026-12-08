@@ -1,0 +1,64 @@
+{
+ "id": "blackberry",
+ "symbol": "bb",
+ "name": "BlackBerry",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179676/thumb/BBB.png?1792548521",
+  "small": "https://coin-images.coingecko.com/coins/images/102179676/small/BBB.png?1792548521",
+  "large": "https://coin-images.coingecko.com/coins/images/102179676/large/BBB.png?1792548521"
+ },
+ "web_slug": "blackberry",
+ "tokens": [
+  {
+   "id": "blackberry-bstocks-tokenized-stock",
+   "symbol": "bbb",
+   "name": "Blackberry (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xcbb733b3dccbb983e49baac52abe7bc3a8e85a4f"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "blackberry-limited-robinhood-token",
+   "symbol": "bb",
+   "name": "BlackBerry Limited • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x48e39e56acdba37b09020c0b734a613c9a2f100a"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "blackberry-rstock",
+   "symbol": "rbb",
+   "name": "BlackBerry Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x809b898c7b55cabb305c2dcda4beeaed95dafb80",
+    "morph-l2": "0x37b4919b38f831943aee1f948d91e4a1aba489c3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "blackberry-backpack-securities",
+   "symbol": "bb",
+   "name": "BlackBerry (Backpack Securities)",
+   "platforms": {
+    "solana": "BBosJLw8ZzoATiEyywiifx7AgmrD2Cm3XjFWbhbRhChy"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

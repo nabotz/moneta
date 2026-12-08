@@ -1,0 +1,27 @@
+{
+ "id": "destiny-tech100",
+ "symbol": "dxyz",
+ "name": "Destiny Tech100",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177540/thumb/279463b711fd39215e0c693b081a50e3.png?1789118256",
+  "small": "https://coin-images.coingecko.com/coins/images/102177540/small/279463b711fd39215e0c693b081a50e3.png?1789118256",
+  "large": "https://coin-images.coingecko.com/coins/images/102177540/large/279463b711fd39215e0c693b081a50e3.png?1789118256"
+ },
+ "web_slug": "destiny-tech100",
+ "tokens": [
+  {
+   "id": "destiny-tech100-rstock",
+   "symbol": "rdxyz",
+   "name": "Destiny Tech100 Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1492f19c8ffdbccb528d12edd09c6d504a6d1258"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

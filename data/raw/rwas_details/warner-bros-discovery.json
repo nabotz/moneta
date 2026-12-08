@@ -1,0 +1,55 @@
+{
+ "id": "warner-bros-discovery",
+ "symbol": "wbd",
+ "name": "Warner Bros. Discovery",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177462/thumb/WBD.png?1789117997",
+  "small": "https://coin-images.coingecko.com/coins/images/102177462/small/WBD.png?1789117997",
+  "large": "https://coin-images.coingecko.com/coins/images/102177462/large/WBD.png?1789117997"
+ },
+ "web_slug": "warner-bros-discovery",
+ "tokens": [
+  {
+   "id": "warner-bros-discovery-rstock",
+   "symbol": "rwbd",
+   "name": "Warner Bros. Discovery Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2361e19c9afda38584d5aa29f94d0bd63eee6c0b",
+    "morph-l2": "0xef6d45b4a09e5ad580af67f5a3037f04443a3c00"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "warner-bros-discovery-dinari-tokenized-stock",
+   "symbol": "wbd",
+   "name": "Warner Bros Discovery (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x5a1a7a8b26c1c236fc6f70728272f83385507945",
+    "base": "0x64075ba579b7372c298767f66f05feb9fe043707",
+    "arbitrum-one": "0xbc0e16313922d1035a9874d14a6c9c98bf9c5c02",
+    "avalanche": "0x5a1a7a8b26c1c236fc6f70728272f83385507945"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "warner-bros-discovery-backpack-securities",
+   "symbol": "wbd",
+   "name": "Warner Bros. Discovery (Backpack Securities)",
+   "platforms": {
+    "solana": "WBDnbJXKrzVEBan2h4EyxJGiPLCK7qru6AZS21sizyv"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  }
+ ],
+ "last_updated": "2026-10-06T15:00:40Z"
+}

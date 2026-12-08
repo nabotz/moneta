@@ -1,0 +1,49 @@
+{
+ "id": "cheniere-energy",
+ "symbol": "lng",
+ "name": "Cheniere Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177503/thumb/LNG.png?1789118134",
+  "small": "https://coin-images.coingecko.com/coins/images/102177503/small/LNG.png?1789118134",
+  "large": "https://coin-images.coingecko.com/coins/images/102177503/large/LNG.png?1789118134"
+ },
+ "web_slug": "cheniere-energy",
+ "tokens": [
+  {
+   "id": "cheniere-energy-rstock",
+   "symbol": "rlng",
+   "name": "Cheniere Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x067191b0d39de2237116853a5aae9059127cab5d",
+    "morph-l2": "0x33b147d766cac72a45b6d276dcf7c8dd304f96cd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cheniere-energy-xstock",
+   "symbol": "lngx",
+   "name": "Cheniere Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0xdce993f8a6dbce7f27434874f5dfe9a8d58509c9",
+    "binance-smart-chain": "0xdce993f8a6dbce7f27434874f5dfe9a8d58509c9",
+    "ethereum": "0xdce993f8a6dbce7f27434874f5dfe9a8d58509c9",
+    "hyperevm": "0xdce993f8a6dbce7f27434874f5dfe9a8d58509c9",
+    "ink": "0xdce993f8a6dbce7f27434874f5dfe9a8d58509c9",
+    "optimistic-ethereum": "0xdce993f8a6dbce7f27434874f5dfe9a8d58509c9",
+    "solana": "XsYLZdcMYST418xZhTV6KaHqr8BWqaKS3J45ywqigF9",
+    "the-open-network": "EQDs6MEUncoeTC0Y5hZn4vZL5h7CrIRsJzC33u24tS5-Bntp",
+    "x-layer": "0xdce993f8a6dbce7f27434874f5dfe9a8d58509c9",
+    "mantle": "0xdce993f8a6dbce7f27434874f5dfe9a8d58509c9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

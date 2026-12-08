@@ -1,0 +1,115 @@
+{
+ "id": "vaneck-semiconductor-etf",
+ "symbol": "smh",
+ "name": "VanEck Semiconductor ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175189/thumb/SMHB.png?1785457887",
+  "small": "https://coin-images.coingecko.com/coins/images/102175189/small/SMHB.png?1785457887",
+  "large": "https://coin-images.coingecko.com/coins/images/102175189/large/SMHB.png?1785457887"
+ },
+ "web_slug": "vaneck-semiconductor-etf",
+ "tokens": [
+  {
+   "id": "vaneck-semiconductor-etf-bstocks-tokenized-stock",
+   "symbol": "smhb",
+   "name": "VanEck Semiconductor ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0xbe1fced7047fdce935f45700727845df2c76877a"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "wrapped-vaneck-semiconductor-etf-xstock",
+   "symbol": "wsmhx",
+   "name": "Wrapped VanEck Semiconductor ETF xStock",
+   "platforms": {
+    "monad": "0x23c4bddea5e7e284fb4027c6050bc5e6f7fae23f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "vaneck-semiconductor-etf-rstock",
+   "symbol": "rsmh",
+   "name": "VanEck Semiconductor ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x25a02eefffe70897d4cba1c7459380788cc1cba7",
+    "morph-l2": "0xb4bb7c8a6f6c6e75b1f8f13b7c129ca849d0e6e7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "vaneck-semiconductor-etf-robinhood-token",
+   "symbol": "smh",
+   "name": "VanEck Semiconductor ETF • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x072f979c2cac8e1391b0162a87fee094bf8744a0"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "vaneck-semiconductor-etf-dinari-tokenized-etf",
+   "symbol": "smh",
+   "name": "VanEck Semiconductor ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xb15448a28c3af8b3cd419bc9e9966c8237c27b87",
+    "base": "0x667c1ae4a75e5f8232e61485be214fe5cf861a22",
+    "arbitrum-one": "0x827f892083eee74cfb43146c9f5e397517e16d7e",
+    "avalanche": "0xb15448a28c3af8b3cd419bc9e9966c8237c27b87"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "vaneck-semiconductor-astock",
+   "symbol": "asmh",
+   "name": "VanEck Semiconductor aStock",
+   "platforms": {
+    "arbitrum-one": "0x74110fb3858d91418227007851362672514925ef",
+    "monad": "0x74110fb3858d91418227007851362672514925ef",
+    "ethereum": "0x74110fb3858d91418227007851362672514925ef",
+    "base": "0x74110fb3858d91418227007851362672514925ef",
+    "robinhood": "0x74110fb3858d91418227007851362672514925ef",
+    "binance-smart-chain": "0x74110fb3858d91418227007851362672514925ef"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "vaneck-semiconductor-etf-xstock",
+   "symbol": "smhx",
+   "name": "VanEck Semiconductor ETF xStock",
+   "platforms": {
+    "binance-smart-chain": "0x8d512a03600981b8e86556fd5c0fbdd726fe1821",
+    "ethereum": "0x8d512a03600981b8e86556fd5c0fbdd726fe1821",
+    "ink": "0x8d512a03600981b8e86556fd5c0fbdd726fe1821",
+    "optimistic-ethereum": "0x8d512a03600981b8e86556fd5c0fbdd726fe1821",
+    "solana": "XstuBvLo7soZzj3beCCPonHpR3eUfPNSeQzw35Swons",
+    "the-open-network": "EQBJ_mtXWenfUbO3X1o8LQSJ3VHmp2Pl_Ipcwi3xUk1-1ySN",
+    "x-layer": "0x8d512a03600981b8e86556fd5c0fbdd726fe1821",
+    "mantle": "0x8d512a03600981b8e86556fd5c0fbdd726fe1821"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

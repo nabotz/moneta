@@ -1,0 +1,128 @@
+{
+ "id": "western-digital",
+ "symbol": "wdc",
+ "name": "Western Digital",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174364/thumb/wdcb-bstocks.png?1783452483",
+  "small": "https://coin-images.coingecko.com/coins/images/102174364/small/wdcb-bstocks.png?1783452483",
+  "large": "https://coin-images.coingecko.com/coins/images/102174364/large/wdcb-bstocks.png?1783452483"
+ },
+ "web_slug": "western-digital",
+ "tokens": [
+  {
+   "id": "western-digital-bstocks-tokenized-stock",
+   "symbol": "wdcb",
+   "name": "Western Digital (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xebe29695f8047c13d36e7a790ca8c1b239ffad1c"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "western-digital-rstock",
+   "symbol": "rwdc",
+   "name": "Western Digital Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2f3842aec3c1e3ee6b505b1d5a7f9b794989b6bd",
+    "morph-l2": "0x09b8cd9a29503efcaf7c840f32d99242c57b0893"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "western-digital-ondo-tokenized",
+   "symbol": "wdcon",
+   "name": "Western Digital (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x44e89d34601b8d0155e16634d2553ef7f54dbab2",
+    "binance-smart-chain": "0xceb29848d04ad3cb46e1fe8e45b82ffac39d797d",
+    "solana": "FLqH2jB2DZPJP5nnVFAakRKaNTcDZtq71Pnpp6Aondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "western-digital-corporation-coinbase-tokenized-stock",
+   "symbol": "wdcc",
+   "name": "Western Digital Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000008fde21a1f5c69fec0b"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "western-digital-corporation-robinhood-token",
+   "symbol": "wdc",
+   "name": "Western Digital Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xf52597345a8edf418bc4071b4a35112472277d3e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "western-digital-astock",
+   "symbol": "awdc",
+   "name": "Western Digital aStock",
+   "platforms": {
+    "arbitrum-one": "0x49e30f2d4a1b9a1766f0675adaf04f70681fbb63",
+    "monad": "0x49e30f2d4a1b9a1766f0675adaf04f70681fbb63",
+    "ethereum": "0x49e30f2d4a1b9a1766f0675adaf04f70681fbb63",
+    "base": "0x49e30f2d4a1b9a1766f0675adaf04f70681fbb63",
+    "robinhood": "0x49e30f2d4a1b9a1766f0675adaf04f70681fbb63",
+    "binance-smart-chain": "0x49e30f2d4a1b9a1766f0675adaf04f70681fbb63"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "western-digital-backpack-securities",
+   "symbol": "wdc",
+   "name": "Western Digital (Backpack Securities)",
+   "platforms": {
+    "solana": "WDCAeonhdKy1STyAxvcFfmWsZknQTGnMPCz2Cw8tJzh"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "western-digital-xstock",
+   "symbol": "wdcx",
+   "name": "Western Digital xStock",
+   "platforms": {
+    "arbitrum-one": "0xd2e60293f29dde3815c16c664de722029e96e03a",
+    "binance-smart-chain": "0xd2e60293f29dde3815c16c664de722029e96e03a",
+    "ethereum": "0xd2e60293f29dde3815c16c664de722029e96e03a",
+    "hyperevm": "0xd2e60293f29dde3815c16c664de722029e96e03a",
+    "ink": "0xd2e60293f29dde3815c16c664de722029e96e03a",
+    "optimistic-ethereum": "0xd2e60293f29dde3815c16c664de722029e96e03a",
+    "solana": "XsmopJuh6C6uNFJa3KaVoYqEtrf3Y7M5LYwRLKLER3h",
+    "the-open-network": "EQD_MlCDfwiVv8KLDy2ihRdj7E2EimKHJKW9ZZU0HPC_qzOY",
+    "x-layer": "0xd2e60293f29dde3815c16c664de722029e96e03a",
+    "mantle": "0xd2e60293f29dde3815c16c664de722029e96e03a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

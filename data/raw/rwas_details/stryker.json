@@ -1,0 +1,49 @@
+{
+ "id": "stryker",
+ "symbol": "syk",
+ "name": "Stryker",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177392/thumb/SYK.png?1789117766",
+  "small": "https://coin-images.coingecko.com/coins/images/102177392/small/SYK.png?1789117766",
+  "large": "https://coin-images.coingecko.com/coins/images/102177392/large/SYK.png?1789117766"
+ },
+ "web_slug": "stryker",
+ "tokens": [
+  {
+   "id": "stryker-corp-rstock",
+   "symbol": "rsyk",
+   "name": "Stryker Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2524f62630c08bc6d134911549408e7ec9c3a470",
+    "morph-l2": "0xc92738dab194157e7f485a98f395c6b51952d20b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "stryker-xstock",
+   "symbol": "sykx",
+   "name": "Stryker xStock",
+   "platforms": {
+    "arbitrum-one": "0x43bfa15dfc86cdc64c3c54e0232a03ef3e0225b3",
+    "binance-smart-chain": "0x43bfa15dfc86cdc64c3c54e0232a03ef3e0225b3",
+    "ethereum": "0x43bfa15dfc86cdc64c3c54e0232a03ef3e0225b3",
+    "hyperevm": "0x43bfa15dfc86cdc64c3c54e0232a03ef3e0225b3",
+    "ink": "0x43bfa15dfc86cdc64c3c54e0232a03ef3e0225b3",
+    "optimistic-ethereum": "0x43bfa15dfc86cdc64c3c54e0232a03ef3e0225b3",
+    "solana": "XshACd866qcdJYTotipkEHNKKnjDHJJkUciUxKVenE3",
+    "the-open-network": "EQBS9k5cRi1JuAOkLpFJL_uTJeYFMJ4wp_-AVUwvScAQoxb1",
+    "x-layer": "0x43bfa15dfc86cdc64c3c54e0232a03ef3e0225b3",
+    "mantle": "0x43bfa15dfc86cdc64c3c54e0232a03ef3e0225b3"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T19:39:00Z"
+}

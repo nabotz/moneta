@@ -1,0 +1,27 @@
+{
+ "id": "roundhill-photonics-optics-etf",
+ "symbol": "lyte",
+ "name": "Roundhill Photonics & Optics ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177641/thumb/7df8ad2219e9eb460e3984631fe1c894.png?1789118662",
+  "small": "https://coin-images.coingecko.com/coins/images/102177641/small/7df8ad2219e9eb460e3984631fe1c894.png?1789118662",
+  "large": "https://coin-images.coingecko.com/coins/images/102177641/large/7df8ad2219e9eb460e3984631fe1c894.png?1789118662"
+ },
+ "web_slug": "roundhill-photonics-optics-etf",
+ "tokens": [
+  {
+   "id": "roundhill-photonics-optics-etf-rstock",
+   "symbol": "rlyte",
+   "name": "Roundhill Photonics & Optics ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x39bff7d11c259b39456e0953ba1b8e2513754be5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

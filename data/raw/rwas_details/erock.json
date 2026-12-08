@@ -1,0 +1,27 @@
+{
+ "id": "erock",
+ "symbol": "eroc",
+ "name": "ERock",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "missing_thumb.png",
+  "small": "missing_small.png",
+  "large": "missing_large.png"
+ },
+ "web_slug": "erock",
+ "tokens": [
+  {
+   "id": "erock-rstock",
+   "symbol": "reroc",
+   "name": "ERock Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x83c6aa917ed39f731ad321438139663237d7609c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-13T09:31:10Z"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "guardant-health",
+ "symbol": "gh",
+ "name": "Guardant Health",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177864/thumb/finnhub_logo20260911-1-9hwejk.png?1789121097",
+  "small": "https://coin-images.coingecko.com/coins/images/102177864/small/finnhub_logo20260911-1-9hwejk.png?1789121097",
+  "large": "https://coin-images.coingecko.com/coins/images/102177864/large/finnhub_logo20260911-1-9hwejk.png?1789121097"
+ },
+ "web_slug": "guardant-health",
+ "tokens": [
+  {
+   "id": "guardant-health-inc-rstock",
+   "symbol": "rgh",
+   "name": "Guardant Health Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xed29c8f2430051905dbeb8538518048751c534e9",
+    "morph-l2": "0xcdc4c2edcaebdcbc7ea55b550c5ca7b4d0043c15"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-09-24T21:25:00Z"
+}

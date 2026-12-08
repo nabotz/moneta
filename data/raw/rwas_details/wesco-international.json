@@ -1,0 +1,63 @@
+{
+ "id": "wesco-international",
+ "symbol": "wcc",
+ "name": "WESCO International",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173814/thumb/wccon_160x160.png?1781494550",
+  "small": "https://coin-images.coingecko.com/coins/images/102173814/small/wccon_160x160.png?1781494550",
+  "large": "https://coin-images.coingecko.com/coins/images/102173814/large/wccon_160x160.png?1781494550"
+ },
+ "web_slug": "wesco-international",
+ "tokens": [
+  {
+   "id": "wesco-international-ondo-tokenized",
+   "symbol": "wccon",
+   "name": "WESCO International (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf87efca06f6af53cb096847ba092ccd04395a192",
+    "binance-smart-chain": "0x82436bae31ae373258ba567f32087eefc32189f2",
+    "solana": "m3m2HAANsAf2Y3BkdBixDgtrrFHnZDp4NqVh9obondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "wesco-international-xstock",
+   "symbol": "wccx",
+   "name": "WESCO International xStock",
+   "platforms": {
+    "arbitrum-one": "0x4ba21679bd21a09141cc1dcf53f2ae4be8cd3203",
+    "binance-smart-chain": "0x4ba21679bd21a09141cc1dcf53f2ae4be8cd3203",
+    "ethereum": "0x4ba21679bd21a09141cc1dcf53f2ae4be8cd3203",
+    "hyperevm": "0x4ba21679bd21a09141cc1dcf53f2ae4be8cd3203",
+    "ink": "0x4ba21679bd21a09141cc1dcf53f2ae4be8cd3203",
+    "optimistic-ethereum": "0x4ba21679bd21a09141cc1dcf53f2ae4be8cd3203",
+    "solana": "Xspj4rFiCCXJyymfNgkwBG9AXZbyp69HGyHwfz6WHTE",
+    "the-open-network": "EQC0f5naVpStTyaIwbFPwdXBBJ7xyKciQbed-UOy8J_RZwRW",
+    "x-layer": "0x4ba21679bd21a09141cc1dcf53f2ae4be8cd3203",
+    "mantle": "0x4ba21679bd21a09141cc1dcf53f2ae4be8cd3203"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "wesco-international-inc-rstock",
+   "symbol": "rwcc",
+   "name": "WESCO International Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbc0f64afae9e75ed72523151e420111512b811dd",
+    "morph-l2": "0xdb2f8994cf9759cf261b42606f70ba13c705dc91"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T08:37:00Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "transunion",
+ "symbol": "tru",
+ "name": "TransUnion",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176397/thumb/TRUx.png?1787822827",
+  "small": "https://coin-images.coingecko.com/coins/images/102176397/small/TRUx.png?1787822827",
+  "large": "https://coin-images.coingecko.com/coins/images/102176397/large/TRUx.png?1787822827"
+ },
+ "web_slug": "transunion",
+ "tokens": [
+  {
+   "id": "transunion-xstock",
+   "symbol": "trux",
+   "name": "TransUnion xStock",
+   "platforms": {
+    "arbitrum-one": "0x2bbe8c4f883cda87d86e158203a8160282781cd1",
+    "binance-smart-chain": "0x2bbe8c4f883cda87d86e158203a8160282781cd1",
+    "ethereum": "0x2bbe8c4f883cda87d86e158203a8160282781cd1",
+    "hyperevm": "0x2bbe8c4f883cda87d86e158203a8160282781cd1",
+    "ink": "0x2bbe8c4f883cda87d86e158203a8160282781cd1",
+    "optimistic-ethereum": "0x2bbe8c4f883cda87d86e158203a8160282781cd1",
+    "solana": "XsyvvjANUH1LpSQkRr3xgCyfxJLcNtpEVyFFNpJcDsb",
+    "the-open-network": "EQBz1A3UBRVacxq0ypSWQUpL3p94tkuDyEbkhEHnnQlrnbfe",
+    "x-layer": "0x2bbe8c4f883cda87d86e158203a8160282781cd1",
+    "mantle": "0x2bbe8c4f883cda87d86e158203a8160282781cd1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "transunion-rstock",
+   "symbol": "rtru",
+   "name": "TransUnion Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xaacdef12d49eeb5e7e364caffa41cb736ed646ae",
+    "morph-l2": "0x014f1802f97b5c88645d09ffc35268856a68ebd3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-02T19:55:00Z"
+}

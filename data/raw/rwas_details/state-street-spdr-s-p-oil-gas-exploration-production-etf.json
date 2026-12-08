@@ -1,0 +1,49 @@
+{
+ "id": "state-street-spdr-s-p-oil-gas-exploration-production-etf",
+ "symbol": "xop",
+ "name": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175084/thumb/dinari-logo-green-with-margin.png?1785403147",
+  "small": "https://coin-images.coingecko.com/coins/images/102175084/small/dinari-logo-green-with-margin.png?1785403147",
+  "large": "https://coin-images.coingecko.com/coins/images/102175084/large/dinari-logo-green-with-margin.png?1785403147"
+ },
+ "web_slug": "state-street-spdr-s-p-oil-gas-exploration-production-etf",
+ "tokens": [
+  {
+   "id": "state-street-spdr-s-p-oil-gas-exploration-production-etf-dinari-tokenized-etf",
+   "symbol": "xop",
+   "name": "State Street SPDR S&P Oil & Gas Exploration & Production ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x5682c94f8beb75b5e5cb57e41fe8c2429d9d84b5",
+    "base": "0xb608e35515b22c05af465575f24cc2f56ca30066",
+    "arbitrum-one": "0xdba23d9b8da7d449481a9b6bf95bd314d488db55",
+    "avalanche": "0x5682c94f8beb75b5e5cb57e41fe8c2429d9d84b5"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "spdr-s-p-oil-gas-exploration-production-etf-xstock",
+   "symbol": "xopx",
+   "name": "SPDR S&P Oil & Gas Exploration & Production ETF xStock",
+   "platforms": {
+    "binance-smart-chain": "0x6b9cca56e783d1345785e4aa1188bbd673e911a2",
+    "ethereum": "0x6b9cca56e783d1345785e4aa1188bbd673e911a2",
+    "ink": "0x6b9cca56e783d1345785e4aa1188bbd673e911a2",
+    "optimistic-ethereum": "0x6b9cca56e783d1345785e4aa1188bbd673e911a2",
+    "solana": "XsAk6BoV4kBXUM6WXodKyM21CN92G9jArwAzFvbh3LX",
+    "the-open-network": "EQBmx_H9CNora1VnbZfkjt3FsPoHapGcXJQnCsotA0SSXieb",
+    "x-layer": "0x6b9cca56e783d1345785e4aa1188bbd673e911a2",
+    "mantle": "0x6b9cca56e783d1345785e4aa1188bbd673e911a2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "globalfoundries",
+ "symbol": "gfs",
+ "name": "GlobalFoundries",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177523/thumb/GFS.png?1789118201",
+  "small": "https://coin-images.coingecko.com/coins/images/102177523/small/GFS.png?1789118201",
+  "large": "https://coin-images.coingecko.com/coins/images/102177523/large/GFS.png?1789118201"
+ },
+ "web_slug": "globalfoundries",
+ "tokens": [
+  {
+   "id": "globalfoundries-rstock",
+   "symbol": "rgfs",
+   "name": "GlobalFoundries Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe687375e9ff2191d033c0f14b87a597916dcf371",
+    "morph-l2": "0xe8f813749e3241f1357172b715874ea1209660cd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "globalfoundries-ondo-tokenized",
+   "symbol": "gfson",
+   "name": "GlobalFoundries (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb326821b68313082f00a1a4d6fa3f924d3e826dc",
+    "binance-smart-chain": "0xaff6b836d3ebd29aeb0c8b840add04ef79d79678",
+    "solana": "etnBzce6pkJq67QUv78PefkVyCEaA6YBE4hvx1Gondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "globalfoundries-xstock",
+   "symbol": "gfsx",
+   "name": "GLOBALFOUNDRIES xStock",
+   "platforms": {
+    "arbitrum-one": "0x477344c0f2973595693226568a89712a8bbded5f",
+    "binance-smart-chain": "0x477344c0f2973595693226568a89712a8bbded5f",
+    "ethereum": "0x477344c0f2973595693226568a89712a8bbded5f",
+    "hyperevm": "0x477344c0f2973595693226568a89712a8bbded5f",
+    "ink": "0x477344c0f2973595693226568a89712a8bbded5f",
+    "mantle": "0x477344c0f2973595693226568a89712a8bbded5f",
+    "optimistic-ethereum": "0x477344c0f2973595693226568a89712a8bbded5f",
+    "solana": "XsrTYnfAtuMDpQQgZtpQZreJWtjaRnRCTBeekcQi8AS",
+    "the-open-network": "EQAVcPJymcWQGSsQTtvW7O-ycoa4WBnryLAQYmDLwZr52WJ8",
+    "x-layer": "0x477344c0f2973595693226568a89712a8bbded5f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

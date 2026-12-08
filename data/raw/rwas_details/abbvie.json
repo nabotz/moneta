@@ -1,0 +1,86 @@
+{
+ "id": "abbvie",
+ "symbol": "abbv",
+ "name": "AbbVie",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55646/thumb/Ticker_ABBV__Company_Name_SP500__size_200x200_2x.png?1746864179",
+  "small": "https://coin-images.coingecko.com/coins/images/55646/small/Ticker_ABBV__Company_Name_SP500__size_200x200_2x.png?1746864179",
+  "large": "https://coin-images.coingecko.com/coins/images/55646/large/Ticker_ABBV__Company_Name_SP500__size_200x200_2x.png?1746864179"
+ },
+ "web_slug": "abbvie",
+ "tokens": [
+  {
+   "id": "abbvie-xstock",
+   "symbol": "abbvx",
+   "name": "AbbVie xStock",
+   "platforms": {
+    "arbitrum-one": "0xfbf2398df672cee4afcc2a4a733222331c742a6a",
+    "ethereum": "0xfbf2398df672cee4afcc2a4a733222331c742a6a",
+    "binance-smart-chain": "0xfbf2398df672cee4afcc2a4a733222331c742a6a",
+    "mantle": "0xfbf2398df672cee4afcc2a4a733222331c742a6a",
+    "solana": "XswbinNKyPmzTa5CskMbCPvMW6G5CMnZXZEeQSSQoie",
+    "the-open-network": "EQBlBbYzAecI_SDSxLq77Inz4kbHfK5adAt_bW4SraykaQt-"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "abbvie-ondo-tokenized-stock",
+   "symbol": "abbvon",
+   "name": "AbbVie (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x7c7378143a9c8839e0502e2178f058f46c6ea504",
+    "binance-smart-chain": "0x8677abad7b458bf16a0fb2676dfc7d3f55ac202a",
+    "solana": "MFerpBVGKZh2jXN7cbJdXRXQTp6j6pbSnSZrfWrondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "abbvie-rstock",
+   "symbol": "rabbv",
+   "name": "AbbVie Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8c9869577b7c75220eba236dc797a66dbc780d91",
+    "morph-l2": "0x0a5fff112aec59aeff284bb24bbf979f691efad6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "abbvie-dinari-tokenized-stock",
+   "symbol": "abbv",
+   "name": "AbbVie (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4d0d8aedfe8b90adc1aff16bc2dc7af36a33a5c7",
+    "base": "0xa42a36d30fe345bc8fe36c404d82b26e094a5b29",
+    "arbitrum-one": "0xfc440e7573b0950a5febd0dd4d93aac3122108ab",
+    "avalanche": "0xfa05bffdcab614c1d308cb0c813edfa1f5a708c0"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-abbvie-xstock",
+   "symbol": "wabbvx",
+   "name": "Wrapped AbbVie xStock",
+   "platforms": {
+    "arbitrum-one": "0x5cc079963fb70c0f987f65f539e3b61a6ebdf6db"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "onto-innovation",
+ "symbol": "onto",
+ "name": "Onto Innovation",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173771/thumb/ontoon_160x160.png?1781494256",
+  "small": "https://coin-images.coingecko.com/coins/images/102173771/small/ontoon_160x160.png?1781494256",
+  "large": "https://coin-images.coingecko.com/coins/images/102173771/large/ontoon_160x160.png?1781494256"
+ },
+ "web_slug": "onto-innovation",
+ "tokens": [
+  {
+   "id": "onto-innovation-inc-robinhood-token",
+   "symbol": "onto",
+   "name": "Onto Innovation Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x8ff63eaeee3fe54ba450c4f5538064ec5a893aef"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "onto-innovation-ondo-tokenized",
+   "symbol": "ontoon",
+   "name": "Onto Innovation (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc29ff16a7b0a895e9fe05c32ce3f26c44e8eca3d",
+    "binance-smart-chain": "0x2f79d36184dfe7968c9d23f87cae1ab72447c1e5",
+    "solana": "aHFrgfBHMGEScG8j64cN324jeoQ4EVXLmiHxtuPondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "onto-innovation-inc-rstock",
+   "symbol": "ronto",
+   "name": "Onto Innovation Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xda4bebc548b32c1aba15342d10c428ef8f68374f",
+    "morph-l2": "0xde69dc222e07de27eb0d47adef337c55fec3caca"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "onto-innovation-xstock",
+   "symbol": "ontox",
+   "name": "Onto Innovation xStock",
+   "platforms": {
+    "arbitrum-one": "0x2641f4565926c1692b057cc2d6ef7ee5ee7049dd",
+    "binance-smart-chain": "0x2641f4565926c1692b057cc2d6ef7ee5ee7049dd",
+    "ethereum": "0x2641f4565926c1692b057cc2d6ef7ee5ee7049dd",
+    "hyperevm": "0x2641f4565926c1692b057cc2d6ef7ee5ee7049dd",
+    "ink": "0x2641f4565926c1692b057cc2d6ef7ee5ee7049dd",
+    "optimistic-ethereum": "0x2641f4565926c1692b057cc2d6ef7ee5ee7049dd",
+    "solana": "Xsu33VJj7s2tMUZfAQ8bbGgpDEnfXdCsKHSC4p6C5tS",
+    "the-open-network": "EQC5JEl7xdCl_yaRBJEpzU4QepoMvXMGYbMsT0meKASPTxJo",
+    "x-layer": "0x2641f4565926c1692b057cc2d6ef7ee5ee7049dd",
+    "mantle": "0x2641f4565926c1692b057cc2d6ef7ee5ee7049dd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T20:54:10Z"
+}

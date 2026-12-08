@@ -1,0 +1,32 @@
+{
+ "id": "propetro-holding",
+ "symbol": "pump",
+ "name": "Propetro Holding",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178330/thumb/propetro.png?1789372860",
+  "small": "https://coin-images.coingecko.com/coins/images/102178330/small/propetro.png?1789372860",
+  "large": "https://coin-images.coingecko.com/coins/images/102178330/large/propetro.png?1789372860"
+ },
+ "web_slug": "propetro-holding",
+ "tokens": [
+  {
+   "id": "propetro-holding-corp-astock",
+   "symbol": "apump",
+   "name": "Propetro Holding Corp aStock",
+   "platforms": {
+    "arbitrum-one": "0xab7d864bc08f4322de2f94fabaf14d71a687d7c5",
+    "base": "0xab7d864bc08f4322de2f94fabaf14d71a687d7c5",
+    "ethereum": "0xab7d864bc08f4322de2f94fabaf14d71a687d7c5",
+    "monad": "0xab7d864bc08f4322de2f94fabaf14d71a687d7c5",
+    "binance-smart-chain": "0xab7d864bc08f4322de2f94fabaf14d71a687d7c5",
+    "robinhood": "0xab7d864bc08f4322de2f94fabaf14d71a687d7c5"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:30Z"
+}

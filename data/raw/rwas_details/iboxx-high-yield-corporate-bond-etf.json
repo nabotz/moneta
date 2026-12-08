@@ -1,0 +1,42 @@
+{
+ "id": "iboxx-high-yield-corporate-bond-etf",
+ "symbol": "hyg",
+ "name": "iBoxx $ High Yield Corporate Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68544/thumb/hygon_160x160.png?1756105272",
+  "small": "https://coin-images.coingecko.com/coins/images/68544/small/hygon_160x160.png?1756105272",
+  "large": "https://coin-images.coingecko.com/coins/images/68544/large/hygon_160x160.png?1756105272"
+ },
+ "web_slug": "iboxx-high-yield-corporate-bond-etf",
+ "tokens": [
+  {
+   "id": "iboxx-high-yield-corporate-bond-etf-ondo-tokenized-etf",
+   "symbol": "hygon",
+   "name": "iBoxx $ High Yield Corporate Bond ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xed3618bb8778f8ebbe2f241da532227591771d04",
+    "binance-smart-chain": "0x0dae81a905b645a3d1e67129b89cd0acda224e9a",
+    "solana": "c5ug15fwZRfQhhVa6LHscFY33ebVDHcVCezYpj7ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-iboxx-high-yield-corporate-bond-etf-rstock",
+   "symbol": "rhyg",
+   "name": "iBoxx $ High Yield Corporate Bond ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4819cc7f41226adfcdf57a9a97c0d8832eda973f",
+    "morph-l2": "0x9d255d3198e7e20c642cb68a8ff04399739d340d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T18:35:20Z"
+}

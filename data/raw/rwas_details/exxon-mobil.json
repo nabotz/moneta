@@ -1,0 +1,111 @@
+{
+ "id": "exxon-mobil",
+ "symbol": "xom",
+ "name": "Exxon Mobil",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55644/thumb/Ticker_XOM__Company_Name_ExxonMobil__size_200x200_2x.png?1746863917",
+  "small": "https://coin-images.coingecko.com/coins/images/55644/small/Ticker_XOM__Company_Name_ExxonMobil__size_200x200_2x.png?1746863917",
+  "large": "https://coin-images.coingecko.com/coins/images/55644/large/Ticker_XOM__Company_Name_ExxonMobil__size_200x200_2x.png?1746863917"
+ },
+ "web_slug": "exxon-mobil",
+ "tokens": [
+  {
+   "id": "exxon-mobil-xstock",
+   "symbol": "xomx",
+   "name": "Exxon Mobil xStock",
+   "platforms": {
+    "arbitrum-one": "0xeedb0273c5af792745180e9ff568cd01550ffa13",
+    "ethereum": "0xeedb0273c5af792745180e9ff568cd01550ffa13",
+    "mantle": "0xeedb0273c5af792745180e9ff568cd01550ffa13",
+    "binance-smart-chain": "0xeedb0273c5af792745180e9ff568cd01550ffa13",
+    "solana": "XsaHND8sHyfMfsWPj6kSdd5VwvCayZvjYgKmmcNL5qh",
+    "the-open-network": "EQC4aTgTIycBGONrbP7vE75lRdVj-lyz8qYXc8jsMWZ2pEOv"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "exxon-mobil-ondo-tokenized-stocks",
+   "symbol": "xomon",
+   "name": "Exxon Mobil (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf05ad9840924ea6f977ebccb3b1da87e31dcd0b4",
+    "binance-smart-chain": "0x4d209d275e3492ac08497a7a42915899c4dd5e86",
+    "solana": "qCYD74QnXzd9pzv6pGHQKJVwoibL6sNcPQDnpDiondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "exxon-mobil-robinhood-tokenized-stock",
+   "symbol": "xom",
+   "name": "Exxon Holdings Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xf9b46d3d1b22199d4d1025a9cedb540a33f1a2d5"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "exxon-mobil-rstock",
+   "symbol": "rxom",
+   "name": "Exxon Mobil Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb8ffc3b6e8e5fe02563ebef23c3fb99a1e8eace5",
+    "morph-l2": "0x3b0b11007fb1f9f3c7d963b5bcd6715b542a3da4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "exxon-mobil-dinari-tokenized-stock",
+   "symbol": "xom",
+   "name": "Exxon Mobil (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x52926f7f983d3d7ddcbe644a809d67bbe4a9e785",
+    "base": "0x78bb8ff6baa486c31ce0ef1a157798f7a606565c",
+    "arbitrum-one": "0x315a2dca4b1b633d3a707c71d96243534c02f7c4",
+    "avalanche": "0xe7118dc777c5b9f95a65a5c759d1994802b5abd4"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-exxon-mobil-xstock",
+   "symbol": "wxomx",
+   "name": "Wrapped Exxon Mobil xStock",
+   "platforms": {
+    "arbitrum-one": "0x448bc811f60eac772775dd53421380e8d4dc4338"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "exxon-mobil-stove-tokenized-stock",
+   "symbol": "xoms",
+   "name": "Exxon Mobil (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x29d5a40ac6316f74b83108d5a86ca7de4cefb842",
+    "binance-smart-chain": "0x55645d12642a0857682e94780fa56464e1a39f23"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

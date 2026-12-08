@@ -1,0 +1,29 @@
+{
+ "id": "global-x-space-tech-etf",
+ "symbol": "orbx",
+ "name": "Global X Space Tech ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173853/thumb/orbxon_160x160.png?1781494646",
+  "small": "https://coin-images.coingecko.com/coins/images/102173853/small/orbxon_160x160.png?1781494646",
+  "large": "https://coin-images.coingecko.com/coins/images/102173853/large/orbxon_160x160.png?1781494646"
+ },
+ "web_slug": "global-x-space-tech-etf",
+ "tokens": [
+  {
+   "id": "global-x-space-tech-etf-ondo-tokenized",
+   "symbol": "orbxon",
+   "name": "Global X Space Tech ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf8fd3698ca42c07f502150c19dd1d96b687f53cd",
+    "binance-smart-chain": "0x2bc97b1c5f83f080798ee9e38da5fbf621454fcf",
+    "solana": "t5XWftMCacS1p3xrg14ARaxgEvEM5R241kxHGqrondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T16:51:40Z"
+}

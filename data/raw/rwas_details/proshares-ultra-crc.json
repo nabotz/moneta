@@ -1,0 +1,28 @@
+{
+ "id": "proshares-ultra-crc",
+ "symbol": "crca",
+ "name": "Proshares Ultra CRC",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177199/thumb/1067d8d2836f009992ab7939668f3736.png?1789117136",
+  "small": "https://coin-images.coingecko.com/coins/images/102177199/small/1067d8d2836f009992ab7939668f3736.png?1789117136",
+  "large": "https://coin-images.coingecko.com/coins/images/102177199/large/1067d8d2836f009992ab7939668f3736.png?1789117136"
+ },
+ "web_slug": "proshares-ultra-crc",
+ "tokens": [
+  {
+   "id": "proshares-ultra-crc-rstock",
+   "symbol": "rcrca",
+   "name": "Proshares Ultra CRC Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x31c0c2c39d606e2cac9284a5c27a8ffdde31578e",
+    "morph-l2": "0x7c2e673fc0d00a6bb5a56cac3689ba7dcdaffe3e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "mastec",
+ "symbol": "mtz",
+ "name": "MasTec",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71441/thumb/mtzon_160x160.png?1767889534",
+  "small": "https://coin-images.coingecko.com/coins/images/71441/small/mtzon_160x160.png?1767889534",
+  "large": "https://coin-images.coingecko.com/coins/images/71441/large/mtzon_160x160.png?1767889534"
+ },
+ "web_slug": "mastec",
+ "tokens": [
+  {
+   "id": "mastec-ondo-tokenized",
+   "symbol": "mtzon",
+   "name": "MasTec (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x5cb95099a2c7e3c8187fbca6efe5ba222b5ba820",
+    "binance-smart-chain": "0xf49046aae76eaeb7ffd3ef116ce0f7cd0f52d93e",
+    "solana": "R3ywbVQ5t8LNmjQsn2Ngv43dSqyZscQwNag9G3Eondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "mastec-rstock",
+   "symbol": "rmtz",
+   "name": "MasTec Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb0929d60c3eb8871586cdb7529857a216a91355c",
+    "morph-l2": "0x8071045999139b8302ec06250f797c41242ddd96"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mastec-xstock",
+   "symbol": "mtzx",
+   "name": "MasTec xStock",
+   "platforms": {
+    "arbitrum-one": "0xcd1f04e13a903fc20840b6166610954baa8bd533",
+    "binance-smart-chain": "0xcd1f04e13a903fc20840b6166610954baa8bd533",
+    "ethereum": "0xcd1f04e13a903fc20840b6166610954baa8bd533",
+    "hyperevm": "0xcd1f04e13a903fc20840b6166610954baa8bd533",
+    "ink": "0xcd1f04e13a903fc20840b6166610954baa8bd533",
+    "optimistic-ethereum": "0xcd1f04e13a903fc20840b6166610954baa8bd533",
+    "solana": "XsvBVwk5d7eU6prsSxHJPu2adEm5q6wx55mbhov2UnF",
+    "the-open-network": "EQD1M1aT93xmkqGHQpr0V36-9EHus3IjWVrG5ZAUSJsnxYWm",
+    "x-layer": "0xcd1f04e13a903fc20840b6166610954baa8bd533",
+    "mantle": "0xcd1f04e13a903fc20840b6166610954baa8bd533"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T17:43:50Z"
+}

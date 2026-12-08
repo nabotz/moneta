@@ -1,0 +1,49 @@
+{
+ "id": "rubrik",
+ "symbol": "rbrk",
+ "name": "Rubrik",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177916/thumb/finnhub_logo20260911-1-wprrzz.png?1789121255",
+  "small": "https://coin-images.coingecko.com/coins/images/102177916/small/finnhub_logo20260911-1-wprrzz.png?1789121255",
+  "large": "https://coin-images.coingecko.com/coins/images/102177916/large/finnhub_logo20260911-1-wprrzz.png?1789121255"
+ },
+ "web_slug": "rubrik",
+ "tokens": [
+  {
+   "id": "rubrik-inc-rstock",
+   "symbol": "rrbrk",
+   "name": "Rubrik Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x566ab457de466cac81ba5a40ac9bfbe67b9ec96c",
+    "morph-l2": "0x4c3b36fe56a37ddf3f6c3c4aca39bf4faa753c29"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "rubrik-xstock",
+   "symbol": "rbrkx",
+   "name": "Rubrik xStock",
+   "platforms": {
+    "arbitrum-one": "0x9d45fde5bb853066963884b2532204ccf536965f",
+    "binance-smart-chain": "0x9d45fde5bb853066963884b2532204ccf536965f",
+    "ethereum": "0x9d45fde5bb853066963884b2532204ccf536965f",
+    "hyperevm": "0x9d45fde5bb853066963884b2532204ccf536965f",
+    "ink": "0x9d45fde5bb853066963884b2532204ccf536965f",
+    "mantle": "0x9d45fde5bb853066963884b2532204ccf536965f",
+    "optimistic-ethereum": "0x9d45fde5bb853066963884b2532204ccf536965f",
+    "solana": "XsJRuk3Mn8wSkc3aTkG2oqxFJiZqC3YU3gmNZSFbLvb",
+    "the-open-network": "EQAEnTnyO71ERt1QIqlKLztrThoqmiY5h1bAXJnKR59T7QBE",
+    "x-layer": "0x9d45fde5bb853066963884b2532204ccf536965f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

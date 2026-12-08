@@ -1,0 +1,49 @@
+{
+ "id": "lamar-advertising",
+ "symbol": "lamr",
+ "name": "Lamar Advertising",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177943/thumb/finnhub_logo20260911-1-hqtkeq.png?1789121335",
+  "small": "https://coin-images.coingecko.com/coins/images/102177943/small/finnhub_logo20260911-1-hqtkeq.png?1789121335",
+  "large": "https://coin-images.coingecko.com/coins/images/102177943/large/finnhub_logo20260911-1-hqtkeq.png?1789121335"
+ },
+ "web_slug": "lamar-advertising",
+ "tokens": [
+  {
+   "id": "lamar-advertising-company-rstock",
+   "symbol": "rlamr",
+   "name": "Lamar Advertising Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1fb46cbf4676ea2075d4aa8a380a7f002720f4d5",
+    "morph-l2": "0x72494ebf6d090f9d8f5b0455cd104a4ed0b6ce45"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "lamar-advertising-xstock",
+   "symbol": "lamrx",
+   "name": "Lamar Advertising xStock",
+   "platforms": {
+    "arbitrum-one": "0xc15563bab6e49addfe8a5fc80c2058d9f94d6860",
+    "binance-smart-chain": "0xc15563bab6e49addfe8a5fc80c2058d9f94d6860",
+    "ethereum": "0xc15563bab6e49addfe8a5fc80c2058d9f94d6860",
+    "hyperevm": "0xc15563bab6e49addfe8a5fc80c2058d9f94d6860",
+    "ink": "0xc15563bab6e49addfe8a5fc80c2058d9f94d6860",
+    "optimistic-ethereum": "0xc15563bab6e49addfe8a5fc80c2058d9f94d6860",
+    "solana": "XsqZyeL1GGWZzMQ5hh3KckQnXNt3Yt96QHBUdiJSoFS",
+    "the-open-network": "EQB2QvdolJNb9z-bDSD58RC91eUHiph-dZKKXBaPalFziHmg",
+    "x-layer": "0xc15563bab6e49addfe8a5fc80c2058d9f94d6860",
+    "mantle": "0xc15563bab6e49addfe8a5fc80c2058d9f94d6860"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T16:53:10Z"
+}

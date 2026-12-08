@@ -1,0 +1,49 @@
+{
+ "id": "neurocrine-biosciences",
+ "symbol": "nbix",
+ "name": "Neurocrine Biosciences",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177909/thumb/finnhub_logo20260911-1-tiua6y.png?1789121234",
+  "small": "https://coin-images.coingecko.com/coins/images/102177909/small/finnhub_logo20260911-1-tiua6y.png?1789121234",
+  "large": "https://coin-images.coingecko.com/coins/images/102177909/large/finnhub_logo20260911-1-tiua6y.png?1789121234"
+ },
+ "web_slug": "neurocrine-biosciences",
+ "tokens": [
+  {
+   "id": "neurocrine-biosciences-inc-rstock",
+   "symbol": "rnbix",
+   "name": "Neurocrine Biosciences Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x031b40bda4157f478ddbc22387d81c3df74024ae",
+    "morph-l2": "0x2c39e6b1888e1b3cda2ccd223e07623940d161f3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "neurocrine-biosciences-xstock",
+   "symbol": "nbixx",
+   "name": "Neurocrine Biosciences xStock",
+   "platforms": {
+    "arbitrum-one": "0xbb398dd3ed4050d222e5853a9872646a81e8affe",
+    "binance-smart-chain": "0xbb398dd3ed4050d222e5853a9872646a81e8affe",
+    "ethereum": "0xbb398dd3ed4050d222e5853a9872646a81e8affe",
+    "hyperevm": "0xbb398dd3ed4050d222e5853a9872646a81e8affe",
+    "ink": "0xbb398dd3ed4050d222e5853a9872646a81e8affe",
+    "optimistic-ethereum": "0xbb398dd3ed4050d222e5853a9872646a81e8affe",
+    "solana": "XsCNTvYMAHYPuHc5r9WWhnYfvAZMLLsguv2NBLs8wrx",
+    "the-open-network": "EQDQ6ybiQTh8NcZT9knE3lhWz6mMjejOrrCqJ_8cj1nZO3K_",
+    "x-layer": "0xbb398dd3ed4050d222e5853a9872646a81e8affe",
+    "mantle": "0xbb398dd3ed4050d222e5853a9872646a81e8affe"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-10T21:07:50Z"
+}

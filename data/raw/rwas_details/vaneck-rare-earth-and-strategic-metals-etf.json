@@ -1,0 +1,57 @@
+{
+ "id": "vaneck-rare-earth-and-strategic-metals-etf",
+ "symbol": "remx",
+ "name": "VanEck Rare Earth and Strategic Metals ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71472/thumb/remxon_160x160.png?1767892092",
+  "small": "https://coin-images.coingecko.com/coins/images/71472/small/remxon_160x160.png?1767892092",
+  "large": "https://coin-images.coingecko.com/coins/images/71472/large/remxon_160x160.png?1767892092"
+ },
+ "web_slug": "vaneck-rare-earth-and-strategic-metals-etf",
+ "tokens": [
+  {
+   "id": "vaneck-rare-earth-and-strategic-metals-etf-ondo-tokenized",
+   "symbol": "remxon",
+   "name": "VanEck Rare Earth and Strategic Metals ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1140043f02d8ee34b10eae2e32ae921cda1459ee",
+    "binance-smart-chain": "0xc16f47c4a7ed39372b9a0e3e2016cede9b4cb83a",
+    "solana": "tiitb2Z1HtpB2DpVr6V7tdCFS3jmTinLeuGj9EVondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vaneck-rare-earth-and-strategic-metals-etf-rstock",
+   "symbol": "rremx",
+   "name": "VanEck Rare Earth and Strategic Metals ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x21a122bae6a7207e155390e53a33ad303d2654a8",
+    "morph-l2": "0x01b574100069ab95963963db4b9faf66cdc46c94"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "vaneck-rare-earth-and-strategic-metals-etf-dinari-tokenized-etf",
+   "symbol": "remx",
+   "name": "VanEck Rare Earth and Strategic Metals ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x7dd7c6ca4898d34bad15f3b8eb0f990809ec1b81",
+    "base": "0x1ac5c148d237fb21dba28f5f381321e658790aa8",
+    "arbitrum-one": "0xb32e091a32e2e5755e89230981215237f56145a4",
+    "avalanche": "0x7dd7c6ca4898d34bad15f3b8eb0f990809ec1b81"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

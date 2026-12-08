@@ -1,0 +1,28 @@
+{
+ "id": "woodside-energy-group-ltd",
+ "symbol": "wds",
+ "name": "Woodside Energy Group Ltd",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177779/thumb/finnhub_logo20260911-1-cj7hk3.png?1789120836",
+  "small": "https://coin-images.coingecko.com/coins/images/102177779/small/finnhub_logo20260911-1-cj7hk3.png?1789120836",
+  "large": "https://coin-images.coingecko.com/coins/images/102177779/large/finnhub_logo20260911-1-cj7hk3.png?1789120836"
+ },
+ "web_slug": "woodside-energy-group-ltd",
+ "tokens": [
+  {
+   "id": "woodside-energy-group-ltd-rstock",
+   "symbol": "rwds",
+   "name": "Woodside Energy Group Ltd Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe6fa12cc3506585c19d663ea93f4db9301e25700",
+    "morph-l2": "0x475ad74ad3bbf8ce7352eb2778d9a20334a50984"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-02T14:23:00Z"
+}

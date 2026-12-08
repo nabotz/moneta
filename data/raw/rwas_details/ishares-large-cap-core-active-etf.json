@@ -1,0 +1,29 @@
+{
+ "id": "ishares-large-cap-core-active-etf",
+ "symbol": "blcr",
+ "name": "iShares Large Cap Core Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173883/thumb/blcron_160x160.png?1781494417",
+  "small": "https://coin-images.coingecko.com/coins/images/102173883/small/blcron_160x160.png?1781494417",
+  "large": "https://coin-images.coingecko.com/coins/images/102173883/large/blcron_160x160.png?1781494417"
+ },
+ "web_slug": "ishares-large-cap-core-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-large-cap-core-active-etf-ondo-tokenized",
+   "symbol": "blcron",
+   "name": "iShares Large Cap Core Active ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x08d777b6a82c8dee715848702f72dad4c2504687",
+    "binance-smart-chain": "0x398ae5b33505f121c359f22b300fbcfa81db79ae",
+    "solana": "g3jQMP79SxnH1KisVw3C4SBpa8gSbPAocNJruJFondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

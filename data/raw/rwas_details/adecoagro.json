@@ -1,0 +1,31 @@
+{
+ "id": "adecoagro",
+ "symbol": "agro",
+ "name": "Adecoagro",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175064/thumb/dinari-logo-green-with-margin.png?1785403076",
+  "small": "https://coin-images.coingecko.com/coins/images/102175064/small/dinari-logo-green-with-margin.png?1785403076",
+  "large": "https://coin-images.coingecko.com/coins/images/102175064/large/dinari-logo-green-with-margin.png?1785403076"
+ },
+ "web_slug": "adecoagro",
+ "tokens": [
+  {
+   "id": "adecoagro-dinari-tokenized-stock",
+   "symbol": "agro",
+   "name": "Adecoagro (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf70ebb75cb588798b742ba0ff50db8f200e724d9",
+    "base": "0xf70ebb75cb588798b742ba0ff50db8f200e724d9",
+    "arbitrum-one": "0xf70ebb75cb588798b742ba0ff50db8f200e724d9",
+    "avalanche": "0xf70ebb75cb588798b742ba0ff50db8f200e724d9",
+    "hyperevm": "0xf70ebb75cb588798b742ba0ff50db8f200e724d9"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-19T16:41:20Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "cvs-health",
+ "symbol": "cvs",
+ "name": "CVS Health",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177386/thumb/CVS.png?1789117747",
+  "small": "https://coin-images.coingecko.com/coins/images/102177386/small/CVS.png?1789117747",
+  "large": "https://coin-images.coingecko.com/coins/images/102177386/large/CVS.png?1789117747"
+ },
+ "web_slug": "cvs-health",
+ "tokens": [
+  {
+   "id": "cvs-health-rstock",
+   "symbol": "rcvs",
+   "name": "CVS Health Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa244ff83346f3336b442854526e41abd2b3332b5",
+    "morph-l2": "0x055f9f1603a4d22b241f034a4418c97e2667a08e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cvs-health-xstock",
+   "symbol": "cvsx",
+   "name": "CVS Health xStock",
+   "platforms": {
+    "arbitrum-one": "0x6e6dabe27feb2e21ac6a8bc15f20f2878b146c41",
+    "binance-smart-chain": "0x6e6dabe27feb2e21ac6a8bc15f20f2878b146c41",
+    "ethereum": "0x6e6dabe27feb2e21ac6a8bc15f20f2878b146c41",
+    "hyperevm": "0x6e6dabe27feb2e21ac6a8bc15f20f2878b146c41",
+    "ink": "0x6e6dabe27feb2e21ac6a8bc15f20f2878b146c41",
+    "optimistic-ethereum": "0x6e6dabe27feb2e21ac6a8bc15f20f2878b146c41",
+    "solana": "XsKWyokwxJfb5aVBfDJYGte4wk2NPMNFo6SivouPeSy",
+    "the-open-network": "EQDCuhAsptTvw3-v_B8f3KkXXCNbhIcftbbPhA4TnJv0pjXt",
+    "x-layer": "0x6e6dabe27feb2e21ac6a8bc15f20f2878b146c41",
+    "mantle": "0x6e6dabe27feb2e21ac6a8bc15f20f2878b146c41"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T15:33:50Z"
+}

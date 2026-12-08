@@ -1,0 +1,74 @@
+{
+ "id": "jabil",
+ "symbol": "jbl",
+ "name": "Jabil",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173905/thumb/jblon_160x160.png?1781494478",
+  "small": "https://coin-images.coingecko.com/coins/images/102173905/small/jblon_160x160.png?1781494478",
+  "large": "https://coin-images.coingecko.com/coins/images/102173905/large/jblon_160x160.png?1781494478"
+ },
+ "web_slug": "jabil",
+ "tokens": [
+  {
+   "id": "jabil-inc-robinhood-token",
+   "symbol": "jbl",
+   "name": "Jabil Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xeaf2512dfc1beac608f8794b3793cd4e02894aa6"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "jabil-ondo-tokenized",
+   "symbol": "jblon",
+   "name": "Jabil (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd9584f80cce13afc96bfd0188fd5c81e08f18c85",
+    "binance-smart-chain": "0x8d941ebb4921f8d43cfa65233b14a547f96559fc",
+    "solana": "igWFQo1W64cQN6QUWYRXhM1UvpPuYTYtLELbDYqqqon"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "jabil-rstock",
+   "symbol": "rjbl",
+   "name": "Jabil Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3a94c302634e67ba833e819ebb2b264a8073969b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "jabil-xstock",
+   "symbol": "jblx",
+   "name": "Jabil xStock",
+   "platforms": {
+    "arbitrum-one": "0xb7276f00d9cf51e52234f4ea85accec591a62ade",
+    "binance-smart-chain": "0xb7276f00d9cf51e52234f4ea85accec591a62ade",
+    "ethereum": "0xb7276f00d9cf51e52234f4ea85accec591a62ade",
+    "hyperevm": "0xb7276f00d9cf51e52234f4ea85accec591a62ade",
+    "ink": "0xb7276f00d9cf51e52234f4ea85accec591a62ade",
+    "optimistic-ethereum": "0xb7276f00d9cf51e52234f4ea85accec591a62ade",
+    "solana": "XsnZQ49Abxr3RJgRSxYd4azhUg4MQVT3amiyaq84oA1",
+    "the-open-network": "EQCiMcGtjg9N3uTDvOHnu1QzBEqh5ZgDP4h0Q1bGL4jtPdjz",
+    "x-layer": "0xb7276f00d9cf51e52234f4ea85accec591a62ade",
+    "mantle": "0xb7276f00d9cf51e52234f4ea85accec591a62ade"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:54:30Z"
+}

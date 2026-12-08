@@ -1,0 +1,84 @@
+{
+ "id": "palo-alto-networks",
+ "symbol": "panw",
+ "name": "Palo Alto Networks",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68599/thumb/panwon_160x160.png?1756129923",
+  "small": "https://coin-images.coingecko.com/coins/images/68599/small/panwon_160x160.png?1756129923",
+  "large": "https://coin-images.coingecko.com/coins/images/68599/large/panwon_160x160.png?1756129923"
+ },
+ "web_slug": "palo-alto-networks",
+ "tokens": [
+  {
+   "id": "palo-alto-networks-ondo-tokenized-stock",
+   "symbol": "panwon",
+   "name": "Palo Alto Networks (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x34bfdff25f0fda6d3ad0c33f1e06c0d40bd68885",
+    "binance-smart-chain": "0x0eaa1a75bd682a5669ab2371a559fbd039c6b9eb",
+    "solana": "M7hVQomhw4Q2D2op3HvBrZjHu9SryjNvD5haEZ1ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "palo-alto-networks-rstock",
+   "symbol": "rpanw",
+   "name": "Palo Alto Networks Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc2cc87b49cf7df803bde7fa6453466aa6bbaea4d",
+    "morph-l2": "0x6438f8aa2da6c40595023248463bdc439f94c657"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "palo-alto-networks-inc-robinhood-token",
+   "symbol": "panw",
+   "name": "Palo Alto Networks, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xb039597ed45cba7b6e2fb9e8be51802969cee5be"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "palo-alto-networks-inc-astock",
+   "symbol": "apanw",
+   "name": "Palo Alto Networks Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0xb66340a2bc5f95b127534ba5f24827802b9bc7ee",
+    "monad": "0xb66340a2bc5f95b127534ba5f24827802b9bc7ee",
+    "ethereum": "0xb66340a2bc5f95b127534ba5f24827802b9bc7ee",
+    "base": "0xb66340a2bc5f95b127534ba5f24827802b9bc7ee",
+    "robinhood": "0xb66340a2bc5f95b127534ba5f24827802b9bc7ee",
+    "binance-smart-chain": "0xb66340a2bc5f95b127534ba5f24827802b9bc7ee"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "palo-alto-networks-xstock",
+   "symbol": "panwx",
+   "name": "Palo Alto Networks xStock",
+   "platforms": {
+    "ethereum": "0xe12bb32d77be4db10ddc82088b230d35d097e9c5",
+    "solana": "XsQ6NfzzLH8nspjrB9X8R2K64Zz7Tnxqu12juDiMPMW"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

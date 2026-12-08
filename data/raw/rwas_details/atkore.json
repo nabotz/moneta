@@ -1,0 +1,29 @@
+{
+ "id": "atkore",
+ "symbol": "atkr",
+ "name": "Atkore",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173766/thumb/atkron_160x160.png?1781494242",
+  "small": "https://coin-images.coingecko.com/coins/images/102173766/small/atkron_160x160.png?1781494242",
+  "large": "https://coin-images.coingecko.com/coins/images/102173766/large/atkron_160x160.png?1781494242"
+ },
+ "web_slug": "atkore",
+ "tokens": [
+  {
+   "id": "atkore-ondo-tokenized",
+   "symbol": "atkron",
+   "name": "Atkore (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb50a8bd8883dfe59eaf1a8b1130acd97ced9ac84",
+    "binance-smart-chain": "0xafaa2087093b7b396adab8216506d9066c6a6f13",
+    "solana": "ZsCDHjWFyndwgbHMs4AHYwJZQMgmAn72ESQj2b5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-10-15T13:35:30Z"
+}

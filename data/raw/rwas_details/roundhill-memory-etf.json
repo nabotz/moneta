@@ -1,0 +1,116 @@
+{
+ "id": "roundhill-memory-etf",
+ "symbol": "dram",
+ "name": "Roundhill Memory ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174368/thumb/dramb-bstocks.png?1783453531",
+  "small": "https://coin-images.coingecko.com/coins/images/102174368/small/dramb-bstocks.png?1783453531",
+  "large": "https://coin-images.coingecko.com/coins/images/102174368/large/dramb-bstocks.png?1783453531"
+ },
+ "web_slug": "roundhill-memory-etf",
+ "tokens": [
+  {
+   "id": "roundhill-memory-etf-bstocks-tokenized-stock",
+   "symbol": "dramb",
+   "name": "Roundhill Memory ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x93862d63fd9fd488b1328e9b47717d75e994a84b"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "roundhill-memory-etf-ondo-tokenized",
+   "symbol": "dramon",
+   "name": "Roundhill Memory ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xdb5a8f5b4c17f2ee2e7192a150687e48eb3c415d",
+    "binance-smart-chain": "0x087b5761b161429013d41ea54cd2fb6022a21564",
+    "solana": "oXeD5ZesXfJQ3mxtuZdMaccUsWrE8r1SnpYRP2Bondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "roundhill-memory-etf-rstock",
+   "symbol": "rdram",
+   "name": "Roundhill Memory ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdaa61aa3d01ef52d71982b52b06dcc84479f8036",
+    "morph-l2": "0xdbfb8c9036800db213f65fcf16a6e6194288bd54"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "roundhill-memory-etf-backpack-securities",
+   "symbol": "dram",
+   "name": "Roundhill Memory ETF (Backpack Securities)",
+   "platforms": {
+    "solana": "DRAMjSWR7HRfJKjRkvQWYL2bcaejaVhuxEcjf4pAY4Cw"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "roundhill-memory-etf-st0x-tokenized-etf",
+   "symbol": "wtdram",
+   "name": "Roundhill Memory ETF (ST0x Tokenized ETF)",
+   "platforms": {
+    "base": "0x1a91df4a970ebab1bb4af32eb6d10509028ee4b8"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  },
+  {
+   "id": "roundhill-memory-etf-astock",
+   "symbol": "adram",
+   "name": "Roundhill Memory ETF aStock",
+   "platforms": {
+    "arbitrum-one": "0xf90bf694935638374b238de65222139010592c8f",
+    "robinhood": "",
+    "base": "0xf90bf694935638374b238de65222139010592c8f",
+    "ethereum": "0xf90bf694935638374b238de65222139010592c8f",
+    "monad": "0xf90bf694935638374b238de65222139010592c8f",
+    "binance-smart-chain": "0xf90bf694935638374b238de65222139010592c8f"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "storage-etf-roundhill-xstock",
+   "symbol": "dramx",
+   "name": "Storage ETF (Roundhill) xStock",
+   "platforms": {
+    "arbitrum-one": "0xf44234dec21985feb41e37b86fda923cb046f114",
+    "binance-smart-chain": "0xf44234dec21985feb41e37b86fda923cb046f114",
+    "ethereum": "0xf44234dec21985feb41e37b86fda923cb046f114",
+    "hyperevm": "0xf44234dec21985feb41e37b86fda923cb046f114",
+    "ink": "0xf44234dec21985feb41e37b86fda923cb046f114",
+    "mantle": "0xf44234dec21985feb41e37b86fda923cb046f114",
+    "optimistic-ethereum": "0xf44234dec21985feb41e37b86fda923cb046f114",
+    "solana": "XsESMQjWyDczCfiJ3QDjZEiaKwp1uXYp3TMZ6viuLcm",
+    "the-open-network": "EQBwACD0NZHHeo1pPkWeI5iIkTjspctfNaY6mUc6_RC1C4KS",
+    "x-layer": "0xf44234dec21985feb41e37b86fda923cb046f114"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

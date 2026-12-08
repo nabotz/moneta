@@ -1,0 +1,63 @@
+{
+ "id": "fabrinet",
+ "symbol": "fn",
+ "name": "Fabrinet",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173794/thumb/fnon_160x160.png?1781494322",
+  "small": "https://coin-images.coingecko.com/coins/images/102173794/small/fnon_160x160.png?1781494322",
+  "large": "https://coin-images.coingecko.com/coins/images/102173794/large/fnon_160x160.png?1781494322"
+ },
+ "web_slug": "fabrinet",
+ "tokens": [
+  {
+   "id": "fabrinet-ondo-tokenized",
+   "symbol": "fnon",
+   "name": "Fabrinet (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x93a96721a624822a6ab6461a7891a5c6b154102f",
+    "binance-smart-chain": "0xa1daab37da2a29a1ec721922b55962eb8b481001",
+    "solana": "cfxyRHXjqoKN6hF3oEGu1bpEEFGcEiVXoNG4UUCondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "fabrinet-rstock-2",
+   "symbol": "rfn",
+   "name": "Fabrinet Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x226c9c824def0d0af63b392931d8f30de82acd52",
+    "morph-l2": "0x8f08a88840016cd24ae42a6ed33e126ea5e5cdc2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "fabrinet-xstock",
+   "symbol": "fnx",
+   "name": "Fabrinet xStock",
+   "platforms": {
+    "arbitrum-one": "0xa83697f63962e780246290460c841c3afbef6527",
+    "binance-smart-chain": "0xa83697f63962e780246290460c841c3afbef6527",
+    "ethereum": "0xa83697f63962e780246290460c841c3afbef6527",
+    "hyperevm": "0xa83697f63962e780246290460c841c3afbef6527",
+    "ink": "0xa83697f63962e780246290460c841c3afbef6527",
+    "mantle": "0xa83697f63962e780246290460c841c3afbef6527",
+    "optimistic-ethereum": "0xa83697f63962e780246290460c841c3afbef6527",
+    "solana": "XsJ6W21MaWMQCqhRLbLTD82427vcMVzxULkomGRg4gJ",
+    "the-open-network": "EQDEmGRUDGH8jccZWtjaqRGdPp0RmFXpHqFODGW1e8XWoQM-",
+    "x-layer": "0xa83697f63962e780246290460c841c3afbef6527"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

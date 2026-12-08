@@ -1,0 +1,30 @@
+{
+ "id": "invesco-galaxy-bitcoin-etf",
+ "symbol": "btco",
+ "name": "Invesco Galaxy Bitcoin ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174938/thumb/dinari-logo-green-with-margin.png?1785402630",
+  "small": "https://coin-images.coingecko.com/coins/images/102174938/small/dinari-logo-green-with-margin.png?1785402630",
+  "large": "https://coin-images.coingecko.com/coins/images/102174938/large/dinari-logo-green-with-margin.png?1785402630"
+ },
+ "web_slug": "invesco-galaxy-bitcoin-etf",
+ "tokens": [
+  {
+   "id": "invesco-galaxy-bitcoin-etf-dinari-tokenized-etf",
+   "symbol": "btco",
+   "name": "Invesco Galaxy Bitcoin ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x0c7ec64a7b3416bc3578e02d4b1e5763da756183",
+    "base": "0x69bd04ab9290d2919f228b87f9dccf728e2675cd",
+    "arbitrum-one": "0x2824efe5cedb3bc8730e412981997dac7c7640c2",
+    "avalanche": "0xa10bbc04f00f01a879fe9dd77e618c91a43dd3bd"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-19T14:17:20Z"
+}

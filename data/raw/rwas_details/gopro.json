@@ -1,0 +1,51 @@
+{
+ "id": "gopro",
+ "symbol": "gpro",
+ "name": "GoPro",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178434/thumb/gopro.png?1789563754",
+  "small": "https://coin-images.coingecko.com/coins/images/102178434/small/gopro.png?1789563754",
+  "large": "https://coin-images.coingecko.com/coins/images/102178434/large/gopro.png?1789563754"
+ },
+ "web_slug": "gopro",
+ "tokens": [
+  {
+   "id": "gopro-bstocks-tokenized-stock",
+   "symbol": "gprob",
+   "name": "GoPro (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x1ecfda023c46ca216b5c620ef357a6d0c03951e6"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "gopro-backpack-securities",
+   "symbol": "gpro",
+   "name": "GoPro (Backpack Securities)",
+   "platforms": {
+    "solana": "GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "gopro-inc-coinbase-tokenized-stock",
+   "symbol": "gproc",
+   "name": "GoPro, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000f0e13d9c1cdfd211c8"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

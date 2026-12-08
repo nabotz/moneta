@@ -1,0 +1,29 @@
+{
+ "id": "invesco-short-term-treasury-etf",
+ "symbol": "tbll",
+ "name": "Invesco Short Term Treasury ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68188/thumb/Ticker_TBLLx_200x200.png?1755024227",
+  "small": "https://coin-images.coingecko.com/coins/images/68188/small/Ticker_TBLLx_200x200.png?1755024227",
+  "large": "https://coin-images.coingecko.com/coins/images/68188/large/Ticker_TBLLx_200x200.png?1755024227"
+ },
+ "web_slug": "invesco-short-term-treasury-etf",
+ "tokens": [
+  {
+   "id": "tbll-xstock",
+   "symbol": "tbllx",
+   "name": "TBLL xStock",
+   "platforms": {
+    "solana": "XsqBC5tcVQLYt8wqGCHRnAUUecbRYXoJCReD6w7QEKp",
+    "ethereum": "0x4cbf89ed7bb30b8a860fa86d3c96e9c72931299b",
+    "binance-smart-chain": "0x4cbf89ed7bb30b8a860fa86d3c96e9c72931299b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T04:21:20Z"
+}

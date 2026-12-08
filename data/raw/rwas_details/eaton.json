@@ -1,0 +1,59 @@
+{
+ "id": "eaton",
+ "symbol": "etn",
+ "name": "Eaton",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172483/thumb/etnon_160x160.png?1773506931",
+  "small": "https://coin-images.coingecko.com/coins/images/102172483/small/etnon_160x160.png?1773506931",
+  "large": "https://coin-images.coingecko.com/coins/images/102172483/large/etnon_160x160.png?1773506931"
+ },
+ "web_slug": "eaton",
+ "tokens": [
+  {
+   "id": "eaton-ondo-tokenized",
+   "symbol": "etnon",
+   "name": "Eaton (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x9b56f5ed5a94ae3266b7ff21953e6626f94008f1",
+    "binance-smart-chain": "0x4697b2a050f7b5a8e1ebc27c325f9d78d094f041",
+    "solana": "BpYiU1dBXU1fdB64jbR93wHEw3Y47QeRLZvUyLQondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "eaton-rstock",
+   "symbol": "retn",
+   "name": "Eaton Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8f12f4c2102b8c6e6601c9c3a9da1cdf7c34c421",
+    "morph-l2": "0x3b7a8a0e307c41c545e8420b342ff9fd230ec8c6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "eaton-astock",
+   "symbol": "aetn",
+   "name": "Eaton aStock",
+   "platforms": {
+    "arbitrum-one": "0x678ed8ccc3f3d8ff2873d6beab5748e4321c1670",
+    "monad": "0x678ed8ccc3f3d8ff2873d6beab5748e4321c1670",
+    "ethereum": "0x678ed8ccc3f3d8ff2873d6beab5748e4321c1670",
+    "base": "0x678ed8ccc3f3d8ff2873d6beab5748e4321c1670",
+    "robinhood": "0x678ed8ccc3f3d8ff2873d6beab5748e4321c1670",
+    "binance-smart-chain": "0x678ed8ccc3f3d8ff2873d6beab5748e4321c1670"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

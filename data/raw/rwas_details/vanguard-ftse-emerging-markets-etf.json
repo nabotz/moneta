@@ -1,0 +1,30 @@
+{
+ "id": "vanguard-ftse-emerging-markets-etf",
+ "symbol": "vwo",
+ "name": "Vanguard FTSE Emerging Markets ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175003/thumb/dinari-logo-green-with-margin.png?1785402861",
+  "small": "https://coin-images.coingecko.com/coins/images/102175003/small/dinari-logo-green-with-margin.png?1785402861",
+  "large": "https://coin-images.coingecko.com/coins/images/102175003/large/dinari-logo-green-with-margin.png?1785402861"
+ },
+ "web_slug": "vanguard-ftse-emerging-markets-etf",
+ "tokens": [
+  {
+   "id": "vanguard-ftse-emerging-markets-etf-dinari-tokenized-etf",
+   "symbol": "vwo",
+   "name": "Vanguard FTSE Emerging Markets ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x9f9e5c45d95d66e85e8a878007bf27ca2d987394",
+    "base": "0x51931a7acb6b08323fc0cdb2ff68309cd0fd44b7",
+    "arbitrum-one": "0x1bed98b79f8a5e32031b0d735022fc006db47d37",
+    "avalanche": "0xbaa8ec542429285fd4605407b5ea5a6835210495"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

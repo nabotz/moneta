@@ -1,0 +1,126 @@
+{
+ "id": "paypal",
+ "symbol": "pypl",
+ "name": "PayPal",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68551/thumb/pyplon_160x160.png?1756105622",
+  "small": "https://coin-images.coingecko.com/coins/images/68551/small/pyplon_160x160.png?1756105622",
+  "large": "https://coin-images.coingecko.com/coins/images/68551/large/pyplon_160x160.png?1756105622"
+ },
+ "web_slug": "paypal",
+ "tokens": [
+  {
+   "id": "paypal-ondo-tokenized-stock",
+   "symbol": "pyplon",
+   "name": "PayPal (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4efd92f372898b57f292de69fce377dd7d912bdd",
+    "binance-smart-chain": "0x374d03a6c0d5bd4be0a5117ebe1b49d52ac8a53f",
+    "solana": "hM7B3UQTTR81mS27SxDDPzBbjejmo8fnpFjzgv9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "paypal-bstocks-tokenized-stock",
+   "symbol": "pyplb",
+   "name": "Paypal (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x2806a561fc1f9259b2d54a281796bde0d92762ae"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "paypal-xstock",
+   "symbol": "pyplx",
+   "name": "PayPal xStock",
+   "platforms": {
+    "ethereum": "0xf706585e7e8900be0267bee3b9a2f70835ec6628",
+    "solana": "XshWQWYVp5ff8CrAEsGmLVKD47nBWi3Ygn5v8wXK27G",
+    "arbitrum-one": "0xf706585e7e8900be0267bee3b9a2f70835ec6628",
+    "binance-smart-chain": "0xf706585e7e8900be0267bee3b9a2f70835ec6628",
+    "hyperevm": "0xf706585e7e8900be0267bee3b9a2f70835ec6628",
+    "ink": "0xf706585e7e8900be0267bee3b9a2f70835ec6628",
+    "optimistic-ethereum": "0xf706585e7e8900be0267bee3b9a2f70835ec6628",
+    "the-open-network": "EQBNPjGHTdAZ8B9_J0yb0XjrApgT6MnaCXm9day7wRqrGmqI",
+    "x-layer": "0xf706585e7e8900be0267bee3b9a2f70835ec6628",
+    "mantle": "0xf706585e7e8900be0267bee3b9a2f70835ec6628"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "paypal-holdings-inc-robinhood-token",
+   "symbol": "pypl",
+   "name": "PayPal Holdings, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xa45abdc77918f7b9199b022eee400c0bc5712bd2"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "paypal-holdings-dinari-tokenized-stock",
+   "symbol": "pypl",
+   "name": "Paypal Holdings (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x961ca9d6e644b5509654f3d5a250bb03f2e702b6",
+    "base": "0xd6558a27008788041fd9b9e013e649bcab329218",
+    "arbitrum-one": "0x5b6424769823e82a1829b0a8bcaf501bffd90d25",
+    "avalanche": "0x2f6e0db24ac68b966364c04a1d74c2b2fa1a118a"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "paypal-holdings-inc-coinbase-tokenized-stock",
+   "symbol": "pyplc",
+   "name": "PayPal Holdings, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000450ad3abe5d4846c6e"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "paypal-rstock",
+   "symbol": "rpypl",
+   "name": "PayPal Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6be970970472be1b8743fd7c39a38313d3e34667",
+    "morph-l2": "0x819777b4de9f0450ea9af86fb73778590cb0a33d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "paypal-stove-tokenized-stock",
+   "symbol": "pypls",
+   "name": "PayPal (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x93afd8c059e97932f41b3b5aef4c2be3a99eacfe"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "eqt",
+ "symbol": "eqt",
+ "name": "EQT",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173785/thumb/eqton_160x160.png?1781494296",
+  "small": "https://coin-images.coingecko.com/coins/images/102173785/small/eqton_160x160.png?1781494296",
+  "large": "https://coin-images.coingecko.com/coins/images/102173785/large/eqton_160x160.png?1781494296"
+ },
+ "web_slug": "eqt",
+ "tokens": [
+  {
+   "id": "eqt-ondo-tokenized",
+   "symbol": "eqton",
+   "name": "EQT (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x05d2d23398756821dc3de359ffce8ebbd50af8c5",
+    "binance-smart-chain": "0x9a1c88ac479906a7f03e76605b15b72df10d8e51",
+    "solana": "bWrYATfytuRwGoDbpxy16aQbMbCZDv8DURuLCAhondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "eqt-corp-rstock",
+   "symbol": "reqt",
+   "name": "EQT Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe59194a6491d4c2f49c37aee53b400683d696e0e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "eqt-xstock",
+   "symbol": "eqtx",
+   "name": "EQT xStock",
+   "platforms": {
+    "arbitrum-one": "0xde9ff7e79882ef488f5872941885f026bc566b84",
+    "binance-smart-chain": "0xde9ff7e79882ef488f5872941885f026bc566b84",
+    "ethereum": "0xde9ff7e79882ef488f5872941885f026bc566b84",
+    "hyperevm": "0xde9ff7e79882ef488f5872941885f026bc566b84",
+    "ink": "0xde9ff7e79882ef488f5872941885f026bc566b84",
+    "optimistic-ethereum": "0xde9ff7e79882ef488f5872941885f026bc566b84",
+    "solana": "XsvS1ZY358vAjNJ7s3fz13s64ZqYF36rgUDR8yVJkuA",
+    "the-open-network": "EQBImmeetrwsl228h0DjPHpE1ZC6J_vb4VtUnCY54FJPlm8U",
+    "x-layer": "0xde9ff7e79882ef488f5872941885f026bc566b84",
+    "mantle": "0xde9ff7e79882ef488f5872941885f026bc566b84"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

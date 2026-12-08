@@ -1,0 +1,63 @@
+{
+ "id": "williams",
+ "symbol": "wmb",
+ "name": "Williams",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177418/thumb/WMB.png?1789117852",
+  "small": "https://coin-images.coingecko.com/coins/images/102177418/small/WMB.png?1789117852",
+  "large": "https://coin-images.coingecko.com/coins/images/102177418/large/WMB.png?1789117852"
+ },
+ "web_slug": "williams",
+ "tokens": [
+  {
+   "id": "williams-rstock",
+   "symbol": "rwmb",
+   "name": "Williams Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x32729b3f31e84d261e146fc0ab0b320e63d2f7b1",
+    "morph-l2": "0x5895047feca93c193e1c3c0e9c219a8253bc390b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "williams-ondo-tokenized",
+   "symbol": "wmbon",
+   "name": "Williams (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xfb6d594cccfded3606e1500b92a26b8b43a35071",
+    "binance-smart-chain": "0x7b7abd762a400c9768cdeeef3c01dae39e0b8427",
+    "solana": "bvjmEwQBqbMr6rnx5a74boBz6nmA1DNThujPnNAondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "williams-companies-xstock",
+   "symbol": "wmbx",
+   "name": "Williams Companies xStock",
+   "platforms": {
+    "arbitrum-one": "0x8fda985c834cb85d0f964c683cf6281f84bea5f1",
+    "binance-smart-chain": "0x8fda985c834cb85d0f964c683cf6281f84bea5f1",
+    "ethereum": "0x8fda985c834cb85d0f964c683cf6281f84bea5f1",
+    "hyperevm": "0x8fda985c834cb85d0f964c683cf6281f84bea5f1",
+    "ink": "0x8fda985c834cb85d0f964c683cf6281f84bea5f1",
+    "optimistic-ethereum": "0x8fda985c834cb85d0f964c683cf6281f84bea5f1",
+    "solana": "Xso4umc25VxszLT64SYNT7TMeZudAC75xwNo7qFjJFu",
+    "the-open-network": "EQA1oPSx1ZVEQoCVp9iBaoQEmgZ9-ohvEdXuslbc2WFxYgGF",
+    "x-layer": "0x8fda985c834cb85d0f964c683cf6281f84bea5f1",
+    "mantle": "0x8fda985c834cb85d0f964c683cf6281f84bea5f1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

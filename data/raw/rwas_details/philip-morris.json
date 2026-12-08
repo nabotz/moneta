@@ -1,0 +1,67 @@
+{
+ "id": "philip-morris",
+ "symbol": "pm",
+ "name": "Philip Morris",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55637/thumb/Ticker_PM__Company_Name_philip_morris__size_200x200_2x.png?1746863284",
+  "small": "https://coin-images.coingecko.com/coins/images/55637/small/Ticker_PM__Company_Name_philip_morris__size_200x200_2x.png?1746863284",
+  "large": "https://coin-images.coingecko.com/coins/images/55637/large/Ticker_PM__Company_Name_philip_morris__size_200x200_2x.png?1746863284"
+ },
+ "web_slug": "philip-morris",
+ "tokens": [
+  {
+   "id": "philip-morris-xstock",
+   "symbol": "pmx",
+   "name": "Philip Morris xStock",
+   "platforms": {
+    "arbitrum-one": "0x02a6c1789c3b4fdb1a7a3dfa39f90e5d3c94f4f9",
+    "solana": "Xsba6tUnSjDae2VcopDB6FGGDaxRrewFCDa5hKn5vT3",
+    "binance-smart-chain": "0x02a6c1789c3b4fdb1a7a3dfa39f90e5d3c94f4f9",
+    "ethereum": "0x02a6c1789c3b4fdb1a7a3dfa39f90e5d3c94f4f9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "philip-morris-international-inc-coinbase-tokenized-stock",
+   "symbol": "pmc",
+   "name": "Philip Morris International Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000008fc2a8c23cf5937b66"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "philip-morris-international-rstock",
+   "symbol": "rpm",
+   "name": "Philip Morris Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4d75c1383c085c6e0d59a4227597d9b7a8735fe2",
+    "morph-l2": "0x953ceedf796a4c8a125b4ea20e02ff9e09ee0278"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "wrapped-philip-morris-xstock",
+   "symbol": "wpmx",
+   "name": "Wrapped Philip Morris xStock",
+   "platforms": {
+    "arbitrum-one": "0x7c2e00e6b0d519a8c492d20c2524342a4398ff34"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:40Z"
+}

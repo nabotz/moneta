@@ -1,0 +1,28 @@
+{
+ "id": "genmab-a-s",
+ "symbol": "gmab",
+ "name": "Genmab A/S",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177907/thumb/finnhub_logo20260911-1-ke8r60.png?1789121228",
+  "small": "https://coin-images.coingecko.com/coins/images/102177907/small/finnhub_logo20260911-1-ke8r60.png?1789121228",
+  "large": "https://coin-images.coingecko.com/coins/images/102177907/large/finnhub_logo20260911-1-ke8r60.png?1789121228"
+ },
+ "web_slug": "genmab-a-s",
+ "tokens": [
+  {
+   "id": "genmab-a-s-rstock",
+   "symbol": "rgmab",
+   "name": "Genmab A/S Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x471869c4afdb24af0d8a374f6125f1fb3ee731c9",
+    "morph-l2": "0xffc9ba1546b573f47907828d703bf65d05f8115d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-30T14:11:50Z"
+}
