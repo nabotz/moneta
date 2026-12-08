@@ -2,6 +2,8 @@
 
 The approved Moneta v2 design is described in [DESIGN.md](../DESIGN.md). In the Penpot project `Moneta`, open `Moneta — D1 Design System & Key Screens` and select the page beginning with `v2 Design` for the six editable boards. The `Moneta v2 colors` file contains the verified Light and Dark palettes.
 
+The [editable Penpot archive](<Moneta — D1 Design System & Key Screens.penpot>) is included here for import into Penpot.
+
 ## Move the editable mockups
 
 1. Export the v2 page and its component references with the Penpot Exporter plugin in Figma. Import the resulting file into the Moneta project in Penpot.
