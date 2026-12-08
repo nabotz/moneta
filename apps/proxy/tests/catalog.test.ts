@@ -3,9 +3,11 @@
  * at build time. The proxy must be robust to both "file not there yet" (today) and "file there but
  * one row is broken" (after every regeneration), because a bad row must never take the API down.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { catalogItems, qqqProfile } from '@moneta/shared/fixtures';
 import { findEtfProfile, loadCatalog, loadEtfProfiles, parseCatalog, parseEtfProfiles, resetCatalogCache } from '../src/catalog';
+
+vi.mock('../src/data.generated', () => ({ catalogJson: null, etfProfilesJson: null }));
 
 const { quote: _quote, ...appleEntry } = catalogItems[0]!;
 const { quote: _qqqQuote, ...qqqEntry } = catalogItems.find((entry) => entry.id === 'invesco-qqq-etf')!;
@@ -57,11 +59,11 @@ describe('loadCatalog / loadEtfProfiles', () => {
     expect('quote' in catalog[0]!).toBe(false);
   });
 
-  it('falls back to the QQQ fixture profile so the ETF screen has data today', () => {
+  it('reports a missing ETF profile when the file is absent', () => {
     resetCatalogCache();
     const profiles = loadEtfProfiles();
-    expect(profiles['invesco-qqq-etf']).toBeDefined();
-    expect(findEtfProfile('invesco-qqq-etf')?.holdings.length).toBeGreaterThan(0);
+    expect(profiles).toEqual({});
+    expect(findEtfProfile('invesco-qqq-etf')).toBeUndefined();
   });
 
   it('memoises the catalog (no re-parse per request)', () => {

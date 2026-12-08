@@ -1,5 +1,5 @@
 /**
- * `GET /catalog?type=&currency=` — the whole asset universe with a quote on every card.
+ * `GET /catalog?type=&currency=` — the whole asset universe with quotes for buyable assets.
  *
  * The catalog itself is static and bundled (`data/catalog.json`, T4); only prices are live.
  * One request from the app is what fills the Explore screen, so we pay at most one batched
@@ -17,7 +17,10 @@ export async function catalogRoute(c: Context, services: ProxyServices): Promise
   const type = parseAssetType(c.req.query('type'));
 
   const entries = loadCatalog().filter((entry) => (type ? entry.type === type : true));
-  const quotes = await services.quotes.quotesFor(entries, currency);
+  const buyable = entries.filter((entry) => entry.solana?.buyable);
+  const quotes = buyable.length
+    ? await services.quotes.quotesFor(buyable, currency)
+    : new Map<string, CatalogItem['quote']>();
 
   const data: CatalogItem[] = entries.map((entry) => ({ ...entry, quote: quotes.get(entry.id) ?? null }));
   return sendContract(c, CatalogResponse, { data, meta: meta(services.stale.isStale) });

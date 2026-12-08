@@ -21,7 +21,18 @@ import { parseAddress } from './params';
 
 export async function recapRoute(c: Context, services: ProxyServices): Promise<Response> {
   const address = parseAddress(c.req.param('address') ?? '');
+  const result = await swr(
+    services.cache,
+    cacheKey('recap', address),
+    TTL.recap,
+    () => loadRecap(address, services),
+    services.stale,
+    () => !services.stale.isStale,
+  );
+  return sendContract(c, RecapResponse, { data: result.value, meta: meta(services.stale.isStale) });
+}
 
+async function loadRecap(address: string, services: ProxyServices): Promise<Recap> {
   const balances = await services.walletBalances(address);
   const catalog = catalogByMint();
 
@@ -37,16 +48,14 @@ export async function recapRoute(c: Context, services: ProxyServices): Promise<R
     'usd',
   );
 
-  const items: RecapItem[] = [];
-  for (const { entry } of held) {
-    const change7d = quotes.get(entry.id)?.change7d ?? 0;
-    items.push({
+  const items: RecapItem[] = await Promise.all(
+    held.map(async ({ entry }) => ({
       assetId: entry.id,
       symbol: entry.symbol,
-      change7d: round(change7d, 4),
+      change7d: round(quotes.get(entry.id)?.change7d ?? 0, 4),
       topInsight: await topInsight(services, entry.solana?.coinId),
-    });
-  }
+    })),
+  );
 
   const totalValue = held.reduce((sum, item) => sum + item.balance.valueUsd, 0);
   const weighted = held.reduce((sum, item, index) => {
@@ -54,28 +63,22 @@ export async function recapRoute(c: Context, services: ProxyServices): Promise<R
     return sum + weight * (items[index]?.change7d ?? 0);
   }, 0);
 
-  const data: Recap = {
+  return {
     address: balances.address || address,
     weekChangePct: round(held.length === 0 ? 0 : weighted, 4),
     items,
   };
-  return sendContract(c, RecapResponse, { data, meta: meta(services.stale.isStale) });
 }
 
 /** Newest insight for one token; `null` when Coingecko has nothing to say. */
 async function topInsight(services: ProxyServices, coinId: string | undefined): Promise<Insight | null> {
   if (!coinId) return null;
-  try {
-    const result = await swr(
-      services.cache,
-      cacheKey('insights', coinId),
-      TTL.insights,
-      () => services.client.insights(coinId),
-      services.stale,
-    );
-    const newest = [...result.value].sort((a, b) => Date.parse(b.postedAt) - Date.parse(a.postedAt))[0];
-    return newest ? { title: newest.title, summary: newest.summary, postedAt: newest.postedAt } : null;
-  } catch {
-    return null;
-  }
+  const result = await swr(
+    services.cache,
+    cacheKey('insights', coinId),
+    TTL.insights,
+    () => services.client.insights(coinId),
+    services.stale,
+  );
+  return [...result.value].sort((a, b) => Date.parse(b.postedAt) - Date.parse(a.postedAt))[0] ?? null;
 }

@@ -4,13 +4,10 @@
  *
  * Counters live in the `RATE_LIMIT` KV namespace as fixed windows: a key is
  *   `rl:<bucket>:<window-start-unix>:<id>`
- * written with `expirationTtl = window length`, so old windows disappear on their own and a Worker
- * never needs cron cleanup. KV is eventually consistent, so a determined attacker can overshoot by
- * a few requests; that is acceptable for abuse control, and the alternative (Durable Objects) costs
- * more than this hackathon needs.
+ * written with an expiration TTL, so old windows disappear on their own. KV's eventual
+ * consistency and per-key write limits mean these counters are approximate.
  *
- * When the binding is missing (local unit tests, a misconfigured deploy) we fail **open** but log —
- * a demo that cannot answer because KV is absent is worse than one that cannot count.
+ * Local development may run without KV. The router requires the binding for production traffic.
  */
 import type { KvLike } from './env';
 import { HttpError } from './errors';
@@ -85,8 +82,7 @@ export class RateLimiter {
   }
 
   /**
-   * Check every present subject; the strictest wins. Both install id and IP are counted even when one
-   * already tripped, so rotating the install id does not reset the IP counter.
+   * Enforce each present subject's quota before serving a request. Return the first rejection.
    */
   async check(bucket: LimitBucket, subject: LimitSubject): Promise<LimitDecision> {
     const subjects: Array<{ kind: 'install-id' | 'ip'; value: string }> = [];
@@ -125,5 +121,5 @@ export class RateLimiter {
 export function subjectFromHeaders(headers: Headers, installIdHeader: string): LimitSubject {
   const installId = headers.get(installIdHeader)?.trim() || undefined;
   const ip = headers.get('CF-Connecting-IP')?.trim() || undefined;
-  return { installId, ip };
+  return { installId: installId && installId.length <= 128 ? installId : undefined, ip };
 }

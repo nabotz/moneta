@@ -33,7 +33,7 @@ export const TTL = {
   rates: 60 * 60,
 } as const;
 
-/** How long an entry may be served *after* it stopped being fresh (stale-on-error window). */
+/** Maximum age of an entry, including its fresh and stale-on-error windows. */
 export const STALE_MAX_SECONDS = 7 * 24 * 60 * 60;
 
 export interface CacheEntry<T> {
@@ -90,9 +90,9 @@ export class EdgeCache implements CacheStore {
   }
 
   async read<T>(key: string): Promise<CacheRead<T> | undefined> {
-    const hit = await this.cache.match(this.url(key));
-    if (!hit) return undefined;
     try {
+      const hit = await this.cache.match(this.url(key));
+      if (!hit) return undefined;
       const entry = (await hit.json()) as CacheEntry<T>;
       if (typeof entry?.storedAt !== 'number' || typeof entry?.ttlSeconds !== 'number') return undefined;
       const ageSeconds = (Date.now() - entry.storedAt) / 1000;
@@ -111,7 +111,11 @@ export class EdgeCache implements CacheStore {
         'cache-control': `public, max-age=${STALE_MAX_SECONDS}`,
       },
     });
-    await this.cache.put(this.url(key), response);
+    try {
+      await this.cache.put(this.url(key), response);
+    } catch {
+      console.warn('The edge cache could not store an entry.');
+    }
   }
 }
 
@@ -143,13 +147,14 @@ export async function swr<T>(
   ttlSeconds: number,
   fetcher: () => Promise<T>,
   tracker?: StaleTracker,
+  shouldCache: () => boolean = () => true,
 ): Promise<SwrResult<T>> {
   const cached = await store.read<T>(key);
   if (cached?.fresh) return { value: cached.value, stale: false, ageSeconds: cached.ageSeconds };
 
   try {
     const value = await fetcher();
-    await store.write(key, value, ttlSeconds);
+    if (shouldCache()) await store.write(key, value, ttlSeconds);
     return { value, stale: false, ageSeconds: 0 };
   } catch (error) {
     if (cached && !isPermanentUpstreamError(error)) {

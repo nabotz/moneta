@@ -15,7 +15,7 @@ contractVersion: "1.0.0", stale? } }`. Errors use `{ error: { code, message, ret
 | `GET /catalog?type=etf&currency=idr` | 200 | GET /catalog?type=etf&currency=idr |
 | `GET /assets/nvidia?range=7d` | 200 | GET /assets/nvidia?range=7d |
 | `GET /assets/invesco-qqq-etf?range=30d` | 200 | GET /assets/invesco-qqq-etf?range=30d |
-| `GET /etf/invesco-qqq-etf` | 200 | GET /etf/invesco-qqq-etf |
+| `GET /etf/invesco-qqq-etf` | 404 | GET /etf/invesco-qqq-etf |
 | `GET /wallet/MoNeTaDemoWa11et1111111111111111111111111111` | 200 | GET /wallet/:address |
 | `GET /recap/MoNeTaDemoWa11et1111111111111111111111111111` | 200 | GET /recap/:address |
 | `POST /scan` | 501 | POST /scan (T3 stub) |
@@ -291,54 +291,6 @@ contractVersion: "1.0.0", stale? } }`. Errors use `{ error: { code, message, ret
       "freezable": true,
       "pausable": true,
       "note": "The issuer can freeze transfers and change the token supply, as regulated tokenized stocks usually allow."
-    },
-    "etf": {
-      "netAssetsUsd": 462400000000,
-      "expenseRatio": 0.0018,
-      "dividendYield": 0.0045,
-      "leveraged": false,
-      "sectors": [
-        {
-          "sector": "Information Technology",
-          "weight": 0.521
-        },
-        {
-          "sector": "Communication Services",
-          "weight": 0.154
-        },
-        {
-          "sector": "Consumer Discretionary",
-          "weight": 0.115
-        },
-        {
-          "sector": "Consumer Staples",
-          "weight": 0.07
-        },
-        {
-          "sector": "Health Care",
-          "weight": 0.052
-        }
-      ],
-      "holdings": [
-        {
-          "symbol": "AAPL",
-          "name": "Apple Inc",
-          "weight": 0.0863,
-          "assetId": "apple"
-        },
-        {
-          "symbol": "NVDA",
-          "name": "Nvidia Corp",
-          "weight": 0.0616,
-          "assetId": "nvidia"
-        },
-        {
-          "symbol": "MSFT",
-          "name": "Microsoft Corp",
-          "weight": 0.0596
-        }
-      ],
-      "updatedAt": "2026-12-04T00:01:00.000Z"
     }
   },
   "meta": {
@@ -350,73 +302,14 @@ contractVersion: "1.0.0", stale? } }`. Errors use `{ error: { code, message, ret
 
 ### GET /etf/invesco-qqq-etf
 
-`GET /etf/invesco-qqq-etf` → **200** `content-type: application/json`
+`GET /etf/invesco-qqq-etf` → **404** `content-type: application/json; charset=utf-8`
 
 ```json
 {
-  "data": {
-    "assetId": "invesco-qqq-etf",
-    "profile": {
-      "netAssetsUsd": 462400000000,
-      "expenseRatio": 0.0018,
-      "dividendYield": 0.0045,
-      "leveraged": false,
-      "sectors": [
-        {
-          "sector": "Information Technology",
-          "weight": 0.521
-        },
-        {
-          "sector": "Communication Services",
-          "weight": 0.154
-        },
-        {
-          "sector": "Consumer Discretionary",
-          "weight": 0.115
-        },
-        {
-          "sector": "Consumer Staples",
-          "weight": 0.07
-        },
-        {
-          "sector": "Health Care",
-          "weight": 0.052
-        }
-      ],
-      "holdings": [
-        {
-          "symbol": "AAPL",
-          "name": "Apple Inc",
-          "weight": 0.0863,
-          "assetId": "apple"
-        },
-        {
-          "symbol": "NVDA",
-          "name": "Nvidia Corp",
-          "weight": 0.0616,
-          "assetId": "nvidia"
-        },
-        {
-          "symbol": "MSFT",
-          "name": "Microsoft Corp",
-          "weight": 0.0596
-        }
-      ],
-      "updatedAt": "2026-12-04T00:01:00.000Z"
-    },
-    "quote": {
-      "price": 647.91,
-      "currency": "usd",
-      "change24h": -0.7258,
-      "change7d": -1.5321,
-      "buyable": true,
-      "liquidityUsd": 1762729,
-      "updatedAt": "2026-12-08T10:01:30Z"
-    }
-  },
-  "meta": {
-    "attribution": "Data by CoinGecko API",
-    "contractVersion": "1.0.0"
+  "error": {
+    "code": "not_found",
+    "message": "No ETF profile for \"invesco-qqq-etf\" yet.",
+    "retryable": false
   }
 }
 ```

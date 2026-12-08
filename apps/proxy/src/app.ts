@@ -11,6 +11,7 @@
  */
 import { CONTRACT_VERSION, HealthResponse, INSTALL_ID_HEADER } from '@moneta/shared';
 import { Hono } from 'hono';
+import { bodyLimit } from 'hono/body-limit';
 import { cors } from 'hono/cors';
 import type { Env, Variables } from './env';
 import { ProxyServices, type ServiceOptions } from './deps';
@@ -59,7 +60,10 @@ export function createApp(options: AppOptions = {}) {
 
   app.use('*', async (c, next) => {
     if (options.rateLimit === false) return next();
-    const { limiter } = c.var.services;
+    const { limiter, envForScan: env } = c.var.services;
+    if (env.ENVIRONMENT === 'production' && !env.RATE_LIMIT && c.req.path !== '/health') {
+      return errorResponse(c, 503, 'internal', 'The proxy rate limiter is unavailable. Please try again later.', true);
+    }
     const bucket = c.req.method === 'POST' && c.req.path === '/scan' ? 'scan' : 'standard';
     const decision = await limiter.check(bucket, subjectFromHeaders(c.req.raw.headers, INSTALL_ID_HEADER));
     if (!decision.allowed) {
@@ -89,8 +93,13 @@ export function createApp(options: AppOptions = {}) {
   app.get('/wallet/:address', (c) => walletRoute(c, c.var.services));
   app.get('/recap/:address', (c) => recapRoute(c, c.var.services));
 
-  app.post('/scan', (c) =>
-    handleScan(c.req.raw, c.var.services.envForScan, { services: c.var.services, maxBodyBytes: MAX_BODY_BYTES }),
+  app.post(
+    '/scan',
+    bodyLimit({
+      maxSize: MAX_BODY_BYTES,
+      onError: (c) => errorResponse(c, 413, 'image_too_large', 'That request body is too large.', false),
+    }),
+    (c) => handleScan(c.req.raw, c.var.services.envForScan, { services: c.var.services, maxBodyBytes: MAX_BODY_BYTES }),
   );
 
   app.notFound((c) => errorResponse(c, 404, 'not_found', `No route for ${c.req.method} ${c.req.path}.`, false));

@@ -8,7 +8,7 @@
  * Only the endpoints the product actually uses are wrapped (T2 spec step 3). T3's scan handler and
  * T4's builders reuse this client.
  */
-import type { ChartRange } from '@moneta/shared';
+import { Currency, type ChartRange } from '@moneta/shared';
 import { ConfigError, UpstreamError } from './errors';
 import { num } from './util';
 
@@ -99,7 +99,7 @@ export interface BalanceRow {
   decimals: number;
   coinId?: string;
   balanceRaw?: number;
-  /** UI amount — decimals applied by Coingecko. */
+  /** CoinGecko applies mint decimals and leaves Token-2022 scaled UI conversion to clients. */
   balance: number;
   priceUsd?: number;
   valueUsd: number;
@@ -190,7 +190,7 @@ export class CoingeckoClient {
     if (!options.apiKey) throw new ConfigError('COINGECKO_API_KEY is not configured');
     this.apiKey = options.apiKey;
     this.baseUrl = options.baseUrl ?? COINGECKO_BASE_URL;
-    this.fetchImpl = options.fetchImpl ?? fetch;
+    this.fetchImpl = options.fetchImpl ?? ((input, init) => fetch(input, init));
     this.timeoutMs = options.timeoutMs ?? REQUEST_TIMEOUT_MS;
   }
 
@@ -451,7 +451,9 @@ export class CoingeckoClient {
       const value = num(entry?.value);
       if (value !== undefined && value > 0) rates[code.toLowerCase()] = value;
     }
-    if (!rates.usd) throw new UpstreamError('/exchange_rates returned no usd rate');
+    if (Currency.options.some((currency) => !rates[currency])) {
+      throw new UpstreamError('/exchange_rates omitted one or more supported currencies');
+    }
     return rates;
   }
 }

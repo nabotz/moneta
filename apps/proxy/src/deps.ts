@@ -16,6 +16,7 @@ import { Converter } from './currency';
 import { QuoteService } from './quotes';
 import { RiskService } from './risk';
 import { RateLimiter } from './limits';
+import { activeMultiplier, loadScaledUiConfig } from './solana';
 
 export interface ServiceOptions {
   /** Test-only `fetch` replacement (mocked with `docs/samples/*.json`). */
@@ -90,6 +91,17 @@ export class ProxyServices {
       this.stale,
     );
     return result.value;
+  }
+
+  async walletMultiplier(mint: string): Promise<number> {
+    const result = await swr(
+      this.cache,
+      cacheKey('wallet', 'scaled-ui', mint),
+      TTL.wallet,
+      () => loadScaledUiConfig(mint, this.options.fetchImpl ?? fetch, this.env.SOLANA_RPC_URL),
+      this.stale,
+    );
+    return activeMultiplier(result.value, (this.options.now ?? Date.now)());
   }
 
   /** The raw bindings, handed to `handleScan` (T3) so it can read `VISION_*` without re-plumbing. */

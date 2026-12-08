@@ -3,6 +3,9 @@
 Date: 8 Dec 2026 · Agent: Pi / DeepSeek · Branch: `nabotz/t2-proxy` · Review: Codex
 Scope: `apps/proxy/**` (except `src/scan/**`, owned by T3) + this directory.
 
+The [Codex review](./review.md) records the current behavior, verification, and live NVDAx findings.
+The implementation notes and command output below are the original Pi / DeepSeek handoff.
+
 Cloudflare Worker for the Moneta API contract v1: Hono routes, zod-validated responses, Coingecko Pro
 client, two-level cache with stale-on-error, currency conversion, and KV rate limits. **No deploy**
 (the coordinator deploys with real secrets) and **no API keys were used or looked for** — everything

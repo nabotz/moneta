@@ -10,6 +10,7 @@
 import type { Currency } from '@moneta/shared';
 import type { CoingeckoClient } from './coingecko';
 import { TTL, cacheKey, swr, type CacheStore, type StaleTracker } from './cache';
+import { UpstreamError } from './errors';
 import { round } from './util';
 
 export class Converter {
@@ -19,7 +20,7 @@ export class Converter {
     private readonly tracker?: StaleTracker,
   ) {}
 
-  /** Units of `currency` per 1 USD. USD is always 1; unknown codes fall back to 1. */
+  /** Units of `currency` per 1 USD. USD is always 1. */
   async rates(): Promise<Record<string, number>> {
     const result = await swr(
       this.cache,
@@ -42,7 +43,9 @@ export class Converter {
   async rateFor(currency: Currency): Promise<number> {
     if (currency === 'usd') return 1;
     const rates = await this.rates();
-    return rates[currency] ?? 1;
+    const rate = rates[currency];
+    if (rate === undefined) throw new UpstreamError(`No exchange rate for ${currency}`);
+    return rate;
   }
 
   /**

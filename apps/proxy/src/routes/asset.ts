@@ -9,9 +9,8 @@
  *   risk        `/onchain/.../tokens/{mint}/info`                        24 h
  *   etf         `data/etf_profiles.json`                                 static
  *
- * A part that fails must not take the screen down: price is required (no price → the asset is
- * useless), the rest degrade to empty/omitted fields. Only the price error propagates — as
- * `upstream_error` (transient) or `not_found` (unknown id).
+ * Price, chart, and risk upstream failures propagate when their caches cannot serve them.
+ * Insights and holder counts can degrade to empty or omitted fields.
  */
 import { AssetDetailResponse, type AssetDetail, type Insight } from '@moneta/shared';
 import type { Context } from 'hono';
@@ -21,7 +20,6 @@ import { HttpError } from '../errors';
 import { meta, sendContract } from '../http';
 import { RANGE_TO_DAYS } from '../coingecko';
 import { TTL, cacheKey, swr } from '../cache';
-import { isPermanentUpstreamError } from '../errors';
 import { parseCurrency, parseId, parseRange } from './params';
 
 const MAX_INSIGHTS = 3;
@@ -37,7 +35,7 @@ export async function assetRoute(c: Context, services: ProxyServices): Promise<R
   const quote = await services.quotes.quoteFor(entry, currency);
 
   const [chart, whyItMoved, holdersOnchain, risk] = await Promise.all([
-    loadChart(services, entry.id, range, 'usd').then((points) => points),
+    loadChart(services, entry.id, range, 'usd'),
     loadInsights(services, entry.solana?.coinId),
     services.risk.holderCount(entry).catch(() => undefined),
     services.risk.riskFor(entry),
@@ -63,20 +61,14 @@ export async function assetRoute(c: Context, services: ProxyServices): Promise<R
 }
 
 async function loadChart(services: ProxyServices, id: string, range: '7d' | '30d' | '1y', currency: 'usd') {
-  try {
-    const result = await swr(
-      services.cache,
-      cacheKey('chart', id, currency, RANGE_TO_DAYS[range]),
-      TTL.charts,
-      () => services.client.rwaMarketChart(id, range, currency),
-      services.stale,
-    );
-    return result.value;
-  } catch (error) {
-    if (isPermanentUpstreamError(error) || error instanceof HttpError) throw error;
-    console.warn('assets: chart unavailable', error instanceof Error ? error.message : error);
-    return [];
-  }
+  const result = await swr(
+    services.cache,
+    cacheKey('chart', id, currency, RANGE_TO_DAYS[range]),
+    TTL.charts,
+    () => services.client.rwaMarketChart(id, range, currency),
+    services.stale,
+  );
+  return result.value;
 }
 
 async function loadInsights(services: ProxyServices, coinId: string | undefined): Promise<Insight[]> {

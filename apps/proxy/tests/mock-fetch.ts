@@ -88,6 +88,10 @@ export function createMockFetch(options: MockFetchOptions = {}): MockFetch {
     const json = (body: unknown) =>
       new Response(JSON.stringify(body), { status: 200, headers: { 'content-type': 'application/json' } });
 
+    if (url.hostname === 'solana-rpc.publicnode.com') {
+      return json({ result: { value: { data: { parsed: { type: 'mint', info: {} } } } } });
+    }
+
     if (path === '/rwas/markets') {
       const ids = url.searchParams.get('ids');
       if (ids) return json(marketsByIds(ids.split(',')));

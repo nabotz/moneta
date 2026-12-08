@@ -13,6 +13,9 @@ compatibility_flags = ["nodejs_compat"]
 
 workers_dev = true
 
+[build]
+command = "node scripts/embed-data.mjs"
+
 [vars]
 # Non-secret default. Secrets are set with `wrangler secret put`.
 ENVIRONMENT = "production"
@@ -24,8 +27,7 @@ ENVIRONMENT = "production"
 # first deploy run:
 #   wrangler kv namespace create RATE_LIMIT          -> paste `id`
 #   wrangler kv namespace create RATE_LIMIT --preview -> paste `preview_id`
-# Until then the proxy still runs: `RateLimiter` fails open with a warning when the binding is
-# absent, so `wrangler dev` and the app work without a namespace.
+# Wrangler uses a local KV store during development. Production data routes require the binding.
 [[kv_namespaces]]
 binding = "RATE_LIMIT"
 id = "REPLACE_WITH_RATE_LIMIT_KV_ID"

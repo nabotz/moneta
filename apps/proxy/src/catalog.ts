@@ -7,7 +7,7 @@
  * the T2 spec says, so the app can be built end-to-end against the contract on day one.
  */
 import { CatalogEntry, EtfProfile } from '@moneta/shared';
-import { catalogItems, qqqProfile } from '@moneta/shared/fixtures';
+import { catalogItems } from '@moneta/shared/fixtures';
 import { catalogJson, etfProfilesJson } from './data.generated';
 
 export type Catalog = CatalogEntry[];
@@ -65,16 +65,12 @@ export function catalogMints(): string[] {
 }
 
 /**
- * ETF profiles from `data/etf_profiles.json`.
- *
- * Until T4 produces that file we fall back to the single `qqqProfile` fixture so `GET /etf/:id`
- * and the ETF card in `GET /assets/:id` have a real, schema-valid answer for the demo ETF. The
- * fallback is only used when the data file is absent — never to shadow real data.
+ * ETF profiles from `data/etf_profiles.json`. Missing profiles resolve to 404 on /etf.
  */
 export function loadEtfProfiles(): Record<string, EtfProfileType> {
   if (cachedEtfProfiles) return cachedEtfProfiles;
   const parsed = parseEtfProfiles(etfProfilesJson);
-  cachedEtfProfiles = parsed ?? { 'invesco-qqq-etf': qqqProfile };
+  cachedEtfProfiles = parsed ?? {};
   return cachedEtfProfiles;
 }
 
@@ -90,7 +86,8 @@ export function parseEtfProfiles(raw: unknown): Record<string, EtfProfileType> |
 }
 
 export function findEtfProfile(assetId: string): EtfProfileType | undefined {
-  return loadEtfProfiles()[assetId];
+  const profiles = loadEtfProfiles();
+  return Object.hasOwn(profiles, assetId) ? profiles[assetId] : undefined;
 }
 
 /** Catalog entries keyed by their Solana mint (assets without a mint are absent). */

@@ -15,6 +15,8 @@ export interface KvLike {
 export interface Env {
   /** Coingecko Pro API key. Missing => every upstream call fails with `ConfigError`. */
   COINGECKO_API_KEY?: string;
+  /** Optional mainnet RPC override. Use a Worker secret when the URL contains a credential. */
+  SOLANA_RPC_URL?: string;
   /** Vision model credentials — used by `src/scan/**` (T3), unused by T2 routes. */
   VISION_API_KEY?: string;
   VISION_BASE_URL?: string;

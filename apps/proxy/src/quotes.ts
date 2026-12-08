@@ -10,7 +10,6 @@
  * token price for the mint. Still no price → `quote: null`, which the contract allows.
  */
 import type { AssetQuote, CatalogEntry, Currency } from '@moneta/shared';
-import { BUYABLE_MIN_LIQUIDITY_USD } from '@moneta/shared';
 import { TTL, cacheKey, swr, type CacheStore, type StaleTracker } from './cache';
 import type { CoingeckoClient, MarketRow, OnchainTokenRow } from './coingecko';
 import type { Converter } from './currency';
@@ -147,7 +146,7 @@ export class QuoteService {
         // percent field the contract requires to be a number.
         change24h: round(row?.change24h ?? 0, 4),
         change7d: round(row?.change7d ?? 0, 4),
-        buyable: entry.solana ? entry.solana.buyable || liquidityUsd >= BUYABLE_MIN_LIQUIDITY_USD : false,
+        buyable: entry.solana?.buyable ?? false,
         liquidityUsd: round(liquidityUsd, 2),
         updatedAt: row?.updatedAt ?? nowIso(),
       });

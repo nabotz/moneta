@@ -11,7 +11,7 @@
     "build": "npm run embed && tsc --noEmit",
     "typecheck": "npm run embed && tsc --noEmit",
     "test": "npm run embed && vitest run",
-    "deploy": "npm run embed && wrangler deploy --dry-run"
+    "deploy": "wrangler deploy --dry-run"
   },
   "dependencies": {
     "@moneta/shared": "*",

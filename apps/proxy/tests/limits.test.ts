@@ -78,7 +78,7 @@ describe('RateLimiter', () => {
     expect((await limiter.check('scan', { installId: 'i' })).allowed).toBe(true);
   });
 
-  it('fails open (with a warning) when the KV binding is missing', async () => {
+  it('supports local use without a KV binding', async () => {
     const limiter = new RateLimiter(undefined);
     const decision = await limiter.check('scan', { installId: 'install-c' });
     expect(decision.allowed).toBe(true);
@@ -94,6 +94,14 @@ describe('RateLimiter', () => {
 });
 
 describe('rate limit through the app', () => {
+  it('requires KV for production data requests and keeps health available', async () => {
+    const app = createApp({ env: { ENVIRONMENT: 'production' } });
+    expect((await app.request('https://x.test/health')).status).toBe(200);
+    const response = await app.request('https://x.test/catalog');
+    expect(response.status).toBe(503);
+    expect(await response.json()).toMatchObject({ error: { code: 'internal', retryable: true } });
+  });
+
   it('answers 429 rate_limited + retryable + retry-after once the hourly budget is gone', async () => {
     const kv = new FakeKv();
     const mock = createMockFetch();

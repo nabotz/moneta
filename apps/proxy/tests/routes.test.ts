@@ -15,12 +15,17 @@ import {
   CONTRACT_VERSION,
   ATTRIBUTION,
 } from '@moneta/shared';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createApp } from '../src/app';
 import { MemoryCache } from '../src/cache';
 import { resetCatalogCache } from '../src/catalog';
 import type { Env } from '../src/env';
-import { createMockFetch } from './mock-fetch';
+import { createMockFetch, sample } from './mock-fetch';
+
+vi.mock('../src/data.generated', async () => {
+  const { qqqProfile } = await import('@moneta/shared/fixtures');
+  return { catalogJson: null, etfProfilesJson: { 'invesco-qqq-etf': qqqProfile } };
+});
 
 const WALLET = 'MoNeTaDemoWa11et1111111111111111111111111111';
 const env: Env = { COINGECKO_API_KEY: 'test-key-not-a-real-secret' };
@@ -182,6 +187,13 @@ describe('GET /assets/:id', () => {
     expect(body.data.whyItMoved).toEqual([]);
     expect(body.data.chart.points.length).toBeGreaterThan(0);
   });
+
+  it('reports upstream_error when the required chart fails without a cached value', async () => {
+    const { app } = harness({ failWith: 503, failWhen: (call) => call.pathname.endsWith('/market_chart') });
+    const response = await get(app, '/assets/nvidia');
+    expect(response.status).toBe(502);
+    expect(await response.json()).toMatchObject({ error: { code: 'upstream_error', retryable: true } });
+  });
 });
 
 describe('GET /etf/:id', () => {
@@ -237,6 +249,53 @@ describe('GET /wallet/:address', () => {
     expect(response.status).toBe(400);
     expect(calls.length).toBe(0);
   });
+
+  it('uses the effective Token-2022 multiplier and keeps wallet totals in USD', async () => {
+    const mint = 'Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh';
+    const balances = sample<{ data: { attributes: { balances: unknown[] } } }>('onchain_wallet_balances');
+    balances.data.attributes.balances = [{
+      address: mint,
+      decimals: 8,
+      balance: '80910.68561854',
+      balance_raw: '8091068561854',
+      value_usd: '10856320.785827',
+    }];
+    const extension = {
+      extension: 'scaledUiAmountConfig',
+      state: {
+        multiplier: '1.001701196801074',
+        newMultiplier: '1.0028200945446666',
+        newMultiplierEffectiveTimestamp: 1796175000,
+      },
+    };
+    const mintInfo = { type: 'mint', info: { extensions: [extension] } };
+    const mock = createMockFetch({
+      extra: (call) => {
+        if (call.pathname.endsWith('/balances')) return Response.json(balances);
+        if (call.pathname === '/') return Response.json({ result: { value: { data: { parsed: mintInfo } } } });
+      },
+    });
+    let now = 1796175000 * 1_000 - 1;
+    const app = createApp({ fetchImpl: mock.fetch, cache: new MemoryCache(), rateLimit: false, env, now: () => now });
+
+    const first = WalletResponse.parse(await (await get(app, `/wallet/${WALLET}`)).json());
+    expect(first.data.holdings[0]?.amount).toBe(81048.33061808);
+
+    now += 1;
+    const response = await get(app, `/wallet/${WALLET}?currency=idr`);
+    const body = WalletResponse.parse(await response.json());
+    expect(body.data.holdings[0]).toMatchObject({ amount: 81138.86140165, valueUsd: 10856320.785827 });
+    expect(body.data.totalUsd).toBe(first.data.totalUsd);
+    expect(mock.calls.filter((call) => call.pathname === '/')).toHaveLength(1);
+    expect(mock.calls.some((call) => call.pathname.endsWith('/exchange_rates'))).toBe(false);
+  });
+
+  it('returns upstream_error when Token-2022 mint RPC fails on a cold cache', async () => {
+    const { app } = harness({ extra: (call) => call.pathname === '/' ? new Response(null, { status: 503 }) : undefined });
+    const response = await get(app, `/wallet/${WALLET}`);
+    expect(response.status).toBe(502);
+    expect(await response.json()).toMatchObject({ error: { code: 'upstream_error', retryable: true } });
+  });
 });
 
 describe('GET /recap/:address', () => {
@@ -256,6 +315,33 @@ describe('GET /recap/:address', () => {
     // The insights fixture is for nvidia-xstock, so the Micron holding has no insight to show.
     const micron = body.data.items.find((item) => item.assetId === 'micron-technology');
     expect(micron?.topInsight).toBeNull();
+  });
+
+  it('uses the one-hour recap TTL and keeps stale recaps eligible for a refresh', async () => {
+    vi.useFakeTimers();
+    try {
+      const { app, cache, calls } = harness();
+      const path = `/recap/${WALLET}`;
+      const original = RecapResponse.parse(await (await get(app, path)).json());
+      const firstCallCount = calls.length;
+      const now = Date.now();
+      vi.setSystemTime(now + 59 * 60_000);
+      expect(await (await get(app, path)).json()).toEqual(original);
+      expect(calls).toHaveLength(firstCallCount);
+
+      vi.setSystemTime(now + 61 * 60_000);
+      const broken = createMockFetch({ failWith: 503 });
+      const expiredApp = createApp({ fetchImpl: broken.fetch, cache, rateLimit: false, env });
+      const expired = RecapResponse.parse(await (await get(expiredApp, path)).json());
+      expect(expired.data).toEqual(original.data);
+      expect(expired.meta.stale).toBe(true);
+      expect(broken.calls.length).toBeGreaterThan(0);
+
+      const restored = RecapResponse.parse(await (await get(app, path)).json());
+      expect(restored.meta.stale).toBeUndefined();
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });
 
