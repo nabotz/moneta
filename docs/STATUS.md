@@ -9,7 +9,7 @@ Updated: 8 Dec 2026. Deadline 15 Dec 23:59 UTC.
 | T1 app shell + wallet | Codex | ⏸ ready | t1-app-shell | — | emulator (owner) for the final sign step |
 | T2 proxy core | Pi / DeepSeek | ⏸ ready | t2-proxy | — | — |
 | T3 scan AI + eval | Codex | ⏹ **moved to the end (owner, 8 Dec)** — runs 12–13 Dec with T5 | t3-scan | — | owner decision · dedicated Surplus key for vision |
-| T4 data builders | Pi / DeepSeek | ⏸ ready (eval photo list paused with T3) | t4-data | — | Alpha Vantage key (owner) for the real ETF run |
+| T4 data builders | Pi / DeepSeek | ⏸ ready (incl. eval photo list as prep for T3) | t4-data | — | Alpha Vantage key (owner) for the real ETF run |
 
 ## Owner to-do
 - [ ] Android Studio setup wizard + emulator (Pixel, latest Android) + install Fake Wallet
