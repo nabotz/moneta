@@ -21,7 +21,7 @@ export function ScanFeatureEntry() {
           {lastScan.companies.map((company) => (
             <View key={company.assetId} className="gap-1">
               <Text className="text-base font-semibold text-neutral-900 dark:text-white">
-                {company.symbol} · {company.name}
+                {company.name} ({company.symbol})
               </Text>
               <Text className="text-neutral-600 dark:text-neutral-300">{company.why}</Text>
             </View>

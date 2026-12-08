@@ -33,23 +33,31 @@ export function ExploreFeatureEntry() {
   )
 }
 
+function formatChange(change7d: number) {
+  if (change7d === 0) {
+    return 'No change over the last 7 days'
+  }
+
+  const magnitude = Math.abs(change7d)
+  const amount = magnitude < 0.01 ? 'less than 0.01%' : `${magnitude.toFixed(2)}%`
+
+  return `${change7d > 0 ? 'Up' : 'Down'} ${amount} over the last 7 days`
+}
+
 function CatalogRow({ item }: { item: CatalogItem }) {
   const { quote } = item
   const price = quote
     ? new Intl.NumberFormat('en-US', { currency: quote.currency, style: 'currency' }).format(quote.price)
     : 'Price unavailable'
-  const change = quote
-    ? `${quote.change7d > 0 ? '+' : ''}${quote.change7d.toFixed(2)}% over 7 days`
-    : '7-day change unavailable'
+  const change = quote ? formatChange(quote.change7d) : '7-day change unavailable'
 
   return (
     <View className="gap-1 border-b border-neutral-200 pb-3 dark:border-neutral-800">
       <Text className="text-base font-semibold text-neutral-900 dark:text-white">
-        {item.symbol} · {item.name}
+        {item.name} ({item.symbol})
       </Text>
-      <Text className="text-neutral-700 dark:text-neutral-200">
-        {price} · {change}
-      </Text>
+      <Text className="text-neutral-700 dark:text-neutral-200">{price}</Text>
+      <Text className="text-neutral-700 dark:text-neutral-200">{change}</Text>
       <Text className="text-neutral-600 dark:text-neutral-300">
         {(quote?.buyable ?? item.solana?.buyable) ? 'Buyable on Solana' : 'Not on Solana yet'}
       </Text>
