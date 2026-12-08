@@ -1,0 +1,37 @@
+#:schema node_modules/wrangler/config-schema.json
+# Moneta proxy — Cloudflare Worker.
+#
+# NO secrets here: `COINGECKO_API_KEY`, `VISION_API_KEY`, `VISION_BASE_URL` and `VISION_MODEL` are
+# Worker secrets, set once by the coordinator with `wrangler secret put <NAME>`. There is
+# deliberately no `account_id` either — the deployer's Wrangler login decides the account.
+name = "moneta-proxy"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+# `nodejs_compat` keeps `AbortController`, timers and `URL` identical between the Worker and the
+# Node-based Vitest run, so a test that passes cannot fail on a runtime difference.
+compatibility_flags = ["nodejs_compat"]
+
+workers_dev = true
+
+[build]
+command = "node scripts/embed-data.mjs"
+
+[vars]
+# Non-secret default. Secrets are set with `wrangler secret put`.
+ENVIRONMENT = "production"
+
+# Rate-limit counters (see src/limits.ts): 30 scans/day, 300 calls/hour, per install id and per IP.
+# One namespace is enough — keys are namespaced per bucket.
+#
+# The ids below are placeholders on purpose (no Cloudflare account in this branch). Before the
+# first deploy run:
+#   wrangler kv namespace create RATE_LIMIT          -> paste `id`
+#   wrangler kv namespace create RATE_LIMIT --preview -> paste `preview_id`
+# Wrangler uses a local KV store during development. Production data routes require the binding.
+[[kv_namespaces]]
+binding = "RATE_LIMIT"
+id = "REPLACE_WITH_RATE_LIMIT_KV_ID"
+preview_id = "REPLACE_WITH_RATE_LIMIT_KV_PREVIEW_ID"
+
+[observability]
+enabled = true
