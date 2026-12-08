@@ -15,3 +15,4 @@
 | 8 Dec | T3 (scan AI) halted; T4 eval photo list paused with it. Resume by 10 Dec to keep a real scan in the demo | owner |
 | 8 Dec | Scan feature (T3 + T5) built last, 12–13 Dec; Buy/Jar/Explore (T6–T8) move up to 10–11 Dec | owner |
 | 8 Dec | T4 eval photo list re-enabled as prep for T3; dispatch T1 (Codex), T2 + T4 (Pi) | owner |
+| 8 Dec | Colors: brand = ink `#14213D` + antique gold `#C8A24A` on ivory `#FAF8F3` (Moneta = Roman mint/coins; avoids green fintech look of Robinhood/Cash App/CoinGecko). Official Solana gradient `#9945FF→#14F195` only on blockchain moments (connect wallet, tx confirmed, "On Solana" badge). Up/down = green `#12A150` / red `#E5484D`, numbers only | owner |
