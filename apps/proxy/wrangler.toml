@@ -30,8 +30,8 @@ ENVIRONMENT = "production"
 # Wrangler uses a local KV store during development. Production data routes require the binding.
 [[kv_namespaces]]
 binding = "RATE_LIMIT"
-id = "REPLACE_WITH_RATE_LIMIT_KV_ID"
-preview_id = "REPLACE_WITH_RATE_LIMIT_KV_PREVIEW_ID"
+id = "6652e6e6e8c544009ed44bd16ba77413"
+preview_id = "992fb4c8e0a3472bb6b182eefdcc34c4"
 
 [observability]
 enabled = true
