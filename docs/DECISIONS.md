@@ -42,3 +42,4 @@
 | 9 Dec | Start Phase 2a as soon as D1 lands. Assign T6 to Codex, split T7 logic and UI between Codex and Pi, and assign T8 to Pi with Codex review. Keep at most four active workers. | owner |
 | 9 Dec | T6 uses Jupiter Swap V2 Build and MWA for mainnet execution. The prototype uses Jupiter's keyless tier and retains a separate devnet Demo mode. | coordinator |
 | 9 Dec | Approve the Expo SDK 58-compatible `expo-notifications` dependency for T7's weekly local reminders and the rebuilt Android development client on the test emulator. | owner |
+| 9 Dec | Prioritize winning the Seeker track. Follow [WIN_PLAN.md](WIN_PLAN.md) for the roughly 60-second, zero-funds Demo path, signed release APK, camera and sample-photo scan, approved real xStock buy for the video, `.skr` identity and one Genesis perk, and Phase 4 dApp Store kit. If schedule slips, cut the T8 custom basket first and the Jar recap next. The proposal to start T3 early is pending owner approval. | owner |

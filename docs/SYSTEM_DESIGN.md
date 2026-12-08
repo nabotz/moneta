@@ -29,7 +29,7 @@ flowchart LR
     Limits["Rate limiter (per install + IP)"]
   end
   CG["Coingecko Pro API"]
-  VLM["Vision LLM (Surplus, OpenAI-compatible)"]
+  VLM["Gemini Flash-Lite (Gemini API, OpenAI-compatible)"]
   Data["data/*.json (catalog, aliases, ETF profiles) — bundled"]
   Jup["Jupiter Swap API"]
   RPC["Solana RPC"]
@@ -60,7 +60,7 @@ Why this shape: the proxy holds every key and every expensive call (vision, Coin
 | Swap | Jupiter Swap API over `fetch`; tx decoded/signed with Kit | version pinned in T6 |
 | Proxy | Cloudflare Workers + Hono + zod, Wrangler; Cache API (responses) + KV (rate limits) | free plan CPU limit per request is small → keep work I/O-bound; upgrade if it bites |
 | Coingecko | plain `fetch` with typed wrappers (no Node-only deps in the Worker) | |
-| Vision LLM | OpenAI-compatible `/chat/completions` with image data URL + JSON schema, via Surplus | model chosen by eval |
+| Vision LLM | Gemini Flash-Lite on the Gemini API free tier. OpenAI-compatible `/chat/completions` accepts an image data URL and structured output where supported. | T3 eval chooses the model. Cloudflare Workers AI is the fallback if Gemini misses the eval bar. |
 | Shared contract | `packages/shared`: zod schemas + types + fixtures | |
 | Monorepo | npm workspaces: `apps/mobile`, `apps/proxy`, `packages/shared` (+ `scripts/`) | npm is the safest with Metro |
 | Scripts | TypeScript via `tsx` on Node 24 | |
@@ -86,7 +86,7 @@ Why this shape: the proxy holds every key and every expensive call (vision, Coin
 
 ### 4.2 Proxy (`apps/proxy`)
 Cloudflare Worker + Hono, TypeScript, validates every response with the zod schemas from `packages/shared`.
-Secrets (Worker secrets, never in git): `COINGECKO_API_KEY`, `VISION_API_KEY` (a **separate** Surplus key from the one Pi uses), `VISION_MODEL`.
+Worker secrets include `COINGECKO_API_KEY` and the Google AI Studio `VISION_API_KEY`. The Worker uses `VISION_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai` and a `VISION_MODEL` selected by T3. On the free tier, Google may use submitted inputs to improve its products. See [T3](specs/T3-scan-ai.md) and the [README privacy note](../README.md#scan-privacy).
 
 ### 4.3 Shared contract (`packages/shared`)
 zod schemas + inferred TS types for every request/response; mock fixtures for each endpoint. Owned by the coordinator; versioned (`CONTRACT_VERSION`).
@@ -229,9 +229,8 @@ Contract tests (zod) on every proxy route against recorded fixtures (`docs/sampl
 | Item | Proposal |
 |---|---|
 | App name | **Moneta** (decided 8 Dec). Listing/README/submission title: "Moneta — Own What You See". Similar names exist on Google Play (Moneta Markets — forex/CFD broker; Monetae — investing app), none on Solana. |
-| Vision model | eval 3 candidates on Surplus: `qwen3.7-flash` ($0.03/$0.13 per 1M), `gemma-4-26b-a4b-it` ($0.09/$0.30), `claude-haiku-5.5` ($0.10/$0.50); pick cheapest passing the eval (est. $0.0001–0.0005 per scan) |
+| Vision model | Evaluate `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite` and, if useful, the `gemini-flash-lite-latest` alias. Choose the release model through the [T3 eval](specs/T3-scan-ai.md). |
 | Proxy hosting | Cloudflare account (owner) |
-| Separate Surplus key for the proxy | owner creates it |
 | Alpha Vantage free key | owner |
 | Solana RPC | public RPC first; free Helius key if confirmations get rate-limited |
 | Wallet balances for Token-2022 xStocks | verify whether `/wallets/{a}/balances` applies the multiplier; if not, apply it from the mint (`scaledUiAmountConfig`) |

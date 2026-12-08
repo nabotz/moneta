@@ -2,6 +2,8 @@
 
 Updated: 9 Dec 2026. Orca run `run_1aa35249ef7e`; worktrees under `C:/Users/nabotz/orca/workspaces/Longtail/`. Deadline 15 Dec 23:59 UTC.
 
+The [Seeker win plan](WIN_PLAN.md) now sets delivery priorities. Phase 4 includes the signed GitHub Releases APK, a clean-device run of the zero-funds Demo path, the video and the dApp Store kit. If time runs short, drop the T8 custom basket and then the Jar recap.
+
 | Task | Agent | State | Branch | Evidence | Blockers |
 |---|---|---|---|---|---|
 | T0 repo, template, contract v1, specs, agent rules | Coordinator | ✅ done | main | contract tests 8/8, `tsc` clean | — |
@@ -9,11 +11,11 @@ Updated: 9 Dec 2026. Orca run `run_1aa35249ef7e`; worktrees under `C:/Users/nabo
 | T1 app shell + wallet | Codex → Pi review | ✅ **merged** into `main` at `013c64b`. **G2 passed.** Moneta stays on the Seeker track. | nabotz/t1-app-shell | [Devnet memo and Fake Wallet screenshots](evidence/T1/README.md), signature `4E5kAW…bFxoYR`, slot `530818877`. See the main verification below. | — |
 | T1 follow-up F1, F5 and F6 | Pi → Codex review | ✅ **merged** into `main` at `55c8c90`. | nabotz/t1-follow-up | [Review, checks and Android screenshots](evidence/T1/follow-up.md) | — |
 | T2 proxy core | Pi / DeepSeek → Codex review | ✅ **merged** (`a575df6`) and deployed to [workers.dev](https://moneta-proxy.kelavosy.workers.dev). | nabotz/t2-proxy | [Review](evidence/T2/review.md) and [live health check](https://moneta-proxy.kelavosy.workers.dev/health). | KV writes are the Free plan constraint. See the deployment notes below. |
-| T3 scan AI + eval | Codex | Scheduled for 12–13 Dec with T5. Uses Gemini Flash-Lite on the Gemini API free tier. | t3-scan | [T3 spec](specs/T3-scan-ai.md) and [scan privacy note](../README.md#scan-privacy) | Google AI Studio key and Worker vision bindings at T3 kickoff. |
+| T3 scan AI + eval | Codex | Scheduled for 12–13 Dec with T5. Uses Gemini Flash-Lite on the Gemini API free tier. | t3-scan | [T3 spec](specs/T3-scan-ai.md) and [scan privacy note](../README.md#scan-privacy) | Worker vision bindings at kickoff. Starting T3 early is pending owner approval. |
 | T4 data builders | Pi / DeepSeek → Codex review | ✅ **merged** (3d09192): live catalog 1,092 assets, 783 Solana listings, 52 buyable; 33 tests | nabotz/t4-data | docs/evidence/T4/REVIEW.md | ETF profiles need Alpha Vantage key; eval photo files not downloaded yet |
-| T6 Buy + Demo mode | Codex | Candidate `6e78613` ready for Android evidence. Worker has exclusive access to the emulator for review screenshots and the Fake Wallet devnet memo. | nabotz/t6-buy-demo | [Spec](specs/T6-buy-demo.md), dispatch `ctx_586384ab3ffb`. Worker reports the unsigned Mainnet simulation passed. | Mainnet verification trade needs owner approval when ready. |
-| T7 Jar weekly save | Codex logic + Pi UI | Logic `11b1674` ready with 27 passing tests. Pi cross-review `ctx_b3633647de7f` in progress. The UI lane is still in progress. | nabotz/t7-jar-logic, nabotz/t7-jar-ui, nabotz/t7-jar-integration | [Spec](specs/T7-jar-weekly-save.md), logic `ctx_0abb18d1adc6`, UI `ctx_bf807aba334a`, [reminder emulator checks](evidence/T7/reminder-emulator.md). Notification routing `42c5650` passed mobile typecheck. | Integrate the Jar UI and T6 receipts, then repeat the reminder checks through the integrated app. |
-| T8 Explore, ETF detail and custom basket | Pi → Codex review | Dispatched early on 9 Dec. Codex reviews after the branch is ready. | nabotz/t8-explore-etf | [Spec](specs/T8-explore-etf-basket.md), dispatch `ctx_becdbd19259a` | — |
+| T6 Buy + Demo mode | Codex | Candidate `6e78613` ready for Android evidence. Worker has exclusive access to the emulator for review screenshots and the Fake Wallet devnet memo. | nabotz/t6-buy-demo | [Spec](specs/T6-buy-demo.md), dispatch `ctx_586384ab3ffb`. Worker reports the unsigned Mainnet simulation passed. | The current devnet memo requires devnet SOL. Prove the zero-starting-balance path and add `.skr` and the Genesis badge to the receipt. The real xStock trade for the video requires approval of the exact trade. |
+| T7 Jar weekly save | Codex logic + Pi UI | Logic `11b1674` ready with 27 passing tests. Pi cross-review `ctx_b3633647de7f` and UI in progress. | nabotz/t7-jar-logic, nabotz/t7-jar-ui, nabotz/t7-jar-integration | [Spec](specs/T7-jar-weekly-save.md), logic `ctx_0abb18d1adc6`, UI `ctx_bf807aba334a`, [reminder emulator checks](evidence/T7/reminder-emulator.md). Notification routing `42c5650` passed mobile typecheck. | Integrate the Jar UI and T6 receipts, verify `.skr` and the first Demo holding before plan setup, then repeat the reminder checks. Recap is optional. |
+| T8 Explore and ETF detail | Pi → Codex review | In progress. Prioritize stock detail and ETF holdings. Custom basket is optional and first to cut. | nabotz/t8-explore-etf | [Spec](specs/T8-explore-etf-basket.md), dispatch `ctx_becdbd19259a` | — |
 
 ## Main verification after T1
 
