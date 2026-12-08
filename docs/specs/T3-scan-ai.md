@@ -1,0 +1,27 @@
+# T3 — Scan AI: vision + catalog matcher + eval (agent: Codex)
+
+## Goal
+`POST /scan` turns a photo into up to 5 **catalog-validated** companies with a relation and a one-sentence "why", fast and cheap. Pick the vision model by measurement, not by guess.
+
+## Owned paths
+`apps/proxy/src/scan/**`, `scripts/eval-scan/**`, `docs/evidence/T3/**`. Read (don't edit) `data/catalog.json`, `data/aliases.json`, `data/themes.json`, `data/eval/**` (T4 produces them; until then use `@moneta/shared/fixtures`).
+
+## Secrets
+You may load keys at runtime only (e.g. `node --env-file=<main checkout>/.env`, or `.dev.vars` for `wrangler dev`). Never print, log, copy or commit them. Keys: `VISION_API_KEY` (a dedicated Surplus key — the owner is creating it), `VISION_BASE_URL=https://api.surplusintelligence.ai/v1`, `VISION_MODEL`. If the key isn't there yet, build everything with mocked model responses and ask the coordinator.
+
+## Steps
+1. `vision.ts`: OpenAI-compatible `POST {VISION_BASE_URL}/chat/completions`, image as a `data:image/jpeg;base64,...` URL, `response_format` JSON schema when the model supports it (else strict JSON instructions + parse). Timeout 12 s, 1 retry on invalid JSON. Model output schema: `{ seen: [{label, confidence}], companies: [{name, ticker?, relation, why, confidence}] }` with `relation ∈ makes|brand-owner|supplier|platform|retailer|theme`.
+2. Prompt: identify visible objects/brands, then the **listed** companies behind them (maker, brand owner, key suppliers, platform). Plain-English one-sentence `why`. No financial advice. Prefer fewer, confident answers.
+3. `matcher.ts`: for each company → exact ticker in catalog → alias table → normalized-name fuzzy match (threshold tuned on the eval) → otherwise **drop**. Never return an id that isn't in the catalog. Dedupe, rank by `confidence × (buyable ? 1 : 0.6)`, max 5. If nothing matches → `fallback` from `data/themes.json`.
+4. `index.ts`: `handleScan(request, env)` — validate `ScanRequest` (≤1 MB decoded), call vision, match, attach quotes (via the T2 Coingecko client if merged, else leave `quote: null`), return the `ScanResponse` envelope. Errors → `ApiError` (`image_too_large`, `vision_failed`, …).
+5. Eval (`scripts/eval-scan/`): run the photo set in `data/eval/photos.json` (T4 drafts it; ~30 everyday items with expected asset ids) against 3 models on Surplus: `qwen3.7-flash`, `gemma-4-26b-a4b-it`, `claude-haiku-5.5`. Report per model: precision@3, % scans with ≥1 correct company, non-catalog ids returned (must be 0 after matching), p50/p95 latency, cost per scan (usage tokens × listed price).
+6. Unit tests (Vitest) for the matcher: exact ticker, alias, fuzzy, rejection, dedupe, fallback.
+
+## Done when (evidence)
+- Eval table in `docs/evidence/T3/eval.md` + recommended model (cheapest that reaches precision@3 ≥ 0.8; if none does, say which is closest and why).
+- Matcher tests green; `tsc --noEmit` clean.
+- 3 example `/scan` responses (photo name + JSON) in `docs/evidence/T3/`.
+- Target: p50 < 5 s end-to-end.
+
+## Out of scope
+App camera UI (T5), catalog building (T4), deployment.

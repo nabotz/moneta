@@ -1,0 +1,287 @@
+[
+ {
+  "id": "direxion-daily-msci-south-korea-bull-3x-etf",
+  "symbol": "koru",
+  "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/102174771/large/korub.png?1784798671",
+  "tokenized_market_data": {
+   "current_price": 7.21,
+   "market_cap": 19175908,
+   "total_volume": 60227051,
+   "high_24h": 7.96,
+   "low_24h": 6.76,
+   "price_change_24h": -0.05048854347626808,
+   "price_change_percentage_24h": -0.69507,
+   "market_cap_change_24h": -129556.79066650942,
+   "market_cap_change_percentage_24h": -0.67109,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "direxion-daily-semi-bull-3x-etf",
+  "symbol": "soxl",
+  "name": "Direxion Daily Semi Bull 3X ETF",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/102174369/large/soxlb-bstocks.png?1783453750",
+  "tokenized_market_data": {
+   "current_price": 35.64,
+   "market_cap": 91680945,
+   "total_volume": 27131888,
+   "high_24h": 40.68,
+   "low_24h": 35.04,
+   "price_change_24h": -1.9211740866045162,
+   "price_change_percentage_24h": -5.11497,
+   "market_cap_change_24h": -7775789.638438389,
+   "market_cap_change_percentage_24h": -7.81826,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "spdr-s-p-500-etf-trust",
+  "symbol": "spy",
+  "name": "SPDR S&P 500 ETF Trust",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/66695/large/Ticker_SPX__Company_Name_SP500__size_200x200_2x.png?1750266819",
+  "tokenized_market_data": {
+   "current_price": 726.03,
+   "market_cap": 195280464,
+   "total_volume": 25679214,
+   "high_24h": 732.49,
+   "low_24h": 725.28,
+   "price_change_24h": -0.006741798020470924,
+   "price_change_percentage_24h": -0.00093,
+   "market_cap_change_24h": -4295682.120078772,
+   "market_cap_change_percentage_24h": -2.1524,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "invesco-qqq-etf",
+  "symbol": "qqq",
+  "name": "Invesco QQQ ETF",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/66696/large/QQQx.png?1750266952",
+  "tokenized_market_data": {
+   "current_price": 650.46,
+   "market_cap": 152460716,
+   "total_volume": 25097887,
+   "high_24h": 661.49,
+   "low_24h": 648.62,
+   "price_change_24h": -0.20585128895174876,
+   "price_change_percentage_24h": -0.03164,
+   "market_cap_change_24h": -194174.967320323,
+   "market_cap_change_percentage_24h": -0.1272,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "direxion-daily-semi-bear-3x-etf",
+  "symbol": "soxs",
+  "name": "Direxion Daily Semi Bear 3X ETF",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/102177165/large/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117032",
+  "tokenized_market_data": {
+   "current_price": 49.67,
+   "market_cap": 8789305,
+   "total_volume": 14259464,
+   "high_24h": 50.44,
+   "low_24h": 43.94,
+   "price_change_24h": 2.35,
+   "price_change_percentage_24h": 4.96705,
+   "market_cap_change_24h": 356164,
+   "market_cap_change_percentage_24h": 4.22339,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "tradr-2x-long-sndk-daily-etf",
+  "symbol": "snxx",
+  "name": "Tradr 2X Long SNDK Daily ETF",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/102174764/large/SNXXB.png?1784797018",
+  "tokenized_market_data": {
+   "current_price": 2.53,
+   "market_cap": 6884341,
+   "total_volume": 6876350,
+   "high_24h": 2.99,
+   "low_24h": 2.49,
+   "price_change_24h": -0.2506160366241068,
+   "price_change_percentage_24h": -9.01508,
+   "market_cap_change_24h": 444511,
+   "market_cap_change_percentage_24h": 6.90252,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "proshares-ultrapro-qqq",
+  "symbol": "tqqq",
+  "name": "ProShares UltraPro QQQ",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/102174767/large/proshares.png?1784798078",
+  "tokenized_market_data": {
+   "current_price": 48.47,
+   "market_cap": 32735580,
+   "total_volume": 6630771,
+   "high_24h": 50.93,
+   "low_24h": 47.84,
+   "price_change_24h": -0.12581034650604295,
+   "price_change_percentage_24h": -0.25888,
+   "market_cap_change_24h": 137785,
+   "market_cap_change_percentage_24h": 0.42268,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "ishares-china-large-cap-etf",
+  "symbol": "fxi",
+  "name": "iShares China Large-Cap ETF",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/102172421/large/fxion_160x160.png?1773394705",
+  "tokenized_market_data": {
+   "current_price": 31.44,
+   "market_cap": 3188991,
+   "total_volume": 5316214,
+   "high_24h": 31.48,
+   "low_24h": 31.09,
+   "price_change_24h": 0.199351,
+   "price_change_percentage_24h": 0.63816,
+   "market_cap_change_24h": 55647,
+   "market_cap_change_percentage_24h": 1.77597,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "ishares-msci-south-korea-etf",
+  "symbol": "ewy",
+  "name": "iShares MSCI South Korea ETF",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/102176877/large/ewyb.png?1788941186",
+  "tokenized_market_data": {
+   "current_price": 145.73,
+   "market_cap": 7946729,
+   "total_volume": 4517831,
+   "high_24h": 149.86,
+   "low_24h": 142.88,
+   "price_change_24h": 0.16927,
+   "price_change_percentage_24h": 0.11629,
+   "market_cap_change_24h": 69505,
+   "market_cap_change_percentage_24h": 0.88235,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "spdr-gold-shares",
+  "symbol": "gld",
+  "name": "SPDR Gold Shares",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/71467/large/gldon_160x160.png?1767891536",
+  "tokenized_market_data": {
+   "current_price": 345.58,
+   "market_cap": 24842792,
+   "total_volume": 3679630,
+   "high_24h": 349.34,
+   "low_24h": 343.39,
+   "price_change_24h": 1.96,
+   "price_change_percentage_24h": 0.57017,
+   "market_cap_change_24h": 249955,
+   "market_cap_change_percentage_24h": 1.01637,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "direxion-daily-mu-bull-2x-shares",
+  "symbol": "muu",
+  "name": "Direxion Daily MU Bull 2X Shares",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/102174770/large/muub.png?1784798377",
+  "tokenized_market_data": {
+   "current_price": 12.64,
+   "market_cap": 1958286,
+   "total_volume": 1980439,
+   "high_24h": 14.44,
+   "low_24h": 12.52,
+   "price_change_24h": -0.7717759944071094,
+   "price_change_percentage_24h": -5.75651,
+   "market_cap_change_24h": -114361.8522393452,
+   "market_cap_change_percentage_24h": -5.51767,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "roundhill-memory-etf",
+  "symbol": "dram",
+  "name": "Roundhill Memory ETF",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/102174368/large/dramb-bstocks.png?1783453531",
+  "tokenized_market_data": {
+   "current_price": 40.74,
+   "market_cap": 14396282,
+   "total_volume": 1969626,
+   "high_24h": 43.16,
+   "low_24h": 40.4,
+   "price_change_24h": -0.9756067932305044,
+   "price_change_percentage_24h": -2.33852,
+   "market_cap_change_24h": -338383.1768171042,
+   "market_cap_change_percentage_24h": -2.29651,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "proshares-ultrapro-short-qqq",
+  "symbol": "sqqq",
+  "name": "ProShares UltraPro Short QQQ",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/102179142/large/sqqqb.png?1791294123",
+  "tokenized_market_data": {
+   "current_price": 45.63,
+   "market_cap": 4067263,
+   "total_volume": 1551341,
+   "high_24h": 46.32,
+   "low_24h": 43.74,
+   "price_change_24h": -0.08867599729448017,
+   "price_change_percentage_24h": -0.19398,
+   "market_cap_change_24h": -76972.00413395837,
+   "market_cap_change_percentage_24h": -1.85733,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "proshares-ultra-vix-short-term-futures-etf",
+  "symbol": "uvxy",
+  "name": "ProShares Ultra VIX Short-Term Futures ETF",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/102179672/large/UVXYB.png?1792546954",
+  "tokenized_market_data": {
+   "current_price": 19.93,
+   "market_cap": 1254229,
+   "total_volume": 1042085,
+   "high_24h": 20.37,
+   "low_24h": 19.5,
+   "price_change_24h": -0.22330253368454223,
+   "price_change_percentage_24h": -1.10803,
+   "market_cap_change_24h": -12964.707136949757,
+   "market_cap_change_percentage_24h": -1.0231,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ },
+ {
+  "id": "ishares-silver-trust",
+  "symbol": "slv",
+  "name": "iShares Silver Trust",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/68651/large/slvon_160x160.png?1756156286",
+  "tokenized_market_data": {
+   "current_price": 41.36,
+   "market_cap": 25731439,
+   "total_volume": 1005911,
+   "high_24h": 42.56,
+   "low_24h": 41.16,
+   "price_change_24h": -0.11755995876752223,
+   "price_change_percentage_24h": -0.2834,
+   "market_cap_change_24h": 123558,
+   "market_cap_change_percentage_24h": 0.4825,
+   "last_updated": "2026-12-07T06:43:40Z"
+  }
+ }
+]

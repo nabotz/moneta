@@ -1,0 +1,86 @@
+[
+ {
+  "id": "gold",
+  "symbol": "xau",
+  "name": "Gold",
+  "asset_type": "commodity",
+  "image": "https://coin-images.coingecko.com/coins/images/10481/large/logo.png?1774627372",
+  "tokenized_market_data": {
+   "current_price": 3759.05,
+   "market_cap": 5336872147,
+   "total_volume": 394996273,
+   "high_24h": 3769.61,
+   "low_24h": 3722.02,
+   "price_change_24h": 12.34,
+   "price_change_percentage_24h": 0.3293,
+   "market_cap_change_24h": 20697729,
+   "market_cap_change_percentage_24h": 0.38934,
+   "last_updated": "2026-12-08T10:01:30Z",
+   "price_change_percentage_24h_in_currency": 0.3293,
+   "price_change_percentage_7d_in_currency": 3.18431
+  }
+ },
+ {
+  "id": "nvidia",
+  "symbol": "nvda",
+  "name": "Nvidia",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/102173743/large/nvidia-tokenized-bStocks-nvdab.png?1781196662",
+  "tokenized_market_data": {
+   "current_price": 133.2,
+   "market_cap": 387871321,
+   "total_volume": 189189382,
+   "high_24h": 134.61,
+   "low_24h": 127.13,
+   "price_change_24h": -0.7029867681587803,
+   "price_change_percentage_24h": -0.52498,
+   "market_cap_change_24h": 23197353,
+   "market_cap_change_percentage_24h": 6.36112,
+   "last_updated": "2026-12-08T10:01:30Z",
+   "price_change_percentage_24h_in_currency": -0.52498,
+   "price_change_percentage_7d_in_currency": -12.23999
+  }
+ },
+ {
+  "id": "invesco-qqq-etf",
+  "symbol": "qqq",
+  "name": "Invesco QQQ ETF",
+  "asset_type": "etf",
+  "image": "https://coin-images.coingecko.com/coins/images/66696/large/QQQx.png?1750266952",
+  "tokenized_market_data": {
+   "current_price": 647.91,
+   "market_cap": 150837030,
+   "total_volume": 25372117,
+   "high_24h": 653.79,
+   "low_24h": 641.72,
+   "price_change_24h": -4.737266023508255,
+   "price_change_percentage_24h": -0.72585,
+   "market_cap_change_24h": -2263861.3943862617,
+   "market_cap_change_percentage_24h": -1.47867,
+   "last_updated": "2026-12-08T10:01:30Z",
+   "price_change_percentage_24h_in_currency": -0.72585,
+   "price_change_percentage_7d_in_currency": -1.53206
+  }
+ },
+ {
+  "id": "apple",
+  "symbol": "aapl",
+  "name": "Apple",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/55586/large/Ticker_AAPL__Company_Name_Apple_Inc.__size_200x200_2x.png?1746807196",
+  "tokenized_market_data": {
+   "current_price": 348.66,
+   "market_cap": 39666349,
+   "total_volume": 12750143,
+   "high_24h": 351.68,
+   "low_24h": 346.2,
+   "price_change_24h": 1.1,
+   "price_change_percentage_24h": 0.31696,
+   "market_cap_change_24h": -244059.60937207937,
+   "market_cap_change_percentage_24h": -0.61152,
+   "last_updated": "2026-12-08T10:01:30Z",
+   "price_change_percentage_24h_in_currency": 0.31696,
+   "price_change_percentage_7d_in_currency": -1.55959
+  }
+ }
+]

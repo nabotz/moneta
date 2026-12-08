@@ -1,0 +1,287 @@
+[
+ {
+  "id": "nvidia",
+  "symbol": "nvda",
+  "name": "Nvidia",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/102173743/large/nvidia-tokenized-bStocks-nvdab.png?1781196662",
+  "tokenized_market_data": {
+   "current_price": 136.1,
+   "market_cap": 368583764,
+   "total_volume": 145366770,
+   "high_24h": 143.7,
+   "low_24h": 133.79,
+   "price_change_24h": 2.19,
+   "price_change_percentage_24h": 1.6367,
+   "market_cap_change_24h": 9720175,
+   "market_cap_change_percentage_24h": 2.7086,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "circle-internet-group",
+  "symbol": "crcl",
+  "name": "Circle Internet Group",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/102173742/large/circle-internet-group-tokenized-bStocks-crclb.png?1781196448",
+  "tokenized_market_data": {
+   "current_price": 44.95,
+   "market_cap": 283570646,
+   "total_volume": 32737203,
+   "high_24h": 45.71,
+   "low_24h": 43.26,
+   "price_change_24h": 1.44,
+   "price_change_percentage_24h": 3.31756,
+   "market_cap_change_24h": 9787672,
+   "market_cap_change_percentage_24h": 3.57497,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "spacex",
+  "symbol": "spcx",
+  "name": "SpaceX",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/102173888/large/bstocks_spacex.png?1781280362",
+  "tokenized_market_data": {
+   "current_price": 131.05,
+   "market_cap": 251291430,
+   "total_volume": 42826550,
+   "high_24h": 136.51,
+   "low_24h": 130.9,
+   "price_change_24h": -1.0814293905879708,
+   "price_change_percentage_24h": -0.81843,
+   "market_cap_change_24h": -1614531.8104792833,
+   "market_cap_change_percentage_24h": -0.63839,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "alphabet-class-a",
+  "symbol": "googl",
+  "name": "Alphabet Class A",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/102174363/large/googlb-bstocks.png?1783451303",
+  "tokenized_market_data": {
+   "current_price": 285.29,
+   "market_cap": 194854942,
+   "total_volume": 22108008,
+   "high_24h": 289.01,
+   "low_24h": 282.61,
+   "price_change_24h": 2.54,
+   "price_change_percentage_24h": 0.8973,
+   "market_cap_change_24h": 1503801,
+   "market_cap_change_percentage_24h": 0.77776,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "strategy-pp-variable",
+  "symbol": "strc",
+  "name": "Strategy PP Variable",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/71033/large/Ticker_STRCx__Company_Name_Strategy_PP_Variable__size_200x200.png?1765380234",
+  "tokenized_market_data": {
+   "current_price": 92.39,
+   "market_cap": 142581105,
+   "total_volume": 636247,
+   "high_24h": 92.81,
+   "low_24h": 86.08,
+   "price_change_24h": 6.02,
+   "price_change_percentage_24h": 6.96901,
+   "market_cap_change_24h": 11411684,
+   "market_cap_change_percentage_24h": 8.69996,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "microstrategy",
+  "symbol": "mstr",
+  "name": "Strategy",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/55631/large/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1746862528",
+  "tokenized_market_data": {
+   "current_price": 66.39,
+   "market_cap": 136818741,
+   "total_volume": 43254940,
+   "high_24h": 66.46,
+   "low_24h": 58.06,
+   "price_change_24h": 7.9,
+   "price_change_percentage_24h": 13.51678,
+   "market_cap_change_24h": 17381352,
+   "market_cap_change_percentage_24h": 14.55269,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "tesla",
+  "symbol": "tsla",
+  "name": "Tesla",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/55638/large/Ticker_TSLA__Company_Name_Tesla_Inc.__size_200x200_2x.png?1746863299",
+  "tokenized_market_data": {
+   "current_price": 408.28,
+   "market_cap": 124187563,
+   "total_volume": 21206382,
+   "high_24h": 416.36,
+   "low_24h": 405.99,
+   "price_change_24h": -0.17336399424340243,
+   "price_change_percentage_24h": -0.04244,
+   "market_cap_change_24h": -634381.9379246682,
+   "market_cap_change_percentage_24h": -0.50823,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "micron-technology",
+  "symbol": "mu",
+  "name": "Micron Technology",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/102173741/large/micron-technology-tokenized-bStocks-mub.png?1781196189",
+  "tokenized_market_data": {
+   "current_price": 702.73,
+   "market_cap": 94093516,
+   "total_volume": 25967619,
+   "high_24h": 752.91,
+   "low_24h": 702.64,
+   "price_change_24h": -22.41968566356718,
+   "price_change_percentage_24h": -3.09174,
+   "market_cap_change_24h": -2883355.1068986356,
+   "market_cap_change_percentage_24h": -2.97324,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "anthropic",
+  "symbol": "ant",
+  "name": "Anthropic",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/102180104/large/ANTx.png?1793861573",
+  "tokenized_market_data": {
+   "current_price": 123.34,
+   "market_cap": 81216980,
+   "total_volume": 27537898,
+   "high_24h": 128.01,
+   "low_24h": 122.05,
+   "price_change_24h": -4.126555686142382,
+   "price_change_percentage_24h": -3.23726,
+   "market_cap_change_24h": -1610634.2286147177,
+   "market_cap_change_percentage_24h": -1.94456,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "intel",
+  "symbol": "intc",
+  "name": "Intel",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/102176876/large/intcb.png?1788940550",
+  "tokenized_market_data": {
+   "current_price": 57.15,
+   "market_cap": 75943961,
+   "total_volume": 5576191,
+   "high_24h": 59.36,
+   "low_24h": 56.76,
+   "price_change_24h": -0.012954771174968016,
+   "price_change_percentage_24h": -0.02266,
+   "market_cap_change_24h": 1755347,
+   "market_cap_change_percentage_24h": 2.36606,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "nebius-group",
+  "symbol": "nbis",
+  "name": "Nebius Group",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/102174367/large/nbisb-bstocks.png?1783453205",
+  "tokenized_market_data": {
+   "current_price": 99.29,
+   "market_cap": 45081153,
+   "total_volume": 5685735,
+   "high_24h": 104.43,
+   "low_24h": 98.03,
+   "price_change_24h": 0.868774,
+   "price_change_percentage_24h": 0.88271,
+   "market_cap_change_24h": 382550,
+   "market_cap_change_percentage_24h": 0.85584,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "apple",
+  "symbol": "aapl",
+  "name": "Apple",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/55586/large/Ticker_AAPL__Company_Name_Apple_Inc.__size_200x200_2x.png?1746807196",
+  "tokenized_market_data": {
+   "current_price": 345.38,
+   "market_cap": 39686468,
+   "total_volume": 15264329,
+   "high_24h": 348.35,
+   "low_24h": 344.64,
+   "price_change_24h": -0.7381864629371648,
+   "price_change_percentage_24h": -0.21328,
+   "market_cap_change_24h": 2773574,
+   "market_cap_change_percentage_24h": 7.51384,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "sandisk",
+  "symbol": "sndk",
+  "name": "SanDisk",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/102172849/large/sndkx.png?1776231942",
+  "tokenized_market_data": {
+   "current_price": 98.93,
+   "market_cap": 39658567,
+   "total_volume": 25765728,
+   "high_24h": 107.72,
+   "low_24h": 98.58,
+   "price_change_24h": -4.67588685385239,
+   "price_change_percentage_24h": -4.51295,
+   "market_cap_change_24h": 201802,
+   "market_cap_change_percentage_24h": 0.51145,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "openai-pre-ipo",
+  "symbol": "openai",
+  "name": "OpenAI (Pre-IPO)",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/102173503/large/preopaireal.png?1779848125",
+  "tokenized_market_data": {
+   "current_price": 763.8,
+   "market_cap": 38188704,
+   "total_volume": 1259823,
+   "high_24h": 766.03,
+   "low_24h": 740.73,
+   "price_change_24h": 2.89,
+   "price_change_percentage_24h": 0.38007,
+   "market_cap_change_24h": 735868,
+   "market_cap_change_percentage_24h": 1.96479,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ },
+ {
+  "id": "meta-platforms",
+  "symbol": "meta",
+  "name": "Meta Platforms",
+  "asset_type": "stock",
+  "image": "https://coin-images.coingecko.com/coins/images/68645/large/metaon_160x160.png?1756156152",
+  "tokenized_market_data": {
+   "current_price": 622.44,
+   "market_cap": 38052700,
+   "total_volume": 16341128,
+   "high_24h": 627.16,
+   "low_24h": 618.04,
+   "price_change_24h": 3.66,
+   "price_change_percentage_24h": 0.59102,
+   "market_cap_change_24h": 325868,
+   "market_cap_change_percentage_24h": 0.86376,
+   "last_updated": "2026-12-07T06:36:10Z"
+  }
+ }
+]
