@@ -1,0 +1,143 @@
+import {
+  ApiError,
+  AssetDetailResponse,
+  CatalogResponse,
+  EtfResponse,
+  HealthResponse,
+  INSTALL_ID_HEADER,
+  RecapResponse,
+  ScanRequest,
+  ScanResponse,
+  WalletResponse,
+  type AssetType,
+  type ChartRange,
+  type Currency,
+} from '@moneta/shared'
+import { responses } from '@moneta/shared/fixtures'
+
+import { getInstallId } from './install-id'
+
+const baseUrl = process.env.EXPO_PUBLIC_PROXY_URL?.trim().replace(/\/+$/, '')
+export const isMockApi = !baseUrl
+
+export class MonetaApiError extends Error {
+  constructor(
+    message: string,
+    readonly retryable: boolean,
+    readonly status?: number,
+  ) {
+    super(message)
+    this.name = 'MonetaApiError'
+  }
+}
+
+type ResponseSchema<T> = { safeParse(value: unknown): { success: true; data: T } | { success: false } }
+type Params = Record<string, string | undefined>
+
+async function request<T>(
+  path: string,
+  schema: ResponseSchema<T>,
+  fixture: () => unknown,
+  options: { params?: Params; body?: ScanRequest; signal?: AbortSignal } = {},
+) {
+  let payload: unknown
+  if (baseUrl) {
+    const search = new URLSearchParams()
+    for (const [key, value] of Object.entries(options.params ?? {})) {
+      if (value !== undefined) search.set(key, value)
+    }
+    const query = search.toString()
+    const response = await fetch(`${baseUrl}${path}${query ? `?${query}` : ''}`, {
+      method: options.body ? 'POST' : 'GET',
+      headers: {
+        Accept: 'application/json',
+        [INSTALL_ID_HEADER]: getInstallId(),
+        ...(options.body ? { 'Content-Type': 'application/json' } : {}),
+      },
+      body: options.body ? JSON.stringify(options.body) : undefined,
+      signal: options.signal,
+    })
+    payload = await response.json().catch(() => undefined)
+
+    if (!response.ok) {
+      const result = ApiError.safeParse(payload)
+      if (result.success) {
+        throw new MonetaApiError(result.data.error.message, result.data.error.retryable, response.status)
+      }
+      throw new MonetaApiError(
+        `Moneta could not complete the request (${response.status}).`,
+        response.status === 429 || response.status >= 500,
+        response.status,
+      )
+    }
+  } else {
+    payload = fixture()
+  }
+
+  const parsed = schema.safeParse(payload)
+  if (!parsed.success) {
+    throw new MonetaApiError('Moneta received an invalid response.', false)
+  }
+  return parsed.data
+}
+
+export type CatalogParams = { type?: AssetType; currency?: Currency }
+export type AssetDetailParams = { range?: ChartRange; currency?: Currency }
+export type ScanInput = Omit<ScanRequest, 'currency'> & { currency?: Currency }
+
+function missingFixture() {
+  throw new MonetaApiError('No sample data is available for this asset.', false, 404)
+}
+
+export function getSampleScan() {
+  return ScanResponse.parse(responses.scan).data
+}
+
+export const monetaApi = {
+  health: (signal?: AbortSignal) => request('/health', HealthResponse, () => responses.health, { signal }),
+
+  catalog: ({ type, currency }: CatalogParams = {}, signal?: AbortSignal) =>
+    request(
+      '/catalog',
+      CatalogResponse,
+      () => ({
+        ...responses.catalog,
+        data: responses.catalog.data.filter((item) => !type || item.type === type),
+      }),
+      { params: { type, currency }, signal },
+    ),
+
+  scan: (input: ScanInput) => request('/scan', ScanResponse, () => responses.scan, { body: ScanRequest.parse(input) }),
+
+  asset: (id: string, { range, currency }: AssetDetailParams = {}, signal?: AbortSignal) =>
+    request(
+      `/assets/${encodeURIComponent(id)}`,
+      AssetDetailResponse,
+      () => (id === responses.assetNvidia.data.id ? responses.assetNvidia : missingFixture()),
+      { params: { range, currency }, signal },
+    ),
+
+  etf: (id: string, signal?: AbortSignal) =>
+    request(
+      `/etf/${encodeURIComponent(id)}`,
+      EtfResponse,
+      () => (id === responses.etfQqq.data.assetId ? responses.etfQqq : missingFixture()),
+      { signal },
+    ),
+
+  wallet: (address: string, currency?: Currency, signal?: AbortSignal) =>
+    request(
+      `/wallet/${encodeURIComponent(address)}`,
+      WalletResponse,
+      () => ({ ...responses.wallet, data: { ...responses.wallet.data, address } }),
+      { params: { currency }, signal },
+    ),
+
+  recap: (address: string, signal?: AbortSignal) =>
+    request(
+      `/recap/${encodeURIComponent(address)}`,
+      RecapResponse,
+      () => ({ ...responses.recap, data: { ...responses.recap.data, address } }),
+      { signal },
+    ),
+}

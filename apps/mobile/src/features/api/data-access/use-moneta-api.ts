@@ -1,0 +1,60 @@
+import type { Currency } from '@moneta/shared'
+import { useMutation, useQuery } from '@tanstack/react-query'
+
+import { monetaApi, MonetaApiError, type AssetDetailParams, type CatalogParams } from './moneta-api'
+
+function retry(failureCount: number, error: Error) {
+  return failureCount < 2 && (!(error instanceof MonetaApiError) || error.retryable)
+}
+
+export function useHealth() {
+  return useQuery({ queryKey: ['moneta', 'health'], queryFn: ({ signal }) => monetaApi.health(signal), retry })
+}
+
+export function useCatalog(params: CatalogParams = {}) {
+  return useQuery({
+    queryKey: ['moneta', 'catalog', params],
+    queryFn: ({ signal }) => monetaApi.catalog(params, signal),
+    retry,
+  })
+}
+
+export function useScan() {
+  return useMutation({ mutationFn: monetaApi.scan })
+}
+
+export function useAssetDetail(id: string, params: AssetDetailParams = {}) {
+  return useQuery({
+    queryKey: ['moneta', 'asset', id, params],
+    queryFn: ({ signal }) => monetaApi.asset(id, params, signal),
+    enabled: Boolean(id),
+    retry,
+  })
+}
+
+export function useEtf(id: string) {
+  return useQuery({
+    queryKey: ['moneta', 'etf', id],
+    queryFn: ({ signal }) => monetaApi.etf(id, signal),
+    enabled: Boolean(id),
+    retry,
+  })
+}
+
+export function useWalletSummary(address: string, currency?: Currency) {
+  return useQuery({
+    queryKey: ['moneta', 'wallet', address, currency],
+    queryFn: ({ signal }) => monetaApi.wallet(address, currency, signal),
+    enabled: Boolean(address),
+    retry,
+  })
+}
+
+export function useRecap(address: string) {
+  return useQuery({
+    queryKey: ['moneta', 'recap', address],
+    queryFn: ({ signal }) => monetaApi.recap(address, signal),
+    enabled: Boolean(address),
+    retry,
+  })
+}

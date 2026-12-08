@@ -4,13 +4,16 @@ import {
 } from '@/features/wallet/data-access/use-wallet-sign-and-send-transaction'
 import { ToolsUiActionCard } from '@/features/tools/ui/tools-ui-action-card'
 
-export function ToolsFeatureSignAndSendTransaction(props: UseWalletSignAndSendTransactionProps) {
+export function ToolsFeatureSignAndSendTransaction({
+  defaultText = 'Hello Solana!',
+  ...props
+}: UseWalletSignAndSendTransactionProps & { defaultText?: string }) {
   const { isPending, mutateAsync } = useWalletSignAndSendTransaction(props)
 
   return (
     <ToolsUiActionCard
       actionLabel="Sign and Send Transaction"
-      defaultText="Hello Solana!"
+      defaultText={defaultText}
       description="Create a memo transaction and submit it through the wallet."
       isLoading={isPending}
       onSubmit={async (text) => {
