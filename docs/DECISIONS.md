@@ -13,3 +13,4 @@
 | 8 Dec | App name **Moneta** — "Moneta — Own What You See"; Android package `app.moneta.own` | owner |
 | 8 Dec | Contract v1 in `packages/shared` (response envelope `{data, meta}`, catalog-only scan ids, install-id header) | coordinator |
 | 8 Dec | T3 (scan AI) halted; T4 eval photo list paused with it. Resume by 10 Dec to keep a real scan in the demo | owner |
+| 8 Dec | Scan feature (T3 + T5) built last, 12–13 Dec; Buy/Jar/Explore (T6–T8) move up to 10–11 Dec | owner |

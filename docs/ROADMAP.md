@@ -1,26 +1,29 @@
-# Development roadmap (single source for the schedule) — v1, 8 Dec 2026
+# Development roadmap (single source for the schedule) — v2, 8 Dec 2026 (scan moved to the end)
 
 Deadline: **15 Dec 23:59 UTC = 16 Dec 06:59 WIB**. Target: submit **15 Dec evening WIB** (leave the night as buffer).
 Agents: Coordinator = Claude (this chat) · Critical = Codex · Volume = Pi + `surplus/deepseek-v4.1-flash-1017`. Max 4 workers at once.
 Supersedes the Task DAG in `BUILD_PLAN.md`.
+
+> **v2 change (owner, 8 Dec): the scan feature (T3 + T5) is built last**, on 12–13 Dec, after Buy/Jar/Explore. Prep that costs nothing (the T4 eval photo list, the vision key) should be ready by 11 Dec so T3 can start immediately. Risk: the demo's opening feature has the least buffer — if T3 misses precision@3 ≥ 0.8 by 13 Dec noon, fall back to the best model reached and narrow the demo to scenes it handles well.
 
 ```mermaid
 gantt
   dateFormat YYYY-MM-DD
   axisFormat %d %b
   section Phase 0 Setup
-  Repo, template, contract, specs, agent rules :p0, 2026-12-08, 1d
+  Repo, template, contract, specs, agent rules :done, p0, 2026-12-08, 1d
   D1 Design system + key screens (Figma)      :p0d, 2026-12-08, 2d
   section Phase 1 Foundations
-  T1 App shell + wallet (Codex)               :t1, 2026-12-09, 2d
-  T3 Scan AI + matcher + eval (Codex)         :t3, 2026-12-09, 2d
-  T2 Proxy core (Pi)                          :t2, 2026-12-09, 2d
-  T4 Data builders + aliases (Pi)             :t4, 2026-12-09, 1d
-  section Phase 2 Features
-  T5 Scan flow                                :t5, 2026-12-11, 2d
-  T6 Buy + Demo mode (Codex)                  :t6, 2026-12-11, 2d
-  T7 Jar + weekly save                        :t7, 2026-12-11, 2d
-  T8 Explore + ETF detail (Pi)                :t8, 2026-12-11, 2d
+  T1 App shell + wallet (Codex)               :t1, 2026-12-08, 2d
+  T2 Proxy core (Pi)                          :t2, 2026-12-08, 2d
+  T4 Data builders + aliases (Pi)             :t4, 2026-12-08, 2d
+  section Phase 2a Features
+  T6 Buy + Demo mode (Codex)                  :t6, 2026-12-10, 2d
+  T7 Jar + weekly save                        :t7, 2026-12-10, 2d
+  T8 Explore + ETF detail (Pi)                :t8, 2026-12-10, 2d
+  section Phase 2b Scan (last)
+  T3 Scan AI + eval (Codex)                   :t3, 2026-12-12, 1d
+  T5 Scan flow UI                             :t5, 2026-12-12, 2d
   section Phase 3 Harden
   Integration, reviews, security              :p3, 2026-12-13, 1d
   section Phase 4 Ship
