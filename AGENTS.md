@@ -5,7 +5,7 @@ Hackathon: Long Tail (Coingecko API × Solana), **Seeker Mobile Apps** track. De
 
 ## Read before you start
 1. Your Task spec (`docs/specs/T<n>.md`) — it is the scope. Don't do work outside it.
-2. `docs/SYSTEM_DESIGN.md` — architecture, data model, flows, stack.
+2. `docs/SYSTEM_DESIGN.md` — architecture, data model, flows, stack. UI work also reads `docs/DESIGN.md` and **`docs/ANTI_SLOP.md`** (run its pre-flight before reporting).
 3. `packages/shared/src/schemas.ts` — the API contract (v1). Fixtures in `packages/shared/src/fixtures.ts`.
 4. `docs/tracks/long-tail-seeker-mobile-apps-with-coingecko-data.md` — the official track rules.
 
