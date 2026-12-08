@@ -24,7 +24,7 @@ $ npx vitest run packages/shared      # contract untouched, still green
       Tests  8 passed (8)
 
 $ npx wrangler deploy --dry-run --outdir /tmp/wrangler-out
-Total Upload: 890.21 KiB / gzip: 151.17 KiB
+Total Upload: 891.73 KiB / gzip: 151.55 KiB
 Your Worker has access to the following bindings:
 env.RATE_LIMIT (REPLACE_WITH_RATE_LIMIT_KV_ID)       KV Namespace
 env.ENVIRONMENT ("production")                       Environment Variable
