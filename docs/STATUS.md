@@ -8,7 +8,7 @@ Updated: 8 Dec 2026. Orca run `run_1aa35249ef7e`; worktrees under `C:/Users/nabo
 | D1 design and Android theme v2 | Codex | Penpot import and Android theme implemented on the D1 branch. Reviewed at `f09717a`. | nabotz/d1-moneta-theme | `docs/evidence/D1/` on the branch. Light, Dark and System modes rechecked on Android. | Native tabs and loading skeletons are still open. See the D1 review below. |
 | T1 app shell + wallet | Codex → Pi review | ✅ **merged** into `main` at `013c64b`. **G2 passed.** Moneta stays on the Seeker track. | nabotz/t1-app-shell | [Devnet memo and Fake Wallet screenshots](evidence/T1/README.md), signature `4E5kAW…bFxoYR`, slot `530818877`. See the main verification below. | — |
 | T1 follow-up F1, F5 and F6 | Pi → Codex review | ✅ **merged** into `main` at `55c8c90`. | nabotz/t1-follow-up | [Review, checks and Android screenshots](evidence/T1/follow-up.md) | — |
-| T2 proxy core | Pi / DeepSeek → Codex review | ✅ **merged** (a575df6): 115 tests green on main; Coingecko wallet balances omit the xStocks multiplier → Worker applies it | nabotz/t2-proxy | docs/evidence/T2/review.md | deploy: Cloudflare account + KV namespace (owner) |
+| T2 proxy core | Pi / DeepSeek → Codex review | ✅ **merged** (`a575df6`) and deployed to [workers.dev](https://moneta-proxy.kelavosy.workers.dev). | nabotz/t2-proxy | [Review](evidence/T2/review.md) and [live health check](https://moneta-proxy.kelavosy.workers.dev/health). | KV writes are the Free plan constraint. See the deployment notes below. |
 | T3 scan AI + eval | Codex | ⏹ **moved to the end (owner, 8 Dec)** — runs 12–13 Dec with T5 | t3-scan | — | owner decision · dedicated Surplus key for vision |
 | T4 data builders | Pi / DeepSeek → Codex review | ✅ **merged** (3d09192): live catalog 1,092 assets, 783 Solana listings, 52 buyable; 33 tests | nabotz/t4-data | docs/evidence/T4/REVIEW.md | ETF profiles need Alpha Vantage key; eval photo files not downloaded yet |
 
@@ -25,6 +25,13 @@ Checked `main` at `c7cce34`, which adds the handoff and decisions after merge `0
 | Mobile `npm run format:check` | Initially flagged `app.json` and a CRLF copy of `package.json`. Passed for the integrated follow-up after formatting `app.json` and normalizing the local `package.json` to LF. |
 
 The wallet evidence is from T1's devnet run. This check covers tests, types, lint and formatting on merged source.
+
+## T2 first production deployment
+
+Deployed the proxy from `main` in Cloudflare Worker version `7db4af8d-bbf6-475b-b279-a062b4bb56fa`. Wrangler bound the production `RATE_LIMIT` namespace configured in `aab7c30`. Confirmed `COINGECKO_API_KEY` is present before and after deploy by listing binding names. The live `/health` returned HTTP 200 with `ok: true`, Worker `0.1.0`, and contract `1.0.0`.
+
+- Each request passing a rate-limit check attempts one KV write per subject. A typical mobile request has two subjects (install ID and IP), and `/health` also goes through the middleware. At two successful writes per request, the 1,000 daily writes on the Free plan cover about 500 requests if nothing else consumes the quota. KV operation errors fail open, so requests can continue while quota counters stop advancing. [Cloudflare KV pricing](https://developers.cloudflare.com/kv/platform/pricing/)
+- `SOLANA_RPC_URL` is an optional Worker override for the Token-2022 multiplier lookup used by `/wallet`. The deploy uses `https://solana-rpc.publicnode.com` from `apps/proxy/src/solana.ts` as the default. A custom RPC URL with credentials belongs in a Worker secret.
 
 ## T1 follow-up result
 
@@ -52,5 +59,5 @@ The D1 branch stays separate while the native tab bar and loading states are ope
 - [x] Emulator and Fake Wallet ready for T1's G2 sign-and-send check
 - [ ] 2nd Surplus API key for the proxy/vision (put it in `.env` as `VISION_API_KEY`)
 - [ ] Alpha Vantage free key (`.env` → `ALPHAVANTAGE_API_KEY`)
-- [ ] Cloudflare account and KV namespace for the proxy deploy
+- [x] Cloudflare account, `RATE_LIMIT` KV namespaces and `COINGECKO_API_KEY` ready for the first proxy deploy
 - [x] Approve the v2 design direction (gate G1)
