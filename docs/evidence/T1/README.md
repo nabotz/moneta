@@ -58,7 +58,14 @@ BUILD SUCCESSFUL in 3m 14s
 - The Settings header icon opens the theme and cluster screen. Devnet is active on a fresh install.
 - [Fake Wallet connection approval](fake-wallet-connect.png) shows Moneta requesting authorization on devnet.
 
-Fake Wallet 2.2.0 authorized Moneta on devnet. The memo action reached the fee check and reported `Not enough SOL to pay transaction fees on this cluster.` The persistent test wallet has zero confirmed lamports, and the public RPC returned HTTP 410 for `requestAirdrop`. Signing approval, memo success, and an on-chain signature are pending test-wallet funding. [Solana RPC documentation](https://solana.com/developers/docs/rpc/http/requestairdrop)
+## Wallet signing
+
+- [Fake Wallet message approval](fake-wallet-sign-message.png) covers `Moneta T1 sign-only message`. The template action returned `Message signed` after approval.
+- [Fake Wallet memo approval](fake-wallet-sign-memo.png) covers `Moneta T1 sign-only memo`. The template action returned `Transaction signed`, and devnet `getSignatureStatuses` returned `null` for its signature.
+
+The sign-only checks mounted the existing template actions in a scratch copy. The scratch copy temporarily omitted the template's balance preflight for signing the memo without broadcasting it. The app branch retains the fee check in the sign-and-send action.
+
+The sign-and-send action reached its fee check and reported `Not enough SOL to pay transaction fees on this cluster.` The persistent Fake Wallet test account had zero confirmed lamports, and the public RPC returned HTTP 410 for `requestAirdrop`. Sign-and-send approval, memo submission, and an on-chain signature are pending test-wallet funding. [Solana RPC documentation](https://solana.com/developers/docs/rpc/http/requestairdrop)
 
 ## Sample data
 
