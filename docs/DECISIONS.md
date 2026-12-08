@@ -25,3 +25,5 @@
 | 8 Dec | T2 review changes the missing-KV behavior. Local development can run without KV. Production data routes require the binding and health remains available for diagnostics | T2 review (Codex) |
 | 8 Dec | T2 review accepts build-time embedding. Wrangler runs the embed script, the catalog falls back to shared fixtures and an absent ETF profile returns `not_found` | T2 review (Codex) |
 | 8 Dec | `/wallet` applies the effective Token-2022 mint multiplier in the proxy. CoinGecko wallet balances include mint decimals and omit the multiplier. Wallet monetary fields stay in USD per contract v1 | T2 review (Codex) |
+| 8 Dec | Design v1 rejected; **v2 "Tags on the world"** approved: photo with pinned company tags as the one bold element, white + cool grays, ink text, gold graphics-only accent, Roboto, lists not cards, native tab bar, Solana gradient used once (Confirmed). Supersedes the 8 Dec color/ivory/Fraunces decision | owner |
+| 8 Dec | Gate G2 passed: MWA connect + sign-and-send verified on emulator (devnet). Stay on Seeker track | coordinator |

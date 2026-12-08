@@ -1,55 +1,55 @@
-# Moneta design (D1)
+# Moneta design — v2 "Tags on the world" (approved direction, 8 Dec)
 
-Figma: https://www.figma.com/design/hAlmL1zZ1Ap1lbz4BjSCn8 — pages **Foundations**, **Components**, **Screens**.
-Status: built 8 Dec, waiting for owner approval (gate G1). Builders implement screens from these mockups and the tokens below — no ad-hoc styling.
+Figma: https://www.figma.com/design/hAlmL1zZ1Ap1lbz4BjSCn8 — page **"v2 Design"** (v2 components top row, v2 screens below). v1 stays on the other pages for comparison only; **do not implement v1**.
+Every UI change is checked against `docs/ANTI_SLOP.md` before it's reported.
 
-## Direction
-Clean & calm finance app. Identity = **ink + antique gold on ivory** (Moneta = the Roman mint → coins). The **official Solana gradient** appears only on blockchain moments: Connect wallet, "On Solana" / "Seeker verified" badges, the wallet chip, and "Confirmed on Solana". Green/red are reserved for price changes.
+## The one bold move
+The user's own photo is the interface. Results pin each listed company onto the object it belongs to (gold pin + ink ticker tag), then a plain list explains them. The only orchestrated motion in the app: tags appear one by one after the shot. Everything else stays quiet and native.
 
-## Color tokens (light · dark)
+## Color (light · dark)
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| bg/canvas | `#FAF8F3` | `#0E1424` | screen background |
-| bg/surface | `#FFFFFF` | `#16203A` | cards, tab bar, action bar |
-| bg/subtle | `#F1EDE3` | `#1C2846` | chips, search, tracks, logo circles |
-| bg/camera | `#0B1020` | `#0B1020` | scan screen |
-| text/primary | `#14213D` | `#F4F1EA` | |
-| text/secondary | `#5B6478` | `#A8B0C2` | meta, captions |
-| text/inverse | `#FAF8F3` | `#14213D` | text on camera/ink |
-| action/primary | `#14213D` | `#C8A24A` | primary button bg, active chip |
-| action/on-primary | `#FAF8F3` | `#14213D` | primary button text |
-| brand/ink | `#14213D` | `#E8E4D8` | |
-| brand/gold | `#C8A24A` | `#D4B25E` | viewfinder, shutter ring, bars, active tab icon |
-| brand/gold-subtle | `#F3EAD3` | `#3A3220` | relation chips, "this week's pick", warnings |
-| border/default | `#E6E1D6` | `#26324F` | card borders, dividers |
-| status/up | `#12A150` | `#2BC46B` | price up (numbers only) |
-| status/down | `#E5484D` | `#FF6B6F` | price down (numbers only) |
-| status/warning | `#B7791F` | `#E0A84A` | leveraged-ETF badge text |
-| solana/purple → solana/green | `#9945FF` → `#14F195` | same | gradient at 135°, chain moments only; text on it `#0B1020` |
+| bg/base | `#FFFFFF` | `#0C0F14` | screens |
+| bg/sunken | `#F4F5F7` | `#151A21` | search field, bar tracks |
+| line/hairline | `#E3E6EA` | `#252C35` | 1 px list separators, tab bar top line |
+| text/primary | `#14213D` | `#F3F5F7` | text, filled button bg, active tab, chart line |
+| text/secondary | `#5A6472` | `#A3ADB9` | meta, inactive tabs (AA on base) |
+| action/on-primary | `#FFFFFF` | `#0C0F14` | filled button text, tag text |
+| accent/gold | `#C8A24A` | `#D4B25E` | **graphics only**: tag pins, mix bars, chart end dot, wordmark coin, warning icon. Never body text. |
+| status/up / down | `#0F8A45` / `#D23B40` | `#3CCB7F` / `#FF6B6F` | price changes only (AA-safe) |
+| Solana gradient | `#9945FF → #14F195` | same | **exactly once**: the 2 px rule on the "Confirmed" receipt |
 
-## Typography (Google Fonts: Fraunces, Inter)
-| Style | Font | Size/line | Use |
-|---|---|---|---|
-| Display | Fraunces SemiBold | 32/38, −0.5 | marketing / empty states |
-| Title | Fraunces SemiBold | 22/28, −0.2 | screen titles, wordmark "Moneta" |
-| Number/XL | Inter Semi Bold | 36/40, −1 | prices, Jar total |
-| Heading | Inter Semi Bold | 17/22 | section titles |
-| Body | Inter Regular | 15/22 | |
-| Body/Strong | Inter Semi Bold | 15/22 | names, values, button labels |
-| Label | Inter Medium | 13/18 | chips, changes |
-| Caption | Inter Medium | 12/16, +0.1 | meta, attribution |
-Expo: `@expo-google-fonts/fraunces`, `@expo-google-fonts/inter`.
+## Type
+Android system font **Roboto** (React Native default; no custom font loading). Personality comes from scale jumps, not typefaces.
+| Style | Spec | Use |
+|---|---|---|
+| Hero | Medium 48/52, −1 | price on asset detail, Jar total |
+| Title | Medium 22/28 | screen titles, statements |
+| Body | Regular 16/24 | sentences, list values |
+| Body strong | Medium 16/24 | names, prices in lists, button labels |
+| Label | Medium 14/20, +0.1 | changes, reasons, tabs |
+| Caption | Regular 12/16, +0.2 | sources ("Coingecko, 2 days ago"), attribution, tab labels |
+| Tag | Medium 12/16, +0.3 | ticker on photo tags |
+Use `fontVariant: ['tabular-nums']` on every amount.
 
-## Spacing & radius
-Space 4 · 8 · 12 · 16 · 20 · 24 · 32 · 40. Screen padding 16. Radius sm 8 · md 12 · lg 16 (cards) · xl 24 · pill 999 (buttons, chips, badges). Tab bar 76 high with a 60 px centre Scan button (ink, soft shadow).
+## Shape & spacing
+Screen padding 16. Lists: rows 12–14 px vertical padding, 1 px hairline bottom. Radius: 12 (buttons, search, photo), 6 (tags), 2 (bars). No cards on any v2 screen; no shadows except none. Buttons: Filled (ink, full width in a footer with a hairline top) and Text (no background).
 
-## Components (Figma → code)
-Button (Primary · Secondary · Solana) · Badge (OnSolana · NotOnSolana · Leveraged · Relation) · AssetLogo (initials circle) · AssetRow · CompanyCard (scan result: logo, name, ticker + relation, "why" sentence, price/change, On Solana badge, Add) · InsightItem ("why it moved") · AllocationRow (name, % vs target, gold bar) · TabBar (Active = Scan · Explore · Jar) · Attribution ("Data by CoinGecko API") · Icons (Lucide: scan, compass, chevron-left, search, image, shield, check; custom jar).
+## Components (Figma `v2/*`)
+Tag (pin + ticker) · Button (Filled · Text) · CompanyRow (name, reason sentence, price, change) · MixRow (name, "31%, aiming for 40%", 4 px gold bar) · TabBar (native style: Scan · Explore · Jar, icon + label, no FAB) · Attribution · Icons: Material Icons (back, search, explore, crop-free as Scan, photo library, warning, open-in-new) + a custom jar.
 
-## Screens
-01 Scan (dark camera, gold viewfinder, shutter, gallery, last scan) · 02 Results "Behind this photo" · 03 Asset detail (price, 7D/30D/1Y chart, On Solana + issuer, why it moved, holders + freeze note, Buy $5 / Add to Jar) · 04 Jar (total, this week's pick + Save $5 now, your mix, why your Jar moved) · 05 Explore / ETF (search, Stocks/ETFs/Gold, QQQ what's inside + sectors, leveraged warning) · 06 Confirmed (Solana gradient success, receipt rows, Done / View on Solana explorer).
+## Screens (v2)
+01 Scan — full-bleed camera, small "moneta" wordmark with gold coin, translucent control band ("Point at something you use", gallery, shutter), native tab bar.
+02 Behind this photo — photo with AAPL / KO / NKE tags, "3 listed companies, all buyable on Solana", plain rows, footer button "Add 3 companies to your Jar", attribution.
+03 Asset (Apple) — hero price, "Up $7.15 (2.1%) this week", frameless chart with gold end dot, 1W/1M/1Y underline tabs, "Why it moved" as sourced lines, "About this token" facts (token, holders on Solana, issuer controls), footer "Buy $5 of Apple" + "Add to Jar".
+04 Jar — hero total, next save as a sentence + "Save $5 now", "Your mix" bars, "This week" plain notes, tab bar.
+05 Explore — search, Stocks/ETFs/Gold underline tabs, QQQ: price, one-line description, largest holdings bars, fee + yield, leverage note with warning icon.
+06 Confirmed — the user's photo with the bought tag, "You now own 0.0144 Apple", "Saved $5 at $347.51 a share.", the single Solana gradient rule, receipt rows, Done / View on Solana explorer.
 
-## Notes for builders
-- Figma Starter allows one variable mode → dark values live in each variable's description and in the table above; implement both in `src/theme/`.
-- Every screen showing Coingecko data ends with the Attribution line.
-- Photos in the mockups are placeholders; no Figma AI credits were used.
+## Copy rules (from ANTI_SLOP)
+Sentence case, plain verbs, no em dashes, no middle-dot meta strings, no ALL CAPS labels, CTA = verb + object, insights shown as "Coingecko, 2 days ago".
+
+## Known Figma issues (not design decisions)
+- v2 TabBar icons render as filled squares in the mockups (icon frame got tinted); in code, tint only the glyph. The Figma Starter plan's MCP call limit was reached on 8 Dec before the fix — fix by hand in Figma or ignore.
+- Figma Starter: one variable mode (dark values are in descriptions and above) and 3 pages max.
+- Mock prices for KO/NKE are placeholders. Photo generated with Figma AI (1 image).
