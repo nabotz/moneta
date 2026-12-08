@@ -27,3 +27,6 @@
 | 8 Dec | `/wallet` applies the effective Token-2022 mint multiplier in the proxy. CoinGecko wallet balances include mint decimals and omit the multiplier. Wallet monetary fields stay in USD per contract v1 | T2 review (Codex) |
 | 8 Dec | Design v1 rejected; **v2 "Tags on the world"** approved: photo with pinned company tags as the one bold element, white + cool grays, ink text, gold graphics-only accent, Roboto, lists not cards, native tab bar, Solana gradient used once (Confirmed). Supersedes the 8 Dec color/ivory/Fraunces decision | owner |
 | 8 Dec | Gate G2 passed: MWA connect + sign-and-send verified on emulator (devnet). Stay on Seeker track | coordinator |
+| 8 Dec | T1 (app shell + wallet) merged to main after Pi checklist review (9/9 pass, low findings F1-F6 in docs/HANDOFF.md) | coordinator |
+| 8 Dec | Design tool moves from Figma to **Penpot** (open source, official MCP). Figma Starter MCP quota exhausted; Figma v2 file kept as reference; docs/DESIGN.md stays the source of truth | owner |
+| 8 Dec | Coordinator role moves from Claude to **Codex** (Claude usage limit). Handoff in docs/HANDOFF.md | owner |
