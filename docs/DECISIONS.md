@@ -41,3 +41,4 @@
 | 9 Dec | D1 uses Expo Router native tabs and keeps Scan at the center with one native stack per tab. Explore and Jar use static loading skeletons that match their content. | coordinator |
 | 9 Dec | Start Phase 2a as soon as D1 lands. Assign T6 to Codex, split T7 logic and UI between Codex and Pi, and assign T8 to Pi with Codex review. Keep at most four active workers. | owner |
 | 9 Dec | T6 uses Jupiter Swap V2 Build and MWA for mainnet execution. The prototype uses Jupiter's keyless tier and retains a separate devnet Demo mode. | coordinator |
+| 9 Dec | Approve the Expo SDK 58-compatible `expo-notifications` dependency for T7's weekly local reminders and the rebuilt Android development client on the test emulator. | owner |
