@@ -5,12 +5,15 @@ Updated: 9 Dec 2026. Orca run `run_1aa35249ef7e`; worktrees under `C:/Users/nabo
 | Task | Agent | State | Branch | Evidence | Blockers |
 |---|---|---|---|---|---|
 | T0 repo, template, contract v1, specs, agent rules | Coordinator | ✅ done | main | contract tests 8/8, `tsc` clean | — |
-| D1 design and Android theme v2 | Codex | Penpot import and Android theme implemented on the D1 branch. Reviewed at `f09717a`. | nabotz/d1-moneta-theme | `docs/evidence/D1/` on the branch. Light, Dark and System modes rechecked on Android. | Native tabs and loading skeletons are still open. See the D1 review below. |
+| D1 design and Android theme v2 | Codex → Pi | ✅ **merged** at `d895366`. Native tabs and loading skeletons reviewed by Pi. | nabotz/d1-moneta-theme | [Android evidence](evidence/D1/README.md). Penpot archive committed at `518ff3d`. | — |
 | T1 app shell + wallet | Codex → Pi review | ✅ **merged** into `main` at `013c64b`. **G2 passed.** Moneta stays on the Seeker track. | nabotz/t1-app-shell | [Devnet memo and Fake Wallet screenshots](evidence/T1/README.md), signature `4E5kAW…bFxoYR`, slot `530818877`. See the main verification below. | — |
 | T1 follow-up F1, F5 and F6 | Pi → Codex review | ✅ **merged** into `main` at `55c8c90`. | nabotz/t1-follow-up | [Review, checks and Android screenshots](evidence/T1/follow-up.md) | — |
 | T2 proxy core | Pi / DeepSeek → Codex review | ✅ **merged** (`a575df6`) and deployed to [workers.dev](https://moneta-proxy.kelavosy.workers.dev). | nabotz/t2-proxy | [Review](evidence/T2/review.md) and [live health check](https://moneta-proxy.kelavosy.workers.dev/health). | KV writes are the Free plan constraint. See the deployment notes below. |
 | T3 scan AI + eval | Codex | Scheduled for 12–13 Dec with T5. Uses Gemini Flash-Lite on the Gemini API free tier. | t3-scan | [T3 spec](specs/T3-scan-ai.md) and [scan privacy note](../README.md#scan-privacy) | Google AI Studio key and Worker vision bindings at T3 kickoff. |
 | T4 data builders | Pi / DeepSeek → Codex review | ✅ **merged** (3d09192): live catalog 1,092 assets, 783 Solana listings, 52 buyable; 33 tests | nabotz/t4-data | docs/evidence/T4/REVIEW.md | ETF profiles need Alpha Vantage key; eval photo files not downloaded yet |
+| T6 Buy + Demo mode | Codex | Ready after D1. | t6-buy-demo | [Spec](specs/T6-buy-demo.md) | Mainnet verification trade needs owner approval when ready. |
+| T7 Jar weekly save | Codex logic + Pi UI | Both lanes ready after D1. | t7-jar-logic, t7-jar-ui | [Spec](specs/T7-jar-weekly-save.md) | Owner approval pending for local notification dependency and dev-client installation. |
+| T8 Explore, ETF detail and custom basket | Pi → Codex review | Ready after D1. | t8-explore-etf | [Spec](specs/T8-explore-etf-basket.md) | — |
 
 ## Main verification after T1
 
@@ -45,14 +48,9 @@ F2 stays with T5 (`useScan`). F3 remains open for moving install ID initializati
 
 ## D1 theme v2 review
 
-Reviewed `nabotz/d1-moneta-theme` at `f09717a`. Repo Vitest passed all 115 tests. Mobile typecheck and lint exited `0`. On the API 36 emulator, the installed dev client showed `#FFFFFF` in Light and `#0C0F14` in Dark. With System selected, Android night mode switched the app between both colors. Restored the original Android setting. The branch screenshots show the correct tab glyphs and CoinGecko attribution on the three fixture screens. All six imported Penpot boards appear in the branch evidence.
+Pi reviewed code at `60683bd` in dispatch `ctx_b2842083d319` and found no merge blocker. The Android evidence at `51e0a5a` shows Explore, Scan and Jar in native tabs with the requested glyph tint. Scan is the default and Android Back returns to it. Settings and Light/Dark were verified, and the theme's System mode was verified in the first D1 pass. Explore and Jar now use static skeletons for their initial loading state. All 115 Vitest tests passed. Mobile typecheck, lint and format passed. No dependencies changed.
 
-- **Native tabs.** The tab layout imports `expo-router/js-tabs`. The glyph tint works, and the existing tab order is intact. The native tab bar called for in the handoff is still pending.
-- **Loading states.** Explore and Jar still render text-only loading states (`Loading catalog…` and `Loading holdings…`). Add the content skeletons called for by the v2 pre-flight.
-- **Android navigation bar.** With explicit Dark selected under Android Light, the three-button system bar remains light (`#E7E7E8`). The app background is dark (`#0C0F14`). Check the system bar as part of native chrome QA.
-- **Asset board.** The mockup shows CoinGecko quotes and insights. Add the full `Data by CoinGecko API` line to the asset-detail design before implementing the screen.
-
-The D1 branch stays separate while the native tab bar and loading states are open. A trial merge identified conflicts in Explore, Scan, the wallet account and `docs/DECISIONS.md`. Preserve the reviewed F1 and F5 changes and reconcile the F6 copy with the D1 layouts during integration.
+F1 and F5 remain intact, and F6 copy works with the D1 list layouts. Pi noted that the skeleton fill is subtle and the Settings Cluster screen still uses some template colors. The Android three-button bar follows the system theme, and T8 will include the full CoinGecko attribution on asset details. [D1 evidence](evidence/D1/README.md) · [Editable Penpot archive](<design/Moneta — D1 Design System & Key Screens.penpot>)
 
 ## T3 Worker configuration
 
