@@ -1,0 +1,31 @@
+/**
+ * Typed environment of the Moneta proxy Worker.
+ *
+ * Secrets (`COINGECKO_API_KEY`, `VISION_*`) are **Worker secrets** set by the coordinator with
+ * `wrangler secret put` — they are never in `wrangler.toml`, never in git and never returned to
+ * a client. `wrangler.toml` only declares the KV binding below.
+ */
+
+/** The slice of a Workers KV namespace we use (lets tests pass a plain in-memory object). */
+export interface KvLike {
+  get(key: string): Promise<string | null>;
+  put(key: string, value: string, options?: { expirationTtl?: number }): Promise<void>;
+}
+
+export interface Env {
+  /** Coingecko Pro API key. Missing => every upstream call fails with `ConfigError`. */
+  COINGECKO_API_KEY?: string;
+  /** Vision model credentials — used by `src/scan/**` (T3), unused by T2 routes. */
+  VISION_API_KEY?: string;
+  VISION_BASE_URL?: string;
+  VISION_MODEL?: string;
+  /** Rate-limit counters (KVs are eventually consistent; that is fine for abuse control). */
+  RATE_LIMIT?: KvLike;
+  /** Set by Wrangler; useful in logs. */
+  ENVIRONMENT?: string;
+}
+
+/** Hono context variables: one `ProxyServices` bundle per request. */
+export interface Variables {
+  services: import('./deps').ProxyServices;
+}
