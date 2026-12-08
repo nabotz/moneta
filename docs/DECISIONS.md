@@ -12,3 +12,4 @@
 | 7 Dec | Template `expo-kit-wallet`; stack per `docs/SYSTEM_DESIGN.md` §3 | coordinator |
 | 8 Dec | App name **Moneta** — "Moneta — Own What You See"; Android package `app.moneta.own` | owner |
 | 8 Dec | Contract v1 in `packages/shared` (response envelope `{data, meta}`, catalog-only scan ids, install-id header) | coordinator |
+| 8 Dec | T3 (scan AI) halted; T4 eval photo list paused with it. Resume by 10 Dec to keep a real scan in the demo | owner |
