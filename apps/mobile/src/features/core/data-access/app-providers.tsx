@@ -6,13 +6,15 @@ import { View } from 'react-native'
 import { GestureHandlerRootView } from 'react-native-gesture-handler'
 import type { PropsWithChildren, ReactNode } from 'react'
 
+import { getInstallId } from '@/features/api/data-access/install-id'
 import { ClusterProvider, useAppCluster } from '@/features/cluster/data-access/cluster-provider'
 import { createClusterProps } from '@/features/cluster/data-access/create-cluster-props'
 import { ShellUiThemeStatusBar } from '@/features/shell/ui/shell-ui-theme-status-bar'
 
-const identity: AppIdentity = { name: 'Mobile', uri: 'mobile://mobile' }
+const identity: AppIdentity = { name: 'Moneta', uri: 'moneta://moneta' }
 const queryClient = new QueryClient()
 const clusterConfig = createClusterProps()
+getInstallId()
 
 export function AppProviders({ children }: { children: ReactNode }) {
   return (
