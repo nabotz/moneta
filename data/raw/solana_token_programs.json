@@ -1,0 +1,30 @@
+{
+ "14W1itEkV7k1W819mLSknFTaMmkCtPokbF2tRkPUondo": {
+  "program": "token-2022",
+  "decimals": 9
+ },
+ "AymATz4TCL9sWNEEV9Kvyz45CHVhDZ6kUgjTJPzLpU9P": {
+  "program": "spl-token",
+  "decimals": 6
+ },
+ "DRAMjSWR7HRfJKjRkvQWYL2bcaejaVhuxEcjf4pAY4Cw": {
+  "program": "token-2022",
+  "decimals": 6
+ },
+ "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": {
+  "program": "token-2022",
+  "decimals": 6
+ },
+ "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH": {
+  "program": "token-2022",
+  "decimals": 6
+ },
+ "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8": {
+  "program": "token-2022",
+  "decimals": 8
+ },
+ "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+  "program": "token-2022",
+  "decimals": 8
+ }
+}

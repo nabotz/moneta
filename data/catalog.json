@@ -1,0 +1,6847 @@
+[
+ {
+  "id": "1-800-flowers-com",
+  "symbol": "FLWS",
+  "name": "1-800-Flowers.Com",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "2x-bitcoin-strategy-etf",
+  "symbol": "BITX",
+  "name": "2x Bitcoin Strategy ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "2x-ether-etf",
+  "symbol": "ETHU",
+  "name": "2x Ether ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "aaon",
+  "symbol": "AAON",
+  "name": "AAON",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "ab-ultra-short-income-etf",
+  "symbol": "YEAR",
+  "name": "AB Ultra Short Income ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "abbott",
+  "symbol": "ABT",
+  "name": "Abbott",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "abbvie",
+  "symbol": "ABBV",
+  "name": "AbbVie",
+  "type": "stock",
+  "aliases": [
+   "AbbVie"
+  ],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "abcellera-biologics",
+  "symbol": "ABCL",
+  "name": "Abcellera Biologics",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "abrdn-physical-palladium-shares-etf",
+  "symbol": "PALL",
+  "name": "abrdn Physical Palladium Shares ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "abrdn-physical-platinum-shares-etf",
+  "symbol": "PPLT",
+  "name": "abrdn Physical Platinum Shares ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "abrdn-physical-precious-metals-basket-shares-etf",
+  "symbol": "GLTR",
+  "name": "abrdn Physical Precious Metals Basket Shares ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "abrdn-physical-silver-etf",
+  "symbol": "SIVR",
+  "name": "abrdn Physical Silver ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "accenture",
+  "symbol": "ACN",
+  "name": "Accenture",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "adecoagro",
+  "symbol": "AGRO",
+  "name": "Adecoagro",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "adobe",
+  "symbol": "ADBE",
+  "name": "Adobe",
+  "type": "stock",
+  "aliases": [
+   "Adobe",
+   "Lightroom",
+   "Photoshop"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "advanced-energy-industries",
+  "symbol": "AEIS",
+  "name": "Advanced Energy Industries",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "aehr-test-systems",
+  "symbol": "AEHR",
+  "name": "Aehr Test Systems",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "aerovironment",
+  "symbol": "AVAV",
+  "name": "AeroVironment",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "agnc-investment-corp",
+  "symbol": "AGNC",
+  "name": "AGNC Investment Corp.",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "agnico-eagle",
+  "symbol": "AEM",
+  "name": "Agnico Eagle",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "airbnb",
+  "symbol": "ABNB",
+  "name": "Airbnb",
+  "type": "stock",
+  "aliases": [
+   "Airbnb"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "akamai-technologies",
+  "symbol": "AKAM",
+  "name": "Akamai Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "albemarle",
+  "symbol": "ALB",
+  "name": "Albemarle",
+  "type": "stock",
+  "aliases": [
+   "Albemarle"
+  ],
+  "solana": null,
+  "sector": "Materials"
+ },
+ {
+  "id": "alibaba",
+  "symbol": "BABA",
+  "name": "Alibaba - ADR",
+  "type": "stock",
+  "aliases": [
+   "Alibaba",
+   "Taobao"
+  ],
+  "solana": null
+ },
+ {
+  "id": "alnylam-pharmaceuticals",
+  "symbol": "ALNY",
+  "name": "Alnylam Pharmaceuticals",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "alpha-architect-1-3-month-box-etf",
+  "symbol": "BOXX",
+  "name": "Alpha Architect 1-3 Month Box ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "alphabet-class-a",
+  "symbol": "GOOGL",
+  "name": "Alphabet Class A",
+  "type": "stock",
+  "aliases": [
+   "Android",
+   "Chrome",
+   "Gemini",
+   "Google",
+   "Google Pixel",
+   "Pixel",
+   "Waymo",
+   "YouTube"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "alphabet-class-c",
+  "symbol": "GOOG",
+  "name": "Alphabet Class C",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "altria",
+  "symbol": "MO",
+  "name": "Altria",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "amazon",
+  "symbol": "AMZN",
+  "name": "Amazon",
+  "type": "stock",
+  "aliases": [
+   "AWS",
+   "Alexa",
+   "Amazon",
+   "Kindle",
+   "Prime"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "ambarella",
+  "symbol": "AMBA",
+  "name": "Ambarella",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "amber",
+  "symbol": "AMBR",
+  "name": "Amber",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "amc-entertainment",
+  "symbol": "AMC",
+  "name": "AMC Entertainment",
+  "type": "stock",
+  "aliases": [
+   "AMC"
+  ],
+  "solana": null,
+  "sector": "Communication Services"
+ },
+ {
+  "id": "amd",
+  "symbol": "AMD",
+  "name": "Advanced Micro Devices",
+  "type": "stock",
+  "aliases": [
+   "AMD",
+   "Radeon",
+   "Ryzen"
+  ],
+  "solana": null
+ },
+ {
+  "id": "american-airlines-group",
+  "symbol": "AAL",
+  "name": "American Airlines Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Industrials"
+ },
+ {
+  "id": "american-bitcoin",
+  "symbol": "ABTC",
+  "name": "American Bitcoin",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "american-electric-power",
+  "symbol": "AEP",
+  "name": "American Electric Power",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "american-express",
+  "symbol": "AXP",
+  "name": "American Express",
+  "type": "stock",
+  "aliases": [
+   "American Express",
+   "Amex"
+  ],
+  "solana": null
+ },
+ {
+  "id": "amgen",
+  "symbol": "AMGN",
+  "name": "Amgen",
+  "type": "stock",
+  "aliases": [
+   "Amgen"
+  ],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "amkor-technology",
+  "symbol": "AMKR",
+  "name": "Amkor Technology",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "amphenol",
+  "symbol": "APH",
+  "name": "Amphenol",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "amplify-cwp-enhanced-dividend-income-etf",
+  "symbol": "DIVO",
+  "name": "Amplify CWP Enhanced Dividend Income ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "amprius-technologies",
+  "symbol": "AMPX",
+  "name": "Amprius Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "analog-devices",
+  "symbol": "ADI",
+  "name": "Analog Devices",
+  "type": "stock",
+  "aliases": [
+   "Analog Devices"
+  ],
+  "solana": null
+ },
+ {
+  "id": "anduril-pre-ipo",
+  "symbol": "ANDURIL",
+  "name": "Anduril (Pre-IPO)",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "anheuser-busch-inbev-sa",
+  "symbol": "BUD",
+  "name": "Anheuser-Busch Inbev SA",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "annaly-capital-management",
+  "symbol": "NLY",
+  "name": "Annaly Capital Management.",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "anthropic",
+  "symbol": "ANT",
+  "name": "Anthropic",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "anthropic-pre-ipo",
+  "symbol": "ANTHROPIC",
+  "name": "Anthropic (Pre-IPO)",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "apple",
+  "symbol": "AAPL",
+  "name": "Apple",
+  "type": "stock",
+  "aliases": [
+   "AAPL",
+   "AirPods",
+   "Apple Watch",
+   "MacBook",
+   "iPad",
+   "iPhone"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "applied-digital",
+  "symbol": "APLD",
+  "name": "Applied Digital",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "applied-materials",
+  "symbol": "AMAT",
+  "name": "Applied Materials",
+  "type": "stock",
+  "aliases": [
+   "Applied Materials"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "applied-optoelectronics",
+  "symbol": "AAOI",
+  "name": "Applied Optoelectronics",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "applovin",
+  "symbol": "APP",
+  "name": "AppLovin",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "aptiv-plc",
+  "symbol": "APTV",
+  "name": "Aptiv PLC",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "archer-aviation",
+  "symbol": "ACHR",
+  "name": "Archer Aviation",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "archer-daniels-midland",
+  "symbol": "ADM",
+  "name": "Archer-Daniels-Midland",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "arista-networks",
+  "symbol": "ANET",
+  "name": "Arista Networks",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "ark-21-bitcoin-etf",
+  "symbol": "ARKB",
+  "name": "ARK 21 Bitcoin ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ark-autonomous-technology-robotics-etf",
+  "symbol": "ARKQ",
+  "name": "ARK Autonomous Technology & Robotics ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ark-innovation-etf",
+  "symbol": "ARKK",
+  "name": "ARK Innovation ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ark-space-defense-innovation-etf",
+  "symbol": "ARKX",
+  "name": "ARK Space & Defense Innovation ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "arm-holdings-plc",
+  "symbol": "ARM",
+  "name": "Arm Holdings plc",
+  "type": "stock",
+  "aliases": [
+   "Arm"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "arqit-quantum",
+  "symbol": "ARQQ",
+  "name": "Arqit Quantum",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "arteris",
+  "symbol": "AIP",
+  "name": "Arteris",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "ase-technology",
+  "symbol": "ASX",
+  "name": "ASE Technology - ADR",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "asml-holding-nv",
+  "symbol": "ASML",
+  "name": "ASML Holding NV",
+  "type": "stock",
+  "aliases": [
+   "ASML"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "ast-spacemobile",
+  "symbol": "ASTS",
+  "name": "AST SpaceMobile",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "astera-labs",
+  "symbol": "ALAB",
+  "name": "Astera Labs",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "astrazeneca",
+  "symbol": "AZN",
+  "name": "AstraZeneca",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "at-t",
+  "symbol": "T",
+  "name": "AT&T",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Communication Services"
+ },
+ {
+  "id": "atlassian",
+  "symbol": "TEAM",
+  "name": "Atlassian",
+  "type": "stock",
+  "aliases": [
+   "Atlassian",
+   "Jira",
+   "Trello"
+  ],
+  "solana": null
+ },
+ {
+  "id": "aurora-innovation",
+  "symbol": "AUR",
+  "name": "Aurora Innovation",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "axe-compute",
+  "symbol": "AGPU",
+  "name": "Axe Compute",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "axon-enterprise",
+  "symbol": "AXON",
+  "name": "Axon Enterprise",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "axt",
+  "symbol": "AXTI",
+  "name": "AXT",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "b2gold",
+  "symbol": "BTG",
+  "name": "B2Gold",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "baidu",
+  "symbol": "BIDU",
+  "name": "Baidu",
+  "type": "stock",
+  "aliases": [
+   "Baidu"
+  ],
+  "solana": null
+ },
+ {
+  "id": "banco-santander-sa",
+  "symbol": "SAN",
+  "name": "Banco Santander SA",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "bank-of-america",
+  "symbol": "BAC",
+  "name": "Bank of America",
+  "type": "stock",
+  "aliases": [
+   "Bank of America"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "becton-dickinson",
+  "symbol": "BDX",
+  "name": "Becton Dickinson",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "beigene-ltd",
+  "symbol": "ONC",
+  "name": "BeOne Medicines AG (Beigene) - ADR",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "bending-spoons",
+  "symbol": "BSP",
+  "name": "Bending Spoons",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "berkshire-hathaway",
+  "symbol": "BRK.B",
+  "name": "Berkshire Hathaway",
+  "type": "stock",
+  "aliases": [
+   "Berkshire Hathaway"
+  ],
+  "solana": null
+ },
+ {
+  "id": "bigbear-ai-holdings",
+  "symbol": "BBAI",
+  "name": "BigBear.ai Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "bilibili",
+  "symbol": "BILI",
+  "name": "Bilibili",
+  "type": "stock",
+  "aliases": [
+   "Bilibili"
+  ],
+  "solana": null
+ },
+ {
+  "id": "bit-digital",
+  "symbol": "BTBT",
+  "name": "Bit Digital",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "bitdeer-technologies",
+  "symbol": "BTDR",
+  "name": "Bitdeer Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "bitgo-holdings",
+  "symbol": "BTGO",
+  "name": "BitGo Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "bitmine-immersion-technologies",
+  "symbol": "BMNR",
+  "name": "BitMine Immersion Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "bitwise-bitcoin-etf",
+  "symbol": "BITB",
+  "name": "Bitwise Bitcoin ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "blackberry",
+  "symbol": "BB",
+  "name": "BlackBerry",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "blackrock-inc",
+  "symbol": "BLK",
+  "name": "Blackrock",
+  "type": "stock",
+  "aliases": [
+   "BlackRock"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "block",
+  "symbol": "XYZ",
+  "name": "Block",
+  "type": "stock",
+  "aliases": [
+   "Cash App",
+   "Square"
+  ],
+  "solana": null
+ },
+ {
+  "id": "bloom-energy",
+  "symbol": "BE",
+  "name": "Bloom Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "boeing",
+  "symbol": "BA",
+  "name": "Boeing",
+  "type": "stock",
+  "aliases": [
+   "Boeing"
+  ],
+  "solana": null,
+  "sector": "Industrials"
+ },
+ {
+  "id": "booking",
+  "symbol": "BKNG",
+  "name": "Booking",
+  "type": "stock",
+  "aliases": [
+   "Booking.com"
+  ],
+  "solana": null
+ },
+ {
+  "id": "boston-scientific",
+  "symbol": "BSX",
+  "name": "Boston Scientific",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "breakwave-tanker-shipping-etf",
+  "symbol": "BWET",
+  "name": "Breakwave Tanker Shipping ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Industrials",
+  "leveraged": false
+ },
+ {
+  "id": "brightspring-health-services",
+  "symbol": "BTSG",
+  "name": "BrightSpring Health Services",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "broadcom",
+  "symbol": "AVGO",
+  "name": "Broadcom",
+  "type": "stock",
+  "aliases": [
+   "Broadcom"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "bullish",
+  "symbol": "BLSH",
+  "name": "Bullish",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "bwx-technologies",
+  "symbol": "BWXT",
+  "name": "BWX Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "camtek",
+  "symbol": "CAMT",
+  "name": "Camtek",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "capital-one",
+  "symbol": "COF",
+  "name": "Capital One",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "capricor-therapeutics",
+  "symbol": "CAPR",
+  "name": "Capricor Therapeutics",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "carnival-corporation",
+  "symbol": "CCL",
+  "name": "Carnival Corporation",
+  "type": "stock",
+  "aliases": [
+   "Carnival"
+  ],
+  "solana": null
+ },
+ {
+  "id": "carvana",
+  "symbol": "CVNA",
+  "name": "Carvana",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "caterpillar",
+  "symbol": "CAT",
+  "name": "Caterpillar",
+  "type": "stock",
+  "aliases": [
+   "Cat",
+   "Caterpillar"
+  ],
+  "solana": null,
+  "sector": "Industrials"
+ },
+ {
+  "id": "cea-industries",
+  "symbol": "BNC",
+  "name": "CEA Industries",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "celestica",
+  "symbol": "CLS",
+  "name": "Celestica",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "celsius",
+  "symbol": "CELH",
+  "name": "Celsius",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "centene",
+  "symbol": "CNC",
+  "name": "Centene",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "cerebras-systems",
+  "symbol": "CBRS",
+  "name": "Cerebras Systems",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "ceva",
+  "symbol": "CEVA",
+  "name": "CEVA",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "charles-schwab",
+  "symbol": "SCHW",
+  "name": "Charles Schwab",
+  "type": "stock",
+  "aliases": [
+   "Charles Schwab"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "cheesecake-factory",
+  "symbol": "CAKE",
+  "name": "Cheesecake Factory",
+  "type": "stock",
+  "aliases": [
+   "Cheesecake Factory"
+  ],
+  "solana": null
+ },
+ {
+  "id": "cheniere-energy",
+  "symbol": "LNG",
+  "name": "Cheniere Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "chevron",
+  "symbol": "CVX",
+  "name": "Chevron",
+  "type": "stock",
+  "aliases": [
+   "Chevron"
+  ],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "chipotle",
+  "symbol": "CMG",
+  "name": "Chipotle",
+  "type": "stock",
+  "aliases": [
+   "Chipotle"
+  ],
+  "solana": null
+ },
+ {
+  "id": "ciena",
+  "symbol": "CIEN",
+  "name": "Ciena",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "cipher-mining",
+  "symbol": "CIFR",
+  "name": "Cipher Mining",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials"
+ },
+ {
+  "id": "circle-internet-group",
+  "symbol": "CRCL",
+  "name": "Circle Internet Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "cisco-systems",
+  "symbol": "CSCO",
+  "name": "Cisco Systems",
+  "type": "stock",
+  "aliases": [
+   "Cisco"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "citigroup",
+  "symbol": "C",
+  "name": "Citigroup",
+  "type": "stock",
+  "aliases": [
+   "Citibank"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "cleanspark",
+  "symbol": "CLSK",
+  "name": "CleanSpark",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "clorox",
+  "symbol": "CLX",
+  "name": "Clorox",
+  "type": "stock",
+  "aliases": [
+   "Clorox"
+  ],
+  "solana": null
+ },
+ {
+  "id": "cloudflare",
+  "symbol": "NET",
+  "name": "Cloudflare",
+  "type": "stock",
+  "aliases": [
+   "Cloudflare"
+  ],
+  "solana": null
+ },
+ {
+  "id": "clover-health-investments",
+  "symbol": "CLOV",
+  "name": "Clover Health Investments",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "cme-group",
+  "symbol": "CME",
+  "name": "CME Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "coca-cola",
+  "symbol": "KO",
+  "name": "Coca-Cola",
+  "type": "stock",
+  "aliases": [
+   "Coca-Cola",
+   "Coke",
+   "Fanta",
+   "Sprite"
+  ],
+  "solana": null,
+  "sector": "Consumer"
+ },
+ {
+  "id": "cognex",
+  "symbol": "CGNX",
+  "name": "Cognex",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "cognizant-technology-solutions",
+  "symbol": "CTSH",
+  "name": "Cognizant Technology Solutions",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "coherent",
+  "symbol": "COHR",
+  "name": "Coherent",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "cohu",
+  "symbol": "COHU",
+  "name": "Cohu",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "coinbase",
+  "symbol": "COIN",
+  "name": "Coinbase",
+  "type": "stock",
+  "aliases": [
+   "Coinbase"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "coinshares-bitcoin-etf-common-of-beneficial-interest",
+  "symbol": "BRRR",
+  "name": "Coinshares Bitcoin ETF Common of Beneficial Interest",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "comcast",
+  "symbol": "CMCSA",
+  "name": "Comcast",
+  "type": "stock",
+  "aliases": [
+   "Comcast"
+  ],
+  "solana": null,
+  "sector": "Communication Services"
+ },
+ {
+  "id": "comfort-systems-usa",
+  "symbol": "FIX",
+  "name": "Comfort Systems USA",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "conocophillips",
+  "symbol": "COP",
+  "name": "ConocoPhillips",
+  "type": "stock",
+  "aliases": [
+   "ConocoPhillips"
+  ],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "constellation-energy",
+  "symbol": "CEG",
+  "name": "Constellation Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "copart",
+  "symbol": "CPRT",
+  "name": "Copart",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "core-scientific",
+  "symbol": "CORZ",
+  "name": "Core Scientific",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "coreweave",
+  "symbol": "CRWV",
+  "name": "CoreWeave",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "corning",
+  "symbol": "GLW",
+  "name": "Corning",
+  "type": "stock",
+  "aliases": [
+   "Corning",
+   "Gorilla Glass"
+  ],
+  "solana": null
+ },
+ {
+  "id": "costco",
+  "symbol": "COST",
+  "name": "Costco",
+  "type": "stock",
+  "aliases": [
+   "Costco",
+   "Kirkland"
+  ],
+  "solana": null,
+  "sector": "Consumer"
+ },
+ {
+  "id": "coupang",
+  "symbol": "CPNG",
+  "name": "Coupang",
+  "type": "stock",
+  "aliases": [
+   "Coupang"
+  ],
+  "solana": null
+ },
+ {
+  "id": "credo-technology-group-holding",
+  "symbol": "CRDO",
+  "name": "Credo Technology Group Holding",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "crispr-therapeutics",
+  "symbol": "CRSP",
+  "name": "CRISPR Therapeutics",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "crowdstrike",
+  "symbol": "CRWD",
+  "name": "CrowdStrike",
+  "type": "stock",
+  "aliases": [
+   "CrowdStrike"
+  ],
+  "solana": null
+ },
+ {
+  "id": "currenc-group-inc",
+  "symbol": "CURR",
+  "name": "CURRENC Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "cypherpunk-technologies",
+  "symbol": "CYPH",
+  "name": "Cypherpunk Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "d-wave-quantum",
+  "symbol": "QBTS",
+  "name": "D-Wave Quantum",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "danaher",
+  "symbol": "DHR",
+  "name": "Danaher",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "datadog",
+  "symbol": "DDOG",
+  "name": "Datadog",
+  "type": "stock",
+  "aliases": [
+   "Datadog"
+  ],
+  "solana": null
+ },
+ {
+  "id": "deckers-outdoor",
+  "symbol": "DECK",
+  "name": "Deckers Outdoor",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "deere",
+  "symbol": "DE",
+  "name": "Deere",
+  "type": "stock",
+  "aliases": [
+   "John Deere"
+  ],
+  "solana": null,
+  "sector": "Industrials"
+ },
+ {
+  "id": "defi-development-corp",
+  "symbol": "DFDV",
+  "name": "DeFi Development Corp.",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "defiance-ai-power-infrastructure-etf",
+  "symbol": "AIPO",
+  "name": "Defiance AI & Power Infrastructure ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "defiance-daily-target-2x-long-mrna-etf",
+  "symbol": "MRNX",
+  "name": "Defiance Daily Target 2X Long MRNA ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Consumer",
+  "leveraged": true
+ },
+ {
+  "id": "defiance-quantum-etf",
+  "symbol": "QTUM",
+  "name": "Defiance Quantum ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "dell",
+  "symbol": "DELL",
+  "name": "Dell",
+  "type": "stock",
+  "aliases": [
+   "Alienware",
+   "Dell"
+  ],
+  "solana": null
+ },
+ {
+  "id": "denison-mines",
+  "symbol": "DNN",
+  "name": "Denison Mines",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "destiny-tech100",
+  "symbol": "DXYZ",
+  "name": "Destiny Tech100",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "devon-energy",
+  "symbol": "DVN",
+  "name": "Devon Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "dexcom",
+  "symbol": "DXCM",
+  "name": "DexCom",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "diageo-plc",
+  "symbol": "DEO",
+  "name": "Diageo plc",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "digi-power-x",
+  "symbol": "DGXX",
+  "name": "Digi Power X",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "digitalOcean-holdings",
+  "symbol": "DOCN",
+  "name": "DigitalOcean Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "direxion-daily-20-year-treasury-bull-3x-etf",
+  "symbol": "TMF",
+  "name": "Direxion Daily 20+ Year Treasury Bull 3X ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "direxion-daily-avgo-bull-2x-shares",
+  "symbol": "AVL",
+  "name": "Direxion Daily AVGO Bull 2X Shares",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "direxion-daily-ftse-china-bear-3x-etf",
+  "symbol": "YANG",
+  "name": "Direxion Daily FTSE China Bear 3X ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "direxion-daily-ftse-china-bull-3x-etf",
+  "symbol": "YINN",
+  "name": "Direxion Daily FTSE China Bull 3X ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "direxion-daily-msci-south-korea-bull-3x-etf",
+  "symbol": "KORU",
+  "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "direxion-daily-mu-bull-2x-shares",
+  "symbol": "MUU",
+  "name": "Direxion Daily MU Bull 2X Shares",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "direxion-daily-s-p-biotech-bear-3x-shares-etf",
+  "symbol": "LABD",
+  "name": "Direxion Daily S&P Biotech Bear 3x Shares ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare",
+  "leveraged": true
+ },
+ {
+  "id": "direxion-daily-s-p-biotech-bull-3x-shares-etf",
+  "symbol": "LABU",
+  "name": "Direxion Daily S&P Biotech Bull 3x Shares ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare",
+  "leveraged": true
+ },
+ {
+  "id": "direxion-daily-semi-bear-3x-etf",
+  "symbol": "SOXS",
+  "name": "Direxion Daily Semi Bear 3X ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "direxion-daily-semi-bull-3x-etf",
+  "symbol": "SOXL",
+  "name": "Direxion Daily Semi Bull 3X ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "direxion-daily-small-cap-bear-3x-shares-etf",
+  "symbol": "TZA",
+  "name": "Direxion Daily Small Cap Bear 3X Shares ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "direxion-daily-small-cap-bull-3x-etf",
+  "symbol": "TNA",
+  "name": "Direxion Daily Small Cap Bull 3x ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "direxion-shares-etf-trust-direxion-daily-tsla-bull-2x-etf",
+  "symbol": "TSLL",
+  "name": "Direxion Shares ETF Trust Direxion Daily TSLA Bull 2X ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "disney",
+  "symbol": "DIS",
+  "name": "Disney",
+  "type": "stock",
+  "aliases": [
+   "Disney",
+   "Disney Plus",
+   "Marvel",
+   "Pixar",
+   "Star Wars"
+  ],
+  "solana": null,
+  "sector": "Communication Services"
+ },
+ {
+  "id": "dow",
+  "symbol": "DOW",
+  "name": "Dow",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "draftkings",
+  "symbol": "DKNG",
+  "name": "DraftKings",
+  "type": "stock",
+  "aliases": [
+   "DraftKings"
+  ],
+  "solana": null
+ },
+ {
+  "id": "duke-energy",
+  "symbol": "DUK",
+  "name": "Duke Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "e-l-f-beauty",
+  "symbol": "ELF",
+  "name": "e.l.f. Beauty",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "eaton",
+  "symbol": "ETN",
+  "name": "Eaton",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "echostar",
+  "symbol": "ECHO",
+  "name": "EchoStar",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "elbit-systems-ltd",
+  "symbol": "ESLT",
+  "name": "Elbit Systems Ltd",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "eli-lilly",
+  "symbol": "LLY",
+  "name": "Eli Lilly",
+  "type": "stock",
+  "aliases": [
+   "Eli Lilly"
+  ],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "emerson-electric",
+  "symbol": "EMR",
+  "name": "Emerson Electric",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "energy-fuels",
+  "symbol": "UUUU",
+  "name": "Energy Fuels",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "enlivex-therapeutics",
+  "symbol": "ENLV",
+  "name": "Enlivex Therapeutics",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "enphase-energy",
+  "symbol": "ENPH",
+  "name": "Enphase Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "entegris",
+  "symbol": "ENTG",
+  "name": "Entegris",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "eqt",
+  "symbol": "EQT",
+  "name": "EQT",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "equinix",
+  "symbol": "EQIX",
+  "name": "Equinix",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "ero-copper",
+  "symbol": "ERO",
+  "name": "Ero Copper",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials"
+ },
+ {
+  "id": "everpure",
+  "symbol": "P",
+  "name": "Everpure",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "exxon-mobil",
+  "symbol": "XOM",
+  "name": "Exxon Mobil",
+  "type": "stock",
+  "aliases": [
+   "Esso",
+   "Exxon",
+   "Mobil"
+  ],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "fabrinet",
+  "symbol": "FN",
+  "name": "Fabrinet",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "fair-isaac",
+  "symbol": "FICO",
+  "name": "Fair Isaac",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "fgi-industries",
+  "symbol": "FGI",
+  "name": "FGI Industries",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "fidelity-national-information-services",
+  "symbol": "FIS",
+  "name": "Fidelity National Information Services",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "fidelity-solana-fund",
+  "symbol": "FSOL",
+  "name": "Fidelity Solana Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "fidelity-total-bond-etf",
+  "symbol": "FBND",
+  "name": "Fidelity Total Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "fidelity-wise-origin-bitcoin-fund",
+  "symbol": "FBTC",
+  "name": "Fidelity Wise Origin Bitcoin Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "fifth-third-bancorp",
+  "symbol": "FITB",
+  "name": "Fifth Third Bancorp",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "figma-ord-shs",
+  "symbol": "FIG",
+  "name": "Figma",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "figure-technology-solutions",
+  "symbol": "FIGR",
+  "name": "Figure Technology Solutions",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "firefly-aerospace",
+  "symbol": "FLY",
+  "name": "Firefly Aerospace",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "first-majestic-silver",
+  "symbol": "AG",
+  "name": "First Majestic Silver",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials"
+ },
+ {
+  "id": "first-solar",
+  "symbol": "FSLR",
+  "name": "First Solar",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "first-trust-global-tactical-commodity-strategy-fund",
+  "symbol": "FTGC",
+  "name": "First Trust Global Tactical Commodity Strategy Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "first-trust-nasdaq-cybersecurity-etf",
+  "symbol": "CIBR",
+  "name": "First Trust NASDAQ Cybersecurity ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "fiserv",
+  "symbol": "FISV",
+  "name": "Fiserv",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "fluence-energy",
+  "symbol": "FLNC",
+  "name": "Fluence Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "fold-holdings",
+  "symbol": "FLD",
+  "name": "Fold Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "ford-motor",
+  "symbol": "F",
+  "name": "Ford Motor",
+  "type": "stock",
+  "aliases": [
+   "F-150",
+   "Ford",
+   "Mustang"
+  ],
+  "solana": null
+ },
+ {
+  "id": "forgent-power-solutions",
+  "symbol": "FPS",
+  "name": "Forgent Power Solutions",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "formfactor",
+  "symbol": "FORM",
+  "name": "FormFactor",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "fortinet",
+  "symbol": "FTNT",
+  "name": "Fortinet ",
+  "type": "stock",
+  "aliases": [
+   "Fortinet"
+  ],
+  "solana": null
+ },
+ {
+  "id": "forward-industries",
+  "symbol": "FWDI",
+  "name": "Forward Industries",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "franklin-bitcoin-etf",
+  "symbol": "EZBC",
+  "name": "Franklin Bitcoin ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "franklin-focused-growth-etf",
+  "symbol": "FFOG",
+  "name": "Franklin Focused Growth ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "franklin-ftse-south-korea-etf",
+  "symbol": "FLKR",
+  "name": "Franklin FTSE South Korea ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "franklin-high-yield-corporate-etf",
+  "symbol": "FLHY",
+  "name": "Franklin High Yield Corporate ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "franklin-income-equity-focus-etf",
+  "symbol": "INCE",
+  "name": "Franklin Income Equity Focus ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "franklin-responsibly-sourced-gold-etf",
+  "symbol": "FGDL",
+  "name": "Franklin Responsibly Sourced Gold ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "franklin-u-s-equity-index",
+  "symbol": "USPX",
+  "name": "Franklin U.S. Equity Index",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "franklin-us-core-bond-etf",
+  "symbol": "FLCB",
+  "name": "Franklin US Core Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "franklin-us-equity-bitcoin-drip-index-etf",
+  "symbol": "FBEQ",
+  "name": "Franklin US Equity Bitcoin Drip Index ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "franklin-us-large-cap-multifactor-index-etf",
+  "symbol": "FLQL",
+  "name": "Franklin US Large Cap Multifactor Index ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "franklin-us-treasury-bond-etf",
+  "symbol": "FLGV",
+  "name": "Franklin US Treasury Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "freedom-holding-corp",
+  "symbol": "FRHC",
+  "name": "Freedom Holding Corp.",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "freeport-mcmoran",
+  "symbol": "FCX",
+  "name": "Freeport-McMoRan",
+  "type": "stock",
+  "aliases": [
+   "Freeport-McMoRan"
+  ],
+  "solana": null,
+  "sector": "Materials"
+ },
+ {
+  "id": "fuelcell-energy",
+  "symbol": "FCEL",
+  "name": "FuelCell Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "fundrise-innovation-fund",
+  "symbol": "VCX",
+  "name": "Fundrise Innovation Fund",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "futu-holdings",
+  "symbol": "FUTU",
+  "name": "Futu Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "galaxy-digital",
+  "symbol": "GLXY",
+  "name": "Galaxy Digital",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "gamestop",
+  "symbol": "GME",
+  "name": "GameStop",
+  "type": "stock",
+  "aliases": [
+   "GameStop"
+  ],
+  "solana": null
+ },
+ {
+  "id": "garmin-ltd",
+  "symbol": "GRMN",
+  "name": "Garmin Ltd.",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "ge-vernova",
+  "symbol": "GEV",
+  "name": "GE Vernova",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "gemini-space-station",
+  "symbol": "GEMI",
+  "name": "Gemini Space Station",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "generac-holdings",
+  "symbol": "GNRC",
+  "name": "Generac Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "general-electric",
+  "symbol": "GE",
+  "name": "General Electric",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "gilead-sciences",
+  "symbol": "GILD",
+  "name": "Gilead Sciences",
+  "type": "stock",
+  "aliases": [
+   "Gilead"
+  ],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "gitlab",
+  "symbol": "GTLB",
+  "name": "Gitlab",
+  "type": "stock",
+  "aliases": [
+   "GitLab"
+  ],
+  "solana": null
+ },
+ {
+  "id": "global-x-artificial-intelligence-technology-etf",
+  "symbol": "AIQ",
+  "name": "Global X Artificial Intelligence & Technology ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "global-x-blockchain-etf",
+  "symbol": "BKCH",
+  "name": "Global X Blockchain ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology",
+  "leveraged": false
+ },
+ {
+  "id": "global-x-copper-miners-etf",
+  "symbol": "COPX",
+  "name": "Global X Copper Miners ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "global-x-data-center-digital-infrastructure-etf",
+  "symbol": "DTCR",
+  "name": "Global X Data Center & Digital Infrastructure ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology",
+  "leveraged": false
+ },
+ {
+  "id": "global-x-defense-tech-etf",
+  "symbol": "SHLD",
+  "name": "Global X Defense Tech ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "global-x-lithium-battery-tech-etf",
+  "symbol": "LIT",
+  "name": "Global X Lithium & Battery Tech ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "global-x-msci-argentina-etf",
+  "symbol": "ARGT",
+  "name": "Global X MSCI Argentina ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "global-x-nasdaq-100-covered-call-etf",
+  "symbol": "QYLD",
+  "name": "Global X NASDAQ 100 Covered Call ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "global-x-robotics-artificial-intelligence-etf",
+  "symbol": "BOTZ",
+  "name": "Global X Robotics & Artificial Intelligence ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "global-x-s-p-500-covered-call-etf",
+  "symbol": "XYLD",
+  "name": "Global X S&P 500 Covered Call ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "global-x-silver-miners-etf",
+  "symbol": "SIL",
+  "name": "Global X Silver Miners ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "global-x-space-tech-etf",
+  "symbol": "ORBX",
+  "name": "Global X Space Tech ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "global-x-uranium-etf",
+  "symbol": "URA",
+  "name": "Global X Uranium ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "global-x-us-infrastructure-development-etf",
+  "symbol": "PAVE",
+  "name": "Global X US Infrastructure Development ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "globalfoundries",
+  "symbol": "GFS",
+  "name": "GlobalFoundries",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "gold",
+  "symbol": "XAU",
+  "name": "Gold",
+  "type": "commodity",
+  "aliases": [
+   "Gold",
+   "gold bar",
+   "gold jewelry"
+  ],
+  "solana": null,
+  "sector": "Materials"
+ },
+ {
+  "id": "goldman-sachs",
+  "symbol": "GS",
+  "name": "Goldman Sachs",
+  "type": "stock",
+  "aliases": [
+   "Goldman Sachs"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "gopro",
+  "symbol": "GPRO",
+  "name": "GoPro",
+  "type": "stock",
+  "aliases": [
+   "GoPro"
+  ],
+  "solana": null
+ },
+ {
+  "id": "grab-holdings",
+  "symbol": "GRAB",
+  "name": "Grab Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "graniteshares-2x-long-coin-daily-etf",
+  "symbol": "CONL",
+  "name": "GraniteShares 2x Long COIN Daily ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "graniteshares-2x-long-intc-daily-etf",
+  "symbol": "INTW",
+  "name": "GraniteShares 2X Long INTC Daily ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "graniteshares-2x-long-mrvl-daily-etf",
+  "symbol": "MVLL",
+  "name": "GraniteShares 2X Long MRVL Daily ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "graniteshares-2x-long-sk-hynix-daily-etf",
+  "symbol": "SKUU",
+  "name": "GraniteShares 2x Long SK Hynix Daily ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Semiconductors",
+  "leveraged": true
+ },
+ {
+  "id": "graniteshares-2x-short-coin-daily-etf",
+  "symbol": "CONI",
+  "name": "GraniteShares 2x Short COIN Daily ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "graniteshares-2x-short-sk-hynix-daily-etf",
+  "symbol": "SKDD",
+  "name": "GraniteShares 2x Short SK Hynix Daily ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Semiconductors",
+  "leveraged": true
+ },
+ {
+  "id": "graniteshares-etf-trust-graniteshares-2x-short-nvda-daily-etf",
+  "symbol": "NVD",
+  "name": "GraniteShares ETF Trust GraniteShares 2x Short NVDA Daily ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "grayscale-bitcoin-trust-etf",
+  "symbol": "GBTC",
+  "name": "Grayscale Bitcoin Trust ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "grayscale-ethereum-staking-etf",
+  "symbol": "ETHE",
+  "name": "Grayscale Ethereum Staking ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "grindr",
+  "symbol": "GRND",
+  "name": "Grindr",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "halliburton",
+  "symbol": "HAL",
+  "name": "Halliburton",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "hashdex-commodities-trust",
+  "symbol": "DEFI",
+  "name": "Hashdex Commodities Trust",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "hdfc-bank",
+  "symbol": "HDB",
+  "name": "HDFC Bank",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "health-care-select-sector-spdr-fund",
+  "symbol": "XLV",
+  "name": "Health Care Select Sector SPDR Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare",
+  "leveraged": false
+ },
+ {
+  "id": "hertz-global-holdings",
+  "symbol": "HTZ",
+  "name": "Hertz Global Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "hesai-group",
+  "symbol": "HSAI",
+  "name": "Hesai Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "hewlett-packard-enterprise",
+  "symbol": "HPE",
+  "name": "Hewlett Packard Enterprise",
+  "type": "stock",
+  "aliases": [
+   "HPE"
+  ],
+  "solana": null
+ },
+ {
+  "id": "himax-technologies",
+  "symbol": "HIMX",
+  "name": "Himax Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "hims-hers-health",
+  "symbol": "HIMS",
+  "name": "Hims & Hers Health",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "hive-digital-technologies",
+  "symbol": "HIVE",
+  "name": "HIVE Digital Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "home-depot",
+  "symbol": "HD",
+  "name": "Home Depot",
+  "type": "stock",
+  "aliases": [
+   "Home Depot"
+  ],
+  "solana": null,
+  "sector": "Consumer"
+ },
+ {
+  "id": "homwet-aerospace",
+  "symbol": "HWM",
+  "name": "Howmet Aerospace",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "honeywell",
+  "symbol": "HON",
+  "name": "Honeywell",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "hp",
+  "symbol": "HPQ",
+  "name": "HP",
+  "type": "stock",
+  "aliases": [
+   "HP"
+  ],
+  "solana": null
+ },
+ {
+  "id": "hubbell",
+  "symbol": "HUBB",
+  "name": "Hubbell",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "humana",
+  "symbol": "HUM",
+  "name": "Humana",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "huntington-ingalls-industries",
+  "symbol": "HII",
+  "name": "Huntington Ingalls Industries",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "hut-8",
+  "symbol": "HUT",
+  "name": "Hut 8",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "hyperliquid-strategies",
+  "symbol": "PURR",
+  "name": "Hyperliquid Strategies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "ibm",
+  "symbol": "IBM",
+  "name": "IBM",
+  "type": "stock",
+  "aliases": [
+   "IBM"
+  ],
+  "solana": null
+ },
+ {
+  "id": "iboxx-high-yield-corporate-bond-etf",
+  "symbol": "HYG",
+  "name": "iBoxx $ High Yield Corporate Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "infleqtion",
+  "symbol": "INFQ",
+  "name": "Infleqtion",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "innodata",
+  "symbol": "INOD",
+  "name": "Innodata",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "intel",
+  "symbol": "INTC",
+  "name": "Intel",
+  "type": "stock",
+  "aliases": [
+   "Core Ultra",
+   "Intel"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "interactive-brokers-group",
+  "symbol": "IBKR",
+  "name": "Interactive Brokers Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "intuit",
+  "symbol": "INTU",
+  "name": "Intuit",
+  "type": "stock",
+  "aliases": [
+   "QuickBooks",
+   "TurboTax"
+  ],
+  "solana": null
+ },
+ {
+  "id": "intuitive-machines",
+  "symbol": "LUNR",
+  "name": "Intuitive Machines",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "intuitive-surgical",
+  "symbol": "ISRG",
+  "name": "Intuitive Surgical",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "invesco-db-commodity-index-tracking-fund",
+  "symbol": "DBC",
+  "name": "Invesco DB Commodity Index Tracking Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "invesco-exchange-traded-fund-trust-invesco-water-resources-etf",
+  "symbol": "PHO",
+  "name": "Invesco Exchange-Traded Fund Trust Invesco Water Resources ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "invesco-galaxy-bitcoin-etf",
+  "symbol": "BTCO",
+  "name": "Invesco Galaxy Bitcoin ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "invesco-nasdaq-100-etf",
+  "symbol": "QQQM",
+  "name": "Invesco NASDAQ 100 ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "invesco-optimum-yld-dvsfd-cmd-str-no-k-1-etf",
+  "symbol": "PDBC",
+  "name": "Invesco Optimum Yld Dvsfd Cmd Str No K-1 ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "invesco-phlx-semiconductor-etf",
+  "symbol": "SOXQ",
+  "name": "Invesco PHLX Semiconductor ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Semiconductors",
+  "leveraged": false
+ },
+ {
+  "id": "invesco-qqq-etf",
+  "symbol": "QQQ",
+  "name": "Invesco QQQ ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "invesco-qqq-trust-series-1",
+  "symbol": "QQQI",
+  "name": "Invesco QQQ Trust, Series 1",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "invesco-s-p-500-momentum-etf",
+  "symbol": "SPMO",
+  "name": "Invesco S&P 500 Momentum ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "invesco-short-term-treasury-etf",
+  "symbol": "TBLL",
+  "name": "Invesco Short Term Treasury ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "invesco-solar-etf",
+  "symbol": "TAN",
+  "name": "Invesco Solar ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "investment-managers-series-trust-ii-tradr-2x-short-tsla-daily-etf",
+  "symbol": "TSLQ",
+  "name": "Investment Managers Series Trust II Tradr 2X Short TSLA Daily ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "ionq",
+  "symbol": "IONQ",
+  "name": "IonQ",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "ipath-series-b-s-p-500-vix-short-term-futures-etn",
+  "symbol": "VXX",
+  "name": "iPath Series B S&P 500 VIX Short-Term Futures ETN",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "iren",
+  "symbol": "IREN",
+  "name": "IREN",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "ishares-0-3-month-treasury-bond-etf",
+  "symbol": "SGOV",
+  "name": "iShares 0-3 Month Treasury Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-1-3-year-treasury-bond-etf",
+  "symbol": "SHY",
+  "name": "iShares 1-3 Year Treasury Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-20-year-treasury-bond-etf",
+  "symbol": "TLT",
+  "name": "iShares 20+ Year Treasury Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-3-7-year-treasury-bond-etf",
+  "symbol": "IEI",
+  "name": "iShares 3-7 Year Treasury Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-7-10-year-treasury-bond-etf",
+  "symbol": "IEF",
+  "name": "iShares 7-10 Year Treasury Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-a-i-innovation-and-tech-active-etf",
+  "symbol": "BAI",
+  "name": "iShares A.I. Innovation and Tech Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-aaa-a-rated-corporate-bond-etf",
+  "symbol": "QLTA",
+  "name": "iShares Aaa - A Rated Corporate Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-aaa-clo-active-etf",
+  "symbol": "CLOA",
+  "name": "iShares AAA CLO Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-biotechnology-etf",
+  "symbol": "IBB",
+  "name": "iShares Biotechnology ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-bitcoin-trust",
+  "symbol": "IBIT",
+  "name": "iShares Bitcoin Trust",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-broad-usd-high-yield-corporate-bond-etf",
+  "symbol": "USHY",
+  "name": "iShares Broad USD High Yield Corporate Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-china-large-cap-etf",
+  "symbol": "FXI",
+  "name": "iShares China Large-Cap ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-core-msci-eafe-etf",
+  "symbol": "IEFA",
+  "name": "iShares Core MSCI EAFE ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-core-msci-emerging-markets-etf",
+  "symbol": "IEMG",
+  "name": "iShares Core MSCI Emerging Markets ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-core-s-p-500-etf",
+  "symbol": "IVV",
+  "name": "iShares Core S&P 500 ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-core-s-p-midcap-etf",
+  "symbol": "IJH",
+  "name": "iShares Core S&P MidCap ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-core-s-p-total-us-stock-market-etf",
+  "symbol": "ITOT",
+  "name": "iShares Core S&P Total US Stock Market ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-core-us-aggregate-bond-etf",
+  "symbol": "AGG",
+  "name": "iShares Core US Aggregate Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-defense-industrials-active-etf",
+  "symbol": "IDEF",
+  "name": "iShares Defense Industrials Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-ethereum-trust",
+  "symbol": "ETHA",
+  "name": "iShares Ethereum Trust",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-euro-high-yield-corporate-bond-usd-hedged-etf",
+  "symbol": "EUHY",
+  "name": "iShares Euro High Yield Corporate Bond USD Hedged ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-expanded-tech-software-etf",
+  "symbol": "IGV",
+  "name": "iShares Expanded Tech-Software ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology",
+  "leveraged": false
+ },
+ {
+  "id": "ishares-flexible-income-active-etf",
+  "symbol": "BINC",
+  "name": "iShares Flexible Income Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-floating-rate-loan-active-etf",
+  "symbol": "BRLN",
+  "name": "iShares Floating Rate Loan Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-global-clean-energy-etf",
+  "symbol": "ICLN",
+  "name": "iShares Global Clean Energy ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "ishares-global-government-bond-usd-hedged-active-etf",
+  "symbol": "GGOV",
+  "name": "iShares Global Government Bond USD Hedged Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-global-timber-forestry-etf",
+  "symbol": "WOOD",
+  "name": "iShares Global Timber & Forestry ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-gold-trust",
+  "symbol": "IAU",
+  "name": "iShares Gold Trust",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "ishares-high-yield-active-etf",
+  "symbol": "BRHY",
+  "name": "iShares High Yield Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-high-yield-corporate-bond-bw-strat-etf",
+  "symbol": "HYGW",
+  "name": "iShares High Yield Corporate Bond BW Strat ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-high-yield-systematic-bond-etf",
+  "symbol": "HYDB",
+  "name": "iShares High Yield Systematic Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-international-country-rotation-active-etf",
+  "symbol": "CORO",
+  "name": "iShares International Country Rotation Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-investment-grade-systematic-bond-etf",
+  "symbol": "IGEB",
+  "name": "iShares Investment Grade Systematic Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-j-p-morgan-em-local-currency-bond-etf",
+  "symbol": "LEMB",
+  "name": "iShares J.P. Morgan EM Local Currency Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-large-cap-core-active-etf",
+  "symbol": "BLCR",
+  "name": "iShares Large Cap Core Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-msci-brazil-etf",
+  "symbol": "EWZ",
+  "name": "iShares MSCI Brazil ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-msci-chile-etf",
+  "symbol": "ECH",
+  "name": "iShares MSCI Chile ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-msci-eafe-etf",
+  "symbol": "EFA",
+  "name": "iShares MSCI EAFE ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-msci-eafe-value-etf",
+  "symbol": "EFV",
+  "name": "iShares MSCI EAFE Value ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-msci-emerging-markets-etf",
+  "symbol": "EEM",
+  "name": "iShares MSCI Emerging Markets ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-msci-india-etf",
+  "symbol": "INDA",
+  "name": "iShares MSCI India ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-msci-japan-etf",
+  "symbol": "EWJ",
+  "name": "iShares MSCI Japan ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-msci-south-korea-etf",
+  "symbol": "EWY",
+  "name": "iShares MSCI South Korea ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-msci-taiwan-etf",
+  "symbol": "EWT",
+  "name": "Ishares Msci Taiwan ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-russell-1000-growth-etf",
+  "symbol": "IWF",
+  "name": "iShares Russell 1000 Growth ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-russell-2000-etf",
+  "symbol": "IWM",
+  "name": "iShares Russell 2000 ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-russell-2000-value-etf",
+  "symbol": "IWN",
+  "name": "iShares Russell 2000 Value ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-s-p-small-cap-600-value-etf",
+  "symbol": "IJS",
+  "name": "iShares S&P Small-Cap 600 Value ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-securitized-income-active-etf",
+  "symbol": "SECU",
+  "name": "iShares Securitized Income Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-semiconductor-etf",
+  "symbol": "SOXX",
+  "name": "iShares Semiconductor ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Semiconductors",
+  "leveraged": false
+ },
+ {
+  "id": "ishares-short-duration-bond-active-etf",
+  "symbol": "NEAR",
+  "name": "iShares Short Duration Bond Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "ishares-silver-trust",
+  "symbol": "SLV",
+  "name": "iShares Silver Trust",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "ishares-systematic-alternatives-active-etf",
+  "symbol": "IALT",
+  "name": "iShares Systematic Alternatives Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-systematic-bond-etf",
+  "symbol": "SYSB",
+  "name": "iShares Systematic Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-tips-bond-etf",
+  "symbol": "TIP",
+  "name": "iShares TIPS Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-total-return-active-etf",
+  "symbol": "BRTR",
+  "name": "iShares Total Return Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-treasury-bond-0-1yr-ucits-etf",
+  "symbol": "IB01.L",
+  "name": "iShares $ Treasury Bond 0-1yr UCITS ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-treasury-bond-1-3yr-ucits-etf",
+  "symbol": "IBTA.L",
+  "name": "iShares $ Treasury Bond 1-3yr UCITS ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-trust-ishares-core-high-dividend",
+  "symbol": "HDV",
+  "name": "Ishares Trust Ishares Core High Dividend",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-us-aerospace-and-defense-etf",
+  "symbol": "ITA",
+  "name": "iShares US Aerospace and Defense ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-us-equity-factor-rotation-active-etf",
+  "symbol": "DYNF",
+  "name": "iShares US Equity Factor Rotation Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-us-industry-rotation-active-etf",
+  "symbol": "INRO",
+  "name": "iShares US Industry Rotation Active ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ishares-us-technology-etf",
+  "symbol": "IYW",
+  "name": "iShares US Technology ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "janus-henderson-aaa-clo-etf",
+  "symbol": "JAAA",
+  "name": "Janus Henderson AAA CLO ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "jd-com",
+  "symbol": "JD",
+  "name": "JD.com",
+  "type": "stock",
+  "aliases": [
+   "JD.com"
+  ],
+  "solana": null
+ },
+ {
+  "id": "joby-aviation",
+  "symbol": "JOBY",
+  "name": "Joby Aviation",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "johnson-johnson",
+  "symbol": "JNJ",
+  "name": "Johnson & Johnson",
+  "type": "stock",
+  "aliases": [
+   "Johnson & Johnson",
+   "Tylenol"
+  ],
+  "solana": null
+ },
+ {
+  "id": "jpmorgan-chase",
+  "symbol": "JPM",
+  "name": "JPMorgan Chase",
+  "type": "stock",
+  "aliases": [
+   "Chase",
+   "JPMorgan"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "jpmorgan-equity-premium-income-etf",
+  "symbol": "JEPI",
+  "name": "JPMorgan Equity Premium Income ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials",
+  "leveraged": false
+ },
+ {
+  "id": "jpmorgan-nasdaq-equity-premium-income-etf",
+  "symbol": "JEPQ",
+  "name": "JPMorgan Nasdaq Equity Premium Income ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials",
+  "leveraged": false
+ },
+ {
+  "id": "kalshi-pre-ipo",
+  "symbol": "KALSHI",
+  "name": "Kalshi (Pre-IPO)",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "kanzhun",
+  "symbol": "BZ",
+  "name": "Kanzhun",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "keel-infrastructure",
+  "symbol": "KEEL",
+  "name": "Keel Infrastructure",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "kimberly-clark",
+  "symbol": "KMB",
+  "name": "Kimberly-Clark",
+  "type": "stock",
+  "aliases": [
+   "Huggies",
+   "Kimberly-Clark",
+   "Kleenex"
+  ],
+  "solana": null
+ },
+ {
+  "id": "kinder-morgan",
+  "symbol": "KMI",
+  "name": "Kinder Morgan",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "kla",
+  "symbol": "KLAC",
+  "name": "KLA",
+  "type": "stock",
+  "aliases": [
+   "KLA"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "knowledge-atlas-technology",
+  "symbol": "2513.HK",
+  "name": "Knowledge Atlas Technology (Zhipu)",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "kohls",
+  "symbol": "KSS",
+  "name": "Kohls",
+  "type": "stock",
+  "aliases": [
+   "Kohl's"
+  ],
+  "solana": null
+ },
+ {
+  "id": "kraneshares-csi-china-internet-etf",
+  "symbol": "KWEB",
+  "name": "KraneShares CSI China Internet ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology",
+  "leveraged": false
+ },
+ {
+  "id": "kraneshares-sse-star-market-50-index-etf",
+  "symbol": "KSTR",
+  "name": "KraneShares SSE STAR Market 50 Index ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "kraneshares-wahed-alternative-income-index-etf",
+  "symbol": "KWIN",
+  "name": "KraneShares Wahed Alternative Income Index ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "kratos-defense-and-security-solutions",
+  "symbol": "KTOS",
+  "name": "Kratos Defense and Security Solutions",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "krispy-kreme",
+  "symbol": "DNUT",
+  "name": "Krispy Kreme",
+  "type": "stock",
+  "aliases": [
+   "Krispy Kreme"
+  ],
+  "solana": null
+ },
+ {
+  "id": "l3harris-technologies",
+  "symbol": "LHX",
+  "name": "L3Harris Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "labcorp-holdings",
+  "symbol": "LH",
+  "name": "Labcorp Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "lam-research",
+  "symbol": "LRCX",
+  "name": "Lam Research",
+  "type": "stock",
+  "aliases": [
+   "Lam Research"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "lattice-semiconductor",
+  "symbol": "LSCC",
+  "name": "Lattice Semiconductor",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "lennar",
+  "symbol": "LEN",
+  "name": "Lennar",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "leverage-shares-2x-short-spacex-daily-etf",
+  "symbol": "SSPC",
+  "name": "Leverage Shares 2X Short SpaceX Daily ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "li-auto",
+  "symbol": "LI",
+  "name": "Li Auto",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "lightpath-technologies",
+  "symbol": "LPTH",
+  "name": "LightPath Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "lightwave-logic",
+  "symbol": "LWLG",
+  "name": "Lightwave Logic",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "linde-plc",
+  "symbol": "LIN",
+  "name": "Linde plc",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "listed-funds-trust-wahed-ftse-usa-shariah-etf",
+  "symbol": "HLAL",
+  "name": "Listed Funds Trust Wahed FTSE USA Shariah ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "lockheed",
+  "symbol": "LMT",
+  "name": "Lockheed",
+  "type": "stock",
+  "aliases": [
+   "F-35",
+   "Lockheed Martin"
+  ],
+  "solana": null,
+  "sector": "Industrials"
+ },
+ {
+  "id": "lpl-financial",
+  "symbol": "LPLA",
+  "name": "LPL Financial",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "lululemon",
+  "symbol": "LULU",
+  "name": "Lululemon Athletica",
+  "type": "stock",
+  "aliases": [
+   "Lululemon"
+  ],
+  "solana": null
+ },
+ {
+  "id": "lumentum",
+  "symbol": "LITE",
+  "name": "Lumentum",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "macom-technology-solutions-holdings",
+  "symbol": "MTSI",
+  "name": "MACOM Technology Solutions Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "main-street-capital",
+  "symbol": "MAIN",
+  "name": "Main Street Capital",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "mara-holdings",
+  "symbol": "MARA",
+  "name": "MARA Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "marathon-petroleum",
+  "symbol": "MPC",
+  "name": "Marathon Petroleum",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "marriott-international",
+  "symbol": "MAR",
+  "name": "Marriott International",
+  "type": "stock",
+  "aliases": [
+   "Marriott"
+  ],
+  "solana": null
+ },
+ {
+  "id": "marvell-technology",
+  "symbol": "MRVL",
+  "name": "Marvell Technology",
+  "type": "stock",
+  "aliases": [
+   "Marvell"
+  ],
+  "solana": null
+ },
+ {
+  "id": "mastercard",
+  "symbol": "MA",
+  "name": "Mastercard",
+  "type": "stock",
+  "aliases": [
+   "Mastercard"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "maxlinear",
+  "symbol": "MXL",
+  "name": "MaxLinear",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "mcdonald-s",
+  "symbol": "MCD",
+  "name": "McDonald's",
+  "type": "stock",
+  "aliases": [
+   "Big Mac",
+   "Happy Meal",
+   "McDonald's"
+  ],
+  "solana": null,
+  "sector": "Consumer"
+ },
+ {
+  "id": "mckesson",
+  "symbol": "MCK",
+  "name": "McKesson",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "medtronic",
+  "symbol": "MDT",
+  "name": "Medtronic",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "mercadolibre",
+  "symbol": "MELI",
+  "name": "MercadoLibre",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "merck",
+  "symbol": "MRK",
+  "name": "Merck",
+  "type": "stock",
+  "aliases": [
+   "Merck"
+  ],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "meta-platforms",
+  "symbol": "META",
+  "name": "Meta Platforms",
+  "type": "stock",
+  "aliases": [
+   "Facebook",
+   "Instagram",
+   "Quest",
+   "Ray-Ban Meta",
+   "Threads",
+   "WhatsApp"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "mgm-resorts-international",
+  "symbol": "MGM",
+  "name": "MGM Resorts International",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "micron-technology",
+  "symbol": "MU",
+  "name": "Micron Technology",
+  "type": "stock",
+  "aliases": [
+   "Micron"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "microsoft",
+  "symbol": "MSFT",
+  "name": "Microsoft",
+  "type": "stock",
+  "aliases": [
+   "Activision",
+   "Azure",
+   "Call of Duty",
+   "Microsoft",
+   "Office 365",
+   "Surface",
+   "Windows",
+   "Xbox"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "microstrategy",
+  "symbol": "MSTR",
+  "name": "Strategy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "minimax-group",
+  "symbol": "100.HK",
+  "name": "MiniMax Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "mks-inc",
+  "symbol": "MKSI",
+  "name": "MKS",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "mobileye-global",
+  "symbol": "MBLY",
+  "name": "Mobileye Global",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "moderna",
+  "symbol": "MRNA",
+  "name": "Moderna",
+  "type": "stock",
+  "aliases": [
+   "Moderna"
+  ],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "modine-manufacturing",
+  "symbol": "MOD",
+  "name": "Modine Manufacturing",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "monday-com",
+  "symbol": "MNDY",
+  "name": "monday.com",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "mongodb",
+  "symbol": "MDB",
+  "name": "MongoDB",
+  "type": "stock",
+  "aliases": [
+   "MongoDB"
+  ],
+  "solana": null
+ },
+ {
+  "id": "monolithic-power-systems",
+  "symbol": "MPWR",
+  "name": "Monolithic Power Systems",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "morgan-stanley",
+  "symbol": "MS",
+  "name": "Morgan Stanley",
+  "type": "stock",
+  "aliases": [
+   "Morgan Stanley"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "motorola-solutions",
+  "symbol": "MSI",
+  "name": "Motorola Solutions",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "mp-materials",
+  "symbol": "MP",
+  "name": "MP Materials",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "nakamoto",
+  "symbol": "NAKA",
+  "name": "Nakamoto",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "nano-nuclear-energy",
+  "symbol": "NNE",
+  "name": "Nano Nuclear Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "nasdaq-inc",
+  "symbol": "NDAQ",
+  "name": "Nasdaq Inc.",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "navan",
+  "symbol": "NAVN",
+  "name": "Navan",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "navitas-semiconductor",
+  "symbol": "NVTS",
+  "name": "Navitas Semiconductor",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "nebius-group",
+  "symbol": "NBIS",
+  "name": "Nebius Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "netapp",
+  "symbol": "NTAP",
+  "name": "NetApp",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "netcapital",
+  "symbol": "NCPL",
+  "name": "Netcapital",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "netease",
+  "symbol": "NTES",
+  "name": "NetEase",
+  "type": "stock",
+  "aliases": [
+   "NetEase"
+  ],
+  "solana": null
+ },
+ {
+  "id": "netflix",
+  "symbol": "NFLX",
+  "name": "Netflix",
+  "type": "stock",
+  "aliases": [
+   "Netflix",
+   "Stranger Things"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "neuralink-pre-ipo",
+  "symbol": "NEURALINK",
+  "name": "Neuralink (Pre-IPO)",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "newmont",
+  "symbol": "NEM",
+  "name": "Newmont",
+  "type": "stock",
+  "aliases": [
+   "Newmont"
+  ],
+  "solana": null,
+  "sector": "Materials"
+ },
+ {
+  "id": "nextera-energy",
+  "symbol": "NEE",
+  "name": "NextEra Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "nike",
+  "symbol": "NKE",
+  "name": "Nike",
+  "type": "stock",
+  "aliases": [
+   "Air Max",
+   "Converse",
+   "Jordan",
+   "Nike"
+  ],
+  "solana": null,
+  "sector": "Consumer"
+ },
+ {
+  "id": "nio",
+  "symbol": "NIO",
+  "name": "NIO",
+  "type": "stock",
+  "aliases": [
+   "NIO"
+  ],
+  "solana": null
+ },
+ {
+  "id": "nokia",
+  "symbol": "NOK",
+  "name": "Nokia",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "northrop-grumman",
+  "symbol": "NOC",
+  "name": "Northrop Grumman",
+  "type": "stock",
+  "aliases": [
+   "Northrop Grumman"
+  ],
+  "solana": null,
+  "sector": "Industrials"
+ },
+ {
+  "id": "novo-nordisk",
+  "symbol": "NVO",
+  "name": "Novo Nordisk",
+  "type": "stock",
+  "aliases": [
+   "Ozempic",
+   "Wegovy"
+  ],
+  "solana": null
+ },
+ {
+  "id": "nu",
+  "symbol": "NU",
+  "name": "Nu",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "nucor",
+  "symbol": "NUE",
+  "name": "Nucor",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "nuscale-power",
+  "symbol": "SMR",
+  "name": "NuScale Power",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "nvidia",
+  "symbol": "NVDA",
+  "name": "Nvidia",
+  "type": "stock",
+  "aliases": [
+   "CUDA",
+   "GeForce",
+   "NVIDIA",
+   "RTX 5090"
+  ],
+  "solana": {
+   "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+   "issuer": "xStocks",
+   "coinId": "nvidia-xstock",
+   "liquidityUsd": 3901517,
+   "buyable": true,
+   "tokenProgram": "token-2022",
+   "decimals": 8
+  },
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "nxp-semiconductors",
+  "symbol": "NXPI",
+  "name": "NXP Semiconductors",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "occidental-petroleum",
+  "symbol": "OXY",
+  "name": "Occidental Petroleum",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "oklo",
+  "symbol": "OKLO",
+  "name": "Oklo",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "okta",
+  "symbol": "OKTA",
+  "name": "Okta",
+  "type": "stock",
+  "aliases": [
+   "Okta"
+  ],
+  "solana": null
+ },
+ {
+  "id": "on-holding-ag",
+  "symbol": "ONON",
+  "name": "On Holding AG",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "on-semiconductor",
+  "symbol": "ON",
+  "name": "ON Semiconductor",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "ondas-holdings",
+  "symbol": "ONDS",
+  "name": "Ondas Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "one-stop-systems",
+  "symbol": "OSS",
+  "name": "One Stop Systems",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "onto-innovation",
+  "symbol": "ONTO",
+  "name": "Onto Innovation",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "openai-pre-ipo",
+  "symbol": "OPENAI",
+  "name": "OpenAI (Pre-IPO)",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "opendoor-technologies",
+  "symbol": "OPEN",
+  "name": "Opendoor Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "oracle",
+  "symbol": "ORCL",
+  "name": "Oracle",
+  "type": "stock",
+  "aliases": [
+   "Oracle"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "oscar-health",
+  "symbol": "OSCR",
+  "name": "Oscar Health",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "oura-pre-ipo",
+  "symbol": "OURA",
+  "name": "Oura (Pre-IPO)",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "ouster",
+  "symbol": "OUST",
+  "name": "Ouster",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "palantir-technologies",
+  "symbol": "PLTR",
+  "name": "Palantir Technologies",
+  "type": "stock",
+  "aliases": [
+   "Palantir"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "palatin-technologies",
+  "symbol": "PTN",
+  "name": "Palatin Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "palo-alto-networks",
+  "symbol": "PANW",
+  "name": "Palo Alto Networks",
+  "type": "stock",
+  "aliases": [
+   "Palo Alto Networks"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "pan-american-silver-corp",
+  "symbol": "PAAS",
+  "name": "Pan American Silver Corp.",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials"
+ },
+ {
+  "id": "parker-hannifin",
+  "symbol": "PH",
+  "name": "Parker-Hannifin",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "paypal",
+  "symbol": "PYPL",
+  "name": "PayPal",
+  "type": "stock",
+  "aliases": [
+   "PayPal"
+  ],
+  "solana": null
+ },
+ {
+  "id": "pdd-holdings",
+  "symbol": "PDD",
+  "name": "PDD Holdings",
+  "type": "stock",
+  "aliases": [
+   "Pinduoduo",
+   "Temu"
+  ],
+  "solana": null
+ },
+ {
+  "id": "peloton-interactive",
+  "symbol": "PTON",
+  "name": "Peloton Interactive",
+  "type": "stock",
+  "aliases": [
+   "Peloton"
+  ],
+  "solana": null
+ },
+ {
+  "id": "penguin-solutions",
+  "symbol": "PENG",
+  "name": "Penguin Solutions",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "pentair-plc",
+  "symbol": "PNR",
+  "name": "Pentair plc",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "pepsico",
+  "symbol": "PEP",
+  "name": "PepsiCo",
+  "type": "stock",
+  "aliases": [
+   "Doritos",
+   "Gatorade",
+   "Lay's",
+   "Mountain Dew",
+   "Pepsi"
+  ],
+  "solana": null
+ },
+ {
+  "id": "permian-resources",
+  "symbol": "PR",
+  "name": "Permian Resources",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "petrobras",
+  "symbol": "PBR",
+  "name": "Petrobras",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "pfizer",
+  "symbol": "PFE",
+  "name": "Pfizer",
+  "type": "stock",
+  "aliases": [
+   "Pfizer"
+  ],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "pg-e",
+  "symbol": "PCG",
+  "name": "PG&E",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "philip-morris",
+  "symbol": "PM",
+  "name": "Philip Morris",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "pimco-0-5-year-high-yield-corporate-bond-index-etf",
+  "symbol": "HYS",
+  "name": "PIMCO 0-5 Year High Yield Corporate Bond Index ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "planet-labs",
+  "symbol": "PL",
+  "name": "Planet Labs",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "playboy",
+  "symbol": "PLBY",
+  "name": "Playboy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "plug-power",
+  "symbol": "PLUG",
+  "name": "Plug Power",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "plus-korea-defense-industry-index-etf",
+  "symbol": "KDEF",
+  "name": "PLUS Korea Defense Industry Index ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "poet-technologies",
+  "symbol": "POET",
+  "name": "POET Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "polymarket-pre-ipo",
+  "symbol": "POLYMARKET",
+  "name": "Polymarket (Pre-IPO)",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "pop-mart-international",
+  "symbol": "9992.HK",
+  "name": "Pop Mart International",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "powell-industries",
+  "symbol": "POWL",
+  "name": "Powell Industries",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "procter-gamble",
+  "symbol": "PG",
+  "name": "Procter & Gamble",
+  "type": "stock",
+  "aliases": [
+   "Gillette",
+   "Pampers",
+   "Procter & Gamble",
+   "Tide"
+  ],
+  "solana": null
+ },
+ {
+  "id": "procure-etf-trust-ii-procure-space-etf",
+  "symbol": "UFO",
+  "name": "Procure ETF Trust II Procure Space ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "prologis-inc",
+  "symbol": "PLD",
+  "name": "Prologis",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "proshares-bitcoin-etf",
+  "symbol": "BITO",
+  "name": "ProShares Bitcoin ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "proshares-short-bitcoin-etf",
+  "symbol": "BITI",
+  "name": "ProShares Short Bitcoin ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "proshares-short-qqq",
+  "symbol": "PSQ",
+  "name": "ProShares Short QQQ",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "proshares-short-s-p500",
+  "symbol": "SH",
+  "name": "ProShares Short S&P500",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "proshares-ultra-crc",
+  "symbol": "CRCA",
+  "name": "Proshares Ultra CRC",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "proshares-ultra-qqq",
+  "symbol": "QLD",
+  "name": "ProShares Ultra QQQ",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "proshares-ultra-vix-short-term-futures-etf",
+  "symbol": "UVXY",
+  "name": "ProShares Ultra VIX Short-Term Futures ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "proshares-ultrapro-qqq",
+  "symbol": "TQQQ",
+  "name": "ProShares UltraPro QQQ",
+  "type": "etf",
+  "aliases": [],
+  "solana": {
+   "mint": "14W1itEkV7k1W819mLSknFTaMmkCtPokbF2tRkPUondo",
+   "issuer": "Ondo Finance",
+   "coinId": "proshares-ultrapro-qqq-ondo-tokenized",
+   "liquidityUsd": 4,
+   "buyable": false,
+   "tokenProgram": "token-2022",
+   "decimals": 9
+  },
+  "leveraged": true
+ },
+ {
+  "id": "proshares-ultrapro-s-p500-etf",
+  "symbol": "UPRO",
+  "name": "ProShares UltraPro S&P500 ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "proshares-ultrapro-short-qqq",
+  "symbol": "SQQQ",
+  "name": "ProShares UltraPro Short QQQ",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "proshares-ultrapro-short-s-p-500",
+  "symbol": "SPXU",
+  "name": "ProShares UltraPro Short S&P 500",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "proshares-ultrashort-20-year-treasury",
+  "symbol": "TBT",
+  "name": "ProShares UltraShort 20+ Year Treasury",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "proshares-ultrashort-s-p500",
+  "symbol": "SDS",
+  "name": "ProShares UltraShort S&P500",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "prospect-capital",
+  "symbol": "PSEC",
+  "name": "Prospect Capital",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "qualcomm",
+  "symbol": "QCOM",
+  "name": "Qualcomm",
+  "type": "stock",
+  "aliases": [
+   "Qualcomm",
+   "Snapdragon"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "quanta-services",
+  "symbol": "PWR",
+  "name": "Quanta Services",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "quantinuum",
+  "symbol": "QNT",
+  "name": "Quantinuum",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "quantum-computing",
+  "symbol": "QUBT",
+  "name": "Quantum Computing",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "quantumscape",
+  "symbol": "QS",
+  "name": "Quantumscape",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "realty-income",
+  "symbol": "O",
+  "name": "Realty Income",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "red-cat-holdings",
+  "symbol": "RCAT",
+  "name": "Red Cat Holdings",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "reddit",
+  "symbol": "RDDT",
+  "name": "Reddit",
+  "type": "stock",
+  "aliases": [
+   "Reddit"
+  ],
+  "solana": null
+ },
+ {
+  "id": "redwire",
+  "symbol": "RDW",
+  "name": "Redwire",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "regeneron-pharmaceuticals",
+  "symbol": "REGN",
+  "name": "Regeneron Pharmaceuticals",
+  "type": "stock",
+  "aliases": [
+   "Regeneron"
+  ],
+  "solana": null,
+  "sector": "Healthcare"
+ },
+ {
+  "id": "revolution-medicines",
+  "symbol": "RVMD",
+  "name": "Revolution Medicines",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "rigetti-computing",
+  "symbol": "RGTI",
+  "name": "Rigetti Computing",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "riot-platforms",
+  "symbol": "RIOT",
+  "name": "Riot Platforms",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "rivian-automotive",
+  "symbol": "RIVN",
+  "name": "Rivian Automotive",
+  "type": "stock",
+  "aliases": [
+   "Rivian"
+  ],
+  "solana": null
+ },
+ {
+  "id": "robinhood-markets",
+  "symbol": "HOOD",
+  "name": "Robinhood Markets",
+  "type": "stock",
+  "aliases": [
+   "Robinhood"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "roblox",
+  "symbol": "RBLX",
+  "name": "Roblox",
+  "type": "stock",
+  "aliases": [
+   "Roblox"
+  ],
+  "solana": null
+ },
+ {
+  "id": "robostrategy",
+  "symbol": "BOT",
+  "name": "RoboStrategy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "rocket-lab",
+  "symbol": "RKLB",
+  "name": "Rocket Lab",
+  "type": "stock",
+  "aliases": [
+   "Rocket Lab"
+  ],
+  "solana": null
+ },
+ {
+  "id": "rockwell-automation",
+  "symbol": "ROK",
+  "name": "Rockwell Automation",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "roundhill-magnificent-seven-etf",
+  "symbol": "MAGS",
+  "name": "Roundhill Magnificent Seven ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "roundhill-meme-stock-etf",
+  "symbol": "MEME",
+  "name": "Roundhill Meme Stock ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "roundhill-memory-etf",
+  "symbol": "DRAM",
+  "name": "Roundhill Memory ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": {
+   "mint": "DRAMjSWR7HRfJKjRkvQWYL2bcaejaVhuxEcjf4pAY4Cw",
+   "issuer": "Backpack Securities",
+   "coinId": "roundhill-memory-etf-backpack-securities",
+   "liquidityUsd": 139008,
+   "buyable": true,
+   "tokenProgram": "token-2022",
+   "decimals": 6
+  },
+  "leveraged": false
+ },
+ {
+  "id": "roundhill-photonics-optics-etf",
+  "symbol": "LYTE",
+  "name": "Roundhill Photonics & Optics ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "roundhill-t-rex-2x-long-dram-daily-target-etf",
+  "symbol": "RAM",
+  "name": "Roundhill T-REX 2X Long DRAM Daily Target ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Consumer",
+  "leveraged": true
+ },
+ {
+  "id": "rtx",
+  "symbol": "RTX",
+  "name": "RTX",
+  "type": "stock",
+  "aliases": [
+   "RTX"
+  ],
+  "solana": null,
+  "sector": "Industrials"
+ },
+ {
+  "id": "rubrik",
+  "symbol": "RBRK",
+  "name": "Rubrik",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "rumble",
+  "symbol": "RUM",
+  "name": "Rumble",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "s-p-global",
+  "symbol": "SPGI",
+  "name": "S&P Global",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "salesforce",
+  "symbol": "CRM",
+  "name": "Salesforce",
+  "type": "stock",
+  "aliases": [
+   "Salesforce"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "samsung-electronics",
+  "symbol": "005930.KS",
+  "name": "Samsung Electronics",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "sandisk",
+  "symbol": "SNDK",
+  "name": "SanDisk",
+  "type": "stock",
+  "aliases": [
+   "SanDisk"
+  ],
+  "solana": {
+   "mint": "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
+   "issuer": "Backpack Securities",
+   "coinId": "sandisk-backpack-securities",
+   "liquidityUsd": 276202,
+   "buyable": true,
+   "tokenProgram": "token-2022",
+   "decimals": 6
+  },
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "sap",
+  "symbol": "SAP",
+  "name": "SAP",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "schwab-international-equity-etf",
+  "symbol": "SCHF",
+  "name": "Schwab International Equity ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials",
+  "leveraged": false
+ },
+ {
+  "id": "schwab-us-dividend-equity-etf",
+  "symbol": "SCHD",
+  "name": "Schwab US Dividend Equity ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials",
+  "leveraged": false
+ },
+ {
+  "id": "schwab-us-reit-etf",
+  "symbol": "SCHH",
+  "name": "Schwab US REIT ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials",
+  "leveraged": false
+ },
+ {
+  "id": "sea",
+  "symbol": "SE",
+  "name": "Sea",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "seagate",
+  "symbol": "STX",
+  "name": "Seagate",
+  "type": "stock",
+  "aliases": [
+   "Seagate"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "securitize",
+  "symbol": "SECZ",
+  "name": "Securitize",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "sellas-life-sciences-group",
+  "symbol": "SLS",
+  "name": "Sellas Life Sciences Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "servicenow",
+  "symbol": "NOW",
+  "name": "ServiceNow",
+  "type": "stock",
+  "aliases": [
+   "ServiceNow"
+  ],
+  "solana": null
+ },
+ {
+  "id": "sharonai",
+  "symbol": "SHAZ",
+  "name": "SharonAI",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "sharplink-gaming-inc",
+  "symbol": "SBET",
+  "name": "SharpLink Gaming",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "shell",
+  "symbol": "SHEL",
+  "name": "Shell",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "shopify",
+  "symbol": "SHOP",
+  "name": "Shopify",
+  "type": "stock",
+  "aliases": [
+   "Shopify"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "silicon-motion-technology",
+  "symbol": "SIMO",
+  "name": "Silicon Motion Technology",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "silver",
+  "symbol": "XAG",
+  "name": "Silver",
+  "type": "commodity",
+  "aliases": [
+   "Silver",
+   "silver coin"
+  ],
+  "solana": null,
+  "sector": "Materials"
+ },
+ {
+  "id": "sitime",
+  "symbol": "SITM",
+  "name": "SiTime",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "sk-hynix",
+  "symbol": "SKHY",
+  "name": "SK Hynix - ADR",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "sk-hynix-inc",
+  "symbol": "000660.KS",
+  "name": "SK Hynix",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "snap",
+  "symbol": "SNAP",
+  "name": "Snap",
+  "type": "stock",
+  "aliases": [
+   "Snapchat"
+  ],
+  "solana": null
+ },
+ {
+  "id": "snowflake",
+  "symbol": "SNOW",
+  "name": "Snowflake",
+  "type": "stock",
+  "aliases": [
+   "Snowflake"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "sofi-technologies",
+  "symbol": "SOFI",
+  "name": "SoFi Technologies",
+  "type": "stock",
+  "aliases": [
+   "SoFi"
+  ],
+  "solana": null
+ },
+ {
+  "id": "solaredge-technologies",
+  "symbol": "SEDG",
+  "name": "SolarEdge Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "sony-group",
+  "symbol": "SONY",
+  "name": "Sony Group",
+  "type": "stock",
+  "aliases": [
+   "PlayStation",
+   "Sony"
+  ],
+  "solana": null
+ },
+ {
+  "id": "soundhound-ai",
+  "symbol": "SOUN",
+  "name": "SoundHound AI",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "southern",
+  "symbol": "SO",
+  "name": "Southern",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "southern-copper",
+  "symbol": "SCCO",
+  "name": "Southern Copper",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials"
+ },
+ {
+  "id": "southwest-airlines",
+  "symbol": "LUV",
+  "name": "Southwest Airlines",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Industrials"
+ },
+ {
+  "id": "sp-funds-dow-jones-global-sukuk-etf",
+  "symbol": "SPSK",
+  "name": "SP Funds Dow Jones Global Sukuk ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "sp-funds-s-p-500-sharia-etf",
+  "symbol": "SPUS",
+  "name": "SP Funds S&P 500 Sharia ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "sp-funds-s-p-global-reit-sharia-etf",
+  "symbol": "SPRE",
+  "name": "SP Funds S&P Global REIT Sharia ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Real Estate",
+  "leveraged": false
+ },
+ {
+  "id": "sp-funds-s-p-global-technology-etf",
+  "symbol": "SPTE",
+  "name": "SP Funds S&P Global Technology ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "sp-funds-s-p-world-ex-us-etf",
+  "symbol": "SPWO",
+  "name": "SP Funds S&P World (ex-US) ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "spacex",
+  "symbol": "SPCX",
+  "name": "SpaceX",
+  "type": "stock",
+  "aliases": [
+   "SpaceX",
+   "Starlink",
+   "Starship"
+  ],
+  "solana": {
+   "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+   "issuer": "xStocks",
+   "coinId": "spacex-xstocks",
+   "liquidityUsd": 1980653,
+   "buyable": true,
+   "tokenProgram": "token-2022",
+   "decimals": 8
+  }
+ },
+ {
+  "id": "spacex-pre-ipo",
+  "symbol": "SPACEX",
+  "name": "SpaceX (Pre-IPO)",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "spdr-bloomberg-1-3-month-t-bill-etf",
+  "symbol": "BIL",
+  "name": "SPDR Bloomberg 1-3 Month T-Bill ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "spdr-bridgewater-all-weather-etf",
+  "symbol": "ALLW",
+  "name": "SPDR Bridgewater All Weather ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "spdr-gold-shares",
+  "symbol": "GLD",
+  "name": "SPDR Gold Shares",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "spdr-s-p-500-etf-trust",
+  "symbol": "SPY",
+  "name": "SPDR S&P 500 ETF Trust",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "spdr-s-p-biotech-etf",
+  "symbol": "XBI",
+  "name": "SPDR S&P Biotech ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Healthcare",
+  "leveraged": false
+ },
+ {
+  "id": "sphere-entertainment",
+  "symbol": "SPHR",
+  "name": "Sphere Entertainment",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Communication Services"
+ },
+ {
+  "id": "spotify",
+  "symbol": "SPOT",
+  "name": "Spotify",
+  "type": "stock",
+  "aliases": [
+   "Spotify"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "sprott-funds-trust-sprott-junior-uranium-miners-etf",
+  "symbol": "URNJ",
+  "name": "Sprott Funds Trust Sprott Junior Uranium Miners ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "sprott-nickel-miners-etf",
+  "symbol": "NIKL",
+  "name": "Sprott Nickel Miners ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "sprott-uranium-miners-etf",
+  "symbol": "URNM",
+  "name": "Sprott Uranium Miners ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "stablecoinx",
+  "symbol": "USDE",
+  "name": "Stablecoinx",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "starbucks",
+  "symbol": "SBUX",
+  "name": "Starbucks",
+  "type": "stock",
+  "aliases": [
+   "Frappuccino",
+   "Starbucks"
+  ],
+  "solana": null,
+  "sector": "Consumer"
+ },
+ {
+  "id": "state-street-energy-select-sector-spdr-fund",
+  "symbol": "XLE",
+  "name": "State Street Energy Select Sector SPDR Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "state-street-spdr-dow-jones-industrial-average-etf-trust",
+  "symbol": "DIA",
+  "name": "State Street SPDR Dow Jones Industrial Average ETF Trust",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "state-street-spdr-nuveen-ice-high-yield-municipal-bond-etf",
+  "symbol": "HYMB",
+  "name": "State Street SPDR Nuveen ICE High Yield Municipal Bond ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "state-street-spdr-portfolio-s-p-500-etf",
+  "symbol": "SPYM",
+  "name": "State Street SPDR Portfolio S&P 500 ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "state-street-spdr-s-p-oil-gas-exploration-production-etf",
+  "symbol": "XOP",
+  "name": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "state-street-technology-select-sector-spdr-etf",
+  "symbol": "XLK",
+  "name": "State Street Technology Select Sector SPDR ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "stellantis-n-v",
+  "symbol": "STLA",
+  "name": "Stellantis N.V.",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "sterling-infrastructure",
+  "symbol": "STRL",
+  "name": "Sterling Infrastructure",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "stmicroelectronics",
+  "symbol": "STM",
+  "name": "STMicroelectronics",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "strategy-pp-variable",
+  "symbol": "STRC",
+  "name": "Strategy PP Variable",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "strategy-stride-preferred",
+  "symbol": "STRD",
+  "name": "Strategy Stride Preferred",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "strategy-strife-preferred",
+  "symbol": "STRF",
+  "name": "Strategy Strife Preferred",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "strive",
+  "symbol": "ASST",
+  "name": "Strive",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "strive-preferred",
+  "symbol": "SATA",
+  "name": "Strive Preferred",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "sunrun",
+  "symbol": "RUN",
+  "name": "Sunrun",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "super-micro-computer",
+  "symbol": "SMCI",
+  "name": "Super Micro Computer",
+  "type": "stock",
+  "aliases": [
+   "Supermicro"
+  ],
+  "solana": null
+ },
+ {
+  "id": "symbotic",
+  "symbol": "SYM",
+  "name": "Symbotic",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "synopsys",
+  "symbol": "SNPS",
+  "name": "Synopsys",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "t-mobile-us",
+  "symbol": "TMUS",
+  "name": "T-Mobile US",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "t-rex-2x-inverse-mstr-daily-target-etf",
+  "symbol": "MSTZ",
+  "name": "T-Rex 2X Inverse MSTR Daily Target ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Consumer",
+  "leveraged": true
+ },
+ {
+  "id": "t-rex-2x-inverse-tesla-daily-target-etf",
+  "symbol": "TSLZ",
+  "name": "T-Rex 2x Inverse Tesla Daily Target ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Consumer",
+  "leveraged": true
+ },
+ {
+  "id": "t-rex-2x-long-mstr-daily-target-etf",
+  "symbol": "MSTU",
+  "name": "T-Rex 2X Long MSTR Daily Target ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Consumer",
+  "leveraged": true
+ },
+ {
+  "id": "t-rowe-price-technology-etf",
+  "symbol": "TTEQ",
+  "name": "T Rowe Price Technology ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "t1-energy",
+  "symbol": "TE",
+  "name": "T1 Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "taiwan-semiconductor-manufacturing",
+  "symbol": "TSM",
+  "name": "Taiwan Semiconductor Manufacturing - ADR",
+  "type": "stock",
+  "aliases": [
+   "TSMC"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "take-two-interactive-software",
+  "symbol": "TTWO",
+  "name": "Take-Two Interactive Software",
+  "type": "stock",
+  "aliases": [
+   "Grand Theft Auto",
+   "NBA 2K"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "talen-energy",
+  "symbol": "TLN",
+  "name": "Talen Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "target",
+  "symbol": "TGT",
+  "name": "Target",
+  "type": "stock",
+  "aliases": [
+   "Target"
+  ],
+  "solana": null,
+  "sector": "Consumer"
+ },
+ {
+  "id": "taskus",
+  "symbol": "TASK",
+  "name": "TaskUs",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "tema-photonics-optical-etf",
+  "symbol": "LAZR",
+  "name": "Tema Photonics & Optical ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "tema-space-innovators-etf",
+  "symbol": "NASA",
+  "name": "Tema Space Innovators ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "tempus-ai",
+  "symbol": "TEM",
+  "name": "Tempus AI",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "tencent",
+  "symbol": "700.HK",
+  "name": "Tencent",
+  "type": "stock",
+  "aliases": [
+   "Tencent",
+   "WeChat"
+  ],
+  "solana": null
+ },
+ {
+  "id": "tencent-holdings",
+  "symbol": "TCEHY",
+  "name": "Tencent - ADR",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "tencent-music-entertainment-group",
+  "symbol": "TME",
+  "name": "Tencent Music Entertainment Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Communication Services"
+ },
+ {
+  "id": "teradyne",
+  "symbol": "TER",
+  "name": "Teradyne",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "terawulf",
+  "symbol": "WULF",
+  "name": "Terawulf",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "tesla",
+  "symbol": "TSLA",
+  "name": "Tesla",
+  "type": "stock",
+  "aliases": [
+   "Cybertruck",
+   "Model 3",
+   "Model Y",
+   "Powerwall",
+   "Tesla"
+  ],
+  "solana": null
+ },
+ {
+  "id": "teucrium-wheat-fund",
+  "symbol": "WEAT",
+  "name": "Teucrium Wheat Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "texas-instruments",
+  "symbol": "TXN",
+  "name": "Texas Instruments",
+  "type": "stock",
+  "aliases": [
+   "Texas Instruments"
+  ],
+  "solana": null
+ },
+ {
+  "id": "the-cigna",
+  "symbol": "CI",
+  "name": "The Cigna",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "the-toronto-dominion-bank",
+  "symbol": "TD",
+  "name": "The Toronto-Dominion Bank",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "the-trade-desk",
+  "symbol": "TTD",
+  "name": "The Trade Desk",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "the-travelers-companies",
+  "symbol": "TRV",
+  "name": "The Travelers Companies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "thermo-fisher-scientific",
+  "symbol": "TMO",
+  "name": "Thermo Fisher Scientific",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "tidal-trust-ii-defiance-oil-enhanced-options-income-etf",
+  "symbol": "USOY",
+  "name": "Tidal Trust II Defiance Oil Enhanced Options Income ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "ton",
+  "symbol": "TONX",
+  "name": "TON",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "tootsie-roll-industries",
+  "symbol": "TR",
+  "name": "Tootsie Roll Industries",
+  "type": "stock",
+  "aliases": [
+   "Tootsie Roll"
+  ],
+  "solana": null
+ },
+ {
+  "id": "tower-semiconductor",
+  "symbol": "TSEM",
+  "name": "Tower Semiconductor",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "toyota",
+  "symbol": "TM",
+  "name": "Toyota - ADR",
+  "type": "stock",
+  "aliases": [
+   "Toyota"
+  ],
+  "solana": null
+ },
+ {
+  "id": "tradr-2x-long-sndk-daily-etf",
+  "symbol": "SNXX",
+  "name": "Tradr 2X Long SNDK Daily ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "tradr-2x-short-spacex-daily-etf",
+  "symbol": "SPCG",
+  "name": "Tradr 2X Short SpaceX Daily ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": true
+ },
+ {
+  "id": "trip-com-group",
+  "symbol": "TCOM",
+  "name": "Trip.com Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "tron",
+  "symbol": "TRON",
+  "name": "Tron",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "trump-media-technology-group",
+  "symbol": "DJT",
+  "name": "Trump Media & Technology Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Communication Services"
+ },
+ {
+  "id": "tsakos-energy-navigation",
+  "symbol": "TEN",
+  "name": "Tsakos Energy Navigation",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "ttm-technologies",
+  "symbol": "TTMI",
+  "name": "TTM Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "twenty-one-capital",
+  "symbol": "XXI",
+  "name": "Twenty One Capital",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "twilio",
+  "symbol": "TWLO",
+  "name": "Twilio",
+  "type": "stock",
+  "aliases": [
+   "Twilio"
+  ],
+  "solana": null
+ },
+ {
+  "id": "uber",
+  "symbol": "UBER",
+  "name": "Uber",
+  "type": "stock",
+  "aliases": [
+   "Uber",
+   "Uber Eats"
+  ],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "uipath",
+  "symbol": "PATH",
+  "name": "UiPath",
+  "type": "stock",
+  "aliases": [
+   "UiPath"
+  ],
+  "solana": null
+ },
+ {
+  "id": "unilever",
+  "symbol": "UL",
+  "name": "Unilever",
+  "type": "stock",
+  "aliases": [
+   "Dove",
+   "Hellmann's",
+   "Unilever"
+  ],
+  "solana": null
+ },
+ {
+  "id": "union-pacific-corporation",
+  "symbol": "UNP",
+  "name": "Union Pacific Corporation",
+  "type": "stock",
+  "aliases": [
+   "Union Pacific"
+  ],
+  "solana": null,
+  "sector": "Industrials"
+ },
+ {
+  "id": "united-microelectronics",
+  "symbol": "UMC",
+  "name": "United Microelectronics - ADR",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "united-states-antimony",
+  "symbol": "UAMY",
+  "name": "United States Antimony",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "united-states-oil-fund",
+  "symbol": "USO",
+  "name": "United States Oil Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "unitedhealth",
+  "symbol": "UNH",
+  "name": "UnitedHealth",
+  "type": "stock",
+  "aliases": [
+   "UnitedHealth"
+  ],
+  "solana": null
+ },
+ {
+  "id": "ups",
+  "symbol": "UPS",
+  "name": "UPS",
+  "type": "stock",
+  "aliases": [
+   "UPS"
+  ],
+  "solana": null,
+  "sector": "Industrials"
+ },
+ {
+  "id": "uranium-energy",
+  "symbol": "UEC",
+  "name": "Uranium Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "us-brent-oil-fund",
+  "symbol": "BNO",
+  "name": "US Brent Oil Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "us-copper-index-fund",
+  "symbol": "CPER",
+  "name": "US Copper Index Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "us-natural-gas-fund",
+  "symbol": "UNG",
+  "name": "US Natural Gas Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "usa-rare-earth",
+  "symbol": "USAR",
+  "name": "USA Rare Earth",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "utilities-select-sector-spdr-fund",
+  "symbol": "XLU",
+  "name": "Utilities Select Sector SPDR Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "vale-sa",
+  "symbol": "VALE",
+  "name": "Vale SA",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "valero-energy",
+  "symbol": "VLO",
+  "name": "Valero Energy",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy"
+ },
+ {
+  "id": "valkyrie-etf-trust-ii-coin-bitcoin-mining-etf",
+  "symbol": "WGMI",
+  "name": "Valkyrie ETF Trust II Coin Bitcoin Mining ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "vaneck-bitcoin-etf",
+  "symbol": "HODL",
+  "name": "VanEck Bitcoin ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "vaneck-clo-etf",
+  "symbol": "CLOI",
+  "name": "VanEck CLO ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "vaneck-digital-transformation-etf",
+  "symbol": "DAPP",
+  "name": "VanEck Digital Transformation ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology",
+  "leveraged": false
+ },
+ {
+  "id": "vaneck-gold-miners-etf",
+  "symbol": "GDX",
+  "name": "VanEck Gold Miners ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "vaneck-oil-services-etf",
+  "symbol": "OIH",
+  "name": "VanEck Oil Services ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "vaneck-rare-earth-and-strategic-metals-etf",
+  "symbol": "REMX",
+  "name": "VanEck Rare Earth and Strategic Metals ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "vaneck-semiconductor-etf",
+  "symbol": "SMH",
+  "name": "VanEck Semiconductor ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Semiconductors",
+  "leveraged": false
+ },
+ {
+  "id": "vaneck-steel-etf",
+  "symbol": "SLX",
+  "name": "VanEck Steel ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Materials",
+  "leveraged": false
+ },
+ {
+  "id": "vanguard-dividend-appreciation-etf",
+  "symbol": "VIG",
+  "name": "Vanguard Dividend Appreciation ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "vanguard-energy-etf",
+  "symbol": "VDE",
+  "name": "Vanguard Energy ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Energy",
+  "leveraged": false
+ },
+ {
+  "id": "vanguard-ftse-emerging-markets-etf",
+  "symbol": "VWO",
+  "name": "Vanguard FTSE Emerging Markets ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "vanguard-high-dividend-yield-etf",
+  "symbol": "VYM",
+  "name": "Vanguard High Dividend Yield ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "vanguard-information-technology-etf",
+  "symbol": "VGT",
+  "name": "Vanguard Information Technology ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "vanguard-real-estate-etf",
+  "symbol": "VNQ",
+  "name": "Vanguard Real Estate ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "sector": "Real Estate",
+  "leveraged": false
+ },
+ {
+  "id": "vanguard-s-p-500-etf",
+  "symbol": "VOO",
+  "name": "Vanguard S&P 500 ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "vanguard-total-international-stock-etf",
+  "symbol": "VXUS",
+  "name": "Vanguard Total International Stock ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "vanguard-total-stock-market-etf",
+  "symbol": "VTI",
+  "name": "Vanguard Total Stock Market ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "vanguard-total-world",
+  "symbol": "VT",
+  "name": "Vanguard Total World",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "vanguard-value-etf",
+  "symbol": "VTV",
+  "name": "Vanguard Value ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "veeva-systems",
+  "symbol": "VEEV",
+  "name": "Veeva Systems",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Technology"
+ },
+ {
+  "id": "venture-global-lng-inc",
+  "symbol": "VG",
+  "name": "Venture Global LNG Inc",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "veon",
+  "symbol": "VEON",
+  "name": "VEON",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "verizon",
+  "symbol": "VZ",
+  "name": "Verizon",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Communication Services"
+ },
+ {
+  "id": "vertex-pharmaceuticals",
+  "symbol": "VRTX",
+  "name": "Vertex Pharmaceuticals",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "vertiv",
+  "symbol": "VRT",
+  "name": "Vertiv",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "viasat",
+  "symbol": "VSAT",
+  "name": "Viasat ",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "vici-properties",
+  "symbol": "VICI",
+  "name": "VICI Properties",
+  "type": "stock",
+  "aliases": [],
+  "solana": null,
+  "sector": "Real Estate"
+ },
+ {
+  "id": "vicor",
+  "symbol": "VICR",
+  "name": "Vicor",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "victoria-s-secret",
+  "symbol": "VSXY",
+  "name": "Victoria's Secret",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "vida-global",
+  "symbol": "VIDA",
+  "name": "Vida Global",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "vinfast-auto",
+  "symbol": "VFS",
+  "name": "VinFast Auto",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "virgin-galactic",
+  "symbol": "SPCE",
+  "name": "Virgin Galactic",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "visa",
+  "symbol": "V",
+  "name": "Visa",
+  "type": "stock",
+  "aliases": [
+   "Visa"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "vishay-intertechnology",
+  "symbol": "VSH",
+  "name": "Vishay Intertechnology",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "vishay-precision-group",
+  "symbol": "VPG",
+  "name": "Vishay Precision Group",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "vistra",
+  "symbol": "VST",
+  "name": "Vistra",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "walmart",
+  "symbol": "WMT",
+  "name": "Walmart",
+  "type": "stock",
+  "aliases": [
+   "Walmart"
+  ],
+  "solana": null,
+  "sector": "Consumer"
+ },
+ {
+  "id": "warner-bros-discovery",
+  "symbol": "WBD",
+  "name": "Warner Bros. Discovery",
+  "type": "stock",
+  "aliases": [
+   "HBO",
+   "Warner Bros"
+  ],
+  "solana": null
+ },
+ {
+  "id": "waste-management",
+  "symbol": "WM",
+  "name": "Waste Management",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "waterdrop",
+  "symbol": "WDH",
+  "name": "Waterdrop",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "webull",
+  "symbol": "BULL",
+  "name": "Webull",
+  "type": "stock",
+  "aliases": [
+   "Webull"
+  ],
+  "solana": null
+ },
+ {
+  "id": "wells-fargo",
+  "symbol": "WFC",
+  "name": "Wells Fargo",
+  "type": "stock",
+  "aliases": [
+   "Wells Fargo"
+  ],
+  "solana": null,
+  "sector": "Financials"
+ },
+ {
+  "id": "wendy-s",
+  "symbol": "WEN",
+  "name": "Wendy's",
+  "type": "stock",
+  "aliases": [
+   "Wendy's"
+  ],
+  "solana": null
+ },
+ {
+  "id": "weride",
+  "symbol": "WRD",
+  "name": "WeRide",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "western-digital",
+  "symbol": "WDC",
+  "name": "Western Digital",
+  "type": "stock",
+  "aliases": [
+   "Western Digital"
+  ],
+  "solana": null,
+  "sector": "Semiconductors"
+ },
+ {
+  "id": "whitefiber",
+  "symbol": "WYFI",
+  "name": "WhiteFiber",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "williams",
+  "symbol": "WMB",
+  "name": "Williams",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "wisdomtree-bitcoin-fund",
+  "symbol": "BTCW",
+  "name": "WisdomTree Bitcoin Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "wisdomtree-floating-rate-treasury-fund",
+  "symbol": "USFR",
+  "name": "WisdomTree Floating Rate Treasury Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "wisdomtree-us-quality-dividend-growth-fund",
+  "symbol": "DGRW",
+  "name": "WisdomTree US Quality Dividend Growth Fund",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "wolfspeed",
+  "symbol": "WOLF",
+  "name": "Wolfspeed",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "workday",
+  "symbol": "WDAY",
+  "name": "Workday",
+  "type": "stock",
+  "aliases": [
+   "Workday"
+  ],
+  "solana": null
+ },
+ {
+  "id": "xanadu-quantum",
+  "symbol": "XNDU",
+  "name": "Xanadu Quantum",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "xiaomi",
+  "symbol": "1810.HK",
+  "name": "Xiaomi",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "xpeng",
+  "symbol": "XPEV",
+  "name": "Xpeng",
+  "type": "stock",
+  "aliases": [
+   "XPeng"
+  ],
+  "solana": null
+ },
+ {
+  "id": "yieldmax-mstr-option-income-strategy-etf",
+  "symbol": "MSTY",
+  "name": "YieldMax MSTR Option Income Strategy ETF",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "yieldmax-universe-fund-of-option-income-etfs",
+  "symbol": "YMAX",
+  "name": "YieldMax Universe Fund of Option Income ETFs",
+  "type": "etf",
+  "aliases": [],
+  "solana": null,
+  "leveraged": false
+ },
+ {
+  "id": "ypf-sociedad-anonima",
+  "symbol": "YPF",
+  "name": "YPF Sociedad Anónima",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "zebra-technologies",
+  "symbol": "ZBRA",
+  "name": "Zebra Technologies",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "zoetis",
+  "symbol": "ZTS",
+  "name": "Zoetis",
+  "type": "stock",
+  "aliases": [],
+  "solana": null
+ },
+ {
+  "id": "zoom",
+  "symbol": "ZM",
+  "name": "Zoom",
+  "type": "stock",
+  "aliases": [
+   "Zoom"
+  ],
+  "solana": null
+ },
+ {
+  "id": "zscaler",
+  "symbol": "ZS",
+  "name": "Zscaler",
+  "type": "stock",
+  "aliases": [
+   "Zscaler"
+  ],
+  "solana": null
+ }
+]

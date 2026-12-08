@@ -1,0 +1,362 @@
+[
+ {
+  "theme": "tech-gadgets",
+  "keywords": [
+   "phone",
+   "laptop",
+   "computer",
+   "tablet",
+   "headphones",
+   "earbuds",
+   "smartwatch",
+   "charger",
+   "monitor",
+   "keyboard",
+   "mouse",
+   "router",
+   "usb",
+   "camera",
+   "drone",
+   "tv",
+   "television",
+   "speaker"
+  ],
+  "assetIds": [
+   "invesco-qqq-etf",
+   "apple",
+   "microsoft",
+   "nvidia",
+   "amd"
+  ]
+ },
+ {
+  "theme": "everyday-shopping",
+  "keywords": [
+   "supermarket",
+   "groceries",
+   "shopping cart",
+   "receipt",
+   "store",
+   "mall",
+   "checkout",
+   "barcode",
+   "price tag",
+   "shelf",
+   "carton",
+   "detergent",
+   "toothpaste"
+  ],
+  "assetIds": [
+   "spdr-s-p-500-etf-trust",
+   "walmart",
+   "costco",
+   "procter-gamble"
+  ]
+ },
+ {
+  "theme": "jewelry",
+  "keywords": [
+   "jewelry",
+   "jewellery",
+   "necklace",
+   "bracelet",
+   "ring",
+   "earring",
+   "gold chain",
+   "gold bar",
+   "bullion",
+   "silver coin",
+   "watch band"
+  ],
+  "assetIds": [
+   "gold",
+   "silver"
+  ]
+ },
+ {
+  "theme": "cars",
+  "keywords": [
+   "car",
+   "truck",
+   "suv",
+   "sedan",
+   "vehicle",
+   "steering wheel",
+   "dashboard",
+   "license plate",
+   "gas station",
+   "electric car",
+   "charging station",
+   "tire",
+   "windshield"
+  ],
+  "assetIds": [
+   "tesla",
+   "spdr-s-p-500-etf-trust",
+   "ford-motor",
+   "toyota",
+   "general-electric"
+  ]
+ },
+ {
+  "theme": "drinks",
+  "keywords": [
+   "can",
+   "bottle",
+   "soda",
+   "cola",
+   "coffee",
+   "tea",
+   "juice",
+   "water bottle",
+   "energy drink",
+   "beer",
+   "cafe",
+   "cup",
+   "mug",
+   "straw"
+  ],
+  "assetIds": [
+   "coca-cola",
+   "pepsico",
+   "starbucks"
+  ]
+ },
+ {
+  "theme": "fast-food",
+  "keywords": [
+   "burger",
+   "fries",
+   "pizza",
+   "sandwich",
+   "taco",
+   "noodles",
+   "fried chicken",
+   "donut",
+   "takeaway",
+   "fast food",
+   "drive thru",
+   "menu board"
+  ],
+  "assetIds": [
+   "mcdonald-s",
+   "wendy-s",
+   "chipotle",
+   "starbucks"
+  ]
+ },
+ {
+  "theme": "footwear-apparel",
+  "keywords": [
+   "shoe",
+   "sneaker",
+   "boot",
+   "sandal",
+   "jacket",
+   "t-shirt",
+   "jeans",
+   "hoodie",
+   "backpack",
+   "hat",
+   "cap",
+   "sunglasses",
+   "handbag",
+   "sportswear"
+  ],
+  "assetIds": [
+   "nike",
+   "lululemon",
+   "deckers-outdoor"
+  ]
+ },
+ {
+  "theme": "games-consoles",
+  "keywords": [
+   "video game",
+   "controller",
+   "gamepad",
+   "console",
+   "arcade",
+   "headset",
+   "gaming chair",
+   "game box",
+   "playstation",
+   "xbox",
+   "nintendo"
+  ],
+  "assetIds": [
+   "sony-group",
+   "microsoft",
+   "take-two-interactive-software",
+   "roblox",
+   "gamestop"
+  ]
+ },
+ {
+  "theme": "payment-cards",
+  "keywords": [
+   "credit card",
+   "debit card",
+   "bank card",
+   "payment terminal",
+   "card reader",
+   "pos machine",
+   "atm",
+   "wallet",
+   "contactless",
+   "receipt paper"
+  ],
+  "assetIds": [
+   "visa",
+   "mastercard",
+   "american-express",
+   "paypal",
+   "block"
+  ]
+ },
+ {
+  "theme": "medicine",
+  "keywords": [
+   "pill",
+   "tablet blister",
+   "syringe",
+   "bandage",
+   "medicine box",
+   "pharmacy",
+   "prescription",
+   "vaccine",
+   "cream tube",
+   "first aid"
+  ],
+  "assetIds": [
+   "johnson-johnson",
+   "pfizer",
+   "merck",
+   "abbvie"
+  ]
+ },
+ {
+  "theme": "home-appliances",
+  "keywords": [
+   "refrigerator",
+   "washing machine",
+   "microwave",
+   "oven",
+   "vacuum cleaner",
+   "air conditioner",
+   "fan",
+   "blender",
+   "kettle",
+   "toaster",
+   "dishwasher"
+  ],
+  "assetIds": [
+   "procter-gamble",
+   "home-depot",
+   "walmart"
+  ]
+ },
+ {
+  "theme": "furniture",
+  "keywords": [
+   "sofa",
+   "couch",
+   "chair",
+   "table",
+   "desk",
+   "bed",
+   "mattress",
+   "bookshelf",
+   "lamp",
+   "carpet",
+   "curtain"
+  ],
+  "assetIds": [
+   "home-depot",
+   "target",
+   "nike",
+   "spdr-s-p-500-etf-trust"
+  ]
+ },
+ {
+  "theme": "travel",
+  "keywords": [
+   "airport",
+   "airplane",
+   "boarding pass",
+   "suitcase",
+   "luggage",
+   "hotel",
+   "passport",
+   "beach",
+   "resort",
+   "train ticket"
+  ],
+  "assetIds": [
+   "booking",
+   "airbnb",
+   "marriott-international",
+   "american-airlines-group",
+   "spdr-s-p-500-etf-trust"
+  ]
+ },
+ {
+  "theme": "tools-hardware",
+  "keywords": [
+   "hammer",
+   "screwdriver",
+   "drill",
+   "wrench",
+   "saw",
+   "ladder",
+   "paint can",
+   "nails",
+   "toolbox",
+   "tool belt"
+  ],
+  "assetIds": [
+   "home-depot",
+   "caterpillar",
+   "deere",
+   "spdr-s-p-500-etf-trust"
+  ]
+ },
+ {
+  "theme": "cosmetics",
+  "keywords": [
+   "lipstick",
+   "mascara",
+   "perfume",
+   "makeup",
+   "cosmetics",
+   "skincare",
+   "shampoo",
+   "soap",
+   "lotion",
+   "deodorant"
+  ],
+  "assetIds": [
+   "procter-gamble",
+   "e-l-f-beauty",
+   "unilever",
+   "kimberly-clark"
+  ]
+ },
+ {
+  "theme": "no-brand-fallback",
+  "keywords": [
+   "unbranded",
+   "plain object",
+   "generic",
+   "blank label",
+   "unknown product",
+   "mystery item",
+   "blank box",
+   "empty package"
+  ],
+  "assetIds": [
+   "spdr-s-p-500-etf-trust",
+   "invesco-qqq-etf"
+  ]
+ }
+]
