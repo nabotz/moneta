@@ -9,7 +9,7 @@ Updated: 8 Dec 2026. Orca run `run_1aa35249ef7e`; worktrees under `C:/Users/nabo
 | T1 app shell + wallet | Codex | 🔄 running (dispatch ctx_43285ff26223) — APK built, Fake Wallet authorized on devnet (commit 1299686) | t1-app-shell | — | devnet SOL for Fake Wallet `6xuM3akoxBgs6LDcxe1Jrr2DJYDxMarqMqPu6ZftYS1u` (owner, faucet.solana.com) |
 | T2 proxy core | Pi / DeepSeek | ✅ built (77 tests, tsc clean, 151 KiB) → 🔎 Codex review `ctx_6ba4c8516656` (+ wallet multiplier check) | nabotz/t2-proxy | docs/evidence/T2/ | review |
 | T3 scan AI + eval | Codex | ⏹ **moved to the end (owner, 8 Dec)** — runs 12–13 Dec with T5 | t3-scan | — | owner decision · dedicated Surplus key for vision |
-| T4 data builders | Pi / DeepSeek | ✅ built (743 assets, 248 aliases, 16 themes, 30 scenes) → 🔎 Codex review + real catalog run `ctx_13e552d337db` | nabotz/t4-data | docs/evidence/T4/ | review; Alpha Vantage key for ETF profiles |
+| T4 data builders | Pi / DeepSeek → Codex review | ✅ **merged** (3d09192): live catalog 1,092 assets, 783 Solana listings, 52 buyable; 33 tests | nabotz/t4-data | docs/evidence/T4/REVIEW.md | ETF profiles need Alpha Vantage key; eval photo files not downloaded yet |
 
 ## Owner to-do
 - [ ] Fund the Fake Wallet on **devnet** at faucet.solana.com: `6xuM3akoxBgs6LDcxe1Jrr2DJYDxMarqMqPu6ZftYS1u` (any amount ≥ 0.01 SOL)
