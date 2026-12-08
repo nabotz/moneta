@@ -32,3 +32,4 @@
 | 8 Dec | Coordinator role moves from Claude to **Codex** (Claude usage limit). Handoff in docs/HANDOFF.md | owner |
 | 8 Dec | The coordinator asks the owner before running any installation, including project dependencies and the Penpot MCP setup. | owner |
 | 8 Dec | T1 follow-up plan keeps the three-tab shell and removes the unreachable Wallet and Tools screens. Jar keeps the live template wallet actions. F5 covers both mobile JSON files flagged by Prettier on main. | coordinator |
+| 8 Dec | D1 v2 remains in review until it meets the native tab bar and content skeleton requirements. Preserve the approved theme tokens and reconcile the overlapping T1 copy and design decisions before merging. | coordinator |
