@@ -30,7 +30,7 @@ Hackathon: Long Tail (Coingecko API × Solana), **Seeker Mobile Apps** track. De
 | `docs/` | design, plan, specs, status, decisions |
 
 ## Commands
-- Install: `npm install` at the repo root (npm workspaces).
+- Install: `npm install` at the repo root (npm workspaces). **In a fresh worktree, run this first** — worktrees don't share `node_modules`.
 - Contract tests: `npx vitest run packages/shared`.
 - App: `npm run dev --workspace @moneta/mobile` (dev client), `npm run android --workspace @moneta/mobile`.
 
