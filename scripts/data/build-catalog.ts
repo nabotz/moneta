@@ -313,6 +313,7 @@ async function main(): Promise<void> {
   }
 
   const entries: CatalogEntryType[] = [];
+  const etfProfiles = (await readJsonIfExists<Record<string, { leveraged?: boolean }>>(PATHS.etfProfiles)) ?? {};
   for (const asset of dedupeById(assets)) {
     const type = (ASSET_TYPES as readonly string[]).includes(asset.asset_type)
       ? (asset.asset_type as AssetType)
@@ -345,7 +346,13 @@ async function main(): Promise<void> {
 
     const sector = guessSector(asset.name, type);
     if (sector) entry.sector = sector;
-    if (type === 'etf') entry.leveraged = isLeveragedEtf({ name: asset.name, type });
+    if (type === 'etf') {
+      // Leveraged flag: the ETF profile list (`data/etf_profiles.json`, when a
+      // previous Alpha Vantage run already produced one) wins; otherwise fall
+      // back to name patterns ("2x", "3x", "Ultra", "Bull", "Bear", "Inverse").
+      const profileLeveraged = etfProfiles[asset.id]?.leveraged;
+      entry.leveraged = profileLeveraged ?? isLeveragedEtf({ name: asset.name, type });
+    }
 
     // Contract validation: fail loudly rather than shipping a bad catalog.
     const parsed = CatalogEntry.safeParse(entry);
