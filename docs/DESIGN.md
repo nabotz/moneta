@@ -1,6 +1,7 @@
 # Moneta design — v2 "Tags on the world" (approved direction, 8 Dec)
 
 Figma: https://www.figma.com/design/hAlmL1zZ1Ap1lbz4BjSCn8 — page **"v2 Design"** (v2 components top row, v2 screens below). v1 stays on the other pages for comparison only; **do not implement v1**.
+The editable Penpot copy is **Moneta — D1 Design System & Key Screens** in the **Moneta** project. The first page contains the six v2 boards.
 Every UI change is checked against `docs/ANTI_SLOP.md` before it's reported.
 
 ## The one bold move
@@ -16,7 +17,7 @@ The user's own photo is the interface. Results pin each listed company onto the 
 | text/secondary | `#5A6472` | `#A3ADB9` | meta, inactive tabs (AA on base) |
 | action/on-primary | `#FFFFFF` | `#0C0F14` | filled button text, tag text |
 | accent/gold | `#C8A24A` | `#D4B25E` | **graphics only**: tag pins, mix bars, chart end dot, wordmark coin, warning icon. Never body text. |
-| status/up / down | `#0F8A45` / `#D23B40` | `#3CCB7F` / `#FF6B6F` | price changes only (AA-safe) |
+| status/up / down | `#0F8242` / `#D23B40` | `#3CCB7F` / `#FF6B6F` | price changes on the base background (AA-safe) |
 | Solana gradient | `#9945FF → #14F195` | same | **exactly once**: the 2 px rule on the "Confirmed" receipt |
 
 ## Type
@@ -51,5 +52,6 @@ Sentence case, plain verbs, no em dashes, no middle-dot meta strings, no ALL CAP
 
 ## Known Figma issues (not design decisions)
 - v2 TabBar icons render as filled squares in the mockups (icon frame got tinted); in code, tint only the glyph. The Figma Starter plan's MCP call limit was reached on 8 Dec before the fix — fix by hand in Figma or ignore.
+  The Penpot copy clears the wrapper fills in all three TabBar variants and renders the original glyph paths.
 - Figma Starter: one variable mode (dark values are in descriptions and above) and 3 pages max.
 - Mock prices for KO/NKE are placeholders. Photo generated with Figma AI (1 image).

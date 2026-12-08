@@ -1,62 +1,39 @@
-import Ionicons from '@expo/vector-icons/Ionicons'
-import { Link } from 'expo-router'
-import { Tabs } from 'expo-router/js-tabs'
-import { Pressable } from 'react-native'
+import MaterialIcons from '@expo/vector-icons/MaterialIcons'
+import { NativeTabs } from 'expo-router/native-tabs'
 
 import { useTheme } from '@/features/shell/data-access/use-theme'
+import { typography } from '@/theme/typography'
 
-export const unstable_settings = { anchor: 'index' }
+export const unstable_settings = { anchor: '(scan)' }
 
 export default function TabsLayout() {
-  const { backgroundColor, isDark, mutedColor, navigationHeaderOptions, tintColor } = useTheme()
+  const { backgroundColor, mutedColor, tintColor } = useTheme()
 
   return (
-    <Tabs
+    <NativeTabs
       backBehavior="initialRoute"
-      screenOptions={{
-        ...navigationHeaderOptions,
-        headerRight: () => (
-          <Link asChild href="/settings">
-            <Pressable accessibilityLabel="Settings" accessibilityRole="button" className="px-4 py-2">
-              <Ionicons color={tintColor} name="settings-outline" size={24} />
-            </Pressable>
-          </Link>
-        ),
-        sceneStyle: { backgroundColor },
-        tabBarActiveTintColor: tintColor,
-        tabBarHideOnKeyboard: true,
-        tabBarInactiveTintColor: mutedColor,
-        tabBarStyle: {
-          backgroundColor,
-          borderTopColor: isDark ? '#1F2937' : '#E5E7EB',
-        },
+      backgroundColor={backgroundColor}
+      disableIndicator
+      iconColor={{ default: mutedColor, selected: tintColor }}
+      labelStyle={{
+        default: { ...typography.caption, color: mutedColor },
+        selected: { ...typography.caption, color: tintColor },
       }}
+      labelVisibilityMode="labeled"
+      tabBarRespectsIMEInsets
     >
-      <Tabs.Screen
-        name="explore"
-        options={{
-          tabBarIcon: ({ color, focused, size }) => (
-            <Ionicons color={color as string} name={focused ? 'compass' : 'compass-outline'} size={size} />
-          ),
-          title: 'Explore',
-        }}
-      />
-      <Tabs.Screen
-        name="index"
-        options={{
-          tabBarIcon: ({ color, size }) => <Ionicons color={color as string} name="scan" size={size} />,
-          title: 'Scan',
-        }}
-      />
-      <Tabs.Screen
-        name="jar"
-        options={{
-          tabBarIcon: ({ color, focused, size }) => (
-            <Ionicons color={color as string} name={focused ? 'wallet' : 'wallet-outline'} size={size} />
-          ),
-          title: 'Jar',
-        }}
-      />
-    </Tabs>
+      <NativeTabs.Trigger name="explore">
+        <NativeTabs.Trigger.Label>Explore</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon src={<NativeTabs.Trigger.VectorIcon family={MaterialIcons} name="explore" />} />
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="(scan)">
+        <NativeTabs.Trigger.Label>Scan</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon src={<NativeTabs.Trigger.VectorIcon family={MaterialIcons} name="crop-free" />} />
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="jar">
+        <NativeTabs.Trigger.Label>Jar</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon src={require('@/assets/images/jar-tab.png')} renderingMode="template" />
+      </NativeTabs.Trigger>
+    </NativeTabs>
   )
 }

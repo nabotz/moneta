@@ -1,14 +1,17 @@
 import { Stack } from 'expo-router/stack'
+import { useSafeAreaInsets } from 'react-native-safe-area-context'
 
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { ShellUiHeaderTitle } from '@/features/shell/ui/shell-ui-page-header'
 
 export default function SettingsLayout() {
-  const { foregroundColor, navigationHeaderOptions, tintColor } = useTheme()
+  const { backgroundColor, foregroundColor, navigationHeaderOptions, tintColor } = useTheme()
+  const { bottom } = useSafeAreaInsets()
 
   return (
     <Stack
       screenOptions={{
+        contentStyle: { backgroundColor, paddingBottom: bottom },
         gestureEnabled: true,
         ...navigationHeaderOptions,
       }}

@@ -1,12 +1,12 @@
 import Constants from 'expo-constants'
-import Ionicons from '@expo/vector-icons/Ionicons'
+import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import { Link } from 'expo-router'
-import { Card } from 'heroui-native/card'
 import { Pressable, Text, View } from 'react-native'
 
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
 import { ShellUiThemeSwitcher } from '@/features/shell/ui/shell-ui-theme-switcher'
+import { typography } from '@/theme/typography'
 import packageJson from '../../../package.json'
 
 export function SettingsFeatureEntry() {
@@ -18,18 +18,28 @@ export function SettingsFeatureEntry() {
     <ShellUiPage contentClassName="flex-1 justify-between gap-0">
       <View className="gap-6">
         <Link asChild href="/settings/cluster">
-          <Pressable accessibilityRole="button">
-            <Card className="gap-2 p-5">
-              <View className="flex-row items-center gap-2">
-                <Ionicons color={tintColor} name="server-outline" size={22} />
-                <Card.Title className="flex-1 text-xl font-bold">Cluster</Card.Title>
-                <Ionicons color={tintColor} name="chevron-forward" size={18} />
-              </View>
-              <Card.Description className="leading-relaxed">RPC and wallet authorization target.</Card.Description>
-            </Card>
+          <Pressable
+            accessibilityRole="button"
+            className="min-h-12 flex-row items-center gap-3 border-b border-border py-3"
+          >
+            <MaterialIcons color={tintColor} name="dns" size={22} />
+            <View className="flex-1">
+              <Text className="text-foreground" style={typography.strong}>
+                Cluster
+              </Text>
+              <Text className="text-muted" style={typography.caption}>
+                Solana network for your wallet
+              </Text>
+            </View>
+            <MaterialIcons color={tintColor} name="chevron-right" size={22} />
           </Pressable>
         </Link>
-        <ShellUiThemeSwitcher />
+        <View className="gap-2">
+          <Text className="text-foreground" style={typography.strong}>
+            Appearance
+          </Text>
+          <ShellUiThemeSwitcher />
+        </View>
       </View>
       <Text className="w-full py-3 text-center text-muted">{`${appName} v${appVersion}`}</Text>
     </ShellUiPage>

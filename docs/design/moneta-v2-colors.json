@@ -1,0 +1,132 @@
+{
+  "Color/Light": {
+    "bg": {
+      "base": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "sunken": {
+        "$type": "color",
+        "$value": "#F4F5F7"
+      }
+    },
+    "line": {
+      "hairline": {
+        "$type": "color",
+        "$value": "#E3E6EA"
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "#14213D"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#5A6472"
+      }
+    },
+    "action": {
+      "on-primary": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      }
+    },
+    "accent": {
+      "gold": {
+        "$type": "color",
+        "$value": "#C8A24A"
+      }
+    },
+    "status": {
+      "up": {
+        "$type": "color",
+        "$value": "#0F8242"
+      },
+      "down": {
+        "$type": "color",
+        "$value": "#D23B40"
+      }
+    }
+  },
+  "Color/Dark": {
+    "bg": {
+      "base": {
+        "$type": "color",
+        "$value": "#0C0F14"
+      },
+      "sunken": {
+        "$type": "color",
+        "$value": "#151A21"
+      }
+    },
+    "line": {
+      "hairline": {
+        "$type": "color",
+        "$value": "#252C35"
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "#F3F5F7"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#A3ADB9"
+      }
+    },
+    "action": {
+      "on-primary": {
+        "$type": "color",
+        "$value": "#0C0F14"
+      }
+    },
+    "accent": {
+      "gold": {
+        "$type": "color",
+        "$value": "#D4B25E"
+      }
+    },
+    "status": {
+      "up": {
+        "$type": "color",
+        "$value": "#3CCB7F"
+      },
+      "down": {
+        "$type": "color",
+        "$value": "#FF6B6F"
+      }
+    }
+  },
+  "$themes": [
+    {
+      "id": "eaa721d2-6ccc-4da7-aecf-d017ff8f100f",
+      "name": "Light",
+      "group": "Appearance",
+      "selectedTokenSets": {
+        "Color/Light": "enabled"
+      }
+    },
+    {
+      "id": "c699df85-43ad-4ba3-961d-17bc001b3116",
+      "name": "Dark",
+      "group": "Appearance",
+      "selectedTokenSets": {
+        "Color/Dark": "enabled"
+      }
+    }
+  ],
+  "$metadata": {
+    "tokenSetOrder": [
+      "Color/Light",
+      "Color/Dark"
+    ],
+    "activeThemes": [
+      "Appearance/Light"
+    ],
+    "activeSets": [
+      "Color/Light"
+    ]
+  }
+}

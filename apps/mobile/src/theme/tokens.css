@@ -1,0 +1,41 @@
+@layer theme {
+  :root {
+    @variant light {
+      --background: #ffffff;
+      --foreground: #14213d;
+      --muted: #5a6472;
+      --default: #f4f5f7;
+      --border: #e3e6ea;
+      --accent: var(--foreground);
+      --accent-foreground: #ffffff;
+      --surface: var(--background);
+      --default-foreground: var(--foreground);
+      --field-background: var(--default);
+      --moneta-gold: #c8a24a;
+      --moneta-up: #0f8242;
+      --moneta-down: #d23b40;
+    }
+
+    @variant dark {
+      --background: #0c0f14;
+      --foreground: #f3f5f7;
+      --muted: #a3adb9;
+      --default: #151a21;
+      --border: #252c35;
+      --accent: var(--foreground);
+      --accent-foreground: #0c0f14;
+      --surface: var(--background);
+      --default-foreground: var(--foreground);
+      --field-background: var(--default);
+      --moneta-gold: #d4b25e;
+      --moneta-up: #3ccb7f;
+      --moneta-down: #ff6b6f;
+    }
+  }
+}
+
+@theme inline {
+  --color-moneta-gold: var(--moneta-gold);
+  --color-moneta-up: var(--moneta-up);
+  --color-moneta-down: var(--moneta-down);
+}

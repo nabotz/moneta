@@ -2,4 +2,5 @@
 @import 'uniwind';
 
 @import 'heroui-native/styles';
+@import './theme/tokens.css';
 @source '../node_modules/heroui-native/lib';

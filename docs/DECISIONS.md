@@ -27,6 +27,8 @@
 | 8 Dec | `/wallet` applies the effective Token-2022 mint multiplier in the proxy. CoinGecko wallet balances include mint decimals and omit the multiplier. Wallet monetary fields stay in USD per contract v1 | T2 review (Codex) |
 | 8 Dec | Design v1 rejected; **v2 "Tags on the world"** approved: photo with pinned company tags as the one bold element, white + cool grays, ink text, gold graphics-only accent, Roboto, lists not cards, native tab bar, Solana gradient used once (Confirmed). Supersedes the 8 Dec color/ivory/Fraunces decision | owner |
 | 8 Dec | Gate G2 passed: MWA connect + sign-and-send verified on emulator (devnet). Stay on Seeker track | coordinator |
+| 8 Dec | Use Penpot for design work following Figma v2. Use the Android app to review dark mode on the emulator. | owner |
+| 8 Dec | D1 uses the approved v2 palette with light-mode price gains darkened to `#0F8242` for 4.89:1 contrast on white. The original `#0F8A45` measured 4.43:1. | Codex |
 | 8 Dec | T1 (app shell + wallet) merged to main after Pi checklist review (9/9 pass, low findings F1-F6 in docs/HANDOFF.md) | coordinator |
 | 8 Dec | Design tool moves from Figma to **Penpot** (open source, official MCP). Figma Starter MCP quota exhausted; Figma v2 file kept as reference; docs/DESIGN.md stays the source of truth | owner |
 | 8 Dec | Coordinator role moves from Claude to **Codex** (Claude usage limit). Handoff in docs/HANDOFF.md | owner |
@@ -36,3 +38,4 @@
 | 8 Dec | The first `moneta-proxy` production deploy uses the configured `RATE_LIMIT` KV namespace and the default public Solana mainnet RPC for wallet metadata. KV operation errors preserve request availability and leave the rate-limit counters approximate. | coordinator |
 | 9 Dec | Vision for scan uses **Gemini Flash-Lite on the Gemini API free tier** (about 500 scans/day, 15/min, OpenAI-compatible endpoint, key from Google AI Studio in `VISION_API_KEY`). Cloudflare Workers AI is the fallback only if the T3 eval needs it. Surplus is not used for user photos (sellers may log without ZDR); InferHub rejected (resold consumer subscriptions). Note for README privacy: on the free tier Google may use inputs to improve its products | owner |
 | 9 Dec | Start T3 with `gemini-3.5-flash-lite` if it is available on the free tier at kickoff. Set the release model from the T3 eval results. | coordinator |
+| 9 Dec | D1 uses Expo Router native tabs and keeps Scan at the center with one native stack per tab. Explore and Jar use static loading skeletons that match their content. | coordinator |

@@ -54,6 +54,7 @@ export function WalletFeatureAccount({ account, disconnect }: { account: Account
           accessibilityRole="button"
           className="items-center justify-center rounded-full"
           disabled={isDisconnecting}
+          hitSlop={14}
           onPress={() => void handleDisconnect()}
         >
           <Ionicons color={tintColor} name="power" size={18} />

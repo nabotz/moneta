@@ -6,10 +6,12 @@ import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { useWalletSummary } from '@/features/api/data-access/use-moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
+import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
 import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
 import { ToolsFeatureSignAndSendTransaction } from '@/features/tools/tools-feature-sign-and-send-transaction'
 import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-button'
 import { WalletFeatureAccount } from '@/features/wallet/wallet-feature-account'
+import { typography } from '@/theme/typography'
 
 const usd = new Intl.NumberFormat('en-US', { currency: 'USD', style: 'currency' })
 const tokenAmount = new Intl.NumberFormat('en-US', { maximumFractionDigits: 12 })
@@ -24,38 +26,54 @@ export function JarFeatureEntry() {
     <ShellUiPage contentContainerClassName="py-4">
       {account ? (
         <>
-          <WalletFeatureAccount account={account} disconnect={disconnect} />
-          {isMockApi ? <Text className="text-sm text-neutral-600 dark:text-neutral-300">Sample holdings</Text> : null}
-          {holdings.isPending ? (
-            <Text className="text-neutral-700 dark:text-neutral-200">Loading holdings…</Text>
+          {isMockApi ? (
+            <Text className="text-muted" style={typography.caption}>
+              Sample holdings
+            </Text>
           ) : null}
+          {holdings.isPending ? <ShellUiListSkeleton label="Loading holdings" showTotal /> : null}
           {holdings.isError ? (
             <View className="gap-2">
-              <Text className="text-neutral-700 dark:text-neutral-200">{holdings.error.message}</Text>
-              <Button variant="outline" onPress={() => void holdings.refetch()}>
+              <Text className="text-foreground" style={typography.body}>
+                {holdings.error.message}
+              </Text>
+              <Button className="min-h-12 rounded-xl" variant="outline" onPress={() => void holdings.refetch()}>
                 Retry
               </Button>
             </View>
           ) : null}
           {holdings.data ? (
             <View className="gap-3">
-              <Text className="text-xl font-semibold text-neutral-900 dark:text-white">
-                Total value {usd.format(holdings.data.data.totalUsd)}
+              <Text className="text-muted" style={typography.label}>
+                Total value
+              </Text>
+              <Text className="text-foreground" style={[typography.hero, typography.amount]}>
+                {usd.format(holdings.data.data.totalUsd)}
               </Text>
               {holdings.data.data.holdings.length === 0 ? (
-                <Text className="text-neutral-700 dark:text-neutral-200">No holdings yet.</Text>
+                <Text className="text-muted" style={typography.body}>
+                  No holdings yet.
+                </Text>
               ) : null}
-              {holdings.data.data.holdings.map((holding) => (
-                <View key={holding.mint} className="flex-row justify-between gap-2">
-                  <Text className="text-neutral-900 dark:text-white">
-                    {tokenAmount.format(holding.amount)} {holding.symbol}
-                  </Text>
-                  <Text className="text-neutral-900 dark:text-white">{usd.format(holding.valueUsd)}</Text>
-                </View>
-              ))}
+              <View>
+                {holdings.data.data.holdings.map((holding) => (
+                  <View
+                    key={holding.mint}
+                    className="flex-row flex-wrap justify-between gap-x-3 border-b border-border py-3"
+                  >
+                    <Text className="text-foreground" style={[typography.body, typography.amount]}>
+                      {tokenAmount.format(holding.amount)} {holding.symbol}
+                    </Text>
+                    <Text className="text-foreground" style={[typography.strong, typography.amount]}>
+                      {usd.format(holding.valueUsd)}
+                    </Text>
+                  </View>
+                ))}
+              </View>
               <Attribution />
             </View>
           ) : null}
+          <WalletFeatureAccount account={account} disconnect={disconnect} />
           {cluster.id === 'solana:devnet' ? (
             <ToolsFeatureSignAndSendTransaction
               key={account.address}
@@ -68,8 +86,12 @@ export function JarFeatureEntry() {
         </>
       ) : (
         <>
-          <Text className="text-neutral-700 dark:text-neutral-200">Connect a wallet to view your holdings.</Text>
-          <WalletUiConnectButton connect={connect} size="lg" />
+          <Text className="text-foreground" style={typography.body}>
+            Connect a wallet to view your holdings.
+          </Text>
+          <WalletUiConnectButton connect={connect} size="lg">
+            Connect wallet
+          </WalletUiConnectButton>
         </>
       )}
     </ShellUiPage>
