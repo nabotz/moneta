@@ -1,0 +1,69 @@
+{
+ "id": "mercadolibre",
+ "symbol": "meli",
+ "name": "MercadoLibre",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68652/thumb/melion_160x160.png?1756156305",
+  "small": "https://coin-images.coingecko.com/coins/images/68652/small/melion_160x160.png?1756156305",
+  "large": "https://coin-images.coingecko.com/coins/images/68652/large/melion_160x160.png?1756156305"
+ },
+ "web_slug": "mercadolibre",
+ "tokens": [
+  {
+   "id": "mercadolibre-ondo-tokenized-stock",
+   "symbol": "melion",
+   "name": "MercadoLibre (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x2816169a49953c548bfeb3948dcf05c4a0e4657d",
+    "binance-smart-chain": "0x60a8f8e05200ff73afde9e2cae819bf1605f0bdd",
+    "solana": "EWwdgGshGngcMpDV34pWZRSu5bkAuiKuKTTHKQ8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "mercadolibre-rstock",
+   "symbol": "rmeli",
+   "name": "MercadoLibre Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf365f22a34a5a0d88cf375a4015446f78fdb883f",
+    "morph-l2": "0x7ff04ff4afefad1c3d3e2ce76766d3fec746b2ab"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mercadolibre-dinari-tokenized-stock",
+   "symbol": "meli",
+   "name": "MercadoLibre (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x52bd2411f090af9b1fc688fcf3c4242ab0e7ddaf",
+    "base": "0xcff62955b5fcd043ebc177d02b6723017a886076",
+    "arbitrum-one": "0x41c9954ff544c2376385afc15d11d9bcfac777ab",
+    "avalanche": "0x31901f1477af21c9c1bdb68f6c298b7141323986"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "mercadolibre-bstocks-tokenized-stock",
+   "symbol": "melib",
+   "name": "MercadoLibre (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xe1fc8b12eeda0b7f8ed1330477ba330d3b5afbc9"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

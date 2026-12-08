@@ -1,0 +1,56 @@
+{
+ "id": "immunitybio",
+ "symbol": "ibrx",
+ "name": "Immunitybio ",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178357/thumb/immunity.png?1789384401",
+  "small": "https://coin-images.coingecko.com/coins/images/102178357/small/immunity.png?1789384401",
+  "large": "https://coin-images.coingecko.com/coins/images/102178357/large/immunity.png?1789384401"
+ },
+ "web_slug": "immunitybio",
+ "tokens": [
+  {
+   "id": "immunitybio-inc-robinhood-token",
+   "symbol": "ibrx",
+   "name": "ImmunityBio, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x7c148f74ac7445d1f28366b7fcdc6792a9fcd0cf"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "immunitybio-inc-astock",
+   "symbol": "aibrx",
+   "name": "Immunitybio Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0xe8bc8f7ce09d0b3b9f2cc017bbbf0ef0535ca573",
+    "robinhood": "0xe8bc8f7ce09d0b3b9f2cc017bbbf0ef0535ca573",
+    "base": "0xe8bc8f7ce09d0b3b9f2cc017bbbf0ef0535ca573",
+    "ethereum": "0xe8bc8f7ce09d0b3b9f2cc017bbbf0ef0535ca573",
+    "monad": "0xe8bc8f7ce09d0b3b9f2cc017bbbf0ef0535ca573",
+    "binance-smart-chain": "0xe8bc8f7ce09d0b3b9f2cc017bbbf0ef0535ca573"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "immunitybio-inc-coinbase-tokenized-stock",
+   "symbol": "ibrxc",
+   "name": "ImmunityBio, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000077d13d6c79b6c11c5a"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:30Z"
+}

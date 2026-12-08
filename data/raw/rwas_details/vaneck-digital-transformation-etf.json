@@ -1,0 +1,30 @@
+{
+ "id": "vaneck-digital-transformation-etf",
+ "symbol": "dapp",
+ "name": "VanEck Digital Transformation ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175060/thumb/dinari-logo-green-with-margin.png?1785403062",
+  "small": "https://coin-images.coingecko.com/coins/images/102175060/small/dinari-logo-green-with-margin.png?1785403062",
+  "large": "https://coin-images.coingecko.com/coins/images/102175060/large/dinari-logo-green-with-margin.png?1785403062"
+ },
+ "web_slug": "vaneck-digital-transformation-etf",
+ "tokens": [
+  {
+   "id": "vaneck-digital-transformation-etf-dinari-tokenized-etf",
+   "symbol": "dapp",
+   "name": "VanEck Digital Transformation ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xddd62cbb590158700eddd11564ed59a42214c529",
+    "base": "0x2da5fffb91ffca6c9a390cb93c689a8368014280",
+    "arbitrum-one": "0x3946b92f71adecf855ee11aba14a243c1d006d79",
+    "avalanche": "0xddd62cbb590158700eddd11564ed59a42214c529"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T11:13:40Z"
+}

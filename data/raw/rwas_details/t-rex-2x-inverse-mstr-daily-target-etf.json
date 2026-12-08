@@ -1,0 +1,43 @@
+{
+ "id": "t-rex-2x-inverse-mstr-daily-target-etf",
+ "symbol": "mstz",
+ "name": "T-Rex 2X Inverse MSTR Daily Target ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177255/thumb/eceffb0e995429bffeb549accb2118f9.png?1789117315",
+  "small": "https://coin-images.coingecko.com/coins/images/102177255/small/eceffb0e995429bffeb549accb2118f9.png?1789117315",
+  "large": "https://coin-images.coingecko.com/coins/images/102177255/large/eceffb0e995429bffeb549accb2118f9.png?1789117315"
+ },
+ "web_slug": "t-rex-2x-inverse-mstr-daily-target-etf",
+ "tokens": [
+  {
+   "id": "t-rex-2x-inverse-mstr-daily-target-etf-rstock",
+   "symbol": "rmstz",
+   "name": "T-Rex 2X Inverse MSTR Daily Target ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x47de5989f808a32c53fc076d5fe7fea6f07e17b8",
+    "morph-l2": "0x0afca6ad08fde9b815466899fefcd26089ecd906"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "t-rex-2x-inverse-mstr-daily-target-etf-dinari-tokenized-etf",
+   "symbol": "mstz",
+   "name": "T-Rex 2X Inverse MSTR Daily Target ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x1abf70f54ceddaf54b5ed05ec02c529c1fa72f7e",
+    "base": "0xda05409634fbfc7d86274d254f1d91c46f7c3ef9",
+    "arbitrum-one": "0x07dfe1d0406846de8924550d04c125c8e3645fdb",
+    "avalanche": "0x1abf70f54ceddaf54b5ed05ec02c529c1fa72f7e"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

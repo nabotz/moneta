@@ -1,0 +1,39 @@
+{
+ "id": "echostar",
+ "symbol": "echo",
+ "name": "EchoStar",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177583/thumb/13c05191c427474e0adfad7e0a85ca47.png?1789118393",
+  "small": "https://coin-images.coingecko.com/coins/images/102177583/small/13c05191c427474e0adfad7e0a85ca47.png?1789118393",
+  "large": "https://coin-images.coingecko.com/coins/images/102177583/large/13c05191c427474e0adfad7e0a85ca47.png?1789118393"
+ },
+ "web_slug": "echostar",
+ "tokens": [
+  {
+   "id": "echostar-corporation-rstock",
+   "symbol": "recho",
+   "name": "EchoStar Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x17995f023fd1af1697fb7d045af23ce24477f78e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "echostar-robinhood-tokenized-stock",
+   "symbol": "sats",
+   "name": "EchoStar • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x95052ddcd5dc25641657424a8cf04834997e1730"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

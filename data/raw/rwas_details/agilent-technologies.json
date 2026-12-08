@@ -1,0 +1,48 @@
+{
+ "id": "agilent-technologies",
+ "symbol": "a",
+ "name": "Agilent Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177591/thumb/9ed7e642fbd6c8f03f88e8fcdfe1ef1c.png?1789118419",
+  "small": "https://coin-images.coingecko.com/coins/images/102177591/small/9ed7e642fbd6c8f03f88e8fcdfe1ef1c.png?1789118419",
+  "large": "https://coin-images.coingecko.com/coins/images/102177591/large/9ed7e642fbd6c8f03f88e8fcdfe1ef1c.png?1789118419"
+ },
+ "web_slug": "agilent-technologies",
+ "tokens": [
+  {
+   "id": "agilent-technologies-rstock",
+   "symbol": "ra",
+   "name": "Agilent Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x461f750ed48c1cf21465173c665cc91b3265ea7a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "agilent-technologies-xstock",
+   "symbol": "ax",
+   "name": "Agilent Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0x933b254aed47bdc03b19cadcd0b0d4ca038d974f",
+    "binance-smart-chain": "0x933b254aed47bdc03b19cadcd0b0d4ca038d974f",
+    "ethereum": "0x933b254aed47bdc03b19cadcd0b0d4ca038d974f",
+    "hyperevm": "0x933b254aed47bdc03b19cadcd0b0d4ca038d974f",
+    "ink": "0x933b254aed47bdc03b19cadcd0b0d4ca038d974f",
+    "optimistic-ethereum": "0x933b254aed47bdc03b19cadcd0b0d4ca038d974f",
+    "solana": "Xs5drDwMFxkcChq5cU49EX2oTQUVWQ64qsSL5bVQoS3",
+    "the-open-network": "EQAjI4-RPY9MsYo0CYAM1EQfM8wfROKxb-1grh8s9GgvDEpJ",
+    "x-layer": "0x933b254aed47bdc03b19cadcd0b0d4ca038d974f",
+    "mantle": "0x933b254aed47bdc03b19cadcd0b0d4ca038d974f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T16:07:50Z"
+}

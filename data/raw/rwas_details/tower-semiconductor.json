@@ -1,0 +1,54 @@
+{
+ "id": "tower-semiconductor",
+ "symbol": "tsem",
+ "name": "Tower Semiconductor",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173792/thumb/tsemon_160x160.png?1781494316",
+  "small": "https://coin-images.coingecko.com/coins/images/102173792/small/tsemon_160x160.png?1781494316",
+  "large": "https://coin-images.coingecko.com/coins/images/102173792/large/tsemon_160x160.png?1781494316"
+ },
+ "web_slug": "tower-semiconductor",
+ "tokens": [
+  {
+   "id": "tower-semiconductor-ondo-tokenized",
+   "symbol": "tsemon",
+   "name": "Tower Semiconductor (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xebe0d1b1d50bc68458fcdc45c3c276d57cdc422b",
+    "binance-smart-chain": "0x343324170c91c4d8cf4d439b3e5a619f50621ae7",
+    "solana": "cRx9VtwwPTZbVk1DjbMyKzrMWn7nJA22UpMyzFYondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "tower-semiconductor-rstock",
+   "symbol": "rtsem",
+   "name": "Tower Semiconductor Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7509634895f2742b8554db0a3f138b7769057f07",
+    "morph-l2": "0x714da8b968db46fd58cd7e83a670c636b7b414f3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "tower-semiconductor-robinhood-tokenized-stock",
+   "symbol": "tsem",
+   "name": "Tower Semiconductor • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x89776d4cd68193597a2fc132cfac1fde36ccea8a"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:40Z"
+}

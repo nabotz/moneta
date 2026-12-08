@@ -1,0 +1,49 @@
+{
+ "id": "autozone",
+ "symbol": "azo",
+ "name": "AutoZone",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177501/thumb/AZO.png?1789118128",
+  "small": "https://coin-images.coingecko.com/coins/images/102177501/small/AZO.png?1789118128",
+  "large": "https://coin-images.coingecko.com/coins/images/102177501/large/AZO.png?1789118128"
+ },
+ "web_slug": "autozone",
+ "tokens": [
+  {
+   "id": "autozone-rstock",
+   "symbol": "razo",
+   "name": "AutoZone Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x40eeecb21f562d5ae942b2aea6f9b696aebbcbf4",
+    "morph-l2": "0xf2c1749885dff2f19e736b83ebcfe8886944b6a6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "autozone-xstock",
+   "symbol": "azox",
+   "name": "AutoZone xStock",
+   "platforms": {
+    "arbitrum-one": "0xb68396bb3d29447019f360e2106996fd23856bd4",
+    "binance-smart-chain": "0xb68396bb3d29447019f360e2106996fd23856bd4",
+    "ethereum": "0xb68396bb3d29447019f360e2106996fd23856bd4",
+    "hyperevm": "0xb68396bb3d29447019f360e2106996fd23856bd4",
+    "ink": "0xb68396bb3d29447019f360e2106996fd23856bd4",
+    "optimistic-ethereum": "0xb68396bb3d29447019f360e2106996fd23856bd4",
+    "solana": "XsfLtqmidw4ouMrdWvH5usSs3r77Usm6rXGygxhRTjz",
+    "the-open-network": "EQBeDZRElKUXroUthsDbTTsPEpyXYe5tw26i--JmVbji3_7u",
+    "x-layer": "0xb68396bb3d29447019f360e2106996fd23856bd4",
+    "mantle": "0xb68396bb3d29447019f360e2106996fd23856bd4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:30Z"
+}

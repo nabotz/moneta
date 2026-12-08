@@ -1,0 +1,49 @@
+{
+ "id": "cf-industries",
+ "symbol": "cf",
+ "name": "CF Industries",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177891/thumb/finnhub_logo20260911-1-a84bnt.png?1789121180",
+  "small": "https://coin-images.coingecko.com/coins/images/102177891/small/finnhub_logo20260911-1-a84bnt.png?1789121180",
+  "large": "https://coin-images.coingecko.com/coins/images/102177891/large/finnhub_logo20260911-1-a84bnt.png?1789121180"
+ },
+ "web_slug": "cf-industries",
+ "tokens": [
+  {
+   "id": "cf-industries-holdings-inc-rstock",
+   "symbol": "rcf",
+   "name": "CF Industries Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0bd58a3def5b3ffae69e7d7304d159f1a7c37ff2",
+    "morph-l2": "0xd59f9fda44b5022f170e3a753abdfb7cde3aa66f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cf-industries-xstock",
+   "symbol": "cfx",
+   "name": "CF Industries xStock",
+   "platforms": {
+    "arbitrum-one": "0xff0b421a304fac14f9cc1d8837e4c7f5d0792710",
+    "binance-smart-chain": "0xff0b421a304fac14f9cc1d8837e4c7f5d0792710",
+    "ethereum": "0xff0b421a304fac14f9cc1d8837e4c7f5d0792710",
+    "hyperevm": "0xff0b421a304fac14f9cc1d8837e4c7f5d0792710",
+    "ink": "0xff0b421a304fac14f9cc1d8837e4c7f5d0792710",
+    "optimistic-ethereum": "0xff0b421a304fac14f9cc1d8837e4c7f5d0792710",
+    "solana": "XsH9yfX7GuRbCDnNvD4A7x8gvMc8sc8Htz1fQd7VYWw",
+    "the-open-network": "EQASXjifkrV57L7BHrrf9psqTJtsBe1WqXwpx2wxdUnx1MrU",
+    "x-layer": "0xff0b421a304fac14f9cc1d8837e4c7f5d0792710",
+    "mantle": "0xff0b421a304fac14f9cc1d8837e4c7f5d0792710"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-20T19:59:30Z"
+}

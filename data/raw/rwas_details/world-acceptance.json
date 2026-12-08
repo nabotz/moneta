@@ -1,0 +1,53 @@
+{
+ "id": "world-acceptance",
+ "symbol": "wrld",
+ "name": "World Acceptance",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178337/thumb/awrld.png?1789375799",
+  "small": "https://coin-images.coingecko.com/coins/images/102178337/small/awrld.png?1789375799",
+  "large": "https://coin-images.coingecko.com/coins/images/102178337/large/awrld.png?1789375799"
+ },
+ "web_slug": "world-acceptance",
+ "tokens": [
+  {
+   "id": "world-acceptance-corp-astock",
+   "symbol": "awrld",
+   "name": "World Acceptance Corp aStock",
+   "platforms": {
+    "arbitrum-one": "0x72584a4d919b7969ce030fb58f7f56e2137af9b0",
+    "robinhood": "0x72584a4d919b7969ce030fb58f7f56e2137af9b0",
+    "base": "0x72584a4d919b7969ce030fb58f7f56e2137af9b0",
+    "ethereum": "0x72584a4d919b7969ce030fb58f7f56e2137af9b0",
+    "monad": "0x72584a4d919b7969ce030fb58f7f56e2137af9b0",
+    "binance-smart-chain": "0x72584a4d919b7969ce030fb58f7f56e2137af9b0"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "world-acceptance-xstock",
+   "symbol": "wrldx",
+   "name": "World Acceptance xStock",
+   "platforms": {
+    "arbitrum-one": "0x8777b4870ebdd0ba90eeb165ae154d1398eae1fd",
+    "binance-smart-chain": "0x8777b4870ebdd0ba90eeb165ae154d1398eae1fd",
+    "ethereum": "0x8777b4870ebdd0ba90eeb165ae154d1398eae1fd",
+    "hyperevm": "0x8777b4870ebdd0ba90eeb165ae154d1398eae1fd",
+    "ink": "0x8777b4870ebdd0ba90eeb165ae154d1398eae1fd",
+    "mantle": "0x8777b4870ebdd0ba90eeb165ae154d1398eae1fd",
+    "optimistic-ethereum": "0x8777b4870ebdd0ba90eeb165ae154d1398eae1fd",
+    "solana": "XsmjCXMpgsWWchGjczHfWz2aGKdYF7WiwPPurUd6c7W",
+    "the-open-network": "EQDW9TV78RmALL2yePlOY1XwuaDbzIGx-1HmpdjEYw0Xr5_N",
+    "x-layer": "0x8777b4870ebdd0ba90eeb165ae154d1398eae1fd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:40Z"
+}

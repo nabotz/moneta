@@ -1,0 +1,204 @@
+{
+ "id": "spacex",
+ "symbol": "spcx",
+ "name": "SpaceX",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173888/thumb/bstocks_spacex.png?1781280362",
+  "small": "https://coin-images.coingecko.com/coins/images/102173888/small/bstocks_spacex.png?1781280362",
+  "large": "https://coin-images.coingecko.com/coins/images/102173888/large/bstocks_spacex.png?1781280362"
+ },
+ "web_slug": "spacex",
+ "tokens": [
+  {
+   "id": "spacex-bstocks-tokenized-stock",
+   "symbol": "spcxb",
+   "name": "SpaceX (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xbe9d156892e55e7154bcd3cb0fea677f9d3103e1"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "spacex-xstocks",
+   "symbol": "spcxx",
+   "name": "SpaceX xStock",
+   "platforms": {
+    "ethereum": "0x68fa48b1c2fe52b3d776e1953e0e782b5044ce28",
+    "mantle": "0x68fa48b1c2fe52b3d776e1953e0e782b5044ce28",
+    "binance-smart-chain": "0x68fa48b1c2fe52b3d776e1953e0e782b5044ce28",
+    "solana": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+    "arbitrum-one": "0x68fa48b1c2fe52b3d776e1953e0e782b5044ce28"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "spacex-reality-protocol",
+   "symbol": "rspcx",
+   "name": "SpaceX Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5181b7dd097b42d7787ee78efab86f43d4e12f44"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "spacex-ondo-tokenized-stock",
+   "symbol": "spcxon",
+   "name": "SpaceX (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc9eef266834730340a55b6cc24621b31baf55581",
+    "binance-smart-chain": "0xd0a58bc9d88d3ff48c0294cb7e45937d0e41a928",
+    "solana": "wzAyQTorWyoVXuJKj2x8EqKEGJpS13z6EWE9z5Aondo",
+    "robinhood": "0x9b8294f24453379aa87c807ab82bf1d5722153fc"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "spacex-robinhood-tokenized-stock",
+   "symbol": "spcx",
+   "name": "SpaceX • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "spacex-backpack-securities",
+   "symbol": "spcx",
+   "name": "SpaceX (Backpack Securities)",
+   "platforms": {
+    "solana": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "spacex-coinbase-tokenized-stock",
+   "symbol": "spcxc",
+   "name": "SpaceX (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000007b9fcbd005511acbd5"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "wrapped-spacex-xstock",
+   "symbol": "wspcxx",
+   "name": "Wrapped SpaceX xStock",
+   "platforms": {
+    "x-layer": "0x8e2eed8b8b5e13ea7bf38e50d7821d2c57309072",
+    "monad": "0x8e2eed8b8b5e13ea7bf38e50d7821d2c57309072"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "space-exploration-technologies-securitize-tokenized-stock",
+   "symbol": "spcx",
+   "name": "Space Exploration Technologies (Securitize Tokenized Stock)",
+   "platforms": {
+    "solana": "CkZoZ5vu2uuayHzJgavBjARyEeGrTMWMmbbt867jAFrj"
+   },
+   "issuer_details": {
+    "id": "securitize-ecosystem",
+    "name": "Securitize"
+   }
+  },
+  {
+   "id": "spacex-st0x-tokenized-stock",
+   "symbol": "wtspcx",
+   "name": "SpaceX (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0x19f89aaef8a93f38a974beca9776f09ab844887f"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  },
+  {
+   "id": "spacex-anchored-tokenized-stock",
+   "symbol": "aspcx",
+   "name": "SpaceX (Anchored Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x12473790e09d415abac7441401f7abec64fa959c",
+    "ethereum": "0x12473790e09d415abac7441401f7abec64fa959c",
+    "base": "0x12473790e09d415abac7441401f7abec64fa959c",
+    "monad": "0x12473790e09d415abac7441401f7abec64fa959c",
+    "robinhood": "0x12473790e09d415abac7441401f7abec64fa959c",
+    "binance-smart-chain": "0x12473790e09d415abac7441401f7abec64fa959c"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "space-exploration-technologies-dinari-tokenized-stock",
+   "symbol": "spcx",
+   "name": "Space Exploration Technologies (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3",
+    "hyperliquid": "0x4f49b5f025c969501c6a350f984e1725",
+    "base": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3",
+    "arbitrum-one": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3",
+    "avalanche": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3",
+    "hyperevm": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "spacex-stove-tokenized-stock",
+   "symbol": "spcxs",
+   "name": "SpaceX (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x349b2a95fea36e8ec786e7b5a79d531a5b567834",
+    "binance-smart-chain": "0xedfe5a04ebfdc7da8931e915b2402b7e020689bf",
+    "pharos": "0xf9d3b3183a972abfd213404e8411f961e41b2571"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "spacex-eqx-tokenized-stock",
+   "symbol": "eqspcx",
+   "name": "SpaceX (EQX Tokenized Stock)",
+   "platforms": {
+    "hyperliquid": "0x112d84b7a42e962197fac264c83a982c",
+    "hyperevm": "0xf115ff708a795cd0e06531dec57ed716138be8bd"
+   },
+   "issuer_details": {
+    "id": "eqx-ecosystem",
+    "name": "EQX SPC Ltd."
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:30Z"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "spdr-s-p-biotech-etf",
+ "symbol": "xbi",
+ "name": "SPDR S&P Biotech ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177579/thumb/1ebc6b2b516aa4992624b9fe48e986ba.png?1789118381",
+  "small": "https://coin-images.coingecko.com/coins/images/102177579/small/1ebc6b2b516aa4992624b9fe48e986ba.png?1789118381",
+  "large": "https://coin-images.coingecko.com/coins/images/102177579/large/1ebc6b2b516aa4992624b9fe48e986ba.png?1789118381"
+ },
+ "web_slug": "spdr-s-p-biotech-etf",
+ "tokens": [
+  {
+   "id": "spdr-s-p-biotech-etf-rstock",
+   "symbol": "rxbi",
+   "name": "SPDR S&P Biotech ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf1d092ac2f5861b3588673e9f6a2d09b081a76fd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T20:35:50Z"
+}

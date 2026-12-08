@@ -1,0 +1,62 @@
+{
+ "id": "vici-properties",
+ "symbol": "vici",
+ "name": "VICI Properties",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177737/thumb/finnhub_logo20260911-1-b6ddv5.png?1789120705",
+  "small": "https://coin-images.coingecko.com/coins/images/102177737/small/finnhub_logo20260911-1-b6ddv5.png?1789120705",
+  "large": "https://coin-images.coingecko.com/coins/images/102177737/large/finnhub_logo20260911-1-b6ddv5.png?1789120705"
+ },
+ "web_slug": "vici-properties",
+ "tokens": [
+  {
+   "id": "vici-properties-rstock",
+   "symbol": "rvici",
+   "name": "VICI Properties Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0f673c2f5eddce7c9c9ec4aeb28a6da34a33ef38",
+    "morph-l2": "0xa75816a0a5ce845293e08018317be0e1cbf11545"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "vici-properties-xstock",
+   "symbol": "vicix",
+   "name": "VICI Properties xStock",
+   "platforms": {
+    "arbitrum-one": "0xc7866e01c8a929b5dd5a1e67512b2d27faa4d121",
+    "binance-smart-chain": "0xc7866e01c8a929b5dd5a1e67512b2d27faa4d121",
+    "ethereum": "0xc7866e01c8a929b5dd5a1e67512b2d27faa4d121",
+    "hyperevm": "0xc7866e01c8a929b5dd5a1e67512b2d27faa4d121",
+    "ink": "0xc7866e01c8a929b5dd5a1e67512b2d27faa4d121",
+    "optimistic-ethereum": "0xc7866e01c8a929b5dd5a1e67512b2d27faa4d121",
+    "solana": "XsN9HmM3TqbY317obKz1fYbRvR81MT9qbL5eUSiGto3",
+    "the-open-network": "EQDQWSi4qGRO-qQ_dpTGQfMLU24EaXK-0XA_VojKhCnrkPaP",
+    "x-layer": "0xc7866e01c8a929b5dd5a1e67512b2d27faa4d121",
+    "mantle": "0xc7866e01c8a929b5dd5a1e67512b2d27faa4d121"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "vici-properties-stove-tokenized-stock",
+   "symbol": "vicis",
+   "name": "VICI Properties (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x955a3ab2c41ac542fef3a4a7eb16522747c55109",
+    "binance-smart-chain": "0xca7076a31d4819a99e55c84a0031e2e2d313e740"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:10Z"
+}

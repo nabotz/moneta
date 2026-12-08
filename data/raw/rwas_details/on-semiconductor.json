@@ -1,0 +1,87 @@
+{
+ "id": "on-semiconductor",
+ "symbol": "on",
+ "name": "ON Semiconductor",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71450/thumb/onon_160x160.png?1767889948",
+  "small": "https://coin-images.coingecko.com/coins/images/71450/small/onon_160x160.png?1767889948",
+  "large": "https://coin-images.coingecko.com/coins/images/71450/large/onon_160x160.png?1767889948"
+ },
+ "web_slug": "on-semiconductor",
+ "tokens": [
+  {
+   "id": "on-semiconductor-ondo-tokenized",
+   "symbol": "onon",
+   "name": "ON Semiconductor (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa52b2d6ca1cd9b1e8b931645428380c340caef9a",
+    "binance-smart-chain": "0xb35a9eab5d25282f4e668798b629a9294e9a47aa",
+    "solana": "13qtwy5fZi9Przz14pzo9xqFSr8QHmLyUpUCvP1xondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "on-semiconductor-corporation-robinhood-token",
+   "symbol": "on",
+   "name": "ON Semiconductor Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xbbd09f72b025360fee5c928053dca6248d35be54"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "on-semiconductor-xstock",
+   "symbol": "onx",
+   "name": "ON Semiconductor xStock",
+   "platforms": {
+    "arbitrum-one": "0x8dd3d692a2fcff0aec09eafa7633f52c36a312fa",
+    "binance-smart-chain": "0x8dd3d692a2fcff0aec09eafa7633f52c36a312fa",
+    "ethereum": "0x8dd3d692a2fcff0aec09eafa7633f52c36a312fa",
+    "hyperevm": "0x8dd3d692a2fcff0aec09eafa7633f52c36a312fa",
+    "ink": "0x8dd3d692a2fcff0aec09eafa7633f52c36a312fa",
+    "optimistic-ethereum": "0x8dd3d692a2fcff0aec09eafa7633f52c36a312fa",
+    "solana": "XsTzZxvfNdVESw8oEn7cNPnfQ4SGk7ncBSezfU6dxa7",
+    "the-open-network": "EQB0WwdCR9XWV3fjmNzIcS4BHzL6qgaDjD7H2BZRW0Oa0V9I",
+    "x-layer": "0x8dd3d692a2fcff0aec09eafa7633f52c36a312fa",
+    "mantle": "0x8dd3d692a2fcff0aec09eafa7633f52c36a312fa"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "on-semiconductor-rstock",
+   "symbol": "ron",
+   "name": "ON Semiconductor Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x83d292c02a5035f05d6ab3337025f33f6fa0c246",
+    "morph-l2": "0x205d7dacdcae844a14094e37da982d068a874367"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "on-semiconductor-corporation-coinbase-tokenized-stock",
+   "symbol": "onc",
+   "name": "ON Semiconductor Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000085367ee92c15b5f613"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

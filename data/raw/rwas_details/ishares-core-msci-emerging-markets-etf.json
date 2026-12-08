@@ -1,0 +1,55 @@
+{
+ "id": "ishares-core-msci-emerging-markets-etf",
+ "symbol": "iemg",
+ "name": "iShares Core MSCI Emerging Markets ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68658/thumb/iemgon_160x160.png?1756156411",
+  "small": "https://coin-images.coingecko.com/coins/images/68658/small/iemgon_160x160.png?1756156411",
+  "large": "https://coin-images.coingecko.com/coins/images/68658/large/iemgon_160x160.png?1756156411"
+ },
+ "web_slug": "ishares-core-msci-emerging-markets-etf",
+ "tokens": [
+  {
+   "id": "ishares-core-msci-emerging-markets-etf-ondo-tokenized-etf",
+   "symbol": "iemgon",
+   "name": "iShares Core MSCI Emerging Markets ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xcdd60d15125bf3362b6838d2506b0fa33bc1a515",
+    "binance-smart-chain": "0x22092c94a91d019ad15536725598b0a6be0a73c0",
+    "solana": "cdVNL7wK8mf1UCDqM6zdrziRv4hmvqWhXeTcck2ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "core-msci-emerging-markets-xstock",
+   "symbol": "iemgx",
+   "name": "Core MSCI Emerging Markets xStock",
+   "platforms": {
+    "ethereum": "0x6a668332825450acd2e449372057d31b3de16a1e",
+    "solana": "XsFnZawJdLdXfBSEt5Vw29K5vdBiHotdPLjUPafpfHs"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "ishares-core-msci-emerging-markets-etf-rstock",
+   "symbol": "riemg",
+   "name": "iShares Core MSCI Emerging Markets ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xea0f460c94525e304bf6efca70837a23f8325daf",
+    "morph-l2": "0xcf28ac937d8471b90cac29e48ad559c79452ca24"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

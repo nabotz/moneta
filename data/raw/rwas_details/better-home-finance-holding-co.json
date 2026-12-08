@@ -1,0 +1,53 @@
+{
+ "id": "better-home-finance-holding-co",
+ "symbol": "betr",
+ "name": "Better Home & Finance Holding Co",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178358/thumb/better.png?1789384654",
+  "small": "https://coin-images.coingecko.com/coins/images/102178358/small/better.png?1789384654",
+  "large": "https://coin-images.coingecko.com/coins/images/102178358/large/better.png?1789384654"
+ },
+ "web_slug": "better-home-finance-holding-co",
+ "tokens": [
+  {
+   "id": "better-home-finance-holding-co-astock",
+   "symbol": "abetr",
+   "name": "Better Home & Finance Holding Co aStock",
+   "platforms": {
+    "arbitrum-one": "0xd70b950fd70e96933ebd991005fe6f37aef1354f",
+    "base": "0xd70b950fd70e96933ebd991005fe6f37aef1354f",
+    "ethereum": "0xd70b950fd70e96933ebd991005fe6f37aef1354f",
+    "monad": "0xd70b950fd70e96933ebd991005fe6f37aef1354f",
+    "binance-smart-chain": "0xd70b950fd70e96933ebd991005fe6f37aef1354f",
+    "robinhood": "0xd70b950fd70e96933ebd991005fe6f37aef1354f"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "better-home-finance-xstock",
+   "symbol": "betrx",
+   "name": "Better Home & Finance xStock",
+   "platforms": {
+    "arbitrum-one": "0x8cda4d1d08250ce22faf49879fddbd2bba55fcfc",
+    "binance-smart-chain": "0x8cda4d1d08250ce22faf49879fddbd2bba55fcfc",
+    "ethereum": "0x8cda4d1d08250ce22faf49879fddbd2bba55fcfc",
+    "hyperevm": "0x8cda4d1d08250ce22faf49879fddbd2bba55fcfc",
+    "ink": "0x8cda4d1d08250ce22faf49879fddbd2bba55fcfc",
+    "mantle": "0x8cda4d1d08250ce22faf49879fddbd2bba55fcfc",
+    "optimistic-ethereum": "0x8cda4d1d08250ce22faf49879fddbd2bba55fcfc",
+    "solana": "Xsv3MnH24RsSJwcBvkPUMsDAZqszgmxnbWcUDbfzaYW",
+    "the-open-network": "EQAN3pN2DHl9jDyS4kKENXpw1pOrbvkeKT0DiP0GJbcJqfXF",
+    "x-layer": "0x8cda4d1d08250ce22faf49879fddbd2bba55fcfc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:30Z"
+}

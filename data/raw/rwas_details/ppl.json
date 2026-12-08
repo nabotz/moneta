@@ -1,0 +1,61 @@
+{
+ "id": "ppl",
+ "symbol": "ppl",
+ "name": "PPL",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177665/thumb/finnhub_logo20260911-1-te0v03.png?1789120488",
+  "small": "https://coin-images.coingecko.com/coins/images/102177665/small/finnhub_logo20260911-1-te0v03.png?1789120488",
+  "large": "https://coin-images.coingecko.com/coins/images/102177665/large/finnhub_logo20260911-1-te0v03.png?1789120488"
+ },
+ "web_slug": "ppl",
+ "tokens": [
+  {
+   "id": "ppl-corporation-rstock",
+   "symbol": "rppl",
+   "name": "PPL Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x866c480d25f8320d95ba1eb013f93d0542e490e3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ppl-xstock",
+   "symbol": "pplx",
+   "name": "PPL xStock",
+   "platforms": {
+    "arbitrum-one": "0xc63d34f782216eec696adf8ea100f159d8f77d1f",
+    "binance-smart-chain": "0xc63d34f782216eec696adf8ea100f159d8f77d1f",
+    "ethereum": "0xc63d34f782216eec696adf8ea100f159d8f77d1f",
+    "hyperevm": "0xc63d34f782216eec696adf8ea100f159d8f77d1f",
+    "ink": "0xc63d34f782216eec696adf8ea100f159d8f77d1f",
+    "optimistic-ethereum": "0xc63d34f782216eec696adf8ea100f159d8f77d1f",
+    "solana": "Xs12SMK4MA7sLVS8eTged2pXns736u3qe2a1a9io6he",
+    "the-open-network": "EQABj7F5Ps9SGsY4lYXsMpb6vc6nxUsXsAw-PxtOoLRhmGFA",
+    "x-layer": "0xc63d34f782216eec696adf8ea100f159d8f77d1f",
+    "mantle": "0xc63d34f782216eec696adf8ea100f159d8f77d1f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "ppl-corp-stove-tokenized-stock",
+   "symbol": "ppls",
+   "name": "PPL Corp (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x28f45ca89f6421ae770d9c8ef9c23073a37ad357",
+    "binance-smart-chain": "0xc6cafae900b6f788f971688d7c4b0c74b64d9e3e"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-09-17T01:03:30Z"
+}

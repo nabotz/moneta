@@ -1,0 +1,54 @@
+{
+ "id": "qxo",
+ "symbol": "qxo",
+ "name": "QXO",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177986/thumb/finnhub_logo20260911-1-7o1s8p.png?1789121470",
+  "small": "https://coin-images.coingecko.com/coins/images/102177986/small/finnhub_logo20260911-1-7o1s8p.png?1789121470",
+  "large": "https://coin-images.coingecko.com/coins/images/102177986/large/finnhub_logo20260911-1-7o1s8p.png?1789121470"
+ },
+ "web_slug": "qxo",
+ "tokens": [
+  {
+   "id": "qxo-inc-rstock",
+   "symbol": "rqxo",
+   "name": "QXO Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1b8b570cc0996599a4657bdc950253cb9e605a39",
+    "morph-l2": "0x5ae4f2bfb9af7c7504d388887e804f2844d9ca51"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "qxo-inc-stove-tokenized-stock",
+   "symbol": "qxos",
+   "name": "QXO Inc (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x99aa2c067a4a53ec35b9afc7114c070fe54e1296",
+    "binance-smart-chain": "0x8801cb8ff5e1ce9a2a2a9f01274f3e6ed35bb3fc",
+    "pharos": "0x978ca93f94372e115f3693153bc4104ace85b40a"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "qxo-inc-coinbase-tokenized-stock",
+   "symbol": "qxoc",
+   "name": "QXO, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000000cd31253817b36f88a"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-10-30T17:50:50Z"
+}

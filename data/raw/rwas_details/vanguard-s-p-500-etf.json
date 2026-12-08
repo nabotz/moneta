@@ -1,0 +1,64 @@
+{
+ "id": "vanguard-s-p-500-etf",
+ "symbol": "voo",
+ "name": "Vanguard S&P 500 ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177232/thumb/VOO.png?1789117243",
+  "small": "https://coin-images.coingecko.com/coins/images/102177232/small/VOO.png?1789117243",
+  "large": "https://coin-images.coingecko.com/coins/images/102177232/large/VOO.png?1789117243"
+ },
+ "web_slug": "vanguard-s-p-500-etf",
+ "tokens": [
+  {
+   "id": "vanguard-s-p-500-etf-rstock",
+   "symbol": "rvoo",
+   "name": "Vanguard S&P 500 ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf22182a5197f66f60b835d2220a561a375b29cc1",
+    "morph-l2": "0xfd0e87b8bcb4003d2c0f7097ebe7ebd40f4dffbf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "vanguard-s-p-500-etf-dinari-tokenized-etf",
+   "symbol": "voo",
+   "name": "Vanguard S&P 500 ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x00386cf770ba7d8aff9e650a20750f498ad83f41",
+    "base": "0x44c09017f0480d461252b5dbc9b126363388bfd9",
+    "arbitrum-one": "0xde44cc2d3b7a83152713faaae0b9f09eeb35d541",
+    "avalanche": "0x00386cf770ba7d8aff9e650a20750f498ad83f41"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "vanguard-s-p-500-xstock",
+   "symbol": "voox",
+   "name": "Vanguard S&P 500 xStock",
+   "platforms": {
+    "arbitrum-one": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef",
+    "binance-smart-chain": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef",
+    "ethereum": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef",
+    "hyperevm": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef",
+    "ink": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef",
+    "optimistic-ethereum": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef",
+    "solana": "Xsd7TduTbjuYCFL7Uoujb8SbkZLmUsuYNLn7KdvX21x",
+    "the-open-network": "EQBYHrhHgJu7fBVyPXPOhyJi_omQh0MHEJgwRWG6dzalpAO8",
+    "x-layer": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef",
+    "mantle": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

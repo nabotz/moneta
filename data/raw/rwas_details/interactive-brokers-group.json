@@ -1,0 +1,64 @@
+{
+ "id": "interactive-brokers-group",
+ "symbol": "ibkr",
+ "name": "Interactive Brokers Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177378/thumb/IBKR.png?1789117721",
+  "small": "https://coin-images.coingecko.com/coins/images/102177378/small/IBKR.png?1789117721",
+  "large": "https://coin-images.coingecko.com/coins/images/102177378/large/IBKR.png?1789117721"
+ },
+ "web_slug": "interactive-brokers-group",
+ "tokens": [
+  {
+   "id": "interactive-brokers-rstock",
+   "symbol": "ribkr",
+   "name": "Interactive Brokers Group Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x95a7b62e786df1fe2c8f3bde21070cfc0a48b265",
+    "morph-l2": "0xeb90f28a58f7cb5be9ab301e0ae8c889c9c27d89"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "interactive-brokers-group-dinari-tokenized-stock",
+   "symbol": "ibkr",
+   "name": "Interactive Brokers Group (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xcefa48c12a7a41076771f367cbab4b5fcba82e35",
+    "base": "0xcefa48c12a7a41076771f367cbab4b5fcba82e35",
+    "arbitrum-one": "0xcefa48c12a7a41076771f367cbab4b5fcba82e35",
+    "avalanche": "0xcefa48c12a7a41076771f367cbab4b5fcba82e35"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "interactive-brokers-xstock",
+   "symbol": "ibkrx",
+   "name": "Interactive Brokers xStock",
+   "platforms": {
+    "arbitrum-one": "0x8563a53804f4a195fd2c960a8d5e16c997c394ab",
+    "binance-smart-chain": "0x8563a53804f4a195fd2c960a8d5e16c997c394ab",
+    "ethereum": "0x8563a53804f4a195fd2c960a8d5e16c997c394ab",
+    "hyperevm": "0x8563a53804f4a195fd2c960a8d5e16c997c394ab",
+    "ink": "0x8563a53804f4a195fd2c960a8d5e16c997c394ab",
+    "optimistic-ethereum": "0x8563a53804f4a195fd2c960a8d5e16c997c394ab",
+    "solana": "XsTS8D9tBV6oQRqkixzNCThctMwFzxScetp4BA9ByTK",
+    "the-open-network": "EQD_dCRyQ5vpMsXa65bGPUH9ofOMsc5_lO-QPL-E--g2V33X",
+    "x-layer": "0x8563a53804f4a195fd2c960a8d5e16c997c394ab",
+    "mantle": "0x8563a53804f4a195fd2c960a8d5e16c997c394ab"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

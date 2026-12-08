@@ -1,0 +1,108 @@
+{
+ "id": "vistra",
+ "symbol": "vst",
+ "name": "Vistra",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71477/thumb/vston_160x160.png?1767892341",
+  "small": "https://coin-images.coingecko.com/coins/images/71477/small/vston_160x160.png?1767892341",
+  "large": "https://coin-images.coingecko.com/coins/images/71477/large/vston_160x160.png?1767892341"
+ },
+ "web_slug": "vistra",
+ "tokens": [
+  {
+   "id": "vistra-ondo-tokenized",
+   "symbol": "vston",
+   "name": "Vistra (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf1573edddb75bf7ce165f142a17ed6b5e7f5aa13",
+    "binance-smart-chain": "0xf2c24c47805f4f72d3919c8674bfdd401505794b",
+    "solana": "h6MW8GFpfzxFa1JNn6hZNnBF3t4fj9SHAXKy6LXondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vistra-corp-bstocks-tokenized-stock",
+   "symbol": "vstb",
+   "name": "Vistra Corp (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xc7fb9c23f359b7e072706eb43db8cf489aa8f87f"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "vistra-corp-robinhood-token",
+   "symbol": "vst",
+   "name": "Vistra Corp. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x561e2a49212b7ccf47f2744ccb83e200722fadbc"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "vistra-astock",
+   "symbol": "avst",
+   "name": "Vistra aStock",
+   "platforms": {
+    "arbitrum-one": "0x49cccd75b2b0fb9ccd8c1d2a5d313e050c52fa89",
+    "monad": "0x49cccd75b2b0fb9ccd8c1d2a5d313e050c52fa89",
+    "ethereum": "0x49cccd75b2b0fb9ccd8c1d2a5d313e050c52fa89",
+    "base": "0x49cccd75b2b0fb9ccd8c1d2a5d313e050c52fa89",
+    "robinhood": "0x49cccd75b2b0fb9ccd8c1d2a5d313e050c52fa89",
+    "binance-smart-chain": "0x49cccd75b2b0fb9ccd8c1d2a5d313e050c52fa89"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "vistra-xstock",
+   "symbol": "vstx",
+   "name": "Vistra xStock",
+   "platforms": {
+    "ethereum": "0x7ab6c97f65e4227adc5090bd31a376d1f36f39fa",
+    "solana": "Xs936JPaWKEXmpu54DZ149GETV7PmsnTqnMWxgcPNAj"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "vistra-energy-rstock",
+   "symbol": "rvst",
+   "name": "Vistra Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd2841c11eec50215d5a042cb10dd8ef2378cbe34",
+    "morph-l2": "0xf0bfc86d7f4315d327245ae7bc672fd4bc830627"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "vistra-corp-coinbase-tokenized-stock",
+   "symbol": "vstc",
+   "name": "Vistra Corp. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000079dc24fe2fbd09110f"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

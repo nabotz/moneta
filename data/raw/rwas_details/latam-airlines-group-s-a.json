@@ -1,0 +1,28 @@
+{
+ "id": "latam-airlines-group-s-a",
+ "symbol": "ltm",
+ "name": "LATAM Airlines Group S.A.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177958/thumb/finnhub_logo20260911-1-t9n7ct.png?1789121382",
+  "small": "https://coin-images.coingecko.com/coins/images/102177958/small/finnhub_logo20260911-1-t9n7ct.png?1789121382",
+  "large": "https://coin-images.coingecko.com/coins/images/102177958/large/finnhub_logo20260911-1-t9n7ct.png?1789121382"
+ },
+ "web_slug": "latam-airlines-group-s-a",
+ "tokens": [
+  {
+   "id": "latam-airlines-group-s-a-rstock",
+   "symbol": "rltm",
+   "name": "LATAM Airlines Group S.A. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x567d0f582890634744ac4b8639821e82393a98a2",
+    "morph-l2": "0xfd8f084369c3e245fc092411bf82d13bfee69acf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-03T17:12:50Z"
+}

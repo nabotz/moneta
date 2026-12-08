@@ -1,0 +1,30 @@
+{
+ "id": "kraneshares-wahed-alternative-income-index-etf",
+ "symbol": "kwin",
+ "name": "KraneShares Wahed Alternative Income Index ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175174/thumb/dinari-logo-green-with-margin.png?1785403465",
+  "small": "https://coin-images.coingecko.com/coins/images/102175174/small/dinari-logo-green-with-margin.png?1785403465",
+  "large": "https://coin-images.coingecko.com/coins/images/102175174/large/dinari-logo-green-with-margin.png?1785403465"
+ },
+ "web_slug": "kraneshares-wahed-alternative-income-index-etf",
+ "tokens": [
+  {
+   "id": "kraneshares-wahed-alternative-income-index-etf-dinari-tokenized-etf",
+   "symbol": "kwin",
+   "name": "KraneShares Wahed Alternative Income Index ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xd30c46a630b3856f9e53628c384eeb39c91dbf82",
+    "base": "0xf49e0a8749127e61f05dd6116545c2651ccd364d",
+    "arbitrum-one": "0xfedeba79c8142ec3ccce3e74e7ea99f8fdf0271c",
+    "avalanche": "0x7479032a974620385e5a0cb45e1ab4c02dc0af25"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T08:01:10Z"
+}

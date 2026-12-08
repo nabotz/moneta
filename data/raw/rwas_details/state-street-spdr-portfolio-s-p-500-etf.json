@@ -1,0 +1,27 @@
+{
+ "id": "state-street-spdr-portfolio-s-p-500-etf",
+ "symbol": "spym",
+ "name": "State Street SPDR Portfolio S&P 500 ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172666/thumb/SPLG.png?1774599381",
+  "small": "https://coin-images.coingecko.com/coins/images/102172666/small/SPLG.png?1774599381",
+  "large": "https://coin-images.coingecko.com/coins/images/102172666/large/SPLG.png?1774599381"
+ },
+ "web_slug": "state-street-spdr-portfolio-s-p-500-etf",
+ "tokens": [
+  {
+   "id": "state-street-spdr-portfolio-s-p-500-etf-st0x",
+   "symbol": "wtspym",
+   "name": "State Street SPDR Portfolio S&P 500 ETF ST0x",
+   "platforms": {
+    "base": "0x31c2c14134e6e3b7ef9478297f199331133fc2d8"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

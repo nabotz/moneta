@@ -1,0 +1,30 @@
+{
+ "id": "investment-managers-series-trust-ii-tradr-2x-short-tsla-daily-etf",
+ "symbol": "tslq",
+ "name": "Investment Managers Series Trust II Tradr 2X Short TSLA Daily ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175025/thumb/dinari-logo-green-with-margin.png?1785402939",
+  "small": "https://coin-images.coingecko.com/coins/images/102175025/small/dinari-logo-green-with-margin.png?1785402939",
+  "large": "https://coin-images.coingecko.com/coins/images/102175025/large/dinari-logo-green-with-margin.png?1785402939"
+ },
+ "web_slug": "investment-managers-series-trust-ii-tradr-2x-short-tsla-daily-etf",
+ "tokens": [
+  {
+   "id": "investment-managers-series-trust-ii-tradr-2x-short-tsla-daily-etf-dinari-tokenized-etf",
+   "symbol": "tslq",
+   "name": "Investment Managers Series Trust II Tradr 2X Short TSLA Daily ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x29d861aeec3b1519d9c971aa658de63a4859b5d1",
+    "base": "0x2349b839f9395af7feeda3444a4c9b3137784330",
+    "arbitrum-one": "0xde23876cce50038d594749ebcf5bc17a557b705a",
+    "avalanche": "0x3d2ecb25d3d348fadd002b27b97e6a24a1b07384"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:00Z"
+}

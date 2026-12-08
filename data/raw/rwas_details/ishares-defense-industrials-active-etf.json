@@ -1,0 +1,29 @@
+{
+ "id": "ishares-defense-industrials-active-etf",
+ "symbol": "idef",
+ "name": "iShares Defense Industrials Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173856/thumb/idefon_160x160.png?1781494655",
+  "small": "https://coin-images.coingecko.com/coins/images/102173856/small/idefon_160x160.png?1781494655",
+  "large": "https://coin-images.coingecko.com/coins/images/102173856/large/idefon_160x160.png?1781494655"
+ },
+ "web_slug": "ishares-defense-industrials-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-defense-industrials-active-etf-ondo-tokenized",
+   "symbol": "idefon",
+   "name": "iShares Defense Industrials Active ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x927db66cd5b55e9df22d1d2207fbf059915240bb",
+    "binance-smart-chain": "0x5fb339393773414039295ea97a92614fed85d556",
+    "solana": "th3tot4SRq6jgEyJ568NEh42MM82RSJ3NkiWeNzondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T16:09:30Z"
+}

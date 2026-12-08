@@ -1,0 +1,95 @@
+{
+ "id": "pepsico",
+ "symbol": "pep",
+ "name": "PepsiCo",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68588/thumb/pepon_160x160.png?1756129807",
+  "small": "https://coin-images.coingecko.com/coins/images/68588/small/pepon_160x160.png?1756129807",
+  "large": "https://coin-images.coingecko.com/coins/images/68588/large/pepon_160x160.png?1756129807"
+ },
+ "web_slug": "pepsico",
+ "tokens": [
+  {
+   "id": "pepsico-ondo-tokenized-stock",
+   "symbol": "pepon",
+   "name": "PepsiCo (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x3ce219d498d807317f840f4cb0f03fa27dd65046",
+    "binance-smart-chain": "0xf99f8f3a95257d82006183bd524efa7aacc9ef7a",
+    "solana": "gud6b3fYekjhMG5F818BALwbg2vt4JKoow59Md9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "pepsico-xstock",
+   "symbol": "pepx",
+   "name": "PepsiCo xStock",
+   "platforms": {
+    "arbitrum-one": "0x36c424a6ec0e264b1616102ad63ed2ad7857413e",
+    "ethereum": "0x36c424a6ec0e264b1616102ad63ed2ad7857413e",
+    "binance-smart-chain": "0x36c424a6ec0e264b1616102ad63ed2ad7857413e",
+    "mantle": "0x36c424a6ec0e264b1616102ad63ed2ad7857413e",
+    "solana": "Xsv99frTRUeornyvCfvhnDesQDWuvns1M852Pez91vF",
+    "the-open-network": "EQCTT-C5J3dA_Wl3ceO4RlPv-guQ1qPJ6v-oJeyxrTfvqoXh"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "pepsico-rstock",
+   "symbol": "rpep",
+   "name": "PepsiCo Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x01ecc431fb3fc1c389f2d9f019ff88321e50e9fd",
+    "morph-l2": "0x508d1af3dd2aa3bc6e70901e231b3ca5f3bf6352"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "wrapped-pepsico-xstock",
+   "symbol": "wpepx",
+   "name": "Wrapped PepsiCo xStock",
+   "platforms": {
+    "arbitrum-one": "0xa00a5538708b5aca7045f2ca15104707965bac94"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "pepsico-stove-tokenized-stock",
+   "symbol": "peps",
+   "name": "PepsiCo (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x3d0bdb4e74a1d24dd2206367370157cdebc24df6"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "pepsico-inc-coinbase-tokenized-stock",
+   "symbol": "pepc",
+   "name": "PepsiCo, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000006d1bc7faa266eb099d"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

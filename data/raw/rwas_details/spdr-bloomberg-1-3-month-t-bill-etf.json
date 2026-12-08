@@ -1,0 +1,46 @@
+{
+ "id": "spdr-bloomberg-1-3-month-t-bill-etf",
+ "symbol": "bil",
+ "name": "SPDR Bloomberg 1-3 Month T-Bill ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175631/thumb/coingecko-aBIL.png?1787145231",
+  "small": "https://coin-images.coingecko.com/coins/images/102175631/small/coingecko-aBIL.png?1787145231",
+  "large": "https://coin-images.coingecko.com/coins/images/102175631/large/coingecko-aBIL.png?1787145231"
+ },
+ "web_slug": "spdr-bloomberg-1-3-month-t-bill-etf",
+ "tokens": [
+  {
+   "id": "spdr-bloomberg-1-3-month-t-bill-etf-anchored-tokenized-etf",
+   "symbol": "abil",
+   "name": "SPDR Bloomberg 1-3 Month T-Bill ETF (Anchored Tokenized ETF)",
+   "platforms": {
+    "arbitrum-one": "0x4fc5b9f8933597d3ecf84d0611687e1dc8dd576f",
+    "monad": "0x4fc5b9f8933597d3ecf84d0611687e1dc8dd576f",
+    "ethereum": "0x4fc5b9f8933597d3ecf84d0611687e1dc8dd576f",
+    "base": "0x4fc5b9f8933597d3ecf84d0611687e1dc8dd576f",
+    "robinhood": "0x4fc5b9f8933597d3ecf84d0611687e1dc8dd576f",
+    "binance-smart-chain": "0x4fc5b9f8933597d3ecf84d0611687e1dc8dd576f"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "spdr-bloomberg-1-3-month-t-bill-etf-ondo-tokenized",
+   "symbol": "bilon",
+   "name": "SPDR Bloomberg 1-3 Month T-Bill ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x2710e30d84b376c34a3b3036aa196b26a83a321b",
+    "binance-smart-chain": "0x03f09e2ef6e64d804a5579e21e7b519db174cf54",
+    "solana": "wtwpt5yJbButAhjpYhtg4uvUgCQN4LVgvLq2AxEondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

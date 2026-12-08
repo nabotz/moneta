@@ -1,0 +1,30 @@
+{
+ "id": "franklin-bitcoin-etf",
+ "symbol": "ezbc",
+ "name": "Franklin Bitcoin ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174936/thumb/dinari-logo-green-with-margin.png?1785402623",
+  "small": "https://coin-images.coingecko.com/coins/images/102174936/small/dinari-logo-green-with-margin.png?1785402623",
+  "large": "https://coin-images.coingecko.com/coins/images/102174936/large/dinari-logo-green-with-margin.png?1785402623"
+ },
+ "web_slug": "franklin-bitcoin-etf",
+ "tokens": [
+  {
+   "id": "franklin-bitcoin-etf-dinari-tokenized-etf",
+   "symbol": "ezbc",
+   "name": "Franklin Bitcoin ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xc4c6213024d9adc5132707942905918df7fbbbe8",
+    "base": "0xd45a01a729a0d4ccbe1523e58eb4ff8bdc3607d7",
+    "arbitrum-one": "0xa6f344abc6e2501b2b303fcbba99cd89f136b5fb",
+    "avalanche": "0xe62fba58e9fa515cfd6610429d047cde596c9768"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T09:00:40Z"
+}

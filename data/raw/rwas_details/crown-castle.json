@@ -1,0 +1,48 @@
+{
+ "id": "crown-castle",
+ "symbol": "cci",
+ "name": "Crown Castle",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177558/thumb/0724a9107b749fedc95e1aa75e041da6.png?1789118314",
+  "small": "https://coin-images.coingecko.com/coins/images/102177558/small/0724a9107b749fedc95e1aa75e041da6.png?1789118314",
+  "large": "https://coin-images.coingecko.com/coins/images/102177558/large/0724a9107b749fedc95e1aa75e041da6.png?1789118314"
+ },
+ "web_slug": "crown-castle",
+ "tokens": [
+  {
+   "id": "crown-castle-rstock",
+   "symbol": "rcci",
+   "name": "Crown Castle Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb7180728333545d04406e510687cd5a611fd820a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "crown-castle-xstock",
+   "symbol": "ccix",
+   "name": "Crown Castle xStock",
+   "platforms": {
+    "arbitrum-one": "0x2e2d7cb3e0936ac6aa76bf91ec597986fbe63bfd",
+    "binance-smart-chain": "0x2e2d7cb3e0936ac6aa76bf91ec597986fbe63bfd",
+    "ethereum": "0x2e2d7cb3e0936ac6aa76bf91ec597986fbe63bfd",
+    "hyperevm": "0x2e2d7cb3e0936ac6aa76bf91ec597986fbe63bfd",
+    "ink": "0x2e2d7cb3e0936ac6aa76bf91ec597986fbe63bfd",
+    "optimistic-ethereum": "0x2e2d7cb3e0936ac6aa76bf91ec597986fbe63bfd",
+    "solana": "XsbPN4VFi14geuC8D2Tb2u37kQM83VSkfMUyvXsWWoC",
+    "the-open-network": "EQDENQjfjac2UGpCoIue7N99iAEyuULndm09Jtp6h2Y1Kr6w",
+    "x-layer": "0x2e2d7cb3e0936ac6aa76bf91ec597986fbe63bfd",
+    "mantle": "0x2e2d7cb3e0936ac6aa76bf91ec597986fbe63bfd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-24T13:53:50Z"
+}

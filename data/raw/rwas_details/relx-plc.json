@@ -1,0 +1,28 @@
+{
+ "id": "relx-plc",
+ "symbol": "relx",
+ "name": "RELX PLC",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177757/thumb/finnhub_logo20260911-1-r0sxho.png?1789120764",
+  "small": "https://coin-images.coingecko.com/coins/images/102177757/small/finnhub_logo20260911-1-r0sxho.png?1789120764",
+  "large": "https://coin-images.coingecko.com/coins/images/102177757/large/finnhub_logo20260911-1-r0sxho.png?1789120764"
+ },
+ "web_slug": "relx-plc",
+ "tokens": [
+  {
+   "id": "relx-plc-rstock",
+   "symbol": "rrelx",
+   "name": "RELX PLC Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x059b1a6b67ce96dd95f690ad5a54aa4003a79a5a",
+    "morph-l2": "0xfc308ba122defdc8793f87e1aa129860747922d2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-19T15:30:30Z"
+}

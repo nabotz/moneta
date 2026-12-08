@@ -1,0 +1,29 @@
+{
+ "id": "nordic-american-tankers",
+ "symbol": "nat",
+ "name": "Nordic American Tankers",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173820/thumb/naton_160x160.png?1781494568",
+  "small": "https://coin-images.coingecko.com/coins/images/102173820/small/naton_160x160.png?1781494568",
+  "large": "https://coin-images.coingecko.com/coins/images/102173820/large/naton_160x160.png?1781494568"
+ },
+ "web_slug": "nordic-american-tankers",
+ "tokens": [
+  {
+   "id": "nordic-american-tankers-ondo-tokenized",
+   "symbol": "naton",
+   "name": "Nordic American Tankers (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x64b84731cec441370c90c1b06d66a17eadfacd0f",
+    "binance-smart-chain": "0x33f3df3cea2a8c4828e88f30be932850cf749739",
+    "solana": "mmy8WbFRNrjoDsPGqpYmzQAVu7PfGhMCdSRLxZLondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T05:00:20Z"
+}

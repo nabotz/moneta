@@ -1,0 +1,28 @@
+{
+ "id": "ypf-sociedad-anonima",
+ "symbol": "ypf",
+ "name": "YPF Sociedad Anónima",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177883/thumb/finnhub_logo20260911-1-944zez.png?1789121155",
+  "small": "https://coin-images.coingecko.com/coins/images/102177883/small/finnhub_logo20260911-1-944zez.png?1789121155",
+  "large": "https://coin-images.coingecko.com/coins/images/102177883/large/finnhub_logo20260911-1-944zez.png?1789121155"
+ },
+ "web_slug": "ypf-sociedad-anonima",
+ "tokens": [
+  {
+   "id": "ypf-sociedad-anonima-rstock",
+   "symbol": "rypf",
+   "name": "YPF Sociedad Anónima Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5fdb38df894bac56439ec5a27fe48b1b8c0b8bc8",
+    "morph-l2": "0xb978086a8c4475c0d4bd6591601101580a45ac4c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

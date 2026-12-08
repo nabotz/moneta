@@ -1,0 +1,29 @@
+{
+ "id": "scorpio-tankers",
+ "symbol": "stng",
+ "name": "Scorpio Tankers",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173816/thumb/stngon_160x160.png?1781494555",
+  "small": "https://coin-images.coingecko.com/coins/images/102173816/small/stngon_160x160.png?1781494555",
+  "large": "https://coin-images.coingecko.com/coins/images/102173816/large/stngon_160x160.png?1781494555"
+ },
+ "web_slug": "scorpio-tankers",
+ "tokens": [
+  {
+   "id": "scorpio-tankers-ondo-tokenized",
+   "symbol": "stngon",
+   "name": "Scorpio Tankers (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf25a149151033fcfaf069c1d007c3c2d2429be8e",
+    "binance-smart-chain": "0x4b1c9087a6fe265a36fbf2c591b0986fe1115f50",
+    "solana": "mFyszXnJf8BFR8H4o33pCZS1T36BH9LjtG3gTpdondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:40Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "metlife",
+ "symbol": "met",
+ "name": "MetLife",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177755/thumb/finnhub_logo20260911-1-ahu8m9.png?1789120758",
+  "small": "https://coin-images.coingecko.com/coins/images/102177755/small/finnhub_logo20260911-1-ahu8m9.png?1789120758",
+  "large": "https://coin-images.coingecko.com/coins/images/102177755/large/finnhub_logo20260911-1-ahu8m9.png?1789120758"
+ },
+ "web_slug": "metlife",
+ "tokens": [
+  {
+   "id": "metlife-inc-rstock",
+   "symbol": "rmet",
+   "name": "MetLife Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa06b103ce686af2d89558f547ba003011f34b5e4",
+    "morph-l2": "0x0b7ee5fe2eaa3a6c6508aec41573ef661951611f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "metlife-xstock",
+   "symbol": "metx",
+   "name": "MetLife xStock",
+   "platforms": {
+    "arbitrum-one": "0xd5377b7aaaad0651f92fc3cebd504498f88b9a2d",
+    "binance-smart-chain": "0xd5377b7aaaad0651f92fc3cebd504498f88b9a2d",
+    "ethereum": "0xd5377b7aaaad0651f92fc3cebd504498f88b9a2d",
+    "hyperevm": "0xd5377b7aaaad0651f92fc3cebd504498f88b9a2d",
+    "ink": "0xd5377b7aaaad0651f92fc3cebd504498f88b9a2d",
+    "optimistic-ethereum": "0xd5377b7aaaad0651f92fc3cebd504498f88b9a2d",
+    "solana": "XsGhGG2TNXuJLFL5q7pAomKtMVc2YvVqs4G1hyBZLfw",
+    "the-open-network": "EQBLzuc3RQaVq3Y3y36nGYd-nWnpD0nUbAM_UfKwitdjjW4I",
+    "x-layer": "0xd5377b7aaaad0651f92fc3cebd504498f88b9a2d",
+    "mantle": "0xd5377b7aaaad0651f92fc3cebd504498f88b9a2d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-18T03:56:50Z"
+}

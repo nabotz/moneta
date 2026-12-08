@@ -1,0 +1,64 @@
+{
+ "id": "cme-group",
+ "symbol": "cme",
+ "name": "CME Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175129/thumb/dinari-logo-green-with-margin.png?1785403306",
+  "small": "https://coin-images.coingecko.com/coins/images/102175129/small/dinari-logo-green-with-margin.png?1785403306",
+  "large": "https://coin-images.coingecko.com/coins/images/102175129/large/dinari-logo-green-with-margin.png?1785403306"
+ },
+ "web_slug": "cme-group",
+ "tokens": [
+  {
+   "id": "cme-group-dinari-tokenized-stock",
+   "symbol": "cme",
+   "name": "CME Group (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x1b71d09c0238a52cb5c9ef036fe85895931cb359",
+    "base": "0x1b71d09c0238a52cb5c9ef036fe85895931cb359",
+    "arbitrum-one": "0x1b71d09c0238a52cb5c9ef036fe85895931cb359",
+    "avalanche": "0x1b71d09c0238a52cb5c9ef036fe85895931cb359"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "cme-group-rstock",
+   "symbol": "rcme",
+   "name": "CME Group Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x128559450e68bf43165e0df93957cdb1c178cc34",
+    "morph-l2": "0x2c66743ce52d5ce588ea9033bff8a00ab7fb972e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cme-xstock",
+   "symbol": "cmex",
+   "name": "CME xStock",
+   "platforms": {
+    "arbitrum-one": "0x388bd41aaf969d13e3538d62c051d08302a7fa6e",
+    "binance-smart-chain": "0x388bd41aaf969d13e3538d62c051d08302a7fa6e",
+    "ethereum": "0x388bd41aaf969d13e3538d62c051d08302a7fa6e",
+    "hyperevm": "0x388bd41aaf969d13e3538d62c051d08302a7fa6e",
+    "ink": "0x388bd41aaf969d13e3538d62c051d08302a7fa6e",
+    "optimistic-ethereum": "0x388bd41aaf969d13e3538d62c051d08302a7fa6e",
+    "solana": "Xsx234fZF5KMZ5catYi7m9P682Pk9TWWHF5jAfYGZJk",
+    "the-open-network": "EQC9bZIFVbaNHim-JXzaeeEagNNoWw3mVOxQB6zQIG1-as1Z",
+    "x-layer": "0x388bd41aaf969d13e3538d62c051d08302a7fa6e",
+    "mantle": "0x388bd41aaf969d13e3538d62c051d08302a7fa6e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T20:34:50Z"
+}

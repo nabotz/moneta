@@ -1,0 +1,62 @@
+{
+ "id": "bristol-myers-squibb",
+ "symbol": "bmy",
+ "name": "Bristol-Myers Squibb",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177393/thumb/BMY.png?1789117770",
+  "small": "https://coin-images.coingecko.com/coins/images/102177393/small/BMY.png?1789117770",
+  "large": "https://coin-images.coingecko.com/coins/images/102177393/large/BMY.png?1789117770"
+ },
+ "web_slug": "bristol-myers-squibb",
+ "tokens": [
+  {
+   "id": "bristol-myers-squibb-rstock",
+   "symbol": "rbmy",
+   "name": "Bristol-Myers Squibb Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x13168ffcedc4d71d4668b7b1665713e446324c8e",
+    "morph-l2": "0xa49a51bb080f0e2abc0d07baaa67558f8add5d96"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "bristol-myers-squibb-xstock",
+   "symbol": "bmyx",
+   "name": "Bristol-Myers Squibb xStock",
+   "platforms": {
+    "arbitrum-one": "0x20641e4790423744b42d5af39c7a50bc1d815931",
+    "mantle": "0x20641e4790423744b42d5af39c7a50bc1d815931",
+    "binance-smart-chain": "0x20641e4790423744b42d5af39c7a50bc1d815931",
+    "ethereum": "0x20641e4790423744b42d5af39c7a50bc1d815931",
+    "hyperevm": "0x20641e4790423744b42d5af39c7a50bc1d815931",
+    "ink": "0x20641e4790423744b42d5af39c7a50bc1d815931",
+    "optimistic-ethereum": "0x20641e4790423744b42d5af39c7a50bc1d815931",
+    "solana": "Xsa3dm4UT6TdzPJV75UiuGUeGywYUnfSNhsV5nHPZEu",
+    "the-open-network": "EQCb2sCvaO05cBGI3QY4J5U6bzXt0Jvxmd5OZL99CAG1dwHS",
+    "x-layer": "0x20641e4790423744b42d5af39c7a50bc1d815931"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "bristol-myers-squibb-stove-tokenized-stock",
+   "symbol": "bmys",
+   "name": "Bristol-Myers Squibb (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x2f2663fc06d265b2eddb71f96501c15d5026b1e8",
+    "binance-smart-chain": "0xa920136987f35f0ee85bb8c551d80bd505aa78f7"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T08:03:00Z"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ark-autonomous-technology-robotics-etf",
+ "symbol": "arkq",
+ "name": "ARK Autonomous Technology & Robotics ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175671/thumb/ARKQ.png?1787292219",
+  "small": "https://coin-images.coingecko.com/coins/images/102175671/small/ARKQ.png?1787292219",
+  "large": "https://coin-images.coingecko.com/coins/images/102175671/large/ARKQ.png?1787292219"
+ },
+ "web_slug": "ark-autonomous-technology-robotics-etf",
+ "tokens": [
+  {
+   "id": "ark-autonomous-technology-astock",
+   "symbol": "aarkq",
+   "name": "ARK Autonomous Technology aStock",
+   "platforms": {
+    "arbitrum-one": "0x4ebaf539fb82f35d09f24c709b4c7b9a56777c03",
+    "monad": "0x4ebaf539fb82f35d09f24c709b4c7b9a56777c03",
+    "ethereum": "0x4ebaf539fb82f35d09f24c709b4c7b9a56777c03",
+    "base": "0x4ebaf539fb82f35d09f24c709b4c7b9a56777c03",
+    "robinhood": "0x4ebaf539fb82f35d09f24c709b4c7b9a56777c03",
+    "binance-smart-chain": "0x4ebaf539fb82f35d09f24c709b4c7b9a56777c03"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:50Z"
+}

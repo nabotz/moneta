@@ -1,0 +1,76 @@
+{
+ "id": "kratos-defense-and-security-solutions",
+ "symbol": "ktos",
+ "name": "Kratos Defense and Security Solutions",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175101/thumb/dinari-logo-green-with-margin.png?1785403207",
+  "small": "https://coin-images.coingecko.com/coins/images/102175101/small/dinari-logo-green-with-margin.png?1785403207",
+  "large": "https://coin-images.coingecko.com/coins/images/102175101/large/dinari-logo-green-with-margin.png?1785403207"
+ },
+ "web_slug": "kratos-defense-and-security-solutions",
+ "tokens": [
+  {
+   "id": "kratos-defense-security-solutions-inc-robinhood-token",
+   "symbol": "ktos",
+   "name": "Kratos Defense & Security Solutions, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x7fd06a4d81ccfa3f351394e144d5191874c31313"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "kratos-defense-and-security-solutions-dinari-tokenized-stock",
+   "symbol": "ktos",
+   "name": "Kratos Defense and Security Solutions (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x2747602667753666310964d9ec2c1d9add0e4ef6",
+    "base": "0xf40aefb1fb86c69003084c28a1c27a91f0b28b03",
+    "arbitrum-one": "0xccbcac42344f1b62741aa7c0bf2323710b8e34db",
+    "avalanche": "0x2b0f12497bd48c8300e29bf67b83569cb963098b"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "kratos-defense-security-solutions-inc-rstock",
+   "symbol": "rktos",
+   "name": "Kratos Defense and Security Solutions Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x31d346ae5a02ca6ddf85f0cc07e693f838c927a0",
+    "morph-l2": "0x9596ed5e0961ed16657bd251b15904bca47d9a35"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "kratos-defense-security-solutions-xstock",
+   "symbol": "ktosx",
+   "name": "Kratos Defense & Security Solutions xStock",
+   "platforms": {
+    "arbitrum-one": "0x2efc8e610632cf9c483be6628f674a3d08d37a7f",
+    "binance-smart-chain": "0x2efc8e610632cf9c483be6628f674a3d08d37a7f",
+    "ethereum": "0x2efc8e610632cf9c483be6628f674a3d08d37a7f",
+    "hyperevm": "0x2efc8e610632cf9c483be6628f674a3d08d37a7f",
+    "ink": "0x2efc8e610632cf9c483be6628f674a3d08d37a7f",
+    "mantle": "0x2efc8e610632cf9c483be6628f674a3d08d37a7f",
+    "optimistic-ethereum": "0x2efc8e610632cf9c483be6628f674a3d08d37a7f",
+    "solana": "XsssrKt95uWKWRbDdbCeMubD7iiD74NqiXeNL1p3Gaj",
+    "the-open-network": "EQBXyRHt54GiFy4DHQjRxJ7OL7LFxHjfWPeiPEJLeup2iIru",
+    "x-layer": "0x2efc8e610632cf9c483be6628f674a3d08d37a7f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T02:44:10Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "grab-holdings",
+ "symbol": "grab",
+ "name": "Grab Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71425/thumb/grabon_160x160.png?1767882216",
+  "small": "https://coin-images.coingecko.com/coins/images/71425/small/grabon_160x160.png?1767882216",
+  "large": "https://coin-images.coingecko.com/coins/images/71425/large/grabon_160x160.png?1767882216"
+ },
+ "web_slug": "grab-holdings",
+ "tokens": [
+  {
+   "id": "grab-holdings-ondo-tokenized-stock",
+   "symbol": "grabon",
+   "name": "Grab Holdings (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x1c174711f3fd63c4165d6f296b3eb19d17fde94a",
+    "binance-smart-chain": "0xab2f74804c022c5249d52e743af4340e42f5f3b6",
+    "solana": "m9GcsVgdjaL3KsdtSFHimnhtsUMpTHkjtwEG4Tzondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "grab-holdings-rstock",
+   "symbol": "rgrab",
+   "name": "Grab Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfc935dbba695a00d19f678fd6639e5bb833c4406",
+    "morph-l2": "0x0d7dce094487c7863f32e4919792f5f4027f0eb6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

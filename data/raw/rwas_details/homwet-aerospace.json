@@ -1,0 +1,61 @@
+{
+ "id": "homwet-aerospace",
+ "symbol": "hwm",
+ "name": "Howmet Aerospace",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177403/thumb/HWM.png?1789117802",
+  "small": "https://coin-images.coingecko.com/coins/images/102177403/small/HWM.png?1789117802",
+  "large": "https://coin-images.coingecko.com/coins/images/102177403/large/HWM.png?1789117802"
+ },
+ "web_slug": "homwet-aerospace",
+ "tokens": [
+  {
+   "id": "howmet-aerospace-inc-robinhood-token",
+   "symbol": "hwm",
+   "name": "Howmet Aerospace Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xaea445c5f3db1a462998ccc422a875a361ee5d99"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "howmet-aerospace-rstock",
+   "symbol": "rhwm",
+   "name": "Howmet Aerospace Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa9d17d5f80625eefc41f12cdf1650c85e7862cfd",
+    "morph-l2": "0xeaaeda05f037367ad9f2f2a58ff177322180e9a5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "howmet-aerospace-xstock",
+   "symbol": "hwmx",
+   "name": "Howmet Aerospace xStock",
+   "platforms": {
+    "arbitrum-one": "0x013cd7ea7e427a7c57c9f3d5994e62873420fbea",
+    "binance-smart-chain": "0x013cd7ea7e427a7c57c9f3d5994e62873420fbea",
+    "ethereum": "0x013cd7ea7e427a7c57c9f3d5994e62873420fbea",
+    "hyperevm": "0x013cd7ea7e427a7c57c9f3d5994e62873420fbea",
+    "ink": "0x013cd7ea7e427a7c57c9f3d5994e62873420fbea",
+    "optimistic-ethereum": "0x013cd7ea7e427a7c57c9f3d5994e62873420fbea",
+    "solana": "XsCX8NnXq3qx6zUxXxWwjV2yQnGc9C5y6UyXvE6RG7r",
+    "the-open-network": "EQA-AI-93X07vvPOkylniz2tLuGyAtLkpg2kop2k0hkaH6tV",
+    "x-layer": "0x013cd7ea7e427a7c57c9f3d5994e62873420fbea",
+    "mantle": "0x013cd7ea7e427a7c57c9f3d5994e62873420fbea"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T00:52:50Z"
+}

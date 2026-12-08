@@ -1,0 +1,75 @@
+{
+ "id": "huntington-ingalls-industries",
+ "symbol": "hii",
+ "name": "Huntington Ingalls Industries",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173894/thumb/hiion_160x160.png?1781494446",
+  "small": "https://coin-images.coingecko.com/coins/images/102173894/small/hiion_160x160.png?1781494446",
+  "large": "https://coin-images.coingecko.com/coins/images/102173894/large/hiion_160x160.png?1781494446"
+ },
+ "web_slug": "huntington-ingalls-industries",
+ "tokens": [
+  {
+   "id": "huntington-ingalls-industries-ondo-tokenized",
+   "symbol": "hiion",
+   "name": "Huntington Ingalls Industries (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x10bd54f1f4dc19be0c46b1ea7e5f38fd2eafee26",
+    "binance-smart-chain": "0x4dc8dcee22a56feeca930dff45581aa9a14d5e05",
+    "solana": "h73FNVBDq95fqGBy5eunHm2FVfu2jWZNkeXHDieondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "huntington-ingalls-industries-inc-robinhood-token",
+   "symbol": "hii",
+   "name": "Huntington Ingalls Industries, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xeb61c0ed490a367d4e3631ccf8a74b3bfc7e775d"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "huntington-ingalls-industries-inc-rstock",
+   "symbol": "rhii",
+   "name": "Huntington Ingalls Industries Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf5e483a5503b1d3d6072933162f436a12a19ebea",
+    "morph-l2": "0xbf5b003fb3f56ff58c2b9601a6ed04c2942f8dfe"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "huntington-ingalls-industries-xstock",
+   "symbol": "hiix",
+   "name": "Huntington Ingalls Industries xStock",
+   "platforms": {
+    "arbitrum-one": "0x0062331a5a1627704b912bc5299bb604ea3ab825",
+    "binance-smart-chain": "0x0062331a5a1627704b912bc5299bb604ea3ab825",
+    "ethereum": "0x0062331a5a1627704b912bc5299bb604ea3ab825",
+    "hyperevm": "0x0062331a5a1627704b912bc5299bb604ea3ab825",
+    "ink": "0x0062331a5a1627704b912bc5299bb604ea3ab825",
+    "mantle": "0x0062331a5a1627704b912bc5299bb604ea3ab825",
+    "optimistic-ethereum": "0x0062331a5a1627704b912bc5299bb604ea3ab825",
+    "solana": "XsqxvS2n4fRh41imCC68Z6NmDHk2SPXkGXrekg9o9kd",
+    "the-open-network": "EQCYa74E_uaM_l2Mf7NQVAOB0WYa0T4Yu9FNrp05n2FwnpYC",
+    "x-layer": "0x0062331a5a1627704b912bc5299bb604ea3ab825"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T10:23:10Z"
+}

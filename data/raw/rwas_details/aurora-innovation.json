@@ -1,0 +1,87 @@
+{
+ "id": "aurora-innovation",
+ "symbol": "aur",
+ "name": "Aurora Innovation",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173806/thumb/auron_160x160.png?1781494356",
+  "small": "https://coin-images.coingecko.com/coins/images/102173806/small/auron_160x160.png?1781494356",
+  "large": "https://coin-images.coingecko.com/coins/images/102173806/large/auron_160x160.png?1781494356"
+ },
+ "web_slug": "aurora-innovation",
+ "tokens": [
+  {
+   "id": "aurora-innovation-ondo-tokenized",
+   "symbol": "auron",
+   "name": "Aurora Innovation (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xfc9d0ebbd17d3aaa336a50488795806c69ea4b32",
+    "binance-smart-chain": "0x66a1409fe303d00209202933e3d31ee43aaab39d",
+    "solana": "eGbh3V9R5ujWYwKJZAyM4Eg3sfzLhwKyr4bGbTsondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "aurora-innovation-inc-robinhood-token",
+   "symbol": "aur",
+   "name": "Aurora Innovation, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x373c06c4f7bde527d7dae4ba169e42b55e393ced"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "aurora-innovation-inc-rstock",
+   "symbol": "raur",
+   "name": "Aurora Innovation Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc76132eb0f1fc915b01322a8a558f81f0acc00cb",
+    "morph-l2": "0xb0c619c59970fb46a090b39b66d6f1914f7d80b3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "aurora-innovation-xstock",
+   "symbol": "aurx",
+   "name": "Aurora Innovation xStock",
+   "platforms": {
+    "arbitrum-one": "0xd5b5f0613f9f3d6a670eb32d59dd5bedbb444426",
+    "binance-smart-chain": "0xd5b5f0613f9f3d6a670eb32d59dd5bedbb444426",
+    "ethereum": "0xd5b5f0613f9f3d6a670eb32d59dd5bedbb444426",
+    "hyperevm": "0xd5b5f0613f9f3d6a670eb32d59dd5bedbb444426",
+    "ink": "0xd5b5f0613f9f3d6a670eb32d59dd5bedbb444426",
+    "mantle": "0xd5b5f0613f9f3d6a670eb32d59dd5bedbb444426",
+    "optimistic-ethereum": "0xd5b5f0613f9f3d6a670eb32d59dd5bedbb444426",
+    "solana": "Xs7x2HYEazWDXpYQYPBiRYh6o2AbkYrdrFwaBfBxyaU",
+    "the-open-network": "EQBRbmEZvDpSuTAHuqv2s9y3WTwPwRW_Nj0tfH1Wc8zHdMR7",
+    "x-layer": "0xd5b5f0613f9f3d6a670eb32d59dd5bedbb444426"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "aurora-innovation-inc-coinbase-tokenized-stock",
+   "symbol": "aurc",
+   "name": "Aurora Innovation, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000cf62d7125cc77d2f96"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T08:58:30Z"
+}

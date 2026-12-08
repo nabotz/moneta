@@ -1,0 +1,87 @@
+{
+ "id": "general-electric",
+ "symbol": "ge",
+ "name": "General Electric",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68614/thumb/geon_160x160.png?1756130103",
+  "small": "https://coin-images.coingecko.com/coins/images/68614/small/geon_160x160.png?1756130103",
+  "large": "https://coin-images.coingecko.com/coins/images/68614/large/geon_160x160.png?1756130103"
+ },
+ "web_slug": "general-electric",
+ "tokens": [
+  {
+   "id": "general-electric-ondo-tokenized-stock",
+   "symbol": "geon",
+   "name": "General Electric (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xd904bcf89b7cedf5c89f9df7e829191d695f847e",
+    "binance-smart-chain": "0x5151a22421ed4277f1e4ca4785a07b035d548a36",
+    "solana": "aTBfDuLRqYHBiG82bHA7DzwjSDTFre2dRtGH3S5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ge-aerospace-rstock",
+   "symbol": "rge",
+   "name": "General Electric Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9666753a50f08e34631ee4df14d698024099ad19",
+    "morph-l2": "0x2e0ca155f4e838c67dbdb8dcb23cdf888eb6c21a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ge-aerospace-robinhood-token",
+   "symbol": "ge",
+   "name": "GE Aerospace • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x63b814ddbd6bf339f25fed8c36158a008d5b373e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ge-aerospace-xstock",
+   "symbol": "gex",
+   "name": "GE Aerospace xStock",
+   "platforms": {
+    "arbitrum-one": "0x450d36a2b13df58f3ac374a4002dbcc177c99718",
+    "binance-smart-chain": "0x450d36a2b13df58f3ac374a4002dbcc177c99718",
+    "ethereum": "0x450d36a2b13df58f3ac374a4002dbcc177c99718",
+    "hyperevm": "0x450d36a2b13df58f3ac374a4002dbcc177c99718",
+    "ink": "0x450d36a2b13df58f3ac374a4002dbcc177c99718",
+    "optimistic-ethereum": "0x450d36a2b13df58f3ac374a4002dbcc177c99718",
+    "solana": "XsfsBjSZoXXKJsxoSt8TyLYsjhBAKFaDPZTCQbFRirP",
+    "the-open-network": "EQAa5H7qFzecXGsCplUWticUZA4w64FfAm8DiQC8xZcHE-58",
+    "x-layer": "0x450d36a2b13df58f3ac374a4002dbcc177c99718",
+    "mantle": "0x450d36a2b13df58f3ac374a4002dbcc177c99718"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "general-electric-company-coinbase-tokenized-stock",
+   "symbol": "gec",
+   "name": "General Electric Company (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000f5049c6a6f3a47348d"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

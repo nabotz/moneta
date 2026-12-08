@@ -1,0 +1,102 @@
+{
+ "id": "snowflake",
+ "symbol": "snow",
+ "name": "Snowflake",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68605/thumb/snowon_160x160.png?1756130024",
+  "small": "https://coin-images.coingecko.com/coins/images/68605/small/snowon_160x160.png?1756130024",
+  "large": "https://coin-images.coingecko.com/coins/images/68605/large/snowon_160x160.png?1756130024"
+ },
+ "web_slug": "snowflake",
+ "tokens": [
+  {
+   "id": "snowflake-ondo-tokenized-stock",
+   "symbol": "snowon",
+   "name": "Snowflake (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x5d1a9a9b118ff19721e0111f094f2360b6ef7a2f",
+    "binance-smart-chain": "0x138ed6833ff4e8811e1fea0d005e13726c8886f9",
+    "solana": "JmFLCBwoNvcXy6B2VqABg6m784ubkXpaEx3p7S5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "snowflake-inc-coinbase-tokenized-stock",
+   "symbol": "snowc",
+   "name": "Snowflake Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000004acdc9a922fcfbcc7f"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "snowflake-inc-robinhood-token",
+   "symbol": "snow",
+   "name": "Snowflake Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xba0cab75495255d0cb58e22b648bfed4ecd1f47e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "snowflake-rstock",
+   "symbol": "rsnow",
+   "name": "Snowflake Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9772f39128352142e90e11eb522e151296f3ccb3",
+    "morph-l2": "0x23cae13bbe2aa60a539a8cf41ff187dfed8d11a7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "snowflake-dinari-tokenized-stock",
+   "symbol": "snow",
+   "name": "Snowflake (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x3482968ed0e10bf7446706a6680e8a8f486f61b0",
+    "base": "0xb0e5552292b277f8a9b36326971553545bb55be5",
+    "arbitrum-one": "0x1ae31840d492993a58baf558180b5ee83ce2f8ce",
+    "avalanche": "0x636562a564d9a925f680c4a7008f4e39dd441f0b"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "snowflake-xstock",
+   "symbol": "snowx",
+   "name": "Snowflake xStock",
+   "platforms": {
+    "arbitrum-one": "0x18af2b532ac2d9fd18e9099a57fa3585f4bfa931",
+    "binance-smart-chain": "0x18af2b532ac2d9fd18e9099a57fa3585f4bfa931",
+    "ethereum": "0x18af2b532ac2d9fd18e9099a57fa3585f4bfa931",
+    "hyperevm": "0x18af2b532ac2d9fd18e9099a57fa3585f4bfa931",
+    "ink": "0x18af2b532ac2d9fd18e9099a57fa3585f4bfa931",
+    "optimistic-ethereum": "0x18af2b532ac2d9fd18e9099a57fa3585f4bfa931",
+    "solana": "Xs3QCTNpPWTFYRQ9yPv9gsvWKNJGk45UQ1bb1w7xznc",
+    "the-open-network": "EQBYtBRpFDOVBmEsDqZeQVHB52ylc4hb9Ru4tlDvBLXClRZK",
+    "x-layer": "0x18af2b532ac2d9fd18e9099a57fa3585f4bfa931",
+    "mantle": "0x18af2b532ac2d9fd18e9099a57fa3585f4bfa931"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

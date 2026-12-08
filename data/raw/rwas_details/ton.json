@@ -1,0 +1,28 @@
+{
+ "id": "ton",
+ "symbol": "tonx",
+ "name": "TON",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/69617/thumb/Ticker_TONx__Company_Name_TON__size_200x200.png?1759233179",
+  "small": "https://coin-images.coingecko.com/coins/images/69617/small/Ticker_TONx__Company_Name_TON__size_200x200.png?1759233179",
+  "large": "https://coin-images.coingecko.com/coins/images/69617/large/Ticker_TONx__Company_Name_TON__size_200x200.png?1759233179"
+ },
+ "web_slug": "ton",
+ "tokens": [
+  {
+   "id": "ton-xstock",
+   "symbol": "tonxx",
+   "name": "TON xStock",
+   "platforms": {
+    "ethereum": "0xe95ab205e333443d7970336d5fd827ef9ed97608",
+    "solana": "XscE4GUcsYhcyZu5ATiGUMmhxYa1D5fwbpJw4K6K4dp"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-23T11:01:00Z"
+}

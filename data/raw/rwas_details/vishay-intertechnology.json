@@ -1,0 +1,29 @@
+{
+ "id": "vishay-intertechnology",
+ "symbol": "vsh",
+ "name": "Vishay Intertechnology",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173914/thumb/vshon_160x160.png?1781494509",
+  "small": "https://coin-images.coingecko.com/coins/images/102173914/small/vshon_160x160.png?1781494509",
+  "large": "https://coin-images.coingecko.com/coins/images/102173914/large/vshon_160x160.png?1781494509"
+ },
+ "web_slug": "vishay-intertechnology",
+ "tokens": [
+  {
+   "id": "vishay-intertechnology-ondo-tokenized",
+   "symbol": "vshon",
+   "name": "Vishay Intertechnology (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x6987f17a188c3b64f4892f0e31c2ccd88f54fcfd",
+    "binance-smart-chain": "0x821aef7d0f4347bb9ea6f293a98b19d823eef0c5",
+    "solana": "jbzBdFNddeEiJXGcVH4DE2qUyYfTtyY2vaHJDEZondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T15:41:00Z"
+}

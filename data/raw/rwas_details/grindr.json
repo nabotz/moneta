@@ -1,0 +1,81 @@
+{
+ "id": "grindr",
+ "symbol": "grnd",
+ "name": "Grindr",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178395/thumb/GRND.png?1789474283",
+  "small": "https://coin-images.coingecko.com/coins/images/102178395/small/GRND.png?1789474283",
+  "large": "https://coin-images.coingecko.com/coins/images/102178395/large/GRND.png?1789474283"
+ },
+ "web_slug": "grindr",
+ "tokens": [
+  {
+   "id": "grindr-backpack-securities",
+   "symbol": "grnd",
+   "name": "Grindr (Backpack Securities)",
+   "platforms": {
+    "solana": "GRNDYDpqwpCm6jVxpbh4xT5AM4r3p391qYsKTHqgaET2"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "grindr-st0x-tokenized-stock",
+   "symbol": "wtgrnd",
+   "name": "Grindr (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0x1197e6fa778c4d13e47875bd1761c68c22c928e0"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  },
+  {
+   "id": "grindr-dinari-tokenized-stock",
+   "symbol": "grnd",
+   "name": "Grindr (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x03ccc50d1c44c4f023d4ea1abfe58197b1ada099",
+    "base": "0x4be4005f1648a9bbfc718592f6a20d86ec92163e",
+    "arbitrum-one": "0xa555bc73193820625e2624ada3184201b388a6cf",
+    "avalanche": "0xe6eafc97af4f357d90a5e73fa47db63300c8b394"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "grindr-ondo-tokenized-stock",
+   "symbol": "grndon",
+   "name": "Grindr (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xe5b26ba77e6a4d79a7c54a5296d81254269d9700",
+    "binance-smart-chain": "0x20cce48d767ed68cbba7727c4c504efe5bcb626c",
+    "solana": "Gc1aT3ay7FXL3qdAW7cNSXYPDsGavy7qiACuxwxondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "grindr-rstock",
+   "symbol": "rgrnd",
+   "name": "Grindr Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xba2217806475767486d4f86a1acc9d59a4da19a7",
+    "morph-l2": "0x43ca50516fd5f69ec2121bfc5c1e86cb36331597"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

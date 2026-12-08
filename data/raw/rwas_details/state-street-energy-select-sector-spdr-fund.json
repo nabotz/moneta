@@ -1,0 +1,29 @@
+{
+ "id": "state-street-energy-select-sector-spdr-fund",
+ "symbol": "xle",
+ "name": "State Street Energy Select Sector SPDR Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172852/thumb/xlex.png?1776234964",
+  "small": "https://coin-images.coingecko.com/coins/images/102172852/small/xlex.png?1776234964",
+  "large": "https://coin-images.coingecko.com/coins/images/102172852/large/xlex.png?1776234964"
+ },
+ "web_slug": "state-street-energy-select-sector-spdr-fund",
+ "tokens": [
+  {
+   "id": "energy-select-sector-spdr-fund-xstock",
+   "symbol": "xlex",
+   "name": "Energy Select Sector SPDR Fund xStock",
+   "platforms": {
+    "ethereum": "0x6f75ac3b1b6fbe8bb5f948e25af03620f26ae838",
+    "solana": "Xs54CrhmpVp6uxZXwgSTegrRH2kShh88XFPzgf4BExu",
+    "ink": "0x6f75ac3b1b6fbe8bb5f948e25af03620f26ae838"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:10Z"
+}

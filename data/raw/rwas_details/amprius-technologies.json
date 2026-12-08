@@ -1,0 +1,27 @@
+{
+ "id": "amprius-technologies",
+ "symbol": "ampx",
+ "name": "Amprius Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177696/thumb/finnhub_logo20260911-1-dfr4pe.png?1789120581",
+  "small": "https://coin-images.coingecko.com/coins/images/102177696/small/finnhub_logo20260911-1-dfr4pe.png?1789120581",
+  "large": "https://coin-images.coingecko.com/coins/images/102177696/large/finnhub_logo20260911-1-dfr4pe.png?1789120581"
+ },
+ "web_slug": "amprius-technologies",
+ "tokens": [
+  {
+   "id": "amprius-technologies-rstock",
+   "symbol": "rampx",
+   "name": "Amprius Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xaf358f1d2cdc4d743c1d1dfa240a2ea3e00ff903"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T05:07:40Z"
+}

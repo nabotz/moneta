@@ -1,0 +1,76 @@
+{
+ "id": "apollo-global-management",
+ "symbol": "apo",
+ "name": "Apollo Global Management",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68586/thumb/apoon_160x160.png?1756129798",
+  "small": "https://coin-images.coingecko.com/coins/images/68586/small/apoon_160x160.png?1756129798",
+  "large": "https://coin-images.coingecko.com/coins/images/68586/large/apoon_160x160.png?1756129798"
+ },
+ "web_slug": "apollo-global-management",
+ "tokens": [
+  {
+   "id": "apollo-global-management-ondo-tokenized-stock",
+   "symbol": "apoon",
+   "name": "Apollo Global Management (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4d21affd27183b07335935f81a5c26b6a5a15355",
+    "binance-smart-chain": "0x5630b5741a33371d9d935283849a16dc808f7f3a",
+    "solana": "14VXAhoa1R74vi1ZuiQyGLJrnDMfoFBPJSCpGVz3ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "apollo-global-management-rstock",
+   "symbol": "rapo",
+   "name": "Apollo Global Management Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5db9037b3486279fb91654cd9817dd1582add983",
+    "morph-l2": "0x48a4ac8b21ace671050e5dbb486a17b8c2db7a0b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "apollo-global-management-xstock",
+   "symbol": "apox",
+   "name": "Apollo Global Management xStock",
+   "platforms": {
+    "arbitrum-one": "0x38c49e8236242ec4dce135775c2a8d525830ffc0",
+    "binance-smart-chain": "0x38c49e8236242ec4dce135775c2a8d525830ffc0",
+    "ethereum": "0x38c49e8236242ec4dce135775c2a8d525830ffc0",
+    "hyperevm": "0x38c49e8236242ec4dce135775c2a8d525830ffc0",
+    "ink": "0x38c49e8236242ec4dce135775c2a8d525830ffc0",
+    "optimistic-ethereum": "0x38c49e8236242ec4dce135775c2a8d525830ffc0",
+    "solana": "XsosRSUc3n5pod3YNNyQ7go6811xWYd3YME2uEQohEx",
+    "the-open-network": "EQAVG-jessNA-SRGLCDYDu2gN8WUa6u0h1CvxROd8ymoZ_HG",
+    "x-layer": "0x38c49e8236242ec4dce135775c2a8d525830ffc0",
+    "mantle": "0x38c49e8236242ec4dce135775c2a8d525830ffc0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "apollo-global-management-stove-tokenized-stock",
+   "symbol": "apos",
+   "name": "Apollo Global Management (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x68eaeb9061e61f9e3bf83d3c53114f19d47a9982",
+    "binance-smart-chain": "0x6e6ea4cc0a441db9cf0a55160ef0852de813d8fa"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T12:10:10Z"
+}

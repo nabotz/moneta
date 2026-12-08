@@ -1,0 +1,69 @@
+{
+ "id": "nio",
+ "symbol": "nio",
+ "name": "NIO",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177067/thumb/6a4f976bfc0f41c599a56c2249af8e9e.png?1789116724",
+  "small": "https://coin-images.coingecko.com/coins/images/102177067/small/6a4f976bfc0f41c599a56c2249af8e9e.png?1789116724",
+  "large": "https://coin-images.coingecko.com/coins/images/102177067/large/6a4f976bfc0f41c599a56c2249af8e9e.png?1789116724"
+ },
+ "web_slug": "nio",
+ "tokens": [
+  {
+   "id": "nio-rstock",
+   "symbol": "rnio",
+   "name": "NIO Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbbdef2b6af01493aff5cb1eb9b7b0f001c98aa45",
+    "morph-l2": "0xd875dbc1e480d7035e87700df985d52b38757b00"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "nio-ondo-tokenized",
+   "symbol": "nioon",
+   "name": "NIO (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xee2542f442a5ed8008e2fe3590e14f90db69f70d",
+    "binance-smart-chain": "0xc6f9edbee6042a237d72493bbda3ee2c3c62f708",
+    "solana": "yQ37dFiGAbzrb2FRAEhGNzRy5zFfoYGWYhAepFEondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "nio-inc-coinbase-tokenized-stock",
+   "symbol": "nioc",
+   "name": "NIO Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000002d2b5dc53c61f1ba06"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "nio-dinari-tokenized-stock",
+   "symbol": "nio",
+   "name": "NIO (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xcd42a53b950bbf45421c2403f7feb44c57065882",
+    "base": "0xc26f177de30db16e50b8925b932ebdbfb571a465",
+    "arbitrum-one": "0xdbbc0e07dd14f9e2a695a905684ffbbb678df7d6",
+    "avalanche": "0xcd42a53b950bbf45421c2403f7feb44c57065882"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "vaneck-steel-etf",
+ "symbol": "slx",
+ "name": "VanEck Steel ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174942/thumb/dinari-logo-green-with-margin.png?1785402644",
+  "small": "https://coin-images.coingecko.com/coins/images/102174942/small/dinari-logo-green-with-margin.png?1785402644",
+  "large": "https://coin-images.coingecko.com/coins/images/102174942/large/dinari-logo-green-with-margin.png?1785402644"
+ },
+ "web_slug": "vaneck-steel-etf",
+ "tokens": [
+  {
+   "id": "vaneck-steel-etf-dinari-tokenized-etf",
+   "symbol": "slx",
+   "name": "VanEck Steel ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x0ecb3513ebf1e62be765452900608aa957dbd13d",
+    "base": "0x0d794e3778fc6f5f0351c77a5c77bd21d26887f9",
+    "arbitrum-one": "0x0a2919147b871a0fc90f04944e31fad56d9af666",
+    "avalanche": "0xd68213853308644d016d0e120b3d2bb1f67c8126"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-02T16:34:50Z"
+}

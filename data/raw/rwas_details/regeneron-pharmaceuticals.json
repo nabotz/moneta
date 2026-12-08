@@ -1,0 +1,63 @@
+{
+ "id": "regeneron-pharmaceuticals",
+ "symbol": "regn",
+ "name": "Regeneron Pharmaceuticals",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172438/thumb/regnon_160x160.png?1773419619",
+  "small": "https://coin-images.coingecko.com/coins/images/102172438/small/regnon_160x160.png?1773419619",
+  "large": "https://coin-images.coingecko.com/coins/images/102172438/large/regnon_160x160.png?1773419619"
+ },
+ "web_slug": "regeneron-pharmaceuticals",
+ "tokens": [
+  {
+   "id": "regeneron-pharmaceuticals-ondo-tokenized",
+   "symbol": "regnon",
+   "name": "Regeneron Pharmaceuticals (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x33ac34da58168de69ce74a66fbad81a88f974bd5",
+    "binance-smart-chain": "0x30bd85fd4286c5c9857679f5b188f737b4a7b8c0",
+    "solana": "E86mX2yb3HLbJM6gRtZQ6dCYmLh6MSDZadu9SCPondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "regeneron-pharmaceuticals-rstock",
+   "symbol": "rregn",
+   "name": "Regeneron Pharmaceuticals Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8060e17e095c0d93d01778f4daff345cc5e1a53a",
+    "morph-l2": "0xa304552105cb5083438a4875fe50b34b7645e635"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "regeneron-pharmaceuticals-xstock",
+   "symbol": "regnx",
+   "name": "Regeneron Pharmaceuticals xStock",
+   "platforms": {
+    "arbitrum-one": "0xa618682a3281073acc2a15a09093682cb4134d7d",
+    "binance-smart-chain": "0xa618682a3281073acc2a15a09093682cb4134d7d",
+    "ethereum": "0xa618682a3281073acc2a15a09093682cb4134d7d",
+    "hyperevm": "0xa618682a3281073acc2a15a09093682cb4134d7d",
+    "ink": "0xa618682a3281073acc2a15a09093682cb4134d7d",
+    "optimistic-ethereum": "0xa618682a3281073acc2a15a09093682cb4134d7d",
+    "solana": "XsWkTtvUXJgrvxvgGuHRRqk6iwDuviEQZw4uJFUUGgX",
+    "the-open-network": "EQCmnDnMNbKXbdXRFNCUMKgIeCbW0x2cFLX5NpW9PhJA1Uds",
+    "x-layer": "0xa618682a3281073acc2a15a09093682cb4134d7d",
+    "mantle": "0xa618682a3281073acc2a15a09093682cb4134d7d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

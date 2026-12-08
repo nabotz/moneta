@@ -1,0 +1,27 @@
+{
+ "id": "nutrien",
+ "symbol": "ntr",
+ "name": "Nutrien",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177625/thumb/c855c63b9a475fdee56de9f9eb7dde93.png?1789118524",
+  "small": "https://coin-images.coingecko.com/coins/images/102177625/small/c855c63b9a475fdee56de9f9eb7dde93.png?1789118524",
+  "large": "https://coin-images.coingecko.com/coins/images/102177625/large/c855c63b9a475fdee56de9f9eb7dde93.png?1789118524"
+ },
+ "web_slug": "nutrien",
+ "tokens": [
+  {
+   "id": "nutrien-rstock",
+   "symbol": "rntr",
+   "name": "Nutrien Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8e86c903d89240f836e249b45e151b79c6b375dc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

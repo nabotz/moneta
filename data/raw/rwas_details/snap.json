@@ -1,0 +1,93 @@
+{
+ "id": "snap",
+ "symbol": "snap",
+ "name": "Snap",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176934/thumb/SNAP.png?1789035948",
+  "small": "https://coin-images.coingecko.com/coins/images/102176934/small/SNAP.png?1789035948",
+  "large": "https://coin-images.coingecko.com/coins/images/102176934/large/SNAP.png?1789035948"
+ },
+ "web_slug": "snap",
+ "tokens": [
+  {
+   "id": "snap-inc-robinhood-token",
+   "symbol": "snap",
+   "name": "Snap Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xf6589f11bc40b669e584073f428b05562f568733"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "snap-backpack-securities",
+   "symbol": "snap",
+   "name": "Snap (Backpack Securities)",
+   "platforms": {
+    "solana": "SNAPcESrvnH8yUdgeMF6xm1hym9b6hW6s8YeqeHdZFz"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "snap-ondo-tokenized",
+   "symbol": "snapon",
+   "name": "Snap (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb2924278cc92e60db9b673d6a311d7a331dd703d",
+    "binance-smart-chain": "0xf325884d9bcac457271fe7f7b6be1765348fcca2",
+    "solana": "a2cXfonVgQ6cKB4Lm8YZsPry39VZSA562bwmRSiondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "snap-inc-rstock",
+   "symbol": "rsnap",
+   "name": "Snap Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb291cb94685ceedbf21d49f62bfa87fb52e928b3",
+    "morph-l2": "0x5f2f484512133746670e87b8e85d51b1a4855af7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "snap-dinari-tokenized-stock",
+   "symbol": "snap",
+   "name": "Snap (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x670e1c690d25f03ebc46a15b12fd5767b8c96a4b",
+    "base": "0x55b6608e87e8656bbb62d1d93f61ab6d74f53a9a",
+    "arbitrum-one": "0xc4490902039320f9e13f158697e1638f07a285a3",
+    "avalanche": "0xdc9dcd3bf257705a6b414ed4592af7d42ae35201"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "snap-inc-coinbase-tokenized-stock",
+   "symbol": "snapc",
+   "name": "Snap Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000003f265ab1f74dd89ac0"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

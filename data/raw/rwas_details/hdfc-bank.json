@@ -1,0 +1,28 @@
+{
+ "id": "hdfc-bank",
+ "symbol": "hdb",
+ "name": "HDFC Bank",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177390/thumb/HDB.png?1789117760",
+  "small": "https://coin-images.coingecko.com/coins/images/102177390/small/HDB.png?1789117760",
+  "large": "https://coin-images.coingecko.com/coins/images/102177390/large/HDB.png?1789117760"
+ },
+ "web_slug": "hdfc-bank",
+ "tokens": [
+  {
+   "id": "hdfc-bank-rstock",
+   "symbol": "rhdb",
+   "name": "HDFC Bank Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x780f1a7858cb3c86729d925594098deb86f5ac31",
+    "morph-l2": "0x81c84f835356ea68e3e6c86966643db79f190fee"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T22:08:50Z"
+}

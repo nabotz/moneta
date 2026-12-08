@@ -1,0 +1,28 @@
+{
+ "id": "companhia-de-saneamento-basico-do-estado-de-sao-paulo-sabesp",
+ "symbol": "sbs",
+ "name": "Companhia de Saneamento Básico do Estado de São Paulo (Sabesp)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177866/thumb/finnhub_logo20260911-1-3kfzt8.png?1789121103",
+  "small": "https://coin-images.coingecko.com/coins/images/102177866/small/finnhub_logo20260911-1-3kfzt8.png?1789121103",
+  "large": "https://coin-images.coingecko.com/coins/images/102177866/large/finnhub_logo20260911-1-3kfzt8.png?1789121103"
+ },
+ "web_slug": "companhia-de-saneamento-basico-do-estado-de-sao-paulo-sabesp",
+ "tokens": [
+  {
+   "id": "companhia-de-saneamento-basico-do-estado-de-sao-paulo-sabesp-rstock",
+   "symbol": "rsbs",
+   "name": "Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2df553b6f31b5efee46bd18e5525e6a40a1e9272",
+    "morph-l2": "0xd6c9ffd744e80dcf45d92ff0b99bb0cfd25d108d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-06T15:30:50Z"
+}

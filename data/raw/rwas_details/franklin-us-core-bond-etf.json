@@ -1,0 +1,29 @@
+{
+ "id": "franklin-us-core-bond-etf",
+ "symbol": "flcb",
+ "name": "Franklin US Core Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180310/thumb/flcbon_160x160.png?1794909969",
+  "small": "https://coin-images.coingecko.com/coins/images/102180310/small/flcbon_160x160.png?1794909969",
+  "large": "https://coin-images.coingecko.com/coins/images/102180310/large/flcbon_160x160.png?1794909969"
+ },
+ "web_slug": "franklin-us-core-bond-etf",
+ "tokens": [
+  {
+   "id": "franklin-us-core-bond-etf-ondo-tokenized-etf",
+   "symbol": "flcbon",
+   "name": "Franklin US Core Bond ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xf1f558c95b14ad95d4da1822770dc4ff0f1bcc30",
+    "binance-smart-chain": "0xea62ba54ea274b090c7bdecc3e74910edb5a7e77",
+    "solana": "ngU3GCAVPPNWtgxdJgjmBDorqfi9Tp5UkwMoetHondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T18:35:10Z"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "monolithic-power-systems",
+ "symbol": "mpwr",
+ "name": "Monolithic Power Systems",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177439/thumb/MPWR.png?1789117921",
+  "small": "https://coin-images.coingecko.com/coins/images/102177439/small/MPWR.png?1789117921",
+  "large": "https://coin-images.coingecko.com/coins/images/102177439/large/MPWR.png?1789117921"
+ },
+ "web_slug": "monolithic-power-systems",
+ "tokens": [
+  {
+   "id": "monolithic-power-systems-rstock",
+   "symbol": "rmpwr",
+   "name": "Monolithic Power Systems Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x14bb0339cfe7bee8605c48447d7ac6164eb89ba6",
+    "morph-l2": "0x1a7dbda7934c3db378cf6f2ddbce2522e69f37aa"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "monolithic-power-systems-inc-robinhood-token",
+   "symbol": "mpwr",
+   "name": "Monolithic Power Systems, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x52d50d0280ad1054b43f052bd70a49a212a1b128"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "monolithic-power-systems-xstock",
+   "symbol": "mpwrx",
+   "name": "Monolithic Power Systems xStock",
+   "platforms": {
+    "arbitrum-one": "0xf78e8b9441fbbfb674d35101df0658d88b3bb33f",
+    "binance-smart-chain": "0xf78e8b9441fbbfb674d35101df0658d88b3bb33f",
+    "ethereum": "0xf78e8b9441fbbfb674d35101df0658d88b3bb33f",
+    "hyperevm": "0xf78e8b9441fbbfb674d35101df0658d88b3bb33f",
+    "ink": "0xf78e8b9441fbbfb674d35101df0658d88b3bb33f",
+    "optimistic-ethereum": "0xf78e8b9441fbbfb674d35101df0658d88b3bb33f",
+    "solana": "Xs9YEeNWvRwWK4wPHPaitx9mFyfU6hbUY539BLJSHCN",
+    "the-open-network": "EQCnCCTPaIOU1jNwGYxDyDSHYKz011-hQwsznMM4YMANqrYV",
+    "x-layer": "0xf78e8b9441fbbfb674d35101df0658d88b3bb33f",
+    "mantle": "0xf78e8b9441fbbfb674d35101df0658d88b3bb33f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:40Z"
+}

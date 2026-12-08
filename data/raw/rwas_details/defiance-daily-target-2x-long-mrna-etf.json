@@ -1,0 +1,32 @@
+{
+ "id": "defiance-daily-target-2x-long-mrna-etf",
+ "symbol": "mrnx",
+ "name": "Defiance Daily Target 2X Long MRNA ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175700/thumb/MRNX.png?1787292316",
+  "small": "https://coin-images.coingecko.com/coins/images/102175700/small/MRNX.png?1787292316",
+  "large": "https://coin-images.coingecko.com/coins/images/102175700/large/MRNX.png?1787292316"
+ },
+ "web_slug": "defiance-daily-target-2x-long-mrna-etf",
+ "tokens": [
+  {
+   "id": "defiance-daily-target-2x-long-mrna-etf-astock",
+   "symbol": "amrnx",
+   "name": "Defiance Daily Target 2X Long MRNA ETF aStock",
+   "platforms": {
+    "arbitrum-one": "0x69825e4cf138fe7441a75af72da1ae8f9e720434",
+    "monad": "0x69825e4cf138fe7441a75af72da1ae8f9e720434",
+    "ethereum": "0x69825e4cf138fe7441a75af72da1ae8f9e720434",
+    "base": "0x69825e4cf138fe7441a75af72da1ae8f9e720434",
+    "robinhood": "0x69825e4cf138fe7441a75af72da1ae8f9e720434",
+    "binance-smart-chain": "0x69825e4cf138fe7441a75af72da1ae8f9e720434"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:10Z"
+}

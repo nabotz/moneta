@@ -1,0 +1,49 @@
+{
+ "id": "altria",
+ "symbol": "mo",
+ "name": "Altria",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177389/thumb/MO.png?1789117756",
+  "small": "https://coin-images.coingecko.com/coins/images/102177389/small/MO.png?1789117756",
+  "large": "https://coin-images.coingecko.com/coins/images/102177389/large/MO.png?1789117756"
+ },
+ "web_slug": "altria",
+ "tokens": [
+  {
+   "id": "altria-rstock",
+   "symbol": "rmo",
+   "name": "Altria Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9365793e1326e577481a41ac490236ab2d248c9c",
+    "morph-l2": "0xfa2aeb3dfca0684c4b3f9a037cf06674071ca919"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "altria-xstock",
+   "symbol": "mox",
+   "name": "Altria xStock",
+   "platforms": {
+    "arbitrum-one": "0x933f92c009009f0ae2912bd8f42a2fe8d04dba6b",
+    "binance-smart-chain": "0x933f92c009009f0ae2912bd8f42a2fe8d04dba6b",
+    "ethereum": "0x933f92c009009f0ae2912bd8f42a2fe8d04dba6b",
+    "hyperevm": "0x933f92c009009f0ae2912bd8f42a2fe8d04dba6b",
+    "ink": "0x933f92c009009f0ae2912bd8f42a2fe8d04dba6b",
+    "optimistic-ethereum": "0x933f92c009009f0ae2912bd8f42a2fe8d04dba6b",
+    "solana": "XsztStxbbGZE63p8DyD8YCpzyWFJwwy2PNcyaf3cZz8",
+    "the-open-network": "EQDcFsEIOAPyqcQ6UOGlPfXI3XjyYof2vDl8XBlAmdQS1feY",
+    "x-layer": "0x933f92c009009f0ae2912bd8f42a2fe8d04dba6b",
+    "mantle": "0x933f92c009009f0ae2912bd8f42a2fe8d04dba6b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

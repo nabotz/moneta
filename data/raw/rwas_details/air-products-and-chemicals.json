@@ -1,0 +1,49 @@
+{
+ "id": "air-products-and-chemicals",
+ "symbol": "apd",
+ "name": "Air Products and Chemicals",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177471/thumb/APD.png?1789118027",
+  "small": "https://coin-images.coingecko.com/coins/images/102177471/small/APD.png?1789118027",
+  "large": "https://coin-images.coingecko.com/coins/images/102177471/large/APD.png?1789118027"
+ },
+ "web_slug": "air-products-and-chemicals",
+ "tokens": [
+  {
+   "id": "air-products-chemicals-rstock",
+   "symbol": "rapd",
+   "name": "Air Products and Chemicals Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x601edbb7d79e8e3f44b4266630cdfd0cc98d131e",
+    "morph-l2": "0x76cef68875bc1513df35fd51b414381683809514"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "air-products-and-chemicals-xstock",
+   "symbol": "apdx",
+   "name": "Air Products and Chemicals xStock",
+   "platforms": {
+    "arbitrum-one": "0x2488583fd85de034571f84609b978018dc72d3c2",
+    "binance-smart-chain": "0x2488583fd85de034571f84609b978018dc72d3c2",
+    "ethereum": "0x2488583fd85de034571f84609b978018dc72d3c2",
+    "hyperevm": "0x2488583fd85de034571f84609b978018dc72d3c2",
+    "ink": "0x2488583fd85de034571f84609b978018dc72d3c2",
+    "optimistic-ethereum": "0x2488583fd85de034571f84609b978018dc72d3c2",
+    "solana": "XsdeDQyocwoXYq4rvm3eAxN4uDUqww78i9nKLABhp6h",
+    "the-open-network": "EQAvIJSKtiHDTj9cQQLias1JbYdrnSaV019FH11kZ71kmVKa",
+    "x-layer": "0x2488583fd85de034571f84609b978018dc72d3c2",
+    "mantle": "0x2488583fd85de034571f84609b978018dc72d3c2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-30T19:57:20Z"
+}

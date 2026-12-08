@@ -1,0 +1,43 @@
+{
+ "id": "ishares-china-large-cap-etf",
+ "symbol": "fxi",
+ "name": "iShares China Large-Cap ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172421/thumb/fxion_160x160.png?1773394705",
+  "small": "https://coin-images.coingecko.com/coins/images/102172421/small/fxion_160x160.png?1773394705",
+  "large": "https://coin-images.coingecko.com/coins/images/102172421/large/fxion_160x160.png?1773394705"
+ },
+ "web_slug": "ishares-china-large-cap-etf",
+ "tokens": [
+  {
+   "id": "ishares-china-large-cap-etf-ondo-tokenized",
+   "symbol": "fxion",
+   "name": "iShares China Large-Cap ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x2dd57b497c777d9825a5902114be81df98ede958",
+    "binance-smart-chain": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+    "solana": "CeFbGYXDmkyfo1TXXzzZ512mtnCCewNohu6V15vondo",
+    "robinhood": "0x75113389169b154ddac67ca7efa542680d75f072"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-china-large-cap-etf-rstock",
+   "symbol": "rfxi",
+   "name": "iShares China Large-Cap ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8c06297d543d076e1e086233b0f19ecce7420ba4",
+    "morph-l2": "0x6247d8c1fc87111b6ea310d05eb4c3bba2f2a391"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

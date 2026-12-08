@@ -1,0 +1,73 @@
+{
+ "id": "quanta-services",
+ "symbol": "pwr",
+ "name": "Quanta Services",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173870/thumb/pwron_160x160.png?1781494379",
+  "small": "https://coin-images.coingecko.com/coins/images/102173870/small/pwron_160x160.png?1781494379",
+  "large": "https://coin-images.coingecko.com/coins/images/102173870/large/pwron_160x160.png?1781494379"
+ },
+ "web_slug": "quanta-services",
+ "tokens": [
+  {
+   "id": "quanta-services-ondo-tokenized",
+   "symbol": "pwron",
+   "name": "Quanta Services (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb4d71137656150e97f3ed2c18d4a30be138d8f2e",
+    "binance-smart-chain": "0x2418c2e1ae3b8d767594b3974d32610743f88155",
+    "solana": "f1yQz2fo7S24NqrsfaWDkmQ8xoa8yU72c9rEEBdondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "quanta-services-rstock",
+   "symbol": "rpwr",
+   "name": "Quanta Services Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x85aebd26841d61609d68529ba12788dbec222ff8",
+    "morph-l2": "0xf31310d12b9c7e3f191c322ae51c80a7110714f6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "quanta-services-inc-robinhood-token",
+   "symbol": "pwr",
+   "name": "Quanta Services, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x9ab02ead789b6903c3c44d0ed32f9c707cdf12fd"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "quanta-services-inc-xstock",
+   "symbol": "pwrx",
+   "name": "Quanta Services, Inc. xStock",
+   "platforms": {
+    "binance-smart-chain": "0x90561f53a83d97c383e4842960969a6d9cfe1ba9",
+    "ethereum": "0x90561f53a83d97c383e4842960969a6d9cfe1ba9",
+    "ink": "0x90561f53a83d97c383e4842960969a6d9cfe1ba9",
+    "optimistic-ethereum": "0x90561f53a83d97c383e4842960969a6d9cfe1ba9",
+    "solana": "XsLR2VCGNzYVLfJGEwwNZsRYDZBGyBnoQH5rPGvwodA",
+    "the-open-network": "EQDOXTdzLZBh1B4XPaAK8ug-ptbJmIfkXjyAJlayp4V7b-YU",
+    "x-layer": "0x90561f53a83d97c383e4842960969a6d9cfe1ba9",
+    "mantle": "0x90561f53a83d97c383e4842960969a6d9cfe1ba9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

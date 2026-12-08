@@ -1,0 +1,67 @@
+{
+ "id": "cleanspark",
+ "symbol": "clsk",
+ "name": "CleanSpark",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/69638/thumb/Ticker_CLSKx__Company_Name_CleanSpark__size_200x200.png?1759233644",
+  "small": "https://coin-images.coingecko.com/coins/images/69638/small/Ticker_CLSKx__Company_Name_CleanSpark__size_200x200.png?1759233644",
+  "large": "https://coin-images.coingecko.com/coins/images/69638/large/Ticker_CLSKx__Company_Name_CleanSpark__size_200x200.png?1759233644"
+ },
+ "web_slug": "cleanspark",
+ "tokens": [
+  {
+   "id": "cleanspark-xstock",
+   "symbol": "clskx",
+   "name": "CleanSpark xStock",
+   "platforms": {
+    "ethereum": "0xd0194f0f077968da8ca59811e9407f54ae6c9432",
+    "solana": "Xsn3H7ACEpSF2ULxeiD6kW4jRZXpurh8ZPttyfoS56W"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "cleanspark-robinhood-tokenized-stock",
+   "symbol": "clsk",
+   "name": "CleanSpark • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xcbb95bbf36099d34da091dc6fa6f49efa257cee3"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "cleanspark-dinari-tokenized-stock",
+   "symbol": "clsk",
+   "name": "CleanSpark (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x2a4bd933d140d2df4e134fa3eba91a762297030f",
+    "base": "0x2a4bd933d140d2df4e134fa3eba91a762297030f",
+    "arbitrum-one": "0x2a4bd933d140d2df4e134fa3eba91a762297030f",
+    "avalanche": "0x2a4bd933d140d2df4e134fa3eba91a762297030f"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "cleanspark-inc-coinbase-tokenized-stock",
+   "symbol": "clskc",
+   "name": "CleanSpark, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000fa63cfff5c794dbb95"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

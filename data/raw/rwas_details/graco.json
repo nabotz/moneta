@@ -1,0 +1,49 @@
+{
+ "id": "graco",
+ "symbol": "ggg",
+ "name": "Graco",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178061/thumb/finnhub_logo20260911-1-b0hjrk.png?1789121701",
+  "small": "https://coin-images.coingecko.com/coins/images/102178061/small/finnhub_logo20260911-1-b0hjrk.png?1789121701",
+  "large": "https://coin-images.coingecko.com/coins/images/102178061/large/finnhub_logo20260911-1-b0hjrk.png?1789121701"
+ },
+ "web_slug": "graco",
+ "tokens": [
+  {
+   "id": "graco-inc-rstock",
+   "symbol": "rggg",
+   "name": "Graco Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xaf089b30842bdfdb1e700b216b2bb1fbcaf729f1",
+    "morph-l2": "0xb8e7181c117fb941233d23ef7455e2a7fb4c6841"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "graco-xstock",
+   "symbol": "gggx",
+   "name": "Graco xStock",
+   "platforms": {
+    "arbitrum-one": "0xe5756e8ae45704384b39f58aa9b8be250a3a38bd",
+    "binance-smart-chain": "0xe5756e8ae45704384b39f58aa9b8be250a3a38bd",
+    "ethereum": "0xe5756e8ae45704384b39f58aa9b8be250a3a38bd",
+    "hyperevm": "0xe5756e8ae45704384b39f58aa9b8be250a3a38bd",
+    "ink": "0xe5756e8ae45704384b39f58aa9b8be250a3a38bd",
+    "optimistic-ethereum": "0xe5756e8ae45704384b39f58aa9b8be250a3a38bd",
+    "solana": "XseQK4PEeLfxY7HgvuSiawFUL5gfveK2maPMV9Ma8qv",
+    "the-open-network": "EQC41M0zCDCRMjqRaMbwb0vU8PH7WmV1M8p3DAIg5dOsWi6u",
+    "x-layer": "0xe5756e8ae45704384b39f58aa9b8be250a3a38bd",
+    "mantle": "0xe5756e8ae45704384b39f58aa9b8be250a3a38bd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-05T17:10:10Z"
+}

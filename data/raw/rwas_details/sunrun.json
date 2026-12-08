@@ -1,0 +1,39 @@
+{
+ "id": "sunrun",
+ "symbol": "run",
+ "name": "Sunrun",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180543/thumb/RUNc-official.png?1796350825",
+  "small": "https://coin-images.coingecko.com/coins/images/102180543/small/RUNc-official.png?1796350825",
+  "large": "https://coin-images.coingecko.com/coins/images/102180543/large/RUNc-official.png?1796350825"
+ },
+ "web_slug": "sunrun",
+ "tokens": [
+  {
+   "id": "sunrun-inc-robinhood-token",
+   "symbol": "run",
+   "name": "Sunrun Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x756bc80af765c82da966a788858d65adf14f3793"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "sunrun-inc-coinbase-tokenized-stock",
+   "symbol": "runc",
+   "name": "Sunrun Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000b1b9200405fb52a8cf"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-07T23:04:10Z"
+}

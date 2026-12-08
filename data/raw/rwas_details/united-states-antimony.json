@@ -1,0 +1,29 @@
+{
+ "id": "united-states-antimony",
+ "symbol": "uamy",
+ "name": "United States Antimony",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173838/thumb/uamyon_160x160.png?1781494602",
+  "small": "https://coin-images.coingecko.com/coins/images/102173838/small/uamyon_160x160.png?1781494602",
+  "large": "https://coin-images.coingecko.com/coins/images/102173838/large/uamyon_160x160.png?1781494602"
+ },
+ "web_slug": "united-states-antimony",
+ "tokens": [
+  {
+   "id": "united-states-antimony-ondo-tokenized",
+   "symbol": "uamyon",
+   "name": "United States Antimony (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x084a613fed04b5d26672e38dc9c3aa13f3c1ae58",
+    "binance-smart-chain": "0xf8919fe7d586b11d0a900e987c4a41bc6c3195f5",
+    "solana": "nbwNoPaFYNY2c3u4iK6U59ySC2ehFrpjdpfbyLDondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

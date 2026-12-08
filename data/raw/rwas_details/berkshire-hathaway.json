@@ -1,0 +1,112 @@
+{
+ "id": "berkshire-hathaway",
+ "symbol": "brk.b",
+ "name": "Berkshire Hathaway",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55599/thumb/Ticker_BRK.B__Company_Name_berkshire-hathaway__size_200x200_2x.png?1746857982",
+  "small": "https://coin-images.coingecko.com/coins/images/55599/small/Ticker_BRK.B__Company_Name_berkshire-hathaway__size_200x200_2x.png?1746857982",
+  "large": "https://coin-images.coingecko.com/coins/images/55599/large/Ticker_BRK.B__Company_Name_berkshire-hathaway__size_200x200_2x.png?1746857982"
+ },
+ "web_slug": "berkshire-hathaway",
+ "tokens": [
+  {
+   "id": "berkshire-hathaway-xstock",
+   "symbol": "brk.bx",
+   "name": "Berkshire Hathaway xStock",
+   "platforms": {
+    "arbitrum-one": "0x12992613fdd35abe95dec5a4964331b1ee23b50d",
+    "ethereum": "0x12992613fdd35abe95dec5a4964331b1ee23b50d",
+    "mantle": "0x12992613fdd35abe95dec5a4964331b1ee23b50d",
+    "binance-smart-chain": "0x12992613fdd35abe95dec5a4964331b1ee23b50d",
+    "solana": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+    "the-open-network": "EQDz62JH-T5q4wW6DpzuL-ROKScpOCcC1iIv8dXAnYVNIV7O"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "berkshire-hathaway-bstocks-tokenized-stock",
+   "symbol": "brkbb",
+   "name": "Berkshire Hathaway (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xd42890342929f9ee362a8de900b638bc10095346"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "berkshire-hathaway-inc-class-b-coinbase-tokenized-stock",
+   "symbol": "brk.bc",
+   "name": "Berkshire Hathaway Inc. Class B (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000024170488e788cbbcb4"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "wrapped-berkshire-hathaway-xstock",
+   "symbol": "wbrk.bx",
+   "name": "Wrapped Berkshire Hathaway xStock",
+   "platforms": {
+    "arbitrum-one": "0xa150245f155778e749185c9446e9e59e406674ef",
+    "x-layer": "0xc3a8d2e18d33e0800f84cb4ca6529d18fad225df"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "berkshire-hathaway-class-b-dinari-tokenized-stock",
+   "symbol": "brk.b",
+   "name": "Berkshire Hathaway Class B (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x3e40426b9965c474f9363ac6ffe7f59519b698fa",
+    "base": "0xf468bf6c0053ed435060d6d8ab9573dc479a43f1",
+    "arbitrum-one": "0xcb2215ec193f4153317f1b455afd5ac8a3ddeb75",
+    "avalanche": "0x3e40426b9965c474f9363ac6ffe7f59519b698fa"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "berkshire-hathaway-dinari-tokenized-stock",
+   "symbol": "brk.a",
+   "name": "Berkshire Hathaway (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x9c259cc347bff78a9677f498105fdf11de55c545",
+    "base": "0x9c259cc347bff78a9677f498105fdf11de55c545",
+    "arbitrum-one": "0x9da913f4dca9b210a232d588113047685a4ed4b1",
+    "avalanche": "0x9c259cc347bff78a9677f498105fdf11de55c545"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "berkshire-hathaway-b-rstock",
+   "symbol": "rbrkb",
+   "name": "Berkshire Hathaway Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe1b9172d52ecf020aa61aa57ef3346a08135f1f6",
+    "morph-l2": "0xd49f79cbc771e7a1a02aa42d9c60482d614177c1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

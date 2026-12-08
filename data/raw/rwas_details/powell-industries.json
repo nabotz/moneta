@@ -1,0 +1,41 @@
+{
+ "id": "powell-industries",
+ "symbol": "powl",
+ "name": "Powell Industries",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173875/thumb/powlon_160x160.png?1781494394",
+  "small": "https://coin-images.coingecko.com/coins/images/102173875/small/powlon_160x160.png?1781494394",
+  "large": "https://coin-images.coingecko.com/coins/images/102173875/large/powlon_160x160.png?1781494394"
+ },
+ "web_slug": "powell-industries",
+ "tokens": [
+  {
+   "id": "powell-industries-ondo-tokenized",
+   "symbol": "powlon",
+   "name": "Powell Industries (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1b8085e78877dfba98692cb918809b35f6280015",
+    "binance-smart-chain": "0xd381aec27daaccc87f102ff4ad6652f8b5f20ba0",
+    "solana": "fRFzaZfGSXPf2r4oBgBBXpisRovMaJZjv1aCQBsondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "powell-industries-inc-robinhood-token",
+   "symbol": "powl",
+   "name": "Powell Industries, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x237c16d66590f67b886d978acd362eaead8b18c7"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

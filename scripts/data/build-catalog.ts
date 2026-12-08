@@ -8,8 +8,7 @@
  *
  *   COINGECKO_API_KEY=… npx tsx scripts/data/build-catalog.ts
  *
- * Dry run against the recorded responses in `docs/samples/` (no key, no network
- * for Coingecko; public Solana RPC for token programs unless --offline):
+ * Dry run against the recorded responses in `docs/samples/` (no key or network):
  *
  *   npx tsx scripts/data/build-catalog.ts --from-samples
  *
@@ -18,6 +17,7 @@
  *   --offline             never touch the network (uses data/raw caches only)
  *   --markets-only        refresh data/raw/rwas_asset_index.json and stop
  *   --details-only        reuse the cached asset index, fetch only /rwas/{id}
+ *   --refresh             refresh cached RWA details and onchain liquidity
  *   --limit=N             only process the first N assets (smoke test)
  *   --rpc-url=…           Solana RPC (default: $SOLANA_RPC_URL or mainnet public)
  *
@@ -33,6 +33,7 @@ import { mkdir, readdir, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { createCoingeckoClient, fetchAssetUniverse, type CoingeckoClient } from './lib/coingecko';
 import { PATHS, arg, countBy, intArg, log, readJsonIfExists, sampleRows, writeJson } from './lib/io';
+import { isLeveragedEtf } from './lib/names';
 import {
   dedupeById,
   inferIssuer,
@@ -47,27 +48,6 @@ import { resolveMintInfo } from './lib/solana';
 
 const ASSET_TYPES = ['stock', 'etf', 'commodity'] as const;
 type AssetType = (typeof ASSET_TYPES)[number];
-
-/** Leveraged / inverse ETF name patterns. */
-const LEVERAGED_PATTERNS = [
-  /\b[23]x\b/i,
-  /\b2\.0x\b/i,
-  /\bultra\b/i,
-  /\bultrapro\b/i,
-  /\bultrashort\b/i,
-  /\bbull\b/i,
-  /\bbear\b/i,
-  /\binverse\b/i,
-  /\bshort\b/i,
-  /\bdaily\b.*\b(?:bull|bear|long|short)\b/i,
-  /^2x\b/i,
-  /^3x\b/i,
-];
-
-export function isLeveragedEtf(entry: { name: string; type: string }): boolean {
-  if (entry.type !== 'etf') return false;
-  return LEVERAGED_PATTERNS.some((pattern) => pattern.test(entry.name));
-}
 
 /** Coarse sector label, used for the catalog chip and ETF fallbacks. */
 const SECTOR_RULES: Array<[RegExp, string]> = [
@@ -155,9 +135,14 @@ async function main(): Promise<void> {
   const client: CoingeckoClient = createCoingeckoClient({
     apiKey,
     offline,
+    refresh: process.argv.includes('--refresh'),
     perMinute: intArg('per-minute', 240),
     onchainPerMinute: intArg('onchain-per-minute', 180),
   });
+  const reportCalls = () => {
+    const { markets, details, onchain } = client.calls;
+    log.info(`CoinGecko calls: ${markets + details + onchain} (${markets} markets, ${details} details, ${onchain} onchain; includes retries)`);
+  };
   if (client.pro) log.info('Coingecko Pro API (key from environment)');
   else if (!fromSamples && !offline) log.warn('no COINGECKO_API_KEY — using the public demo API (no /onchain access)');
 
@@ -191,6 +176,7 @@ async function main(): Promise<void> {
   }
   if (marketsOnly) {
     await writeCurationReport(assets);
+    reportCalls();
     return;
   }
   if (only) {
@@ -237,11 +223,9 @@ async function main(): Promise<void> {
     let done = 0;
     for (const asset of assets) {
       done += 1;
-      try {
-        details.set(asset.id, await client.assetDetail(asset.id));
-      } catch (error) {
-        log.warn(`${asset.id}: ${(error as Error).message}`);
-      }
+      details.set(asset.id, await client.assetDetail(asset.id).catch((error: Error) => {
+        throw new Error(`${asset.id}: ${error.message}`);
+      }));
       if (done % 25 === 0) log.info(`/rwas/{id}: ${done}/${assets.length}`);
     }
     log.ok(`/rwas/{id}: ${details.size}/${assets.length} assets`);
@@ -264,23 +248,13 @@ async function main(): Promise<void> {
     }
     log.info(`onchain liquidity: ${onchain.size} sampled mints (offline)`);
   } else if (allMints.length) {
-    // Cheap ticker helper: /onchain needs a key, and the demo API answers 401.
-    try {
-      const rows = await client.solanaTokens(allMints);
-      for (const row of rows) onchain.set(row.attributes.address, row.attributes);
-      log.ok(`onchain liquidity: ${rows.length}/${allMints.length} mints`);
-    } catch (error) {
-      log.warn(`onchain liquidity unavailable: ${(error as Error).message}`);
-      log.warn('falling back to cached onchain batches in data/raw/onchain_tokens_multi/ (if any)');
-      for (const batch of await listCachedOnchainBatches()) {
-        for (const row of batch) onchain.set(row.attributes.address, row.attributes);
-      }
-    }
+    const rows = await client.solanaTokens(allMints);
+    for (const row of rows) onchain.set(row.attributes.address, row.attributes);
+    log.ok(`onchain liquidity: ${onchain.size}/${new Set(allMints).size} mints indexed`);
   }
 
   const withLiquidity = [...candidatesByAsset.entries()].map(([id, candidates]) => {
-    // Honest fallback: when the onchain endpoint is unreachable we keep the
-    // mint but report 0 liquidity, so `buyable` is false rather than wrong.
+    // The onchain API can omit an unindexed mint in a successful response.
     const priced = applyOnchain(candidates, onchain);
     return [id, priced] as const;
   });
@@ -320,8 +294,9 @@ async function main(): Promise<void> {
       : 'stock';
     const best = bestByAsset.get(asset.id);
     const program = best ? mintInfo.info[best.mint] : undefined;
-    if (best && !program) {
-      log.info(`${asset.id}: no cached token program for mint ${best.mint} — reporting solana: null`);
+    const decimals = program?.decimals ?? best?.decimals;
+    if (best && (!program || decimals === undefined)) {
+      log.info(`${asset.id}: could not verify token program and decimals for ${best.mint} — reporting solana: null`);
     }
 
     const entry: CatalogEntryType = {
@@ -331,15 +306,15 @@ async function main(): Promise<void> {
       type,
       aliases: (aliasesByAsset.get(asset.id) ?? []).sort(),
       solana:
-        best && program
+        best && program && decimals !== undefined
           ? {
               mint: best.mint,
               issuer: best.issuer,
               coinId: best.coinId,
-              liquidityUsd: Math.round(best.liquidityUsd),
+              liquidityUsd: best.liquidityUsd,
               buyable: best.liquidityUsd >= BUYABLE_MIN_LIQUIDITY_USD,
               tokenProgram: program.program,
-              decimals: program.decimals ?? best.decimals ?? 0,
+              decimals,
             }
           : null,
     };
@@ -351,22 +326,10 @@ async function main(): Promise<void> {
       // previous Alpha Vantage run already produced one) wins; otherwise fall
       // back to name patterns ("2x", "3x", "Ultra", "Bull", "Bear", "Inverse").
       const profileLeveraged = etfProfiles[asset.id]?.leveraged;
-      entry.leveraged = profileLeveraged ?? isLeveragedEtf({ name: asset.name, type });
+      entry.leveraged = profileLeveraged ?? isLeveragedEtf(asset.name);
     }
 
-    // Contract validation: fail loudly rather than shipping a bad catalog.
-    const parsed = CatalogEntry.safeParse(entry);
-    if (!parsed.success) {
-      log.warn(`${asset.id}: contract validation failed — ${parsed.error.issues.map((i) => i.path.join('.') + ' ' + i.message).join('; ')}`);
-      // Drop the two fields most likely to trip the contract, then retry once.
-      delete entry.sector;
-      const retry = CatalogEntry.safeParse(entry);
-      if (!retry.success) {
-        log.warn(`${asset.id}: still invalid, skipping`);
-        continue;
-      }
-    }
-    entries.push(entry);
+    entries.push(CatalogEntry.parse(entry));
   }
 
   entries.sort((a, b) => a.id.localeCompare(b.id));
@@ -380,6 +343,7 @@ async function main(): Promise<void> {
   const programs = countBy(listed, (e) => e.solana!.tokenProgram);
 
   log.ok(`wrote ${entries.length} entries → ${outPath}`);
+  reportCalls();
   log.info(`by type: ${JSON.stringify(byType)}`);
   log.info(`on Solana: ${listed.length} · buyable (≥ $${BUYABLE_MIN_LIQUIDITY_USD.toLocaleString()}): ${buyable.length}`);
   log.info(`issuers: ${JSON.stringify(issuers)}`);

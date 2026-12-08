@@ -9,8 +9,11 @@
  */
 
 export type HttpOptions = {
-  /** Requests per minute allowed by this limiter. */
-  perMinute?: number;
+  /** Shared limiter for all callers using the same quota. */
+  limiter: RateLimiter;
+  headers?: HeadersInit;
+  beforeAttempt?: () => Promise<void>;
+  onAttempt?: () => void;
   /** Retries after the first attempt. */
   retries?: number;
   /** Base backoff in ms; doubled per attempt. */
@@ -46,10 +49,9 @@ export class RateLimiter {
 export class HttpError extends Error {
   constructor(
     readonly status: number,
-    readonly url: string,
-    readonly body: string,
+    label: string,
   ) {
-    super(`HTTP ${status} for ${url}${body ? `: ${body.slice(0, 200)}` : ''}`);
+    super(`HTTP ${status} from ${label}`);
     this.name = 'HttpError';
   }
 }
@@ -60,9 +62,12 @@ const RETRYABLE_STATUS = new Set([408, 425, 429, 500, 502, 503, 504]);
  * Fetch JSON with throttling + retries. Returns the parsed body.
  * Throws `HttpError` on a non-retryable status or when retries are exhausted.
  */
-export async function fetchJson<T>(url: string, options: HttpOptions = {}): Promise<T> {
+export async function fetchJson<T>(url: string, options: HttpOptions): Promise<T> {
   const {
-    perMinute = 240,
+    limiter,
+    headers,
+    beforeAttempt,
+    onAttempt,
     retries = 4,
     backoffMs = 1_500,
     timeoutMs = 30_000,
@@ -70,45 +75,43 @@ export async function fetchJson<T>(url: string, options: HttpOptions = {}): Prom
     sleep = defaultSleep,
   } = options;
 
-  const limiter = new RateLimiter(perMinute, sleep);
-  let lastError: unknown;
-
   for (let attempt = 0; attempt <= retries; attempt++) {
+    await beforeAttempt?.();
     await limiter.take();
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    let retryAfterMs: number | undefined;
+    let failure: string;
     try {
+      onAttempt?.();
       const res = await fetch(url, {
-        headers: { accept: 'application/json' },
-        signal: controller.signal,
+        headers,
+        redirect: 'error',
+        signal: AbortSignal.timeout(timeoutMs),
       });
-      const text = await res.text();
-      if (!res.ok) {
-        if (RETRYABLE_STATUS.has(res.status) && attempt < retries) {
-          const retryAfter = Number(res.headers.get('retry-after'));
-          const wait = Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter * 1_000 : backoffMs * 2 ** attempt;
-          console.warn(`[${label}] ${res.status} ${url} — retry ${attempt + 1}/${retries} in ${wait}ms`);
-          await sleep(wait);
-          continue;
-        }
-        throw new HttpError(res.status, url, text);
-      }
-      return JSON.parse(text) as T;
-    } catch (error) {
-      lastError = error;
-      if (error instanceof HttpError) throw error;
-      if (attempt < retries) {
-        const wait = backoffMs * 2 ** attempt;
-        console.warn(`[${label}] ${(error as Error).message} — retry ${attempt + 1}/${retries} in ${wait}ms`);
-        await sleep(wait);
-        continue;
-      }
-    } finally {
-      clearTimeout(timer);
-    }
-  }
+      if (res.ok) return (await res.json()) as T;
 
-  throw lastError instanceof Error ? lastError : new Error(String(lastError));
+      const retryAfter = res.headers.get('retry-after');
+      await res.body?.cancel();
+      if (retryAfter) {
+        const seconds = Number(retryAfter);
+        const milliseconds = Number.isFinite(seconds) ? seconds * 1_000 : Date.parse(retryAfter) - Date.now();
+        if (Number.isFinite(milliseconds)) retryAfterMs = Math.max(0, milliseconds);
+      }
+      throw new HttpError(res.status, label);
+    } catch (error) {
+      if (error instanceof HttpError) {
+        if (!RETRYABLE_STATUS.has(error.status) || attempt === retries) throw error;
+        failure = error.message;
+      } else {
+        failure = `${label} request failed or returned invalid JSON`;
+        if (attempt === retries) throw new Error(failure);
+      }
+    }
+
+    const wait = retryAfterMs ?? backoffMs * 2 ** attempt;
+    console.warn(`${failure} — retry ${attempt + 1}/${retries} in ${wait}ms`);
+    await sleep(wait);
+  }
+  throw new Error(`${label} request failed`);
 }
 
 /** Split an array into fixed-size chunks. */

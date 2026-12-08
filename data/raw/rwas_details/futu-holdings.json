@@ -1,0 +1,54 @@
+{
+ "id": "futu-holdings",
+ "symbol": "futu",
+ "name": "Futu Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68568/thumb/futuon_160x160.png?1756106205",
+  "small": "https://coin-images.coingecko.com/coins/images/68568/small/futuon_160x160.png?1756106205",
+  "large": "https://coin-images.coingecko.com/coins/images/68568/large/futuon_160x160.png?1756106205"
+ },
+ "web_slug": "futu-holdings",
+ "tokens": [
+  {
+   "id": "futu-holdings-ondo-tokenized-stock",
+   "symbol": "futuon",
+   "name": "Futu Holdings (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x5ce215d9c37a195df88e294a06b8396c296b4e15",
+    "binance-smart-chain": "0x5acf40056ed51c8bbcd1b125ef803581ac89a627",
+    "solana": "Ao5rKFRQ54W3DKSAtqfhBRPNHewwWRLNLao2JL9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "futu-holdings-rstock",
+   "symbol": "rfutu",
+   "name": "Futu Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x061c43ed6bc5b30fb9d371b88b40d3c182ded853",
+    "morph-l2": "0x473d27d2316883fff093a9b8604d91c3da2a4875"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "futu-holdings-robinhood-tokenized-stock",
+   "symbol": "futu",
+   "name": "Futu Holdings • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xeb30663bdff0622ef4e4e5cbb4e975f19f33f51d"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

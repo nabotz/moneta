@@ -1,0 +1,30 @@
+{
+ "id": "ark-21-bitcoin-etf",
+ "symbol": "arkb",
+ "name": "ARK 21 Bitcoin ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174937/thumb/dinari-logo-green-with-margin.png?1785402626",
+  "small": "https://coin-images.coingecko.com/coins/images/102174937/small/dinari-logo-green-with-margin.png?1785402626",
+  "large": "https://coin-images.coingecko.com/coins/images/102174937/large/dinari-logo-green-with-margin.png?1785402626"
+ },
+ "web_slug": "ark-21-bitcoin-etf",
+ "tokens": [
+  {
+   "id": "ark-21-bitcoin-etf-dinari-tokenized-etf",
+   "symbol": "arkb",
+   "name": "ARK 21 Bitcoin ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xa64c9f707bbb4cbc4e22f596a53d85b3ab7000f8",
+    "base": "0x4b959bb4c00d25e52a87cb1865401dd97cb5631d",
+    "arbitrum-one": "0x3619ca1e96c629f7d71c1b03dc0ee56479356228",
+    "avalanche": "0x78b5fd139d69a1097fc4956202a055297d39de48"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "coupang",
+ "symbol": "cpng",
+ "name": "Coupang",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71417/thumb/cpngon_160x160.png?1767880918",
+  "small": "https://coin-images.coingecko.com/coins/images/71417/small/cpngon_160x160.png?1767880918",
+  "large": "https://coin-images.coingecko.com/coins/images/71417/large/cpngon_160x160.png?1767880918"
+ },
+ "web_slug": "coupang",
+ "tokens": [
+  {
+   "id": "coupang-ondo-tokenized-stocks",
+   "symbol": "cpngon",
+   "name": "Coupang (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xfa9f0bf8baa9a3d5e0a8e5c0aeaf186acabef63d",
+    "binance-smart-chain": "0x19904bc04c09e5d29ed216ddd105bdf103a0ba2d",
+    "solana": "NKyzy31w2J7odLb2CW3Ft4fpKXkW3LBt1pvpkVLondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "coupang-rstock",
+   "symbol": "rcpng",
+   "name": "Coupang Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3b27f884eb50d138ef614852fa1a29c6cea2b560",
+    "morph-l2": "0xbc1eed2bd056c4fa366a429800980213044256e7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "coupang-xstock",
+   "symbol": "cpngx",
+   "name": "Coupang xStock",
+   "platforms": {
+    "arbitrum-one": "0x60cb8c81bdb4ae6e2bc66de8713b52c68148e5ac",
+    "binance-smart-chain": "0x60cb8c81bdb4ae6e2bc66de8713b52c68148e5ac",
+    "ethereum": "0x60cb8c81bdb4ae6e2bc66de8713b52c68148e5ac",
+    "hyperevm": "0x60cb8c81bdb4ae6e2bc66de8713b52c68148e5ac",
+    "ink": "0x60cb8c81bdb4ae6e2bc66de8713b52c68148e5ac",
+    "optimistic-ethereum": "0x60cb8c81bdb4ae6e2bc66de8713b52c68148e5ac",
+    "solana": "XsoVbMATH8hMemisZZvGCc9YEkve3Yiirr2VtinKTuw",
+    "the-open-network": "EQCl7JVEqPCmsVpbvy9GyvcVmlam0IjPivZGq_uMR3opCj3W",
+    "x-layer": "0x60cb8c81bdb4ae6e2bc66de8713b52c68148e5ac",
+    "mantle": "0x60cb8c81bdb4ae6e2bc66de8713b52c68148e5ac"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "coupang-stove-tokenized-stock",
+   "symbol": "cpngs",
+   "name": "Coupang (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xc40fcb473fb227da6cac2f36e2848980c2c173d2",
+    "binance-smart-chain": "0x13686062f1d32f49a20c04e2f5fa6723ea515ed2"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "coupang-inc-coinbase-tokenized-stock",
+   "symbol": "cpngc",
+   "name": "Coupang, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000038e9982fe875b7e066"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

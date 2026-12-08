@@ -1,0 +1,63 @@
+{
+ "id": "northrop-grumman",
+ "symbol": "noc",
+ "name": "Northrop Grumman",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172433/thumb/nocon_160x160.png?1773395724",
+  "small": "https://coin-images.coingecko.com/coins/images/102172433/small/nocon_160x160.png?1773395724",
+  "large": "https://coin-images.coingecko.com/coins/images/102172433/large/nocon_160x160.png?1773395724"
+ },
+ "web_slug": "northrop-grumman",
+ "tokens": [
+  {
+   "id": "northrop-grumman-ondo-tokenized",
+   "symbol": "nocon",
+   "name": "Northrop Grumman (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x8ce34f749796f82a6990ffa2d80622ef75ca7ad5",
+    "binance-smart-chain": "0x4d3442d884202584f1729bca20db05472b886b52",
+    "solana": "Dm6FpQ76SsbVmAZ4NvD2mjZP7cxbw1CASr4WwCiondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "northrop-grumman-rstock",
+   "symbol": "rnoc",
+   "name": "Northrop Grumman Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xcdf6e5fae375caa9ed97e107d7432e830b06870a",
+    "morph-l2": "0x5c2b472b97426ad04054f4bd965cd4838b3a94c7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "northrop-grumman-xstock",
+   "symbol": "nocx",
+   "name": "Northrop Grumman xStock",
+   "platforms": {
+    "arbitrum-one": "0x95462c2233313d756fbfeb5f1fd0f7433abd3e4c",
+    "binance-smart-chain": "0x95462c2233313d756fbfeb5f1fd0f7433abd3e4c",
+    "ethereum": "0x95462c2233313d756fbfeb5f1fd0f7433abd3e4c",
+    "hyperevm": "0x95462c2233313d756fbfeb5f1fd0f7433abd3e4c",
+    "ink": "0x95462c2233313d756fbfeb5f1fd0f7433abd3e4c",
+    "optimistic-ethereum": "0x95462c2233313d756fbfeb5f1fd0f7433abd3e4c",
+    "solana": "Xs1eyZcwrzzYW3hDjfpm7PiJrC9RyFszsHpqfTeUTCE",
+    "the-open-network": "EQBHAtX95HEluxisEAz_pClCfgMDZzi_X9uABVPzlHeq7olR",
+    "x-layer": "0x95462c2233313d756fbfeb5f1fd0f7433abd3e4c",
+    "mantle": "0x95462c2233313d756fbfeb5f1fd0f7433abd3e4c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "infleqtion",
+ "symbol": "infq",
+ "name": "Infleqtion",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177698/thumb/finnhub_logo20260911-1-iifdrd.png?1789120587",
+  "small": "https://coin-images.coingecko.com/coins/images/102177698/small/finnhub_logo20260911-1-iifdrd.png?1789120587",
+  "large": "https://coin-images.coingecko.com/coins/images/102177698/large/finnhub_logo20260911-1-iifdrd.png?1789120587"
+ },
+ "web_slug": "infleqtion",
+ "tokens": [
+  {
+   "id": "infleqtion-rstock",
+   "symbol": "rinfq",
+   "name": "Infleqtion Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x028f9cc1306ec28f92a67e639a82793d955e5687"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "infleqtion-inc-robinhood-token",
+   "symbol": "infq",
+   "name": "Infleqtion, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xb853bc83a753342a4f8320ea680b4b1e84118d21"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

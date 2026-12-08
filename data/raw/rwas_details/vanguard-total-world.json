@@ -1,0 +1,28 @@
+{
+ "id": "vanguard-total-world",
+ "symbol": "vt",
+ "name": "Vanguard Total World",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71032/thumb/Ticker_VTx__Company_Name_Vanguard_Total_World__size_200x200.png?1765380211",
+  "small": "https://coin-images.coingecko.com/coins/images/71032/small/Ticker_VTx__Company_Name_Vanguard_Total_World__size_200x200.png?1765380211",
+  "large": "https://coin-images.coingecko.com/coins/images/71032/large/Ticker_VTx__Company_Name_Vanguard_Total_World__size_200x200.png?1765380211"
+ },
+ "web_slug": "vanguard-total-world",
+ "tokens": [
+  {
+   "id": "vanguard-total-world-xstock",
+   "symbol": "vtx",
+   "name": "Vanguard Total World xStock",
+   "platforms": {
+    "ethereum": "0x6d5edeebbc6a4099eb8bb289eb3b80d799f7b28c",
+    "solana": "XsEdDDTcVGJU6nvdRdVnj53eKTrsCkvtrVfXGmUK68V"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-07T19:35:10Z"
+}

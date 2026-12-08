@@ -1,0 +1,48 @@
+{
+ "id": "sharonai",
+ "symbol": "shaz",
+ "name": "SharonAI",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178981/thumb/42389_%281%29.jpg?1790820689",
+  "small": "https://coin-images.coingecko.com/coins/images/102178981/small/42389_%281%29.jpg?1790820689",
+  "large": "https://coin-images.coingecko.com/coins/images/102178981/large/42389_%281%29.jpg?1790820689"
+ },
+ "web_slug": "sharonai",
+ "tokens": [
+  {
+   "id": "sharonai-bstocks-tokenized-stock",
+   "symbol": "shazb",
+   "name": "SharonAI (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x0f31e21b7881f5583ea94ddbcb0bcaf22b1abeab"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "sharonai-xstock",
+   "symbol": "shazx",
+   "name": "SharonAI xStock",
+   "platforms": {
+    "arbitrum-one": "0x242d8409e549f8127ba6e85d7bad4a7ce57a4423",
+    "binance-smart-chain": "0x242d8409e549f8127ba6e85d7bad4a7ce57a4423",
+    "ethereum": "0x242d8409e549f8127ba6e85d7bad4a7ce57a4423",
+    "hyperevm": "0x242d8409e549f8127ba6e85d7bad4a7ce57a4423",
+    "ink": "0x242d8409e549f8127ba6e85d7bad4a7ce57a4423",
+    "optimistic-ethereum": "0x242d8409e549f8127ba6e85d7bad4a7ce57a4423",
+    "solana": "XshjhoEnkjn6T6f2oyzVrAnMFgixpvFoBp7KepdByJ7",
+    "the-open-network": "EQA8s2ubTK0Bcd4m6b5wN3HEqDNPRSnOYGL2_8NbmE8grZsx",
+    "x-layer": "0x242d8409e549f8127ba6e85d7bad4a7ce57a4423",
+    "mantle": "0x242d8409e549f8127ba6e85d7bad4a7ce57a4423"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

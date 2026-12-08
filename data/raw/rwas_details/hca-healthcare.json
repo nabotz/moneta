@@ -1,0 +1,62 @@
+{
+ "id": "hca-healthcare",
+ "symbol": "hca",
+ "name": "HCA Healthcare",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177427/thumb/HCA.png?1789117881",
+  "small": "https://coin-images.coingecko.com/coins/images/102177427/small/HCA.png?1789117881",
+  "large": "https://coin-images.coingecko.com/coins/images/102177427/large/HCA.png?1789117881"
+ },
+ "web_slug": "hca-healthcare",
+ "tokens": [
+  {
+   "id": "hca-healthcare-rstock",
+   "symbol": "rhca",
+   "name": "HCA Healthcare Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3792995bd3e0b99ecaba4b834d35f8c7c9f4ae82",
+    "morph-l2": "0xafa49786ac2a07b2f969f75fc29a05d36e40988e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "hca-healthcare-xstock",
+   "symbol": "hcax",
+   "name": "HCA Healthcare xStock",
+   "platforms": {
+    "arbitrum-one": "0x83a6f6065a096fa6e365d4d1fc136d5c09f4b2bf",
+    "binance-smart-chain": "0x83a6f6065a096fa6e365d4d1fc136d5c09f4b2bf",
+    "ethereum": "0x83a6f6065a096fa6e365d4d1fc136d5c09f4b2bf",
+    "hyperevm": "0x83a6f6065a096fa6e365d4d1fc136d5c09f4b2bf",
+    "ink": "0x83a6f6065a096fa6e365d4d1fc136d5c09f4b2bf",
+    "optimistic-ethereum": "0x83a6f6065a096fa6e365d4d1fc136d5c09f4b2bf",
+    "solana": "XsJ5MSaKx3Y6bKEfmrRmovGEdRM53KWqEEHuaNUsQpD",
+    "the-open-network": "EQA9a9iVq9VM8-KuoAXhku76dpIbXE2GchAe9DnEgtZ806ac",
+    "x-layer": "0x83a6f6065a096fa6e365d4d1fc136d5c09f4b2bf",
+    "mantle": "0x83a6f6065a096fa6e365d4d1fc136d5c09f4b2bf"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "hca-healthcare-stove-tokenized-stock",
+   "symbol": "hcas",
+   "name": "HCA Healthcare (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xed592e35dbff1b4d5e678d54373e560c071b51ec",
+    "binance-smart-chain": "0x394d38b23d0d547bed7c2846144f214dcd69519a"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T16:36:30Z"
+}

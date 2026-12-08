@@ -1,0 +1,138 @@
+{
+ "id": "cisco-systems",
+ "symbol": "csco",
+ "name": "Cisco Systems",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68566/thumb/cscoon_160x160.png?1756106113",
+  "small": "https://coin-images.coingecko.com/coins/images/68566/small/cscoon_160x160.png?1756106113",
+  "large": "https://coin-images.coingecko.com/coins/images/68566/large/cscoon_160x160.png?1756106113"
+ },
+ "web_slug": "cisco-systems",
+ "tokens": [
+  {
+   "id": "cisco-systems-ondo-tokenized-stock",
+   "symbol": "cscoon",
+   "name": "Cisco Systems (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x980a1001ee94e54142b231f44c7ca7c9df71fbe1",
+    "binance-smart-chain": "0x34304f2f7cc487eb4186e6d69f5905a613474aa2",
+    "solana": "7DWcZE1uVc8m2mf9pV8KNov28ET7HsvHkhrhgr9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "cisco-xstock",
+   "symbol": "cscox",
+   "name": "Cisco xStock",
+   "platforms": {
+    "arbitrum-one": "0x053c784cd87b74f42e0c089f98643e79c1a3ff16",
+    "ethereum": "0x053c784cd87b74f42e0c089f98643e79c1a3ff16",
+    "binance-smart-chain": "0x053c784cd87b74f42e0c089f98643e79c1a3ff16",
+    "solana": "Xsr3pdLQyXvDJBFgpR5nexCEZwXvigb8wbPYp4YoNFf"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "cisco-rstock",
+   "symbol": "rcsco",
+   "name": "Cisco Systems Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xed90c91e79de553e7b2c1f9d02139d7cd1506927",
+    "morph-l2": "0x85d3b01e9fb978cf5c492965e67e4baef1e78ab4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cisco-systems-dinari-tokenized-stock",
+   "symbol": "csco",
+   "name": "Cisco Systems (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x0a27c31f087cd3d30cdad339731bede4194531a4",
+    "base": "0x341c9b4e5566a2ae22a337c84e3c006064731925",
+    "arbitrum-one": "0x337842843512192b798a5592053ce8e2245651f8",
+    "avalanche": "0xa3adf8481d07a03d7942b5824d2a36a44c13daca"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "cisco-systems-inc-robinhood-token",
+   "symbol": "csco",
+   "name": "Cisco Systems, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xf543967eebb6f1917992ef0e68de63ab07a5a0da"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "cisco-astock",
+   "symbol": "acsco",
+   "name": "Cisco aStock",
+   "platforms": {
+    "arbitrum-one": "0x991c1f370adbab08e1f7978b01cb1dc022b902bb",
+    "monad": "0x991c1f370adbab08e1f7978b01cb1dc022b902bb",
+    "ethereum": "0x991c1f370adbab08e1f7978b01cb1dc022b902bb",
+    "base": "0x991c1f370adbab08e1f7978b01cb1dc022b902bb",
+    "robinhood": "0x991c1f370adbab08e1f7978b01cb1dc022b902bb",
+    "binance-smart-chain": "0x991c1f370adbab08e1f7978b01cb1dc022b902bb"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "wrapped-cisco-xstock",
+   "symbol": "wcscox",
+   "name": "Wrapped Cisco xStock",
+   "platforms": {
+    "arbitrum-one": "0xcfa485bc42c2492917351f89f5cf5c7b2c5a66aa"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "cisco-stove-tokenized-stock",
+   "symbol": "cscos",
+   "name": "Cisco (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xa252df3c14316a3ceaff4abb68c8eb7fcb8c715f",
+    "binance-smart-chain": "0x4535cff1b34bc46eed75a3f43b306e5901c00859"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "cisco-systems-inc-coinbase-tokenized-stock",
+   "symbol": "cscoc",
+   "name": "Cisco Systems, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000015776ea82655c4f034"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

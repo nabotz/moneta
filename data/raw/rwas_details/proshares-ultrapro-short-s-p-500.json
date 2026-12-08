@@ -1,0 +1,43 @@
+{
+ "id": "proshares-ultrapro-short-s-p-500",
+ "symbol": "spxu",
+ "name": "ProShares UltraPro Short S&P 500",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177167/thumb/1067d8d2836f009992ab7939668f3736.png?1789117038",
+  "small": "https://coin-images.coingecko.com/coins/images/102177167/small/1067d8d2836f009992ab7939668f3736.png?1789117038",
+  "large": "https://coin-images.coingecko.com/coins/images/102177167/large/1067d8d2836f009992ab7939668f3736.png?1789117038"
+ },
+ "web_slug": "proshares-ultrapro-short-s-p-500",
+ "tokens": [
+  {
+   "id": "proshares-ultrapro-short-s-p500-etf-rstock",
+   "symbol": "rspxu",
+   "name": "ProShares UltraPro Short S&P 500 Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd1f57d370a962b91f5fb665940c2c442bb927770",
+    "morph-l2": "0x46c1fc749c73df24e72d10285708d7749bfd30fe"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "proshares-ultrapro-short-s-p-500-dinari-tokenized-etf",
+   "symbol": "spxu",
+   "name": "ProShares UltraPro Short S&P 500 (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x064f9eab7635452b3e4aaf0dd5072f5feda793a1",
+    "base": "0x9d87f9b29a36e71b4994845526761d7ce4dabfe3",
+    "arbitrum-one": "0x2e10e9b2fc67a21503d6f8530c51cdeeb3cc0e57",
+    "avalanche": "0x064f9eab7635452b3e4aaf0dd5072f5feda793a1"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:30Z"
+}

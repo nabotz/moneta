@@ -1,0 +1,56 @@
+{
+ "id": "graniteshares-2x-short-sk-hynix-daily-etf",
+ "symbol": "skdd",
+ "name": "GraniteShares 2x Short SK Hynix Daily ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179919/thumb/skddb.png?1793352512",
+  "small": "https://coin-images.coingecko.com/coins/images/102179919/small/skddb.png?1793352512",
+  "large": "https://coin-images.coingecko.com/coins/images/102179919/large/skddb.png?1793352512"
+ },
+ "web_slug": "graniteshares-2x-short-sk-hynix-daily-etf",
+ "tokens": [
+  {
+   "id": "graniteshares-2x-short-sk-hynix-daily-etf-bbstocks-tokenized-etf",
+   "symbol": "skddb",
+   "name": "GraniteShares 2x Short SK Hynix Daily ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x515f386fc664980db2ab30c574ec210983232493"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "graniteshares-2x-short-sk-hynix-daily-etf-astock",
+   "symbol": "askdd",
+   "name": "GraniteShares 2x Short SK Hynix Daily ETF aStock",
+   "platforms": {
+    "arbitrum-one": "0x215cce3e783fc7fafbed758d55ef5b654fd69a34",
+    "monad": "0x215cce3e783fc7fafbed758d55ef5b654fd69a34",
+    "ethereum": "0x215cce3e783fc7fafbed758d55ef5b654fd69a34",
+    "base": "0x215cce3e783fc7fafbed758d55ef5b654fd69a34",
+    "robinhood": "0x215cce3e783fc7fafbed758d55ef5b654fd69a34",
+    "binance-smart-chain": "0x215cce3e783fc7fafbed758d55ef5b654fd69a34"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "graniteshares-2x-short-sk-hynix-daily-etf-rstock",
+   "symbol": "rskdd",
+   "name": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x93a74f607b295da5f99d61a8672c25f6786b2029"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

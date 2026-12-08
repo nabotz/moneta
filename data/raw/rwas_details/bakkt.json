@@ -1,0 +1,30 @@
+{
+ "id": "bakkt",
+ "symbol": "bkkt",
+ "name": "Bakkt",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175080/thumb/dinari-logo-green-with-margin.png?1785403133",
+  "small": "https://coin-images.coingecko.com/coins/images/102175080/small/dinari-logo-green-with-margin.png?1785403133",
+  "large": "https://coin-images.coingecko.com/coins/images/102175080/large/dinari-logo-green-with-margin.png?1785403133"
+ },
+ "web_slug": "bakkt",
+ "tokens": [
+  {
+   "id": "bakkt-dinari-tokenized-stock",
+   "symbol": "bkkt",
+   "name": "Bakkt (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x6edc2bfd1a7a91abc520993ca52c98d9821e46d4",
+    "base": "0x6edc2bfd1a7a91abc520993ca52c98d9821e46d4",
+    "arbitrum-one": "0x6edc2bfd1a7a91abc520993ca52c98d9821e46d4",
+    "avalanche": "0x6edc2bfd1a7a91abc520993ca52c98d9821e46d4"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T03:23:50Z"
+}

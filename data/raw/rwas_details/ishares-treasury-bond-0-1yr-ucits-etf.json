@@ -1,0 +1,33 @@
+{
+ "id": "ishares-treasury-bond-0-1yr-ucits-etf",
+ "symbol": "ib01.l",
+ "name": "iShares $ Treasury Bond 0-1yr UCITS ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/31755/thumb/200p_bIB01_3.png?1740504175",
+  "small": "https://coin-images.coingecko.com/coins/images/31755/small/200p_bIB01_3.png?1740504175",
+  "large": "https://coin-images.coingecko.com/coins/images/31755/large/200p_bIB01_3.png?1740504175"
+ },
+ "web_slug": "ishares-treasury-bond-0-1yr-ucits-etf",
+ "tokens": [
+  {
+   "id": "backed-ib01-treasury-bond-0-1yr",
+   "symbol": "bib01",
+   "name": "Backed IB01 $ Treasury Bond 0-1yr",
+   "platforms": {
+    "ethereum": "0xca30c93b02514f86d5c86a6e375e3a330b435fb5",
+    "binance-smart-chain": "0xca30c93b02514f86d5c86a6e375e3a330b435fb5",
+    "base": "0xca30c93b02514f86d5c86a6e375e3a330b435fb5",
+    "polygon-pos": "0xca30c93b02514f86d5c86a6e375e3a330b435fb5",
+    "arbitrum-one": "0xca30c93b02514f86d5c86a6e375e3a330b435fb5",
+    "avalanche": "0xca30c93b02514f86d5c86a6e375e3a330b435fb5",
+    "xdai": "0xca30c93b02514f86d5c86a6e375e3a330b435fb5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-17T05:03:40Z"
+}

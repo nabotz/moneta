@@ -1,0 +1,48 @@
+{
+ "id": "the-hershey",
+ "symbol": "hsy",
+ "name": "The Hershey",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177605/thumb/c69491ed4273f8aff1da1408f7b5c7e3.png?1789118461",
+  "small": "https://coin-images.coingecko.com/coins/images/102177605/small/c69491ed4273f8aff1da1408f7b5c7e3.png?1789118461",
+  "large": "https://coin-images.coingecko.com/coins/images/102177605/large/c69491ed4273f8aff1da1408f7b5c7e3.png?1789118461"
+ },
+ "web_slug": "the-hershey",
+ "tokens": [
+  {
+   "id": "hershey-rstock",
+   "symbol": "rhsy",
+   "name": "The Hershey Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7b7ca6ad4e537fa39f304ad9442a82722a421928"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "the-hershey-xstock",
+   "symbol": "hsyx",
+   "name": "The Hershey xStock",
+   "platforms": {
+    "arbitrum-one": "0xc36c8893e54c9a0a1029fb981face1fc5613b4e9",
+    "binance-smart-chain": "0xc36c8893e54c9a0a1029fb981face1fc5613b4e9",
+    "ethereum": "0xc36c8893e54c9a0a1029fb981face1fc5613b4e9",
+    "hyperevm": "0xc36c8893e54c9a0a1029fb981face1fc5613b4e9",
+    "ink": "0xc36c8893e54c9a0a1029fb981face1fc5613b4e9",
+    "optimistic-ethereum": "0xc36c8893e54c9a0a1029fb981face1fc5613b4e9",
+    "solana": "XscEuBenD5X7CMVdh6MKzTSBQLsKNqmsoLiXHrQMitH",
+    "the-open-network": "EQCXGVueffHjtuXLnJKhXOVLtr8ZgZdxlkTFciWJhcKOLSov",
+    "x-layer": "0xc36c8893e54c9a0a1029fb981face1fc5613b4e9",
+    "mantle": "0xc36c8893e54c9a0a1029fb981face1fc5613b4e9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-10T19:01:10Z"
+}

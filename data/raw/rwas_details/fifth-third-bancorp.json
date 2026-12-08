@@ -1,0 +1,64 @@
+{
+ "id": "fifth-third-bancorp",
+ "symbol": "fitb",
+ "name": "Fifth Third Bancorp",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175109/thumb/dinari-logo-green-with-margin.png?1785403236",
+  "small": "https://coin-images.coingecko.com/coins/images/102175109/small/dinari-logo-green-with-margin.png?1785403236",
+  "large": "https://coin-images.coingecko.com/coins/images/102175109/large/dinari-logo-green-with-margin.png?1785403236"
+ },
+ "web_slug": "fifth-third-bancorp",
+ "tokens": [
+  {
+   "id": "fifth-third-bancorp-dinari-tokenized-stock",
+   "symbol": "fitb",
+   "name": "Fifth Third Bancorp (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xad1019c540b260d81caf464db9ada371d354710c",
+    "base": "0xad1019c540b260d81caf464db9ada371d354710c",
+    "arbitrum-one": "0x89cf1902032a084f8aa5e00c37bf6bdf19838ecf",
+    "avalanche": "0xad1019c540b260d81caf464db9ada371d354710c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "fifth-third-bancorp-xstock",
+   "symbol": "fitbx",
+   "name": "Fifth Third Bancorp xStock",
+   "platforms": {
+    "arbitrum-one": "0x958454243c49831ef9d1e2d8e3837af75255c2c7",
+    "binance-smart-chain": "0x958454243c49831ef9d1e2d8e3837af75255c2c7",
+    "ethereum": "0x958454243c49831ef9d1e2d8e3837af75255c2c7",
+    "hyperevm": "0x958454243c49831ef9d1e2d8e3837af75255c2c7",
+    "ink": "0x958454243c49831ef9d1e2d8e3837af75255c2c7",
+    "optimistic-ethereum": "0x958454243c49831ef9d1e2d8e3837af75255c2c7",
+    "solana": "XsVsC5yPcJKdeuZDejjymo2KJTuE3zdXZoSVuTXA7qv",
+    "the-open-network": "EQBof-Hl9GmXS8K79cZRkXsDBXkVF1rT_9ZkaO09iUqFFi5w",
+    "x-layer": "0x958454243c49831ef9d1e2d8e3837af75255c2c7",
+    "mantle": "0x958454243c49831ef9d1e2d8e3837af75255c2c7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "fifth-third-bancorp-rstock",
+   "symbol": "rfitb",
+   "name": "Fifth Third Bancorp Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x71d4b513359dc3333267ed4e69b56ab7d2d087ad",
+    "morph-l2": "0x76ba80f7b0ae46350d34fe66a64a9f29c7a43a3e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-21T14:53:00Z"
+}

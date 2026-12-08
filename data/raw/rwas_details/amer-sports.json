@@ -1,0 +1,28 @@
+{
+ "id": "amer-sports",
+ "symbol": "as",
+ "name": "Amer Sports",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177877/thumb/finnhub_logo20260911-1-3zf0rn.png?1789121137",
+  "small": "https://coin-images.coingecko.com/coins/images/102177877/small/finnhub_logo20260911-1-3zf0rn.png?1789121137",
+  "large": "https://coin-images.coingecko.com/coins/images/102177877/large/finnhub_logo20260911-1-3zf0rn.png?1789121137"
+ },
+ "web_slug": "amer-sports",
+ "tokens": [
+  {
+   "id": "amer-sports-inc-rstock",
+   "symbol": "ras",
+   "name": "Amer Sports Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb0ee72312794809338879dc6581b42d3ec1ae9eb",
+    "morph-l2": "0x4067657c956dd3a436108ec8260c34beac5dd83e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-09-18T15:49:50Z"
+}

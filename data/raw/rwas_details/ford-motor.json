@@ -1,0 +1,90 @@
+{
+ "id": "ford-motor",
+ "symbol": "f",
+ "name": "Ford Motor",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71577/thumb/fon_160x160.webp?1768405022",
+  "small": "https://coin-images.coingecko.com/coins/images/71577/small/fon_160x160.webp?1768405022",
+  "large": "https://coin-images.coingecko.com/coins/images/71577/large/fon_160x160.webp?1768405022"
+ },
+ "web_slug": "ford-motor",
+ "tokens": [
+  {
+   "id": "ford-motor-robinhood-tokenized-stock",
+   "symbol": "f",
+   "name": "Ford Motor • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x25c288e6d899b9bc30160965ad9644c67e73be0c"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ford-motor-ondo-tokenized-stock",
+   "symbol": "fon",
+   "name": "Ford Motor (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf72936fa8afc808c99eb76e620a98ddc6a7a53d1",
+    "binance-smart-chain": "0xb1aba049c42b6fe811766eba61f51f11c57acc4b",
+    "solana": "5hT2o25X9tGXipwhLckaUdgnxrZ6Y8eiUwdhpLeondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ford-motor-dinari-tokenized-stock",
+   "symbol": "f",
+   "name": "Ford Motor (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x9ba08fa0428db35dde85d6c515184642c6301199",
+    "base": "0xb9c229a7aac1c67c7468baf37ef056a91d7df118",
+    "arbitrum-one": "0x7af89514dadd0a39b5e87f013b0f3fd2ed591c88",
+    "avalanche": "0x49cfef3288d81ae2ca4956bd90f881dc7f662c38"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "ford-motor-rstock",
+   "symbol": "rf",
+   "name": "Ford Motor Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdef683cfb6febc3b8ebc49d17cd1c93d0b1416b8",
+    "morph-l2": "0x4f9ac7c435f185566b1009b7d52f0e60bc26a466"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ford-motor-xstock",
+   "symbol": "fx",
+   "name": "Ford Motor xStock",
+   "platforms": {
+    "arbitrum-one": "0x1f0211620dd867245f3bfceb6b5ff8e0403877bf",
+    "binance-smart-chain": "0x1f0211620dd867245f3bfceb6b5ff8e0403877bf",
+    "ethereum": "0x1f0211620dd867245f3bfceb6b5ff8e0403877bf",
+    "hyperevm": "0x1f0211620dd867245f3bfceb6b5ff8e0403877bf",
+    "ink": "0x1f0211620dd867245f3bfceb6b5ff8e0403877bf",
+    "optimistic-ethereum": "0x1f0211620dd867245f3bfceb6b5ff8e0403877bf",
+    "solana": "XsBNJXGu68cBH5hgFxdqZkeh8cMQv32jeEtZtYTYvfS",
+    "the-open-network": "EQA3gIQ0sEFLM-d_UJ64LGzoUOg8GQb57aXXmj7d0xf5rqz4",
+    "x-layer": "0x1f0211620dd867245f3bfceb6b5ff8e0403877bf",
+    "mantle": "0x1f0211620dd867245f3bfceb6b5ff8e0403877bf"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

@@ -1,0 +1,119 @@
+{
+ "id": "arm-holdings-plc",
+ "symbol": "arm",
+ "name": "Arm Holdings plc",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68572/thumb/armon_160x160.png?1756106342",
+  "small": "https://coin-images.coingecko.com/coins/images/68572/small/armon_160x160.png?1756106342",
+  "large": "https://coin-images.coingecko.com/coins/images/68572/large/armon_160x160.png?1756106342"
+ },
+ "web_slug": "arm-holdings-plc",
+ "tokens": [
+  {
+   "id": "arm-holdings-plc-ondo-tokenized-stock",
+   "symbol": "armon",
+   "name": "Arm Holdings plc (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x5bf1b2a808598c0ef4af1673a5457d86fe6d7b3d",
+    "binance-smart-chain": "0x527c6436e1eaa4f2065cde4090f798cb5d031dd6",
+    "solana": "15SsCZqCsM9fZGhTmP4rdJTPT9WGZKazDSsgeQ8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "arm-bstocks-tokenized-stock",
+   "symbol": "armb",
+   "name": "Arm (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xd42a79ebb7f527f40faecd196ffb47ad5e8d6f8c"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "arm-holdings-rstock",
+   "symbol": "rarm",
+   "name": "Arm Holdings plc Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x98b41a04a1eaeed0c4bfac33e23777e7dd1df9ce",
+    "morph-l2": "0x8a1cb8fbc5f34da35d3c006d308c1fe010abaa9f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "arm-holdings-plc-coinbase-tokenized-stock",
+   "symbol": "armc",
+   "name": "Arm Holdings plc (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000026215d755356e5043f"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "arm-holdings-dinari-tokenized-stock",
+   "symbol": "arm",
+   "name": "Arm Holdings (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xa2d43e3398ecf6a7a32ff50a49e0096ea122ec4b",
+    "base": "0x89cb2f89117f109a41dda05bfaea2a02f65e542b",
+    "arbitrum-one": "0x67bad479f77488f0f427584e267e66086a7da43a",
+    "avalanche": "0x54e768f72a6492130b39ed120504c60e608bffad"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "arm-holdings-astock",
+   "symbol": "aarm",
+   "name": "Arm Holdings aStock",
+   "platforms": {
+    "arbitrum-one": "0x37bb22af99a6c2b23cfc2ea0ccb7151752a0fd5a",
+    "monad": "0x37bb22af99a6c2b23cfc2ea0ccb7151752a0fd5a",
+    "ethereum": "0x37bb22af99a6c2b23cfc2ea0ccb7151752a0fd5a",
+    "base": "0x37bb22af99a6c2b23cfc2ea0ccb7151752a0fd5a",
+    "robinhood": "0x37bb22af99a6c2b23cfc2ea0ccb7151752a0fd5a",
+    "binance-smart-chain": "0x37bb22af99a6c2b23cfc2ea0ccb7151752a0fd5a"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "arm-xstock",
+   "symbol": "armx",
+   "name": "ARM xStock",
+   "platforms": {
+    "arbitrum-one": "0xd15140134a81d3718c87a2d5c17145d324d874a6",
+    "binance-smart-chain": "0xd15140134a81d3718c87a2d5c17145d324d874a6",
+    "ethereum": "0xd15140134a81d3718c87a2d5c17145d324d874a6",
+    "hyperevm": "0xd15140134a81d3718c87a2d5c17145d324d874a6",
+    "ink": "0xd15140134a81d3718c87a2d5c17145d324d874a6",
+    "optimistic-ethereum": "0xd15140134a81d3718c87a2d5c17145d324d874a6",
+    "solana": "XswUFSYE5CWsZM3X3yo6e2pZvxcAzx912DonGvgUFka",
+    "the-open-network": "EQDk35G7Z81FiKyknn_V6V0lX0oxCBEp-o5h25kT2zyoZ3wH",
+    "x-layer": "0xd15140134a81d3718c87a2d5c17145d324d874a6",
+    "mantle": "0xd15140134a81d3718c87a2d5c17145d324d874a6"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

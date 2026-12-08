@@ -1,0 +1,48 @@
+{
+ "id": "energy-fuels",
+ "symbol": "uuuu",
+ "name": "Energy Fuels",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173869/thumb/uuuuon_160x160.png?1781494377",
+  "small": "https://coin-images.coingecko.com/coins/images/102173869/small/uuuuon_160x160.png?1781494377",
+  "large": "https://coin-images.coingecko.com/coins/images/102173869/large/uuuuon_160x160.png?1781494377"
+ },
+ "web_slug": "energy-fuels",
+ "tokens": [
+  {
+   "id": "energy-fuels-ondo-tokenized",
+   "symbol": "uuuuon",
+   "name": "Energy Fuels (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf14d47aed45e16bf1f6e06904ac7f852fce6cdf4",
+    "binance-smart-chain": "0xd2c06fef2ca2375a9c7ceb4abca9dbc2ab6af981",
+    "solana": "ey16y4Bk92zmPSvbRznuv3RioAXbVreBkQxrKGDondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "energy-fuels-inc-xstock",
+   "symbol": "uuuux",
+   "name": "Energy Fuels Inc. xStock",
+   "platforms": {
+    "binance-smart-chain": "0xed579847e45b0c48cfd608da829073b2f7e65cf0",
+    "ethereum": "0xed579847e45b0c48cfd608da829073b2f7e65cf0",
+    "ink": "0xed579847e45b0c48cfd608da829073b2f7e65cf0",
+    "optimistic-ethereum": "0xed579847e45b0c48cfd608da829073b2f7e65cf0",
+    "solana": "XsYHvpLWfTfqdLkPbCc4eUT21eH521BRTXBypgzpEDH",
+    "the-open-network": "EQA_2niMrwSKH18g-4HZOt9rLPWY8U3zbOInA_6Bxodk-AvE",
+    "x-layer": "0xed579847e45b0c48cfd608da829073b2f7e65cf0",
+    "mantle": "0xed579847e45b0c48cfd608da829073b2f7e65cf0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T19:32:40Z"
+}

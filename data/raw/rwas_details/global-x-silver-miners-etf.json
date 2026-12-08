@@ -1,0 +1,29 @@
+{
+ "id": "global-x-silver-miners-etf",
+ "symbol": "sil",
+ "name": "Global X Silver Miners ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173859/thumb/silon_160x160.png?1781494663",
+  "small": "https://coin-images.coingecko.com/coins/images/102173859/small/silon_160x160.png?1781494663",
+  "large": "https://coin-images.coingecko.com/coins/images/102173859/large/silon_160x160.png?1781494663"
+ },
+ "web_slug": "global-x-silver-miners-etf",
+ "tokens": [
+  {
+   "id": "global-x-silver-miners-etf-ondo-tokenized",
+   "symbol": "silon",
+   "name": "Global X Silver Miners ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x603e505799511155a9216d37cf9e051171240b4c",
+    "binance-smart-chain": "0x6a4c1b7aa18638fac4c8e0d1961405e27c25baf1",
+    "solana": "uiSLmtLdqxtbQq5gkwYBvBrZpnSNXZn8h6sjLsDondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

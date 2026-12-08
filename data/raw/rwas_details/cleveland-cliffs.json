@@ -1,0 +1,29 @@
+{
+ "id": "cleveland-cliffs",
+ "symbol": "clf",
+ "name": "Cleveland-Cliffs",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173876/thumb/clfon_160x160.png?1781494397",
+  "small": "https://coin-images.coingecko.com/coins/images/102173876/small/clfon_160x160.png?1781494397",
+  "large": "https://coin-images.coingecko.com/coins/images/102173876/large/clfon_160x160.png?1781494397"
+ },
+ "web_slug": "cleveland-cliffs",
+ "tokens": [
+  {
+   "id": "cleveland-cliffs-ondo-tokenized",
+   "symbol": "clfon",
+   "name": "Cleveland-Cliffs (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa95837130bcbc0ad99e188e22f674e4ec6925be2",
+    "binance-smart-chain": "0xac38a6608868e2f487d7993ea7339c69e5ab077b",
+    "solana": "fTuoE9pWbVK7EUpUEENBn8Vu226T7kF3YJBTRLPondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:50:30Z"
+}

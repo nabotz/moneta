@@ -1,0 +1,40 @@
+{
+ "id": "securitize",
+ "symbol": "secz",
+ "name": "Securitize",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174282/thumb/secz_logo.png?1782923675",
+  "small": "https://coin-images.coingecko.com/coins/images/102174282/small/secz_logo.png?1782923675",
+  "large": "https://coin-images.coingecko.com/coins/images/102174282/large/secz_logo.png?1782923675"
+ },
+ "web_slug": "securitize",
+ "tokens": [
+  {
+   "id": "securitize-corp",
+   "symbol": "secz",
+   "name": "Securitize",
+   "platforms": {
+    "avalanche": "0x5954ff4099ac47c4d6d098a9216f3278bb8c9506",
+    "solana": "5VzwKkvynPJzcgwhBe7ESEyNgqMbo15yBu7Sehssd9ED"
+   },
+   "issuer_details": {
+    "id": "securitize-ecosystem",
+    "name": "Securitize"
+   }
+  },
+  {
+   "id": "securitize-bstocks-tokenized-stock",
+   "symbol": "seczb",
+   "name": "Securitize (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x32c980f38907ace4fac643c3765d9b32842af60f"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

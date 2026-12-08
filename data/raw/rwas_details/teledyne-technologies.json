@@ -1,0 +1,48 @@
+{
+ "id": "teledyne-technologies",
+ "symbol": "tdy",
+ "name": "Teledyne Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177648/thumb/finnhub_logo20260911-1-x8ki4l.png?1789120438",
+  "small": "https://coin-images.coingecko.com/coins/images/102177648/small/finnhub_logo20260911-1-x8ki4l.png?1789120438",
+  "large": "https://coin-images.coingecko.com/coins/images/102177648/large/finnhub_logo20260911-1-x8ki4l.png?1789120438"
+ },
+ "web_slug": "teledyne-technologies",
+ "tokens": [
+  {
+   "id": "teledyne-technologies-inc-rstock",
+   "symbol": "rtdy",
+   "name": "Teledyne Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3561999c27fa46c8e3d606e9bdb75fb871476ac7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "teledyne-technologies-xstock",
+   "symbol": "tdyx",
+   "name": "Teledyne Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0x709635064d28bbabf37079f012529b8d239848c4",
+    "binance-smart-chain": "0x709635064d28bbabf37079f012529b8d239848c4",
+    "ethereum": "0x709635064d28bbabf37079f012529b8d239848c4",
+    "hyperevm": "0x709635064d28bbabf37079f012529b8d239848c4",
+    "ink": "0x709635064d28bbabf37079f012529b8d239848c4",
+    "optimistic-ethereum": "0x709635064d28bbabf37079f012529b8d239848c4",
+    "solana": "XsBKXQehs7BBCZ8YbJ8X5B37BE1ymf9KyMJwbj6Jpoy",
+    "the-open-network": "EQB0xsCp5a0lBmNhaFPsyaXAhyGE3wt4Rmqwq1HWG8jMwNxh",
+    "x-layer": "0x709635064d28bbabf37079f012529b8d239848c4",
+    "mantle": "0x709635064d28bbabf37079f012529b8d239848c4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-30T14:48:30Z"
+}

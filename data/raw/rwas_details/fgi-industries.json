@@ -1,0 +1,27 @@
+{
+ "id": "fgi-industries",
+ "symbol": "fgi",
+ "name": "FGI Industries",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178262/thumb/FGI.png?1789229573",
+  "small": "https://coin-images.coingecko.com/coins/images/102178262/small/FGI.png?1789229573",
+  "large": "https://coin-images.coingecko.com/coins/images/102178262/large/FGI.png?1789229573"
+ },
+ "web_slug": "fgi-industries",
+ "tokens": [
+  {
+   "id": "fgi-industries-st0x-tokenized-stock",
+   "symbol": "wtfgi",
+   "name": "FGI Industries (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0x6aed8b1acfb04f4e0e6db580f12ff41438a394e5"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:40Z"
+}

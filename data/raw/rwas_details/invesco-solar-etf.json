@@ -1,0 +1,28 @@
+{
+ "id": "invesco-solar-etf",
+ "symbol": "tan",
+ "name": "Invesco Solar ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177178/thumb/f24c46d247c5931034f1f21e46a822f8.png?1789117069",
+  "small": "https://coin-images.coingecko.com/coins/images/102177178/small/f24c46d247c5931034f1f21e46a822f8.png?1789117069",
+  "large": "https://coin-images.coingecko.com/coins/images/102177178/large/f24c46d247c5931034f1f21e46a822f8.png?1789117069"
+ },
+ "web_slug": "invesco-solar-etf",
+ "tokens": [
+  {
+   "id": "invesco-solar-etf-rstock",
+   "symbol": "rtan",
+   "name": "Invesco Solar ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc06571300bb15630cbccb623510697a9ec743eb2",
+    "morph-l2": "0xf378592a6a73dd2d7be770639b0ac7a6effc0f74"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-19T17:22:50Z"
+}

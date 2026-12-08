@@ -1,0 +1,49 @@
+{
+ "id": "liberty-media",
+ "symbol": "fwonk",
+ "name": "Liberty Media",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177834/thumb/finnhub_logo20260911-1-v2hwvx.png?1789121005",
+  "small": "https://coin-images.coingecko.com/coins/images/102177834/small/finnhub_logo20260911-1-v2hwvx.png?1789121005",
+  "large": "https://coin-images.coingecko.com/coins/images/102177834/large/finnhub_logo20260911-1-v2hwvx.png?1789121005"
+ },
+ "web_slug": "liberty-media",
+ "tokens": [
+  {
+   "id": "formula-one-group-liberty-media-rstock",
+   "symbol": "rfwonk",
+   "name": "Liberty Media Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe0a7f421bb01ac23bf13ef3b41443fffadf9d6fc",
+    "morph-l2": "0xe4ae353512829d7b9c1911070d79867561f6042d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "liberty-media-xstock",
+   "symbol": "fwonkx",
+   "name": "Liberty Media xStock",
+   "platforms": {
+    "arbitrum-one": "0xf3d04bc45c5ef090b46cabe374ae73c45b70b415",
+    "binance-smart-chain": "0xf3d04bc45c5ef090b46cabe374ae73c45b70b415",
+    "ethereum": "0xf3d04bc45c5ef090b46cabe374ae73c45b70b415",
+    "hyperevm": "0xf3d04bc45c5ef090b46cabe374ae73c45b70b415",
+    "ink": "0xf3d04bc45c5ef090b46cabe374ae73c45b70b415",
+    "optimistic-ethereum": "0xf3d04bc45c5ef090b46cabe374ae73c45b70b415",
+    "solana": "XsDum7DWP825ChLAhSN5NYBpoCUsHJJdRKTPseA9VxR",
+    "the-open-network": "EQB8lZIib4nxj-7VBoc3lV__kR9iStgZjIlGuqVFxP5qqpf_",
+    "x-layer": "0xf3d04bc45c5ef090b46cabe374ae73c45b70b415",
+    "mantle": "0xf3d04bc45c5ef090b46cabe374ae73c45b70b415"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:30Z"
+}

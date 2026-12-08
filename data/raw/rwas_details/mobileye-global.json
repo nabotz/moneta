@@ -1,0 +1,29 @@
+{
+ "id": "mobileye-global",
+ "symbol": "mbly",
+ "name": "Mobileye Global",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173805/thumb/mblyon_160x160.png?1781494354",
+  "small": "https://coin-images.coingecko.com/coins/images/102173805/small/mblyon_160x160.png?1781494354",
+  "large": "https://coin-images.coingecko.com/coins/images/102173805/large/mblyon_160x160.png?1781494354"
+ },
+ "web_slug": "mobileye-global",
+ "tokens": [
+  {
+   "id": "mobileye-global-ondo-tokenized",
+   "symbol": "mblyon",
+   "name": "Mobileye Global (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc4fa11ed5141195ccba19180628fa5091f53790b",
+    "binance-smart-chain": "0xcc977b493f52b4b6b6a0c3594530f2baee565e96",
+    "solana": "eCSPcjdpdKL1546PU3RM6BXkebuKn8iH4iuMcTBondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "unity-software",
+ "symbol": "u",
+ "name": "Unity Software",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177124/thumb/1d997125da0d5a0fbafea349e2067c72.png?1789116904",
+  "small": "https://coin-images.coingecko.com/coins/images/102177124/small/1d997125da0d5a0fbafea349e2067c72.png?1789116904",
+  "large": "https://coin-images.coingecko.com/coins/images/102177124/large/1d997125da0d5a0fbafea349e2067c72.png?1789116904"
+ },
+ "web_slug": "unity-software",
+ "tokens": [
+  {
+   "id": "unity-software-rstock",
+   "symbol": "ru",
+   "name": "Unity Software Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5cc7f889f46064153f2ec9d145488d86b5f1cce4",
+    "morph-l2": "0xaf5748a0fa352242c4b49a7fd4e8e7bd5fe2544f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "unity-software-xstock",
+   "symbol": "ux",
+   "name": "Unity Software xStock",
+   "platforms": {
+    "arbitrum-one": "0x1a65a334918c39c00e5ad99ebe936c1bd681d95e",
+    "binance-smart-chain": "0x1a65a334918c39c00e5ad99ebe936c1bd681d95e",
+    "ethereum": "0x1a65a334918c39c00e5ad99ebe936c1bd681d95e",
+    "hyperevm": "0x1a65a334918c39c00e5ad99ebe936c1bd681d95e",
+    "ink": "0x1a65a334918c39c00e5ad99ebe936c1bd681d95e",
+    "mantle": "0x1a65a334918c39c00e5ad99ebe936c1bd681d95e",
+    "optimistic-ethereum": "0x1a65a334918c39c00e5ad99ebe936c1bd681d95e",
+    "solana": "XsZygGhZ5GWq1TMrbBAibrH5Par33cKxrtZAuTQ9r9o",
+    "the-open-network": "EQBtnzAFQ2ZsUh-dTG_wPbKA6ZJ6BO73hCUBTfaN4BNbOZc7",
+    "x-layer": "0x1a65a334918c39c00e5ad99ebe936c1bd681d95e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "unity-software-inc-coinbase-tokenized-stock",
+   "symbol": "uc",
+   "name": "Unity Software Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000902f48cba1f39149f7"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T05:42:10Z"
+}

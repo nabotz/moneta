@@ -1,0 +1,48 @@
+{
+ "id": "casey-s-general-stores",
+ "symbol": "casy",
+ "name": "Casey's General Stores",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177654/thumb/finnhub_logo20260911-1-ca1xgj.png?1789120456",
+  "small": "https://coin-images.coingecko.com/coins/images/102177654/small/finnhub_logo20260911-1-ca1xgj.png?1789120456",
+  "large": "https://coin-images.coingecko.com/coins/images/102177654/large/finnhub_logo20260911-1-ca1xgj.png?1789120456"
+ },
+ "web_slug": "casey-s-general-stores",
+ "tokens": [
+  {
+   "id": "casey-s-general-stores-inc-rstock",
+   "symbol": "rcasy",
+   "name": "Casey's General Stores Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa634a385304618588817b9819680f025096b8043"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "casey-s-general-stores-xstock",
+   "symbol": "casyx",
+   "name": "Casey's General Stores xStock",
+   "platforms": {
+    "arbitrum-one": "0xeed0831daaf44eec5fa82b067f1828f23a996024",
+    "binance-smart-chain": "0xeed0831daaf44eec5fa82b067f1828f23a996024",
+    "ethereum": "0xeed0831daaf44eec5fa82b067f1828f23a996024",
+    "hyperevm": "0xeed0831daaf44eec5fa82b067f1828f23a996024",
+    "ink": "0xeed0831daaf44eec5fa82b067f1828f23a996024",
+    "optimistic-ethereum": "0xeed0831daaf44eec5fa82b067f1828f23a996024",
+    "solana": "XsDBYWqoxayY5cqFWs6jNJn4wv5vbP3RkTNqceEQRGW",
+    "the-open-network": "EQCkCb_0tsQP8Z0sUpuaN-D9H-L9_88IwpAtWiccoc5mGfhC",
+    "x-layer": "0xeed0831daaf44eec5fa82b067f1828f23a996024",
+    "mantle": "0xeed0831daaf44eec5fa82b067f1828f23a996024"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T15:33:10Z"
+}

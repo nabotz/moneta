@@ -1,0 +1,105 @@
+{
+ "id": "global-x-uranium-etf",
+ "symbol": "ura",
+ "name": "Global X Uranium ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172414/thumb/uraon_160x160.png?1773392907",
+  "small": "https://coin-images.coingecko.com/coins/images/102172414/small/uraon_160x160.png?1773392907",
+  "large": "https://coin-images.coingecko.com/coins/images/102172414/large/uraon_160x160.png?1773392907"
+ },
+ "web_slug": "global-x-uranium-etf",
+ "tokens": [
+  {
+   "id": "global-x-uranium-etf-ondo-tokenized",
+   "symbol": "uraon",
+   "name": "Global X Uranium ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf98ec282300892b3518b5cb996012b18d9b7d435",
+    "binance-smart-chain": "0xc7806943663158d68740a14ab0b270bd60bde87d",
+    "solana": "EvzskrQ3vUUkiMGG1DzfSDyG6H2WCMy3v9G8fzzondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "global-x-uranium-etf-xstock",
+   "symbol": "urax",
+   "name": "Global X Uranium ETF xStock",
+   "platforms": {
+    "binance-smart-chain": "0x0e6607ab45d2ca779068cd6d9426c409773969fd",
+    "ethereum": "0x0e6607ab45d2ca779068cd6d9426c409773969fd",
+    "ink": "0x0e6607ab45d2ca779068cd6d9426c409773969fd",
+    "optimistic-ethereum": "0x0e6607ab45d2ca779068cd6d9426c409773969fd",
+    "solana": "Xsq9sEQjYiUTSZ55RrbHAzVfz8HotwFGrqgxkgiv4LB",
+    "the-open-network": "EQBifxDnR1gMDKyTdLJ6lRqmd0vXaKF2pG79nW5Ek-U1YUVe",
+    "x-layer": "0x0e6607ab45d2ca779068cd6d9426c409773969fd",
+    "mantle": "0x0e6607ab45d2ca779068cd6d9426c409773969fd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "global-x-uranium-etf-backpack-securities",
+   "symbol": "ura",
+   "name": "Global X Uranium ETF (Backpack Securities)",
+   "platforms": {
+    "solana": "URARfsinxCRw4JpvQhuT4CxavdZXZEMjv9ZwWmWpwag"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "global-x-uranium-etf-rstock",
+   "symbol": "rura",
+   "name": "Global X Uranium ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x85a46658ec7a09f1626651ca469d387935621a0e",
+    "morph-l2": "0x5b5c40653b280c380fee2bc7fa40e15262749e5e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "global-x-uranium-etf-dinari-tokenized-etf",
+   "symbol": "ura",
+   "name": "Global X Uranium ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x704dffb5165fbde372db380add0fc856eaff1311",
+    "base": "0x1f3d3a7aae7a27b09a033aa2a037bec092444090",
+    "arbitrum-one": "0x89893a1fc2335a5af6d497e646265a2f3abe2e09",
+    "avalanche": "0x704dffb5165fbde372db380add0fc856eaff1311"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "global-x-uranium-astock",
+   "symbol": "aura",
+   "name": "Global X Uranium aStock",
+   "platforms": {
+    "arbitrum-one": "0x7e952b8c28d855804c7fe8d64ecac30ace16c4da",
+    "monad": "0x7e952b8c28d855804c7fe8d64ecac30ace16c4da",
+    "ethereum": "0x7e952b8c28d855804c7fe8d64ecac30ace16c4da",
+    "base": "0x7e952b8c28d855804c7fe8d64ecac30ace16c4da",
+    "robinhood": "0x7e952b8c28d855804c7fe8d64ecac30ace16c4da",
+    "binance-smart-chain": "0x7e952b8c28d855804c7fe8d64ecac30ace16c4da"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

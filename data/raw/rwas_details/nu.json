@@ -1,0 +1,52 @@
+{
+ "id": "nu",
+ "symbol": "nu",
+ "name": "Nu",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177480/thumb/NU.png?1789118057",
+  "small": "https://coin-images.coingecko.com/coins/images/102177480/small/NU.png?1789118057",
+  "large": "https://coin-images.coingecko.com/coins/images/102177480/large/NU.png?1789118057"
+ },
+ "web_slug": "nu",
+ "tokens": [
+  {
+   "id": "nu-robinhood-tokenized-stock",
+   "symbol": "nu",
+   "name": "Nu • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x408c14038a04f7bd235329e26d2bf569ee20e250"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "nu-holdings-rstock",
+   "symbol": "rnu",
+   "name": "Nu Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6afcbc3b313869e47e0a943153dbf40e88426b4e",
+    "morph-l2": "0xa178b1b9b7bac84caadd1adf0b54112e73dc96c2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "nu-holdings-bstocks-tokenized-stock",
+   "symbol": "nub",
+   "name": "Nu Holdings (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x3cf7b2b634bac8c5e977e1576d79ea667e62f31c"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

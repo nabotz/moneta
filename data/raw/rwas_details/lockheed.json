@@ -1,0 +1,102 @@
+{
+ "id": "lockheed",
+ "symbol": "lmt",
+ "name": "Lockheed",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178277/thumb/lmt.png?1789233645",
+  "small": "https://coin-images.coingecko.com/coins/images/102178277/small/lmt.png?1789233645",
+  "large": "https://coin-images.coingecko.com/coins/images/102178277/large/lmt.png?1789233645"
+ },
+ "web_slug": "lockheed",
+ "tokens": [
+  {
+   "id": "lockheed-martin-backpack-securities",
+   "symbol": "lmt",
+   "name": "Lockheed Martin (Backpack Securities)",
+   "platforms": {
+    "solana": "LMT3i1BHgixFqPUgcyteJhnEz2dpy9i3cYy4pi9BoeV"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "lockheed-ondo-tokenized-stock",
+   "symbol": "lmton",
+   "name": "Lockheed (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x691b126cf619707ed5d16cab1b27c000aa8de300",
+    "binance-smart-chain": "0xd09f7b75b9659b864c6f82bb00ff096f9d277998",
+    "solana": "EoReHwUnGGekbXFHLj5rbCVKiwWqu32GrETMfw4ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "lockheed-martin-corp-robinhood-token",
+   "symbol": "lmt",
+   "name": "Lockheed Martin Corp. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x329fcaceb9ad6f9580dd5f643fed0646900d043c"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "lockheed-martin-rstock",
+   "symbol": "rlmt",
+   "name": "Lockheed Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x90f35e808c6357c6ba3c6c08e34be5edc62f6a84",
+    "morph-l2": "0xd5eb4c6e795144468c746ebdf6ebf4a32c5128b7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "lockheed-martin-dinari-tokenized-stock",
+   "symbol": "lmt",
+   "name": "Lockheed Martin (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4989436ac5e1fa6a34d8b071cd7aa14a84ba4918",
+    "base": "0x8ca24504bf93d595b08d7336f0ec57305e57e9d2",
+    "arbitrum-one": "0x893ff58cd1e34eac0c8ce4fa92b30adee4e14986",
+    "avalanche": "0xfb2a3409f442638e6e0f4e7f88bcbcdd48659261"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "lockheed-martin-xstock",
+   "symbol": "lmtx",
+   "name": "Lockheed Martin xStock",
+   "platforms": {
+    "arbitrum-one": "0xbf3735196a77b62d0d9a52e2d3a70f667f76315a",
+    "binance-smart-chain": "0xbf3735196a77b62d0d9a52e2d3a70f667f76315a",
+    "ethereum": "0xbf3735196a77b62d0d9a52e2d3a70f667f76315a",
+    "hyperevm": "0xbf3735196a77b62d0d9a52e2d3a70f667f76315a",
+    "ink": "0xbf3735196a77b62d0d9a52e2d3a70f667f76315a",
+    "optimistic-ethereum": "0xbf3735196a77b62d0d9a52e2d3a70f667f76315a",
+    "solana": "XssULacY8D3z3a8HoQuLid8wdJHcZLGpSST9MkNFzox",
+    "the-open-network": "EQAnraxPoZonqIx5ttEDYKwtity53M_2RPsShfIvy49qXRb4",
+    "x-layer": "0xbf3735196a77b62d0d9a52e2d3a70f667f76315a",
+    "mantle": "0xbf3735196a77b62d0d9a52e2d3a70f667f76315a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

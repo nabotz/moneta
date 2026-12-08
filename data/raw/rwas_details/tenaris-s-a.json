@@ -1,0 +1,28 @@
+{
+ "id": "tenaris-s-a",
+ "symbol": "ts",
+ "name": "Tenaris S.A.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177819/thumb/finnhub_logo20260911-1-dykkiv.png?1789120958",
+  "small": "https://coin-images.coingecko.com/coins/images/102177819/small/finnhub_logo20260911-1-dykkiv.png?1789120958",
+  "large": "https://coin-images.coingecko.com/coins/images/102177819/large/finnhub_logo20260911-1-dykkiv.png?1789120958"
+ },
+ "web_slug": "tenaris-s-a",
+ "tokens": [
+  {
+   "id": "tenaris-s-a-rstock",
+   "symbol": "rts",
+   "name": "Tenaris S.A. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4c93e6a4fdbe1a218dd28c06d8957a55b9b9c903",
+    "morph-l2": "0x0e913e65402f45df7dd2a90da20a6c101b22df93"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T20:54:30Z"
+}

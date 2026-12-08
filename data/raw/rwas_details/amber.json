@@ -1,0 +1,30 @@
+{
+ "id": "amber",
+ "symbol": "ambr",
+ "name": "Amber",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/66917/thumb/amber.png?1754983963",
+  "small": "https://coin-images.coingecko.com/coins/images/66917/small/amber.png?1754983963",
+  "large": "https://coin-images.coingecko.com/coins/images/66917/large/amber.png?1754983963"
+ },
+ "web_slug": "amber",
+ "tokens": [
+  {
+   "id": "amber-xstock",
+   "symbol": "ambrx",
+   "name": "Amber xStock",
+   "platforms": {
+    "solana": "XsaQTCgebC2KPbf27KUhdv5JFvHhQ4GDAPURwrEhAzb",
+    "ethereum": "0x2f9a35ab5ddfbc49927bfdeab98a86c53dc6e763",
+    "binance-smart-chain": "0x2f9a35ab5ddfbc49927bfdeab98a86c53dc6e763",
+    "arbitrum-one": "0x2f9a35ab5ddfbc49927bfdeab98a86c53dc6e763"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:40Z"
+}

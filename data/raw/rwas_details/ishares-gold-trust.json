@@ -1,0 +1,70 @@
+{
+ "id": "ishares-gold-trust",
+ "symbol": "iau",
+ "name": "iShares Gold Trust",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68653/thumb/iauon_160x160.png?1756156321",
+  "small": "https://coin-images.coingecko.com/coins/images/68653/small/iauon_160x160.png?1756156321",
+  "large": "https://coin-images.coingecko.com/coins/images/68653/large/iauon_160x160.png?1756156321"
+ },
+ "web_slug": "ishares-gold-trust",
+ "tokens": [
+  {
+   "id": "ishares-gold-trust-ondo-tokenized-stock",
+   "symbol": "iauon",
+   "name": "iShares Gold Trust (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4f0ca3df1c2e6b943cf82e649d576ffe7b2fabcf",
+    "binance-smart-chain": "0xcb2a0f46f67dc4c58a316f1c008edef5c2311795",
+    "hyperevm": "0x83b01ac9e2d1632a70dd1c813c5b8edf29cd707f",
+    "solana": "M77ZvkZ8zW5udRbuJCbuwSwavRa7bGAZYMTwru8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-gold-trust-dinari-tokenized-etf",
+   "symbol": "iau",
+   "name": "iShares Gold Trust (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x4be7aeda82870609cd934babc3a11b886b8cdb02",
+    "base": "0xe6cf0d54079bfb0e441c1ef37e69a234e9e4e4c0",
+    "arbitrum-one": "0x39bce681d72720f80424914800a78c63fdfaf645",
+    "avalanche": "0xb7b378265c9e271659c87f513eba2e5f215b7eb2"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "ishares-gold-trust-rstock",
+   "symbol": "riau",
+   "name": "iShares Gold Trust Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1dab8b1223c084ce133c5d7236e3e8dae9f11cdf",
+    "morph-l2": "0x2b0bc6fbc3bf1bb654353b06ca4c41b4c5f588be"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ishares-gold-trust-st0x-tokenized-etf",
+   "symbol": "wtiau",
+   "name": "iShares Gold Trust (ST0x Tokenized ETF)",
+   "platforms": {
+    "base": "0x1e46d7efef64a833afb1cd49299a7ad5b439f4d8"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

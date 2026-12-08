@@ -1,0 +1,43 @@
+{
+ "id": "ishares-core-s-p-500-etf",
+ "symbol": "ivv",
+ "name": "iShares Core S&P 500 ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68650/thumb/ivvon_160x160.png?1756156270",
+  "small": "https://coin-images.coingecko.com/coins/images/68650/small/ivvon_160x160.png?1756156270",
+  "large": "https://coin-images.coingecko.com/coins/images/68650/large/ivvon_160x160.png?1756156270"
+ },
+ "web_slug": "ishares-core-s-p-500-etf",
+ "tokens": [
+  {
+   "id": "ishares-core-s-p-500-etf-ondo-tokenized-etf",
+   "symbol": "ivvon",
+   "name": "iShares Core S&P 500 ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x62ca254a363dc3c748e7e955c20447ab5bf06ff7",
+    "binance-smart-chain": "0x1104eb7e85e25eb45f88e638b0c27a06c1a91cb2",
+    "hyperevm": "0xad26b6048cc3682f67fe4c829b7ac99dbf95920e",
+    "solana": "CqW2pd6dCPG9xKZfAsTovzDsMmAGKJSDBNcwM96ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-core-s-p-500-etf-rstock",
+   "symbol": "rivv",
+   "name": "iShares Core S&P 500 ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5445092d714e7fd33a2f3de490365af65af79df7",
+    "morph-l2": "0x9743c566f9e207a51ae443aaf3e9344f63006ebc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

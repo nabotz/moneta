@@ -1,0 +1,54 @@
+{
+ "id": "li-auto",
+ "symbol": "li",
+ "name": "Li Auto",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71439/thumb/lion_160x160.png?1767889433",
+  "small": "https://coin-images.coingecko.com/coins/images/71439/small/lion_160x160.png?1767889433",
+  "large": "https://coin-images.coingecko.com/coins/images/71439/large/lion_160x160.png?1767889433"
+ },
+ "web_slug": "li-auto",
+ "tokens": [
+  {
+   "id": "li-auto-ondo-tokenized",
+   "symbol": "lion",
+   "name": "Li Auto (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb6e362a39db703f0f7cf582c9fc043a51624e53d",
+    "binance-smart-chain": "0x9810beac9af3c30d14cfb61cdd557e160f60fd50",
+    "solana": "v12TwfofSbvVqQ5N5KGG4d3J8rtEi4BjGfn2apyondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "li-auto-rstock",
+   "symbol": "rli",
+   "name": "Li Auto Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x29b4234a5c61dcd5f923223cd44241a38a95f36f",
+    "morph-l2": "0x78c87ca7fc71418cef393b975cd04cb3a2c98f74"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "li-auto-inc-coinbase-tokenized-stock",
+   "symbol": "lic",
+   "name": "Li Auto Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000d61efd9f54a23ef9eb"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

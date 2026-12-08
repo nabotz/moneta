@@ -1,0 +1,62 @@
+{
+ "id": "mks-inc",
+ "symbol": "mksi",
+ "name": "MKS",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173757/thumb/mksion_160x160.png?1781494217",
+  "small": "https://coin-images.coingecko.com/coins/images/102173757/small/mksion_160x160.png?1781494217",
+  "large": "https://coin-images.coingecko.com/coins/images/102173757/large/mksion_160x160.png?1781494217"
+ },
+ "web_slug": "mks-inc",
+ "tokens": [
+  {
+   "id": "mks-inc-ondo-tokenized",
+   "symbol": "mksion",
+   "name": "MKS Inc. (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xdc4f9c9caa96046816255bc6c10fd6433863128e",
+    "binance-smart-chain": "0xd41699aa1bfc1c5f172c27f387372bd30717a5db",
+    "solana": "ZNkQTVtc4WRMQfVCC23PmwYX41577tPcvs2AiXAondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "mks-inc-rstock",
+   "symbol": "rmksi",
+   "name": "MKS Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4ed2543325adfe1372f397dc94b689ebc6eeaf37"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mks-xstock",
+   "symbol": "mksix",
+   "name": "MKS xStock",
+   "platforms": {
+    "arbitrum-one": "0xed78e87be099a1adf584ba5e41576786b1b490af",
+    "binance-smart-chain": "0xed78e87be099a1adf584ba5e41576786b1b490af",
+    "ethereum": "0xed78e87be099a1adf584ba5e41576786b1b490af",
+    "hyperevm": "0xed78e87be099a1adf584ba5e41576786b1b490af",
+    "ink": "0xed78e87be099a1adf584ba5e41576786b1b490af",
+    "optimistic-ethereum": "0xed78e87be099a1adf584ba5e41576786b1b490af",
+    "solana": "XsVDmkYEQ3wwLkXKdkRmic3HroSbReejAcnY9eNmrRW",
+    "the-open-network": "EQD8dHIooeU2XhIHGRQxRXQZ9oZp3_xo39BWEcn05M33g8tH",
+    "x-layer": "0xed78e87be099a1adf584ba5e41576786b1b490af",
+    "mantle": "0xed78e87be099a1adf584ba5e41576786b1b490af"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T15:10:20Z"
+}

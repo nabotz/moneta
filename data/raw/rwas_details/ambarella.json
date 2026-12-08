@@ -1,0 +1,27 @@
+{
+ "id": "ambarella",
+ "symbol": "amba",
+ "name": "Ambarella",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175456/thumb/AMBA.png?1786367575",
+  "small": "https://coin-images.coingecko.com/coins/images/102175456/small/AMBA.png?1786367575",
+  "large": "https://coin-images.coingecko.com/coins/images/102175456/large/AMBA.png?1786367575"
+ },
+ "web_slug": "ambarella",
+ "tokens": [
+  {
+   "id": "ambarella-inc-robinhood-token",
+   "symbol": "amba",
+   "name": "Ambarella, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x99d9d8663545151603863c5acbd6fc3218899009"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-07T23:25:10Z"
+}

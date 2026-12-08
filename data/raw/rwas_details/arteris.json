@@ -1,0 +1,29 @@
+{
+ "id": "arteris",
+ "symbol": "aip",
+ "name": "Arteris",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173917/thumb/aipon_160x160.png?1781494515",
+  "small": "https://coin-images.coingecko.com/coins/images/102173917/small/aipon_160x160.png?1781494515",
+  "large": "https://coin-images.coingecko.com/coins/images/102173917/large/aipon_160x160.png?1781494515"
+ },
+ "web_slug": "arteris",
+ "tokens": [
+  {
+   "id": "arteris-ondo-tokenized",
+   "symbol": "aipon",
+   "name": "Arteris (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x0d8ef471a11036bc6dda1536069457f7e97dab66",
+    "binance-smart-chain": "0xae922b6cc2371b6dce592a82fac15ef890a7d467",
+    "solana": "jmnrdSzu293vKTWyEx3A2ZRVxxytJKW1wD3CLzkondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T05:00:30Z"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "ark-innovation-etf",
+ "symbol": "arkk",
+ "name": "ARK Innovation ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177120/thumb/f8c0e9308e727358364dbeea4d7948ea.png?1789116891",
+  "small": "https://coin-images.coingecko.com/coins/images/102177120/small/f8c0e9308e727358364dbeea4d7948ea.png?1789116891",
+  "large": "https://coin-images.coingecko.com/coins/images/102177120/large/f8c0e9308e727358364dbeea4d7948ea.png?1789116891"
+ },
+ "web_slug": "ark-innovation-etf",
+ "tokens": [
+  {
+   "id": "ark-innovation-etf-rstock",
+   "symbol": "rarkk",
+   "name": "ARK Innovation ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x367b6dc77cd48b589af5645c852f33d8bdb64929",
+    "morph-l2": "0x4a035e7f935205099015214f8ed91987de02db73"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ark-innovation-etf-dinari-tokenized-etf",
+   "symbol": "arkk",
+   "name": "ARK Innovation ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xaa5af748631baf7e86ddc55c9db108871a02e313",
+    "base": "0x6309645495f8f2bbeab5d5e18423b38fcd191dfe",
+    "arbitrum-one": "0x1a4fd0e749c86eeb6f80d1047d6c25432c703d48",
+    "avalanche": "0x8ca63215b2d74a8830e3baf4239bd97715c7e81a"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

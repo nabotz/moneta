@@ -1,0 +1,42 @@
+{
+ "id": "trane-technologies",
+ "symbol": "tt",
+ "name": "Trane Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173810/thumb/tton_160x160.png?1781494368",
+  "small": "https://coin-images.coingecko.com/coins/images/102173810/small/tton_160x160.png?1781494368",
+  "large": "https://coin-images.coingecko.com/coins/images/102173810/large/tton_160x160.png?1781494368"
+ },
+ "web_slug": "trane-technologies",
+ "tokens": [
+  {
+   "id": "trane-technologies-ondo-tokenized",
+   "symbol": "tton",
+   "name": "Trane Technologies (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x26e78f7170d8cc3bd3865d37ce4c554b65b1c9ba",
+    "binance-smart-chain": "0x0afa28a7ac4e44b1f771515c200f4d67b1f5e8d0",
+    "solana": "erp2t2My8UoFgyRt39EmnnSiDUwUM5aNKw5piBKondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "trane-technologies-rstock",
+   "symbol": "rtt",
+   "name": "Trane Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2ae8ac5b7c1fcd554e56c1c46dc826161ec7dd28",
+    "morph-l2": "0x0301b8d234333480f52af01d4ce09cfb2ade12b0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T13:16:30Z"
+}

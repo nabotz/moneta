@@ -1,0 +1,92 @@
+{
+ "id": "ciena",
+ "symbol": "cien",
+ "name": "Ciena",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173793/thumb/cienon_160x160.png?1781494319",
+  "small": "https://coin-images.coingecko.com/coins/images/102173793/small/cienon_160x160.png?1781494319",
+  "large": "https://coin-images.coingecko.com/coins/images/102173793/large/cienon_160x160.png?1781494319"
+ },
+ "web_slug": "ciena",
+ "tokens": [
+  {
+   "id": "ciena-ondo-tokenized",
+   "symbol": "cienon",
+   "name": "Ciena (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1ffac2df9696868d06f9fe8d72fee9e1452eef76",
+    "binance-smart-chain": "0x89a9f7114be6b220fae645ba0cbb720889867415",
+    "solana": "cY3kDrNWP6DUZcWSQmA6Y4Nf7q5qS5kZ8zF9iLnondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ciena-rstock",
+   "symbol": "rcien",
+   "name": "Ciena Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xec6ccba2ee82cb64444169b27094870f3a908940",
+    "morph-l2": "0x9d07e7bc3829cfdf7d89dc16f0fe0713f5c857c1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ciena-corporation-robinhood-token",
+   "symbol": "cien",
+   "name": "Ciena Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x44f6d488021f8233b9416294d1fe9b1fee28382d"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ciena-astock",
+   "symbol": "acien",
+   "name": "Ciena aStock",
+   "platforms": {
+    "arbitrum-one": "0xd90007e68aa0557e3e9fbf17140d00611dc793ec",
+    "monad": "0xd90007e68aa0557e3e9fbf17140d00611dc793ec",
+    "ethereum": "0xd90007e68aa0557e3e9fbf17140d00611dc793ec",
+    "base": "0xd90007e68aa0557e3e9fbf17140d00611dc793ec",
+    "robinhood": "0xd90007e68aa0557e3e9fbf17140d00611dc793ec",
+    "binance-smart-chain": "0xd90007e68aa0557e3e9fbf17140d00611dc793ec"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "ciena-xstock",
+   "symbol": "cienx",
+   "name": "Ciena xStock",
+   "platforms": {
+    "arbitrum-one": "0x9d18fe6c68e62e97faa14ef736879ed3b5449a3d",
+    "binance-smart-chain": "0x9d18fe6c68e62e97faa14ef736879ed3b5449a3d",
+    "ethereum": "0x9d18fe6c68e62e97faa14ef736879ed3b5449a3d",
+    "hyperevm": "0x9d18fe6c68e62e97faa14ef736879ed3b5449a3d",
+    "ink": "0x9d18fe6c68e62e97faa14ef736879ed3b5449a3d",
+    "optimistic-ethereum": "0x9d18fe6c68e62e97faa14ef736879ed3b5449a3d",
+    "solana": "XsE5qZhg6oL1ypWwtwXPQtW1EpFSvRmLXk9ceX9TtZx",
+    "the-open-network": "EQBhVn-m7DTEFcWd1OkxGntpErnHTrU6buu8McVVNAzGeDZX",
+    "x-layer": "0x9d18fe6c68e62e97faa14ef736879ed3b5449a3d",
+    "mantle": "0x9d18fe6c68e62e97faa14ef736879ed3b5449a3d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "vaneck-bitcoin-etf",
+ "symbol": "hodl",
+ "name": "VanEck Bitcoin ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174935/thumb/dinari-logo-green-with-margin.png?1785402620",
+  "small": "https://coin-images.coingecko.com/coins/images/102174935/small/dinari-logo-green-with-margin.png?1785402620",
+  "large": "https://coin-images.coingecko.com/coins/images/102174935/large/dinari-logo-green-with-margin.png?1785402620"
+ },
+ "web_slug": "vaneck-bitcoin-etf",
+ "tokens": [
+  {
+   "id": "vaneck-bitcoin-etf-dinari-tokenized-etf",
+   "symbol": "hodl",
+   "name": "VanEck Bitcoin ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xaedc5e1e05c2fb8840f6d6df4e8f63e983c32bd5",
+    "base": "0x842d4a6d10e41eaae03b4df87e575be53b296fc6",
+    "arbitrum-one": "0x0c59f6b96d3cac58240429c7659ec107f8b1efa7",
+    "avalanche": "0x329afa0ab8e40c803f1206af8225f34261db5f85"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T01:05:20Z"
+}

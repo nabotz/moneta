@@ -1,0 +1,63 @@
+{
+ "id": "best-buy",
+ "symbol": "bby",
+ "name": "Best Buy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177917/thumb/finnhub_logo20260911-1-c3yj2q.png?1789121258",
+  "small": "https://coin-images.coingecko.com/coins/images/102177917/small/finnhub_logo20260911-1-c3yj2q.png?1789121258",
+  "large": "https://coin-images.coingecko.com/coins/images/102177917/large/finnhub_logo20260911-1-c3yj2q.png?1789121258"
+ },
+ "web_slug": "best-buy",
+ "tokens": [
+  {
+   "id": "best-buy-co-inc-rstock",
+   "symbol": "rbby",
+   "name": "Best Buy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x445a5a9428cd2691c840a015d6686cff62c8a26d",
+    "morph-l2": "0x64108e062a95c170eecd74dde01a4d746469765a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "best-buy-xstock",
+   "symbol": "bbyx",
+   "name": "Best Buy xStock",
+   "platforms": {
+    "arbitrum-one": "0x44be932030afb9fccd22621f5f5f5c2fe72efc5c",
+    "binance-smart-chain": "0x44be932030afb9fccd22621f5f5f5c2fe72efc5c",
+    "ethereum": "0x44be932030afb9fccd22621f5f5f5c2fe72efc5c",
+    "hyperevm": "0x44be932030afb9fccd22621f5f5f5c2fe72efc5c",
+    "ink": "0x44be932030afb9fccd22621f5f5f5c2fe72efc5c",
+    "optimistic-ethereum": "0x44be932030afb9fccd22621f5f5f5c2fe72efc5c",
+    "solana": "Xsac5qkc4B254kpnb2qneeu6qsNX1fPtACeuNEiXWMR",
+    "the-open-network": "EQC-AjPoZ3HsvVM-WoxsXtSsiEhoMTnyx3lc4KZdhQucBtGn",
+    "x-layer": "0x44be932030afb9fccd22621f5f5f5c2fe72efc5c",
+    "mantle": "0x44be932030afb9fccd22621f5f5f5c2fe72efc5c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "best-buy-stove-tokenized-stock",
+   "symbol": "bbys",
+   "name": "Best Buy (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x5bd3732238d58f83a5542cd7827d23e27c437203",
+    "pharos": "0xccaa7e14af50040b412edf08cffb5baedb8b9210",
+    "binance-smart-chain": "0xffe303c1780875df7473c7904bcdff583089b220"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:00Z"
+}

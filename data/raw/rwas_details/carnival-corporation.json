@@ -1,0 +1,67 @@
+{
+ "id": "carnival-corporation",
+ "symbol": "ccl",
+ "name": "Carnival Corporation",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177586/thumb/55f55036af7354452db23cf638e6e53e.png?1789118403",
+  "small": "https://coin-images.coingecko.com/coins/images/102177586/small/55f55036af7354452db23cf638e6e53e.png?1789118403",
+  "large": "https://coin-images.coingecko.com/coins/images/102177586/large/55f55036af7354452db23cf638e6e53e.png?1789118403"
+ },
+ "web_slug": "carnival-corporation",
+ "tokens": [
+  {
+   "id": "carnival-corporation-robinhood-tokenized-stock",
+   "symbol": "ccl",
+   "name": "Carnival Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x9651342cea770ae9a2969ba2a52611523146aef9"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "carnival-rstock",
+   "symbol": "rccl",
+   "name": "Carnival Corporation Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7cfbf6394c0243a92ba4a9d712ea4a77d5a423be"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "carnival-dinari-tokenized-stock",
+   "symbol": "ccl",
+   "name": "Carnival (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x09de9c8fbe90271e8886b55d66e3b37130e3a3da",
+    "base": "0xd5e8dc8ba0c459a97a79d8ee2b4fec186e4af078",
+    "arbitrum-one": "0xa81323f79c4f3887e18cc2702b31635a56ec606e",
+    "avalanche": "0x777277f82efaf7ace84b513f0713d5af47ca5864"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "carnival-stove-tokenized-stock",
+   "symbol": "ccls",
+   "name": "Carnival (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x0430071e5099e792c4a8c7185e770e0d59a3f515",
+    "binance-smart-chain": "0xe9b19fcd0c7274fc8333b946105308e55fd3e4b1"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T14:10:20Z"
+}

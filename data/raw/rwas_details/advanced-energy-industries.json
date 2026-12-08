@@ -1,0 +1,61 @@
+{
+ "id": "advanced-energy-industries",
+ "symbol": "aeis",
+ "name": "Advanced Energy Industries",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178081/thumb/finnhub_logo20260911-1-8643nu.png?1789121765",
+  "small": "https://coin-images.coingecko.com/coins/images/102178081/small/finnhub_logo20260911-1-8643nu.png?1789121765",
+  "large": "https://coin-images.coingecko.com/coins/images/102178081/large/finnhub_logo20260911-1-8643nu.png?1789121765"
+ },
+ "web_slug": "advanced-energy-industries",
+ "tokens": [
+  {
+   "id": "advanced-energy-industries-inc-robinhood-token",
+   "symbol": "aeis",
+   "name": "Advanced Energy Industries, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xfaf9cb261b5fcc1f404bb10cd39c5c6c1974e612"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "advanced-energy-industries-inc-rstock",
+   "symbol": "raeis",
+   "name": "Advanced Energy Industries Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2bcd8688fa114d132cfc5a9dd8b5dacecbf6e0c9",
+    "morph-l2": "0x2deedce7541a760c5639939330fd73b865bc954b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "advanced-energy-industries-xstock",
+   "symbol": "aeisx",
+   "name": "Advanced Energy Industries xStock",
+   "platforms": {
+    "arbitrum-one": "0xf90653ea8c2f1dbd69c8ce6d4360a4c31d867534",
+    "binance-smart-chain": "0xf90653ea8c2f1dbd69c8ce6d4360a4c31d867534",
+    "ethereum": "0xf90653ea8c2f1dbd69c8ce6d4360a4c31d867534",
+    "hyperevm": "0xf90653ea8c2f1dbd69c8ce6d4360a4c31d867534",
+    "ink": "0xf90653ea8c2f1dbd69c8ce6d4360a4c31d867534",
+    "mantle": "0xf90653ea8c2f1dbd69c8ce6d4360a4c31d867534",
+    "optimistic-ethereum": "0xf90653ea8c2f1dbd69c8ce6d4360a4c31d867534",
+    "solana": "XsiXtK4niZXG2MFkDmgRcZskNYoetURTV9XhgRf1ESL",
+    "the-open-network": "EQDgRjD3D-1zSnAXT_VBCxhFB8mOc3jk-WknmPg6-Eu5pONd",
+    "x-layer": "0xf90653ea8c2f1dbd69c8ce6d4360a4c31d867534"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T01:03:20Z"
+}

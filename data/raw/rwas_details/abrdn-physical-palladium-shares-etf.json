@@ -1,0 +1,72 @@
+{
+ "id": "abrdn-physical-palladium-shares-etf",
+ "symbol": "pall",
+ "name": "abrdn Physical Palladium Shares ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71399/thumb/pallon_160x160.png?1767874802",
+  "small": "https://coin-images.coingecko.com/coins/images/71399/small/pallon_160x160.png?1767874802",
+  "large": "https://coin-images.coingecko.com/coins/images/71399/large/pallon_160x160.png?1767874802"
+ },
+ "web_slug": "abrdn-physical-palladium-shares-etf",
+ "tokens": [
+  {
+   "id": "abrdn-physical-palladium-shares-etf-ondo-tokenized-stocks",
+   "symbol": "pallon",
+   "name": "abrdn Physical Palladium Shares ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x0ce36d199bd6851788e03392568849394cbde722",
+    "binance-smart-chain": "0x3fcd741646a9790635b938cdb69af5df356cbaab",
+    "solana": "P7hTXnKk2d2DyqWnefp5BSroE1qjjKpKxg9SxQqondo",
+    "hyperevm": "0x5ff6e08a0bdbc1ff11004ffb62b7ac7cdcf101bd"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "abrdn-physical-palladium-shares-xstock",
+   "symbol": "pallx",
+   "name": "abrdn Physical Palladium Shares xStock",
+   "platforms": {
+    "ethereum": "0x05473cea3774d898c7b6dda21e1876d6bca7277b",
+    "solana": "XsTTtPA5V19YwHKDv4xeVXNM6kdsQNJvg3MyWkRUckt",
+    "the-open-network": "EQAukbVQBoFo1HBWYXAR0bOLIMmztKczGfB9ypTSV45emzw3"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "abrdn-palladium-etf-trust-rstock",
+   "symbol": "rpall",
+   "name": "abrdn Physical Palladium Shares ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa03c3ebd2ee9e1ec9b8f83f5975fad0376492b4a",
+    "morph-l2": "0xfae5a3bb172ef2afe77ce92df8f89c6a6be16ba5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "abrdn-physical-palladium-shares-etf-dinari-tokenized-etf",
+   "symbol": "pall",
+   "name": "abrdn Physical Palladium Shares ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x328a9bc033b22de0b82762c49762ce1440b45d4b",
+    "base": "0x314936e9cdc0df06941d2e84949a58e0f5f82e6a",
+    "arbitrum-one": "0x7a2abf0543674ba1bb618b1e88118e8a4fefab48",
+    "avalanche": "0xaa020a49da3cc1d4c2273072ea27d5518ac2341f"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:10Z"
+}

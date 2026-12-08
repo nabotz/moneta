@@ -1,0 +1,108 @@
+{
+ "id": "uber",
+ "symbol": "uber",
+ "name": "Uber",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68562/thumb/uberon_160x160.png?1756105997",
+  "small": "https://coin-images.coingecko.com/coins/images/68562/small/uberon_160x160.png?1756105997",
+  "large": "https://coin-images.coingecko.com/coins/images/68562/large/uberon_160x160.png?1756105997"
+ },
+ "web_slug": "uber",
+ "tokens": [
+  {
+   "id": "uber-ondo-tokenized-stock",
+   "symbol": "uberon",
+   "name": "Uber (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x5bcd8195e3ef58f677aef9ebc276b5087c027050",
+    "binance-smart-chain": "0xde9d6036fca870f7efc5a82722ae694c371ac909",
+    "solana": "KJNeFW3kk3ycPjXpC6cbuyckjeYHacc2ekhtAi5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "uber-xstock",
+   "symbol": "uberx",
+   "name": "Uber xStock",
+   "platforms": {
+    "ethereum": "0xdb9783ca04bbd64fe2c6d7b9503a979b3de30729",
+    "solana": "XsAsZLF4MmsvS1sDxRMrUz7REjHfwbC9UAMXSRBqgEB"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "uber-technologies-inc-coinbase-tokenized-stock",
+   "symbol": "uberc",
+   "name": "Uber Technologies, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000cae20cb1446462e24c"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "uber-technologies-inc-robinhood-token",
+   "symbol": "uber",
+   "name": "Uber Technologies, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xbd335aa5a1693f0121a5c0ef18a080e9958da78b"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "uber-technologies-dinari-tokenized-stock",
+   "symbol": "uber",
+   "name": "Uber Technologies (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf89983560d466efa2c38f3308886e5a3127ab1c1",
+    "base": "0x068b598c2e4711b1b993415358038d71ea715f2d",
+    "arbitrum-one": "0xa0eefbba9c18925fb6bab26281806772398cca1f",
+    "avalanche": "0x69e245ca478df2a33a3c4ea3fd0ac92e2486a0c0"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "uber-technologies-rstock",
+   "symbol": "ruber",
+   "name": "Uber Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x65a641c78c58c08bb9f25d0f0d39ca64b0cf696a",
+    "morph-l2": "0x76201ee997c970f48399795e6938a0e032525d7c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "uber-technologies-stove-tokenized-stock",
+   "symbol": "ubers",
+   "name": "Uber Technologies (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xae0d5e7e39726f0aac7fb7cfbf5539a2df3e9711",
+    "binance-smart-chain": "0x987876a19a66a7c394ce907fc4ff82ce1bbd34a2",
+    "pharos": "0x9c0657016427eb63d8808ac783cce0fbe5731a3c"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

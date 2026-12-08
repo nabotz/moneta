@@ -1,0 +1,29 @@
+{
+ "id": "ishares-high-yield-systematic-bond-etf",
+ "symbol": "hydb",
+ "name": "iShares High Yield Systematic Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176868/thumb/hybdon.png?1788933998",
+  "small": "https://coin-images.coingecko.com/coins/images/102176868/small/hybdon.png?1788933998",
+  "large": "https://coin-images.coingecko.com/coins/images/102176868/large/hybdon.png?1788933998"
+ },
+ "web_slug": "ishares-high-yield-systematic-bond-etf",
+ "tokens": [
+  {
+   "id": "ishares-high-yield-systematic-bond-etf-ondo-tokenized-etf",
+   "symbol": "hydbon",
+   "name": "iShares High Yield Systematic Bond ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xe109dfbf450ec2b9944900830b8da22eaa59f1a3",
+    "binance-smart-chain": "0x97b2fd5fc2f3e0dfd72d45734e360961528b6c63",
+    "solana": "71VH3YQkjqqGxzwYvGhsCsJNQYzkMo9Rg72aVxqondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:10Z"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "ishares-us-aerospace-and-defense-etf",
+ "symbol": "ita",
+ "name": "iShares US Aerospace and Defense ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172429/thumb/itaon_160x160.png?1773395485",
+  "small": "https://coin-images.coingecko.com/coins/images/102172429/small/itaon_160x160.png?1773395485",
+  "large": "https://coin-images.coingecko.com/coins/images/102172429/large/itaon_160x160.png?1773395485"
+ },
+ "web_slug": "ishares-us-aerospace-and-defense-etf",
+ "tokens": [
+  {
+   "id": "ishares-us-aerospace-and-defense-etf-ondo-tokenized",
+   "symbol": "itaon",
+   "name": "iShares US Aerospace and Defense ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x68622855dcf14ced1b0cc2a69cc34843708e2e0f",
+    "binance-smart-chain": "0x88b90f45bd6a4f97f7d85d280ed64a40880e4935",
+    "solana": "DDcAL93Urf7KrPntvKULnZoFs4Wdee1LkkJqLpjondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-u-s-aerospace-defense-etf-dinari-tokenized-etf",
+   "symbol": "ita",
+   "name": "iShares U.S. Aerospace & Defense ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x993d9ca16686746fef44e320e7f091578710cd18",
+    "base": "0x116b3ad9ba8f4e6fb83a5bcad8ba2e97114f9568",
+    "arbitrum-one": "0xf1f313acc8c65dc2e7eebeb166c7c30be634eb38",
+    "avalanche": "0x4281aee5e40bf4275c8af50094568dac37abaa02"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "ishares-u-s-aerospace-defense-etf-xstock",
+   "symbol": "itax",
+   "name": "iShares U.S. Aerospace & Defense ETF xStock",
+   "platforms": {
+    "binance-smart-chain": "0x375b9f00a83132cabcda7abf2bfc87c14f7ac324",
+    "ethereum": "0x375b9f00a83132cabcda7abf2bfc87c14f7ac324",
+    "ink": "0x375b9f00a83132cabcda7abf2bfc87c14f7ac324",
+    "optimistic-ethereum": "0x375b9f00a83132cabcda7abf2bfc87c14f7ac324",
+    "solana": "XsXoAR52Q2NYFkYiNqhCq4FauvyA1tdRsrmEYNf9fuh",
+    "the-open-network": "EQD68LHibEO4Ft_d9rbwljLs-1ai0kSI4cBBJO9Cj4McnOar",
+    "x-layer": "0x375b9f00a83132cabcda7abf2bfc87c14f7ac324"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "ishares-us-aerospace-defense-etf-rstock",
+   "symbol": "rita",
+   "name": "iShares US Aerospace and Defense ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x36c03da8d148973488117fbc71bad6f2655b1ed9",
+    "morph-l2": "0x0ffc55a6d671308c7c8cadc3d33ff82fa95e399d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:30Z"
+}

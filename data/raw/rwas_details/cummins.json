@@ -1,0 +1,49 @@
+{
+ "id": "cummins",
+ "symbol": "cmi",
+ "name": "Cummins",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177407/thumb/CMI.png?1789117816",
+  "small": "https://coin-images.coingecko.com/coins/images/102177407/small/CMI.png?1789117816",
+  "large": "https://coin-images.coingecko.com/coins/images/102177407/large/CMI.png?1789117816"
+ },
+ "web_slug": "cummins",
+ "tokens": [
+  {
+   "id": "cummins-rstock",
+   "symbol": "rcmi",
+   "name": "Cummins Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfc5c940ac9823b93fbd0ab486c4342ce56e4c17d",
+    "morph-l2": "0x518200bacf5b61a0eaa9ca3815d64be7aa3264ac"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cummins-xstock",
+   "symbol": "cmix",
+   "name": "Cummins xStock",
+   "platforms": {
+    "arbitrum-one": "0xaf79388d25a99c3806fc44e937b9ea3b503a9394",
+    "binance-smart-chain": "0xaf79388d25a99c3806fc44e937b9ea3b503a9394",
+    "ethereum": "0xaf79388d25a99c3806fc44e937b9ea3b503a9394",
+    "hyperevm": "0xaf79388d25a99c3806fc44e937b9ea3b503a9394",
+    "ink": "0xaf79388d25a99c3806fc44e937b9ea3b503a9394",
+    "optimistic-ethereum": "0xaf79388d25a99c3806fc44e937b9ea3b503a9394",
+    "solana": "XsqZ16VmoeszDniTfGTnwPBMv7j7uSDArddziagHWit",
+    "the-open-network": "EQB8nI2Db9O8o6BqxtBTOaTYK3kPZz6LoFJJDeRVlHZfglGF",
+    "x-layer": "0xaf79388d25a99c3806fc44e937b9ea3b503a9394",
+    "mantle": "0xaf79388d25a99c3806fc44e937b9ea3b503a9394"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T09:21:40Z"
+}

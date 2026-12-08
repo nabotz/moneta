@@ -1,0 +1,86 @@
+{
+ "id": "mongodb",
+ "symbol": "mdb",
+ "name": "MongoDB",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179675/thumb/mongodb.png?1792548280",
+  "small": "https://coin-images.coingecko.com/coins/images/102179675/small/mongodb.png?1792548280",
+  "large": "https://coin-images.coingecko.com/coins/images/102179675/large/mongodb.png?1792548280"
+ },
+ "web_slug": "mongodb",
+ "tokens": [
+  {
+   "id": "mongodb-bstocks-tokenized-stock",
+   "symbol": "mdbb",
+   "name": "MongoDB (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x2e4127e92ebc1b7909267a820c9cb508373e5a5c"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "mongodb-robinhood-tokenized-stock",
+   "symbol": "mdb",
+   "name": "MongoDB • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xddf2266b79abf0b48898959b0ed6e6adf512be74"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "mongodb-rstock",
+   "symbol": "rmdb",
+   "name": "MongoDB Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xaad7301db6f3ebe2051eb53afbc291d5f57ea739",
+    "morph-l2": "0x090547cccd8f929c24ff9a8d46319ed32839ac14"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mongodb-xstock",
+   "symbol": "mdbx",
+   "name": "MongoDB xStock",
+   "platforms": {
+    "arbitrum-one": "0x94a984253ecd65c1fabd35dba3cc6bcbc86b8795",
+    "binance-smart-chain": "0x94a984253ecd65c1fabd35dba3cc6bcbc86b8795",
+    "ethereum": "0x94a984253ecd65c1fabd35dba3cc6bcbc86b8795",
+    "hyperevm": "0x94a984253ecd65c1fabd35dba3cc6bcbc86b8795",
+    "ink": "0x94a984253ecd65c1fabd35dba3cc6bcbc86b8795",
+    "optimistic-ethereum": "0x94a984253ecd65c1fabd35dba3cc6bcbc86b8795",
+    "solana": "Xs12gqhuCeC9gpUdN6uDJQfpyKNf9Y4uK2TKY6c7NrZ",
+    "the-open-network": "EQBNix4jyPvn3d18WWt-OnHdQcj42-DXV1CraA-1lsgWgy7N",
+    "x-layer": "0x94a984253ecd65c1fabd35dba3cc6bcbc86b8795",
+    "mantle": "0x94a984253ecd65c1fabd35dba3cc6bcbc86b8795"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "mongodb-stove-tokenized-stock",
+   "symbol": "mdbs",
+   "name": "MongoDB (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x7f92055f1599ac0969e2748ee5b3f1ef7f060784",
+    "binance-smart-chain": "0x9d31a15f29c202e978c25ab8068666f670b3c8e0"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

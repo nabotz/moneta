@@ -18,7 +18,7 @@
  *
  * Exit code 1 on any hard failure, so it can gate a merge.
  */
-import { readJson, readJsonIfExists, PATHS, log } from './lib/io';
+import { readJsonIfExists, PATHS, log } from './lib/io';
 import { normalizeName } from './lib/names';
 
 type AliasMap = Record<string, string>;
@@ -79,7 +79,9 @@ async function main(): Promise<void> {
   if (badIds.length) {
     log.fail(`${badIds.length} alias(es) point at an unknown asset id:`);
     for (const [alias, id] of badIds.slice(0, 40)) {
-      const near = [...knownIds].filter((candidate) => candidate.includes(id) || id.includes(candidate)).slice(0, 3);
+      const near = typeof id === 'string' && id
+        ? [...knownIds].filter((candidate) => candidate.includes(id) || id.includes(candidate)).slice(0, 3)
+        : [];
       log.fail(`  "${alias}" → "${id}"${near.length ? `  (did you mean: ${near.join(', ')}?)` : ''}`);
     }
     if (badIds.length > 40) log.fail(`  … and ${badIds.length - 40} more`);
@@ -111,8 +113,7 @@ async function main(): Promise<void> {
   const samples = Object.entries(aliases).slice(0, 3);
   for (const [alias, id] of samples) log.info(`sample: "${alias}" → ${id} (${namesById.get(id)?.name ?? '?'})`);
 
-  if (badIds.length || duplicateKeys.length) process.exitCode = 1;
-  void readJson;
+  if (badIds.length || duplicateKeys.length || (strict && shadowing.length)) process.exitCode = 1;
 }
 
 main().catch((error) => {

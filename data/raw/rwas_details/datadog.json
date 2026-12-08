@@ -1,0 +1,73 @@
+{
+ "id": "datadog",
+ "symbol": "ddog",
+ "name": "Datadog",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177080/thumb/91d6942bda9998d4b14ecf13797a1f91.png?1789116765",
+  "small": "https://coin-images.coingecko.com/coins/images/102177080/small/91d6942bda9998d4b14ecf13797a1f91.png?1789116765",
+  "large": "https://coin-images.coingecko.com/coins/images/102177080/large/91d6942bda9998d4b14ecf13797a1f91.png?1789116765"
+ },
+ "web_slug": "datadog",
+ "tokens": [
+  {
+   "id": "datadog-robinhood-tokenized-stock",
+   "symbol": "ddog",
+   "name": "Datadog • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x27c99fbde9d0d2aa4f4bfb4943f237843ddf6958"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "datadog-rstock",
+   "symbol": "rddog",
+   "name": "Datadog Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x216a795420b6100b5fecfb2b3fc4c93afaef708b",
+    "morph-l2": "0x3a430c9cfb84b8e1e6758fa61b99cbef5d0e05b1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "datadog-xstock",
+   "symbol": "ddogx",
+   "name": "Datadog xStock",
+   "platforms": {
+    "arbitrum-one": "0x84bb81e42fabbdfc7a760a19f73983da1bd90080",
+    "binance-smart-chain": "0x84bb81e42fabbdfc7a760a19f73983da1bd90080",
+    "ethereum": "0x84bb81e42fabbdfc7a760a19f73983da1bd90080",
+    "hyperevm": "0x84bb81e42fabbdfc7a760a19f73983da1bd90080",
+    "ink": "0x84bb81e42fabbdfc7a760a19f73983da1bd90080",
+    "optimistic-ethereum": "0x84bb81e42fabbdfc7a760a19f73983da1bd90080",
+    "solana": "XsQJQHNMLiZCBHgJfq2yK95BFraouUdSspv1aD8jCgQ",
+    "the-open-network": "EQBdBobsRzyIjywJe5M9FnRBBlhLn7bEsw0HLXwMgOHQ6-pM",
+    "x-layer": "0x84bb81e42fabbdfc7a760a19f73983da1bd90080",
+    "mantle": "0x84bb81e42fabbdfc7a760a19f73983da1bd90080"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "datadog-inc-coinbase-tokenized-stock",
+   "symbol": "ddogc",
+   "name": "Datadog, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000002c99976e240ed773e6"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "abrdn-physical-precious-metals-basket-shares-etf",
+ "symbol": "gltr",
+ "name": "abrdn Physical Precious Metals Basket Shares ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172476/thumb/gltron_160x160.png?1773506654",
+  "small": "https://coin-images.coingecko.com/coins/images/102172476/small/gltron_160x160.png?1773506654",
+  "large": "https://coin-images.coingecko.com/coins/images/102172476/large/gltron_160x160.png?1773506654"
+ },
+ "web_slug": "abrdn-physical-precious-metals-basket-shares-etf",
+ "tokens": [
+  {
+   "id": "abrdn-physical-precious-metals-basket-shares-etf-ondo-tokenized",
+   "symbol": "gltron",
+   "name": "abrdn Physical Precious Metals Basket Shares ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd0a265a32d0211a7f61f11de014b854f7ce716f8",
+    "binance-smart-chain": "0x15580092796f69825cff4738cac55d05d41eaa42",
+    "solana": "CgnZbDNzBfaLyJqUtd4esKLShRp7RznQuwP4uQaondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "abrdn-precious-metals-basket-etf-rstock",
+   "symbol": "rgltr",
+   "name": "abrdn Physical Precious Metals Basket Shares ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf79213e1d01a5df5df9b6be939551fc3a54690c2",
+    "morph-l2": "0x2c1c7a6d4f703be84e446c24909a8fad30b68ab1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T16:36:00Z"
+}

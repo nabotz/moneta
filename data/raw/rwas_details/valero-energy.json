@@ -1,0 +1,49 @@
+{
+ "id": "valero-energy",
+ "symbol": "vlo",
+ "name": "Valero Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177437/thumb/VLO.png?1789117914",
+  "small": "https://coin-images.coingecko.com/coins/images/102177437/small/VLO.png?1789117914",
+  "large": "https://coin-images.coingecko.com/coins/images/102177437/large/VLO.png?1789117914"
+ },
+ "web_slug": "valero-energy",
+ "tokens": [
+  {
+   "id": "valero-energy-rstock",
+   "symbol": "rvlo",
+   "name": "Valero Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7522e1d9767c7f0e661aa56cdcc870f1c2c45fbe",
+    "morph-l2": "0xb3a58c5697806d9bdeea9ccdbf701cb842ef6ab1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "valero-energy-xstock",
+   "symbol": "vlox",
+   "name": "Valero Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0x93ec0ebce4e49122e5b646a9c9da877ca1330a8c",
+    "binance-smart-chain": "0x93ec0ebce4e49122e5b646a9c9da877ca1330a8c",
+    "ethereum": "0x93ec0ebce4e49122e5b646a9c9da877ca1330a8c",
+    "hyperevm": "0x93ec0ebce4e49122e5b646a9c9da877ca1330a8c",
+    "ink": "0x93ec0ebce4e49122e5b646a9c9da877ca1330a8c",
+    "optimistic-ethereum": "0x93ec0ebce4e49122e5b646a9c9da877ca1330a8c",
+    "solana": "XsmMjZH2ex52ecoCqBN1sMADoWQziXpe9j6z6QVmafF",
+    "the-open-network": "EQCVl0FMAjgqyL4XgG-xdveVgPrb_-j-597Z5Wx-vW5Nmval",
+    "x-layer": "0x93ec0ebce4e49122e5b646a9c9da877ca1330a8c",
+    "mantle": "0x93ec0ebce4e49122e5b646a9c9da877ca1330a8c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

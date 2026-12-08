@@ -1,0 +1,28 @@
+{
+ "id": "beigene-ltd",
+ "symbol": "onc",
+ "name": "BeOne Medicines AG (Beigene) - ADR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177788/thumb/finnhub_logo20260911-1-4z1695.png?1789120861",
+  "small": "https://coin-images.coingecko.com/coins/images/102177788/small/finnhub_logo20260911-1-4z1695.png?1789120861",
+  "large": "https://coin-images.coingecko.com/coins/images/102177788/large/finnhub_logo20260911-1-4z1695.png?1789120861"
+ },
+ "web_slug": "beigene-ltd",
+ "tokens": [
+  {
+   "id": "beigene-ltd-rstock",
+   "symbol": "ronc",
+   "name": "BeiGene Ltd Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x65cb4eee162f86a80445f1cbb241b4ff8f4b34ab",
+    "morph-l2": "0x68261919366862740fec9cc20209199182d37f95"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-14T15:49:40Z"
+}

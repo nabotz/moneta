@@ -4,10 +4,11 @@
  *
  *   npx vitest run scripts/data
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { BUYABLE_MIN_LIQUIDITY_USD, CatalogEntry, EtfProfile } from '@moneta/shared';
-import { chunk, RateLimiter } from './http';
-import { assetCoreName, namesMatch, normalizeName, normalizeSymbol, tokenCoreName } from './names';
+import { createCoingeckoClient, fetchAssetUniverse } from './coingecko';
+import { chunk, fetchJson, RateLimiter } from './http';
+import { assetCoreName, isLeveragedEtf, namesMatch, normalizeName, normalizeSymbol, tokenCoreName } from './names';
 import { inferIssuer } from './samples';
 import aliases from '../../../data/aliases.json';
 import themes from '../../../data/themes.json';
@@ -47,6 +48,14 @@ describe('names', () => {
     expect(normalizeName('Johnson & Johnson')).toBe('johnson and johnson');
     expect(normalizeSymbol(' brk.b ')).toBe('BRK.B');
   });
+
+  it('distinguishes inverse and leveraged ETFs from short-duration funds', () => {
+    expect(isLeveragedEtf('Invesco Short Term Treasury ETF')).toBe(false);
+    expect(isLeveragedEtf('AB Ultra Short Income ETF')).toBe(false);
+    expect(isLeveragedEtf('ProShares Short QQQ')).toBe(true);
+    expect(isLeveragedEtf('ProShares Ultra VIX Short-Term Futures ETF')).toBe(true);
+    expect(isLeveragedEtf('Direxion Daily Semi Bull 3X ETF')).toBe(true);
+  });
 });
 
 describe('issuer inference', () => {
@@ -76,6 +85,62 @@ describe('http helpers', () => {
     await limiter.take();
     expect(slept.length).toBe(1); // 60/min → one second apart
     expect(slept[0]).toBeGreaterThan(0);
+  });
+
+  it('retains authentication and counts each attempt when CoinGecko sends a 429', async () => {
+    const fetch = vi.fn<typeof globalThis.fetch>()
+      .mockResolvedValueOnce(new Response(null, { status: 429, headers: { 'Retry-After': '2' } }))
+      .mockResolvedValueOnce(Response.json([]));
+    const take = vi.spyOn(RateLimiter.prototype, 'take').mockResolvedValue();
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
+    vi.stubGlobal('fetch', fetch);
+    vi.useFakeTimers();
+    try {
+      const client = createCoingeckoClient({ apiKey: 'fixture-credential' });
+      const pending = client.markets('stock', 1, 250);
+      await vi.advanceTimersByTimeAsync(1_999);
+      expect(fetch).toHaveBeenCalledTimes(1);
+      await vi.advanceTimersByTimeAsync(1);
+      await expect(pending).resolves.toEqual([]);
+      expect(client.calls).toEqual({ markets: 2, details: 0, onchain: 0 });
+      expect(take).toHaveBeenCalledTimes(2);
+      for (const [, init] of fetch.mock.calls) {
+        expect(new Headers(init?.headers).get('x-cg-pro-api-key')).toBe('fixture-credential');
+      }
+      expect(warn).toHaveBeenCalledWith(expect.stringContaining('retry 1/4 in 2000ms'));
+    } finally {
+      vi.useRealTimers();
+      vi.unstubAllGlobals();
+      vi.restoreAllMocks();
+    }
+  });
+
+  it('keeps credential-like content from an upstream error out of logs', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response('reflected-credential', { status: 401 })));
+    try {
+      await expect(fetchJson('https://example.test/?key=fixture-credential', {
+        limiter: new RateLimiter(300),
+        label: 'fixture endpoint',
+      })).rejects.toThrow(/^HTTP 401 from fixture endpoint$/);
+      expect(warn).not.toHaveBeenCalled();
+    } finally {
+      vi.unstubAllGlobals();
+      vi.restoreAllMocks();
+    }
+  });
+});
+
+describe('CoinGecko market pagination', () => {
+  it('fetches beyond two full stock pages', async () => {
+    const client = createCoingeckoClient();
+    const markets = vi.spyOn(client, 'markets').mockImplementation(async (_type, page) => {
+      const ids = page <= 2 ? [`company-${page}-a`, `company-${page}-b`] : ['company-3'];
+      return ids.map((id) => ({ id, name: id, symbol: id, asset_type: 'stock' }));
+    });
+    const universe = await fetchAssetUniverse(client, { types: ['stock'], perPage: 2 });
+    expect(universe).toHaveLength(5);
+    expect(markets.mock.calls).toEqual([['stock', 1, 2], ['stock', 2, 2], ['stock', 3, 2]]);
   });
 });
 

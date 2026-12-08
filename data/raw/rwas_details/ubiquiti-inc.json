@@ -1,0 +1,61 @@
+{
+ "id": "ubiquiti-inc",
+ "symbol": "ui",
+ "name": "Ubiquiti Inc",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177798/thumb/finnhub_logo20260911-1-xmu96j.png?1789120891",
+  "small": "https://coin-images.coingecko.com/coins/images/102177798/small/finnhub_logo20260911-1-xmu96j.png?1789120891",
+  "large": "https://coin-images.coingecko.com/coins/images/102177798/large/finnhub_logo20260911-1-xmu96j.png?1789120891"
+ },
+ "web_slug": "ubiquiti-inc",
+ "tokens": [
+  {
+   "id": "ubiquiti-inc-rstock",
+   "symbol": "rui",
+   "name": "Ubiquiti Inc Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe426cf4f5bbfe22b045cb39a57c1862e2bf340b8",
+    "morph-l2": "0x0b811e4a30fa77c478075e474c1b35a50385c9ba"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ubiquiti-xstock",
+   "symbol": "uix",
+   "name": "Ubiquiti xStock",
+   "platforms": {
+    "arbitrum-one": "0x17ebf5aef19876885f25a1531aa3b97c8cf75ffc",
+    "binance-smart-chain": "0x17ebf5aef19876885f25a1531aa3b97c8cf75ffc",
+    "ethereum": "0x17ebf5aef19876885f25a1531aa3b97c8cf75ffc",
+    "hyperevm": "0x17ebf5aef19876885f25a1531aa3b97c8cf75ffc",
+    "ink": "0x17ebf5aef19876885f25a1531aa3b97c8cf75ffc",
+    "mantle": "0x17ebf5aef19876885f25a1531aa3b97c8cf75ffc",
+    "optimistic-ethereum": "0x17ebf5aef19876885f25a1531aa3b97c8cf75ffc",
+    "solana": "XsLzbFA47Tm3Bs7MnSJrGbi6RnfbtCGA6pD3NHSzp6P",
+    "the-open-network": "EQCl-3M2bJFdfMUMNXqyBU5tXzPxTfVBImbI2GAVBmfAvclK",
+    "x-layer": "0x17ebf5aef19876885f25a1531aa3b97c8cf75ffc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "ubiquiti-inc-coinbase-tokenized-stock",
+   "symbol": "uic",
+   "name": "Ubiquiti Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000003fc6f17c8b775bca78"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-11-10T17:33:20Z"
+}

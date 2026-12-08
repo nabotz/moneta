@@ -1,0 +1,73 @@
+{
+ "id": "teradyne",
+ "symbol": "ter",
+ "name": "Teradyne",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177228/thumb/ac4d14f7ae70bb9423ae0551409573a3.png?1789117230",
+  "small": "https://coin-images.coingecko.com/coins/images/102177228/small/ac4d14f7ae70bb9423ae0551409573a3.png?1789117230",
+  "large": "https://coin-images.coingecko.com/coins/images/102177228/large/ac4d14f7ae70bb9423ae0551409573a3.png?1789117230"
+ },
+ "web_slug": "teradyne",
+ "tokens": [
+  {
+   "id": "teradyne-rstock",
+   "symbol": "rter",
+   "name": "Teradyne Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa869f3b8e4ae931b349adbef78faa984a7b6dcf0",
+    "morph-l2": "0xb59df7bb4918770b24e431a00c5833907c3134a4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "teradyne-ondo-tokenized",
+   "symbol": "teron",
+   "name": "Teradyne (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1d1b9ae25722d0b27db23171cfee0c269b203695",
+    "solana": "ahvtJqt6pkzjnYTMaCKrvjPQszSKyWraiXKvuWKondo",
+    "binance-smart-chain": "0x6f040fc3061374304bddbfdae9d688d7c868c785"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "teradyne-inc-robinhood-token",
+   "symbol": "ter",
+   "name": "Teradyne, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x2778c5024d5ca2cdb0f8ead671ffc69963adcd9c"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "teradyne-inc-xstock",
+   "symbol": "terx",
+   "name": "Teradyne, Inc. xStock",
+   "platforms": {
+    "binance-smart-chain": "0x99a1a9bc796bae48631a15b1c1889625c86b7b98",
+    "ethereum": "0x99a1a9bc796bae48631a15b1c1889625c86b7b98",
+    "ink": "0x99a1a9bc796bae48631a15b1c1889625c86b7b98",
+    "optimistic-ethereum": "0x99a1a9bc796bae48631a15b1c1889625c86b7b98",
+    "solana": "Xsbe4fwmjVQEWEPkzfyxqNdPUUK7X9dKfTJrZdDbNgx",
+    "the-open-network": "EQBH-Q7fNwVNsJ-GUJVGaDmq-po_vf8Ss_LxMY6PqOIiVuEB",
+    "x-layer": "0x99a1a9bc796bae48631a15b1c1889625c86b7b98",
+    "mantle": "0x99a1a9bc796bae48631a15b1c1889625c86b7b98"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

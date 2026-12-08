@@ -1,0 +1,28 @@
+{
+ "id": "kb-financial-group-inc",
+ "symbol": "kb",
+ "name": "KB Financial Group Inc.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177773/thumb/finnhub_logo20260911-1-mxbvyj.png?1789120817",
+  "small": "https://coin-images.coingecko.com/coins/images/102177773/small/finnhub_logo20260911-1-mxbvyj.png?1789120817",
+  "large": "https://coin-images.coingecko.com/coins/images/102177773/large/finnhub_logo20260911-1-mxbvyj.png?1789120817"
+ },
+ "web_slug": "kb-financial-group-inc",
+ "tokens": [
+  {
+   "id": "kb-financial-group-inc-rstock",
+   "symbol": "rkb",
+   "name": "KB Financial Group Inc. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb4d1292da4b383e1dbb9db2af81b7a90b6d0ec4b",
+    "morph-l2": "0x7518e6bfd43367e2930203292feafcb5a363a806"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-08T01:03:50Z"
+}

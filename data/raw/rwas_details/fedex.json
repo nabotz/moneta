@@ -1,0 +1,49 @@
+{
+ "id": "fedex",
+ "symbol": "fdx",
+ "name": "FedEx",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177430/thumb/FDX.png?1789117891",
+  "small": "https://coin-images.coingecko.com/coins/images/102177430/small/FDX.png?1789117891",
+  "large": "https://coin-images.coingecko.com/coins/images/102177430/large/FDX.png?1789117891"
+ },
+ "web_slug": "fedex",
+ "tokens": [
+  {
+   "id": "fedex-rstock",
+   "symbol": "rfdx",
+   "name": "FedEx Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x504de6997d283a9f7ed5c05e654eb10d672c251a",
+    "morph-l2": "0x41e4fbb1a9297d6a6bb533727f6af14234be4911"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "fedex-xstock",
+   "symbol": "fdxx",
+   "name": "FedEx xStock",
+   "platforms": {
+    "arbitrum-one": "0x0ff554272f98f63f53fbf51285c54dba55104f3b",
+    "binance-smart-chain": "0x0ff554272f98f63f53fbf51285c54dba55104f3b",
+    "ethereum": "0x0ff554272f98f63f53fbf51285c54dba55104f3b",
+    "hyperevm": "0x0ff554272f98f63f53fbf51285c54dba55104f3b",
+    "ink": "0x0ff554272f98f63f53fbf51285c54dba55104f3b",
+    "optimistic-ethereum": "0x0ff554272f98f63f53fbf51285c54dba55104f3b",
+    "solana": "XsEmsxmtT12GBiqtvTxoNaipTBNEdUs6oq7pwHFHTb7",
+    "the-open-network": "EQAlkiFct9ucdoKkhqoSIWeypuMYAH9p7TsawvOufeu_WErH",
+    "x-layer": "0x0ff554272f98f63f53fbf51285c54dba55104f3b",
+    "mantle": "0x0ff554272f98f63f53fbf51285c54dba55104f3b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:50Z"
+}

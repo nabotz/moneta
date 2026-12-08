@@ -1,0 +1,49 @@
+{
+ "id": "gfl-environmental-inc",
+ "symbol": "gfl",
+ "name": "GFL Environmental Inc.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177991/thumb/finnhub_logo20260911-1-ivqldg.png?1789121485",
+  "small": "https://coin-images.coingecko.com/coins/images/102177991/small/finnhub_logo20260911-1-ivqldg.png?1789121485",
+  "large": "https://coin-images.coingecko.com/coins/images/102177991/large/finnhub_logo20260911-1-ivqldg.png?1789121485"
+ },
+ "web_slug": "gfl-environmental-inc",
+ "tokens": [
+  {
+   "id": "gfl-environmental-inc-rstock",
+   "symbol": "rgfl",
+   "name": "GFL Environmental Inc. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x51c0990463c71822fcc7d74adf7340df7d490c35",
+    "morph-l2": "0x0f8579f0c00cc9b23b2e2250172bc3224f817cc4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "gfl-environmental-xstock",
+   "symbol": "gflx",
+   "name": "GFL Environmental xStock",
+   "platforms": {
+    "arbitrum-one": "0x516be05b00cc2f897fd3f8bbecb54990d206658b",
+    "binance-smart-chain": "0x516be05b00cc2f897fd3f8bbecb54990d206658b",
+    "ethereum": "0x516be05b00cc2f897fd3f8bbecb54990d206658b",
+    "hyperevm": "0x516be05b00cc2f897fd3f8bbecb54990d206658b",
+    "ink": "0x516be05b00cc2f897fd3f8bbecb54990d206658b",
+    "mantle": "0x516be05b00cc2f897fd3f8bbecb54990d206658b",
+    "optimistic-ethereum": "0x516be05b00cc2f897fd3f8bbecb54990d206658b",
+    "solana": "Xs7pKrTAgPBaXjiZbGm8QQK36GRRX1Vsh7pTndjhxng",
+    "the-open-network": "EQAXIVmi50f42pPCTEnyOFpky9cmyrdRUOEHVPlIuHddVNJQ",
+    "x-layer": "0x516be05b00cc2f897fd3f8bbecb54990d206658b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T10:19:10Z"
+}

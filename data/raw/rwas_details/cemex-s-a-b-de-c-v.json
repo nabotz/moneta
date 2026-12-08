@@ -1,0 +1,28 @@
+{
+ "id": "cemex-s-a-b-de-c-v",
+ "symbol": "cx",
+ "name": "Cemex, S.A.B. de C.V.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177900/thumb/finnhub_logo20260911-1-921pg2.png?1789121207",
+  "small": "https://coin-images.coingecko.com/coins/images/102177900/small/finnhub_logo20260911-1-921pg2.png?1789121207",
+  "large": "https://coin-images.coingecko.com/coins/images/102177900/large/finnhub_logo20260911-1-921pg2.png?1789121207"
+ },
+ "web_slug": "cemex-s-a-b-de-c-v",
+ "tokens": [
+  {
+   "id": "cemex-s-a-b-de-c-v-rstock",
+   "symbol": "rcx",
+   "name": "Cemex, S.A.B. de C.V. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5b3773042a09c898311229237cc71f9f7e7c2b73",
+    "morph-l2": "0xee277f0a536a4338c14e3b6b08351729edce581f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-14T15:23:50Z"
+}

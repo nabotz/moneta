@@ -1,0 +1,28 @@
+{
+ "id": "on-holding-ag",
+ "symbol": "onon",
+ "name": "On Holding AG",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178044/thumb/finnhub_logo20260911-1-m5rjuw.png?1789121647",
+  "small": "https://coin-images.coingecko.com/coins/images/102178044/small/finnhub_logo20260911-1-m5rjuw.png?1789121647",
+  "large": "https://coin-images.coingecko.com/coins/images/102178044/large/finnhub_logo20260911-1-m5rjuw.png?1789121647"
+ },
+ "web_slug": "on-holding-ag",
+ "tokens": [
+  {
+   "id": "on-holding-ag-rstock",
+   "symbol": "ronon",
+   "name": "On Holding AG Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x24af015b071d0a7f047f73403681660a52a65328",
+    "morph-l2": "0x2c1a50404e2afe3f2360afc0b93643302e77903d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T21:13:30Z"
+}

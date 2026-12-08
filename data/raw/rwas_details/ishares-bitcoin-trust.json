@@ -1,0 +1,69 @@
+{
+ "id": "ishares-bitcoin-trust",
+ "symbol": "ibit",
+ "name": "iShares Bitcoin Trust",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172420/thumb/ibiton_160x160.png?1773394618",
+  "small": "https://coin-images.coingecko.com/coins/images/102172420/small/ibiton_160x160.png?1773394618",
+  "large": "https://coin-images.coingecko.com/coins/images/102172420/large/ibiton_160x160.png?1773394618"
+ },
+ "web_slug": "ishares-bitcoin-trust",
+ "tokens": [
+  {
+   "id": "ishares-bitcoin-trust-ondo-tokenized",
+   "symbol": "ibiton",
+   "name": "iShares Bitcoin Trust (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x122940c4c5f9ccfae7fa86455a42d3ec140855ce",
+    "solana": "6JLG8iUkAuqiBhL3j2ckDMDf5oWAa6awmyaWezKondo",
+    "binance-smart-chain": "0x68b07cef227cea1b2b6683921c8c825cd5c69ec7"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-bitcoin-trust-bstocks-tokenized-etf",
+   "symbol": "ibitb",
+   "name": "iShares Bitcoin Trust (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x2480a1b8e5f68752fe880fba96e5517369a5f6a1"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "ishares-bitcoin-trust-etf-dinari-tokenized-etf",
+   "symbol": "ibit",
+   "name": "iShares Bitcoin Trust ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x3c4024408efac2dbf7ed453c95d9d97889e4846a",
+    "base": "0x24fdd77381d3dd36a9bd7029bcdac350a0342de3",
+    "arbitrum-one": "0xc1ba16afdcb3a41242944c9faaccd9fb6f2b428c",
+    "avalanche": "0x3042dd6815886fc5332a2ce26b90955ec229ee61"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "ishares-bitcoin-trust-rstock",
+   "symbol": "ribit",
+   "name": "iShares Bitcoin Trust Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x105a23a21751215cd0f9bbb028a657cc63af3d6a",
+    "morph-l2": "0x74c8c1c99f1688f52da248d440b8a066ac4ceb06"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

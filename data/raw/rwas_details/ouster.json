@@ -1,0 +1,53 @@
+{
+ "id": "ouster",
+ "symbol": "oust",
+ "name": "Ouster",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173772/thumb/ouston_160x160.png?1781494259",
+  "small": "https://coin-images.coingecko.com/coins/images/102173772/small/ouston_160x160.png?1781494259",
+  "large": "https://coin-images.coingecko.com/coins/images/102173772/large/ouston_160x160.png?1781494259"
+ },
+ "web_slug": "ouster",
+ "tokens": [
+  {
+   "id": "ouster-ondo-tokenized",
+   "symbol": "ouston",
+   "name": "Ouster (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x67a47353d5449fc24088190c44247d4d4e296073",
+    "binance-smart-chain": "0x30033a17ea24e90631532582a1917c64afbf87af",
+    "solana": "aV3R9NPU6TkyA6r9NPF5bmAw5XXsjUU7r2whgBqondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ouster-inc-robinhood-token",
+   "symbol": "oust",
+   "name": "Ouster, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x40e7a279850e443f582059ae5dc1c3b6563e6395"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ouster-inc-coinbase-tokenized-stock",
+   "symbol": "oustc",
+   "name": "Ouster, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000314b9f5f580168766a"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

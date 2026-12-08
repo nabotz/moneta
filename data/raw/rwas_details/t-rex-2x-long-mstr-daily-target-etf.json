@@ -1,0 +1,42 @@
+{
+ "id": "t-rex-2x-long-mstr-daily-target-etf",
+ "symbol": "mstu",
+ "name": "T-Rex 2X Long MSTR Daily Target ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177258/thumb/MSTU.png?1789117325",
+  "small": "https://coin-images.coingecko.com/coins/images/102177258/small/MSTU.png?1789117325",
+  "large": "https://coin-images.coingecko.com/coins/images/102177258/large/MSTU.png?1789117325"
+ },
+ "web_slug": "t-rex-2x-long-mstr-daily-target-etf",
+ "tokens": [
+  {
+   "id": "t-rex-2x-long-mstr-daily-target-etf-rstock",
+   "symbol": "rmstu",
+   "name": "T-Rex 2X Long MSTR Daily Target ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8a2fa2c16f74911c299ef07dc0185143202e7624"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "t-rex-2x-long-mstr-daily-target-etf-dinari-tokenized-etf",
+   "symbol": "mstu",
+   "name": "T-Rex 2X Long MSTR Daily Target ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x997eabc01cac614e20fe8f658b5f82d84288a2d8",
+    "base": "0x2de02593023b8f276d673146a9bee4586c7fd95c",
+    "arbitrum-one": "0x3918d009d2157b37bb9806efdec941723b9efec5",
+    "avalanche": "0x367cda8503bf1ef3f84cc54df3328954ff9d86fe"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

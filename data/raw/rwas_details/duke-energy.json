@@ -1,0 +1,49 @@
+{
+ "id": "duke-energy",
+ "symbol": "duk",
+ "name": "Duke Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177406/thumb/DUK.png?1789117812",
+  "small": "https://coin-images.coingecko.com/coins/images/102177406/small/DUK.png?1789117812",
+  "large": "https://coin-images.coingecko.com/coins/images/102177406/large/DUK.png?1789117812"
+ },
+ "web_slug": "duke-energy",
+ "tokens": [
+  {
+   "id": "duke-energy-rstock",
+   "symbol": "rduk",
+   "name": "Duke Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xad72eafe09e9947fb9ad47a271c3650af2d5c2ed",
+    "morph-l2": "0xf8d41c7513ce386b6e29e93ba19f25dcdfe76e4d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "duke-energy-xstock",
+   "symbol": "dukx",
+   "name": "Duke Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0xaf8c938647f517aec81638b90313c414b3f71087",
+    "binance-smart-chain": "0xaf8c938647f517aec81638b90313c414b3f71087",
+    "ethereum": "0xaf8c938647f517aec81638b90313c414b3f71087",
+    "hyperevm": "0xaf8c938647f517aec81638b90313c414b3f71087",
+    "ink": "0xaf8c938647f517aec81638b90313c414b3f71087",
+    "optimistic-ethereum": "0xaf8c938647f517aec81638b90313c414b3f71087",
+    "solana": "XswU7kXY6dGgMqpiWW2jKSYVZMsCWv5LKcLaFBgYzPv",
+    "the-open-network": "EQCV_sttfZC1YoMZJJwiUyWPWKDOJraOElEPdWAG9e-T7GNJ",
+    "x-layer": "0xaf8c938647f517aec81638b90313c414b3f71087",
+    "mantle": "0xaf8c938647f517aec81638b90313c414b3f71087"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:41:50Z"
+}

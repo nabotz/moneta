@@ -1,0 +1,63 @@
+{
+ "id": "albemarle",
+ "symbol": "alb",
+ "name": "Albemarle",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172477/thumb/albon_160x160.png?1773506695",
+  "small": "https://coin-images.coingecko.com/coins/images/102172477/small/albon_160x160.png?1773506695",
+  "large": "https://coin-images.coingecko.com/coins/images/102172477/large/albon_160x160.png?1773506695"
+ },
+ "web_slug": "albemarle",
+ "tokens": [
+  {
+   "id": "albemarle-ondo-tokenized",
+   "symbol": "albon",
+   "name": "Albemarle (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1b468d5535ed7c19ce42f0073db7fdf441028131",
+    "binance-smart-chain": "0x0b790abd6594918de1022233b7cc79badb84d92a",
+    "solana": "B5KufqHkskgGYwMXtL8FSHgREAkMQvE3ykhH5Kmondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "albemarle-rstock",
+   "symbol": "ralb",
+   "name": "Albemarle Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3466c829ae70bfd7ea7c91433479e9dbea40668a",
+    "morph-l2": "0xe0718dcf8be5a94440dbd144ebce30ca9692556f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "albemarle-xstock",
+   "symbol": "albx",
+   "name": "Albemarle xStock",
+   "platforms": {
+    "arbitrum-one": "0x94164391de9fa0204aefd36a863743544dfa4f31",
+    "binance-smart-chain": "0x94164391de9fa0204aefd36a863743544dfa4f31",
+    "ethereum": "0x94164391de9fa0204aefd36a863743544dfa4f31",
+    "hyperevm": "0x94164391de9fa0204aefd36a863743544dfa4f31",
+    "ink": "0x94164391de9fa0204aefd36a863743544dfa4f31",
+    "optimistic-ethereum": "0x94164391de9fa0204aefd36a863743544dfa4f31",
+    "solana": "XsGea4488p7ydWQTQMYxtvCXDJiAJwgt4HsoKiKrGa3",
+    "the-open-network": "EQD1MTBDCxOUdlF1pqYwv9bUbJDGk-wPOyKtEYfTdspTshZ-",
+    "x-layer": "0x94164391de9fa0204aefd36a863743544dfa4f31",
+    "mantle": "0x94164391de9fa0204aefd36a863743544dfa4f31"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:50Z"
+}

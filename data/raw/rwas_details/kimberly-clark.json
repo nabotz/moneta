@@ -1,0 +1,48 @@
+{
+ "id": "kimberly-clark",
+ "symbol": "kmb",
+ "name": "Kimberly-Clark",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177624/thumb/782f85a083b33d78cb31cd18db7e2828.png?1789118521",
+  "small": "https://coin-images.coingecko.com/coins/images/102177624/small/782f85a083b33d78cb31cd18db7e2828.png?1789118521",
+  "large": "https://coin-images.coingecko.com/coins/images/102177624/large/782f85a083b33d78cb31cd18db7e2828.png?1789118521"
+ },
+ "web_slug": "kimberly-clark",
+ "tokens": [
+  {
+   "id": "kimberly-clark-rstock",
+   "symbol": "rkmb",
+   "name": "Kimberly-Clark Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x12349a387a313320ee4336a3fc01729f302f6adf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "kimberly-clark-xstock",
+   "symbol": "kmbx",
+   "name": "Kimberly-Clark xStock",
+   "platforms": {
+    "arbitrum-one": "0x518b9f5aa6e8ce40b0242f6c48e3947cb4255f3a",
+    "binance-smart-chain": "0x518b9f5aa6e8ce40b0242f6c48e3947cb4255f3a",
+    "ethereum": "0x518b9f5aa6e8ce40b0242f6c48e3947cb4255f3a",
+    "hyperevm": "0x518b9f5aa6e8ce40b0242f6c48e3947cb4255f3a",
+    "ink": "0x518b9f5aa6e8ce40b0242f6c48e3947cb4255f3a",
+    "optimistic-ethereum": "0x518b9f5aa6e8ce40b0242f6c48e3947cb4255f3a",
+    "solana": "XsNnfg6KXzaRsH8PE9T9YEahq3MQpSZ3dQAa4hcL1SN",
+    "the-open-network": "EQDZgrtViBu-g6cxNPoj29AU-I-uetnzYYKaPK6LExmnEWT6",
+    "x-layer": "0x518b9f5aa6e8ce40b0242f6c48e3947cb4255f3a",
+    "mantle": "0x518b9f5aa6e8ce40b0242f6c48e3947cb4255f3a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T13:09:20Z"
+}

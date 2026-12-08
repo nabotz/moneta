@@ -1,0 +1,30 @@
+{
+ "id": "proshares-short-s-p500",
+ "symbol": "sh",
+ "name": "ProShares Short S&P500",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175023/thumb/dinari-logo-green-with-margin.png?1785402932",
+  "small": "https://coin-images.coingecko.com/coins/images/102175023/small/dinari-logo-green-with-margin.png?1785402932",
+  "large": "https://coin-images.coingecko.com/coins/images/102175023/large/dinari-logo-green-with-margin.png?1785402932"
+ },
+ "web_slug": "proshares-short-s-p500",
+ "tokens": [
+  {
+   "id": "proshares-short-s-p500-dinari-tokenized-etf",
+   "symbol": "sh",
+   "name": "ProShares Short S&P500 (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xb28c38133fd4b0ba213ed067b5bb542be0cd6629",
+    "base": "0x24b0e7646e755bc9a413bc668f15681e271f9f3f",
+    "arbitrum-one": "0x6d665e26b0cbf6264411e4a9b6498e5b538d6669",
+    "avalanche": "0x6721472f4ed622d906c80f858320baa46c3337fb"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-02T10:33:30Z"
+}

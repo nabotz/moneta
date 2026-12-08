@@ -1,0 +1,74 @@
+{
+ "id": "macom-technology-solutions-holdings",
+ "symbol": "mtsi",
+ "name": "MACOM Technology Solutions Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173798/thumb/mtsion_160x160.png?1781494334",
+  "small": "https://coin-images.coingecko.com/coins/images/102173798/small/mtsion_160x160.png?1781494334",
+  "large": "https://coin-images.coingecko.com/coins/images/102173798/large/mtsion_160x160.png?1781494334"
+ },
+ "web_slug": "macom-technology-solutions-holdings",
+ "tokens": [
+  {
+   "id": "macom-technology-solutions-holdings-ondo-tokenized",
+   "symbol": "mtsion",
+   "name": "MACOM Technology Solutions Holdings (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x6e9c4bceddd057d66b65794a0093ad95c5fa0cc4",
+    "binance-smart-chain": "0x1dcd320c5d7b84cd407437c58d56cbbdd0d9d8f3",
+    "solana": "dAc8yWUrVra9v2PGsn3LT18oybsM62ysQ4ikWcpondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "macom-technology-solutions-holdings-inc-robinhood-token",
+   "symbol": "mtsi",
+   "name": "MACOM Technology Solutions Holdings, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xc93f4d80e268ab922e871bd169156c3cc41894e6"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "macom-technology-solutions-holdings-inc-rstock",
+   "symbol": "rmtsi",
+   "name": "MACOM Technology Solutions Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1cdc2727ac5c448c1554f18085c9970befda8127"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "macom-technology-solutions-xstock",
+   "symbol": "mtsix",
+   "name": "MACOM Technology Solutions xStock",
+   "platforms": {
+    "arbitrum-one": "0x8cf75f3f4d179b6bf28049cbb9181ce35b268a0f",
+    "binance-smart-chain": "0x8cf75f3f4d179b6bf28049cbb9181ce35b268a0f",
+    "ethereum": "0x8cf75f3f4d179b6bf28049cbb9181ce35b268a0f",
+    "hyperevm": "0x8cf75f3f4d179b6bf28049cbb9181ce35b268a0f",
+    "ink": "0x8cf75f3f4d179b6bf28049cbb9181ce35b268a0f",
+    "optimistic-ethereum": "0x8cf75f3f4d179b6bf28049cbb9181ce35b268a0f",
+    "solana": "XsGkSoEbLmqH2GCixj1MdGYHDbRaJdgnnDPrYhMuLxA",
+    "the-open-network": "EQDyRNSqIGzUbhQ2oVePZ0YduAVjCnWStJ0lE0Xvp8LzMJbs",
+    "x-layer": "0x8cf75f3f4d179b6bf28049cbb9181ce35b268a0f",
+    "mantle": "0x8cf75f3f4d179b6bf28049cbb9181ce35b268a0f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:40Z"
+}

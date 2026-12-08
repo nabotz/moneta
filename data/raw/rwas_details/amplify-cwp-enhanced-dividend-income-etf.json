@@ -1,0 +1,30 @@
+{
+ "id": "amplify-cwp-enhanced-dividend-income-etf",
+ "symbol": "divo",
+ "name": "Amplify CWP Enhanced Dividend Income ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175086/thumb/dinari-logo-green-with-margin.png?1785403154",
+  "small": "https://coin-images.coingecko.com/coins/images/102175086/small/dinari-logo-green-with-margin.png?1785403154",
+  "large": "https://coin-images.coingecko.com/coins/images/102175086/large/dinari-logo-green-with-margin.png?1785403154"
+ },
+ "web_slug": "amplify-cwp-enhanced-dividend-income-etf",
+ "tokens": [
+  {
+   "id": "amplify-cwp-enhanced-dividend-income-etf-dinari-tokenized-etf",
+   "symbol": "divo",
+   "name": "Amplify CWP Enhanced Dividend Income ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xc5668c968f2fd3b56c190cb3abbbc7a6ad52ce06",
+    "base": "0x812cded91dabfa948e2249fe137d14c1e81de386",
+    "arbitrum-one": "0x02d53c7fc4339260f1db0548ade8d585ed391df2",
+    "avalanche": "0xc5668c968f2fd3b56c190cb3abbbc7a6ad52ce06"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-11T15:23:40Z"
+}

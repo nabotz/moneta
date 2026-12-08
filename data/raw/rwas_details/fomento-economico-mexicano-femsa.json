@@ -1,0 +1,28 @@
+{
+ "id": "fomento-economico-mexicano-femsa",
+ "symbol": "fmx",
+ "name": "Fomento Económico Mexicano (FEMSA)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177771/thumb/finnhub_logo20260911-1-leu0cz.png?1789120809",
+  "small": "https://coin-images.coingecko.com/coins/images/102177771/small/finnhub_logo20260911-1-leu0cz.png?1789120809",
+  "large": "https://coin-images.coingecko.com/coins/images/102177771/large/finnhub_logo20260911-1-leu0cz.png?1789120809"
+ },
+ "web_slug": "fomento-economico-mexicano-femsa",
+ "tokens": [
+  {
+   "id": "fomento-economico-mexicano-femsa-rstock",
+   "symbol": "rfmx",
+   "name": "Fomento Económico Mexicano (FEMSA) Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4698d7ee44d4fcb56ca9e2fc301a0a5113a6abc1",
+    "morph-l2": "0x879af1342abf74efb163b40334c76832a9736e90"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-17T14:04:00Z"
+}

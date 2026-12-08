@@ -1,0 +1,49 @@
+{
+ "id": "american-tower",
+ "symbol": "amt",
+ "name": "American Tower",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177416/thumb/AMT.png?1789117846",
+  "small": "https://coin-images.coingecko.com/coins/images/102177416/small/AMT.png?1789117846",
+  "large": "https://coin-images.coingecko.com/coins/images/102177416/large/AMT.png?1789117846"
+ },
+ "web_slug": "american-tower",
+ "tokens": [
+  {
+   "id": "american-tower-corp-rstock",
+   "symbol": "ramt",
+   "name": "American Tower Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x33d5ae493f68dc4ed05ef6d6a616cb3ab6ad6334",
+    "morph-l2": "0xe364d210e4464a63c67ce1d9de48dd61d8a5f6cf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "american-tower-xstock",
+   "symbol": "amtx",
+   "name": "American Tower xStock",
+   "platforms": {
+    "arbitrum-one": "0x26fa8748a658e51ebebdfbe2eeb813470f10c9be",
+    "binance-smart-chain": "0x26fa8748a658e51ebebdfbe2eeb813470f10c9be",
+    "ethereum": "0x26fa8748a658e51ebebdfbe2eeb813470f10c9be",
+    "hyperevm": "0x26fa8748a658e51ebebdfbe2eeb813470f10c9be",
+    "ink": "0x26fa8748a658e51ebebdfbe2eeb813470f10c9be",
+    "optimistic-ethereum": "0x26fa8748a658e51ebebdfbe2eeb813470f10c9be",
+    "solana": "XsvYPZkrDDg7259oDv5E76HSmeLWgHPgNEQ44KVbJJU",
+    "the-open-network": "EQCjh3KT1yJkBesMo57VWQWhyrHWOzAsxdeRS8l9ySn5yhw8",
+    "x-layer": "0x26fa8748a658e51ebebdfbe2eeb813470f10c9be",
+    "mantle": "0x26fa8748a658e51ebebdfbe2eeb813470f10c9be"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-30T17:01:50Z"
+}

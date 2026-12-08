@@ -1,0 +1,51 @@
+{
+ "id": "forward-industries",
+ "symbol": "fwdi",
+ "name": "Forward Industries",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178979/thumb/42386.jpg?1790820308",
+  "small": "https://coin-images.coingecko.com/coins/images/102178979/small/42386.jpg?1790820308",
+  "large": "https://coin-images.coingecko.com/coins/images/102178979/large/42386.jpg?1790820308"
+ },
+ "web_slug": "forward-industries",
+ "tokens": [
+  {
+   "id": "forward-industries-bstocks-tokenized-stock",
+   "symbol": "fwdib",
+   "name": "Forward Industries (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x83f1a739fae6517c4672c5e10c8ea918925eb584"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "forward-industries-inc-backpack-securities",
+   "symbol": "fwdi",
+   "name": "Forward Industries, Inc. (Backpack Securities)",
+   "platforms": {
+    "solana": "FWDtiB5fXHdVAewPqvHPL2dh4aBC1C6GacQbePoQXKjz"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "forward-industries-rstock",
+   "symbol": "rfwdi",
+   "name": "Forward Industries Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9cbaf44854c13235fe2d5913a25635732198bb91"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

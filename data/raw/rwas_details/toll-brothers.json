@@ -1,0 +1,49 @@
+{
+ "id": "toll-brothers",
+ "symbol": "tol",
+ "name": "Toll Brothers",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178003/thumb/finnhub_logo20260911-1-urczp.png?1789121521",
+  "small": "https://coin-images.coingecko.com/coins/images/102178003/small/finnhub_logo20260911-1-urczp.png?1789121521",
+  "large": "https://coin-images.coingecko.com/coins/images/102178003/large/finnhub_logo20260911-1-urczp.png?1789121521"
+ },
+ "web_slug": "toll-brothers",
+ "tokens": [
+  {
+   "id": "toll-brothers-inc-rstock",
+   "symbol": "rtol",
+   "name": "Toll Brothers Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6b90de2b64b8767a7df9bec5e56da0e6d14b24f7",
+    "morph-l2": "0xd33b797f0701bcf78387576aba063fb47b2ec7f3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "toll-brothers-xstock",
+   "symbol": "tolx",
+   "name": "Toll Brothers xStock",
+   "platforms": {
+    "arbitrum-one": "0xd722acd6fd5006ef303107cb12d5930da1f41803",
+    "binance-smart-chain": "0xd722acd6fd5006ef303107cb12d5930da1f41803",
+    "ethereum": "0xd722acd6fd5006ef303107cb12d5930da1f41803",
+    "hyperevm": "0xd722acd6fd5006ef303107cb12d5930da1f41803",
+    "ink": "0xd722acd6fd5006ef303107cb12d5930da1f41803",
+    "optimistic-ethereum": "0xd722acd6fd5006ef303107cb12d5930da1f41803",
+    "solana": "XsnbxjqAYHWuP4Fro7GnJ3kkUh6g9B2xWUMwaVeVgyL",
+    "the-open-network": "EQC8N0lMcIlw9YLLlz0nJ-VjyPHC13xmWZCEEscbEL_AO_dZ",
+    "x-layer": "0xd722acd6fd5006ef303107cb12d5930da1f41803",
+    "mantle": "0xd722acd6fd5006ef303107cb12d5930da1f41803"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-19T18:01:20Z"
+}

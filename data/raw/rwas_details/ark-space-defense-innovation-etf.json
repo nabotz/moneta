@@ -1,0 +1,30 @@
+{
+ "id": "ark-space-defense-innovation-etf",
+ "symbol": "arkx",
+ "name": "ARK Space & Defense Innovation ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174980/thumb/dinari-logo-green-with-margin.png?1785402779",
+  "small": "https://coin-images.coingecko.com/coins/images/102174980/small/dinari-logo-green-with-margin.png?1785402779",
+  "large": "https://coin-images.coingecko.com/coins/images/102174980/large/dinari-logo-green-with-margin.png?1785402779"
+ },
+ "web_slug": "ark-space-defense-innovation-etf",
+ "tokens": [
+  {
+   "id": "ark-space-defense-innovation-etf-dinari-tokenized-etf",
+   "symbol": "arkx",
+   "name": "ARK Space & Defense Innovation ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xf0d7ee633636bae1d502a96f1130b00deaf06dc4",
+    "base": "0x32224be543fb8f338a9a6c337d84478e256ee219",
+    "arbitrum-one": "0x10ddf4850c43de1bcab504f53becdcd66a53d5c4",
+    "avalanche": "0xe7edd6453b9656603991bc32eec03ef22a963ec7"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:50Z"
+}

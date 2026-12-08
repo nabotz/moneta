@@ -1,0 +1,42 @@
+{
+ "id": "ishares-7-10-year-treasury-bond-etf",
+ "symbol": "ief",
+ "name": "iShares 7-10 Year Treasury Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172419/thumb/iefon_160x160.png?1773394528",
+  "small": "https://coin-images.coingecko.com/coins/images/102172419/small/iefon_160x160.png?1773394528",
+  "large": "https://coin-images.coingecko.com/coins/images/102172419/large/iefon_160x160.png?1773394528"
+ },
+ "web_slug": "ishares-7-10-year-treasury-bond-etf",
+ "tokens": [
+  {
+   "id": "ishares-7-10-year-treasury-bond-etf-ondo-tokenized",
+   "symbol": "iefon",
+   "name": "iShares 7-10 Year Treasury Bond ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa2ec76139028f279a1c790d323c57cc4158098d6",
+    "binance-smart-chain": "0xa486a0a05250e8621ba3b26c3bbc517145eba619",
+    "solana": "D4uWxzR5StYC6sTRhVts8Eboy3pmVtHeNC62dnQondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-7-10-year-treasury-bond-etf-rstock",
+   "symbol": "rief",
+   "name": "iShares 7-10 Year Treasury Bond ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x714c25823b0d24e1218a59de09d3519f5f971f8f",
+    "morph-l2": "0xa484864e488d22cd1491504c80c6b60ae8f21c91"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:10Z"
+}

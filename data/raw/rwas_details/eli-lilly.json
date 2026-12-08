@@ -1,0 +1,148 @@
+{
+ "id": "eli-lilly",
+ "symbol": "lly",
+ "name": "Eli Lilly",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55623/thumb/Ticker_LLY__Company_Name_Lilly__size_200x200_2x.png?1746862036",
+  "small": "https://coin-images.coingecko.com/coins/images/55623/small/Ticker_LLY__Company_Name_Lilly__size_200x200_2x.png?1746862036",
+  "large": "https://coin-images.coingecko.com/coins/images/55623/large/Ticker_LLY__Company_Name_Lilly__size_200x200_2x.png?1746862036"
+ },
+ "web_slug": "eli-lilly",
+ "tokens": [
+  {
+   "id": "eli-lilly-xstock",
+   "symbol": "llyx",
+   "name": "Eli Lilly xStock",
+   "platforms": {
+    "arbitrum-one": "0x19c41ea77b34bbdee61c3a87a75d1abda2ed0be4",
+    "ethereum": "0x19c41ea77b34bbdee61c3a87a75d1abda2ed0be4",
+    "binance-smart-chain": "0x19c41ea77b34bbdee61c3a87a75d1abda2ed0be4",
+    "mantle": "0x19c41ea77b34bbdee61c3a87a75d1abda2ed0be4",
+    "solana": "Xsnuv4omNoHozR6EEW5mXkw8Nrny5rB3jVfLqi6gKMH",
+    "the-open-network": "EQDexQFqhbyuy9VgK1eMdHXZAi5kC2WBbHe74mHWEdHVVwx2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "eli-lilly-bstocks-tokenized-stock",
+   "symbol": "llyb",
+   "name": "Eli Lilly (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x5407912f1aa4b9e05cbe6abeb9721547a643ec6b"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "eli-lilly-robinhood-tokenized-stock",
+   "symbol": "lly",
+   "name": "Eli Lilly • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x8005d266423c7ea827372c9c864491e5786600ea"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "eli-lilly-ondo-tokenized-stock",
+   "symbol": "llyon",
+   "name": "Eli Lilly (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf192957ae52db3eb088654403cc2eded014ae556",
+    "binance-smart-chain": "0x341d31b2be1fee9c00e395a62ba41837f4322eed",
+    "solana": "eGGxZwNSfuNKRqQLKaz2hc4QkA2mau7skyxPdj7ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "eli-lilly-and-company-backpack-securities",
+   "symbol": "lly",
+   "name": "Eli Lilly and Company (Backpack Securities)",
+   "platforms": {
+    "solana": "LLYuwZ33keFihgwoxXsBawy31AiRFLFSva32TYq5TvD"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "eli-lilly-co-coinbase-tokenized-stock",
+   "symbol": "llyc",
+   "name": "Eli Lilly & Co (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000f1a0f91e34892e4718"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "eli-lilly-and-co-rstock",
+   "symbol": "rlly",
+   "name": "Eli Lilly Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3d1c73a5fa0c5de8bfcfcbc1e97f0ffaab0782d5",
+    "morph-l2": "0xd4f1e4a017116cda804546d879d2567656fbad07"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "eli-lilly-dinari-tokenized-stock",
+   "symbol": "lly",
+   "name": "Eli Lilly (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xe42f5dd2ab7f19b3f7285d86e77a85ac07176319",
+    "base": "0xe819553d3c5fd4898e755997e36040a16c35b392",
+    "arbitrum-one": "0xd244b70b90a7b1ac98a8b53a43a63f3c070b1141",
+    "avalanche": "0xe42f5dd2ab7f19b3f7285d86e77a85ac07176319"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-eli-lilly-xstock",
+   "symbol": "wllyx",
+   "name": "Wrapped Eli Lilly xStock",
+   "platforms": {
+    "arbitrum-one": "0x3644971a7e971f60e707f7e8716ccac5a0461290"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "eli-lilly-and-co-stove-tokenized-stock",
+   "symbol": "llys",
+   "name": "Eli Lilly and Co (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xcbefe6d32eab3c4e0afa3e7d7eda4465a1991be5",
+    "pharos": "0xc89c3fabe294c094a69d331dab95d6f39c1bcd02",
+    "binance-smart-chain": "0xbf6df35429c43ac0c23b245f6efe70f4b08961a9"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

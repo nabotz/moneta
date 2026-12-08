@@ -1,0 +1,103 @@
+{
+ "id": "fluence-energy",
+ "symbol": "flnc",
+ "name": "Fluence Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175192/thumb/FLCNB.png?1785458741",
+  "small": "https://coin-images.coingecko.com/coins/images/102175192/small/FLCNB.png?1785458741",
+  "large": "https://coin-images.coingecko.com/coins/images/102175192/large/FLCNB.png?1785458741"
+ },
+ "web_slug": "fluence-energy",
+ "tokens": [
+  {
+   "id": "fluence-energy-bstocks-tokenized-stock",
+   "symbol": "flncb",
+   "name": "Fluence Energy (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x4af1d41cd9dd950dca43984b43aaa2a8702714ac"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "fluence-energy-ondo-tokenized",
+   "symbol": "flncon",
+   "name": "Fluence Energy (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf6c9c6b33bd3df0d761702db7075f89e561a54d8",
+    "binance-smart-chain": "0xf1a96d4b591e446445600789d60c73dd636b357c",
+    "solana": "bzoe1epsQLx65zmez4pWfBumYzpaFwRTvnmCjZVondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "fluence-energy-robinhood-tokenized-stock",
+   "symbol": "flnc",
+   "name": "Fluence Energy • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x282e87451e10fa6679bc7d76c69be44cd3fc777c"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "fluence-energy-inc-astock",
+   "symbol": "aflnc",
+   "name": "Fluence Energy Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0xfa63f789664f761e38e39f83a3617dbc1c8e0226",
+    "base": "0xfa63f789664f761e38e39f83a3617dbc1c8e0226",
+    "ethereum": "0xfa63f789664f761e38e39f83a3617dbc1c8e0226",
+    "monad": "0xfa63f789664f761e38e39f83a3617dbc1c8e0226",
+    "binance-smart-chain": "0xfa63f789664f761e38e39f83a3617dbc1c8e0226",
+    "robinhood": "0xfa63f789664f761e38e39f83a3617dbc1c8e0226"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "fluence-energy-xstock",
+   "symbol": "flncx",
+   "name": "Fluence Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0x4aaf56c5c9a04d6af855d3c963026d9e4bdd0ab6",
+    "binance-smart-chain": "0x4aaf56c5c9a04d6af855d3c963026d9e4bdd0ab6",
+    "ethereum": "0x4aaf56c5c9a04d6af855d3c963026d9e4bdd0ab6",
+    "hyperevm": "0x4aaf56c5c9a04d6af855d3c963026d9e4bdd0ab6",
+    "ink": "0x4aaf56c5c9a04d6af855d3c963026d9e4bdd0ab6",
+    "mantle": "0x4aaf56c5c9a04d6af855d3c963026d9e4bdd0ab6",
+    "optimistic-ethereum": "0x4aaf56c5c9a04d6af855d3c963026d9e4bdd0ab6",
+    "solana": "Xsc5BxL1ucvrQNXZqW3CT8M9gWTko1LPSLLkSVzGe9h",
+    "the-open-network": "EQD1mbIaFhfU3GvQqz93RWo48Rs_qk2JD9wcrF7dxfVMuKxs",
+    "x-layer": "0x4aaf56c5c9a04d6af855d3c963026d9e4bdd0ab6"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "fluence-energy-inc-coinbase-tokenized-stock",
+   "symbol": "flncc",
+   "name": "Fluence Energy, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000695b10dd3e1b0ea070"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

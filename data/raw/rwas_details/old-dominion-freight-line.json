@@ -1,0 +1,49 @@
+{
+ "id": "old-dominion-freight-line",
+ "symbol": "odfl",
+ "name": "Old Dominion Freight Line",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177498/thumb/ODFL.png?1789118118",
+  "small": "https://coin-images.coingecko.com/coins/images/102177498/small/ODFL.png?1789118118",
+  "large": "https://coin-images.coingecko.com/coins/images/102177498/large/ODFL.png?1789118118"
+ },
+ "web_slug": "old-dominion-freight-line",
+ "tokens": [
+  {
+   "id": "old-dominion-freight-line-rstock",
+   "symbol": "rodfl",
+   "name": "Old Dominion Freight Line Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfb0573c1d3cff334a09cf1384c61b2c5a46eede7",
+    "morph-l2": "0xa9fa507ca64d22c3bbe305365045d979b6fa181b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "old-dominion-freight-line-xstock",
+   "symbol": "odflx",
+   "name": "Old Dominion Freight Line xStock",
+   "platforms": {
+    "arbitrum-one": "0x488b7f10d6af0d5da18e758bd138e82b079a17ad",
+    "binance-smart-chain": "0x488b7f10d6af0d5da18e758bd138e82b079a17ad",
+    "ethereum": "0x488b7f10d6af0d5da18e758bd138e82b079a17ad",
+    "hyperevm": "0x488b7f10d6af0d5da18e758bd138e82b079a17ad",
+    "ink": "0x488b7f10d6af0d5da18e758bd138e82b079a17ad",
+    "optimistic-ethereum": "0x488b7f10d6af0d5da18e758bd138e82b079a17ad",
+    "solana": "XsuEQKUzuiMTMwFTm6MHBeTvknFU585gwu9u4CNKjQD",
+    "the-open-network": "EQBp2igZhBGz73UUh_I6s9o-Ud6ULkBZzMONtp80uFVvjTIZ",
+    "x-layer": "0x488b7f10d6af0d5da18e758bd138e82b079a17ad",
+    "mantle": "0x488b7f10d6af0d5da18e758bd138e82b079a17ad"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T04:26:10Z"
+}

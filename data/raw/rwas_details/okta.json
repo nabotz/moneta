@@ -1,0 +1,61 @@
+{
+ "id": "okta",
+ "symbol": "okta",
+ "name": "Okta",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177147/thumb/62a8689f8d785eb9188e2b25571ee18c.png?1789116976",
+  "small": "https://coin-images.coingecko.com/coins/images/102177147/small/62a8689f8d785eb9188e2b25571ee18c.png?1789116976",
+  "large": "https://coin-images.coingecko.com/coins/images/102177147/large/62a8689f8d785eb9188e2b25571ee18c.png?1789116976"
+ },
+ "web_slug": "okta",
+ "tokens": [
+  {
+   "id": "okta-rstock",
+   "symbol": "rokta",
+   "name": "Okta Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4065f02c29fda4e8701c1a48d7f5227ec4eb9ce1",
+    "morph-l2": "0xd4f95888450a57dd8e928126d5302e447bac3d78"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "okta-xstock",
+   "symbol": "oktax",
+   "name": "Okta xStock",
+   "platforms": {
+    "arbitrum-one": "0x46e75757bdd40f3be9f6be392cb233e8772d946d",
+    "binance-smart-chain": "0x46e75757bdd40f3be9f6be392cb233e8772d946d",
+    "ethereum": "0x46e75757bdd40f3be9f6be392cb233e8772d946d",
+    "hyperevm": "0x46e75757bdd40f3be9f6be392cb233e8772d946d",
+    "ink": "0x46e75757bdd40f3be9f6be392cb233e8772d946d",
+    "optimistic-ethereum": "0x46e75757bdd40f3be9f6be392cb233e8772d946d",
+    "solana": "XsHXJXdfTGnrfygPVvnzb7xdsUiunEQZew7teAyvosL",
+    "the-open-network": "EQAIlDE5MPO1etcRk5qh9n7yiWf7AK6GobcqFIoEA-ZAcBDU",
+    "x-layer": "0x46e75757bdd40f3be9f6be392cb233e8772d946d",
+    "mantle": "0x46e75757bdd40f3be9f6be392cb233e8772d946d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "okta-inc-coinbase-tokenized-stock",
+   "symbol": "oktac",
+   "name": "Okta, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000002570652530a5e0f771"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

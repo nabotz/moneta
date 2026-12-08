@@ -1,0 +1,28 @@
+{
+ "id": "monday-com",
+ "symbol": "mndy",
+ "name": "monday.com",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177220/thumb/72cc288c7a64446951aa0a13e5ccf408.png?1789117204",
+  "small": "https://coin-images.coingecko.com/coins/images/102177220/small/72cc288c7a64446951aa0a13e5ccf408.png?1789117204",
+  "large": "https://coin-images.coingecko.com/coins/images/102177220/large/72cc288c7a64446951aa0a13e5ccf408.png?1789117204"
+ },
+ "web_slug": "monday-com",
+ "tokens": [
+  {
+   "id": "monday-com-rstock",
+   "symbol": "rmndy",
+   "name": "monday.com Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x08e0f51fe43b9b90451d1d76497fe09bd98ee16d",
+    "morph-l2": "0x8d14c4cd53359c38b43438daa9a10a6a1fb754f7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-11T21:07:00Z"
+}

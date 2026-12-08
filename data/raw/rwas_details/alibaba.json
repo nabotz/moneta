@@ -1,0 +1,106 @@
+{
+ "id": "alibaba",
+ "symbol": "baba",
+ "name": "Alibaba - ADR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174588/thumb/babab-bstocks.png?1784149906",
+  "small": "https://coin-images.coingecko.com/coins/images/102174588/small/babab-bstocks.png?1784149906",
+  "large": "https://coin-images.coingecko.com/coins/images/102174588/large/babab-bstocks.png?1784149906"
+ },
+ "web_slug": "alibaba",
+ "tokens": [
+  {
+   "id": "alibaba-bstocks-tokenized-stock",
+   "symbol": "babab",
+   "name": "Alibaba (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x4ef9d3062c7f6eba4aae4990c5036598c6eff4ec"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "alibaba-ondo-tokenized-stock",
+   "symbol": "babaon",
+   "name": "Alibaba (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x41765f0fcddc276309195166c7a62ae522fa09ef",
+    "binance-smart-chain": "0xd5964f3fcee8d649995ab88f04b8982539c282d2",
+    "hyperevm": "0x799bf997b733cab2e1377d0411b63e35133991eb",
+    "solana": "1zvb9ELBFShBCWKEk5jRTJAaPAwtVt7quEXx1X4ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "alibaba-robinhood-tokenized-stock",
+   "symbol": "baba",
+   "name": "Alibaba • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xad25ac6c84d497db898fa1e8387bf6af3532a1c4"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "alibaba-rstock",
+   "symbol": "rbaba",
+   "name": "Alibaba Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7d310a5f26e8e3184280799b6ac1e2e724cee37c",
+    "morph-l2": "0xdf5fa14ae1225f292e961bfc756d347b25e06c43"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "alibaba-group-holding-backpack-securities",
+   "symbol": "baba",
+   "name": "Alibaba Group Holding (Backpack Securities)",
+   "platforms": {
+    "solana": "BABANGA4JE7Kkam4nTrALAwAVgsNJUuFJnnkF7S16BZp"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "alibaba-group-holding-dinari-tokenized-stock",
+   "symbol": "baba",
+   "name": "Alibaba Group Holding (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf9879f509cc783a67126a37a665d2d592f339278",
+    "base": "0x7951f24de147e7d0a15bc3b51ed405a9bee23f0e",
+    "arbitrum-one": "0x626af89dd72c5848ba701bd30645d8d232d7ea3a",
+    "avalanche": "0xf9879f509cc783a67126a37a665d2d592f339278"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "alibaba-st0x-tokenized-stock",
+   "symbol": "wtbaba",
+   "name": "Alibaba (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0x7e5cc7eae0455a07ab4abf354e0f5657ba2888bd"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

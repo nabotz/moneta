@@ -1,0 +1,68 @@
+{
+ "id": "american-airlines-group",
+ "symbol": "aal",
+ "name": "American Airlines Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177242/thumb/8ba98cd925d4d3d7aa0ef792a6d548a2.png?1789117274",
+  "small": "https://coin-images.coingecko.com/coins/images/102177242/small/8ba98cd925d4d3d7aa0ef792a6d548a2.png?1789117274",
+  "large": "https://coin-images.coingecko.com/coins/images/102177242/large/8ba98cd925d4d3d7aa0ef792a6d548a2.png?1789117274"
+ },
+ "web_slug": "american-airlines-group",
+ "tokens": [
+  {
+   "id": "american-airlines-rstock",
+   "symbol": "raal",
+   "name": "American Airlines Group Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdc4a86c24b8420b5cdc0fc834fc88fda2963230d",
+    "morph-l2": "0x1a4797f6084170c4aca76db988eeebca84804d09"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "american-airlines-group-ondo-tokenized-stocks",
+   "symbol": "aalon",
+   "name": "American Airlines Group (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xbe8eb7b51a08f9d52bb6c8c7eca699f0f89bfc02",
+    "binance-smart-chain": "0x02d608506ca0048d0d991a11f1e7fb8cad1e44f8",
+    "solana": "9wYZetvT8J2ptfsRca5gzLBGvcUug38mp9yT3xaondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "american-airlines-stove-tokenized-stock",
+   "symbol": "aals",
+   "name": "American Airlines (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xb41e59b27fcd33de0825e07d1d79261542081293",
+    "binance-smart-chain": "0x81494ae877c8daabb9392a12f6acdb027719950b",
+    "pharos": "0xf53a34ed05bb7e8e32da63c8fb5b7c7f0ca772a9"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "american-airlines-group-inc-coinbase-tokenized-stock",
+   "symbol": "aalc",
+   "name": "American Airlines Group Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000004feb8d277dd14b08bb"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

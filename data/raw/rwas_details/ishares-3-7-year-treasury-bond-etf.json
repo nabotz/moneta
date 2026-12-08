@@ -1,0 +1,29 @@
+{
+ "id": "ishares-3-7-year-treasury-bond-etf",
+ "symbol": "iei",
+ "name": "iShares 3-7 Year Treasury Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173828/thumb/ieion_160x160.png?1781494686",
+  "small": "https://coin-images.coingecko.com/coins/images/102173828/small/ieion_160x160.png?1781494686",
+  "large": "https://coin-images.coingecko.com/coins/images/102173828/large/ieion_160x160.png?1781494686"
+ },
+ "web_slug": "ishares-3-7-year-treasury-bond-etf",
+ "tokens": [
+  {
+   "id": "ishares-3-7-year-treasury-bond-etf-ondo-tokenized",
+   "symbol": "ieion",
+   "name": "iShares 3-7 Year Treasury Bond ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xe905c437a30ae6d8c0576e0d9f6360b93b94976d",
+    "binance-smart-chain": "0x4e07b55e62f443859706e03aea0b3fe3a1bfea8b",
+    "solana": "wuzf2FDZTRbRY3ZnndMeQ38Wk9YTDGGXTA63nUyondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:10:50Z"
+}

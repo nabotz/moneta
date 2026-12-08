@@ -1,0 +1,64 @@
+{
+ "id": "tjx-companies",
+ "symbol": "tjx",
+ "name": "TJX Companies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174957/thumb/dinari-logo-green-with-margin.png?1785402696",
+  "small": "https://coin-images.coingecko.com/coins/images/102174957/small/dinari-logo-green-with-margin.png?1785402696",
+  "large": "https://coin-images.coingecko.com/coins/images/102174957/large/dinari-logo-green-with-margin.png?1785402696"
+ },
+ "web_slug": "tjx-companies",
+ "tokens": [
+  {
+   "id": "tjx-companies-dinari-tokenized-stock",
+   "symbol": "tjx",
+   "name": "TJX Companies (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x90fa6faf82ddcbbbd48f66ee70b8515a7a626ac3",
+    "base": "0xf61558b2bc330c55ae85679be03a76dc0a8c9ed2",
+    "arbitrum-one": "0x50f7b76a0b888e5d7196f1a472d2e567d425c761",
+    "avalanche": "0x381e8b294e14725ce8792051a3aec68b60f7b678"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "tjx-companies-rstock",
+   "symbol": "rtjx",
+   "name": "TJX Companies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc59ac11321574d0aadb98611930051540ae9d6ae",
+    "morph-l2": "0xb7dd67b25060799c2e69d6e71bd64e4744f5db8d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "tjx-companies-xstock",
+   "symbol": "tjxx",
+   "name": "TJX Companies xStock",
+   "platforms": {
+    "arbitrum-one": "0xcf1f5be54cfcf61a79a427c92835ac043266decd",
+    "binance-smart-chain": "0xcf1f5be54cfcf61a79a427c92835ac043266decd",
+    "ethereum": "0xcf1f5be54cfcf61a79a427c92835ac043266decd",
+    "hyperevm": "0xcf1f5be54cfcf61a79a427c92835ac043266decd",
+    "ink": "0xcf1f5be54cfcf61a79a427c92835ac043266decd",
+    "optimistic-ethereum": "0xcf1f5be54cfcf61a79a427c92835ac043266decd",
+    "solana": "XsPWZN3FYcrvpEnxrQqogbVZtxpRX9tFomymKw2dWJS",
+    "the-open-network": "EQCvXVzjCRyygs-b1GYj5Bw7wl3sxbVnqUruthW0LwJabCUe",
+    "x-layer": "0xcf1f5be54cfcf61a79a427c92835ac043266decd",
+    "mantle": "0xcf1f5be54cfcf61a79a427c92835ac043266decd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T07:28:10Z"
+}

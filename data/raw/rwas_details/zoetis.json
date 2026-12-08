@@ -1,0 +1,48 @@
+{
+ "id": "zoetis",
+ "symbol": "zts",
+ "name": "Zoetis",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177618/thumb/3d7d632fab1f731482056eb0ffeb24ff.png?1789118502",
+  "small": "https://coin-images.coingecko.com/coins/images/102177618/small/3d7d632fab1f731482056eb0ffeb24ff.png?1789118502",
+  "large": "https://coin-images.coingecko.com/coins/images/102177618/large/3d7d632fab1f731482056eb0ffeb24ff.png?1789118502"
+ },
+ "web_slug": "zoetis",
+ "tokens": [
+  {
+   "id": "zoetis-rstock",
+   "symbol": "rzts",
+   "name": "Zoetis Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe3569d225de3b6290f69e15ad39e129bd54ea430"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "zoetis-xstock",
+   "symbol": "ztsx",
+   "name": "Zoetis xStock",
+   "platforms": {
+    "arbitrum-one": "0xe15f68fa7199200677e652eb7799b0521401a3e9",
+    "binance-smart-chain": "0xe15f68fa7199200677e652eb7799b0521401a3e9",
+    "ethereum": "0xe15f68fa7199200677e652eb7799b0521401a3e9",
+    "hyperevm": "0xe15f68fa7199200677e652eb7799b0521401a3e9",
+    "ink": "0xe15f68fa7199200677e652eb7799b0521401a3e9",
+    "optimistic-ethereum": "0xe15f68fa7199200677e652eb7799b0521401a3e9",
+    "solana": "XsRPgsEQ3dFR84DhMv18jtob5D77FivAsTTsv1jCYmv",
+    "the-open-network": "EQBcCJwoYMA9vvAcwGgsEhLH91-7tI1MiI6abyrlxD2Gakz5",
+    "x-layer": "0xe15f68fa7199200677e652eb7799b0521401a3e9",
+    "mantle": "0xe15f68fa7199200677e652eb7799b0521401a3e9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:40Z"
+}

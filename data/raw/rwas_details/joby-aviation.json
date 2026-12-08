@@ -1,0 +1,40 @@
+{
+ "id": "joby-aviation",
+ "symbol": "joby",
+ "name": "Joby Aviation",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177035/thumb/7e9148454fb91df1a9b5f8d342f51912.png?1789116623",
+  "small": "https://coin-images.coingecko.com/coins/images/102177035/small/7e9148454fb91df1a9b5f8d342f51912.png?1789116623",
+  "large": "https://coin-images.coingecko.com/coins/images/102177035/large/7e9148454fb91df1a9b5f8d342f51912.png?1789116623"
+ },
+ "web_slug": "joby-aviation",
+ "tokens": [
+  {
+   "id": "joby-aviation-rstock",
+   "symbol": "rjoby",
+   "name": "Joby Aviation Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5ba1fccd3b366bb57fd712c23c281e1b957eed85",
+    "morph-l2": "0x5d58ef9350304102525504fbe43543ded9264a2e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "joby-aviation-inc-robinhood-token",
+   "symbol": "joby",
+   "name": "Joby Aviation, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xb334c5ce741b80b5b671f47f5c269cb193fe8e24"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

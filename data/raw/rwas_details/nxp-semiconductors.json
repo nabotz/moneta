@@ -1,0 +1,28 @@
+{
+ "id": "nxp-semiconductors",
+ "symbol": "nxpi",
+ "name": "NXP Semiconductors",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177075/thumb/68b00edc368417288337ac2c768f8ed8.png?1789116750",
+  "small": "https://coin-images.coingecko.com/coins/images/102177075/small/68b00edc368417288337ac2c768f8ed8.png?1789116750",
+  "large": "https://coin-images.coingecko.com/coins/images/102177075/large/68b00edc368417288337ac2c768f8ed8.png?1789116750"
+ },
+ "web_slug": "nxp-semiconductors",
+ "tokens": [
+  {
+   "id": "nxp-semiconductors-rstock",
+   "symbol": "rnxpi",
+   "name": "NXP Semiconductors Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3500eb7ab0cb52e21ec124d12c4a121c63b604ad",
+    "morph-l2": "0xf34d1f50373e09c730ba5d834eb3db0db3c08349"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

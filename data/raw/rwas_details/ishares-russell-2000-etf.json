@@ -1,0 +1,82 @@
+{
+ "id": "ishares-russell-2000-etf",
+ "symbol": "iwm",
+ "name": "iShares Russell 2000 ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68646/thumb/iwmon_160x160.png?1756156170",
+  "small": "https://coin-images.coingecko.com/coins/images/68646/small/iwmon_160x160.png?1756156170",
+  "large": "https://coin-images.coingecko.com/coins/images/68646/large/iwmon_160x160.png?1756156170"
+ },
+ "web_slug": "ishares-russell-2000-etf",
+ "tokens": [
+  {
+   "id": "ishares-russell-2000-etf-ondo-tokenized-etf",
+   "symbol": "iwmon",
+   "name": "iShares Russell 2000 ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x070d79021dd7e841123cb0cf554993bf683c511d",
+    "binance-smart-chain": "0x500eafc69b68acd6f27064f9b75f1c7d91cc4d9f",
+    "solana": "dvj2kKFSyjpnyYSYppgFdAEVfgjMEoQGi9VaV23ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "russell-2000-xstock",
+   "symbol": "iwmx",
+   "name": "Russell 2000 xStock",
+   "platforms": {
+    "ethereum": "0xdadfb355c6110eda0908740d52c834d6c2bcddc7",
+    "solana": "XsbELVbLGBkn7xfMfyYuUipKGt1iRUc2B7pYRvFTFu3"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "ishares-russell-2000-index-fund-bstocks-tokenized-etf",
+   "symbol": "iwmb",
+   "name": "iShares Russell 2000 Index Fund (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x5e0ec7c48f2da6d8db1a2c95d71c535bf8a77c41"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "ishares-russell-2000-etf-rstock",
+   "symbol": "riwm",
+   "name": "iShares Russell 2000 ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbd6af2ae887ecd0c81dc20362230cf02839764ae",
+    "morph-l2": "0x60c1ba209ffdad648015077acd4c28e9fc7f8c66"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ishares-russell-2000-etf-dinari-tokenized-etf",
+   "symbol": "iwm",
+   "name": "iShares Russell 2000 ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xd07ce3aa00a7b5988676980388d2e804a0c69491",
+    "base": "0xc0aaf96be8f50d666647543153067c1ba8f8b866",
+    "arbitrum-one": "0xd90f3d35ffc93848c7775325c209e64830852e75",
+    "avalanche": "0xd07ce3aa00a7b5988676980388d2e804a0c69491"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

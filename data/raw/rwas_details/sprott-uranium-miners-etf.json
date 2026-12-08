@@ -1,0 +1,42 @@
+{
+ "id": "sprott-uranium-miners-etf",
+ "symbol": "urnm",
+ "name": "Sprott Uranium Miners ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173897/thumb/urnmon_160x160.png?1781494455",
+  "small": "https://coin-images.coingecko.com/coins/images/102173897/small/urnmon_160x160.png?1781494455",
+  "large": "https://coin-images.coingecko.com/coins/images/102173897/large/urnmon_160x160.png?1781494455"
+ },
+ "web_slug": "sprott-uranium-miners-etf",
+ "tokens": [
+  {
+   "id": "sprott-uranium-miners-etf-ondo-tokenized",
+   "symbol": "urnmon",
+   "name": "Sprott Uranium Miners ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa65db7879774bd6758abaf583a91177afd96d5a3",
+    "binance-smart-chain": "0xca626a74420aaaf285987da23d829f9159ab867c",
+    "solana": "hieZTEZNBU67bMGULK9hWCB9h5jBPKdpRWiXpwkondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "sprott-uranium-miners-etf-rstock",
+   "symbol": "rurnm",
+   "name": "Sprott Uranium Miners ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdca459d5378d5f80aa626b0089362c916ecbc245",
+    "morph-l2": "0x5d49b6ebb6a504dd8d7c8525db31085b641df11d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

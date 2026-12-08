@@ -1,0 +1,59 @@
+{
+ "id": "graniteshares-etf-trust-graniteshares-2x-short-nvda-daily-etf",
+ "symbol": "nvd",
+ "name": "GraniteShares ETF Trust GraniteShares 2x Short NVDA Daily ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177537/thumb/24613960b50aaf8d803d77b0b1bc699b.png?1789118246",
+  "small": "https://coin-images.coingecko.com/coins/images/102177537/small/24613960b50aaf8d803d77b0b1bc699b.png?1789118246",
+  "large": "https://coin-images.coingecko.com/coins/images/102177537/large/24613960b50aaf8d803d77b0b1bc699b.png?1789118246"
+ },
+ "web_slug": "graniteshares-etf-trust-graniteshares-2x-short-nvda-daily-etf",
+ "tokens": [
+  {
+   "id": "graniteshares-2x-short-nvda-daily-etf-rstock",
+   "symbol": "rnvd",
+   "name": "GraniteShares ETF Trust GraniteShares 2x Short NVDA Daily ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3ad7d684839a14d61f7c6200bb07c42d86191c2a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "graniteshares-etf-trust-graniteshares-2x-short-nvda-daily-etf-dinari-tokenized-etf",
+   "symbol": "nvd",
+   "name": "GraniteShares ETF Trust GraniteShares 2x Short NVDA Daily ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x77eb61b64c333b11bfa69ac38cec99a0c38fa9d7",
+    "base": "0x8fe3baaa586167ed328a76dc08214389f9cf1f5a",
+    "arbitrum-one": "0x8d988b68c24e2f3a5e7a21021ed0858e1f2dbfaf",
+    "avalanche": "0x77eb61b64c333b11bfa69ac38cec99a0c38fa9d7"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "graniteshares-2x-short-nvda-daily-etf-astock",
+   "symbol": "anvd",
+   "name": "GraniteShares 2x Short NVDA Daily ETF aStock",
+   "platforms": {
+    "arbitrum-one": "0x9b4d9b20eac87c4da9912cdbdc111d991eef0681",
+    "monad": "0x9b4d9b20eac87c4da9912cdbdc111d991eef0681",
+    "ethereum": "0x9b4d9b20eac87c4da9912cdbdc111d991eef0681",
+    "base": "0x9b4d9b20eac87c4da9912cdbdc111d991eef0681",
+    "robinhood": "0x9b4d9b20eac87c4da9912cdbdc111d991eef0681",
+    "binance-smart-chain": "0x9b4d9b20eac87c4da9912cdbdc111d991eef0681"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

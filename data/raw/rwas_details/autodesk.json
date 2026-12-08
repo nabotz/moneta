@@ -1,0 +1,49 @@
+{
+ "id": "autodesk",
+ "symbol": "adsk",
+ "name": "Autodesk",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177510/thumb/ADSK.png?1789118158",
+  "small": "https://coin-images.coingecko.com/coins/images/102177510/small/ADSK.png?1789118158",
+  "large": "https://coin-images.coingecko.com/coins/images/102177510/large/ADSK.png?1789118158"
+ },
+ "web_slug": "autodesk",
+ "tokens": [
+  {
+   "id": "autodesk-rstock",
+   "symbol": "radsk",
+   "name": "Autodesk Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x283d9e47f36d172196ccee9aeb7589da8f7e01d8",
+    "morph-l2": "0x4c66566a0f9ed269c1cce5067c3e4822309c5c3e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "autodesk-xstock",
+   "symbol": "adskx",
+   "name": "Autodesk xStock",
+   "platforms": {
+    "arbitrum-one": "0x7320ff11b32baa599d44fc8c8ecb31c7932443e1",
+    "binance-smart-chain": "0x7320ff11b32baa599d44fc8c8ecb31c7932443e1",
+    "ethereum": "0x7320ff11b32baa599d44fc8c8ecb31c7932443e1",
+    "hyperevm": "0x7320ff11b32baa599d44fc8c8ecb31c7932443e1",
+    "ink": "0x7320ff11b32baa599d44fc8c8ecb31c7932443e1",
+    "optimistic-ethereum": "0x7320ff11b32baa599d44fc8c8ecb31c7932443e1",
+    "solana": "Xs2jBYo5VxMmuNjpBnMShsLB26dtK75bt42ag93ZdHU",
+    "the-open-network": "EQB7TpUTd4aBUSLWoh8xvNP6db2d3VisauV-058bsGSRHLPC",
+    "x-layer": "0x7320ff11b32baa599d44fc8c8ecb31c7932443e1",
+    "mantle": "0x7320ff11b32baa599d44fc8c8ecb31c7932443e1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-25T21:46:50Z"
+}

@@ -1,0 +1,99 @@
+{
+ "id": "cerebras-systems",
+ "symbol": "cbrs",
+ "name": "Cerebras Systems",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174365/thumb/cbrsb-bstocks.png?1783452748",
+  "small": "https://coin-images.coingecko.com/coins/images/102174365/small/cbrsb-bstocks.png?1783452748",
+  "large": "https://coin-images.coingecko.com/coins/images/102174365/large/cbrsb-bstocks.png?1783452748"
+ },
+ "web_slug": "cerebras-systems",
+ "tokens": [
+  {
+   "id": "cerebras-bstocks-tokenized-stock",
+   "symbol": "cbrsb",
+   "name": "Cerebras (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xe81c6bb0266cd68b4f17278531dd03ea1f12da4e"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "cerebras-systems-rstock",
+   "symbol": "rcbrs",
+   "name": "Cerebras Systems Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x923c30e0e9be33dca4d9e6c7c055b132bab78b47",
+    "morph-l2": "0xc74e3d5db484935560453442de1fde515d2ecf0f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cerebras-systems-ondo-tokenized",
+   "symbol": "cbrson",
+   "name": "Cerebras Systems (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x61882bb63af8e6a39531175cdfde1fcd98346503",
+    "binance-smart-chain": "0x441a4d4fc23f17f4cf23e3d60f12d2bd6f176728",
+    "solana": "c7KEKjzaTQYpTrHM2db8yq3bikPpcXrHgBV8Qcgondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "cerebras-systems-robinhood-tokenized-stock",
+   "symbol": "cbrs",
+   "name": "Cerebras Systems • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x5c90450bbb4273d7b2f17cf6917aeb237a569679"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "cerebras-systems-xstock",
+   "symbol": "cbrsx",
+   "name": "Cerebras Systems xStock",
+   "platforms": {
+    "arbitrum-one": "0x874c1986ede15f6520686652268e0d62d9a10618",
+    "binance-smart-chain": "0x874c1986ede15f6520686652268e0d62d9a10618",
+    "ethereum": "0x874c1986ede15f6520686652268e0d62d9a10618",
+    "hyperevm": "0x874c1986ede15f6520686652268e0d62d9a10618",
+    "ink": "0x874c1986ede15f6520686652268e0d62d9a10618",
+    "optimistic-ethereum": "0x874c1986ede15f6520686652268e0d62d9a10618",
+    "solana": "Xstq9oUsBPd8LSyivHhnt8P8t9xK5RYoM9P6izLczvm",
+    "the-open-network": "EQDYOu1Iad5DO6u9tv9tsnvMX6L9Jhv5XjclD_UmKV8UeuD3",
+    "x-layer": "0x874c1986ede15f6520686652268e0d62d9a10618",
+    "mantle": "0x874c1986ede15f6520686652268e0d62d9a10618"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "cerebras-systems-stove-tokenized-stock",
+   "symbol": "cbrss",
+   "name": "Cerebras Systems (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x14e02ea3d9119188509fbf614898f48d7cd57faa"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

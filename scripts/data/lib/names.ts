@@ -92,6 +92,14 @@ export function namesMatch(tokenName: string, assetName: string): boolean {
   return token.startsWith(`${asset} `) || asset.startsWith(`${token} `);
 }
 
+/** Infer the leverage or inverse warning when an ETF profile is unavailable. */
+export function isLeveragedEtf(name: string): boolean {
+  // Bond duration and futures tenor also use "short" in product names.
+  const strategy = name.replace(/\b(?:ultra[- ]+)?short[- ]+(?:term|duration|maturity|income)\b/gi, ' ');
+  return /\b(?:[23](?:\.0)?x|ultra|ultrapro|ultrashort|bull|bear|inverse|short)\b/i.test(strategy)
+    || /\bdaily\b.*\blong\b/i.test(strategy);
+}
+
 /**
  * ETF holding symbols → catalog symbols. Alpha Vantage uses the exchange
  * ticker; Coingecko RWA symbols are usually the same, with a few share-class

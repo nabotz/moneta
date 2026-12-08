@@ -7,11 +7,9 @@
  *   npx tsx scripts/data/validate-themes.ts
  *
  * Checks
- *   - `theme` is a unique slug, `keywords[]` is non-empty and lowercase-ish
+ *   - `theme` is a unique slug and `keywords[]` contains non-empty strings
  *   - `assetIds[]` all exist in `data/catalog.json` (plus
  *     `docs/samples/rwas_universe.json` in `--from-samples` mode)
- *   - each theme that names a "primary" asset has it first (QQQ/SPY stay the
- *     broad fallback, per docs/SYSTEM_DESIGN.md §7.1)
  *   - at least 12 themes and 60 keywords overall
  *
  * Exit code 1 on any hard failure.
@@ -44,8 +42,8 @@ async function main(): Promise<void> {
   const seenKeywords = new Map<string, string>();
 
   for (const theme of themes) {
-    if (!theme.theme || seenThemes.has(theme.theme)) {
-      log.fail(`duplicate or empty theme name: "${theme.theme}"`);
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(theme.theme) || seenThemes.has(theme.theme)) {
+      log.fail(`duplicate or invalid theme slug: "${theme.theme}"`);
       failures += 1;
     }
     seenThemes.add(theme.theme);
@@ -53,9 +51,10 @@ async function main(): Promise<void> {
     if (!Array.isArray(theme.keywords) || theme.keywords.length === 0) {
       log.fail(`${theme.theme}: no keywords`);
       failures += 1;
+      continue;
     }
-    for (const keyword of theme.keywords ?? []) {
-      const normalized = keyword.trim().toLowerCase();
+    for (const keyword of theme.keywords) {
+      const normalized = typeof keyword === 'string' ? keyword.trim().toLowerCase() : '';
       if (!normalized) {
         log.fail(`${theme.theme}: empty keyword`);
         failures += 1;
@@ -98,7 +97,7 @@ async function main(): Promise<void> {
   }
 
   for (const theme of themes.slice(0, 3)) {
-    log.info(`sample: ${theme.theme} → ${theme.assetIds.join(', ')} (${theme.keywords.length} keywords)`);
+    log.info(`sample: ${theme.theme} → ${theme.assetIds?.join(', ')} (${theme.keywords?.length ?? 0} keywords)`);
   }
 }
 

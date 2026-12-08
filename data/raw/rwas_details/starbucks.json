@@ -1,0 +1,78 @@
+{
+ "id": "starbucks",
+ "symbol": "sbux",
+ "name": "Starbucks",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68564/thumb/sbuxon_160x160.png?1756106053",
+  "small": "https://coin-images.coingecko.com/coins/images/68564/small/sbuxon_160x160.png?1756106053",
+  "large": "https://coin-images.coingecko.com/coins/images/68564/large/sbuxon_160x160.png?1756106053"
+ },
+ "web_slug": "starbucks",
+ "tokens": [
+  {
+   "id": "starbucks-ondo-tokenized-stock",
+   "symbol": "sbuxon",
+   "name": "Starbucks (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf15fbc1349ab99abad63db3f9a510bf413be3bef",
+    "binance-smart-chain": "0x94d7754541b829a87321d56121bc544167ac490d",
+    "solana": "iPFqjcZQTNMNXA4kbShbMhfAVD8yr8Uq9UtXMV6ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "starbucks-dinari-tokenized-stock",
+   "symbol": "sbux",
+   "name": "Starbucks (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x86ccbf2471be7ebca2c2c92a12fcf7089a44b4df",
+    "base": "0x9b42e4afcc2046070fa00ff8213d59eef6e4264e",
+    "arbitrum-one": "0x4b72de2da8be112cad87773b47537cf550676ffa",
+    "avalanche": "0xb79509f6407061cfcceeb94cbf699e7ea5a346f9"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "starbucks-rstock",
+   "symbol": "rsbux",
+   "name": "Starbucks Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x68d6af5db9549fa1d329234218b6bb1bd196d407",
+    "morph-l2": "0x6d2167de76fa6a0a2fac18a7d89727c9ddcbdc97"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "starbucks-xstock",
+   "symbol": "sbuxx",
+   "name": "Starbucks xStock",
+   "platforms": {
+    "arbitrum-one": "0x5667c2d45acb2933ce129b53615aaf17c69f262c",
+    "binance-smart-chain": "0x5667c2d45acb2933ce129b53615aaf17c69f262c",
+    "ethereum": "0x5667c2d45acb2933ce129b53615aaf17c69f262c",
+    "hyperevm": "0x5667c2d45acb2933ce129b53615aaf17c69f262c",
+    "ink": "0x5667c2d45acb2933ce129b53615aaf17c69f262c",
+    "optimistic-ethereum": "0x5667c2d45acb2933ce129b53615aaf17c69f262c",
+    "solana": "Xs9gd8SGbYQn9kkUYQayn46BdqQbvvUshEF6ZpRAzM7",
+    "the-open-network": "EQDBTsDXBUrRl6IVg6svlBK_Ffjs4tkux10x-q3SB0Diop57",
+    "x-layer": "0x5667c2d45acb2933ce129b53615aaf17c69f262c",
+    "mantle": "0x5667c2d45acb2933ce129b53615aaf17c69f262c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "american-electric-power",
+ "symbol": "aep",
+ "name": "American Electric Power",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177455/thumb/AEP.png?1789117973",
+  "small": "https://coin-images.coingecko.com/coins/images/102177455/small/AEP.png?1789117973",
+  "large": "https://coin-images.coingecko.com/coins/images/102177455/large/AEP.png?1789117973"
+ },
+ "web_slug": "american-electric-power",
+ "tokens": [
+  {
+   "id": "american-electric-power-rstock",
+   "symbol": "raep",
+   "name": "American Electric Power Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe132eab7ff8e11d5ecdd178f13356f4ca02b5c3a",
+    "morph-l2": "0xaed9bed5623a1546f441068ade4542dad6ecacd0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "american-electric-power-xstock",
+   "symbol": "aepx",
+   "name": "American Electric Power xStock",
+   "platforms": {
+    "arbitrum-one": "0xce3ec6d03c17c35a814444e079bd6aa5a14387e8",
+    "binance-smart-chain": "0xce3ec6d03c17c35a814444e079bd6aa5a14387e8",
+    "ethereum": "0xce3ec6d03c17c35a814444e079bd6aa5a14387e8",
+    "hyperevm": "0xce3ec6d03c17c35a814444e079bd6aa5a14387e8",
+    "ink": "0xce3ec6d03c17c35a814444e079bd6aa5a14387e8",
+    "optimistic-ethereum": "0xce3ec6d03c17c35a814444e079bd6aa5a14387e8",
+    "solana": "XsP8GpS93XjmDg5oVVCVqZsffkWadVCqZYp4BFFJnJm",
+    "the-open-network": "EQBmgdU1pFPb4lTXTPmC_w_ha25g8HSoALELag9x6kEG-11b",
+    "x-layer": "0xce3ec6d03c17c35a814444e079bd6aa5a14387e8",
+    "mantle": "0xce3ec6d03c17c35a814444e079bd6aa5a14387e8"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:41:50Z"
+}

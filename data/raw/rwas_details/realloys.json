@@ -1,0 +1,29 @@
+{
+ "id": "realloys",
+ "symbol": "aloy",
+ "name": "REalloys",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173839/thumb/aloyon_160x160.png?1781494605",
+  "small": "https://coin-images.coingecko.com/coins/images/102173839/small/aloyon_160x160.png?1781494605",
+  "large": "https://coin-images.coingecko.com/coins/images/102173839/large/aloyon_160x160.png?1781494605"
+ },
+ "web_slug": "realloys",
+ "tokens": [
+  {
+   "id": "realloys-ondo-tokenized",
+   "symbol": "aloyon",
+   "name": "REalloys (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x4cdd1099146f28a9b428cd85f36b562b6d05c8c8",
+    "binance-smart-chain": "0x941e3a7a6fc97b094c63a0348367cf90d93ff090",
+    "solana": "ndHvUEgrvZquSR6wZv2cG1AiBr7e7HGuWvfPULcondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

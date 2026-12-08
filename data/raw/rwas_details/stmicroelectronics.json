@@ -1,0 +1,42 @@
+{
+ "id": "stmicroelectronics",
+ "symbol": "stm",
+ "name": "STMicroelectronics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177226/thumb/b318e9667aaf9a4aa6a77d45a8beaece.png?1789117223",
+  "small": "https://coin-images.coingecko.com/coins/images/102177226/small/b318e9667aaf9a4aa6a77d45a8beaece.png?1789117223",
+  "large": "https://coin-images.coingecko.com/coins/images/102177226/large/b318e9667aaf9a4aa6a77d45a8beaece.png?1789117223"
+ },
+ "web_slug": "stmicroelectronics",
+ "tokens": [
+  {
+   "id": "stmicroelectronics-rstock",
+   "symbol": "rstm",
+   "name": "STMicroelectronics Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x69998a903795bd7e4934bb66a48892fc10e781e9",
+    "morph-l2": "0x275bb992ff2de0cf90759572b3637e0a44d6f1e5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "stmicroelectronics-ondo-tokenized",
+   "symbol": "stmon",
+   "name": "STMicroelectronics (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf5852886fff060df3af99a4246456fca26445e8c",
+    "binance-smart-chain": "0x8b46599e0e80a34f37e97df58e741ca904cdfabd",
+    "solana": "bM2VSRfbYPt29YRD9F2wTCSCSQaHtNCuz1znNDCondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

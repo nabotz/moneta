@@ -1,0 +1,79 @@
+{
+ "id": "c3-ai",
+ "symbol": "ai",
+ "name": "C3.ai",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176872/thumb/aion.png?1788935037",
+  "small": "https://coin-images.coingecko.com/coins/images/102176872/small/aion.png?1788935037",
+  "large": "https://coin-images.coingecko.com/coins/images/102176872/large/aion.png?1788935037"
+ },
+ "web_slug": "c3-ai",
+ "tokens": [
+  {
+   "id": "c3-ai-ondo-tokenized-stock",
+   "symbol": "aion",
+   "name": "C3.ai (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4554ad55cca5e7cb97b77813f486aaf6d4d9ab62",
+    "binance-smart-chain": "0xbb8c10f7e828e3279df8cc3397a5212f845c509b",
+    "solana": "rVMtUyy1ohurejV9qd81y9cPRHNA1A2QqWAErqfondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "c3-ai-inc-astock",
+   "symbol": "aai",
+   "name": "C3.ai Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x59a036fc042b5b15cb36a4e1fe1bccfcf18f8d63",
+    "robinhood": "0x59a036fc042b5b15cb36a4e1fe1bccfcf18f8d63",
+    "base": "0x59a036fc042b5b15cb36a4e1fe1bccfcf18f8d63",
+    "ethereum": "0x59a036fc042b5b15cb36a4e1fe1bccfcf18f8d63",
+    "monad": "0x59a036fc042b5b15cb36a4e1fe1bccfcf18f8d63",
+    "binance-smart-chain": "0x59a036fc042b5b15cb36a4e1fe1bccfcf18f8d63"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "c3-ai-xstock",
+   "symbol": "aix",
+   "name": "C3.ai xStock",
+   "platforms": {
+    "arbitrum-one": "0xf95823d1f58bd633cd51e407c20f8ce7f50becb9",
+    "binance-smart-chain": "0xf95823d1f58bd633cd51e407c20f8ce7f50becb9",
+    "ethereum": "0xf95823d1f58bd633cd51e407c20f8ce7f50becb9",
+    "hyperevm": "0xf95823d1f58bd633cd51e407c20f8ce7f50becb9",
+    "ink": "0xf95823d1f58bd633cd51e407c20f8ce7f50becb9",
+    "mantle": "0xf95823d1f58bd633cd51e407c20f8ce7f50becb9",
+    "optimistic-ethereum": "0xf95823d1f58bd633cd51e407c20f8ce7f50becb9",
+    "solana": "Xs7QhN79WzM4hjfHbu2W46ZRkdyumim3ooJHhPxenoU",
+    "the-open-network": "EQCrG1SLMff5eALHZSWjzm63sUDVGrLVquiYqOeKy1THgfxA",
+    "x-layer": "0xf95823d1f58bd633cd51e407c20f8ce7f50becb9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "c3-ai-inc-coinbase-tokenized-stock",
+   "symbol": "aic",
+   "name": "C3.ai, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000072b5c2b2d18ee8a2a5"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:30Z"
+}

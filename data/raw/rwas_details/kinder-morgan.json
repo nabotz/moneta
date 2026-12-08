@@ -1,0 +1,62 @@
+{
+ "id": "kinder-morgan",
+ "symbol": "kmi",
+ "name": "Kinder Morgan",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177452/thumb/KMI.png?1789117963",
+  "small": "https://coin-images.coingecko.com/coins/images/102177452/small/KMI.png?1789117963",
+  "large": "https://coin-images.coingecko.com/coins/images/102177452/large/KMI.png?1789117963"
+ },
+ "web_slug": "kinder-morgan",
+ "tokens": [
+  {
+   "id": "kinder-morgan-rstock",
+   "symbol": "rkmi",
+   "name": "Kinder Morgan Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xcf7eea8c6bb95999a1dfa732609d847501e1224b",
+    "morph-l2": "0xae56c804bdfdc3368371a9dbfc71b184c8004db9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "kinder-morgan-xstock",
+   "symbol": "kmix",
+   "name": "Kinder Morgan xStock",
+   "platforms": {
+    "arbitrum-one": "0x52b950de3c686c464161d9edc8ea9f877bd3997f",
+    "binance-smart-chain": "0x52b950de3c686c464161d9edc8ea9f877bd3997f",
+    "ethereum": "0x52b950de3c686c464161d9edc8ea9f877bd3997f",
+    "hyperevm": "0x52b950de3c686c464161d9edc8ea9f877bd3997f",
+    "ink": "0x52b950de3c686c464161d9edc8ea9f877bd3997f",
+    "optimistic-ethereum": "0x52b950de3c686c464161d9edc8ea9f877bd3997f",
+    "solana": "XsQxeWjN2M3Spr5YHRQiM1oQ8fgpJWtdBdg1E2ZrjFg",
+    "the-open-network": "EQDhVv_ZNoycdalQvp4jmRwkrvYxNNc7UTM9n5nUI7fGqXH3",
+    "x-layer": "0x52b950de3c686c464161d9edc8ea9f877bd3997f",
+    "mantle": "0x52b950de3c686c464161d9edc8ea9f877bd3997f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "kinder-morgan-stove-tokenized-stock",
+   "symbol": "kmis",
+   "name": "Kinder Morgan (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x0fdd4fabe3211d9ce0e2e8160782fa5d54358727",
+    "binance-smart-chain": "0x53835a2573e556a31852a98f0621cccded7e1183"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-10-27T10:49:10Z"
+}

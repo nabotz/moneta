@@ -1,0 +1,63 @@
+{
+ "id": "emerson-electric",
+ "symbol": "emr",
+ "name": "Emerson Electric",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173833/thumb/emron_160x160.png?1781494588",
+  "small": "https://coin-images.coingecko.com/coins/images/102173833/small/emron_160x160.png?1781494588",
+  "large": "https://coin-images.coingecko.com/coins/images/102173833/large/emron_160x160.png?1781494588"
+ },
+ "web_slug": "emerson-electric",
+ "tokens": [
+  {
+   "id": "emerson-electric-ondo-tokenized",
+   "symbol": "emron",
+   "name": "Emerson Electric (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x26719965000a3dcacc1451f836fbb9c883ccde85",
+    "binance-smart-chain": "0x60b273bdf00a9a52238ca706257f61efc55bdee0",
+    "solana": "nNyVbs9Qty6wU2YcP5KFh4SUxNWTdPtL2W1bTMrondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "emerson-electric-xstock",
+   "symbol": "emrx",
+   "name": "Emerson Electric xStock",
+   "platforms": {
+    "arbitrum-one": "0x53b4e3fbd431927e193ece6318e445373e34d044",
+    "binance-smart-chain": "0x53b4e3fbd431927e193ece6318e445373e34d044",
+    "ethereum": "0x53b4e3fbd431927e193ece6318e445373e34d044",
+    "hyperevm": "0x53b4e3fbd431927e193ece6318e445373e34d044",
+    "ink": "0x53b4e3fbd431927e193ece6318e445373e34d044",
+    "optimistic-ethereum": "0x53b4e3fbd431927e193ece6318e445373e34d044",
+    "solana": "Xskqq9tKh2gc1PBJHf2q6jMgBpt3AojT3HVkWhjoY5h",
+    "the-open-network": "EQAVpCv8kuAdS4UzamZTGMHc515rsZMjk4VvTxHfWlKeGFQ6",
+    "x-layer": "0x53b4e3fbd431927e193ece6318e445373e34d044",
+    "mantle": "0x53b4e3fbd431927e193ece6318e445373e34d044"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "emerson-electric-rstock",
+   "symbol": "remr",
+   "name": "Emerson Electric Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x82fe2db1e194d7613cc881c15f035e82501183f0",
+    "morph-l2": "0xb9ca17519b249f45c5e8da42a5d8d043dee0589d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T16:43:30Z"
+}

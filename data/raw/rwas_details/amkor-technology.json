@@ -1,0 +1,86 @@
+{
+ "id": "amkor-technology",
+ "symbol": "amkr",
+ "name": "Amkor Technology",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173842/thumb/amkron_160x160.png?1781494614",
+  "small": "https://coin-images.coingecko.com/coins/images/102173842/small/amkron_160x160.png?1781494614",
+  "large": "https://coin-images.coingecko.com/coins/images/102173842/large/amkron_160x160.png?1781494614"
+ },
+ "web_slug": "amkor-technology",
+ "tokens": [
+  {
+   "id": "amkor-technology-ondo-tokenized",
+   "symbol": "amkron",
+   "name": "Amkor Technology (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xf02b8309df07641ddcfd1dabceffdde3d30915de",
+    "binance-smart-chain": "0xb84e150a1d18380cfeeebcde8756368dd489a1a3",
+    "solana": "nvvoP8gFyY2aZp6Cxu9Qq4MQqGrMebjtCxWrYfbondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "amkor-technology-rstock",
+   "symbol": "ramkr",
+   "name": "Amkor Technology Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xeabe4a3dee32d4f5f586eedf6e3c0a94b0e1320f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "amkor-technology-inc-robinhood-token",
+   "symbol": "amkr",
+   "name": "Amkor Technology, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xdd356aa38f40a7b7076755ac854b6fbb1f0d305b"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "amkor-technology-xstock",
+   "symbol": "amkrx",
+   "name": "Amkor Technology xStock",
+   "platforms": {
+    "arbitrum-one": "0xf208153ba23df793b9a9a5ef1517cd4644d04889",
+    "binance-smart-chain": "0xf208153ba23df793b9a9a5ef1517cd4644d04889",
+    "ethereum": "0xf208153ba23df793b9a9a5ef1517cd4644d04889",
+    "hyperevm": "0xf208153ba23df793b9a9a5ef1517cd4644d04889",
+    "ink": "0xf208153ba23df793b9a9a5ef1517cd4644d04889",
+    "mantle": "0xf208153ba23df793b9a9a5ef1517cd4644d04889",
+    "optimistic-ethereum": "0xf208153ba23df793b9a9a5ef1517cd4644d04889",
+    "solana": "Xsqbg1tmAvNT5332hhX4hMSznqf2NJ1tz2cNWmAkRD3",
+    "the-open-network": "EQCg53tiou9-YRvwlTtQSOGH4my1v9ODDdjRsUdtjv-lpWMO",
+    "x-layer": "0xf208153ba23df793b9a9a5ef1517cd4644d04889"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "amkor-technology-inc-coinbase-tokenized-stock",
+   "symbol": "amkrc",
+   "name": "Amkor Technology, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000002c8b0e3d7ff26f81a0"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

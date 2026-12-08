@@ -1,0 +1,76 @@
+{
+ "id": "wells-fargo",
+ "symbol": "wfc",
+ "name": "Wells Fargo",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68590/thumb/wfcon_160x160.png?1756129819",
+  "small": "https://coin-images.coingecko.com/coins/images/68590/small/wfcon_160x160.png?1756129819",
+  "large": "https://coin-images.coingecko.com/coins/images/68590/large/wfcon_160x160.png?1756129819"
+ },
+ "web_slug": "wells-fargo",
+ "tokens": [
+  {
+   "id": "wells-fargo-ondo-tokenized-stock",
+   "symbol": "wfcon",
+   "name": "Wells Fargo (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4ad2118da8a65eaa81402a3d583fef6ee76bdf3f",
+    "binance-smart-chain": "0x629520dee1620def11596f84e85de9f1ff653012",
+    "solana": "L6ZE5qCpVVSqLePz64CrwkgyWoPF9M7tB8BeFH4ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "wells-fargo-co-rstock",
+   "symbol": "rwfc",
+   "name": "Wells Fargo Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x44f977d9f66342c857eb8ccb017ea320c1e2e837",
+    "morph-l2": "0x5f56bdc9c5bca063d226a7686d443df9e1a61ff2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "wells-fargo-xstock",
+   "symbol": "wfcx",
+   "name": "Wells Fargo xStock",
+   "platforms": {
+    "arbitrum-one": "0xaab7f231396d7df9c51337a555fa07e3df02a42d",
+    "binance-smart-chain": "0xaab7f231396d7df9c51337a555fa07e3df02a42d",
+    "ethereum": "0xaab7f231396d7df9c51337a555fa07e3df02a42d",
+    "hyperevm": "0xaab7f231396d7df9c51337a555fa07e3df02a42d",
+    "ink": "0xaab7f231396d7df9c51337a555fa07e3df02a42d",
+    "optimistic-ethereum": "0xaab7f231396d7df9c51337a555fa07e3df02a42d",
+    "solana": "XspHXejQ3A4VeimAqR1mAkvgTWgpmmoNR5CUhwCqzqr",
+    "the-open-network": "EQDl6djiwnQmqnfXjkCJvhbaGLku5qidq_vKlsjCtUnNMWLj",
+    "x-layer": "0xaab7f231396d7df9c51337a555fa07e3df02a42d",
+    "mantle": "0xaab7f231396d7df9c51337a555fa07e3df02a42d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "wells-fargo-co-stove-tokenized-stock",
+   "symbol": "wfcs",
+   "name": "Wells Fargo & Co (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x4491a339432c1afa730fb033cb1ec533e9bfbb4b",
+    "binance-smart-chain": "0x1c2f7d34b8940f7d4abb0787be052b4146d90c8a"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

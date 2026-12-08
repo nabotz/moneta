@@ -1,0 +1,49 @@
+{
+ "id": "cadence-design-systems",
+ "symbol": "cdns",
+ "name": "Cadence Design Systems",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177396/thumb/CDNS.png?1789117779",
+  "small": "https://coin-images.coingecko.com/coins/images/102177396/small/CDNS.png?1789117779",
+  "large": "https://coin-images.coingecko.com/coins/images/102177396/large/CDNS.png?1789117779"
+ },
+ "web_slug": "cadence-design-systems",
+ "tokens": [
+  {
+   "id": "cadence-design-systems-rstock",
+   "symbol": "rcdns",
+   "name": "Cadence Design Systems Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x216354363718e85825bca1cc2c3a0ae8414b397e",
+    "morph-l2": "0xeedd12b282708b98932cacee0f74be3155928362"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cadence-design-systems-xstock",
+   "symbol": "cdnsx",
+   "name": "Cadence Design Systems xStock",
+   "platforms": {
+    "arbitrum-one": "0x2219785c22c0e38c675515f0010e7443f0eb9487",
+    "binance-smart-chain": "0x2219785c22c0e38c675515f0010e7443f0eb9487",
+    "ethereum": "0x2219785c22c0e38c675515f0010e7443f0eb9487",
+    "hyperevm": "0x2219785c22c0e38c675515f0010e7443f0eb9487",
+    "ink": "0x2219785c22c0e38c675515f0010e7443f0eb9487",
+    "optimistic-ethereum": "0x2219785c22c0e38c675515f0010e7443f0eb9487",
+    "solana": "XsrB8RyBpbMWm8zCQutdT2n95BgNj4rJFfxuhHFjk2v",
+    "the-open-network": "EQA4_pv4y3E1t139JX43IGJX-9KqYiW6X-pjjuDpoySqYmFR",
+    "x-layer": "0x2219785c22c0e38c675515f0010e7443f0eb9487",
+    "mantle": "0x2219785c22c0e38c675515f0010e7443f0eb9487"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

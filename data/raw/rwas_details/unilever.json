@@ -1,0 +1,40 @@
+{
+ "id": "unilever",
+ "symbol": "ul",
+ "name": "Unilever",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179463/thumb/ULc-icon-200.png?1791884721",
+  "small": "https://coin-images.coingecko.com/coins/images/102179463/small/ULc-icon-200.png?1791884721",
+  "large": "https://coin-images.coingecko.com/coins/images/102179463/large/ULc-icon-200.png?1791884721"
+ },
+ "web_slug": "unilever",
+ "tokens": [
+  {
+   "id": "unilever-plc-coinbase-tokenized-stock",
+   "symbol": "ulc",
+   "name": "Unilever Plc (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000349ef3aa93a0897476"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "unilever-rstock",
+   "symbol": "rul",
+   "name": "Unilever Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xec6ee097accb6c2d251de69de534f82065978066",
+    "morph-l2": "0x12560f6a98ee16cbbbb88d43eb526f9cf35a5262"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-27T16:51:20Z"
+}

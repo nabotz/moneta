@@ -1,0 +1,42 @@
+{
+ "id": "te-connectivity",
+ "symbol": "tel",
+ "name": "TE Connectivity",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177474/thumb/TEL.png?1789118037",
+  "small": "https://coin-images.coingecko.com/coins/images/102177474/small/TEL.png?1789118037",
+  "large": "https://coin-images.coingecko.com/coins/images/102177474/large/TEL.png?1789118037"
+ },
+ "web_slug": "te-connectivity",
+ "tokens": [
+  {
+   "id": "te-connectivity-rstock",
+   "symbol": "rtel",
+   "name": "TE Connectivity Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0a95343d8e15de533017750fa6ca72078d32c32a",
+    "morph-l2": "0xe37395129d45e507fbcfc6bc6d4b0ba050684bd8"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "te-connectivity-ondo-tokenized",
+   "symbol": "telon",
+   "name": "TE Connectivity (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x7c17a5423200246eafdd9fa0f5d70eade3067dd6",
+    "binance-smart-chain": "0x5c50ffd365c852f5e72bfbc2c1ae621e2aca5ece",
+    "solana": "ZjYCwYeG85TbV5oXkCkvWQTNPh2PgTQ8X4nxpbyondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T13:03:20Z"
+}

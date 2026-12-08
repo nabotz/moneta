@@ -1,0 +1,100 @@
+{
+ "id": "united-states-oil-fund",
+ "symbol": "uso",
+ "name": "United States Oil Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71471/thumb/usoon_160x160.png?1767892001",
+  "small": "https://coin-images.coingecko.com/coins/images/71471/small/usoon_160x160.png?1767892001",
+  "large": "https://coin-images.coingecko.com/coins/images/71471/large/usoon_160x160.png?1767892001"
+ },
+ "web_slug": "united-states-oil-fund",
+ "tokens": [
+  {
+   "id": "united-states-oil-fund-ondo-tokenized",
+   "symbol": "usoon",
+   "name": "United States Oil Fund (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1f5fc5c3c8b0f15c7e21af623936ff2b210b6415",
+    "binance-smart-chain": "0x94174e3d1335db402dd03a092f7aa7ac2cb32be4",
+    "solana": "rpydAzWdCy85HEmoQkH5PVxYtDYQWjmLxgHHadxondo",
+    "hyperevm": "0xa4db50bb345151f3649539300523e83a8b8a6bc7"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "united-states-oil-fund-robinhood-tokenized-stock",
+   "symbol": "uso",
+   "name": "United States Oil Fund • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "united-states-oil-fund-lp-rstock",
+   "symbol": "ruso",
+   "name": "United States Oil Fund Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x15ccb4ac43863b159297c2520afb49b1c83b6226",
+    "morph-l2": "0x981f1635a4e0b697d7e4df65839338b20cbeb8ad"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "united-states-oil-fund-lp-backpack-securities",
+   "symbol": "uso",
+   "name": "United States Oil Fund, LP (Backpack Securities)",
+   "platforms": {
+    "solana": "USNv3NkKA27Dh4nsHJDPhW4VoEcTQmjoZyJt2dqdwFu"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "us-oil-fund-astock",
+   "symbol": "auso",
+   "name": "US Oil Fund aStock",
+   "platforms": {
+    "arbitrum-one": "0x7388ed3371407471d48637b4ad8445b8d4fc3f8f",
+    "monad": "0x7388ed3371407471d48637b4ad8445b8d4fc3f8f",
+    "ethereum": "0x7388ed3371407471d48637b4ad8445b8d4fc3f8f",
+    "base": "0x7388ed3371407471d48637b4ad8445b8d4fc3f8f",
+    "robinhood": "0x7388ed3371407471d48637b4ad8445b8d4fc3f8f",
+    "binance-smart-chain": "0x7388ed3371407471d48637b4ad8445b8d4fc3f8f"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "united-states-oil-fund-dinari-tokenized-etf",
+   "symbol": "uso",
+   "name": "United States Oil Fund (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xac76798a813f592502f20c76817e369bf72889eb",
+    "base": "0x0d253a9631b94f48f016db36fa9d73a03effd400",
+    "arbitrum-one": "0xf4094c8998dd46efa0797d0e5a2cd21745363fed",
+    "avalanche": "0xa79e5fd378f0f70fbfdbc1306a652a25d82772d3",
+    "hyperevm": "0xa79e5fd378f0f70fbfdbc1306a652a25d82772d3"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

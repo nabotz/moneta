@@ -1,0 +1,64 @@
+{
+ "id": "digital-realty-trust",
+ "symbol": "dlr",
+ "name": "Digital Realty Trust",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175121/thumb/dinari-logo-green-with-margin.png?1785403278",
+  "small": "https://coin-images.coingecko.com/coins/images/102175121/small/dinari-logo-green-with-margin.png?1785403278",
+  "large": "https://coin-images.coingecko.com/coins/images/102175121/large/dinari-logo-green-with-margin.png?1785403278"
+ },
+ "web_slug": "digital-realty-trust",
+ "tokens": [
+  {
+   "id": "digital-realty-trust-dinari-tokenized-stock",
+   "symbol": "dlr",
+   "name": "Digital Realty Trust (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x13b251cf6b1eea8be9af267e9a5fe234d602120c",
+    "base": "0x13b251cf6b1eea8be9af267e9a5fe234d602120c",
+    "arbitrum-one": "0x13b251cf6b1eea8be9af267e9a5fe234d602120c",
+    "avalanche": "0x13b251cf6b1eea8be9af267e9a5fe234d602120c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "digital-realty-trust-inc-rstock",
+   "symbol": "rdlr",
+   "name": "Digital Realty Trust Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x29c6ce0c68b209250789af54d4b563a9c27d61d3",
+    "morph-l2": "0x2e3c0fd2fcdc765a1f60756faee742b43845fdbf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "digital-realty-trust-xstock",
+   "symbol": "dlrx",
+   "name": "Digital Realty Trust xStock",
+   "platforms": {
+    "arbitrum-one": "0x9e350c07ab5bfc75f684dccb4d392403a1641d9b",
+    "binance-smart-chain": "0x9e350c07ab5bfc75f684dccb4d392403a1641d9b",
+    "ethereum": "0x9e350c07ab5bfc75f684dccb4d392403a1641d9b",
+    "hyperevm": "0x9e350c07ab5bfc75f684dccb4d392403a1641d9b",
+    "ink": "0x9e350c07ab5bfc75f684dccb4d392403a1641d9b",
+    "optimistic-ethereum": "0x9e350c07ab5bfc75f684dccb4d392403a1641d9b",
+    "solana": "Xstp4CYu1181rhhi7w32Lj6wQZ2VDjFhQNKZwZARk5G",
+    "the-open-network": "EQCYRXrS1CD__Uzoj_UcKkOxlS2EmrZCi_na47WU6VkQTCPc",
+    "x-layer": "0x9e350c07ab5bfc75f684dccb4d392403a1641d9b",
+    "mantle": "0x9e350c07ab5bfc75f684dccb4d392403a1641d9b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:54:40Z"
+}

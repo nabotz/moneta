@@ -1,0 +1,49 @@
+{
+ "id": "idexx-laboratories",
+ "symbol": "idxx",
+ "name": "IDEXX Laboratories",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177518/thumb/IDXX.png?1789118184",
+  "small": "https://coin-images.coingecko.com/coins/images/102177518/small/IDXX.png?1789118184",
+  "large": "https://coin-images.coingecko.com/coins/images/102177518/large/IDXX.png?1789118184"
+ },
+ "web_slug": "idexx-laboratories",
+ "tokens": [
+  {
+   "id": "idexx-laboratories-inc-rstock",
+   "symbol": "ridxx",
+   "name": "IDEXX Laboratories Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0f9f0cce7a31fefebeaee3accac653421dcddc2f",
+    "morph-l2": "0x742a2cea1736611e7d27c5fc2070be498706a870"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "idexx-laboratories-xstock",
+   "symbol": "idxxx",
+   "name": "IDEXX Laboratories xStock",
+   "platforms": {
+    "arbitrum-one": "0x1fb76285f9c1a9410d4d7afcdb57ad7c98d62c68",
+    "binance-smart-chain": "0x1fb76285f9c1a9410d4d7afcdb57ad7c98d62c68",
+    "ethereum": "0x1fb76285f9c1a9410d4d7afcdb57ad7c98d62c68",
+    "hyperevm": "0x1fb76285f9c1a9410d4d7afcdb57ad7c98d62c68",
+    "ink": "0x1fb76285f9c1a9410d4d7afcdb57ad7c98d62c68",
+    "optimistic-ethereum": "0x1fb76285f9c1a9410d4d7afcdb57ad7c98d62c68",
+    "solana": "Xs2AVjDnFK6ShEvX6QfSFodHpy8znSBhimB4kvTFTa1",
+    "the-open-network": "EQCh5Nhfqhs6Ow3bxMw_n41ZhwZVMgUPsJ4LGzL5GdQ1SCHi",
+    "x-layer": "0x1fb76285f9c1a9410d4d7afcdb57ad7c98d62c68",
+    "mantle": "0x1fb76285f9c1a9410d4d7afcdb57ad7c98d62c68"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-05T15:27:10Z"
+}

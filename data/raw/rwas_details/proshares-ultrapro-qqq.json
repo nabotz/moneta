@@ -1,0 +1,101 @@
+{
+ "id": "proshares-ultrapro-qqq",
+ "symbol": "tqqq",
+ "name": "ProShares UltraPro QQQ",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174767/thumb/proshares.png?1784798078",
+  "small": "https://coin-images.coingecko.com/coins/images/102174767/small/proshares.png?1784798078",
+  "large": "https://coin-images.coingecko.com/coins/images/102174767/large/proshares.png?1784798078"
+ },
+ "web_slug": "proshares-ultrapro-qqq",
+ "tokens": [
+  {
+   "id": "proshares-ultrapro-qqq-bstocks-tokenized-stock",
+   "symbol": "tqqqb",
+   "name": "ProShares UltraPro QQQ (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x462b5f13b7c7748279358962925c5de83bb9e598"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "tqqq-xstock",
+   "symbol": "tqqqx",
+   "name": "TQQQ xStock",
+   "platforms": {
+    "arbitrum-one": "0xfdddb57878ef9d6f681ec4381dcb626b9e69ac86",
+    "ethereum": "0xfdddb57878ef9d6f681ec4381dcb626b9e69ac86",
+    "binance-smart-chain": "0xfdddb57878ef9d6f681ec4381dcb626b9e69ac86",
+    "solana": "XsjQP3iMAaQ3kQScQKthQpx9ALRbjKAjQtHg6TFomoc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "proshares-ultrapro-qqq-ondo-tokenized",
+   "symbol": "tqqqon",
+   "name": "ProShares UltraPro QQQ (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa45cd7ac9865b9539166ebaf2abc362df4736580",
+    "binance-smart-chain": "0xe42cfb20e00912409b77a602b5bdcff3c7acc5f4",
+    "solana": "14W1itEkV7k1W819mLSknFTaMmkCtPokbF2tRkPUondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "proshares-ultrapro-qqq-etf-rstock",
+   "symbol": "rtqqq",
+   "name": "ProShares UltraPro QQQ Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x947f0803216092d13c9a5a27b8baf66538699965",
+    "morph-l2": "0xea5c86538737d6f1dd024999398c302a4a64e22a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "proshares-ultrapro-qqq-dinari-tokenized-etf",
+   "symbol": "tqqq",
+   "name": "ProShares UltraPro QQQ (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xf7248e588f88655d4a5230c4cec2db2cf4438ff0",
+    "base": "0x525dcb13b0caf29f30f93305a5cbd10314815408",
+    "arbitrum-one": "0x63ad78a6e2db3322d16943fc65e71a0010571521",
+    "avalanche": "0xfa73a951a3380243a074db5494d36a5c96da7a4a"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "proshares-ultrapro-qqq-astock",
+   "symbol": "atqqq",
+   "name": "ProShares UltraPro QQQ aStock",
+   "platforms": {
+    "arbitrum-one": "0xb57b6c37526cecdddbf92da1783b7f4b4b53d45f",
+    "monad": "0xb57b6c37526cecdddbf92da1783b7f4b4b53d45f",
+    "ethereum": "0xb57b6c37526cecdddbf92da1783b7f4b4b53d45f",
+    "base": "0xb57b6c37526cecdddbf92da1783b7f4b4b53d45f",
+    "robinhood": "0xb57b6c37526cecdddbf92da1783b7f4b4b53d45f",
+    "binance-smart-chain": "0xb57b6c37526cecdddbf92da1783b7f4b4b53d45f"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

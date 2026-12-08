@@ -1,0 +1,49 @@
+{
+ "id": "docusign",
+ "symbol": "docu",
+ "name": "DocuSign",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177148/thumb/8a86f480ad1b3a352e94017f54f3a65f.png?1789116979",
+  "small": "https://coin-images.coingecko.com/coins/images/102177148/small/8a86f480ad1b3a352e94017f54f3a65f.png?1789116979",
+  "large": "https://coin-images.coingecko.com/coins/images/102177148/large/8a86f480ad1b3a352e94017f54f3a65f.png?1789116979"
+ },
+ "web_slug": "docusign",
+ "tokens": [
+  {
+   "id": "docusign-rstock",
+   "symbol": "rdocu",
+   "name": "DocuSign Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x47555afa4420d671af714461f2b6f12bc92a8b29",
+    "morph-l2": "0x7f01c9ec0ca2a2636318def355c676a69ae398bd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "docusign-xstock",
+   "symbol": "docux",
+   "name": "Docusign xStock",
+   "platforms": {
+    "arbitrum-one": "0x876ac27dbaa175411d53b269f70146acd1e2baba",
+    "binance-smart-chain": "0x876ac27dbaa175411d53b269f70146acd1e2baba",
+    "ethereum": "0x876ac27dbaa175411d53b269f70146acd1e2baba",
+    "hyperevm": "0x876ac27dbaa175411d53b269f70146acd1e2baba",
+    "ink": "0x876ac27dbaa175411d53b269f70146acd1e2baba",
+    "mantle": "0x876ac27dbaa175411d53b269f70146acd1e2baba",
+    "optimistic-ethereum": "0x876ac27dbaa175411d53b269f70146acd1e2baba",
+    "solana": "XszH3SckdYS1Kbyj9wcmjttt9Lp8jMgU39rGL8b9Wcp",
+    "the-open-network": "EQCiME1l7ySH1AbvN6WG75B_dIOn6lagyYc8wPU-lv2g78jo",
+    "x-layer": "0x876ac27dbaa175411d53b269f70146acd1e2baba"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T16:07:50Z"
+}

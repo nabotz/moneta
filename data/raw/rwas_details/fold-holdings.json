@@ -1,0 +1,30 @@
+{
+ "id": "fold-holdings",
+ "symbol": "fld",
+ "name": "Fold Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175072/thumb/dinari-logo-green-with-margin.png?1785403105",
+  "small": "https://coin-images.coingecko.com/coins/images/102175072/small/dinari-logo-green-with-margin.png?1785403105",
+  "large": "https://coin-images.coingecko.com/coins/images/102175072/large/dinari-logo-green-with-margin.png?1785403105"
+ },
+ "web_slug": "fold-holdings",
+ "tokens": [
+  {
+   "id": "fold-holdings-dinari-tokenized-stock",
+   "symbol": "fld",
+   "name": "Fold Holdings (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8ecb2b11dc2a87222cfa73e1395d1cabd752f6d5",
+    "base": "0x4c9b48358bf685360a58d3dbacaf0a79589ad51e",
+    "arbitrum-one": "0xd7f4a3d2c7d848ca20cb6dfbe215031f95160ac0",
+    "avalanche": "0x313c91e6ef96f54d90317b43c6b52bcaebb5a5fb"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:40Z"
+}

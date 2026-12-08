@@ -1,0 +1,165 @@
+{
+ "id": "broadcom",
+ "symbol": "avgo",
+ "name": "Broadcom",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174587/thumb/avgob-bstocks.png?1784149630",
+  "small": "https://coin-images.coingecko.com/coins/images/102174587/small/avgob-bstocks.png?1784149630",
+  "large": "https://coin-images.coingecko.com/coins/images/102174587/large/avgob-bstocks.png?1784149630"
+ },
+ "web_slug": "broadcom",
+ "tokens": [
+  {
+   "id": "broadcom-bstocks-tokenized-stock",
+   "symbol": "avgob",
+   "name": "Broadcom (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x76682c454467b3a1150ad8b6a92fc5ee2c21d7ed"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "broadcom-xstock",
+   "symbol": "avgox",
+   "name": "Broadcom xStock",
+   "platforms": {
+    "arbitrum-one": "0x38bac69cbbd28156796e4163b2b6dcb81e336565",
+    "mantle": "0x38bac69cbbd28156796e4163b2b6dcb81e336565",
+    "ethereum": "0x38bac69cbbd28156796e4163b2b6dcb81e336565",
+    "binance-smart-chain": "0x38bac69cbbd28156796e4163b2b6dcb81e336565",
+    "solana": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
+    "the-open-network": "EQDs4k7PSAH3nuXw3bXPEZ7aFatcejkKrf_Mi4Cv3-yLAmuG"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "broadcom-ondo-tokenized-stock",
+   "symbol": "avgoon",
+   "name": "Broadcom (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x0d54d4279b9e8c54cd8547c2c75a8ee81a0bcae8",
+    "binance-smart-chain": "0x0ed2e3180edf393e6bf8db124bd15ddd54de150a",
+    "solana": "1FWZtdWN7y38BSXGzbs8D6Shk88oL9atDNgbVz9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "broadcom-rstock",
+   "symbol": "ravgo",
+   "name": "Broadcom Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb79b7b1022fd670f144c9d35af5492d8ba342f45",
+    "morph-l2": "0x5eee3cbbd6d353f98005cd228110c6fccfc281ba"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "broadcom-inc-coinbase-tokenized-stock",
+   "symbol": "avgoc",
+   "name": "Broadcom Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000fc737aea6196ab5a4c"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "broadcom-robinhood-tokenized-stock",
+   "symbol": "avgo",
+   "name": "Broadcom • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x156e175dd063a8ce274c50654ef40e0032b3fbcf"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "broadcom-dinari-tokenized-stock",
+   "symbol": "avgo",
+   "name": "Broadcom (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x53aff1d59ea64f7f836670e33e99a0443f0ef25c",
+    "base": "0x0f6c508ef7257c4b99bd1bc8aef750da64840813",
+    "arbitrum-one": "0x7c5fed5e0f8d05748cc12ffe1ca400b07de0f983",
+    "avalanche": "0xaeec29b5eda336ef717b52c0e2a27ffc870339b8"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "broadcom-backpack-securities",
+   "symbol": "avgo",
+   "name": "Broadcom (Backpack Securities)",
+   "platforms": {
+    "solana": "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "broadcom-astock",
+   "symbol": "aavgo",
+   "name": "Broadcom aStock",
+   "platforms": {
+    "arbitrum-one": "0x4dfbcd033662bc41de8996886e751613c2b8e8e5",
+    "monad": "0x4dfbcd033662bc41de8996886e751613c2b8e8e5",
+    "ethereum": "0x4dfbcd033662bc41de8996886e751613c2b8e8e5",
+    "base": "0x4dfbcd033662bc41de8996886e751613c2b8e8e5",
+    "robinhood": "0x4dfbcd033662bc41de8996886e751613c2b8e8e5",
+    "binance-smart-chain": "0x4dfbcd033662bc41de8996886e751613c2b8e8e5"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "wrapped-broadcom-xstock",
+   "symbol": "wavgox",
+   "name": "Wrapped Broadcom xStock",
+   "platforms": {
+    "arbitrum-one": "0x8deb752aaa807e0258afd5ccffe2b5a804026f28"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "broadcom-stove-tokenized-stock",
+   "symbol": "avgos",
+   "name": "Broadcom (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x7e69c73c71eac1bd3e6a7a3ed7f64e25ae6a90b4",
+    "binance-smart-chain": "0x147f65a37337b8aa3dadde8d73b63947eefd100e",
+    "pharos": "0xcbdf663ab4274f42095bd6369206aa20af598d0f"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

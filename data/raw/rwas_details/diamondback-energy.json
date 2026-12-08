@@ -1,0 +1,63 @@
+{
+ "id": "diamondback-energy",
+ "symbol": "fang",
+ "name": "Diamondback Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176081/thumb/FANGx.png?1787821571",
+  "small": "https://coin-images.coingecko.com/coins/images/102176081/small/FANGx.png?1787821571",
+  "large": "https://coin-images.coingecko.com/coins/images/102176081/large/FANGx.png?1787821571"
+ },
+ "web_slug": "diamondback-energy",
+ "tokens": [
+  {
+   "id": "diamondback-energy-xstock",
+   "symbol": "fangx",
+   "name": "Diamondback Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0xad0772bf1f744e58bd2d65c5aa5e9681b924d052",
+    "binance-smart-chain": "0xad0772bf1f744e58bd2d65c5aa5e9681b924d052",
+    "ethereum": "0xad0772bf1f744e58bd2d65c5aa5e9681b924d052",
+    "hyperevm": "0xad0772bf1f744e58bd2d65c5aa5e9681b924d052",
+    "ink": "0xad0772bf1f744e58bd2d65c5aa5e9681b924d052",
+    "optimistic-ethereum": "0xad0772bf1f744e58bd2d65c5aa5e9681b924d052",
+    "solana": "XsdLjeamzdsWW5aBhsGVAaQFcZtCL6yF9nhtWfszGT3",
+    "the-open-network": "EQC18pqvNYXhPm7WEIj51mPQ9YPdBXS96iUUOYgdUHRyYJFJ",
+    "x-layer": "0xad0772bf1f744e58bd2d65c5aa5e9681b924d052",
+    "mantle": "0xad0772bf1f744e58bd2d65c5aa5e9681b924d052"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "diamondback-energy-rstock",
+   "symbol": "rfang",
+   "name": "Diamondback Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x71b30454731aded7dd5eaa89cb4f17e81a153dd0",
+    "morph-l2": "0xcd21ff1019026b2b453d6daa6c6ed4efc757c0a7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "diamondback-energy-stove-tokenized-stock",
+   "symbol": "fangs",
+   "name": "Diamondback Energy (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xf6c73d76f805d3cc47a7738aa9b5c95288ee699f",
+    "pharos": "0xeae205671b1f05552049fa06e15baca22e5543f3",
+    "binance-smart-chain": "0x95a814646453dbb6e2a33cb7c2f15ceff891e9a5"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T19:24:30Z"
+}

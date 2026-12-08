@@ -1,0 +1,43 @@
+{
+ "id": "direxion-daily-small-cap-bull-3x-etf",
+ "symbol": "tna",
+ "name": "Direxion Daily Small Cap Bull 3x ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177168/thumb/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117041",
+  "small": "https://coin-images.coingecko.com/coins/images/102177168/small/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117041",
+  "large": "https://coin-images.coingecko.com/coins/images/102177168/large/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117041"
+ },
+ "web_slug": "direxion-daily-small-cap-bull-3x-etf",
+ "tokens": [
+  {
+   "id": "direxion-daily-small-cap-bull-3x-etf-rstock",
+   "symbol": "rtna",
+   "name": "Direxion Daily Small Cap Bull 3x ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x00cd13682bebdd80f16229cfa0651294495699c5",
+    "morph-l2": "0xd0c2a0681f2b440024a193688d72011ca0b69554"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "direxion-daily-small-cap-bull-3x-etf-dinari-tokenized-etf",
+   "symbol": "tna",
+   "name": "Direxion Daily Small Cap Bull 3x ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xe4e2df1793c59280a491e9ed09bd08fb374d11f7",
+    "base": "0xa03743f9d4c17790f9bd7c3990fcc5360e1f8dae",
+    "arbitrum-one": "0x8f5e6649deccb091aa839d3d1acafb6f748a59d4",
+    "avalanche": "0xea969539f2d0a24db3086465bdc85135994c1d9a"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-02T16:04:00Z"
+}

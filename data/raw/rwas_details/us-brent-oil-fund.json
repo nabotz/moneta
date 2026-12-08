@@ -1,0 +1,59 @@
+{
+ "id": "us-brent-oil-fund",
+ "symbol": "bno",
+ "name": "US Brent Oil Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177179/thumb/7c6de662539489153ff491d124d375b9.png?1789117073",
+  "small": "https://coin-images.coingecko.com/coins/images/102177179/small/7c6de662539489153ff491d124d375b9.png?1789117073",
+  "large": "https://coin-images.coingecko.com/coins/images/102177179/large/7c6de662539489153ff491d124d375b9.png?1789117073"
+ },
+ "web_slug": "us-brent-oil-fund",
+ "tokens": [
+  {
+   "id": "united-sts-brent-oil-fd-lp-unit-rstock",
+   "symbol": "rbno",
+   "name": "US Brent Oil Fund Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7b6692428841fa42978b6d4ef4e47370f169f85a",
+    "morph-l2": "0x4017c0f18c0de480be63187b9289b33c18da53bb"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "us-brent-oil-fund-ondo-tokenized",
+   "symbol": "bnoon",
+   "name": "US Brent Oil Fund (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x9ddb2524782684942fad28b44e76552cb7f3f548",
+    "binance-smart-chain": "0x5f2d37192576a6804f44722eb828e280d5fb43dc",
+    "solana": "BAU83kqEqhyiexfAMQhZZE5KnGogSqh17fJc44Sondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "us-brent-oil-fund-astock",
+   "symbol": "abno",
+   "name": "US Brent Oil Fund aStock",
+   "platforms": {
+    "arbitrum-one": "0xc924b71a10c356c15e3d7cb76ac8efe8f5522347",
+    "monad": "0xc924b71a10c356c15e3d7cb76ac8efe8f5522347",
+    "ethereum": "0xc924b71a10c356c15e3d7cb76ac8efe8f5522347",
+    "base": "0xc924b71a10c356c15e3d7cb76ac8efe8f5522347",
+    "robinhood": "0xc924b71a10c356c15e3d7cb76ac8efe8f5522347",
+    "binance-smart-chain": "0xc924b71a10c356c15e3d7cb76ac8efe8f5522347"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

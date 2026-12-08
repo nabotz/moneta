@@ -1,0 +1,75 @@
+{
+ "id": "newmont",
+ "symbol": "nem",
+ "name": "Newmont",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172432/thumb/nemon_160x160.png?1773395651",
+  "small": "https://coin-images.coingecko.com/coins/images/102172432/small/nemon_160x160.png?1773395651",
+  "large": "https://coin-images.coingecko.com/coins/images/102172432/large/nemon_160x160.png?1773395651"
+ },
+ "web_slug": "newmont",
+ "tokens": [
+  {
+   "id": "newmont-ondo-tokenized",
+   "symbol": "nemon",
+   "name": "Newmont (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x0c802acb21cb2aadb2eb5e5090868e1361b26b69",
+    "binance-smart-chain": "0x5e63232993789601ce362e0240a299c1dfcbfbec",
+    "solana": "Dig28Tf1ufhCBAsjTmFkXCgcNgMqDMYj5A2rDQmondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "newmont-rstock",
+   "symbol": "rnem",
+   "name": "Newmont Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb5f366f4798e8e832c5ee9390a264761a4316017",
+    "morph-l2": "0x75a88d643ce9368a84c432601026a0fbe24e7f44"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "newmont-xstock",
+   "symbol": "nemx",
+   "name": "Newmont xStock",
+   "platforms": {
+    "arbitrum-one": "0xfb4129a6323223956f789108c16be8bd619ea17e",
+    "binance-smart-chain": "0xfb4129a6323223956f789108c16be8bd619ea17e",
+    "ethereum": "0xfb4129a6323223956f789108c16be8bd619ea17e",
+    "hyperevm": "0xfb4129a6323223956f789108c16be8bd619ea17e",
+    "ink": "0xfb4129a6323223956f789108c16be8bd619ea17e",
+    "optimistic-ethereum": "0xfb4129a6323223956f789108c16be8bd619ea17e",
+    "solana": "XssuE11NLek5vAeHNS2Jm8PFvT4PE7dtnpZwasWTGDT",
+    "the-open-network": "EQDNts8R9UtqRLeJddyDhcAWSVu2SEbCNRCoyLWeJhSIWrnu",
+    "x-layer": "0xfb4129a6323223956f789108c16be8bd619ea17e",
+    "mantle": "0xfb4129a6323223956f789108c16be8bd619ea17e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "newmont-corporation-coinbase-tokenized-stock",
+   "symbol": "nemc",
+   "name": "Newmont Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000003aa0410688baf4da88"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "trinity-capital",
+ "symbol": "trin",
+ "name": "Trinity Capital",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175143/thumb/dinari-logo-green-with-margin.png?1785403356",
+  "small": "https://coin-images.coingecko.com/coins/images/102175143/small/dinari-logo-green-with-margin.png?1785403356",
+  "large": "https://coin-images.coingecko.com/coins/images/102175143/large/dinari-logo-green-with-margin.png?1785403356"
+ },
+ "web_slug": "trinity-capital",
+ "tokens": [
+  {
+   "id": "trinity-capital-dinari-tokenized-stock",
+   "symbol": "trin",
+   "name": "Trinity Capital (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xcb11763ab17acecf7d5c29fcc0f1005ad8fb6c43",
+    "base": "0xfd96662821248ddddb807d85eae3765962d28035",
+    "arbitrum-one": "0x0617dc839132480c7a2ccedcd734ab97f348c7ee",
+    "avalanche": "0xcb11763ab17acecf7d5c29fcc0f1005ad8fb6c43"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T19:29:00Z"
+}

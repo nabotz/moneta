@@ -1,0 +1,54 @@
+{
+ "id": "aerovironment",
+ "symbol": "avav",
+ "name": "AeroVironment",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177564/thumb/b948bbdb331389f296f4d407b0549473.png?1789118333",
+  "small": "https://coin-images.coingecko.com/coins/images/102177564/small/b948bbdb331389f296f4d407b0549473.png?1789118333",
+  "large": "https://coin-images.coingecko.com/coins/images/102177564/large/b948bbdb331389f296f4d407b0549473.png?1789118333"
+ },
+ "web_slug": "aerovironment",
+ "tokens": [
+  {
+   "id": "aerovironment-rstock",
+   "symbol": "ravav",
+   "name": "AeroVironment Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1fff434bdbd17447e6665cf05c64f0f8e3efdbe9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "aerovironment-inc-robinhood-token",
+   "symbol": "avav",
+   "name": "AeroVironment, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xf6290b5e7c26502e2da514c31509849718ea76a5"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "aerovironment-dinari-tokenized-stock",
+   "symbol": "avav",
+   "name": "AeroVironment (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xba994f9e798e5b3ed2a368d196172e82a30b832b",
+    "base": "0x6e67eb99defe7eff1345a71c27775848aa05605c",
+    "arbitrum-one": "0xe9441e3b15d25d665c54061167945ff38e32c9d9",
+    "avalanche": "0x2cd67cae57502d2c1ef0253815a8dd64d4fd917d"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

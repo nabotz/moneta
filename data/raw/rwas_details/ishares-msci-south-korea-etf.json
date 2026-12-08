@@ -1,0 +1,105 @@
+{
+ "id": "ishares-msci-south-korea-etf",
+ "symbol": "ewy",
+ "name": "iShares MSCI South Korea ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176877/thumb/ewyb.png?1788941186",
+  "small": "https://coin-images.coingecko.com/coins/images/102176877/small/ewyb.png?1788941186",
+  "large": "https://coin-images.coingecko.com/coins/images/102176877/large/ewyb.png?1788941186"
+ },
+ "web_slug": "ishares-msci-south-korea-etf",
+ "tokens": [
+  {
+   "id": "ishares-msci-south-korea-etf-bstocks-tokenized-stock",
+   "symbol": "ewyb",
+   "name": "iShares MSCI South Korea ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0xbe82f76637dba2c114c41df856c2c51e522e2cb8"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "ishares-msci-south-korea-etf-rstock",
+   "symbol": "rewy",
+   "name": "iShares MSCI South Korea ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x716e5acbf09813435112ad314fc7499203a0766f",
+    "morph-l2": "0x24bf7ed74082129a8013bfc6f64b25a07a67057c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ishares-msci-south-korea-etf-ondo-tokenized",
+   "symbol": "ewyon",
+   "name": "iShares MSCI South Korea ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xbd660e96d45e7c175512d1ed0ccc119cb980b81a",
+    "binance-smart-chain": "0x12b7adc48416a103f63e7e6210f62c81dfb91fd0",
+    "solana": "C8pSaSgjkiTWixS3GM6Hxd6HKnKrgAbY9WDgfVeondo",
+    "hyperevm": "0xed871e0d99369ab869fc38255a284361a137746b"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-msci-south-korea-fund-robinhood-tokenized-stock",
+   "symbol": "ewy",
+   "name": "iShares MSCI South Korea fund • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x7f0abef0c07280f82c6a08ead09ded6bae2c13fc"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ishares-msci-south-korea-astock",
+   "symbol": "aewy",
+   "name": "iShares MSCI South Korea aStock",
+   "platforms": {
+    "arbitrum-one": "0xa01a050440b8d77fc868ff33d290a2dab5b79366",
+    "monad": "0xa01a050440b8d77fc868ff33d290a2dab5b79366",
+    "ethereum": "0xa01a050440b8d77fc868ff33d290a2dab5b79366",
+    "base": "0xa01a050440b8d77fc868ff33d290a2dab5b79366",
+    "robinhood": "0xa01a050440b8d77fc868ff33d290a2dab5b79366",
+    "binance-smart-chain": "0xa01a050440b8d77fc868ff33d290a2dab5b79366"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "ishares-msci-south-korea-xstock",
+   "symbol": "ewyx",
+   "name": "iShares MSCI South Korea xStock",
+   "platforms": {
+    "arbitrum-one": "0x299c95eb52bfd5bc98d924bce17197b64864589b",
+    "binance-smart-chain": "0x299c95eb52bfd5bc98d924bce17197b64864589b",
+    "ethereum": "0x299c95eb52bfd5bc98d924bce17197b64864589b",
+    "hyperevm": "0x299c95eb52bfd5bc98d924bce17197b64864589b",
+    "ink": "0x299c95eb52bfd5bc98d924bce17197b64864589b",
+    "optimistic-ethereum": "0x299c95eb52bfd5bc98d924bce17197b64864589b",
+    "solana": "XswenHXJtDWYMh89uRYx2tZcABxwXSn7j3jidDPS1Yo",
+    "the-open-network": "EQBBVPhBi5InXHqIO-Xi55jsRi9ZYtbqgLmzoNTfQnHoEY1k",
+    "x-layer": "0x299c95eb52bfd5bc98d924bce17197b64864589b",
+    "mantle": "0x299c95eb52bfd5bc98d924bce17197b64864589b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

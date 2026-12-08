@@ -1,0 +1,48 @@
+{
+ "id": "dick-s-sporting-goods",
+ "symbol": "dks",
+ "name": "Dick's Sporting Goods",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177725/thumb/finnhub_logo20260911-1-ndqx09.png?1789120667",
+  "small": "https://coin-images.coingecko.com/coins/images/102177725/small/finnhub_logo20260911-1-ndqx09.png?1789120667",
+  "large": "https://coin-images.coingecko.com/coins/images/102177725/large/finnhub_logo20260911-1-ndqx09.png?1789120667"
+ },
+ "web_slug": "dick-s-sporting-goods",
+ "tokens": [
+  {
+   "id": "dick-s-sporting-goods-rstock",
+   "symbol": "rdks",
+   "name": "Dick's Sporting Goods Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa4182510464b58386e5154bdf01f16e4f1303173"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "dick-s-sporting-goods-xstock",
+   "symbol": "dksx",
+   "name": "Dick's Sporting Goods xStock",
+   "platforms": {
+    "arbitrum-one": "0x8e2fb41b55937ea5f939723a2b9e4a55632fd8dd",
+    "binance-smart-chain": "0x8e2fb41b55937ea5f939723a2b9e4a55632fd8dd",
+    "ethereum": "0x8e2fb41b55937ea5f939723a2b9e4a55632fd8dd",
+    "hyperevm": "0x8e2fb41b55937ea5f939723a2b9e4a55632fd8dd",
+    "ink": "0x8e2fb41b55937ea5f939723a2b9e4a55632fd8dd",
+    "optimistic-ethereum": "0x8e2fb41b55937ea5f939723a2b9e4a55632fd8dd",
+    "solana": "Xs9aEtZqQDzTtb1PLVJ2W2d6NGJSSaJepTsQ2CZAjhn",
+    "the-open-network": "EQBma_JLaZJkgKevXI3hrH6YYb8HsgeOwl0mVjcWG8GF2ykc",
+    "x-layer": "0x8e2fb41b55937ea5f939723a2b9e4a55632fd8dd",
+    "mantle": "0x8e2fb41b55937ea5f939723a2b9e4a55632fd8dd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-01T12:44:40Z"
+}

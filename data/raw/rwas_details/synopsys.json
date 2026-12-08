@@ -1,0 +1,49 @@
+{
+ "id": "synopsys",
+ "symbol": "snps",
+ "name": "Synopsys",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177414/thumb/SNPS.png?1789117839",
+  "small": "https://coin-images.coingecko.com/coins/images/102177414/small/SNPS.png?1789117839",
+  "large": "https://coin-images.coingecko.com/coins/images/102177414/large/SNPS.png?1789117839"
+ },
+ "web_slug": "synopsys",
+ "tokens": [
+  {
+   "id": "synopsys-rstock",
+   "symbol": "rsnps",
+   "name": "Synopsys Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8f9255c7582184de7d3ddc5abc61cb44c018c08c",
+    "morph-l2": "0xc5cee410947fbd87d1fa30f7c671f3b8f22e944c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "synopsys-xstock",
+   "symbol": "snpsx",
+   "name": "Synopsys xStock",
+   "platforms": {
+    "arbitrum-one": "0x0d2566ead867f4883cbd14b5e1df4bca17b30c77",
+    "binance-smart-chain": "0x0d2566ead867f4883cbd14b5e1df4bca17b30c77",
+    "ethereum": "0x0d2566ead867f4883cbd14b5e1df4bca17b30c77",
+    "hyperevm": "0x0d2566ead867f4883cbd14b5e1df4bca17b30c77",
+    "ink": "0x0d2566ead867f4883cbd14b5e1df4bca17b30c77",
+    "optimistic-ethereum": "0x0d2566ead867f4883cbd14b5e1df4bca17b30c77",
+    "solana": "XsfGN1hFHbigfAzUY1nLRjrECm3ohGzVcim5pMqgp9d",
+    "the-open-network": "EQBvePHm8CgdrzNDrwrOIoWA1HtTOx-MwJ5PPFImCrCkRTTE",
+    "x-layer": "0x0d2566ead867f4883cbd14b5e1df4bca17b30c77",
+    "mantle": "0x0d2566ead867f4883cbd14b5e1df4bca17b30c77"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

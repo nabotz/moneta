@@ -1,0 +1,42 @@
+{
+ "id": "archer-aviation",
+ "symbol": "achr",
+ "name": "Archer Aviation",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71405/thumb/achron_160x160.png?1767875526",
+  "small": "https://coin-images.coingecko.com/coins/images/71405/small/achron_160x160.png?1767875526",
+  "large": "https://coin-images.coingecko.com/coins/images/71405/large/achron_160x160.png?1767875526"
+ },
+ "web_slug": "archer-aviation",
+ "tokens": [
+  {
+   "id": "archer-aviation-ondo-tokenized-stocks",
+   "symbol": "achron",
+   "name": "Archer Aviation (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x9cfa08002d606e638fe91941be725e1b970b84a6",
+    "binance-smart-chain": "0x91c62325f901ee29da8e521cfe68980332a4ca06",
+    "solana": "KcCVQxG9LhFYP5o9DWFKTFgFShPPQkDEemVbiFyondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "archer-aviation-rstock",
+   "symbol": "rachr",
+   "name": "Archer Aviation Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xaa7e74d816e6f8ff88fcaf68282d41bf47d0c0e7",
+    "morph-l2": "0xca785b2c34e13b48c5bd6bfb808fc14cc59acfdd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "oscar-health",
+ "symbol": "oscr",
+ "name": "Oscar Health",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71454/thumb/oscron_160x160.png?1767890097",
+  "small": "https://coin-images.coingecko.com/coins/images/71454/small/oscron_160x160.png?1767890097",
+  "large": "https://coin-images.coingecko.com/coins/images/71454/large/oscron_160x160.png?1767890097"
+ },
+ "web_slug": "oscar-health",
+ "tokens": [
+  {
+   "id": "oscar-health-ondo-tokenized",
+   "symbol": "oscron",
+   "name": "Oscar Health (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x244efb92f76a57da49b5f71045dce3e546e13106",
+    "binance-smart-chain": "0xb0752aa50b089ee6ea9acd51373207fa460e87bb",
+    "solana": "ThwGDsXZ6iKubWuEQjmDxGwF3bUERDGbBXvcbjFondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "oscar-health-rstock",
+   "symbol": "roscr",
+   "name": "Oscar Health Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfbbbfd14d29b0abdf381033992a5d32f9213663f",
+    "morph-l2": "0xf1b823ee38e2ccd27df8804559e4bcec410b2a10"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

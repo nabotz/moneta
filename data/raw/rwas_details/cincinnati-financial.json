@@ -1,0 +1,49 @@
+{
+ "id": "cincinnati-financial",
+ "symbol": "cinf",
+ "name": "Cincinnati Financial",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177817/thumb/finnhub_logo20260911-1-eikkmd.png?1789120952",
+  "small": "https://coin-images.coingecko.com/coins/images/102177817/small/finnhub_logo20260911-1-eikkmd.png?1789120952",
+  "large": "https://coin-images.coingecko.com/coins/images/102177817/large/finnhub_logo20260911-1-eikkmd.png?1789120952"
+ },
+ "web_slug": "cincinnati-financial",
+ "tokens": [
+  {
+   "id": "cincinnati-financial-corporation-rstock",
+   "symbol": "rcinf",
+   "name": "Cincinnati Financial Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8163627445635893b586db3717314a338591f1f4",
+    "morph-l2": "0x06c8cb9dad2b2f4562c78f46ce515487c053fbf0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "cincinnati-financial-xstock",
+   "symbol": "cinfx",
+   "name": "Cincinnati Financial xStock",
+   "platforms": {
+    "arbitrum-one": "0x600aa2917f0223ab6623ce8bf95e9bcaffd8499d",
+    "binance-smart-chain": "0x600aa2917f0223ab6623ce8bf95e9bcaffd8499d",
+    "ethereum": "0x600aa2917f0223ab6623ce8bf95e9bcaffd8499d",
+    "hyperevm": "0x600aa2917f0223ab6623ce8bf95e9bcaffd8499d",
+    "ink": "0x600aa2917f0223ab6623ce8bf95e9bcaffd8499d",
+    "optimistic-ethereum": "0x600aa2917f0223ab6623ce8bf95e9bcaffd8499d",
+    "solana": "XsNufzbQz3zzhuGTSBi73Rds6wo1ghjn74ooK7ZbLVX",
+    "the-open-network": "EQDwPJBYYi-_MwvantU-nHgjsfk-tV0esdkwFUdG_-XGDiSH",
+    "x-layer": "0x600aa2917f0223ab6623ce8bf95e9bcaffd8499d",
+    "mantle": "0x600aa2917f0223ab6623ce8bf95e9bcaffd8499d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-24T14:28:00Z"
+}

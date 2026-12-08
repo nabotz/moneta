@@ -1,0 +1,27 @@
+{
+ "id": "knowledge-atlas-technology",
+ "symbol": "2513.hk",
+ "name": "Knowledge Atlas Technology (Zhipu)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180522/thumb/zai.png?1796211526",
+  "small": "https://coin-images.coingecko.com/coins/images/102180522/small/zai.png?1796211526",
+  "large": "https://coin-images.coingecko.com/coins/images/102180522/large/zai.png?1796211526"
+ },
+ "web_slug": "knowledge-atlas-technology",
+ "tokens": [
+  {
+   "id": "z-ai-bstocks-tokenized-stock",
+   "symbol": "zhipub",
+   "name": "Z.AI (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xf4cb91b103f688bac64a97c9eb78253ac20b93a9"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

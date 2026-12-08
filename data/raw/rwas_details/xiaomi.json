@@ -1,0 +1,48 @@
+{
+ "id": "xiaomi",
+ "symbol": "1810.hk",
+ "name": "Xiaomi",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178941/thumb/xiaomix.png?1790739113",
+  "small": "https://coin-images.coingecko.com/coins/images/102178941/small/xiaomix.png?1790739113",
+  "large": "https://coin-images.coingecko.com/coins/images/102178941/large/xiaomix.png?1790739113"
+ },
+ "web_slug": "xiaomi",
+ "tokens": [
+  {
+   "id": "wrapped-xiaomi-xstock",
+   "symbol": "wxiaox",
+   "name": "Wrapped Xiaomi xStock",
+   "platforms": {
+    "x-layer": "0x076cf393e701839fc7a5832d2c68aafa235682ae"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "xiaomi-xstock",
+   "symbol": "xiaox",
+   "name": "Xiaomi xStock",
+   "platforms": {
+    "arbitrum-one": "0xfb4f81f511b40b80996062032260a539e60adfc0",
+    "binance-smart-chain": "0xfb4f81f511b40b80996062032260a539e60adfc0",
+    "ethereum": "0xfb4f81f511b40b80996062032260a539e60adfc0",
+    "hyperevm": "0xfb4f81f511b40b80996062032260a539e60adfc0",
+    "ink": "0xfb4f81f511b40b80996062032260a539e60adfc0",
+    "optimistic-ethereum": "0xfb4f81f511b40b80996062032260a539e60adfc0",
+    "solana": "XsvP4b65AoC8f2hEuXj3yAKzRCLtW4aCQupZcuK1vAe",
+    "the-open-network": "EQDFpdhG3TLX2GrLXl78ks9iwbshjORu8BDK2UsvX4mKubtm",
+    "x-layer": "0xfb4f81f511b40b80996062032260a539e60adfc0",
+    "mantle": "0xfb4f81f511b40b80996062032260a539e60adfc0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

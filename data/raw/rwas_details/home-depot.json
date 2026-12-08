@@ -1,0 +1,86 @@
+{
+ "id": "home-depot",
+ "symbol": "hd",
+ "name": "Home Depot",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177351/thumb/HD.png?1789117631",
+  "small": "https://coin-images.coingecko.com/coins/images/102177351/small/HD.png?1789117631",
+  "large": "https://coin-images.coingecko.com/coins/images/102177351/large/HD.png?1789117631"
+ },
+ "web_slug": "home-depot",
+ "tokens": [
+  {
+   "id": "home-depot-rstock",
+   "symbol": "rhd",
+   "name": "Home Depot Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc33aa9abdaadb74933d4d29c26d21e43992d6ba1",
+    "morph-l2": "0x553f1e5bc687273de506bd8560e587f371919430"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "home-depot-xstock",
+   "symbol": "hdx",
+   "name": "Home Depot xStock",
+   "platforms": {
+    "arbitrum-one": "0x766b0cd6ed6d90b5d49d2c36a3761e9728501ba9",
+    "ethereum": "0x766b0cd6ed6d90b5d49d2c36a3761e9728501ba9",
+    "binance-smart-chain": "0x766b0cd6ed6d90b5d49d2c36a3761e9728501ba9",
+    "mantle": "0x766b0cd6ed6d90b5d49d2c36a3761e9728501ba9",
+    "solana": "XszjVtyhowGjSC5odCqBpW1CtXXwXjYokymrk7fGKD3",
+    "the-open-network": "EQC_2TSc-toKtn5psH4LFYZxtcMXEuNxEPH9RIXBxXW4zbh7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "home-depot-ondo-tokenized-stock",
+   "symbol": "hdon",
+   "name": "Home Depot (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x7dbd435aa4ecab5471cfcef4527a022fef0b7e1c",
+    "binance-smart-chain": "0x31dabf49e4bc1af1456c1819cb6a2562154e92f3",
+    "solana": "MtEXKVN3Pcggy8MPA3eJr15H6SK3RXheScqj9qtondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "home-depot-dinari-tokenized-stock",
+   "symbol": "hd",
+   "name": "Home Depot (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8d3866efe799a7d8d48de999f3940cbe1582f4ff",
+    "base": "0x6be7668e7a40013c03aef8a2b71f872eb8c3cc3c",
+    "arbitrum-one": "0x74543a8f9fdc12b5444a9cd331d5c08dde7ed289",
+    "avalanche": "0x64f63732b15b9b42f8147ece385dc74c1ed5982b"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-home-depot-xstock",
+   "symbol": "whdx",
+   "name": "Wrapped Home Depot xStock",
+   "platforms": {
+    "arbitrum-one": "0xc641e2ebf6e076e2ae53477c2e725b3c67c0fd94"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:40Z"
+}

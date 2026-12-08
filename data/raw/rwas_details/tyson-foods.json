@@ -1,0 +1,48 @@
+{
+ "id": "tyson-foods",
+ "symbol": "tsn",
+ "name": "Tyson Foods",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177714/thumb/finnhub_logo20260911-1-4ajwyr.png?1789120637",
+  "small": "https://coin-images.coingecko.com/coins/images/102177714/small/finnhub_logo20260911-1-4ajwyr.png?1789120637",
+  "large": "https://coin-images.coingecko.com/coins/images/102177714/large/finnhub_logo20260911-1-4ajwyr.png?1789120637"
+ },
+ "web_slug": "tyson-foods",
+ "tokens": [
+  {
+   "id": "tyson-foods-rstock",
+   "symbol": "rtsn",
+   "name": "Tyson Foods Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd9a7b96432faacc8e91373cd920f2463e3c0874e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "tyson-foods-xstock",
+   "symbol": "tsnx",
+   "name": "Tyson Foods xStock",
+   "platforms": {
+    "arbitrum-one": "0xabd1dc87e0ddd489cd260d5455941e380391194f",
+    "binance-smart-chain": "0xabd1dc87e0ddd489cd260d5455941e380391194f",
+    "ethereum": "0xabd1dc87e0ddd489cd260d5455941e380391194f",
+    "hyperevm": "0xabd1dc87e0ddd489cd260d5455941e380391194f",
+    "ink": "0xabd1dc87e0ddd489cd260d5455941e380391194f",
+    "optimistic-ethereum": "0xabd1dc87e0ddd489cd260d5455941e380391194f",
+    "solana": "XsWV8voFNehNEbuBW8cEAMWwjicXCYskUT4616PFZ6a",
+    "the-open-network": "EQDRSMFVH-prqooGPqnRAXBjrXeJ-5EmQigLvQK0nQqaB39p",
+    "x-layer": "0xabd1dc87e0ddd489cd260d5455941e380391194f",
+    "mantle": "0xabd1dc87e0ddd489cd260d5455941e380391194f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-16T13:38:40Z"
+}

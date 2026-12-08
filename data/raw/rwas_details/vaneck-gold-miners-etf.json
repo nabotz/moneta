@@ -1,0 +1,65 @@
+{
+ "id": "vaneck-gold-miners-etf",
+ "symbol": "gdx",
+ "name": "VanEck Gold Miners ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175690/thumb/GDX.png?1787292281",
+  "small": "https://coin-images.coingecko.com/coins/images/102175690/small/GDX.png?1787292281",
+  "large": "https://coin-images.coingecko.com/coins/images/102175690/large/GDX.png?1787292281"
+ },
+ "web_slug": "vaneck-gold-miners-etf",
+ "tokens": [
+  {
+   "id": "vaneck-gold-miners-etf-robinhood-token",
+   "symbol": "gdx",
+   "name": "VanEck Gold Miners ETF • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xbdfa7a06458aa26b8e736e0fc87ad37c3bb8ac2e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "vaneck-gold-miners-etf-astock",
+   "symbol": "agdx",
+   "name": "VanEck Gold Miners ETF aStock",
+   "platforms": {
+    "arbitrum-one": "0x7b17054c9621930f3cdd38177217c2b73956856a",
+    "monad": "0x7b17054c9621930f3cdd38177217c2b73956856a",
+    "ethereum": "0x7b17054c9621930f3cdd38177217c2b73956856a",
+    "base": "0x7b17054c9621930f3cdd38177217c2b73956856a",
+    "robinhood": "0x7b17054c9621930f3cdd38177217c2b73956856a",
+    "binance-smart-chain": "0x7b17054c9621930f3cdd38177217c2b73956856a"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "vaneck-gold-miners-xstock",
+   "symbol": "gdxx",
+   "name": "VanEck Gold Miners xStock",
+   "platforms": {
+    "arbitrum-one": "0x3a62b4259e5c2e2314e254b2c79ebaf5e57e8cf3",
+    "binance-smart-chain": "0x3a62b4259e5c2e2314e254b2c79ebaf5e57e8cf3",
+    "ethereum": "0x3a62b4259e5c2e2314e254b2c79ebaf5e57e8cf3",
+    "hyperevm": "0x3a62b4259e5c2e2314e254b2c79ebaf5e57e8cf3",
+    "ink": "0x3a62b4259e5c2e2314e254b2c79ebaf5e57e8cf3",
+    "optimistic-ethereum": "0x3a62b4259e5c2e2314e254b2c79ebaf5e57e8cf3",
+    "solana": "XsVRhRg9eRE9PrsoPsAt5Mifa8mfjm9R3vdw6orp54j",
+    "the-open-network": "EQDQ_MW3RJICwC1vU83GzdbPlvoH7p7ul9VLjsO6ZxddI2C0",
+    "x-layer": "0x3a62b4259e5c2e2314e254b2c79ebaf5e57e8cf3",
+    "mantle": "0x3a62b4259e5c2e2314e254b2c79ebaf5e57e8cf3"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:50Z"
+}

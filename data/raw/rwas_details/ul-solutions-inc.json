@@ -1,0 +1,49 @@
+{
+ "id": "ul-solutions-inc",
+ "symbol": "uls",
+ "name": "UL Solutions Inc.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177908/thumb/finnhub_logo20260911-1-58yvhp.png?1789121231",
+  "small": "https://coin-images.coingecko.com/coins/images/102177908/small/finnhub_logo20260911-1-58yvhp.png?1789121231",
+  "large": "https://coin-images.coingecko.com/coins/images/102177908/large/finnhub_logo20260911-1-58yvhp.png?1789121231"
+ },
+ "web_slug": "ul-solutions-inc",
+ "tokens": [
+  {
+   "id": "ul-solutions-inc-rstock",
+   "symbol": "ruls",
+   "name": "UL Solutions Inc. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa346cfeb15a0a201497006f53b6b95b81b664255",
+    "morph-l2": "0x4c9adc3bdf1e62e3b056b084b7abf010fdf2449f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ul-solutions-xstock",
+   "symbol": "ulsx",
+   "name": "UL Solutions xStock",
+   "platforms": {
+    "arbitrum-one": "0xf0a2bfea902fde8c3b83b017ceccde39d5428d34",
+    "binance-smart-chain": "0xf0a2bfea902fde8c3b83b017ceccde39d5428d34",
+    "ethereum": "0xf0a2bfea902fde8c3b83b017ceccde39d5428d34",
+    "hyperevm": "0xf0a2bfea902fde8c3b83b017ceccde39d5428d34",
+    "ink": "0xf0a2bfea902fde8c3b83b017ceccde39d5428d34",
+    "mantle": "0xf0a2bfea902fde8c3b83b017ceccde39d5428d34",
+    "optimistic-ethereum": "0xf0a2bfea902fde8c3b83b017ceccde39d5428d34",
+    "solana": "Xspg7dCVnegasgemg56htgBWpemdffjvY9joWyNvJww",
+    "the-open-network": "EQD5LqzIxEwZIJd4Qvh6HyM6eOQgpYovn2MLzdWVzxO6pbjG",
+    "x-layer": "0xf0a2bfea902fde8c3b83b017ceccde39d5428d34"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

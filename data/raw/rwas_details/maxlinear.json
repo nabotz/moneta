@@ -1,0 +1,41 @@
+{
+ "id": "maxlinear",
+ "symbol": "mxl",
+ "name": "MaxLinear",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173770/thumb/mxlon_160x160.png?1781494253",
+  "small": "https://coin-images.coingecko.com/coins/images/102173770/small/mxlon_160x160.png?1781494253",
+  "large": "https://coin-images.coingecko.com/coins/images/102173770/large/mxlon_160x160.png?1781494253"
+ },
+ "web_slug": "maxlinear",
+ "tokens": [
+  {
+   "id": "maxlinear-robinhood-tokenized-stock",
+   "symbol": "mxl",
+   "name": "MaxLinear • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x48961813349333209994750ffa89b3c5c22ec969"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "maxlinear-ondo-tokenized",
+   "symbol": "mxlon",
+   "name": "MaxLinear (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd1c3bf5dde6ee17ae2a472a8c4f0258e0b350cb4",
+    "binance-smart-chain": "0x5cb7671740877723c9ad55348a751d7b57052e07",
+    "solana": "aGn43ed4kjATwbVqsAuwAT24XcG9xABCcyQsFpqondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

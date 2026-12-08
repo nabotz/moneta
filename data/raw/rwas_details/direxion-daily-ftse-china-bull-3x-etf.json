@@ -1,0 +1,43 @@
+{
+ "id": "direxion-daily-ftse-china-bull-3x-etf",
+ "symbol": "yinn",
+ "name": "Direxion Daily FTSE China Bull 3X ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177162/thumb/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117024",
+  "small": "https://coin-images.coingecko.com/coins/images/102177162/small/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117024",
+  "large": "https://coin-images.coingecko.com/coins/images/102177162/large/bbbbc59eeb49cea3e0ba5ba8026396f8.png?1789117024"
+ },
+ "web_slug": "direxion-daily-ftse-china-bull-3x-etf",
+ "tokens": [
+  {
+   "id": "direxion-daily-ftse-china-bull-3x-shares-etf-rstock",
+   "symbol": "ryinn",
+   "name": "Direxion Daily FTSE China Bull 3X ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xcf70f411d3c82f0656aa4a0e74dd48655662b105",
+    "morph-l2": "0x0bbe09fc6c4cc85858c2527c3b162e86ebb51092"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "direxion-daily-ftse-china-bull-3x-etf-dinari-tokenized-etf",
+   "symbol": "yinn",
+   "name": "Direxion Daily FTSE China Bull 3X ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xe372539e4891b11901137819b060c949bb554d31",
+    "base": "0x7b6d358535ca7f375287b3db9addd24afc27088c",
+    "arbitrum-one": "0xba3ef647e87e931152792345117dcc07899459b3",
+    "avalanche": "0xa1bfe460200e1eb4b5773639000c9262461eda7c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:30Z"
+}

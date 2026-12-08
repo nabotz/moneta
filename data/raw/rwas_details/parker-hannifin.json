@@ -1,0 +1,64 @@
+{
+ "id": "parker-hannifin",
+ "symbol": "ph",
+ "name": "Parker-Hannifin",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175067/thumb/dinari-logo-green-with-margin.png?1785403087",
+  "small": "https://coin-images.coingecko.com/coins/images/102175067/small/dinari-logo-green-with-margin.png?1785403087",
+  "large": "https://coin-images.coingecko.com/coins/images/102175067/large/dinari-logo-green-with-margin.png?1785403087"
+ },
+ "web_slug": "parker-hannifin",
+ "tokens": [
+  {
+   "id": "parker-hannifin-dinari-tokenized-stock",
+   "symbol": "ph",
+   "name": "Parker-Hannifin (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x2f26b00202543814fb52a68b8ab5452efe3244d2",
+    "base": "0x3fb90376c936506662039dce5495c64a26e9ff94",
+    "arbitrum-one": "0xeda656fdd2db8e2e4db0060c6228d607c4a985a2",
+    "avalanche": "0x15616d92d5bbdfd4e6f5b1cba8368ee330343b46"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "parker-hannifin-rstock",
+   "symbol": "rph",
+   "name": "Parker-Hannifin Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8be3ec44bbc0c3b15ea66d6acab66b5fcd8064ec",
+    "morph-l2": "0x02e755bd03442201cc02ab87057c02e89f262bef"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "parker-hannifin-xstock",
+   "symbol": "phx",
+   "name": "Parker Hannifin xStock",
+   "platforms": {
+    "arbitrum-one": "0x8c0d35c89598da21114d28248c0d1324be04ecf0",
+    "binance-smart-chain": "0x8c0d35c89598da21114d28248c0d1324be04ecf0",
+    "ethereum": "0x8c0d35c89598da21114d28248c0d1324be04ecf0",
+    "hyperevm": "0x8c0d35c89598da21114d28248c0d1324be04ecf0",
+    "ink": "0x8c0d35c89598da21114d28248c0d1324be04ecf0",
+    "optimistic-ethereum": "0x8c0d35c89598da21114d28248c0d1324be04ecf0",
+    "solana": "XskVc7XiWmSqvzbjhA2LqGHQhvBdBNfatfeTpNru6KP",
+    "the-open-network": "EQCHtsBJrV3LOGg2U-uHzMRtaNOyxWhoso3BHAVU-w1PPXrI",
+    "x-layer": "0x8c0d35c89598da21114d28248c0d1324be04ecf0",
+    "mantle": "0x8c0d35c89598da21114d28248c0d1324be04ecf0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T10:23:20Z"
+}

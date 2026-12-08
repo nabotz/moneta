@@ -1,0 +1,29 @@
+{
+ "id": "arqit-quantum",
+ "symbol": "arqq",
+ "name": "Arqit Quantum",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173795/thumb/arqqon_160x160.png?1781494325",
+  "small": "https://coin-images.coingecko.com/coins/images/102173795/small/arqqon_160x160.png?1781494325",
+  "large": "https://coin-images.coingecko.com/coins/images/102173795/large/arqqon_160x160.png?1781494325"
+ },
+ "web_slug": "arqit-quantum",
+ "tokens": [
+  {
+   "id": "arqit-quantum-ondo-tokenized",
+   "symbol": "arqqon",
+   "name": "Arqit Quantum (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x45583545be579cc96409903597c5e17b3fd7ceff",
+    "binance-smart-chain": "0x1161989389a991532dce453d04d6346c2581c907",
+    "solana": "crakmaGKTuVRYqSBsFsuqio5CmpEQnpibDrVLbDondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

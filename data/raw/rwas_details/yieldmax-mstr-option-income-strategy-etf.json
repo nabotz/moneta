@@ -1,0 +1,30 @@
+{
+ "id": "yieldmax-mstr-option-income-strategy-etf",
+ "symbol": "msty",
+ "name": "YieldMax MSTR Option Income Strategy ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175146/thumb/dinari-logo-green-with-margin.png?1785403366",
+  "small": "https://coin-images.coingecko.com/coins/images/102175146/small/dinari-logo-green-with-margin.png?1785403366",
+  "large": "https://coin-images.coingecko.com/coins/images/102175146/large/dinari-logo-green-with-margin.png?1785403366"
+ },
+ "web_slug": "yieldmax-mstr-option-income-strategy-etf",
+ "tokens": [
+  {
+   "id": "yieldmax-mstr-option-income-strategy-etf-dinari-tokenized-etf",
+   "symbol": "msty",
+   "name": "YieldMax MSTR Option Income Strategy ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x2b90d50e10a03c8fef583a90322c9a747cf84085",
+    "base": "0xd1b55162ddacfe6a29bdb3c7d37141ee4bc2c598",
+    "arbitrum-one": "0xc9418591233d3dd0652c9c96891895b6f67f0712",
+    "avalanche": "0x2b90d50e10a03c8fef583a90322c9a747cf84085"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

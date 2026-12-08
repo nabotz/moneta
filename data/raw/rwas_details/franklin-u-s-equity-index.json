@@ -1,0 +1,50 @@
+{
+ "id": "franklin-u-s-equity-index",
+ "symbol": "uspx",
+ "name": "Franklin U.S. Equity Index",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180309/thumb/uspxon_160x160.png?1794909512",
+  "small": "https://coin-images.coingecko.com/coins/images/102180309/small/uspxon_160x160.png?1794909512",
+  "large": "https://coin-images.coingecko.com/coins/images/102180309/large/uspxon_160x160.png?1794909512"
+ },
+ "web_slug": "franklin-u-s-equity-index",
+ "tokens": [
+  {
+   "id": "franklin-us-equity-index-etf-ondo-tokenized-etf",
+   "symbol": "uspxon",
+   "name": "Franklin US Equity Index ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x3ccf4f79b5d6aceb786c20f74b8df07c7e14160f",
+    "binance-smart-chain": "0x894866bde9335bef347784e66ecb9bf0e942ffc0",
+    "solana": "i5v9NSDKnEVcTG9CzXJDR2XyhrtNUqFQ3qC5Ka3ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "franklin-u-s-equity-index-xstock",
+   "symbol": "uspxx",
+   "name": "Franklin U.S. Equity Index xStock",
+   "platforms": {
+    "arbitrum-one": "0x368192fec58e3150600a1409c631c77f45745bec",
+    "binance-smart-chain": "0x368192fec58e3150600a1409c631c77f45745bec",
+    "ethereum": "0x368192fec58e3150600a1409c631c77f45745bec",
+    "hyperevm": "0x368192fec58e3150600a1409c631c77f45745bec",
+    "ink": "0x368192fec58e3150600a1409c631c77f45745bec",
+    "optimistic-ethereum": "0x368192fec58e3150600a1409c631c77f45745bec",
+    "solana": "XsBNz5UKYqcALjS5Xnm7HesMapyKLxkmfWPGHBek36x",
+    "the-open-network": "EQDIyMwGAf0RgRRH-aL6VU-hb30yaFFARRaCzUR3mzbHvfg7",
+    "x-layer": "0x368192fec58e3150600a1409c631c77f45745bec",
+    "mantle": "0x368192fec58e3150600a1409c631c77f45745bec"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T02:01:00Z"
+}

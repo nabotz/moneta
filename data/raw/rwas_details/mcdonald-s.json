@@ -1,0 +1,121 @@
+{
+ "id": "mcdonald-s",
+ "symbol": "mcd",
+ "name": "McDonald's",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68620/thumb/mcdon_160x160.png?1756130244",
+  "small": "https://coin-images.coingecko.com/coins/images/68620/small/mcdon_160x160.png?1756130244",
+  "large": "https://coin-images.coingecko.com/coins/images/68620/large/mcdon_160x160.png?1756130244"
+ },
+ "web_slug": "mcdonald-s",
+ "tokens": [
+  {
+   "id": "mcdonald-s-ondo-tokenized-stock",
+   "symbol": "mcdon",
+   "name": "McDonald's (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4c82c8cd9a218612dce60b156b73a36705645e3b",
+    "binance-smart-chain": "0x995add4ba29a628a57930a8a185c62ca044ec090",
+    "solana": "EUbJjmDt8JA222M91bVLZs211siZ2jzbFArH9N3ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "mcdonald-s-xstock",
+   "symbol": "mcdx",
+   "name": "McDonald's xStock",
+   "platforms": {
+    "arbitrum-one": "0x80a77a372c1e12accda84299492f404902e2da67",
+    "binance-smart-chain": "0x80a77a372c1e12accda84299492f404902e2da67",
+    "ethereum": "0x80a77a372c1e12accda84299492f404902e2da67",
+    "solana": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "mcdonald-s-rstock",
+   "symbol": "rmcd",
+   "name": "McDonald's Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x166be558c7527587c93ec721be322290da8fc6dd",
+    "morph-l2": "0x08d3ad8fb9a8aaf249146336cdb41fb4f29a6a5f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mcdonald-s-corporation-coinbase-tokenized-stock",
+   "symbol": "mcdc",
+   "name": "McDonald's Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000d2f4cf2f7debb244bb"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "mcdonald-s-corporation-robinhood-token",
+   "symbol": "mcd",
+   "name": "McDonald's Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x2fdaa4604f10f4ae7f66fa48a174bcd25b1ece20"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "wrapped-mcdonald-s-xstock",
+   "symbol": "wmcdx",
+   "name": "Wrapped McDonald's xStock",
+   "platforms": {
+    "arbitrum-one": "0x1717d8be2bcb27f4e8f36c817088fa6a2c0b3b30",
+    "x-layer": "0xc6639026a3a862cd4fcbae3f67cb2d25a2959d37"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "mcdonald-s-st0x-tokenized-stock",
+   "symbol": "wtmcd",
+   "name": "McDonald's (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0x7ecae30ed8ee4f72653ada7b0941bde7a0a8ee8d"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  },
+  {
+   "id": "mcdonald-s-dinari-tokenized-stock",
+   "symbol": "mcd",
+   "name": "McDonald's (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xec3e2998c87ac9bced45381f84932c877cad6930",
+    "base": "0x0150958b2b183a8e63264b8a6d82b4f747df3f62",
+    "arbitrum-one": "0x0c29891dc5060618c779e2a45fbe4808aa5ae6ad",
+    "avalanche": "0x64c69324e058f9af28f7d3c10f17231236cab0b2"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

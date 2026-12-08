@@ -1,0 +1,28 @@
+{
+ "id": "h-world-group-limited-huazhu",
+ "symbol": "htht",
+ "name": "H World Group Limited (Huazhu)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178049/thumb/finnhub_logo20260911-1-197u0z.png?1789121663",
+  "small": "https://coin-images.coingecko.com/coins/images/102178049/small/finnhub_logo20260911-1-197u0z.png?1789121663",
+  "large": "https://coin-images.coingecko.com/coins/images/102178049/large/finnhub_logo20260911-1-197u0z.png?1789121663"
+ },
+ "web_slug": "h-world-group-limited-huazhu",
+ "tokens": [
+  {
+   "id": "h-world-group-limited-huazhu-rstock",
+   "symbol": "rhtht",
+   "name": "H World Group Limited (Huazhu) Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x23684c048208e8290a3ca59371b3ad501cc9c1e7",
+    "morph-l2": "0x600ecfb377e0ef8e50341ad4346f4d7a64aeb5b4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:00Z"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "tencent-music-entertainment-group",
+ "symbol": "tme",
+ "name": "Tencent Music Entertainment Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177997/thumb/finnhub_logo20260911-1-i2mn9b.png?1789121503",
+  "small": "https://coin-images.coingecko.com/coins/images/102177997/small/finnhub_logo20260911-1-i2mn9b.png?1789121503",
+  "large": "https://coin-images.coingecko.com/coins/images/102177997/large/finnhub_logo20260911-1-i2mn9b.png?1789121503"
+ },
+ "web_slug": "tencent-music-entertainment-group",
+ "tokens": [
+  {
+   "id": "tencent-music-entertainment-group-rstock",
+   "symbol": "rtme",
+   "name": "Tencent Music Entertainment Group Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x40ddd9715af58d56874750c792d8895a6d082ba0",
+    "morph-l2": "0x18ebb8129a69d53bd6816b8c8050dfd0c16d2b19"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T20:50:30Z"
+}

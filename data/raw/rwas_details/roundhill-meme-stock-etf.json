@@ -1,0 +1,32 @@
+{
+ "id": "roundhill-meme-stock-etf",
+ "symbol": "meme",
+ "name": "Roundhill Meme Stock ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178331/thumb/ameme.png?1789373158",
+  "small": "https://coin-images.coingecko.com/coins/images/102178331/small/ameme.png?1789373158",
+  "large": "https://coin-images.coingecko.com/coins/images/102178331/large/ameme.png?1789373158"
+ },
+ "web_slug": "roundhill-meme-stock-etf",
+ "tokens": [
+  {
+   "id": "roundhill-meme-stock-etf-astock",
+   "symbol": "ameme",
+   "name": "Roundhill Meme Stock ETF aStock",
+   "platforms": {
+    "arbitrum-one": "0x6f75b1b886bd1b1295325c9619f9f6b9fb760588",
+    "base": "0x6f75b1b886bd1b1295325c9619f9f6b9fb760588",
+    "ethereum": "0x6f75b1b886bd1b1295325c9619f9f6b9fb760588",
+    "monad": "0x6f75b1b886bd1b1295325c9619f9f6b9fb760588",
+    "robinhood": "0x6f75b1b886bd1b1295325c9619f9f6b9fb760588",
+    "binance-smart-chain": "0x6f75b1b886bd1b1295325c9619f9f6b9fb760588"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:10Z"
+}

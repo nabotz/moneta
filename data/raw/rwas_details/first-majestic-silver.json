@@ -1,0 +1,29 @@
+{
+ "id": "first-majestic-silver",
+ "symbol": "ag",
+ "name": "First Majestic Silver",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173899/thumb/agon_160x160.png?1781494460",
+  "small": "https://coin-images.coingecko.com/coins/images/102173899/small/agon_160x160.png?1781494460",
+  "large": "https://coin-images.coingecko.com/coins/images/102173899/large/agon_160x160.png?1781494460"
+ },
+ "web_slug": "first-majestic-silver",
+ "tokens": [
+  {
+   "id": "first-majestic-silver-ondo-tokenized",
+   "symbol": "agon",
+   "name": "First Majestic Silver (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xaa26e62e51bc5da24ed2b6fc6491e137d68824b9",
+    "binance-smart-chain": "0xa2a97e3d6140e8ccd058f3b84230f3e1a349b1a3",
+    "solana": "hrZ5vs6c6v1iWyvEXjGSHs3sQuuj58VzXikNyRWondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:50Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "ishares-russell-1000-growth-etf",
+ "symbol": "iwf",
+ "name": "iShares Russell 1000 Growth ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68570/thumb/iwfon_160x160.png?1756106267",
+  "small": "https://coin-images.coingecko.com/coins/images/68570/small/iwfon_160x160.png?1756106267",
+  "large": "https://coin-images.coingecko.com/coins/images/68570/large/iwfon_160x160.png?1756106267"
+ },
+ "web_slug": "ishares-russell-1000-growth-etf",
+ "tokens": [
+  {
+   "id": "ishares-russell-1000-growth-etf-ondo-tokenized-etf",
+   "symbol": "iwfon",
+   "name": "iShares Russell 1000 Growth ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x8d05432c2786e3f93f1a9a62b9572dbf54f3ea06",
+    "binance-smart-chain": "0x40755f06ab7f8de1ab3a9413b1ef562d63de19b1",
+    "solana": "dSHPFuMMjZqt7xDYGWrexXTSkdEZAiZngqymQF2ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-russell-1000-growth-etf-iwf-rstock",
+   "symbol": "riwf",
+   "name": "iShares Russell 1000 Growth ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe03de5302667145e2333172bd085195a4f179b64",
+    "morph-l2": "0xd94c8f679515e739ff9514f5a6e2af1299ab9ece"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T14:03:50Z"
+}

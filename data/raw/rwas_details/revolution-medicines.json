@@ -1,0 +1,48 @@
+{
+ "id": "revolution-medicines",
+ "symbol": "rvmd",
+ "name": "Revolution Medicines",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177629/thumb/45d79f5a4579e1b95113a3e3612c62c3.png?1789118536",
+  "small": "https://coin-images.coingecko.com/coins/images/102177629/small/45d79f5a4579e1b95113a3e3612c62c3.png?1789118536",
+  "large": "https://coin-images.coingecko.com/coins/images/102177629/large/45d79f5a4579e1b95113a3e3612c62c3.png?1789118536"
+ },
+ "web_slug": "revolution-medicines",
+ "tokens": [
+  {
+   "id": "revolution-medicines-rstock",
+   "symbol": "rrvmd",
+   "name": "Revolution Medicines Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb979d72ab4561fa36a9fe38f2d6e45b9a4f5aa43"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "revolution-medicines-xstock",
+   "symbol": "rvmdx",
+   "name": "Revolution Medicines xStock",
+   "platforms": {
+    "arbitrum-one": "0xa77d35039b95c50278477f393eb6c4edd3811dbb",
+    "binance-smart-chain": "0xa77d35039b95c50278477f393eb6c4edd3811dbb",
+    "ethereum": "0xa77d35039b95c50278477f393eb6c4edd3811dbb",
+    "hyperevm": "0xa77d35039b95c50278477f393eb6c4edd3811dbb",
+    "ink": "0xa77d35039b95c50278477f393eb6c4edd3811dbb",
+    "optimistic-ethereum": "0xa77d35039b95c50278477f393eb6c4edd3811dbb",
+    "solana": "XsCRJ3YusYCZ8ihZbmdao46y3ddSibxPK29UsitD9J9",
+    "the-open-network": "EQBAMvvbm-yNuN-YqG_7MaTET_QxfNwu9ABn6awLzwgbeD0j",
+    "x-layer": "0xa77d35039b95c50278477f393eb6c4edd3811dbb",
+    "mantle": "0xa77d35039b95c50278477f393eb6c4edd3811dbb"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T10:40:10Z"
+}

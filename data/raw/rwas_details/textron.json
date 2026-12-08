@@ -1,0 +1,49 @@
+{
+ "id": "textron",
+ "symbol": "txt",
+ "name": "Textron",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177953/thumb/finnhub_logo20260911-1-tjpmi6.png?1789121366",
+  "small": "https://coin-images.coingecko.com/coins/images/102177953/small/finnhub_logo20260911-1-tjpmi6.png?1789121366",
+  "large": "https://coin-images.coingecko.com/coins/images/102177953/large/finnhub_logo20260911-1-tjpmi6.png?1789121366"
+ },
+ "web_slug": "textron",
+ "tokens": [
+  {
+   "id": "textron-inc-rstock",
+   "symbol": "rtxt",
+   "name": "Textron Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x16b61fa9e34776f22bb0171842b6bc78003c5dbd",
+    "morph-l2": "0xb677dcb6183efe88e84d41a95df1118659ee5e67"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "textron-xstock",
+   "symbol": "txtx",
+   "name": "Textron xStock",
+   "platforms": {
+    "arbitrum-one": "0xaff0e5f513cd797561ec8709e302de4e4da568e7",
+    "binance-smart-chain": "0xaff0e5f513cd797561ec8709e302de4e4da568e7",
+    "ethereum": "0xaff0e5f513cd797561ec8709e302de4e4da568e7",
+    "hyperevm": "0xaff0e5f513cd797561ec8709e302de4e4da568e7",
+    "ink": "0xaff0e5f513cd797561ec8709e302de4e4da568e7",
+    "optimistic-ethereum": "0xaff0e5f513cd797561ec8709e302de4e4da568e7",
+    "solana": "XsjWGbe4McmJXNRd6hQYsS8dEsPKTfT38fxSebugRbn",
+    "the-open-network": "EQCZdXTOKMDBkzO6uc-PWIeQI1wKfN4DSzydAia4Euw16RBM",
+    "x-layer": "0xaff0e5f513cd797561ec8709e302de4e4da568e7",
+    "mantle": "0xaff0e5f513cd797561ec8709e302de4e4da568e7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T14:37:20Z"
+}

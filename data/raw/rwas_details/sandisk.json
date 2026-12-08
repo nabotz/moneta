@@ -1,0 +1,146 @@
+{
+ "id": "sandisk",
+ "symbol": "sndk",
+ "name": "SanDisk",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172849/thumb/sndkx.png?1776231942",
+  "small": "https://coin-images.coingecko.com/coins/images/102172849/small/sndkx.png?1776231942",
+  "large": "https://coin-images.coingecko.com/coins/images/102172849/large/sndkx.png?1776231942"
+ },
+ "web_slug": "sandisk",
+ "tokens": [
+  {
+   "id": "sandisk-corporation-xstock",
+   "symbol": "sndkx",
+   "name": "Sandisk Corporation xStock",
+   "platforms": {
+    "ethereum": "0xb63efbc28860c8097e341de1fcf59456161e9d98",
+    "solana": "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj",
+    "ink": "0xb63efbc28860c8097e341de1fcf59456161e9d98"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "sandisk-bstocks-tokenized-stock",
+   "symbol": "sndkb",
+   "name": "SanDisk (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x3ee4df61bd4f867e349beae8bfe07bc31b4850fb"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "sandisk-ondo-tokenized",
+   "symbol": "sndkon",
+   "name": "SanDisk (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x71e2400cf1cb83204f33794ed326636a71a9aafc",
+    "binance-smart-chain": "0x4fd67cb8cfedc718bac984b5936abe3330d0a2a4",
+    "solana": "EJmUVvDqAdfH5zEohkdS4234bi3c6iunqEMobjmondo",
+    "hyperevm": "0xb8927cff399e23328eec0e457e75c709dcfcf382"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "sandisk-coinbase-tokenized-stock",
+   "symbol": "sndkc",
+   "name": "SanDisk (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000397293cb8cda9a10c5"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "sandisk-rstock",
+   "symbol": "rsndk",
+   "name": "SanDisk Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc78c5a7be0e8d72cdda205e53d1147aaacf5a075",
+    "morph-l2": "0xf5634d07bfcd83152164629679076ec413a25688"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "sandisk-corporation-robinhood-tokenized-stock",
+   "symbol": "sndk",
+   "name": "Sandisk Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xb90a19ff0af67f7779aff50a882a9cff42446400"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "sandisk-backpack-securities",
+   "symbol": "sndk",
+   "name": "Sandisk (Backpack Securities)",
+   "platforms": {
+    "solana": "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "wrapped-sandisk-corporation-xstock",
+   "symbol": "wsndkx",
+   "name": "Wrapped Sandisk Corporation xStock",
+   "platforms": {
+    "x-layer": "0x75e82e2884ea10f72fca777449b73377f4646219"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "sandisk-astock",
+   "symbol": "asndk",
+   "name": "SanDisk aStock",
+   "platforms": {
+    "arbitrum-one": "0x57e2613fa6193c11913299cbdc1c8cb4916c15e8",
+    "monad": "0x57e2613fa6193c11913299cbdc1c8cb4916c15e8",
+    "ethereum": "0x57e2613fa6193c11913299cbdc1c8cb4916c15e8",
+    "base": "0x57e2613fa6193c11913299cbdc1c8cb4916c15e8",
+    "robinhood": "0x57e2613fa6193c11913299cbdc1c8cb4916c15e8",
+    "binance-smart-chain": "0x57e2613fa6193c11913299cbdc1c8cb4916c15e8"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "sandisk-stove-tokenized-stock",
+   "symbol": "sndks",
+   "name": "SanDisk (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xddad39e08f9dcfcf081fb387e2cce347a3405e84"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

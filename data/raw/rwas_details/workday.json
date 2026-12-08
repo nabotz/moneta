@@ -1,0 +1,61 @@
+{
+ "id": "workday",
+ "symbol": "wday",
+ "name": "Workday",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177149/thumb/a1830c84ea07b81de2dd3c9be6dc86ff.png?1789116983",
+  "small": "https://coin-images.coingecko.com/coins/images/102177149/small/a1830c84ea07b81de2dd3c9be6dc86ff.png?1789116983",
+  "large": "https://coin-images.coingecko.com/coins/images/102177149/large/a1830c84ea07b81de2dd3c9be6dc86ff.png?1789116983"
+ },
+ "web_slug": "workday",
+ "tokens": [
+  {
+   "id": "workday-robinhood-tokenized-stock",
+   "symbol": "wday",
+   "name": "Workday • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x82da4646242e1d962e96e932269dc644c94a9caa"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "workday-rstock",
+   "symbol": "rwday",
+   "name": "Workday Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf6ad1b822a3d5bbaf2bca1d279ababe1bb3e9650",
+    "morph-l2": "0x8d52c5ff20bd5d0fd68461740a4b07fde1a5f9df"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "workday-xstock",
+   "symbol": "wdayx",
+   "name": "Workday xStock",
+   "platforms": {
+    "arbitrum-one": "0x8537107b02089e42e6761774cef2264da2018768",
+    "binance-smart-chain": "0x8537107b02089e42e6761774cef2264da2018768",
+    "ethereum": "0x8537107b02089e42e6761774cef2264da2018768",
+    "hyperevm": "0x8537107b02089e42e6761774cef2264da2018768",
+    "ink": "0x8537107b02089e42e6761774cef2264da2018768",
+    "optimistic-ethereum": "0x8537107b02089e42e6761774cef2264da2018768",
+    "solana": "XsDa7zkFPXdu1wz29JLEV2XtWvrLdb16s4yH1LcKQ5r",
+    "the-open-network": "EQAGUXnPoOdF7XC4oDlssE9oh-vT3piKY851u7YkabC81WQp",
+    "x-layer": "0x8537107b02089e42e6761774cef2264da2018768",
+    "mantle": "0x8537107b02089e42e6761774cef2264da2018768"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

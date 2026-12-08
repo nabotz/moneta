@@ -1,0 +1,51 @@
+{
+ "id": "krispy-kreme",
+ "symbol": "dnut",
+ "name": "Krispy Kreme",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178396/thumb/DNUT.png?1789474290",
+  "small": "https://coin-images.coingecko.com/coins/images/102178396/small/DNUT.png?1789474290",
+  "large": "https://coin-images.coingecko.com/coins/images/102178396/large/DNUT.png?1789474290"
+ },
+ "web_slug": "krispy-kreme",
+ "tokens": [
+  {
+   "id": "krispy-kreme-inc-common-stock-backpack-securities",
+   "symbol": "dnut",
+   "name": "Krispy Kreme, Inc. Common Stock (Backpack Securities)",
+   "platforms": {
+    "solana": "DNUTsCvKbKwu2RM72cUuW3TD9YpzArzACcqYQssjPLSk"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "krispy-kreme-st0x-tokenized-stock",
+   "symbol": "wtdnut",
+   "name": "Krispy Kreme (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0x1db49ff8bee88ec73f82f395b0bead372bdcadb7"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  },
+  {
+   "id": "krispy-kreme-inc-coinbase-tokenized-stock",
+   "symbol": "dnutc",
+   "name": "Krispy Kreme, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000005c41b0018612629072"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

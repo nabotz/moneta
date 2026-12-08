@@ -1,0 +1,64 @@
+{
+ "id": "delta-air-lines",
+ "symbol": "dal",
+ "name": "Delta Air Lines",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174981/thumb/dinari-logo-green-with-margin.png?1785402783",
+  "small": "https://coin-images.coingecko.com/coins/images/102174981/small/dinari-logo-green-with-margin.png?1785402783",
+  "large": "https://coin-images.coingecko.com/coins/images/102174981/large/dinari-logo-green-with-margin.png?1785402783"
+ },
+ "web_slug": "delta-air-lines",
+ "tokens": [
+  {
+   "id": "delta-air-lines-dinari-tokenized-stock",
+   "symbol": "dal",
+   "name": "Delta Air Lines (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf373c3d96996ede40ea161f6929fd457cda8111c",
+    "base": "0xd021ad9bc28dcbcb04801638937351f6b9045f33",
+    "arbitrum-one": "0xcc603c6626408fbfe2c1fea3565acb5d10c85274",
+    "avalanche": "0xb192ffaa9ce8c141a532ea24aeeb4794dbecddd6"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "delta-air-lines-rstock",
+   "symbol": "rdal",
+   "name": "Delta Air Lines Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe5beafc3a825c1e8cec4c6816a61fe97df2db5d5",
+    "morph-l2": "0x6f56cc5bcd3f046a891ce2cae0b8c56c358be35d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "delta-air-lines-xstock",
+   "symbol": "dalx",
+   "name": "Delta Air Lines xStock",
+   "platforms": {
+    "arbitrum-one": "0x978a8ae09a7f7b5a39afb288bc2a63b4aa4feb45",
+    "binance-smart-chain": "0x978a8ae09a7f7b5a39afb288bc2a63b4aa4feb45",
+    "ethereum": "0x978a8ae09a7f7b5a39afb288bc2a63b4aa4feb45",
+    "hyperevm": "0x978a8ae09a7f7b5a39afb288bc2a63b4aa4feb45",
+    "ink": "0x978a8ae09a7f7b5a39afb288bc2a63b4aa4feb45",
+    "optimistic-ethereum": "0x978a8ae09a7f7b5a39afb288bc2a63b4aa4feb45",
+    "solana": "XsQVuhV5fBEb3b8TauFuRimcXSJdVrKqFgQTVqLZiq9",
+    "the-open-network": "EQA1pvIK7y_JLLydhd9wG7UJM9HWrZvk3fj1vo-GgtrjO4fs",
+    "x-layer": "0x978a8ae09a7f7b5a39afb288bc2a63b4aa4feb45",
+    "mantle": "0x978a8ae09a7f7b5a39afb288bc2a63b4aa4feb45"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T16:19:00Z"
+}

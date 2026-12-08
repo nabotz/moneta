@@ -1,0 +1,62 @@
+{
+ "id": "kkr",
+ "symbol": "kkr",
+ "name": "KKR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177424/thumb/KKR.png?1789117872",
+  "small": "https://coin-images.coingecko.com/coins/images/102177424/small/KKR.png?1789117872",
+  "large": "https://coin-images.coingecko.com/coins/images/102177424/large/KKR.png?1789117872"
+ },
+ "web_slug": "kkr",
+ "tokens": [
+  {
+   "id": "kkr-co-rstock",
+   "symbol": "rkkr",
+   "name": "KKR Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf67d8b7738b7c994de70a5b5c7a8a5fccdb0426f",
+    "morph-l2": "0x47dbb1d15c6338cb112d7939beb6df55e3b85831"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "kkr-xstock",
+   "symbol": "kkrx",
+   "name": "KKR xStock",
+   "platforms": {
+    "arbitrum-one": "0xae50d2a8ceee4c69c53266f0f966afe481ab112d",
+    "binance-smart-chain": "0xae50d2a8ceee4c69c53266f0f966afe481ab112d",
+    "ethereum": "0xae50d2a8ceee4c69c53266f0f966afe481ab112d",
+    "hyperevm": "0xae50d2a8ceee4c69c53266f0f966afe481ab112d",
+    "ink": "0xae50d2a8ceee4c69c53266f0f966afe481ab112d",
+    "optimistic-ethereum": "0xae50d2a8ceee4c69c53266f0f966afe481ab112d",
+    "solana": "XsTd1xJRAwAddguKdxYPGoS3qhctGsJb1ue4Rm6URFa",
+    "the-open-network": "EQCMBnBviu6Sw9RPpXyKzfgEYKYwcPG2C5lbJ6zJ3x0HRb_p",
+    "x-layer": "0xae50d2a8ceee4c69c53266f0f966afe481ab112d",
+    "mantle": "0xae50d2a8ceee4c69c53266f0f966afe481ab112d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "kkr-co-stove-tokenized-stock",
+   "symbol": "kkrs",
+   "name": "KKR & Co (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x1be03723e9a7acae84114fc73d89d4064923f52f",
+    "binance-smart-chain": "0x95d82219f84d6ea07f3b8575fa4a61a5524086ed"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-07T01:33:50Z"
+}

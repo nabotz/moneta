@@ -1,0 +1,48 @@
+{
+ "id": "archer-daniels-midland",
+ "symbol": "adm",
+ "name": "Archer-Daniels-Midland",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177584/thumb/720495dd77b3d1406c33a479bd9718d9.png?1789118396",
+  "small": "https://coin-images.coingecko.com/coins/images/102177584/small/720495dd77b3d1406c33a479bd9718d9.png?1789118396",
+  "large": "https://coin-images.coingecko.com/coins/images/102177584/large/720495dd77b3d1406c33a479bd9718d9.png?1789118396"
+ },
+ "web_slug": "archer-daniels-midland",
+ "tokens": [
+  {
+   "id": "archer-daniels-midland-rstock",
+   "symbol": "radm",
+   "name": "Archer-Daniels-Midland Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5eb43650c7d77b6ff6a83037dbd46451ee87e239"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "archer-daniels-midland-xstock",
+   "symbol": "admx",
+   "name": "Archer-Daniels-Midland xStock",
+   "platforms": {
+    "arbitrum-one": "0xe6d9b0127a5f742bc79af0b327d25624a9150c06",
+    "mantle": "0xe6d9b0127a5f742bc79af0b327d25624a9150c06",
+    "binance-smart-chain": "0xe6d9b0127a5f742bc79af0b327d25624a9150c06",
+    "ethereum": "0xe6d9b0127a5f742bc79af0b327d25624a9150c06",
+    "hyperevm": "0xe6d9b0127a5f742bc79af0b327d25624a9150c06",
+    "ink": "0xe6d9b0127a5f742bc79af0b327d25624a9150c06",
+    "optimistic-ethereum": "0xe6d9b0127a5f742bc79af0b327d25624a9150c06",
+    "solana": "XsK6kBQe7QDQVmW1PupBZCc4oBpPbsRdPgvqCqvfCXX",
+    "the-open-network": "EQC5qNt-0jiJFhTOswxpxZ0d4XeLI5p7V-IvJTSZQ4dTWOoe",
+    "x-layer": "0xe6d9b0127a5f742bc79af0b327d25624a9150c06"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:00Z"
+}

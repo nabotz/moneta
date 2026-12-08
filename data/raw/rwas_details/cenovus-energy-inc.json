@@ -1,0 +1,28 @@
+{
+ "id": "cenovus-energy-inc",
+ "symbol": "cve",
+ "name": "Cenovus Energy Inc.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177761/thumb/finnhub_logo20260911-1-wqtm0.png?1789120776",
+  "small": "https://coin-images.coingecko.com/coins/images/102177761/small/finnhub_logo20260911-1-wqtm0.png?1789120776",
+  "large": "https://coin-images.coingecko.com/coins/images/102177761/large/finnhub_logo20260911-1-wqtm0.png?1789120776"
+ },
+ "web_slug": "cenovus-energy-inc",
+ "tokens": [
+  {
+   "id": "cenovus-energy-inc-rstock",
+   "symbol": "rcve",
+   "name": "Cenovus Energy Inc. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5b1dc7780d6e091e462b017f1f591265bf34b78a",
+    "morph-l2": "0xdf4c218177079e11e2f89c74a16c5ecfda974442"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-20T15:50:10Z"
+}

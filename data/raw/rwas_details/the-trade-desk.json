@@ -1,0 +1,65 @@
+{
+ "id": "the-trade-desk",
+ "symbol": "ttd",
+ "name": "The Trade Desk",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177229/thumb/548a4124ce1cbcb54eba9020e29460c4.png?1789117233",
+  "small": "https://coin-images.coingecko.com/coins/images/102177229/small/548a4124ce1cbcb54eba9020e29460c4.png?1789117233",
+  "large": "https://coin-images.coingecko.com/coins/images/102177229/large/548a4124ce1cbcb54eba9020e29460c4.png?1789117233"
+ },
+ "web_slug": "the-trade-desk",
+ "tokens": [
+  {
+   "id": "the-trade-desk-rstock",
+   "symbol": "rttd",
+   "name": "The Trade Desk Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x51c2e2d89ad29229157369408dbb5b37d18804c5",
+    "morph-l2": "0x04b0e5e2d449439623d6699d491e80483af7daea"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "the-trade-desk-inc-robinhood-token",
+   "symbol": "ttd",
+   "name": "The Trade Desk, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x0b5fb4031cae9163db10b169ee72685f0edc8545"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "the-trade-desk-inc-coinbase-tokenized-stock",
+   "symbol": "ttdc",
+   "name": "The Trade Desk, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000008baf7bb82e4c37743f"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "the-trade-desk-stove-tokenized-stock",
+   "symbol": "ttds",
+   "name": "The Trade Desk (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x45a065adc93711b9f7263cbccbac9f714742a00e",
+    "binance-smart-chain": "0x2a5bc714e452ccdf5d52e3071d24c23e687a1ead"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:40Z"
+}

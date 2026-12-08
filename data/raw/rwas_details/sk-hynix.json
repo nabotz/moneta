@@ -1,0 +1,148 @@
+{
+ "id": "sk-hynix",
+ "symbol": "skhy",
+ "name": "SK Hynix - ADR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174549/thumb/skhynix.png?1784001947",
+  "small": "https://coin-images.coingecko.com/coins/images/102174549/small/skhynix.png?1784001947",
+  "large": "https://coin-images.coingecko.com/coins/images/102174549/large/skhynix.png?1784001947"
+ },
+ "web_slug": "sk-hynix",
+ "tokens": [
+  {
+   "id": "sk-hynix-bstocks-tokenized-stock",
+   "symbol": "skhyb",
+   "name": "SK Hynix (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xca750ef65f295bbecd685abf54e82caf297bdb61"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "sk-hynix-xstock",
+   "symbol": "skhyx",
+   "name": "SK Hynix xStock",
+   "platforms": {
+    "ethereum": "0x58100046a4afcd4ee4fadbd4244f3f895a341c56",
+    "solana": "XsnhgGRQwhExfS2bmWzR6EYddKGPRGDEjeJsatkmKqU",
+    "the-open-network": "EQAAeiQvlTTyF48sbx1Am_muV5h6FXC0EMhrAJyK_yVG2qhB",
+    "hyperliquid": "0xd7721f1acc95fd05516bdc5138ded7bc",
+    "binance-smart-chain": "0x58100046a4afcd4ee4fadbd4244f3f895a341c56",
+    "hyperevm": "0x58100046a4afcd4ee4fadbd4244f3f895a341c56"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "sk-hynix-backpack-securities",
+   "symbol": "skhy",
+   "name": "SK Hynix (Backpack Securities)",
+   "platforms": {
+    "solana": "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "sk-hynix-rstock",
+   "symbol": "rskhy",
+   "name": "SK Hynix Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8c61758c719780d62d17470ec94362433bdfd8d5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "sk-hynix-ondo-tokenized",
+   "symbol": "skhyon",
+   "name": "SK Hynix (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc0fe36f4ffbdf1b38e192215073590a68f9a2af7",
+    "binance-smart-chain": "0x4268f2bfb23a7496504aa5ed1ee325248586299f",
+    "solana": "Huyb2fyDDjSuDKCRWsN9ci2rmcgPo6NFiLbx9ZDondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "wrapped-sk-hynix-xstock",
+   "symbol": "wskhyx",
+   "name": "Wrapped SK hynix xStock",
+   "platforms": {
+    "x-layer": "0x6215a58ed045d71f2561aaabe54f4c885c522998",
+    "monad": "0x6215a58ed045d71f2561aaabe54f4c885c522998"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "sk-hynix-robinhood-token",
+   "symbol": "skyhy",
+   "name": "SK Hynix • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x84cab63bc87912e71ad199ff14a0ba45de68fef8"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "sk-hynix-inc-coinbase-tokenized-stock",
+   "symbol": "skhyc",
+   "name": "SK hynix Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000187f7071d6e321a7d2"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "sk-hynix-st0x-tokenized-stock",
+   "symbol": "wtskhy",
+   "name": "SK hynix (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0xfcd17ac4c4bf6a72c93018096f3fc09e66573ff9"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  },
+  {
+   "id": "sk-hynix-anchored-tokenized-stock",
+   "symbol": "askhy",
+   "name": "SK Hynix (Anchored Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x6e8568ba7b43138d9210959a9523155e274550c9",
+    "base": "0x6e8568ba7b43138d9210959a9523155e274550c9",
+    "ethereum": "0x6e8568ba7b43138d9210959a9523155e274550c9",
+    "monad": "0x6e8568ba7b43138d9210959a9523155e274550c9",
+    "robinhood": "0x6e8568ba7b43138d9210959a9523155e274550c9",
+    "binance-smart-chain": "0x6e8568ba7b43138d9210959a9523155e274550c9"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

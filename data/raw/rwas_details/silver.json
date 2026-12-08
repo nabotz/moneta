@@ -1,0 +1,75 @@
+{
+ "id": "silver",
+ "symbol": "xag",
+ "name": "Silver",
+ "asset_type": "commodity",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/29789/thumb/kag-currency-ticker.png?1696528719",
+  "small": "https://coin-images.coingecko.com/coins/images/29789/small/kag-currency-ticker.png?1696528719",
+  "large": "https://coin-images.coingecko.com/coins/images/29789/large/kag-currency-ticker.png?1696528719"
+ },
+ "web_slug": "silver",
+ "tokens": [
+  {
+   "id": "kinesis-silver",
+   "symbol": "kag",
+   "name": "Kinesis Silver",
+   "platforms": {
+    "ethereum": "0x56ba8b58b7d1f6d384a1c4dd553f39ebc8741b8e"
+   },
+   "issuer_details": {
+    "id": "kinesis-ecosystem",
+    "name": "Kinesis Money"
+   }
+  },
+  {
+   "id": "matrixdock-silver",
+   "symbol": "xagm",
+   "name": "Matrixdock Silver",
+   "platforms": {
+    "ethereum": "0x123ffe0a3c62878dcbee2742227dc8990058d9e1",
+    "sui": "0x64bddec0f898ccaa022b8a6e0a5f75d80f53177b87a9795dd15aefe9ac12ee6c::xagm::XAGM"
+   },
+   "issuer_details": {
+    "id": "matrixdock-ecosystem",
+    "name": "Matrixdock"
+   }
+  },
+  {
+   "id": "token-teknoloji-a-s-ons-silver",
+   "symbol": "onss",
+   "name": "Token Teknoloji A.Ş. ONS Silver",
+   "platforms": {},
+   "issuer_details": {
+    "id": "token-teknoloji-a-s-ecosystem",
+    "name": "Token Teknoloji"
+   }
+  },
+  {
+   "id": "gram-silver",
+   "symbol": "grams",
+   "name": "Gram Silver",
+   "platforms": {
+    "avalanche": "0x97cf07b5401b76d69bf48a4f6fdf63684e0748e0",
+    "ethereum": "0x97cf07b5401b76d69bf48a4f6fdf63684e0748e0"
+   },
+   "issuer_details": {
+    "id": "token-teknoloji-a-s-ecosystem",
+    "name": "Token Teknoloji"
+   }
+  },
+  {
+   "id": "strato-silvst-tokenized-silver",
+   "symbol": "silvst",
+   "name": "STRATO SILVST Tokenized Silver",
+   "platforms": {
+    "ethereum": "0x5925525658c86d2c3117f79c0c88203cbec812c1"
+   },
+   "issuer_details": {
+    "id": "strato-ecosystem",
+    "name": "STRATO, Inc."
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:10Z"
+}

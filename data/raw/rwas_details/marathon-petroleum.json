@@ -1,0 +1,49 @@
+{
+ "id": "marathon-petroleum",
+ "symbol": "mpc",
+ "name": "Marathon Petroleum",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177434/thumb/MPC.png?1789117904",
+  "small": "https://coin-images.coingecko.com/coins/images/102177434/small/MPC.png?1789117904",
+  "large": "https://coin-images.coingecko.com/coins/images/102177434/large/MPC.png?1789117904"
+ },
+ "web_slug": "marathon-petroleum",
+ "tokens": [
+  {
+   "id": "marathon-petroleum-rstock",
+   "symbol": "rmpc",
+   "name": "Marathon Petroleum Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc535dc47a89474e3deb07b35d9ab15e65aaf2a54",
+    "morph-l2": "0xf9d119ec48f8fd69efe117f3cfa00a40e18d5086"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "marathon-petroleum-xstock",
+   "symbol": "mpcx",
+   "name": "Marathon Petroleum xStock",
+   "platforms": {
+    "arbitrum-one": "0x358aad57a91c3b78e6b07fe4d0f0f03d0f6ac7e1",
+    "binance-smart-chain": "0x358aad57a91c3b78e6b07fe4d0f0f03d0f6ac7e1",
+    "ethereum": "0x358aad57a91c3b78e6b07fe4d0f0f03d0f6ac7e1",
+    "hyperevm": "0x358aad57a91c3b78e6b07fe4d0f0f03d0f6ac7e1",
+    "ink": "0x358aad57a91c3b78e6b07fe4d0f0f03d0f6ac7e1",
+    "optimistic-ethereum": "0x358aad57a91c3b78e6b07fe4d0f0f03d0f6ac7e1",
+    "solana": "XsyqGLaBLmGCZstuUrvo7iWhJkZgg4KEBtcxVFBsYSg",
+    "the-open-network": "EQCRQCLtiyrG0GCNgtAHaY2g1OWsgkATL1DtgQn7m8deV_2g",
+    "x-layer": "0x358aad57a91c3b78e6b07fe4d0f0f03d0f6ac7e1",
+    "mantle": "0x358aad57a91c3b78e6b07fe4d0f0f03d0f6ac7e1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:41:30Z"
+}

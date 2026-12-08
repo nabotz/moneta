@@ -1,0 +1,29 @@
+{
+ "id": "nlight",
+ "symbol": "lasr",
+ "name": "nLIGHT",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173755/thumb/lasron_160x160.png?1781494211",
+  "small": "https://coin-images.coingecko.com/coins/images/102173755/small/lasron_160x160.png?1781494211",
+  "large": "https://coin-images.coingecko.com/coins/images/102173755/large/lasron_160x160.png?1781494211"
+ },
+ "web_slug": "nlight",
+ "tokens": [
+  {
+   "id": "nlight-ondo-tokenized",
+   "symbol": "lasron",
+   "name": "nLIGHT (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x62d5854e309e7f7fc27ff6ebefb54d2b235a0e9b",
+    "binance-smart-chain": "0x476a2cad3197df68186b61bc36296e8d3d2d1b85",
+    "solana": "Z8aFb6uQJgwFJ4KYKrT8n53aP66xqihodfAu4AKondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T08:54:10Z"
+}

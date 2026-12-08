@@ -1,0 +1,30 @@
+{
+ "id": "gpgi",
+ "symbol": "gpgi",
+ "name": "GPGI",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175065/thumb/dinari-logo-green-with-margin.png?1785403080",
+  "small": "https://coin-images.coingecko.com/coins/images/102175065/small/dinari-logo-green-with-margin.png?1785403080",
+  "large": "https://coin-images.coingecko.com/coins/images/102175065/large/dinari-logo-green-with-margin.png?1785403080"
+ },
+ "web_slug": "gpgi",
+ "tokens": [
+  {
+   "id": "gpgi-dinari-tokenized-stock",
+   "symbol": "gpgi",
+   "name": "GPGI (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x2577f5d2253b6ae3eb5cac7b6b5a39964b5f209c",
+    "base": "0x2577f5d2253b6ae3eb5cac7b6b5a39964b5f209c",
+    "arbitrum-one": "0x2577f5d2253b6ae3eb5cac7b6b5a39964b5f209c",
+    "avalanche": "0x2577f5d2253b6ae3eb5cac7b6b5a39964b5f209c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T01:45:30Z"
+}

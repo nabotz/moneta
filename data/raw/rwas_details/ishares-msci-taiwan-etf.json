@@ -1,0 +1,39 @@
+{
+ "id": "ishares-msci-taiwan-etf",
+ "symbol": "ewt",
+ "name": "Ishares Msci Taiwan ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180336/thumb/ewtb.png?1795105269",
+  "small": "https://coin-images.coingecko.com/coins/images/102180336/small/ewtb.png?1795105269",
+  "large": "https://coin-images.coingecko.com/coins/images/102180336/large/ewtb.png?1795105269"
+ },
+ "web_slug": "ishares-msci-taiwan-etf",
+ "tokens": [
+  {
+   "id": "ishares-msci-taiwan-etf-robinhood-token",
+   "symbol": "ewt",
+   "name": "iShares MSCI Taiwan ETF • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x1c690498150252222c275a5ced69d3a6b1f52d5e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ishares-msci-taiwan-etf-bstocks-tokenized-etf",
+   "symbol": "ewtb",
+   "name": "iShares MSCI Taiwan ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x24824404bb9577697d11a07a5d88341191de6578"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:10Z"
+}

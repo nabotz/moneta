@@ -1,0 +1,45 @@
+{
+ "id": "defi-development-corp",
+ "symbol": "dfdv",
+ "name": "DeFi Development Corp.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/66919/thumb/DFDVx.png?1751053171",
+  "small": "https://coin-images.coingecko.com/coins/images/66919/small/DFDVx.png?1751053171",
+  "large": "https://coin-images.coingecko.com/coins/images/66919/large/DFDVx.png?1751053171"
+ },
+ "web_slug": "defi-development-corp",
+ "tokens": [
+  {
+   "id": "dfdv-xstock",
+   "symbol": "dfdvx",
+   "name": "DFDV xStock",
+   "platforms": {
+    "solana": "Xs2yquAgsHByNzx68WJC55WHjHBvG9JsMB7CWjTLyPy",
+    "ethereum": "0x521860bb5df5468358875266b89bfe90d990c6e7",
+    "binance-smart-chain": "0x521860bb5df5468358875266b89bfe90d990c6e7",
+    "arbitrum-one": "0x521860bb5df5468358875266b89bfe90d990c6e7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "defi-development-dinari-tokenized-stock",
+   "symbol": "dfdv",
+   "name": "DeFi Development (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8ee980d10a6ed77b99fb0564d6fb1aa213c7ab1f",
+    "base": "0x8ee980d10a6ed77b99fb0564d6fb1aa213c7ab1f",
+    "arbitrum-one": "0x8ee980d10a6ed77b99fb0564d6fb1aa213c7ab1f",
+    "avalanche": "0x8ee980d10a6ed77b99fb0564d6fb1aa213c7ab1f"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

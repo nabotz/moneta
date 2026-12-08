@@ -30,18 +30,20 @@ function classify(owner: string | null | undefined): TokenProgram | null {
 
 type RpcAccount = {
   owner?: string;
-  data?: { parsed?: { info?: { decimals?: number } } } | unknown;
+  data?: { parsed?: { type?: string; info?: { decimals?: number } } } | [string, string];
 } | null;
-type RpcResponse = { result?: { value?: RpcAccount[] }; error?: { message?: string } };
+type RpcResponse = { result?: { value?: RpcAccount[] } };
 
 async function rpcBatch(mints: string[], rpcUrl: string, retries = 3): Promise<MintInfoMap> {
   const out: MintInfoMap = {};
   for (let attempt = 0; attempt <= retries; attempt++) {
-    let body: RpcResponse;
+    let values: RpcAccount[];
     try {
       const res = await fetch(rpcUrl, {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
+        redirect: 'error',
+        signal: AbortSignal.timeout(30_000),
         body: JSON.stringify({
           jsonrpc: '2.0',
           id: 1,
@@ -50,24 +52,26 @@ async function rpcBatch(mints: string[], rpcUrl: string, retries = 3): Promise<M
         }),
       });
       if (!res.ok) throw new Error(`Solana RPC HTTP ${res.status}`);
-      body = (await res.json()) as RpcResponse;
-      if (body.error) throw new Error(`Solana RPC error: ${body.error.message}`);
-    } catch (error) {
+      const body = (await res.json()) as RpcResponse;
+      if (!Array.isArray(body.result?.value) || body.result.value.length !== mints.length) {
+        throw new Error('Invalid Solana RPC account response');
+      }
+      values = body.result.value;
+    } catch {
       if (attempt === retries) {
-        log.warn(`${(error as Error).message} (${mints.length} mints skipped)`);
-        return out;
+        throw new Error(`Solana RPC failed to return account data for ${mints.length} mints`);
       }
       await new Promise((r) => setTimeout(r, 1_000 * 2 ** attempt));
       continue;
     }
 
-    const values = body.result?.value ?? [];
     mints.forEach((mint, index) => {
       const account = values[index];
       const program = classify(account?.owner);
       if (!program) return;
-      const parsed = account?.data as { parsed?: { info?: { decimals?: number } } } | undefined;
-      const decimals = parsed?.parsed?.info?.decimals;
+      const data = account?.data;
+      if (!data || Array.isArray(data) || data.parsed?.type !== 'mint') return;
+      const decimals = data.parsed.info?.decimals;
       out[mint] = typeof decimals === 'number' ? { program, decimals } : { program };
     });
     return out;
@@ -117,7 +121,7 @@ export async function resolveMintInfo(
 
   const missing = unique.filter((mint) => !cache[mint]);
   if (missing.length) {
-    log.warn(`${missing.length} mint(s) not returned by the RPC (probably not a mint on mainnet): ${missing.slice(0, 5).join(', ')}`);
+    log.warn(`${missing.length} address(es) did not resolve to a recognized mainnet mint: ${missing.slice(0, 5).join(', ')}`);
   }
   return { info: cache, fetched, fromCache, missing };
 }

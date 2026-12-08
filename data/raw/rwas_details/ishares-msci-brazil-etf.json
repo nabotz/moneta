@@ -1,0 +1,54 @@
+{
+ "id": "ishares-msci-brazil-etf",
+ "symbol": "ewz",
+ "name": "iShares MSCI Brazil ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172423/thumb/ewzon_160x160.png?1773395129",
+  "small": "https://coin-images.coingecko.com/coins/images/102172423/small/ewzon_160x160.png?1773395129",
+  "large": "https://coin-images.coingecko.com/coins/images/102172423/large/ewzon_160x160.png?1773395129"
+ },
+ "web_slug": "ishares-msci-brazil-etf",
+ "tokens": [
+  {
+   "id": "ishares-msci-brazil-etf-ondo-tokenized",
+   "symbol": "ewzon",
+   "name": "iShares MSCI Brazil ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x54021fde36b7c4c4f9c35b02fb9a153ed8f5938a",
+    "binance-smart-chain": "0x9876f4b879cde9aa49ffd260034a0698b7b33a49",
+    "solana": "CBKcmEvVg5EgE3W5hVSPcBYWh6TFVjQwbmYod9Pondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-msci-brazil-etf-rstock",
+   "symbol": "rewz",
+   "name": "iShares MSCI Brazil ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5da2ed7c3cb41578c95f642410bc33bb684a48c4",
+    "morph-l2": "0x03788c1a8313d109bb414b8a6ba3570abf8c85db"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ishares-msci-brazil-etf-bstocks-tokenized-etf",
+   "symbol": "ewzb",
+   "name": "iShares MSCI Brazil ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0xb17d6ec90fd85315cd1bbcd330c3ebb07dcc822d"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:10Z"
+}

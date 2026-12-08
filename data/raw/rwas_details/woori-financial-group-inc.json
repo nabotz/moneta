@@ -1,0 +1,28 @@
+{
+ "id": "woori-financial-group-inc",
+ "symbol": "wf",
+ "name": "Woori Financial Group Inc.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177957/thumb/finnhub_logo20260911-1-ixfezf.png?1789121378",
+  "small": "https://coin-images.coingecko.com/coins/images/102177957/small/finnhub_logo20260911-1-ixfezf.png?1789121378",
+  "large": "https://coin-images.coingecko.com/coins/images/102177957/large/finnhub_logo20260911-1-ixfezf.png?1789121378"
+ },
+ "web_slug": "woori-financial-group-inc",
+ "tokens": [
+  {
+   "id": "woori-financial-group-inc-rstock",
+   "symbol": "rwf",
+   "name": "Woori Financial Group Inc. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7588292ac55d2bef5a5cfb16b31136233c444384",
+    "morph-l2": "0xc09c337f21e99e04b4ec4b0ef03c80aa66ee3ac2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-09-22T12:58:20Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "humana",
+ "symbol": "hum",
+ "name": "Humana",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177521/thumb/HUM.png?1789118194",
+  "small": "https://coin-images.coingecko.com/coins/images/102177521/small/HUM.png?1789118194",
+  "large": "https://coin-images.coingecko.com/coins/images/102177521/large/HUM.png?1789118194"
+ },
+ "web_slug": "humana",
+ "tokens": [
+  {
+   "id": "humana-rstock",
+   "symbol": "rhum",
+   "name": "Humana Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdc02a7a3fd321fe092ade74b335825479bba2358",
+    "morph-l2": "0x57a786e5c6b80d20d1adb631da7699a26acb7106"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "humana-xstock",
+   "symbol": "humx",
+   "name": "Humana xStock",
+   "platforms": {
+    "arbitrum-one": "0x8d6911bbbaf793f7924bdef62e96212cb27d0102",
+    "binance-smart-chain": "0x8d6911bbbaf793f7924bdef62e96212cb27d0102",
+    "ethereum": "0x8d6911bbbaf793f7924bdef62e96212cb27d0102",
+    "hyperevm": "0x8d6911bbbaf793f7924bdef62e96212cb27d0102",
+    "ink": "0x8d6911bbbaf793f7924bdef62e96212cb27d0102",
+    "optimistic-ethereum": "0x8d6911bbbaf793f7924bdef62e96212cb27d0102",
+    "solana": "XseFxRyaaJixiAzKBrSZAAKSLMQKVYceUGadwUAsQ7L",
+    "the-open-network": "EQCgDp_1nxSHdHPe7cpl2mBPV0eHtvZWNA59iAtVhbmIIRer",
+    "x-layer": "0x8d6911bbbaf793f7924bdef62e96212cb27d0102",
+    "mantle": "0x8d6911bbbaf793f7924bdef62e96212cb27d0102"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T18:11:50Z"
+}

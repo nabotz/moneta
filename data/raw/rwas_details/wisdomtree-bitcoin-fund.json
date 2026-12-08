@@ -1,0 +1,30 @@
+{
+ "id": "wisdomtree-bitcoin-fund",
+ "symbol": "btcw",
+ "name": "WisdomTree Bitcoin Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174939/thumb/dinari-logo-green-with-margin.png?1785402633",
+  "small": "https://coin-images.coingecko.com/coins/images/102174939/small/dinari-logo-green-with-margin.png?1785402633",
+  "large": "https://coin-images.coingecko.com/coins/images/102174939/large/dinari-logo-green-with-margin.png?1785402633"
+ },
+ "web_slug": "wisdomtree-bitcoin-fund",
+ "tokens": [
+  {
+   "id": "wisdomtree-bitcoin-fund-dinari-tokenized-etf",
+   "symbol": "btcw",
+   "name": "WisdomTree Bitcoin Fund (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x18c278edc2ed4ed9d23a8a73a3a6ed014094b784",
+    "base": "0xe1338b131647a4d6123b6af912f295954067a766",
+    "arbitrum-one": "0xc52915fe75dc8db9fb6306f43aaef1344e0837ab",
+    "avalanche": "0x44217f3ce907ec0d43375a9a265877d656db6f21"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T09:00:10Z"
+}

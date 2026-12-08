@@ -1,0 +1,42 @@
+{
+ "id": "vaneck-clo-etf",
+ "symbol": "cloi",
+ "name": "VanEck CLO ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71585/thumb/cloion_160x160.webp?1768406304",
+  "small": "https://coin-images.coingecko.com/coins/images/71585/small/cloion_160x160.webp?1768406304",
+  "large": "https://coin-images.coingecko.com/coins/images/71585/large/cloion_160x160.webp?1768406304"
+ },
+ "web_slug": "vaneck-clo-etf",
+ "tokens": [
+  {
+   "id": "vaneck-clo-etf-ondo-tokenized-stock",
+   "symbol": "cloion",
+   "name": "VanEck CLO ETF (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xe8b09e8175aecb35a171fa059647434fe47f114c",
+    "binance-smart-chain": "0xd7e3317d54473dab04135fb0676623f237ff5ca9",
+    "solana": "ucQ3VfWAx9pkCN4Kg84zE56FtB4FJN2kQH4ArYYondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vaneck-clo-etf-rstock",
+   "symbol": "rcloi",
+   "name": "VanEck CLO ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2475f2f6b83f70262975a31a4e472955f6efdf52",
+    "morph-l2": "0xb1c07c8624e21f241dc22bc3ab33ab1d361baf15"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-19T16:08:40Z"
+}

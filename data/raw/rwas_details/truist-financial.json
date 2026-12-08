@@ -1,0 +1,49 @@
+{
+ "id": "truist-financial",
+ "symbol": "tfc",
+ "name": "Truist Financial",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177473/thumb/TFC.png?1789118034",
+  "small": "https://coin-images.coingecko.com/coins/images/102177473/small/TFC.png?1789118034",
+  "large": "https://coin-images.coingecko.com/coins/images/102177473/large/TFC.png?1789118034"
+ },
+ "web_slug": "truist-financial",
+ "tokens": [
+  {
+   "id": "truist-financial-rstock",
+   "symbol": "rtfc",
+   "name": "Truist Financial Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x936ad0623a1c1912ed2ab8c69a7978f69d5aa98b",
+    "morph-l2": "0xff5145dcc348620dbeb3a25279c6d12cc1c013c2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "truist-financial-xstock",
+   "symbol": "tfcx",
+   "name": "Truist Financial xStock",
+   "platforms": {
+    "arbitrum-one": "0x8098c0b552d1f2e7f06e8f01106c7d631e5d98e9",
+    "binance-smart-chain": "0x8098c0b552d1f2e7f06e8f01106c7d631e5d98e9",
+    "ethereum": "0x8098c0b552d1f2e7f06e8f01106c7d631e5d98e9",
+    "hyperevm": "0x8098c0b552d1f2e7f06e8f01106c7d631e5d98e9",
+    "ink": "0x8098c0b552d1f2e7f06e8f01106c7d631e5d98e9",
+    "optimistic-ethereum": "0x8098c0b552d1f2e7f06e8f01106c7d631e5d98e9",
+    "solana": "XspgPjzWCN6w4b8xHyfN8NRXrgdNMYx5nsWgiGGeK4R",
+    "the-open-network": "EQB8WRhd-qKD4KAu-lk3CiR4DWiferulkrkko5QH5N6SgGsz",
+    "x-layer": "0x8098c0b552d1f2e7f06e8f01106c7d631e5d98e9",
+    "mantle": "0x8098c0b552d1f2e7f06e8f01106c7d631e5d98e9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T00:10:50Z"
+}

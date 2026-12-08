@@ -1,0 +1,29 @@
+{
+ "id": "global-x-blockchain-etf",
+ "symbol": "bkch",
+ "name": "Global X Blockchain ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173861/thumb/bkchon_160x160.png?1781494669",
+  "small": "https://coin-images.coingecko.com/coins/images/102173861/small/bkchon_160x160.png?1781494669",
+  "large": "https://coin-images.coingecko.com/coins/images/102173861/large/bkchon_160x160.png?1781494669"
+ },
+ "web_slug": "global-x-blockchain-etf",
+ "tokens": [
+  {
+   "id": "global-x-blockchain-etf-ondo-tokenized",
+   "symbol": "bkchon",
+   "name": "Global X Blockchain ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xdd00b1046692aa2780ef04849829609fc4f90fd7",
+    "binance-smart-chain": "0x2291e5361f4ef7bb0d6703377bf497bfe4325152",
+    "solana": "uyWDgDZqL6x2V86i7vwJTKPuyg2u79UYaBe5yt7ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

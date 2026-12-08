@@ -1,0 +1,28 @@
+{
+ "id": "flutter-entertainment-plc",
+ "symbol": "flut",
+ "name": "Flutter Entertainment plc",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177882/thumb/finnhub_logo20260911-1-xqf7xh.png?1789121152",
+  "small": "https://coin-images.coingecko.com/coins/images/102177882/small/finnhub_logo20260911-1-xqf7xh.png?1789121152",
+  "large": "https://coin-images.coingecko.com/coins/images/102177882/large/finnhub_logo20260911-1-xqf7xh.png?1789121152"
+ },
+ "web_slug": "flutter-entertainment-plc",
+ "tokens": [
+  {
+   "id": "flutter-entertainment-plc-rstock",
+   "symbol": "rflut",
+   "name": "Flutter Entertainment plc Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7fd0c7ac2a06f56b06d6228d30476ab25f4a7695",
+    "morph-l2": "0xb025f1a0e79c78ba40a530b73dfbaf8915d5669f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-30T22:00:10Z"
+}

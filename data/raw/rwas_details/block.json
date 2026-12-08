@@ -1,0 +1,104 @@
+{
+ "id": "block",
+ "symbol": "xyz",
+ "name": "Block",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71412/thumb/xyzon_160x160.png?1767879216",
+  "small": "https://coin-images.coingecko.com/coins/images/71412/small/xyzon_160x160.png?1767879216",
+  "large": "https://coin-images.coingecko.com/coins/images/71412/large/xyzon_160x160.png?1767879216"
+ },
+ "web_slug": "block",
+ "tokens": [
+  {
+   "id": "block-ondo-tokenized-stocks",
+   "symbol": "xyzon",
+   "name": "Block (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x6cc41275ef02b4eeccc04fc4424849a96f3272aa",
+    "binance-smart-chain": "0xe778a2e5d953c82eb9475cf3b87654226a867344",
+    "solana": "BWxe2FVciUbwrCUZQPUKiREBh5LmVa5AiUqNLAkondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "block-rstock",
+   "symbol": "rxyz",
+   "name": "Block Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x923878a97e1528bbff0d049c4256dc03c90ff53f",
+    "morph-l2": "0x8be4a9affd15bdf3c62933e0334a702477733a8a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "block-dinari-tokenized-stock",
+   "symbol": "xyz",
+   "name": "Block (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x9e6dbde4211e6853b33b8bcd5ce82144997c63ba",
+    "base": "0xd5eab2d9e01442bfca720f6f15451555dd003f40",
+    "arbitrum-one": "0xd883bcf80b2b085fa40cc3e2416b4ab1cbca649e",
+    "avalanche": "0x687848229f39158dbe607179c98301500683bc99"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "block-xstock",
+   "symbol": "xyzx",
+   "name": "Block xStock",
+   "platforms": {
+    "arbitrum-one": "0xae7267bda08c44f0422e3c85d0967c7a71f120df",
+    "binance-smart-chain": "0xae7267bda08c44f0422e3c85d0967c7a71f120df",
+    "ethereum": "0xae7267bda08c44f0422e3c85d0967c7a71f120df",
+    "hyperevm": "0xae7267bda08c44f0422e3c85d0967c7a71f120df",
+    "ink": "0xae7267bda08c44f0422e3c85d0967c7a71f120df",
+    "optimistic-ethereum": "0xae7267bda08c44f0422e3c85d0967c7a71f120df",
+    "solana": "XsDP3d7dBNMVVZT6W5abD9jxZPGbrenPaj322sWn9Ct",
+    "the-open-network": "EQDfyXzERJsUrqVDUrm2HEiZdg1kPDOJkGzXRPEUSAz8VR1G",
+    "x-layer": "0xae7267bda08c44f0422e3c85d0967c7a71f120df",
+    "mantle": "0xae7267bda08c44f0422e3c85d0967c7a71f120df"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "block-inc-coinbase-tokenized-stock",
+   "symbol": "xyzc",
+   "name": "Block, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000067c8c151f24e1c9924"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "block-stove-tokenized-stock",
+   "symbol": "xyzs",
+   "name": "Block (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xfeaf22bee4d8933355dcec883437ca0ce8e058de",
+    "pharos": "0xbdf9acfcbb09b985bb71fadc5a75593ca1a69fe2",
+    "binance-smart-chain": "0xbd44d361935c0762a71828d3afdf7f24063803ea"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T06:41:40Z"
+}

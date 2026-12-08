@@ -1,0 +1,42 @@
+{
+ "id": "s-p-global",
+ "symbol": "spgi",
+ "name": "S&P Global",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68596/thumb/spgion_160x160.png?1756129901",
+  "small": "https://coin-images.coingecko.com/coins/images/68596/small/spgion_160x160.png?1756129901",
+  "large": "https://coin-images.coingecko.com/coins/images/68596/large/spgion_160x160.png?1756129901"
+ },
+ "web_slug": "s-p-global",
+ "tokens": [
+  {
+   "id": "s-p-global-ondo-tokenized-stock",
+   "symbol": "spgion",
+   "name": "S&P Global (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xbc843b147db4c7e00721d76037b8b92e13afe13f",
+    "binance-smart-chain": "0x55b370b704240a914f42b5bbb3195431c031f9f8",
+    "solana": "JrTYw7A9jihX5TwpRStYviEbsYf2X2VJpZ13719ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "s-p-global-xstock",
+   "symbol": "spgix",
+   "name": "S&P Global xStock",
+   "platforms": {
+    "ethereum": "0xd3c5af6b2f0f754b2141f368cfc5ea99c3594d3a",
+    "solana": "XsTuW2zaiPbzgrnQ7b4Z99zeULMM7gPxppE61CtpyDj"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:44:10Z"
+}

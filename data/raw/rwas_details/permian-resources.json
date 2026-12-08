@@ -1,0 +1,73 @@
+{
+ "id": "permian-resources",
+ "symbol": "pr",
+ "name": "Permian Resources",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177927/thumb/finnhub_logo20260911-1-2mjiy8.png?1789121286",
+  "small": "https://coin-images.coingecko.com/coins/images/102177927/small/finnhub_logo20260911-1-2mjiy8.png?1789121286",
+  "large": "https://coin-images.coingecko.com/coins/images/102177927/large/finnhub_logo20260911-1-2mjiy8.png?1789121286"
+ },
+ "web_slug": "permian-resources",
+ "tokens": [
+  {
+   "id": "permian-resources-robinhood-tokenized-stock",
+   "symbol": "pr",
+   "name": "Permian Resources • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x4189f0c66ebbb0bfef1c31f763131361ef32f77c"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "permian-resources-corporation-rstock",
+   "symbol": "rpr",
+   "name": "Permian Resources Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x436a3cff5310480f180c9d89c4a43d2c740b1c0d",
+    "morph-l2": "0x83e312844267ec2cf87d220b21afefc35241367a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "permian-resources-xstock",
+   "symbol": "prx",
+   "name": "Permian Resources xStock",
+   "platforms": {
+    "arbitrum-one": "0x430bd46defc33d14ef23ae8ae4501871db375959",
+    "binance-smart-chain": "0x430bd46defc33d14ef23ae8ae4501871db375959",
+    "ethereum": "0x430bd46defc33d14ef23ae8ae4501871db375959",
+    "hyperevm": "0x430bd46defc33d14ef23ae8ae4501871db375959",
+    "ink": "0x430bd46defc33d14ef23ae8ae4501871db375959",
+    "optimistic-ethereum": "0x430bd46defc33d14ef23ae8ae4501871db375959",
+    "solana": "XsXh1W6QRHJBYdzVrngAxn4t4JQnJBYk7iM2S1hwqdT",
+    "the-open-network": "EQDSX88iCQzwmu1Mow6f6tPggwUHAVgKw92uMuSh40D1lbn7",
+    "x-layer": "0x430bd46defc33d14ef23ae8ae4501871db375959",
+    "mantle": "0x430bd46defc33d14ef23ae8ae4501871db375959"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "permian-resources-corporation-coinbase-tokenized-stock",
+   "symbol": "prc",
+   "name": "Permian Resources Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000a0390525880c1ac72b"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T07:23:00Z"
+}

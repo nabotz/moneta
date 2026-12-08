@@ -1,0 +1,44 @@
+{
+ "id": "1-800-flowers-com",
+ "symbol": "flws",
+ "name": "1-800-Flowers.Com",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178919/thumb/FLWS.png?1790689153",
+  "small": "https://coin-images.coingecko.com/coins/images/102178919/small/FLWS.png?1790689153",
+  "large": "https://coin-images.coingecko.com/coins/images/102178919/large/FLWS.png?1790689153"
+ },
+ "web_slug": "1-800-flowers-com",
+ "tokens": [
+  {
+   "id": "1-800-flowers-com-backpack-securities",
+   "symbol": "flws",
+   "name": "1-800-FLOWERS.COM (Backpack Securities)",
+   "platforms": {
+    "solana": "FLWSojG1gB5VStYR3Sb4nQFRt43UBYkqih1j2CpVLqgd"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "1-800-flowers-com-inc-astock",
+   "symbol": "aflws",
+   "name": "1-800-Flowers.Com Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x3a013978cbd3ed7b270c92009e6a6d1be8e6ac25",
+    "robinhood": "0x3a013978cbd3ed7b270c92009e6a6d1be8e6ac25",
+    "base": "0x3a013978cbd3ed7b270c92009e6a6d1be8e6ac25",
+    "ethereum": "0x3a013978cbd3ed7b270c92009e6a6d1be8e6ac25",
+    "monad": "0x3a013978cbd3ed7b270c92009e6a6d1be8e6ac25",
+    "binance-smart-chain": "0x3a013978cbd3ed7b270c92009e6a6d1be8e6ac25"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

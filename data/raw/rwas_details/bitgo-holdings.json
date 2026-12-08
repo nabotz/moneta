@@ -1,0 +1,71 @@
+{
+ "id": "bitgo-holdings",
+ "symbol": "btgo",
+ "name": "BitGo Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71702/thumb/btgoon_160x160.png?1769009385",
+  "small": "https://coin-images.coingecko.com/coins/images/71702/small/btgoon_160x160.png?1769009385",
+  "large": "https://coin-images.coingecko.com/coins/images/71702/large/btgoon_160x160.png?1769009385"
+ },
+ "web_slug": "bitgo-holdings",
+ "tokens": [
+  {
+   "id": "bitgo-holdings-ondo-tokenized-stock",
+   "symbol": "btgoon",
+   "name": "BitGo Holdings (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x510dd21055188eda378714de3bb5591ffa0cc468",
+    "binance-smart-chain": "0x5fa699c0c1319b8d86489af77dfde4fa97b47df8",
+    "solana": "bgJWGuQxyoyFeXwzYZKBmoujVdatGFYPNFnv1a6ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "bitgo-holdings-rstock",
+   "symbol": "rbtgo",
+   "name": "BitGo Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0e10ab3ae30830b01c070e2137002bc053068929",
+    "morph-l2": "0x109a496440565be6864f27d477de1956cd5b045d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "bitgo-xstock",
+   "symbol": "btgox",
+   "name": "Bitgo xStock",
+   "platforms": {
+    "ethereum": "0x60ae7d760a1c7b528c0384bc945fadf1438f47a5",
+    "solana": "XsvHMmbDcd14DHHW16PkxPGW7ks77ehxUv1E9Zmxgj4",
+    "the-open-network": "EQDkUcysP8UWGRJMIS_XAw812SBA1CV99UPj2tz3HQnBupQ0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "bitgo-holdings-dinari-tokenized-stock",
+   "symbol": "btgo",
+   "name": "BitGo Holdings (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xa4ea4c2290532711fd79d02b67eae3b42ec1a17f",
+    "base": "0x785c4d67f08c041c48c59272fec92dcde17514ad",
+    "arbitrum-one": "0xcf3925b24b3d815f6d9234e01f4dcaaf8fd6ebb3",
+    "avalanche": "0x230a397a78e32056a5deb54edfedc26e45810bb9"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

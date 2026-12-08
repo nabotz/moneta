@@ -1,0 +1,47 @@
+{
+ "id": "vanguard-total-international-stock-etf",
+ "symbol": "vxus",
+ "name": "Vanguard Total International Stock ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177265/thumb/VXUS.png?1789117348",
+  "small": "https://coin-images.coingecko.com/coins/images/102177265/small/VXUS.png?1789117348",
+  "large": "https://coin-images.coingecko.com/coins/images/102177265/large/VXUS.png?1789117348"
+ },
+ "web_slug": "vanguard-total-international-stock-etf",
+ "tokens": [
+  {
+   "id": "vanguard-total-international-stock-etf-rstock",
+   "symbol": "rvxus",
+   "name": "Vanguard Total International Stock ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8ccf446b58011a829af4f83fe02d50f5177f2e15",
+    "morph-l2": "0x4be8532ff32ded831c55506cd2d7d59881176ee3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "vanguard-total-international-stock-etf-xstock",
+   "symbol": "vxusx",
+   "name": "Vanguard Total International Stock ETF xStock",
+   "platforms": {
+    "binance-smart-chain": "0x91ea54a8a5426c0a0bea55968dd71abce7b92751",
+    "ethereum": "0x91ea54a8a5426c0a0bea55968dd71abce7b92751",
+    "ink": "0x91ea54a8a5426c0a0bea55968dd71abce7b92751",
+    "optimistic-ethereum": "0x91ea54a8a5426c0a0bea55968dd71abce7b92751",
+    "solana": "XsLT5v4DAd1kwViPQh3SZiT5kzJfNLxzJxJN1dySZTe",
+    "the-open-network": "EQBkYO49jIqSDcSWAJCrnjxDBzMdbYWoCo4FMLbIAQYkSxG5",
+    "x-layer": "0x91ea54a8a5426c0a0bea55968dd71abce7b92751",
+    "mantle": "0x91ea54a8a5426c0a0bea55968dd71abce7b92751"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:30Z"
+}

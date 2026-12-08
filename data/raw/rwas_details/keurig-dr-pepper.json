@@ -1,0 +1,62 @@
+{
+ "id": "keurig-dr-pepper",
+ "symbol": "kdp",
+ "name": "Keurig Dr Pepper",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177526/thumb/KDP.png?1789118211",
+  "small": "https://coin-images.coingecko.com/coins/images/102177526/small/KDP.png?1789118211",
+  "large": "https://coin-images.coingecko.com/coins/images/102177526/large/KDP.png?1789118211"
+ },
+ "web_slug": "keurig-dr-pepper",
+ "tokens": [
+  {
+   "id": "keurig-dr-pepper-rstock",
+   "symbol": "rkdp",
+   "name": "Keurig Dr Pepper Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe4b1b4d6028ef2811f62b6a104a8d60b4ac9ff95",
+    "morph-l2": "0x546631be57b797c74f18db579f6505edeacc4677"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "keurig-dr-pepper-xstock",
+   "symbol": "kdpx",
+   "name": "Keurig Dr Pepper xStock",
+   "platforms": {
+    "arbitrum-one": "0x657b8c17c3fce7b5c3390aeb41105544f1bd4481",
+    "binance-smart-chain": "0x657b8c17c3fce7b5c3390aeb41105544f1bd4481",
+    "ethereum": "0x657b8c17c3fce7b5c3390aeb41105544f1bd4481",
+    "hyperevm": "0x657b8c17c3fce7b5c3390aeb41105544f1bd4481",
+    "ink": "0x657b8c17c3fce7b5c3390aeb41105544f1bd4481",
+    "optimistic-ethereum": "0x657b8c17c3fce7b5c3390aeb41105544f1bd4481",
+    "solana": "XsdvuTpWkg6TSzpGJrdEwUwtWT7UrUzMxYTLhUZs9s9",
+    "the-open-network": "EQAYsJCQPgeTarQLAZCpC8RoObbxP_kJqAlhfs68h94vGgrY",
+    "x-layer": "0x657b8c17c3fce7b5c3390aeb41105544f1bd4481",
+    "mantle": "0x657b8c17c3fce7b5c3390aeb41105544f1bd4481"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "keurig-dr-pepper-stove-tokenized-stock",
+   "symbol": "kdps",
+   "name": "Keurig Dr Pepper (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x69b23d27a60a935081c1f0a39ecbf9ec7b871f1a",
+    "binance-smart-chain": "0x6d339da388de327143d850801be9e92c8554d3ae"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:20Z"
+}

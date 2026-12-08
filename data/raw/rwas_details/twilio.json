@@ -1,0 +1,61 @@
+{
+ "id": "twilio",
+ "symbol": "twlo",
+ "name": "Twilio",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177626/thumb/ed714b3d3a20a888612fe50c17a7d592.png?1789118527",
+  "small": "https://coin-images.coingecko.com/coins/images/102177626/small/ed714b3d3a20a888612fe50c17a7d592.png?1789118527",
+  "large": "https://coin-images.coingecko.com/coins/images/102177626/large/ed714b3d3a20a888612fe50c17a7d592.png?1789118527"
+ },
+ "web_slug": "twilio",
+ "tokens": [
+  {
+   "id": "twilio-rstock",
+   "symbol": "rtwlo",
+   "name": "Twilio Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x71308ce20489b364aa3031091c00bc419857f1ce"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "twilio-xstock",
+   "symbol": "twlox",
+   "name": "Twilio xStock",
+   "platforms": {
+    "arbitrum-one": "0xcde92f3b3ebab6c58cbbe18628033375ce0785f2",
+    "binance-smart-chain": "0xcde92f3b3ebab6c58cbbe18628033375ce0785f2",
+    "ethereum": "0xcde92f3b3ebab6c58cbbe18628033375ce0785f2",
+    "hyperevm": "0xcde92f3b3ebab6c58cbbe18628033375ce0785f2",
+    "ink": "0xcde92f3b3ebab6c58cbbe18628033375ce0785f2",
+    "optimistic-ethereum": "0xcde92f3b3ebab6c58cbbe18628033375ce0785f2",
+    "solana": "XsQVYwNXBY7UNaLonk5qTbr3RzFC87CECGXWWfJomt2",
+    "the-open-network": "EQBVVkoaWQmKhJCKURNGDn-o1-mNQ6m4unaXcPCWJNAcvJhI",
+    "x-layer": "0xcde92f3b3ebab6c58cbbe18628033375ce0785f2",
+    "mantle": "0xcde92f3b3ebab6c58cbbe18628033375ce0785f2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "twilio-stove-tokenized-stock",
+   "symbol": "twlos",
+   "name": "Twilio (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xa287b1fb761109af0b040f47a2b16d65263c4d69",
+    "binance-smart-chain": "0x371651fd91ea8e28f2e164c4f729d58a1ef17fe0"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

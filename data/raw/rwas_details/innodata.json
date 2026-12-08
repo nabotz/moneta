@@ -1,0 +1,41 @@
+{
+ "id": "innodata",
+ "symbol": "inod",
+ "name": "Innodata",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173836/thumb/inodon_160x160.png?1781494596",
+  "small": "https://coin-images.coingecko.com/coins/images/102173836/small/inodon_160x160.png?1781494596",
+  "large": "https://coin-images.coingecko.com/coins/images/102173836/large/inodon_160x160.png?1781494596"
+ },
+ "web_slug": "innodata",
+ "tokens": [
+  {
+   "id": "innodata-ondo-tokenized",
+   "symbol": "inodon",
+   "name": "Innodata (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1c99a152e00a5dc40f8c3e893c1d04b0f6a48b0f",
+    "binance-smart-chain": "0x517a25e696421c88218b43cbb7ea0f873b6973a6",
+    "solana": "nTUjRdtzGCy8FXHK8w1n11pHABX6Dc7L7WSpzdBondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "innodata-robinhood-tokenized-stock",
+   "symbol": "inod",
+   "name": "Innodata • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xf1953dab6fad537488d5a022361ffaa8b4c95ec6"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T01:39:30Z"
+}

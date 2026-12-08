@@ -1,0 +1,42 @@
+{
+ "id": "franklin-us-large-cap-multifactor-index-etf",
+ "symbol": "flql",
+ "name": "Franklin US Large Cap Multifactor Index ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172493/thumb/flqlon_160x160.png?1773507264",
+  "small": "https://coin-images.coingecko.com/coins/images/102172493/small/flqlon_160x160.png?1773507264",
+  "large": "https://coin-images.coingecko.com/coins/images/102172493/large/flqlon_160x160.png?1773507264"
+ },
+ "web_slug": "franklin-us-large-cap-multifactor-index-etf",
+ "tokens": [
+  {
+   "id": "franklin-us-large-cap-multifactor-index-etf-ondo-tokenized",
+   "symbol": "flqlon",
+   "name": "Franklin US Large Cap Multifactor Index ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc53d2e7321ab83b28af2360559aa303676a23f98",
+    "binance-smart-chain": "0x48187890d16aee64798e02c5bed510f4db5694a9",
+    "solana": "CZ9GBn1okotqKNUUqoxk4PF2JVi59bw5GWvVo6Dondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "franklin-u-s-large-cap-multifactor-index-etf-rstock",
+   "symbol": "rflql",
+   "name": "Franklin US Large Cap Multifactor Index ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc0e8ef921e2146f2296480488e901a47e35c8d27",
+    "morph-l2": "0x8e62cbbcacfe3e401b4fd92cba95144bfe16875d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T16:12:20Z"
+}

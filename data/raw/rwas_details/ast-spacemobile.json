@@ -1,0 +1,103 @@
+{
+ "id": "ast-spacemobile",
+ "symbol": "asts",
+ "name": "AST SpaceMobile",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172479/thumb/astson_160x160.png?1773506781",
+  "small": "https://coin-images.coingecko.com/coins/images/102172479/small/astson_160x160.png?1773506781",
+  "large": "https://coin-images.coingecko.com/coins/images/102172479/large/astson_160x160.png?1773506781"
+ },
+ "web_slug": "ast-spacemobile",
+ "tokens": [
+  {
+   "id": "ast-spacemobile-ondo-tokenized",
+   "symbol": "astson",
+   "name": "AST SpaceMobile (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x0d1fa4e1e3719945899ef7b02840627df46af44a",
+    "binance-smart-chain": "0x45abf29515bc23f8c0ed2a06584444ce473a75fb",
+    "solana": "B6ry9goGNvVbhq7gWHzs3p6emJ1gLaMhu4By9TTondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ast-spacemobile-rstock",
+   "symbol": "rasts",
+   "name": "AST SpaceMobile Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe172d18ea50377eee45cd73ee2e122c5a5bb9be6",
+    "morph-l2": "0x9d958bb9c06db96aa578b9838f38eeb75fcb4187"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ast-spacemobile-bstocks-tokenized-stock",
+   "symbol": "astsb",
+   "name": "AST SpaceMobile (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x58b6f5feeb8436489f5bf4a56619092b1fa8e777"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "ast-spacemobile-robinhood-tokenized-stock",
+   "symbol": "asts",
+   "name": "AST SpaceMobile • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x1af6446f07eb1d97c546afc8c9544cbdf3ad5137"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ast-spacemobile-inc-coinbase-tokenized-stock",
+   "symbol": "astsc",
+   "name": "AST SpaceMobile, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000b1a29cf17a1819288a"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "ast-spacemobile-xstock",
+   "symbol": "astsx",
+   "name": "AST SpaceMobile xStock",
+   "platforms": {
+    "ethereum": "0x89b2607878ae19bab8020b8140ed550ef3e953bb",
+    "solana": "XsR4LAtaBgTKTRUhiijY1ba13nx4bepeEcag2Pr4dZ1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "ast-spacemobile-stove-tokenized-stock",
+   "symbol": "astss",
+   "name": "AST SpaceMobile (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x1d93030fb835066cc599216fc83eb6cf65d64d00"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

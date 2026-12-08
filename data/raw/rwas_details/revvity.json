@@ -1,0 +1,49 @@
+{
+ "id": "revvity",
+ "symbol": "rvty",
+ "name": "Revvity",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178058/thumb/finnhub_logo20260911-1-mhxaav.png?1789121691",
+  "small": "https://coin-images.coingecko.com/coins/images/102178058/small/finnhub_logo20260911-1-mhxaav.png?1789121691",
+  "large": "https://coin-images.coingecko.com/coins/images/102178058/large/finnhub_logo20260911-1-mhxaav.png?1789121691"
+ },
+ "web_slug": "revvity",
+ "tokens": [
+  {
+   "id": "revvity-inc-rstock",
+   "symbol": "rrvty",
+   "name": "Revvity Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5e2d722e7c1d9f05339a7685275b5ce7ba82a4aa",
+    "morph-l2": "0x8728dbc4cb44fb0b7ef70ba45bf0ad858539755c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "revvity-xstock",
+   "symbol": "rvtyx",
+   "name": "Revvity xStock",
+   "platforms": {
+    "arbitrum-one": "0x5ceff2729e1873d2d45e9e51745b91ef8d14a405",
+    "binance-smart-chain": "0x5ceff2729e1873d2d45e9e51745b91ef8d14a405",
+    "ethereum": "0x5ceff2729e1873d2d45e9e51745b91ef8d14a405",
+    "hyperevm": "0x5ceff2729e1873d2d45e9e51745b91ef8d14a405",
+    "ink": "0x5ceff2729e1873d2d45e9e51745b91ef8d14a405",
+    "mantle": "0x5ceff2729e1873d2d45e9e51745b91ef8d14a405",
+    "optimistic-ethereum": "0x5ceff2729e1873d2d45e9e51745b91ef8d14a405",
+    "solana": "XsVbwfq869bWTKpW95shx8woTpzVSmsbCEE7xsMqWQ6",
+    "the-open-network": "EQB7h8l7EKHXReGX24-5nut8L6Sj9OVjjYppGAgRnGT9HLhS",
+    "x-layer": "0x5ceff2729e1873d2d45e9e51745b91ef8d14a405"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T14:45:50Z"
+}

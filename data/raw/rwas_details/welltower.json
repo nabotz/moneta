@@ -1,0 +1,49 @@
+{
+ "id": "welltower",
+ "symbol": "well",
+ "name": "Welltower",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177379/thumb/WELL.png?1789117724",
+  "small": "https://coin-images.coingecko.com/coins/images/102177379/small/WELL.png?1789117724",
+  "large": "https://coin-images.coingecko.com/coins/images/102177379/large/WELL.png?1789117724"
+ },
+ "web_slug": "welltower",
+ "tokens": [
+  {
+   "id": "welltower-rstock",
+   "symbol": "rwell",
+   "name": "Welltower Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xab1476f7038ad170b022e19ff9689b3c243e3d75",
+    "morph-l2": "0x81bd6451123d5196e3b630d32ce1ea388acef8d4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "welltower-xstock",
+   "symbol": "wellx",
+   "name": "Welltower xStock",
+   "platforms": {
+    "arbitrum-one": "0x03aa4399fd8764e9f1a225dba90bbfdf5102b630",
+    "binance-smart-chain": "0x03aa4399fd8764e9f1a225dba90bbfdf5102b630",
+    "ethereum": "0x03aa4399fd8764e9f1a225dba90bbfdf5102b630",
+    "hyperevm": "0x03aa4399fd8764e9f1a225dba90bbfdf5102b630",
+    "ink": "0x03aa4399fd8764e9f1a225dba90bbfdf5102b630",
+    "optimistic-ethereum": "0x03aa4399fd8764e9f1a225dba90bbfdf5102b630",
+    "solana": "XsuKHFvcZLWvhk8XcprK4tiAZRefQ4nfTyNs6b9BArz",
+    "the-open-network": "EQC9DAizREtg3l1Ykz9v2eElgSQDafmGYzFWf3qNv17waJSv",
+    "x-layer": "0x03aa4399fd8764e9f1a225dba90bbfdf5102b630",
+    "mantle": "0x03aa4399fd8764e9f1a225dba90bbfdf5102b630"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-22T11:12:00Z"
+}

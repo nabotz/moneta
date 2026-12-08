@@ -1,0 +1,62 @@
+{
+ "id": "general-mills",
+ "symbol": "gis",
+ "name": "General Mills",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177735/thumb/finnhub_logo20260911-1-oi1nbd.png?1789120699",
+  "small": "https://coin-images.coingecko.com/coins/images/102177735/small/finnhub_logo20260911-1-oi1nbd.png?1789120699",
+  "large": "https://coin-images.coingecko.com/coins/images/102177735/large/finnhub_logo20260911-1-oi1nbd.png?1789120699"
+ },
+ "web_slug": "general-mills",
+ "tokens": [
+  {
+   "id": "general-mills-rstock",
+   "symbol": "rgis",
+   "name": "General Mills Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x06f7b33a6cf5ae61c563fbd3b011b23507cb8e79",
+    "morph-l2": "0x30a6b5f12d0b6c6f80f19bea2bbe1d427aa7013a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "general-mills-xstock",
+   "symbol": "gisx",
+   "name": "General Mills xStock",
+   "platforms": {
+    "arbitrum-one": "0xcbc77dc87548e75f2c1d823892fcbf6f49b81e40",
+    "binance-smart-chain": "0xcbc77dc87548e75f2c1d823892fcbf6f49b81e40",
+    "ethereum": "0xcbc77dc87548e75f2c1d823892fcbf6f49b81e40",
+    "hyperevm": "0xcbc77dc87548e75f2c1d823892fcbf6f49b81e40",
+    "ink": "0xcbc77dc87548e75f2c1d823892fcbf6f49b81e40",
+    "optimistic-ethereum": "0xcbc77dc87548e75f2c1d823892fcbf6f49b81e40",
+    "solana": "XsKfQxVh7wasRmzPQEs4qvnmayt5KTX1CqvQdJ8XcSJ",
+    "the-open-network": "EQAIn_I6BI9EF_JCuQelxVXK9KsGAIKK3rZ9OuQ5gDv3qkSg",
+    "x-layer": "0xcbc77dc87548e75f2c1d823892fcbf6f49b81e40",
+    "mantle": "0xcbc77dc87548e75f2c1d823892fcbf6f49b81e40"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "general-mills-stove-tokenized-stock",
+   "symbol": "giss",
+   "name": "General Mills (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x1e6fa6ec87e620a9dc7e0767794c419c1336a097",
+    "binance-smart-chain": "0xdf452348452b8b0bcc12b79dcae0d2d3d977442c"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-06T22:37:50Z"
+}

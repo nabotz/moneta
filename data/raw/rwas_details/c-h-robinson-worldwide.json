@@ -1,0 +1,48 @@
+{
+ "id": "c-h-robinson-worldwide",
+ "symbol": "chrw",
+ "name": "C.H. Robinson Worldwide",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177688/thumb/finnhub_logo20260911-1-5m1xin.png?1789120557",
+  "small": "https://coin-images.coingecko.com/coins/images/102177688/small/finnhub_logo20260911-1-5m1xin.png?1789120557",
+  "large": "https://coin-images.coingecko.com/coins/images/102177688/large/finnhub_logo20260911-1-5m1xin.png?1789120557"
+ },
+ "web_slug": "c-h-robinson-worldwide",
+ "tokens": [
+  {
+   "id": "c-h-robinson-worldwide-rstock",
+   "symbol": "rchrw",
+   "name": "C.H. Robinson Worldwide Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7c5438b5dbf2f6a291ec7df423485ceab44840e9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "c-h-robinson-worldwide-xstock",
+   "symbol": "chrwx",
+   "name": "C.H. Robinson Worldwide xStock",
+   "platforms": {
+    "arbitrum-one": "0xed6da309dd1e1c12b09d7e7f03282f9581850804",
+    "binance-smart-chain": "0xed6da309dd1e1c12b09d7e7f03282f9581850804",
+    "ethereum": "0xed6da309dd1e1c12b09d7e7f03282f9581850804",
+    "hyperevm": "0xed6da309dd1e1c12b09d7e7f03282f9581850804",
+    "ink": "0xed6da309dd1e1c12b09d7e7f03282f9581850804",
+    "optimistic-ethereum": "0xed6da309dd1e1c12b09d7e7f03282f9581850804",
+    "solana": "Xsm5zBfHeiGWjraGLwT8DwJhYGjUfhESs7QANcYVp8E",
+    "the-open-network": "EQCmsujisYcS3AeuMz8jCN-fYHRrt1oPUVZ5O3WR8O84qkA0",
+    "x-layer": "0xed6da309dd1e1c12b09d7e7f03282f9581850804",
+    "mantle": "0xed6da309dd1e1c12b09d7e7f03282f9581850804"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T16:00:30Z"
+}

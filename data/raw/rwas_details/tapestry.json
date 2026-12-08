@@ -1,0 +1,48 @@
+{
+ "id": "tapestry",
+ "symbol": "tpr",
+ "name": "Tapestry",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177646/thumb/finnhub_logo20260911-1-le1c3f.png?1789120432",
+  "small": "https://coin-images.coingecko.com/coins/images/102177646/small/finnhub_logo20260911-1-le1c3f.png?1789120432",
+  "large": "https://coin-images.coingecko.com/coins/images/102177646/large/finnhub_logo20260911-1-le1c3f.png?1789120432"
+ },
+ "web_slug": "tapestry",
+ "tokens": [
+  {
+   "id": "tapestry-inc-rstock",
+   "symbol": "rtpr",
+   "name": "Tapestry Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x302154f8ba133d6357c14e5d35446ca540f1444b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "tapestry-xstock",
+   "symbol": "tprx",
+   "name": "Tapestry xStock",
+   "platforms": {
+    "arbitrum-one": "0x433bffed4600cb94852647ef05e4a962c2474e04",
+    "binance-smart-chain": "0x433bffed4600cb94852647ef05e4a962c2474e04",
+    "ethereum": "0x433bffed4600cb94852647ef05e4a962c2474e04",
+    "hyperevm": "0x433bffed4600cb94852647ef05e4a962c2474e04",
+    "ink": "0x433bffed4600cb94852647ef05e4a962c2474e04",
+    "optimistic-ethereum": "0x433bffed4600cb94852647ef05e4a962c2474e04",
+    "solana": "Xs2zWfkYjSCCW4fdC1L36rz77YzTcQtji7ewjWPvuWW",
+    "the-open-network": "EQBEQXPSsnZ4wumdxhcSggP5ZsT_5VM7NvA9WsK6wpDZudu9",
+    "x-layer": "0x433bffed4600cb94852647ef05e4a962c2474e04",
+    "mantle": "0x433bffed4600cb94852647ef05e4a962c2474e04"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-19T14:54:00Z"
+}

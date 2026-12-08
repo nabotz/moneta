@@ -1,0 +1,111 @@
+{
+ "id": "chevron",
+ "symbol": "cvx",
+ "name": "Chevron",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68597/thumb/cvxon_160x160.png?1756129908",
+  "small": "https://coin-images.coingecko.com/coins/images/68597/small/cvxon_160x160.png?1756129908",
+  "large": "https://coin-images.coingecko.com/coins/images/68597/large/cvxon_160x160.png?1756129908"
+ },
+ "web_slug": "chevron",
+ "tokens": [
+  {
+   "id": "chevron-ondo-tokenized-stock",
+   "symbol": "cvxon",
+   "name": "Chevron (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8f3e41b378ae010c46d255f36bfc1d303b52dceb",
+    "binance-smart-chain": "0xd3113a0ad20a46f6a662c63fe8e637f7713e59c7",
+    "solana": "7tgKziACteG26VjV5xKufojKxwTgCFyTwmWUmz5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "chevron-xstock",
+   "symbol": "cvxx",
+   "name": "Chevron xStock",
+   "platforms": {
+    "arbitrum-one": "0xad5cdc3340904285b8159089974a99a1a09eb4c0",
+    "ethereum": "0xad5cdc3340904285b8159089974a99a1a09eb4c0",
+    "binance-smart-chain": "0xad5cdc3340904285b8159089974a99a1a09eb4c0",
+    "mantle": "0xad5cdc3340904285b8159089974a99a1a09eb4c0",
+    "solana": "XsNNMt7WTNA2sV3jrb1NNfNgapxRF5i4i6GcnTRRHts",
+    "the-open-network": "EQDO-mK2jHNAqQB5NlyZKAO-Cb4aZ5kf0R81TP1yqEUO6cuQ"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "chevron-corp-dinari-tokenized-stock",
+   "symbol": "cvx",
+   "name": "Chevron Corp (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc49da7892155ccc603f0b88eaedaa3b57910096f",
+    "base": "0x25aa7b1ecf5d3fcd1b3b9f2445a4fa5597ffb189",
+    "arbitrum-one": "0x0e929101c4fa7c91eaa64d7216161ba3eee387fe",
+    "avalanche": "0x78758dfccfe4854be602cf4ea20bfff040fad90c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "chevron-rstock",
+   "symbol": "rcvx",
+   "name": "Chevron Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb1fddc32faaa14f63986712cd7607c6f8e885a74",
+    "morph-l2": "0x1bd2f243b6e81bec77b90f86a081312f9e0ec68d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "wrapped-chevron-xstock",
+   "symbol": "wcvxx",
+   "name": "Wrapped Chevron xStock",
+   "platforms": {
+    "arbitrum-one": "0x7f88888b7a81546a036554aa67a289ea428b20d4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "chevron-corporation-coinbase-tokenized-stock",
+   "symbol": "cvxc",
+   "name": "Chevron Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000003bf350e420c13e431a"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "chevron-stove-tokenized-stock",
+   "symbol": "cvxs",
+   "name": "Chevron (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xdb9b17419c1559cba19f85a6c28d0b12f01bd7ca",
+    "binance-smart-chain": "0x0a1cb56b3759852358c74195d7a6d0d730f85321"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

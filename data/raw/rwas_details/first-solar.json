@@ -1,0 +1,60 @@
+{
+ "id": "first-solar",
+ "symbol": "fslr",
+ "name": "First Solar",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177636/thumb/d63bc737db4dc92dcc0491f267a29d26.png?1789118558",
+  "small": "https://coin-images.coingecko.com/coins/images/102177636/small/d63bc737db4dc92dcc0491f267a29d26.png?1789118558",
+  "large": "https://coin-images.coingecko.com/coins/images/102177636/large/d63bc737db4dc92dcc0491f267a29d26.png?1789118558"
+ },
+ "web_slug": "first-solar",
+ "tokens": [
+  {
+   "id": "first-solar-rstock",
+   "symbol": "rfslr",
+   "name": "First Solar Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa5c43262ebb339be9264383a119cf5e36f1c057f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "first-solar-xstock",
+   "symbol": "fslrx",
+   "name": "First Solar xStock",
+   "platforms": {
+    "arbitrum-one": "0x13a9f32457c6e921e5e2adac1d98c86838d1a100",
+    "binance-smart-chain": "0x13a9f32457c6e921e5e2adac1d98c86838d1a100",
+    "ethereum": "0x13a9f32457c6e921e5e2adac1d98c86838d1a100",
+    "hyperevm": "0x13a9f32457c6e921e5e2adac1d98c86838d1a100",
+    "ink": "0x13a9f32457c6e921e5e2adac1d98c86838d1a100",
+    "optimistic-ethereum": "0x13a9f32457c6e921e5e2adac1d98c86838d1a100",
+    "solana": "XsSbcq8MZso4DLAMgtRKjzCvgozdh4sje8PLj45kxJZ",
+    "the-open-network": "EQAWX3hWBVW0Cmvn6UEnt_xBa1sJwtCGzPu_xhP2COtImIOV",
+    "x-layer": "0x13a9f32457c6e921e5e2adac1d98c86838d1a100",
+    "mantle": "0x13a9f32457c6e921e5e2adac1d98c86838d1a100"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "first-solar-inc-coinbase-tokenized-stock",
+   "symbol": "fslrc",
+   "name": "First Solar, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000b096f2f6021ac39617"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T09:09:30Z"
+}

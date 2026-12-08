@@ -1,0 +1,29 @@
+{
+ "id": "invesco-phlx-semiconductor-etf",
+ "symbol": "soxq",
+ "name": "Invesco PHLX Semiconductor ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173907/thumb/soxqon_160x160.png?1781494483",
+  "small": "https://coin-images.coingecko.com/coins/images/102173907/small/soxqon_160x160.png?1781494483",
+  "large": "https://coin-images.coingecko.com/coins/images/102173907/large/soxqon_160x160.png?1781494483"
+ },
+ "web_slug": "invesco-phlx-semiconductor-etf",
+ "tokens": [
+  {
+   "id": "invesco-phlx-semiconductor-etf-ondo-tokenized",
+   "symbol": "soxqon",
+   "name": "Invesco PHLX Semiconductor ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x4032d3076974b89238adfe61085ec57fc4522646",
+    "binance-smart-chain": "0x15688f10470dfddcb4e2d60cd2acfd3ec418317a",
+    "solana": "io3eLhnjT1a94JpzAUMWKqwMYHZRwvtGXjkkXsPondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T17:51:00Z"
+}

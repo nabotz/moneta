@@ -1,0 +1,63 @@
+{
+ "id": "nucor",
+ "symbol": "nue",
+ "name": "Nucor",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173823/thumb/nueon_160x160.png?1781494576",
+  "small": "https://coin-images.coingecko.com/coins/images/102173823/small/nueon_160x160.png?1781494576",
+  "large": "https://coin-images.coingecko.com/coins/images/102173823/large/nueon_160x160.png?1781494576"
+ },
+ "web_slug": "nucor",
+ "tokens": [
+  {
+   "id": "nucor-ondo-tokenized",
+   "symbol": "nueon",
+   "name": "Nucor (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x167f8d6b357fa9fff9b1286e519bd32d4504757e",
+    "binance-smart-chain": "0x2155f5344ba7763f80420de617af41e56de0552b",
+    "solana": "mvAUPvwKPW4rbbTXkqCvcZEG45XCeRHSVcLVym8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "nucor-rstock",
+   "symbol": "rnue",
+   "name": "Nucor Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbd792aa0ded7de1acbdb96755a3cd79ea44156c7",
+    "morph-l2": "0x0b026915db848ec9eba94a3a8e47085c459df516"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "nucor-xstock",
+   "symbol": "nuex",
+   "name": "Nucor xStock",
+   "platforms": {
+    "arbitrum-one": "0xa529581a6542759be4efe1ecfb9354d5796425d6",
+    "binance-smart-chain": "0xa529581a6542759be4efe1ecfb9354d5796425d6",
+    "ethereum": "0xa529581a6542759be4efe1ecfb9354d5796425d6",
+    "hyperevm": "0xa529581a6542759be4efe1ecfb9354d5796425d6",
+    "ink": "0xa529581a6542759be4efe1ecfb9354d5796425d6",
+    "optimistic-ethereum": "0xa529581a6542759be4efe1ecfb9354d5796425d6",
+    "solana": "XsvdeDvbEfZkvfEUixS9SydEfJopFFD6NJjXZN1haYr",
+    "the-open-network": "EQDuIQFES0mxUzcm_vJbWBIzCRXURfyVFIUFNyGt9SlOwJEI",
+    "x-layer": "0xa529581a6542759be4efe1ecfb9354d5796425d6",
+    "mantle": "0xa529581a6542759be4efe1ecfb9354d5796425d6"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T11:16:30Z"
+}

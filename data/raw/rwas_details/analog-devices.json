@@ -1,0 +1,75 @@
+{
+ "id": "analog-devices",
+ "symbol": "adi",
+ "name": "Analog Devices",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177244/thumb/cd4a7f9848579d251ecd4b9fd8e15b62.png?1789117281",
+  "small": "https://coin-images.coingecko.com/coins/images/102177244/small/cd4a7f9848579d251ecd4b9fd8e15b62.png?1789117281",
+  "large": "https://coin-images.coingecko.com/coins/images/102177244/large/cd4a7f9848579d251ecd4b9fd8e15b62.png?1789117281"
+ },
+ "web_slug": "analog-devices",
+ "tokens": [
+  {
+   "id": "analog-devices-rstock",
+   "symbol": "radi",
+   "name": "Analog Devices Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x33ce2a4bd3db9fb05cb6027dcfe5a1b1c63227b3",
+    "morph-l2": "0xac9250c74a2dc8497eabd1d35eafc041eebdc3e6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "analog-devices-ondo-tokenized-stocks",
+   "symbol": "adion",
+   "name": "Analog Devices (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x2ddc2391cc89e3e716a938f089ae755174cfdf1f",
+    "binance-smart-chain": "0x0e246e05212dbbd78a354c072a92b4e5723b2fa0",
+    "solana": "LmTMwmZLNZszn3qpjmnbhfP12U4qWDivaEBwSBSondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "analog-devices-xstock",
+   "symbol": "adix",
+   "name": "Analog Devices xStock",
+   "platforms": {
+    "arbitrum-one": "0xccc9e8d1182f64b15e350db929ff6c6f98ebea29",
+    "mantle": "0xccc9e8d1182f64b15e350db929ff6c6f98ebea29",
+    "binance-smart-chain": "0xccc9e8d1182f64b15e350db929ff6c6f98ebea29",
+    "ethereum": "0xccc9e8d1182f64b15e350db929ff6c6f98ebea29",
+    "hyperevm": "0xccc9e8d1182f64b15e350db929ff6c6f98ebea29",
+    "ink": "0xccc9e8d1182f64b15e350db929ff6c6f98ebea29",
+    "optimistic-ethereum": "0xccc9e8d1182f64b15e350db929ff6c6f98ebea29",
+    "solana": "Xs3CytsvJshAYy1TQjq2o2yVWCyEGinNpvkB6f3Qs31",
+    "the-open-network": "EQApLZ_kLM-IZTC8XdE30BloOMZYASzNL9r6DDzadwlWSRSX",
+    "x-layer": "0xccc9e8d1182f64b15e350db929ff6c6f98ebea29"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "analog-devices-inc-coinbase-tokenized-stock",
+   "symbol": "adic",
+   "name": "Analog Devices, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000c33e458d1f892a7917"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

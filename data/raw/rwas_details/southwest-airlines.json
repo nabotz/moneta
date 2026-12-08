@@ -1,0 +1,72 @@
+{
+ "id": "southwest-airlines",
+ "symbol": "luv",
+ "name": "Southwest Airlines",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178923/thumb/LUV.png?1790689181",
+  "small": "https://coin-images.coingecko.com/coins/images/102178923/small/LUV.png?1790689181",
+  "large": "https://coin-images.coingecko.com/coins/images/102178923/large/LUV.png?1790689181"
+ },
+ "web_slug": "southwest-airlines",
+ "tokens": [
+  {
+   "id": "southwest-airlines-co-backpack-securities",
+   "symbol": "luv",
+   "name": "Southwest Airlines Co. (Backpack Securities)",
+   "platforms": {
+    "solana": "LUV9GB51PNZNRyzzyYK3rtqFfvDvWtRiXZ34wVq2HrX"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "southwest-airlines-rstock",
+   "symbol": "rluv",
+   "name": "Southwest Airlines Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x56dd37f9fcce2494d1aadcbe48d99191b3a66b2a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "southwest-airlines-xstock",
+   "symbol": "luvx",
+   "name": "Southwest Airlines xStock",
+   "platforms": {
+    "arbitrum-one": "0xabaa0db03eab027bf40bc3242935395aa1f29dbb",
+    "binance-smart-chain": "0xabaa0db03eab027bf40bc3242935395aa1f29dbb",
+    "ethereum": "0xabaa0db03eab027bf40bc3242935395aa1f29dbb",
+    "hyperevm": "0xabaa0db03eab027bf40bc3242935395aa1f29dbb",
+    "ink": "0xabaa0db03eab027bf40bc3242935395aa1f29dbb",
+    "optimistic-ethereum": "0xabaa0db03eab027bf40bc3242935395aa1f29dbb",
+    "solana": "XseRUafvQDXZSddDFpsXQPBNggurszyztkh4TEnvEuM",
+    "the-open-network": "EQD82wntkNR9M3e2I_RvexECd1n0-DOPttvz7d4MKGzEwDx8",
+    "x-layer": "0xabaa0db03eab027bf40bc3242935395aa1f29dbb",
+    "mantle": "0xabaa0db03eab027bf40bc3242935395aa1f29dbb"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "southwest-airlines-company-coinbase-tokenized-stock",
+   "symbol": "luvc",
+   "name": "Southwest Airlines Company (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000d5c0393796e92fcab0"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

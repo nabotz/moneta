@@ -1,0 +1,49 @@
+{
+ "id": "nutanix",
+ "symbol": "ntnx",
+ "name": "Nutanix",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177015/thumb/174fd1e175e70986d367f84fc03132a6.png?1789116413",
+  "small": "https://coin-images.coingecko.com/coins/images/102177015/small/174fd1e175e70986d367f84fc03132a6.png?1789116413",
+  "large": "https://coin-images.coingecko.com/coins/images/102177015/large/174fd1e175e70986d367f84fc03132a6.png?1789116413"
+ },
+ "web_slug": "nutanix",
+ "tokens": [
+  {
+   "id": "nutanix-rstock",
+   "symbol": "rntnx",
+   "name": "Nutanix Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5e6ad27b0dde9b98bc9e1ad062dd6384ac4c67c0",
+    "morph-l2": "0x7a932f2cb08693e6d476f0aad1af06c8479525c2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "nutanix-xstock",
+   "symbol": "ntnxx",
+   "name": "Nutanix xStock",
+   "platforms": {
+    "arbitrum-one": "0x12c9220c70d6997c0b23f6b0b98f29ae1c99e42d",
+    "binance-smart-chain": "0x12c9220c70d6997c0b23f6b0b98f29ae1c99e42d",
+    "ethereum": "0x12c9220c70d6997c0b23f6b0b98f29ae1c99e42d",
+    "hyperevm": "0x12c9220c70d6997c0b23f6b0b98f29ae1c99e42d",
+    "ink": "0x12c9220c70d6997c0b23f6b0b98f29ae1c99e42d",
+    "optimistic-ethereum": "0x12c9220c70d6997c0b23f6b0b98f29ae1c99e42d",
+    "solana": "XsLsExw7d7cjbN65GwQzS7HaDxCtyE3rjywcNXqEtxL",
+    "the-open-network": "EQD4Z3Pg3GbRsKQr3xB2Fyqg5ywhKuhAtaPcrueZsgY99Znh",
+    "x-layer": "0x12c9220c70d6997c0b23f6b0b98f29ae1c99e42d",
+    "mantle": "0x12c9220c70d6997c0b23f6b0b98f29ae1c99e42d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-25T22:16:30Z"
+}

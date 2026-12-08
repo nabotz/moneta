@@ -1,0 +1,56 @@
+{
+ "id": "tencent-holdings",
+ "symbol": "tcehy",
+ "name": "Tencent - ADR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178901/thumb/wtencentx.png?1790671429",
+  "small": "https://coin-images.coingecko.com/coins/images/102178901/small/wtencentx.png?1790671429",
+  "large": "https://coin-images.coingecko.com/coins/images/102178901/large/wtencentx.png?1790671429"
+ },
+ "web_slug": "tencent-holdings",
+ "tokens": [
+  {
+   "id": "wrapped-tencent-xstock",
+   "symbol": "wtcentx",
+   "name": "Wrapped Tencent xStock",
+   "platforms": {
+    "x-layer": "0x41333df9e7639188bbfca5522dc4844398af9f9e",
+    "binance-smart-chain": "0x41333df9e7639188bbfca5522dc4844398af9f9e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "tencent-holdings-dinari-tokenized-stock",
+   "symbol": "tcehy",
+   "name": "Tencent Holdings (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf80a35a7d34424ee69bacf167abdc9c83b888389",
+    "base": "0xb34ad3a8d86a0fa484fc428b9b8ad8d2016d37a9",
+    "arbitrum-one": "0x3862268fa81f8a747072e830e90bb4190843e459",
+    "avalanche": "0xf80a35a7d34424ee69bacf167abdc9c83b888389"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "tencent-rstock",
+   "symbol": "rtcehy",
+   "name": "Tencent Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x715800c76fc309a037a492172be142e4374c5608",
+    "morph-l2": "0x313ddca80fc2b9b86870083a13506afd5c8b3476"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "samsung-electronics",
+ "symbol": "005930.ks",
+ "name": "Samsung Electronics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179055/thumb/samsungs.png?1791047450",
+  "small": "https://coin-images.coingecko.com/coins/images/102179055/small/samsungs.png?1791047450",
+  "large": "https://coin-images.coingecko.com/coins/images/102179055/large/samsungs.png?1791047450"
+ },
+ "web_slug": "samsung-electronics",
+ "tokens": [
+  {
+   "id": "samsung-electronics-stove-tokenized-stock",
+   "symbol": "samsungs",
+   "name": "Samsung Electronics (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xb3a4e7a03c721bf9839e4fa5fbc12d025091aa04",
+    "binance-smart-chain": "0x27bac1f32d188fca6c86fe5604aa0b7ac56be25f"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

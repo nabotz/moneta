@@ -1,0 +1,42 @@
+{
+ "id": "vinfast-auto",
+ "symbol": "vfs",
+ "name": "VinFast Auto",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172451/thumb/vfson_160x160.png?1773420177",
+  "small": "https://coin-images.coingecko.com/coins/images/102172451/small/vfson_160x160.png?1773420177",
+  "large": "https://coin-images.coingecko.com/coins/images/102172451/large/vfson_160x160.png?1773420177"
+ },
+ "web_slug": "vinfast-auto",
+ "tokens": [
+  {
+   "id": "vinfast-auto-ondo-tokenized",
+   "symbol": "vfson",
+   "name": "VinFast Auto (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xbfe6e76a2fe099392064fbb3e868558c82beb917",
+    "binance-smart-chain": "0x1d2eaaf0ae00382893aa4318bd88d1cd0e9b858a",
+    "solana": "F3V1fKLKv7H8aNdt9TC6GQ3X4LayEfGHsPi8Umaondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vinfast-rstock",
+   "symbol": "rvfs",
+   "name": "VinFast Auto Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x13d7e719df1b39e94fb2d52cbb43a94421f21756",
+    "morph-l2": "0xb28fcdd304bdbc9156e8336f3776551ad262c6ad"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

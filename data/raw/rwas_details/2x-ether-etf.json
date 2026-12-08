@@ -1,0 +1,30 @@
+{
+ "id": "2x-ether-etf",
+ "symbol": "ethu",
+ "name": "2x Ether ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175046/thumb/dinari-logo-green-with-margin.png?1785403013",
+  "small": "https://coin-images.coingecko.com/coins/images/102175046/small/dinari-logo-green-with-margin.png?1785403013",
+  "large": "https://coin-images.coingecko.com/coins/images/102175046/large/dinari-logo-green-with-margin.png?1785403013"
+ },
+ "web_slug": "2x-ether-etf",
+ "tokens": [
+  {
+   "id": "2x-ether-etf-dinari-tokenized-etf",
+   "symbol": "ethu",
+   "name": "2x Ether ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x2ab3f023dc8e2066d66a3d275df5ffa07c591f2b",
+    "base": "0xa0ec9eaf7c17e2e63cbf86f235527ffc89d8b0de",
+    "arbitrum-one": "0xfc5878eba1f4bcbe96e5160486248768d155277d",
+    "avalanche": "0x2ab3f023dc8e2066d66a3d275df5ffa07c591f2b"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

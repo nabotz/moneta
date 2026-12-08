@@ -1,0 +1,28 @@
+{
+ "id": "crh-plc",
+ "symbol": "crh",
+ "name": "CRH PLC",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177458/thumb/CRH.png?1789117984",
+  "small": "https://coin-images.coingecko.com/coins/images/102177458/small/CRH.png?1789117984",
+  "large": "https://coin-images.coingecko.com/coins/images/102177458/large/CRH.png?1789117984"
+ },
+ "web_slug": "crh-plc",
+ "tokens": [
+  {
+   "id": "crh-plc-rstock",
+   "symbol": "rcrh",
+   "name": "CRH PLC Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x833db03afff2262e31d8789ccfbeb5ea29ff9596",
+    "morph-l2": "0xcab8351bab85d7ee7a0b2db9134eb73cdcbbd6b5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T14:53:50Z"
+}

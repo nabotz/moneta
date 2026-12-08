@@ -1,0 +1,136 @@
+{
+ "id": "pfizer",
+ "symbol": "pfe",
+ "name": "Pfizer",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55635/thumb/Ticker_PFE__Company_Name_pfizer__size_200x200_2x.png?1746863254",
+  "small": "https://coin-images.coingecko.com/coins/images/55635/small/Ticker_PFE__Company_Name_pfizer__size_200x200_2x.png?1746863254",
+  "large": "https://coin-images.coingecko.com/coins/images/55635/large/Ticker_PFE__Company_Name_pfizer__size_200x200_2x.png?1746863254"
+ },
+ "web_slug": "pfizer",
+ "tokens": [
+  {
+   "id": "pfizer-xstock",
+   "symbol": "pfex",
+   "name": "Pfizer xStock",
+   "platforms": {
+    "arbitrum-one": "0x1ac765b5bea23184802c7d2d497f7c33f1444a9e",
+    "ethereum": "0x1ac765b5bea23184802c7d2d497f7c33f1444a9e",
+    "binance-smart-chain": "0x1ac765b5bea23184802c7d2d497f7c33f1444a9e",
+    "mantle": "0x1ac765b5bea23184802c7d2d497f7c33f1444a9e",
+    "solana": "XsAtbqkAP1HJxy7hFDeq7ok6yM43DQ9mQ1Rh861X8rw",
+    "the-open-network": "EQC1IREDHMQYW_HUC1W4IAcaCmgqn3iTJxX_v4HEQXbVAoP8"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "pfizer-inc-robinhood-token",
+   "symbol": "pfe",
+   "name": "Pfizer Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x7066a64c24e4206cd62e83bf198c1e7eb361f51e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "pfizer-rstock",
+   "symbol": "rpfe",
+   "name": "Pfizer Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd862585a025e1db5116306aae7aaf2e6376615f2",
+    "morph-l2": "0x168a15bcfcd817524f00c0f4a78f4c854b467428"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "pfizer-backpack-securities",
+   "symbol": "pfe",
+   "name": "Pfizer (Backpack Securities)",
+   "platforms": {
+    "solana": "PFER6ENqP8r8NF3CqVt4mFowxsin3V5MLidBNQFCC3x"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "pfizer-ondo-tokenized-stock",
+   "symbol": "pfeon",
+   "name": "Pfizer (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x06954faa913fa14c28eb1b2e459594f22f33f3de",
+    "binance-smart-chain": "0x8a83c31d6751833b4940b6e871c48d9a15a07b46",
+    "solana": "Gwh9fPsX1qWATXy63vNaJnAFfwebWQtZaVmPko6ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "pfizer-dinari-tokenized-stock",
+   "symbol": "pfe",
+   "name": "Pfizer (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x32e739c725ff09ca5b97ce69f28bc3aec120c736",
+    "base": "0xdddfb67063b57a834257e0db3b9aab39329fd4bd",
+    "arbitrum-one": "0xf1f18f765f118c3598cc54dcac1d0e12066263fe",
+    "avalanche": "0x2cf96cc07ae6ada66bf92a8c49aaafecd945c04c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "pfizer-inc-coinbase-tokenized-stock",
+   "symbol": "pfec",
+   "name": "Pfizer Inc (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000018fe7ec7d6dfeeb528"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "wrapped-pfizer-xstock",
+   "symbol": "wpfex",
+   "name": "Wrapped Pfizer xStock",
+   "platforms": {
+    "arbitrum-one": "0x4e6894c3481b3a45393ce8ac9552945ad50a3758"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "pfizer-stove-tokenized-stock",
+   "symbol": "pfes",
+   "name": "Pfizer (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x90ce53ec0b73f3cbb2a4f07be371b44c16ac1638",
+    "pharos": "0x8906c50a0ddae7da7121bff11d352673e76df00f",
+    "binance-smart-chain": "0x58c3c1401d06130d538797e38e54a6e0ecaea504"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

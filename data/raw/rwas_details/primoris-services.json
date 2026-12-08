@@ -1,0 +1,29 @@
+{
+ "id": "primoris-services",
+ "symbol": "prim",
+ "name": "Primoris Services",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173925/thumb/primon_160x160.png?1781494538",
+  "small": "https://coin-images.coingecko.com/coins/images/102173925/small/primon_160x160.png?1781494538",
+  "large": "https://coin-images.coingecko.com/coins/images/102173925/large/primon_160x160.png?1781494538"
+ },
+ "web_slug": "primoris-services",
+ "tokens": [
+  {
+   "id": "primoris-services-ondo-tokenized",
+   "symbol": "primon",
+   "name": "Primoris Services (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xba6ff85f4595a3e71f3a965e6b528bbcf51a2c79",
+    "binance-smart-chain": "0xd60b0276640a693ece55660afac0383ca6433882",
+    "solana": "kcc5QzXDCQ61qQ5Nbpi2RppnRSzhG1XQNXkjXwoondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T18:14:20Z"
+}

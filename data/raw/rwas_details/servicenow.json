@@ -1,0 +1,117 @@
+{
+ "id": "servicenow",
+ "symbol": "now",
+ "name": "ServiceNow",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68644/thumb/nowon_160x160.png?1756156127",
+  "small": "https://coin-images.coingecko.com/coins/images/68644/small/nowon_160x160.png?1756156127",
+  "large": "https://coin-images.coingecko.com/coins/images/68644/large/nowon_160x160.png?1756156127"
+ },
+ "web_slug": "servicenow",
+ "tokens": [
+  {
+   "id": "servicenow-ondo-tokenized-stock",
+   "symbol": "nowon",
+   "name": "ServiceNow (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8bcf9012f4b0c1c3d359edb7133c294f82f80790",
+    "binance-smart-chain": "0xeb19c13c54b1cd48afc62f6503375e92d5f1e856",
+    "solana": "G7pTVoSECz5RQWubEnTP7AC83KHUsSyoiqYR1R2ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "servicenow-rstock",
+   "symbol": "rnow",
+   "name": "ServiceNow Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7b10073e1d32c8f14ca504011a58c79feec5d799",
+    "morph-l2": "0xe8f42a887ca0890f5594e98e6c79c36158be8529"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "servicenow-inc-coinbase-tokenized-stock",
+   "symbol": "nowc",
+   "name": "ServiceNow, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000082cd2c7801305808df"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "servicenow-robinhood-tokenized-stock",
+   "symbol": "now",
+   "name": "ServiceNow • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x0c3260af4b8f13a69c4c2dfb84fd667890cdfa14"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "servicenow-astock",
+   "symbol": "anow",
+   "name": "ServiceNow aStock",
+   "platforms": {
+    "arbitrum-one": "0x6b97a52c6877faf6f3836377b37e4a0a27edde01",
+    "monad": "0x6b97a52c6877faf6f3836377b37e4a0a27edde01",
+    "ethereum": "0x6b97a52c6877faf6f3836377b37e4a0a27edde01",
+    "base": "0x6b97a52c6877faf6f3836377b37e4a0a27edde01",
+    "robinhood": "0x6b97a52c6877faf6f3836377b37e4a0a27edde01",
+    "binance-smart-chain": "0x6b97a52c6877faf6f3836377b37e4a0a27edde01"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "servicenow-xstock",
+   "symbol": "nowx",
+   "name": "ServiceNow xStock",
+   "platforms": {
+    "arbitrum-one": "0x47c789e2a8ed186ef3dfc91814e726126fdbed60",
+    "binance-smart-chain": "0x47c789e2a8ed186ef3dfc91814e726126fdbed60",
+    "ethereum": "0x47c789e2a8ed186ef3dfc91814e726126fdbed60",
+    "hyperevm": "0x47c789e2a8ed186ef3dfc91814e726126fdbed60",
+    "ink": "0x47c789e2a8ed186ef3dfc91814e726126fdbed60",
+    "optimistic-ethereum": "0x47c789e2a8ed186ef3dfc91814e726126fdbed60",
+    "solana": "XsBnEFd2EtpwBRNVfN8qLZcVUnuqXRaGCSEEFChLfxL",
+    "the-open-network": "EQDF01ZO9ja1T5nZKpiylCId6KVzxMnNbCv3MaFPiZc4tF2C",
+    "x-layer": "0x47c789e2a8ed186ef3dfc91814e726126fdbed60",
+    "mantle": "0x47c789e2a8ed186ef3dfc91814e726126fdbed60"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "servicenow-stove-tokenized-stock",
+   "symbol": "nows",
+   "name": "ServiceNow (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x1e5180adfe3f13c8ca04337dfc7fae61d4da28d0",
+    "binance-smart-chain": "0x00331f2ed91ff5a5bfcf3deca1996f61635bc2b0"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

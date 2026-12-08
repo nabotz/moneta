@@ -1,0 +1,27 @@
+{
+ "id": "nextpower",
+ "symbol": "nxt",
+ "name": "Nextpower",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177726/thumb/finnhub_logo20260911-1-5k1o01.png?1789120670",
+  "small": "https://coin-images.coingecko.com/coins/images/102177726/small/finnhub_logo20260911-1-5k1o01.png?1789120670",
+  "large": "https://coin-images.coingecko.com/coins/images/102177726/large/finnhub_logo20260911-1-5k1o01.png?1789120670"
+ },
+ "web_slug": "nextpower",
+ "tokens": [
+  {
+   "id": "nextpower-rstock",
+   "symbol": "rnxt",
+   "name": "Nextpower Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6ee59ab1e588c6ec5574723fd43905f99fb72087"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T15:55:30Z"
+}

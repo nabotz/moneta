@@ -1,0 +1,28 @@
+{
+ "id": "vanguard-information-technology-etf",
+ "symbol": "vgt",
+ "name": "Vanguard Information Technology ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177233/thumb/8c4abfc4925fcc1fa18439d5040f8861.png?1789117246",
+  "small": "https://coin-images.coingecko.com/coins/images/102177233/small/8c4abfc4925fcc1fa18439d5040f8861.png?1789117246",
+  "large": "https://coin-images.coingecko.com/coins/images/102177233/large/8c4abfc4925fcc1fa18439d5040f8861.png?1789117246"
+ },
+ "web_slug": "vanguard-information-technology-etf",
+ "tokens": [
+  {
+   "id": "vanguard-information-technology-etf-rstock",
+   "symbol": "rvgt",
+   "name": "Vanguard Information Technology ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe128dd22a4954c72c612d3636c9a40b115f96681",
+    "morph-l2": "0x841c7f0f5bfee1009b8bd4708346f4da24652ce3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "emcor",
+ "symbol": "eme",
+ "name": "EMCOR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177592/thumb/b5e7da54692ed87a3b70bb15de156187.png?1789118422",
+  "small": "https://coin-images.coingecko.com/coins/images/102177592/small/b5e7da54692ed87a3b70bb15de156187.png?1789118422",
+  "large": "https://coin-images.coingecko.com/coins/images/102177592/large/b5e7da54692ed87a3b70bb15de156187.png?1789118422"
+ },
+ "web_slug": "emcor",
+ "tokens": [
+  {
+   "id": "emcor-group-rstock",
+   "symbol": "reme",
+   "name": "EMCOR Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4c41d492fc269e5eb0c6015558bccb12a92b0b36"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "emcor-xstock",
+   "symbol": "emex",
+   "name": "EMCOR xStock",
+   "platforms": {
+    "arbitrum-one": "0x063ee3dfc43993da6920d44b44348e6a283c6bb4",
+    "binance-smart-chain": "0x063ee3dfc43993da6920d44b44348e6a283c6bb4",
+    "ethereum": "0x063ee3dfc43993da6920d44b44348e6a283c6bb4",
+    "hyperevm": "0x063ee3dfc43993da6920d44b44348e6a283c6bb4",
+    "ink": "0x063ee3dfc43993da6920d44b44348e6a283c6bb4",
+    "optimistic-ethereum": "0x063ee3dfc43993da6920d44b44348e6a283c6bb4",
+    "solana": "XsHsi7FvQo4T7AkmtyszYkhNdKDCVgrJFS7CWGeaeM8",
+    "the-open-network": "EQAID_EJlsqErg2BLBKzTcw8Nd_9uvO1b7nMDzE1RMjF6MLG",
+    "x-layer": "0x063ee3dfc43993da6920d44b44348e6a283c6bb4",
+    "mantle": "0x063ee3dfc43993da6920d44b44348e6a283c6bb4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-18T10:57:20Z"
+}

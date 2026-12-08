@@ -1,0 +1,70 @@
+{
+ "id": "blackrock-inc",
+ "symbol": "blk",
+ "name": "Blackrock",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68629/thumb/blkon_160x160.png?1756130314",
+  "small": "https://coin-images.coingecko.com/coins/images/68629/small/blkon_160x160.png?1756130314",
+  "large": "https://coin-images.coingecko.com/coins/images/68629/large/blkon_160x160.png?1756130314"
+ },
+ "web_slug": "blackrock-inc",
+ "tokens": [
+  {
+   "id": "blackrock-inc-ondo-tokenized-stock",
+   "symbol": "blkon",
+   "name": "Blackrock, Inc. (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x7a0f89c1606f71499950aa2590d547c3975b728e",
+    "binance-smart-chain": "0x24f5471183ea549987f245d6ce236b6108869c92",
+    "solana": "5H1VpMzRuoNtRbPTRCz35ETtEUtnkt8hJuQb9v7ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "blackrock-dinari-tokenized-stock",
+   "symbol": "blk",
+   "name": "BlackRock (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8476f0710a02f622eff6577b47875751193b06de",
+    "base": "0x45afb331111126f5bf8d37c7816c540c1ec6f544",
+    "arbitrum-one": "0xf2f26eee8b40447f664f20ad3513e894153fe09e",
+    "avalanche": "0xce05e31d034f7ecfdd908c501eb42e3ea48e5f87"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "blackrock-rstock",
+   "symbol": "rblk",
+   "name": "Blackrock Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfce329757a86b05029428f4443533fbb6b7b5ad0",
+    "morph-l2": "0x03fe440be5e724fe04ad918b23f9f8863913a8d6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "blackrock-xstock",
+   "symbol": "blkx",
+   "name": "BlackRock xStock",
+   "platforms": {
+    "ethereum": "0x5a6a0742ca689e7e8a91a38f5255589cb2191646",
+    "solana": "Xs5ywCCaayf3TFdxFxuJCr25XMoqY6vdfJKkSHE4D6r"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

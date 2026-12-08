@@ -1,0 +1,30 @@
+{
+ "id": "etoro-group",
+ "symbol": "etor",
+ "name": "eToro Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175093/thumb/dinari-logo-green-with-margin.png?1785403179",
+  "small": "https://coin-images.coingecko.com/coins/images/102175093/small/dinari-logo-green-with-margin.png?1785403179",
+  "large": "https://coin-images.coingecko.com/coins/images/102175093/large/dinari-logo-green-with-margin.png?1785403179"
+ },
+ "web_slug": "etoro-group",
+ "tokens": [
+  {
+   "id": "etoro-group-dinari-tokenized-stock",
+   "symbol": "etor",
+   "name": "eToro Group (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x573127444623c4bab8831b74aff42d1d499d4243",
+    "base": "0x0512a6afd4368d0a89d8473d032e7fb6e3c4b968",
+    "arbitrum-one": "0x260077010af0aad032d32041e2e3b72919c49240",
+    "avalanche": "0x573127444623c4bab8831b74aff42d1d499d4243"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-17T12:11:50Z"
+}

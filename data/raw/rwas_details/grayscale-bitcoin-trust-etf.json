@@ -1,0 +1,30 @@
+{
+ "id": "grayscale-bitcoin-trust-etf",
+ "symbol": "gbtc",
+ "name": "Grayscale Bitcoin Trust ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174931/thumb/dinari-logo-green-with-margin.png?1785402606",
+  "small": "https://coin-images.coingecko.com/coins/images/102174931/small/dinari-logo-green-with-margin.png?1785402606",
+  "large": "https://coin-images.coingecko.com/coins/images/102174931/large/dinari-logo-green-with-margin.png?1785402606"
+ },
+ "web_slug": "grayscale-bitcoin-trust-etf",
+ "tokens": [
+  {
+   "id": "grayscale-bitcoin-trust-etf-dinari-tokenized-etf",
+   "symbol": "gbtc",
+   "name": "Grayscale Bitcoin Trust ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xd0f48caf8fdb1e7b1fb8b08b914e0b44ed0aade0",
+    "base": "0xd0ca17153cbe8dd5f7b96f9a2c9e608faad7e904",
+    "arbitrum-one": "0xb1284f6b3e487e3f773e9ad40f337c3b3cda5c69",
+    "avalanche": "0xab7d994aad77c30066cf9fc2c3d9ff0f46fe7a34"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T09:00:20Z"
+}

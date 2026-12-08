@@ -1,0 +1,29 @@
+{
+ "id": "ishares-high-yield-active-etf",
+ "symbol": "brhy",
+ "name": "iShares High Yield Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173882/thumb/brhyon_160x160.png?1781494415",
+  "small": "https://coin-images.coingecko.com/coins/images/102173882/small/brhyon_160x160.png?1781494415",
+  "large": "https://coin-images.coingecko.com/coins/images/102173882/large/brhyon_160x160.png?1781494415"
+ },
+ "web_slug": "ishares-high-yield-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-high-yield-active-etf-ondo-tokenized",
+   "symbol": "brhyon",
+   "name": "iShares High Yield Active ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xaeb2c4f3540a162045cc3bd82d367ac38c2f4da6",
+    "binance-smart-chain": "0x6860a2f969a8133a23421ddce21397995139d7e8",
+    "solana": "fznj92AnTcQ6mAFvt68JgLJS5pHag5uPmJ7LmSLondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T19:57:00Z"
+}

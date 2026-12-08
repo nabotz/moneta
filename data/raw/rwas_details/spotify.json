@@ -1,0 +1,57 @@
+{
+ "id": "spotify",
+ "symbol": "spot",
+ "name": "Spotify",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68627/thumb/spoton_160x160.png?1756130300",
+  "small": "https://coin-images.coingecko.com/coins/images/68627/small/spoton_160x160.png?1756130300",
+  "large": "https://coin-images.coingecko.com/coins/images/68627/large/spoton_160x160.png?1756130300"
+ },
+ "web_slug": "spotify",
+ "tokens": [
+  {
+   "id": "spotify-ondo-tokenized-stock",
+   "symbol": "spoton",
+   "name": "Spotify (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x590f21186489ca1612f49a4b1ff5c66acd6796a9",
+    "binance-smart-chain": "0x50356167a4dbc38bea6779c045e24e25facedfdc",
+    "solana": "jzCvs2Pk8tDcfsFRqnEMjurgaQW4iQfEkandUR8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "spotify-technology-rstock",
+   "symbol": "rspot",
+   "name": "Spotify Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x315d6da3a28faa0a98afc40ec452c46b816e9bf8",
+    "morph-l2": "0xe07f8a6366d85b621fe689224cffb8c347fb14fc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "spotify-technology-dinari-tokenized-stock",
+   "symbol": "spot",
+   "name": "Spotify Technology (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf371a7aa27d0b6397d586377c4efffdfb7ecc864",
+    "base": "0xd2c4df1294ba82d43352de3eca4f97cc7261e84d",
+    "arbitrum-one": "0x2c092053f4db5d364d8809863edbd6153e5a439b",
+    "avalanche": "0xf371a7aa27d0b6397d586377c4efffdfb7ecc864"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

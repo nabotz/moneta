@@ -1,0 +1,61 @@
+{
+ "id": "copart",
+ "symbol": "cprt",
+ "name": "Copart",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177645/thumb/finnhub_logo20260911-1-86wcs1.png?1789120429",
+  "small": "https://coin-images.coingecko.com/coins/images/102177645/small/finnhub_logo20260911-1-86wcs1.png?1789120429",
+  "large": "https://coin-images.coingecko.com/coins/images/102177645/large/finnhub_logo20260911-1-86wcs1.png?1789120429"
+ },
+ "web_slug": "copart",
+ "tokens": [
+  {
+   "id": "copart-inc-rstock",
+   "symbol": "rcprt",
+   "name": "Copart Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7e1167d093a9c9f86b235c3f16aa941f9af5a596"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "copart-xstock",
+   "symbol": "cprtx",
+   "name": "Copart xStock",
+   "platforms": {
+    "arbitrum-one": "0x154d7c2a6c4e17037060c84c4132c86140ad0c74",
+    "binance-smart-chain": "0x154d7c2a6c4e17037060c84c4132c86140ad0c74",
+    "ethereum": "0x154d7c2a6c4e17037060c84c4132c86140ad0c74",
+    "hyperevm": "0x154d7c2a6c4e17037060c84c4132c86140ad0c74",
+    "ink": "0x154d7c2a6c4e17037060c84c4132c86140ad0c74",
+    "optimistic-ethereum": "0x154d7c2a6c4e17037060c84c4132c86140ad0c74",
+    "solana": "XshHba6o5aAUPJFL19gmvSn4KRk6N44JVgiFt6UoRsB",
+    "the-open-network": "EQD325NLZ03SpeJbcqkSgHtJTxOdDxqs-1LYSMKs71QUqUIr",
+    "x-layer": "0x154d7c2a6c4e17037060c84c4132c86140ad0c74",
+    "mantle": "0x154d7c2a6c4e17037060c84c4132c86140ad0c74"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "copart-stove-tokenized-stock",
+   "symbol": "cprts",
+   "name": "Copart (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xcd6100aa9f282544dddc7d62886a62db76d65183",
+    "binance-smart-chain": "0xe79599a689affd24fed53e8af2d1ad7c921a749d"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-02T15:55:40Z"
+}

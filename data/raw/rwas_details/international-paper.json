@@ -1,0 +1,49 @@
+{
+ "id": "international-paper",
+ "symbol": "ip",
+ "name": "International Paper",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177880/thumb/finnhub_logo20260911-1-pyxl8e.png?1789121146",
+  "small": "https://coin-images.coingecko.com/coins/images/102177880/small/finnhub_logo20260911-1-pyxl8e.png?1789121146",
+  "large": "https://coin-images.coingecko.com/coins/images/102177880/large/finnhub_logo20260911-1-pyxl8e.png?1789121146"
+ },
+ "web_slug": "international-paper",
+ "tokens": [
+  {
+   "id": "international-paper-company-rstock",
+   "symbol": "rip",
+   "name": "International Paper Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc2e002e80e57bc8d0fc5642976c37ab1bf89dc0a",
+    "morph-l2": "0x5b535d7287b7b11b307c70d7444546e53e4d6b92"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "international-paper-xstock",
+   "symbol": "ipx",
+   "name": "International Paper xStock",
+   "platforms": {
+    "arbitrum-one": "0x192725363346a04b5ac64e7d379e57513caa808a",
+    "binance-smart-chain": "0x192725363346a04b5ac64e7d379e57513caa808a",
+    "ethereum": "0x192725363346a04b5ac64e7d379e57513caa808a",
+    "hyperevm": "0x192725363346a04b5ac64e7d379e57513caa808a",
+    "ink": "0x192725363346a04b5ac64e7d379e57513caa808a",
+    "optimistic-ethereum": "0x192725363346a04b5ac64e7d379e57513caa808a",
+    "solana": "XsS6AVyq5YpDA5yCUYuwxvkk5hvKvFxAt5tUJik9Y5H",
+    "the-open-network": "EQB-Ns35Q4nbncA9ENzgKdoUBRmq-H8rYfLi_ymMisBxJlhm",
+    "x-layer": "0x192725363346a04b5ac64e7d379e57513caa808a",
+    "mantle": "0x192725363346a04b5ac64e7d379e57513caa808a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-05T14:37:30Z"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "gitlab",
+ "symbol": "gtlb",
+ "name": "Gitlab",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177619/thumb/ae2775ae3f109cd06538477a0899710e.png?1789118505",
+  "small": "https://coin-images.coingecko.com/coins/images/102177619/small/ae2775ae3f109cd06538477a0899710e.png?1789118505",
+  "large": "https://coin-images.coingecko.com/coins/images/102177619/large/ae2775ae3f109cd06538477a0899710e.png?1789118505"
+ },
+ "web_slug": "gitlab",
+ "tokens": [
+  {
+   "id": "gitlab-rstock",
+   "symbol": "rgtlb",
+   "name": "Gitlab Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf8cf20b6a835199a0b34a61233d88ea259d2222c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "gitlab-inc-coinbase-tokenized-stock",
+   "symbol": "gtlbc",
+   "name": "GitLab Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000df14b76c292a32982d"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

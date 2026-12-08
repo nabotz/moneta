@@ -1,0 +1,30 @@
+{
+ "id": "ipath-series-b-s-p-500-vix-short-term-futures-etn",
+ "symbol": "vxx",
+ "name": "iPath Series B S&P 500 VIX Short-Term Futures ETN",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174962/thumb/dinari-logo-green-with-margin.png?1785402714",
+  "small": "https://coin-images.coingecko.com/coins/images/102174962/small/dinari-logo-green-with-margin.png?1785402714",
+  "large": "https://coin-images.coingecko.com/coins/images/102174962/large/dinari-logo-green-with-margin.png?1785402714"
+ },
+ "web_slug": "ipath-series-b-s-p-500-vix-short-term-futures-etn",
+ "tokens": [
+  {
+   "id": "ipath-series-b-s-p-500-vix-short-term-futures-etn-dinari-tokenized-etf",
+   "symbol": "vxx",
+   "name": "iPath Series B S&P 500 VIX Short-Term Futures ETN (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x0123b0a381348f3ba793091923daeb7356ec5862",
+    "base": "0x0dbff26347082381f035ed54dea12edb6d9ed2f4",
+    "arbitrum-one": "0x40914f6007da3fcee3c8a6db211b5797848f8882",
+    "avalanche": "0x1afdfd981d9a4534b0f0cbf7a0e949ffa331343b"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:50Z"
+}

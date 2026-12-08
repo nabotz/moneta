@@ -1,0 +1,48 @@
+{
+ "id": "woodward",
+ "symbol": "wwd",
+ "name": "Woodward",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177691/thumb/finnhub_logo20260911-1-3uygbe.png?1789120566",
+  "small": "https://coin-images.coingecko.com/coins/images/102177691/small/finnhub_logo20260911-1-3uygbe.png?1789120566",
+  "large": "https://coin-images.coingecko.com/coins/images/102177691/large/finnhub_logo20260911-1-3uygbe.png?1789120566"
+ },
+ "web_slug": "woodward",
+ "tokens": [
+  {
+   "id": "woodward-rstock",
+   "symbol": "rwwd",
+   "name": "Woodward Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xeb240ec2ee1c90cea22f6c1225cd8d62061e7b61"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "woodward-xstock",
+   "symbol": "wwdx",
+   "name": "Woodward xStock",
+   "platforms": {
+    "arbitrum-one": "0xe61c8b12dac2fb289822fc4c1baaa36d285bc148",
+    "binance-smart-chain": "0xe61c8b12dac2fb289822fc4c1baaa36d285bc148",
+    "ethereum": "0xe61c8b12dac2fb289822fc4c1baaa36d285bc148",
+    "hyperevm": "0xe61c8b12dac2fb289822fc4c1baaa36d285bc148",
+    "ink": "0xe61c8b12dac2fb289822fc4c1baaa36d285bc148",
+    "optimistic-ethereum": "0xe61c8b12dac2fb289822fc4c1baaa36d285bc148",
+    "solana": "Xs1xSyecLzT2u188qGFs1JTBXeE9RmBX1pc11o5X6U2",
+    "the-open-network": "EQBFzG98Iu4rnKQ2bvdcLCe82gQj8iAtYLnqZczHiwtNT9QB",
+    "x-layer": "0xe61c8b12dac2fb289822fc4c1baaa36d285bc148",
+    "mantle": "0xe61c8b12dac2fb289822fc4c1baaa36d285bc148"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-22T19:32:00Z"
+}

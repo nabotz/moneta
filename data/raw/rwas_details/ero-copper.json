@@ -1,0 +1,30 @@
+{
+ "id": "ero-copper",
+ "symbol": "ero",
+ "name": "Ero Copper",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174966/thumb/dinari-logo-green-with-margin.png?1785402730",
+  "small": "https://coin-images.coingecko.com/coins/images/102174966/small/dinari-logo-green-with-margin.png?1785402730",
+  "large": "https://coin-images.coingecko.com/coins/images/102174966/large/dinari-logo-green-with-margin.png?1785402730"
+ },
+ "web_slug": "ero-copper",
+ "tokens": [
+  {
+   "id": "ero-copper-dinari-tokenized-stock",
+   "symbol": "ero",
+   "name": "Ero Copper (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xcf5905de7d83dce7cd109485c42723bb76eba5a6",
+    "base": "0xba921e840fb60adb0f92b2a977427fe8e5dd208c",
+    "arbitrum-one": "0x071e1fd14fbacb2b856867043eb12ace1ee3cb52",
+    "avalanche": "0xa1ea066aa47236e5cbeefda480534d174e3b21df"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

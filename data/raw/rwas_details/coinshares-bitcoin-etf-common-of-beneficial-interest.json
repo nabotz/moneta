@@ -1,0 +1,30 @@
+{
+ "id": "coinshares-bitcoin-etf-common-of-beneficial-interest",
+ "symbol": "brrr",
+ "name": "Coinshares Bitcoin ETF Common of Beneficial Interest",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174940/thumb/dinari-logo-green-with-margin.png?1785402637",
+  "small": "https://coin-images.coingecko.com/coins/images/102174940/small/dinari-logo-green-with-margin.png?1785402637",
+  "large": "https://coin-images.coingecko.com/coins/images/102174940/large/dinari-logo-green-with-margin.png?1785402637"
+ },
+ "web_slug": "coinshares-bitcoin-etf-common-of-beneficial-interest",
+ "tokens": [
+  {
+   "id": "coinshares-bitcoin-etf-common-of-beneficial-interest-dinari-tokenized-etf",
+   "symbol": "brrr",
+   "name": "Coinshares Bitcoin ETF Common of Beneficial Interest (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xf12a38e6e51913ea04d70dba97d7420a13fd7941",
+    "base": "0xc3c1bb150e48ca764fa9428339b63b21376fcafa",
+    "arbitrum-one": "0x2b7c643b42409f352b936bf07e0538ba20979bff",
+    "avalanche": "0xfaf72ac0e7cf6fa9f6c85c366f3943ad974472e2"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:00Z"
+}

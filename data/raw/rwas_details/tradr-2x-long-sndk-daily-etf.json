@@ -1,0 +1,61 @@
+{
+ "id": "tradr-2x-long-sndk-daily-etf",
+ "symbol": "snxx",
+ "name": "Tradr 2X Long SNDK Daily ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177256/thumb/SNXX.png?1789117319",
+  "small": "https://coin-images.coingecko.com/coins/images/102177256/small/SNXX.png?1789117319",
+  "large": "https://coin-images.coingecko.com/coins/images/102177256/large/SNXX.png?1789117319"
+ },
+ "web_slug": "tradr-2x-long-sndk-daily-etf",
+ "tokens": [
+  {
+   "id": "tradr-2x-long-sndk-daily-etf-rstock",
+   "symbol": "rsnxx",
+   "name": "Tradr 2X Long SNDK Daily ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x124a2c80686d84a11b20f11c271137f2e192dd98",
+    "morph-l2": "0xbd1e9351c8adb3f84c7d041584f5de147803f1f2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "tradr-2x-long-sndk-etf-bstocks-tokenized-stock",
+   "symbol": "snxxb",
+   "name": "Tradr 2X Long SNDK ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x9e82e3da8f1115b73d24bb24113ab836ffdab6b6"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "sndk-2x-long-etf-xstock",
+   "symbol": "snxxx",
+   "name": "SNDK 2x Long ETF xStock",
+   "platforms": {
+    "arbitrum-one": "0x868339e39489139f9cd27f279819886c1d352d1d",
+    "binance-smart-chain": "0x868339e39489139f9cd27f279819886c1d352d1d",
+    "ethereum": "0x868339e39489139f9cd27f279819886c1d352d1d",
+    "hyperevm": "0x868339e39489139f9cd27f279819886c1d352d1d",
+    "ink": "0x868339e39489139f9cd27f279819886c1d352d1d",
+    "mantle": "0x868339e39489139f9cd27f279819886c1d352d1d",
+    "optimistic-ethereum": "0x868339e39489139f9cd27f279819886c1d352d1d",
+    "solana": "Xs3EFHHyP27EsAw3ftS8UFsN8kwkhFvbppji6bbkkPn",
+    "the-open-network": "EQALPgkPSYgfOv03QarFh7T99ulPZUm9kNGTMhrkCxWq-jpg",
+    "x-layer": "0x868339e39489139f9cd27f279819886c1d352d1d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "illumina",
+ "symbol": "ilmn",
+ "name": "Illumina",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177815/thumb/finnhub_logo20260911-1-jthutd.png?1789120946",
+  "small": "https://coin-images.coingecko.com/coins/images/102177815/small/finnhub_logo20260911-1-jthutd.png?1789120946",
+  "large": "https://coin-images.coingecko.com/coins/images/102177815/large/finnhub_logo20260911-1-jthutd.png?1789120946"
+ },
+ "web_slug": "illumina",
+ "tokens": [
+  {
+   "id": "illumina-inc-rstock",
+   "symbol": "rilmn",
+   "name": "Illumina Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5174da28f9c19e929c4fdd3fba1ec72785cb0575",
+    "morph-l2": "0xd3bcd9e75783492324984c4651c42794dc7776e3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "illumina-xstock",
+   "symbol": "ilmnx",
+   "name": "Illumina xStock",
+   "platforms": {
+    "arbitrum-one": "0xfba79af741b68c0be8479f1d081572081ce1c0e3",
+    "binance-smart-chain": "0xfba79af741b68c0be8479f1d081572081ce1c0e3",
+    "ethereum": "0xfba79af741b68c0be8479f1d081572081ce1c0e3",
+    "hyperevm": "0xfba79af741b68c0be8479f1d081572081ce1c0e3",
+    "ink": "0xfba79af741b68c0be8479f1d081572081ce1c0e3",
+    "optimistic-ethereum": "0xfba79af741b68c0be8479f1d081572081ce1c0e3",
+    "solana": "XsahzH43C2rZpZmYX6eCm2avkeYCzntC168xPdqrDzi",
+    "the-open-network": "EQDA82Q2iqj0apiS8Udybae8kyjk4A4-7bTff_BEqqOjFC6h",
+    "x-layer": "0xfba79af741b68c0be8479f1d081572081ce1c0e3",
+    "mantle": "0xfba79af741b68c0be8479f1d081572081ce1c0e3"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

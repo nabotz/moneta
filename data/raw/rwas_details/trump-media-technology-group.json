@@ -1,0 +1,111 @@
+{
+ "id": "trump-media-technology-group",
+ "symbol": "djt",
+ "name": "Trump Media & Technology Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178274/thumb/djt.png?1789233445",
+  "small": "https://coin-images.coingecko.com/coins/images/102178274/small/djt.png?1789233445",
+  "large": "https://coin-images.coingecko.com/coins/images/102178274/large/djt.png?1789233445"
+ },
+ "web_slug": "trump-media-technology-group",
+ "tokens": [
+  {
+   "id": "trump-media-technology-group-corp-robinhood-token",
+   "symbol": "djt",
+   "name": "Trump Media & Technology Group Corp. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x1d11f0496982706c5e14a514d4e79f2e6bde4516"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "trump-media-technology-group-corp-common-stock-backpack-securities",
+   "symbol": "djt",
+   "name": "Trump Media & Technology Group Corp. Common Stock (Backpack Securities)",
+   "platforms": {
+    "solana": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "trump-media-technology-group-cord-bstocks-tokenized-stock",
+   "symbol": "djtb",
+   "name": "Trump Media & Technology Group Corp (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xf2ec508422174ee564de98187db9359d318afb6b"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "trump-media-technology-group-corp-coinbase-tokenized-stock",
+   "symbol": "djtc",
+   "name": "Trump Media & Technology Group Corp. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000428e3a3eebbb20692b"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "trump-media-technology-rstock",
+   "symbol": "rdjt",
+   "name": "Trump Media & Technology Group Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0caa929a69a43aa8f4dd3497044870259526f39b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "trump-media-technology-group-dinari-tokenized-stock",
+   "symbol": "djt",
+   "name": "Trump Media & Technology Group (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x98951bd7f58cf53485b9a882f72d14b7c6bf4dda",
+    "base": "0x780ea5b181232283f9092aa47f06c4e9404c61ad",
+    "arbitrum-one": "0x49a890bff009aaccfd10f9c911b1806c4bc08c9e",
+    "avalanche": "0x98951bd7f58cf53485b9a882f72d14b7c6bf4dda"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "trump-media-technology-group-xstock",
+   "symbol": "djtx",
+   "name": "Trump Media & Technology Group xStock",
+   "platforms": {
+    "arbitrum-one": "0x90216e923d43b8840d7164634aa9267313058e42",
+    "binance-smart-chain": "0x90216e923d43b8840d7164634aa9267313058e42",
+    "ethereum": "0x90216e923d43b8840d7164634aa9267313058e42",
+    "hyperevm": "0x90216e923d43b8840d7164634aa9267313058e42",
+    "ink": "0x90216e923d43b8840d7164634aa9267313058e42",
+    "mantle": "0x90216e923d43b8840d7164634aa9267313058e42",
+    "optimistic-ethereum": "0x90216e923d43b8840d7164634aa9267313058e42",
+    "solana": "XscR1RVZydyrL6Wn7WqbW2k6EmkLuS8SqDzuyptwxoj",
+    "the-open-network": "EQBbu-WA4L74yzJnJY4tE2oVKdtipc49wpiXLkCr6h-sYJFo",
+    "x-layer": "0x90216e923d43b8840d7164634aa9267313058e42"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

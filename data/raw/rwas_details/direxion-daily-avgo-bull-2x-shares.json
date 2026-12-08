@@ -1,0 +1,28 @@
+{
+ "id": "direxion-daily-avgo-bull-2x-shares",
+ "symbol": "avl",
+ "name": "Direxion Daily AVGO Bull 2X Shares",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177197/thumb/0bac803c3f96ea9baba548ecaa5b1fba.png?1789117130",
+  "small": "https://coin-images.coingecko.com/coins/images/102177197/small/0bac803c3f96ea9baba548ecaa5b1fba.png?1789117130",
+  "large": "https://coin-images.coingecko.com/coins/images/102177197/large/0bac803c3f96ea9baba548ecaa5b1fba.png?1789117130"
+ },
+ "web_slug": "direxion-daily-avgo-bull-2x-shares",
+ "tokens": [
+  {
+   "id": "direxion-daily-avgo-bull-2x-shares-rstock",
+   "symbol": "ravl",
+   "name": "Direxion Daily AVGO Bull 2X Shares Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x677d5c7819cf9bc80440d11444cdb65f4ddd0996",
+    "morph-l2": "0xfd9793408b2686397916e5291f9985f9ba8eac63"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:30Z"
+}

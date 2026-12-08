@@ -1,0 +1,54 @@
+{
+ "id": "baidu",
+ "symbol": "bidu",
+ "name": "Baidu",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68591/thumb/biduon_160x160.png?1756129824",
+  "small": "https://coin-images.coingecko.com/coins/images/68591/small/biduon_160x160.png?1756129824",
+  "large": "https://coin-images.coingecko.com/coins/images/68591/large/biduon_160x160.png?1756129824"
+ },
+ "web_slug": "baidu",
+ "tokens": [
+  {
+   "id": "baidu-ondo-tokenized-stock",
+   "symbol": "biduon",
+   "name": "Baidu (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x9d4c6ad12b55e4645b585209f90cc26614061e91",
+    "binance-smart-chain": "0x467e59ce5d5fe01686d4a80dd1e1dae13549aa6c",
+    "solana": "54CoRF2FYMZNJg9tS36xq5BUcLZ7rju1r59jGc2ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "baidu-rstock",
+   "symbol": "rbidu",
+   "name": "Baidu Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa0ed17be45e59ee1dc8b3268348d2a65d54e8a69",
+    "morph-l2": "0x04a294431b6893f8b3a77e0f3e99b020c4bb0c8b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "baidu-inc-coinbase-tokenized-stock",
+   "symbol": "biduc",
+   "name": "Baidu, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000d2b7d9aee52f6c6bef"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

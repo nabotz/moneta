@@ -1,0 +1,29 @@
+{
+ "id": "bitdeer-technologies",
+ "symbol": "btdr",
+ "name": "Bitdeer Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173921/thumb/btdron_160x160.png?1781494526",
+  "small": "https://coin-images.coingecko.com/coins/images/102173921/small/btdron_160x160.png?1781494526",
+  "large": "https://coin-images.coingecko.com/coins/images/102173921/large/btdron_160x160.png?1781494526"
+ },
+ "web_slug": "bitdeer-technologies",
+ "tokens": [
+  {
+   "id": "bitdeer-technologies-ondo-tokenized",
+   "symbol": "btdron",
+   "name": "Bitdeer Technologies (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x0683154c33b7563ed39951b4d7c0470ea28d93e9",
+    "binance-smart-chain": "0x3a562836afb1026f5d7a6b6da1125d27fdfee372",
+    "solana": "kBUAHgGHFthfnwarWxqYxHqVDnqqieJkXb6kvroondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

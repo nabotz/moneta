@@ -1,0 +1,39 @@
+{
+ "id": "clover-health-investments",
+ "symbol": "clov",
+ "name": "Clover Health Investments",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179273/thumb/CLOVc-icon-200.png?1791375846",
+  "small": "https://coin-images.coingecko.com/coins/images/102179273/small/CLOVc-icon-200.png?1791375846",
+  "large": "https://coin-images.coingecko.com/coins/images/102179273/large/CLOVc-icon-200.png?1791375846"
+ },
+ "web_slug": "clover-health-investments",
+ "tokens": [
+  {
+   "id": "clover-health-investments-corp-robinhood-token",
+   "symbol": "clov",
+   "name": "Clover Health Investments, Corp. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x62200915e7deab1ec7f79fb246dadbb80eacddd0"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "clover-health-investments-corp-coinbase-tokenized-stock",
+   "symbol": "clovc",
+   "name": "Clover Health Investments, Corp. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000055e63c4c1cdc6b7a36"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T03:31:20Z"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "silicon-motion-technology",
+ "symbol": "simo",
+ "name": "Silicon Motion Technology",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177011/thumb/f4f5a848fa733226d71dfda9f7df8784.png?1789116401",
+  "small": "https://coin-images.coingecko.com/coins/images/102177011/small/f4f5a848fa733226d71dfda9f7df8784.png?1789116401",
+  "large": "https://coin-images.coingecko.com/coins/images/102177011/large/f4f5a848fa733226d71dfda9f7df8784.png?1789116401"
+ },
+ "web_slug": "silicon-motion-technology",
+ "tokens": [
+  {
+   "id": "silicon-motion-technology-corporation-ads-robinhood-token",
+   "symbol": "simo",
+   "name": "Silicon Motion Technology Corporation ADS • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x77e655e37f4d913fb9540e0d541d824171a60e81"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "silicon-motion-rstock",
+   "symbol": "rsimo",
+   "name": "Silicon Motion Technology Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb19b80f1263c466c672831a98e72ef03ec746618",
+    "morph-l2": "0x7c005a690e2c7196e61a9978d3efde833ac707f0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:03:10Z"
+}

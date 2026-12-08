@@ -1,0 +1,28 @@
+{
+ "id": "aegon-ltd",
+ "symbol": "aeg",
+ "name": "Aegon Ltd.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178004/thumb/finnhub_logo20260911-1-9s2bua.png?1789121524",
+  "small": "https://coin-images.coingecko.com/coins/images/102178004/small/finnhub_logo20260911-1-9s2bua.png?1789121524",
+  "large": "https://coin-images.coingecko.com/coins/images/102178004/large/finnhub_logo20260911-1-9s2bua.png?1789121524"
+ },
+ "web_slug": "aegon-ltd",
+ "tokens": [
+  {
+   "id": "aegon-ltd-rstock",
+   "symbol": "raeg",
+   "name": "Aegon Ltd. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa26f19f1f6bdac48295084a90a4df8939ba17739",
+    "morph-l2": "0x3fe4662fa94d865808b61c6528a35b71256c339e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T21:51:50Z"
+}

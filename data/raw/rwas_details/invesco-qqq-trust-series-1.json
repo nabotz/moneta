@@ -1,0 +1,27 @@
+{
+ "id": "invesco-qqq-trust-series-1",
+ "symbol": "qqqi",
+ "name": "Invesco QQQ Trust, Series 1",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177546/thumb/d362f2d4bbf95dad7137d675e50be820.png?1789118275",
+  "small": "https://coin-images.coingecko.com/coins/images/102177546/small/d362f2d4bbf95dad7137d675e50be820.png?1789118275",
+  "large": "https://coin-images.coingecko.com/coins/images/102177546/large/d362f2d4bbf95dad7137d675e50be820.png?1789118275"
+ },
+ "web_slug": "invesco-qqq-trust-series-1",
+ "tokens": [
+  {
+   "id": "neos-nasdaq-100-high-income-etf-rstock",
+   "symbol": "rqqqi",
+   "name": "Invesco QQQ Trust, Series 1 Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc4e61904b1f3dc2a05ad47915694fe4ca533806a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

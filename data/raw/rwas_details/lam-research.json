@@ -1,0 +1,98 @@
+{
+ "id": "lam-research",
+ "symbol": "lrcx",
+ "name": "Lam Research",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71438/thumb/lrcxon_160x160.png?1767889373",
+  "small": "https://coin-images.coingecko.com/coins/images/71438/small/lrcxon_160x160.png?1767889373",
+  "large": "https://coin-images.coingecko.com/coins/images/71438/large/lrcxon_160x160.png?1767889373"
+ },
+ "web_slug": "lam-research",
+ "tokens": [
+  {
+   "id": "lam-research-ondo-tokenized",
+   "symbol": "lrcxon",
+   "name": "Lam Research (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x21be23f5bf87a749670c088f6dee26760f1ab80f",
+    "binance-smart-chain": "0x35895a1fa1aff7fb3204fb01257409fd75acb24c",
+    "solana": "wFJoeEYpKg9oRhyJy6BWTT3J95gmXBLvoeikDQNondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "lam-research-rstock",
+   "symbol": "rlrcx",
+   "name": "Lam Research Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x87735529ab74fabffc02c9007a8df26f73f3b59d",
+    "morph-l2": "0xbc22ff4aaf077407e99a6171625cb8fc2a66fe66"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "lam-research-corporation-robinhood-token",
+   "symbol": "lrcx",
+   "name": "Lam Research Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x57b0030166db0c31690d1a5aa167e2e26e2c29a4"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "lam-research-corporation-xstock",
+   "symbol": "lrcxx",
+   "name": "Lam Research Corporation xStock",
+   "platforms": {
+    "binance-smart-chain": "0x4177d16a5d2465cf4bd52e07c1c56ab500243fd4",
+    "ethereum": "0x4177d16a5d2465cf4bd52e07c1c56ab500243fd4",
+    "ink": "0x4177d16a5d2465cf4bd52e07c1c56ab500243fd4",
+    "optimistic-ethereum": "0x4177d16a5d2465cf4bd52e07c1c56ab500243fd4",
+    "solana": "XsSN912SN4Whn2xn59vWZHt1uLbw9WnoNGp5MigmHFf",
+    "the-open-network": "EQCdj0cwXkebNDgm1RJlMZD0TV2MaGgdbp8pEiX0HTZTHFIi",
+    "x-layer": "0x4177d16a5d2465cf4bd52e07c1c56ab500243fd4",
+    "mantle": "0x4177d16a5d2465cf4bd52e07c1c56ab500243fd4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "lam-research-stove-tokenized-stock",
+   "symbol": "lrcxs",
+   "name": "Lam Research (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xf7e0c3dbd0afbb9f26e8be537e90b7f655241f9e",
+    "binance-smart-chain": "0x5b72bdc5eec2848eb058d59992a7dd2a4fb13060"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "lam-research-corporation-coinbase-tokenized-stock",
+   "symbol": "lrcxc",
+   "name": "Lam Research Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000034975347ff1848aab9"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

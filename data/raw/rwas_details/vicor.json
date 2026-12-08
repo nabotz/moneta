@@ -1,0 +1,54 @@
+{
+ "id": "vicor",
+ "symbol": "vicr",
+ "name": "Vicor",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173873/thumb/vicron_160x160.png?1781494389",
+  "small": "https://coin-images.coingecko.com/coins/images/102173873/small/vicron_160x160.png?1781494389",
+  "large": "https://coin-images.coingecko.com/coins/images/102173873/large/vicron_160x160.png?1781494389"
+ },
+ "web_slug": "vicor",
+ "tokens": [
+  {
+   "id": "vicor-ondo-tokenized",
+   "symbol": "vicron",
+   "name": "Vicor (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x6c51001149c7782820c107adce650692ab6c5378",
+    "binance-smart-chain": "0xa59469d91563caeeddd2ffc731f41215e7b691ef",
+    "solana": "f9nfUo4SdhCGfHmm81m3ArgDsatwo2jLjEcgCcYondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vicor-corporation-robinhood-token",
+   "symbol": "vicr",
+   "name": "Vicor Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x6006ed4b2f94110851ff7509d97d034f0eed9226"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "vicor-corporation-rstock",
+   "symbol": "rvicr",
+   "name": "Vicor Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xac3140530a65982046392af4e91143c01481bc9a",
+    "morph-l2": "0xdebfb103bd11caae2f2721de8a001cb5c0a2c048"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "toyota",
+ "symbol": "tm",
+ "name": "Toyota - ADR",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68583/thumb/tmon_160x160.png?1756129775",
+  "small": "https://coin-images.coingecko.com/coins/images/68583/small/tmon_160x160.png?1756129775",
+  "large": "https://coin-images.coingecko.com/coins/images/68583/large/tmon_160x160.png?1756129775"
+ },
+ "web_slug": "toyota",
+ "tokens": [
+  {
+   "id": "toyota-ondo-tokenized-stock",
+   "symbol": "tmon",
+   "name": "Toyota (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xab02fc332e9278ebcbbc6b4a8038050c01d15f69",
+    "binance-smart-chain": "0xecc1299f183b6a720a6f4729bf24f82cd8d50828",
+    "solana": "kbmF7ERJWMaaDswMprrH9gHSLya5D2RMBNgKqg3ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "toyota-motor-rstock",
+   "symbol": "rtm",
+   "name": "Toyota Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0a4b5ca6fdec18864ad4525e69d76c101f25924c",
+    "morph-l2": "0x15dbdbc26d12a8e671b97ef1c8cf2485303a148a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "procure-etf-trust-ii-procure-space-etf",
+ "symbol": "ufo",
+ "name": "Procure ETF Trust II Procure Space ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174978/thumb/dinari-logo-green-with-margin.png?1785402772",
+  "small": "https://coin-images.coingecko.com/coins/images/102174978/small/dinari-logo-green-with-margin.png?1785402772",
+  "large": "https://coin-images.coingecko.com/coins/images/102174978/large/dinari-logo-green-with-margin.png?1785402772"
+ },
+ "web_slug": "procure-etf-trust-ii-procure-space-etf",
+ "tokens": [
+  {
+   "id": "procure-etf-trust-ii-procure-space-etf-dinari-tokenized-etf",
+   "symbol": "ufo",
+   "name": "Procure ETF Trust II Procure Space ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x1194e99f23c8b99cb55a328160aeb0bb010bf0c3",
+    "base": "0x3ac60413b5ad95fc02409d6e8c5b316e19c962e1",
+    "arbitrum-one": "0x3f29fda039ee80f7d30fa5eb4e3b40691329f020",
+    "avalanche": "0x083986c0c083b1a3caa7a548440d5be42bb3034d"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T09:29:50Z"
+}

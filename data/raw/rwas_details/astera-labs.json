@@ -1,0 +1,99 @@
+{
+ "id": "astera-labs",
+ "symbol": "alab",
+ "name": "Astera Labs",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175308/thumb/ALABB.png?1786084563",
+  "small": "https://coin-images.coingecko.com/coins/images/102175308/small/ALABB.png?1786084563",
+  "large": "https://coin-images.coingecko.com/coins/images/102175308/large/ALABB.png?1786084563"
+ },
+ "web_slug": "astera-labs",
+ "tokens": [
+  {
+   "id": "astera-labs-bstocks-tokenized-stock",
+   "symbol": "alabb",
+   "name": "Astera Labs (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x1282493ede6a22753d45cb2c0fdbd8d35e97555a"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "astera-labs-ondo-tokenized",
+   "symbol": "alabon",
+   "name": "Astera Labs (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd6d09189b6fd611a75435e4a123e373a56ab0e41",
+    "binance-smart-chain": "0x573e11cc667a8e5be0c7af2410403371088d3d0d",
+    "solana": "cskxd6aqyqJMYgLZmFYfYecWkjasRJDEtm1QVxsondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "astera-labs-rstock",
+   "symbol": "ralab",
+   "name": "Astera Labs Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x21eb96fc831bc392b1d7a16d30ae8510fe49bd1f",
+    "morph-l2": "0x0ec7f6eaf2b04ca036bcd7466a777e99e08d3dca"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "astera-labs-inc-robinhood-token",
+   "symbol": "alab",
+   "name": "Astera Labs, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x748c32c3ca24edf31ea597db1f3d330a7a6da3dc"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "astera-labs-xstock",
+   "symbol": "alabx",
+   "name": "Astera Labs xStock",
+   "platforms": {
+    "arbitrum-one": "0xd64cb407fe4e76f5676ab656866f0e1de2ff4330",
+    "binance-smart-chain": "0xd64cb407fe4e76f5676ab656866f0e1de2ff4330",
+    "ethereum": "0xd64cb407fe4e76f5676ab656866f0e1de2ff4330",
+    "hyperevm": "0xd64cb407fe4e76f5676ab656866f0e1de2ff4330",
+    "ink": "0xd64cb407fe4e76f5676ab656866f0e1de2ff4330",
+    "optimistic-ethereum": "0xd64cb407fe4e76f5676ab656866f0e1de2ff4330",
+    "solana": "XsuJLDjTibUFnh1gNgnXeDSjQTVffnaWFKzUht5rVvc",
+    "the-open-network": "EQAGOcBgPaXYyQWLWzL6XBtnivR6iMcj4ovjT4xOR4E1jgw1",
+    "x-layer": "0xd64cb407fe4e76f5676ab656866f0e1de2ff4330",
+    "mantle": "0xd64cb407fe4e76f5676ab656866f0e1de2ff4330"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "astera-labs-inc-coinbase-tokenized-stock",
+   "symbol": "alabc",
+   "name": "Astera Labs, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000476c5a355abe1a2794"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "hubbell",
+ "symbol": "hubb",
+ "name": "Hubbell",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173764/thumb/hubbon_160x160.png?1781494236",
+  "small": "https://coin-images.coingecko.com/coins/images/102173764/small/hubbon_160x160.png?1781494236",
+  "large": "https://coin-images.coingecko.com/coins/images/102173764/large/hubbon_160x160.png?1781494236"
+ },
+ "web_slug": "hubbell",
+ "tokens": [
+  {
+   "id": "hubbell-ondo-tokenized",
+   "symbol": "hubbon",
+   "name": "Hubbell (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x24e7504246dfdd7e866936e2816bfbea73bd890a",
+    "binance-smart-chain": "0x1c42c07257f936a7c4f84b8d756c95817e23631a",
+    "solana": "ZmiDoowvkpp1Qgx4mmY3qtsHbNV1oE12ApKCbZNondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "hubbell-xstock",
+   "symbol": "hubbx",
+   "name": "Hubbell xStock",
+   "platforms": {
+    "arbitrum-one": "0x0e59950494c2adcea8b974cd6777379d9a758665",
+    "binance-smart-chain": "0x0e59950494c2adcea8b974cd6777379d9a758665",
+    "ethereum": "0x0e59950494c2adcea8b974cd6777379d9a758665",
+    "hyperevm": "0x0e59950494c2adcea8b974cd6777379d9a758665",
+    "ink": "0x0e59950494c2adcea8b974cd6777379d9a758665",
+    "optimistic-ethereum": "0x0e59950494c2adcea8b974cd6777379d9a758665",
+    "solana": "XsCz2AUyFUuadE9zxfs7ywkbMvaQNeVTeNBK15L43Qc",
+    "the-open-network": "EQDwdBTvMeiRhhf_j9hlsERLHQqRVKu-aBo2gaM4nArOdDt9",
+    "x-layer": "0x0e59950494c2adcea8b974cd6777379d9a758665",
+    "mantle": "0x0e59950494c2adcea8b974cd6777379d9a758665"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "hubbell-rstock",
+   "symbol": "rhubb",
+   "name": "Hubbell Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe6a95eb1d04d055bc4d378a3ee5100d868eeb453"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

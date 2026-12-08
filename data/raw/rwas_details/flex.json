@@ -1,0 +1,42 @@
+{
+ "id": "flex",
+ "symbol": "flex",
+ "name": "Flex",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173906/thumb/flexon_160x160.png?1781494480",
+  "small": "https://coin-images.coingecko.com/coins/images/102173906/small/flexon_160x160.png?1781494480",
+  "large": "https://coin-images.coingecko.com/coins/images/102173906/large/flexon_160x160.png?1781494480"
+ },
+ "web_slug": "flex",
+ "tokens": [
+  {
+   "id": "flex-ondo-tokenized",
+   "symbol": "flexon",
+   "name": "Flex (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x4493e670f5a077d46eb3389ffa9af19999ea54ed",
+    "binance-smart-chain": "0x102138be022f8d142bcb817f7264921d65209608",
+    "solana": "iicfp8Efr4WfGAP9gXmYzdxmNFi1LV3iVudAmCnondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "flex-ltd-rstock",
+   "symbol": "rflex",
+   "name": "Flex Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x007e112907c755e1b29bfe6269ac9f0f62229b02",
+    "morph-l2": "0x590b34901b610768f6687887bd798d6455d38dd1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "ally-financial",
+ "symbol": "ally",
+ "name": "Ally Financial",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178005/thumb/finnhub_logo20260911-1-1c46sr.png?1789121527",
+  "small": "https://coin-images.coingecko.com/coins/images/102178005/small/finnhub_logo20260911-1-1c46sr.png?1789121527",
+  "large": "https://coin-images.coingecko.com/coins/images/102178005/large/finnhub_logo20260911-1-1c46sr.png?1789121527"
+ },
+ "web_slug": "ally-financial",
+ "tokens": [
+  {
+   "id": "ally-financial-inc-rstock",
+   "symbol": "rally",
+   "name": "Ally Financial Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x53e699d03e66b5f51f02bf4d149b1c66dcdab3e5",
+    "morph-l2": "0x1c428952e36f8c7d6d90ec6d2d02a2620cc0a81c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ally-financial-xstock",
+   "symbol": "allyx",
+   "name": "Ally Financial xStock",
+   "platforms": {
+    "arbitrum-one": "0xb5439db439a5a3cd33837331ffbf5fd62d24085b",
+    "binance-smart-chain": "0xb5439db439a5a3cd33837331ffbf5fd62d24085b",
+    "ethereum": "0xb5439db439a5a3cd33837331ffbf5fd62d24085b",
+    "hyperevm": "0xb5439db439a5a3cd33837331ffbf5fd62d24085b",
+    "ink": "0xb5439db439a5a3cd33837331ffbf5fd62d24085b",
+    "optimistic-ethereum": "0xb5439db439a5a3cd33837331ffbf5fd62d24085b",
+    "solana": "XsRifLZvp2XvCpPFQNK6XGTjHSL7sTZmmGyEs4NLAV2",
+    "the-open-network": "EQALrRz7gee9b_Vh0VvraSBaC5tALI-Ajd36PmrWumDqXVkU",
+    "x-layer": "0xb5439db439a5a3cd33837331ffbf5fd62d24085b",
+    "mantle": "0xb5439db439a5a3cd33837331ffbf5fd62d24085b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-24T14:27:40Z"
+}

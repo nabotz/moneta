@@ -1,0 +1,61 @@
+{
+ "id": "affirm-holdings",
+ "symbol": "afrm",
+ "name": "Affirm Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177121/thumb/8d51edbcffb19e17b48300e894f5e5ca.png?1789116894",
+  "small": "https://coin-images.coingecko.com/coins/images/102177121/small/8d51edbcffb19e17b48300e894f5e5ca.png?1789116894",
+  "large": "https://coin-images.coingecko.com/coins/images/102177121/large/8d51edbcffb19e17b48300e894f5e5ca.png?1789116894"
+ },
+ "web_slug": "affirm-holdings",
+ "tokens": [
+  {
+   "id": "affirm-holdings-rstock",
+   "symbol": "rafrm",
+   "name": "Affirm Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf533f1cd6b5750d383bd345d168cc5e828e1d007",
+    "morph-l2": "0x11ee1cf4c02858f45ad852108a0456f34ffe1d56"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "affirm-xstock",
+   "symbol": "afrmx",
+   "name": "Affirm xStock",
+   "platforms": {
+    "arbitrum-one": "0xdb0245163fda906f27dc5813d2d2b51673c33bde",
+    "binance-smart-chain": "0xdb0245163fda906f27dc5813d2d2b51673c33bde",
+    "ethereum": "0xdb0245163fda906f27dc5813d2d2b51673c33bde",
+    "hyperevm": "0xdb0245163fda906f27dc5813d2d2b51673c33bde",
+    "ink": "0xdb0245163fda906f27dc5813d2d2b51673c33bde",
+    "mantle": "0xdb0245163fda906f27dc5813d2d2b51673c33bde",
+    "optimistic-ethereum": "0xdb0245163fda906f27dc5813d2d2b51673c33bde",
+    "solana": "XsKfV36es7HHpJFKrDqaaXSFC1dwsrwLit4N67JH5LV",
+    "the-open-network": "EQBXZHjacH2isjcTkG2bGiEZyjvrGdgOMVYpPB6VWW9J5_ug",
+    "x-layer": "0xdb0245163fda906f27dc5813d2d2b51673c33bde"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "affirm-holdings-inc-coinbase-tokenized-stock",
+   "symbol": "afrmc",
+   "name": "Affirm Holdings, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000896d4cf2f1866d9bce"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T19:49:30Z"
+}

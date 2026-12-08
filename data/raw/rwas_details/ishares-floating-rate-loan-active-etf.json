@@ -1,0 +1,29 @@
+{
+ "id": "ishares-floating-rate-loan-active-etf",
+ "symbol": "brln",
+ "name": "iShares Floating Rate Loan Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173879/thumb/brlnon_160x160.png?1781494406",
+  "small": "https://coin-images.coingecko.com/coins/images/102173879/small/brlnon_160x160.png?1781494406",
+  "large": "https://coin-images.coingecko.com/coins/images/102173879/large/brlnon_160x160.png?1781494406"
+ },
+ "web_slug": "ishares-floating-rate-loan-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-floating-rate-loan-active-etf-ondo-tokenized",
+   "symbol": "brlnon",
+   "name": "iShares Floating Rate Loan Active ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xfcba0eebbb946ff933c91d2ddb2991845a400f39",
+    "binance-smart-chain": "0xd41829dec8b51119176ee0a6b73bc8b2718546a9",
+    "solana": "fcfpT8y5fpEBJjqmjKLpscZYzVjxR95ErJsb31jondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T05:53:50Z"
+}

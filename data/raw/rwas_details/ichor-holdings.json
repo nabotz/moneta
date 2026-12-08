@@ -1,0 +1,29 @@
+{
+ "id": "ichor-holdings",
+ "symbol": "ichr",
+ "name": "Ichor Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173758/thumb/ichron_160x160.png?1781494220",
+  "small": "https://coin-images.coingecko.com/coins/images/102173758/small/ichron_160x160.png?1781494220",
+  "large": "https://coin-images.coingecko.com/coins/images/102173758/large/ichron_160x160.png?1781494220"
+ },
+ "web_slug": "ichor-holdings",
+ "tokens": [
+  {
+   "id": "ichor-holdings-ondo-tokenized",
+   "symbol": "ichron",
+   "name": "Ichor Holdings (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xdfca97fb2a3163011f3b5b3198f63d9ab8f04a98",
+    "binance-smart-chain": "0xfb836dc42ebdff6aa8db9339336899061d1c4f3f",
+    "solana": "ZTABSukbFUFcuCYpMFHxN18aB4kPL2NkpZpgnXPondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T02:01:00Z"
+}

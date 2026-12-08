@@ -1,0 +1,42 @@
+{
+ "id": "state-street-spdr-dow-jones-industrial-average-etf-trust",
+ "symbol": "dia",
+ "name": "State Street SPDR Dow Jones Industrial Average ETF Trust",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177580/thumb/22b77315e93f2dde68704972a666c56e.png?1789118384",
+  "small": "https://coin-images.coingecko.com/coins/images/102177580/small/22b77315e93f2dde68704972a666c56e.png?1789118384",
+  "large": "https://coin-images.coingecko.com/coins/images/102177580/large/22b77315e93f2dde68704972a666c56e.png?1789118384"
+ },
+ "web_slug": "state-street-spdr-dow-jones-industrial-average-etf-trust",
+ "tokens": [
+  {
+   "id": "spdr-dow-jones-industrial-average-etf-trust-rstock",
+   "symbol": "rdia",
+   "name": "State Street SPDR Dow Jones Industrial Average ETF Trust Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xab4d506f5535644ea446ad11b1e4a71b9a2b1372"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "state-street-spdr-dow-jones-industrial-average-etf-trust-dinari-tokenized-etf",
+   "symbol": "dia",
+   "name": "State Street SPDR Dow Jones Industrial Average ETF Trust (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xeac0b4e38c9af59ec3ad832e35bb0d33469d98d5",
+    "base": "0x2ead43394e91dfb87c85867e4a967a17e19180f3",
+    "arbitrum-one": "0xd735da0852d41d5b5a9cc4b7bf4685eb195cecb6",
+    "avalanche": "0xeac0b4e38c9af59ec3ad832e35bb0d33469d98d5"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

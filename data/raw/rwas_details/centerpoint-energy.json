@@ -1,0 +1,49 @@
+{
+ "id": "centerpoint-energy",
+ "symbol": "cnp",
+ "name": "CenterPoint Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177811/thumb/finnhub_logo20260911-1-bg49qz.png?1789120934",
+  "small": "https://coin-images.coingecko.com/coins/images/102177811/small/finnhub_logo20260911-1-bg49qz.png?1789120934",
+  "large": "https://coin-images.coingecko.com/coins/images/102177811/large/finnhub_logo20260911-1-bg49qz.png?1789120934"
+ },
+ "web_slug": "centerpoint-energy",
+ "tokens": [
+  {
+   "id": "centerpoint-energy-inc-rstock",
+   "symbol": "rcnp",
+   "name": "CenterPoint Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x40d26636b2f592b83c588cbb3c746b0361080a6e",
+    "morph-l2": "0x7d289b66888bde70da78d19a5afcaf0cffd9205f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "centerpoint-energy-xstock",
+   "symbol": "cnpx",
+   "name": "CenterPoint Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0x5c6dc244b258d71c55eee3be0c3cbb6b443cb73d",
+    "binance-smart-chain": "0x5c6dc244b258d71c55eee3be0c3cbb6b443cb73d",
+    "ethereum": "0x5c6dc244b258d71c55eee3be0c3cbb6b443cb73d",
+    "hyperevm": "0x5c6dc244b258d71c55eee3be0c3cbb6b443cb73d",
+    "ink": "0x5c6dc244b258d71c55eee3be0c3cbb6b443cb73d",
+    "optimistic-ethereum": "0x5c6dc244b258d71c55eee3be0c3cbb6b443cb73d",
+    "solana": "Xsx9i1A6e4xc9r5Gxxy4uZV4YSmwAXBJScvGLRv4nH2",
+    "the-open-network": "EQB8Cvnt-GExgvU4v0XjLfRpaq2p7bZDCR-hsIU3zcWKm69B",
+    "x-layer": "0x5c6dc244b258d71c55eee3be0c3cbb6b443cb73d",
+    "mantle": "0x5c6dc244b258d71c55eee3be0c3cbb6b443cb73d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-29T11:38:50Z"
+}

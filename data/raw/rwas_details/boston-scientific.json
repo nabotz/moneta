@@ -1,0 +1,63 @@
+{
+ "id": "boston-scientific",
+ "symbol": "bsx",
+ "name": "Boston Scientific",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177451/thumb/BSX.png?1789117960",
+  "small": "https://coin-images.coingecko.com/coins/images/102177451/small/BSX.png?1789117960",
+  "large": "https://coin-images.coingecko.com/coins/images/102177451/large/BSX.png?1789117960"
+ },
+ "web_slug": "boston-scientific",
+ "tokens": [
+  {
+   "id": "boston-scientific-rstock",
+   "symbol": "rbsx",
+   "name": "Boston Scientific Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xcfcc2ac1164c2767f249b28cab2fadf8e11052af",
+    "morph-l2": "0x95d15c50b6677438c3e3e0c4410fa3b7e680721c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "boston-scientific-xstock",
+   "symbol": "bsxx",
+   "name": "Boston Scientific xStock",
+   "platforms": {
+    "arbitrum-one": "0x5fe45d4b2cad6eb5ef6bda8626764817fdb4e940",
+    "binance-smart-chain": "0x5fe45d4b2cad6eb5ef6bda8626764817fdb4e940",
+    "ethereum": "0x5fe45d4b2cad6eb5ef6bda8626764817fdb4e940",
+    "hyperevm": "0x5fe45d4b2cad6eb5ef6bda8626764817fdb4e940",
+    "ink": "0x5fe45d4b2cad6eb5ef6bda8626764817fdb4e940",
+    "optimistic-ethereum": "0x5fe45d4b2cad6eb5ef6bda8626764817fdb4e940",
+    "solana": "Xs7vm4sZj1LiNLvnxUCyUTuxRMTt4WGJfdbCASTYhN9",
+    "the-open-network": "EQAOqwRlewvLbEjGaE1QugPrCHhq-tC2IwX0UiYK1c8cWMmF",
+    "x-layer": "0x5fe45d4b2cad6eb5ef6bda8626764817fdb4e940",
+    "mantle": "0x5fe45d4b2cad6eb5ef6bda8626764817fdb4e940"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "boston-scientific-stove-tokenized-stock",
+   "symbol": "bsxs",
+   "name": "Boston Scientific (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xb7b0a63286a5a1c29869884447962dabd016461e",
+    "binance-smart-chain": "0xfb0727c3a837beccaba72beb7f44674fef809ee1",
+    "pharos": "0x28cb82b18f78156be278184af6221f5be32f4460"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-06T00:58:20Z"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "equinix",
+ "symbol": "eqix",
+ "name": "Equinix",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68546/thumb/eqixon_160x160.png?1756105357",
+  "small": "https://coin-images.coingecko.com/coins/images/68546/small/eqixon_160x160.png?1756105357",
+  "large": "https://coin-images.coingecko.com/coins/images/68546/large/eqixon_160x160.png?1756105357"
+ },
+ "web_slug": "equinix",
+ "tokens": [
+  {
+   "id": "equinix-ondo-tokenized-stock",
+   "symbol": "eqixon",
+   "name": "Equinix (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x73d2ccee12c120e7da265a2de9d9f952a0101b4f",
+    "binance-smart-chain": "0xe4e12c9cec3e8cae405202a97f66afa695075fa0",
+    "solana": "aheEdmuryJU8ymy8LjYheZH5i2BW1UMsfuWQKD2ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "equinix-rstock",
+   "symbol": "reqix",
+   "name": "Equinix Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdb51d29148d8d302a15b7d8623a952048211099d",
+    "morph-l2": "0xb6d17d5b1d604caf092e56a9d5009a2a405223d3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "equinix-dinari-tokenized-stock",
+   "symbol": "eqix",
+   "name": "Equinix (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4d01943119e4cc7db6de0f012d4a171a678f07d2",
+    "base": "0x4d01943119e4cc7db6de0f012d4a171a678f07d2",
+    "arbitrum-one": "0x4d01943119e4cc7db6de0f012d4a171a678f07d2",
+    "avalanche": "0x4d01943119e4cc7db6de0f012d4a171a678f07d2"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "equinix-xstock",
+   "symbol": "eqixx",
+   "name": "Equinix xStock",
+   "platforms": {
+    "arbitrum-one": "0xbb75cdd39e47a569e66162353544f86bcdfc4416",
+    "binance-smart-chain": "0xbb75cdd39e47a569e66162353544f86bcdfc4416",
+    "ethereum": "0xbb75cdd39e47a569e66162353544f86bcdfc4416",
+    "hyperevm": "0xbb75cdd39e47a569e66162353544f86bcdfc4416",
+    "ink": "0xbb75cdd39e47a569e66162353544f86bcdfc4416",
+    "optimistic-ethereum": "0xbb75cdd39e47a569e66162353544f86bcdfc4416",
+    "solana": "XsBo6pg8N9kk7YnL69NnBBSZBWDkF1gHWjTAXpYuAVo",
+    "the-open-network": "EQAf1NEWNJyczB1VXb45TJnO9ZJ_eze1Z0B_hGmLE9DTZpRP",
+    "x-layer": "0xbb75cdd39e47a569e66162353544f86bcdfc4416",
+    "mantle": "0xbb75cdd39e47a569e66162353544f86bcdfc4416"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

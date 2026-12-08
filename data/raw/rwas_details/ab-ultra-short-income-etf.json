@@ -1,0 +1,29 @@
+{
+ "id": "ab-ultra-short-income-etf",
+ "symbol": "year",
+ "name": "AB Ultra Short Income ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173827/thumb/yearon_160x160.png?1781494689",
+  "small": "https://coin-images.coingecko.com/coins/images/102173827/small/yearon_160x160.png?1781494689",
+  "large": "https://coin-images.coingecko.com/coins/images/102173827/large/yearon_160x160.png?1781494689"
+ },
+ "web_slug": "ab-ultra-short-income-etf",
+ "tokens": [
+  {
+   "id": "ab-ultra-short-income-etf-ondo-tokenized",
+   "symbol": "yearon",
+   "name": "AB Ultra Short Income ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x5f24dd5ddb74bfe2bfe592ad91dba09347031afd",
+    "binance-smart-chain": "0x4277d20430e901092e259ba9cf7164c37077aaf1",
+    "solana": "wxPFbh4dVrTWPGHHbVVeTHH7GK2uQwnTm5C8X3Fondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T05:00:30Z"
+}

@@ -1,0 +1,57 @@
+{
+ "id": "wisdomtree-floating-rate-treasury-fund",
+ "symbol": "usfr",
+ "name": "WisdomTree Floating Rate Treasury Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174919/thumb/dinari-logo-green-with-margin.png?1785402563",
+  "small": "https://coin-images.coingecko.com/coins/images/102174919/small/dinari-logo-green-with-margin.png?1785402563",
+  "large": "https://coin-images.coingecko.com/coins/images/102174919/large/dinari-logo-green-with-margin.png?1785402563"
+ },
+ "web_slug": "wisdomtree-floating-rate-treasury-fund",
+ "tokens": [
+  {
+   "id": "wisdomtree-floating-rate-treasury-fund-dinari-tokenized-etf",
+   "symbol": "usfr",
+   "name": "WisdomTree Floating Rate Treasury Fund (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xaeb0a5d56de94479cda178977570fd9079500527",
+    "base": "0x9f6e2ea64d90f586779ef859ffce18c8fa2fa4f4",
+    "arbitrum-one": "0x9c46e1b70d447b770dbfc8d450543a431af6df3a",
+    "avalanche": "0x549d49baf4c6f4437826e4e472c9dfab5e5cf58e"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wisdomtree-floating-rate-treasury-fund-ondo-tokenized",
+   "symbol": "usfron",
+   "name": "WisdomTree Floating Rate Treasury Fund (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xfb82561a955bf59b9263301126af490d3799e231",
+    "binance-smart-chain": "0xf4fd75764a5c086fb12f822be2ca318b3a362dc3",
+    "solana": "o6U1Sm6Vd7EofMyCrL28mrp2QLzgYGgjveHiEQ5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "wisdomtree-floating-rate-treasury-fund-rstock",
+   "symbol": "rusfr",
+   "name": "WisdomTree Floating Rate Treasury Fund Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x106351f01562bfaf70a749545d39912a32457bea",
+    "morph-l2": "0xd56dce694472f8e027e2bf56bd4cfe6da3d71aae"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "sk-hynix-inc",
+ "symbol": "000660.ks",
+ "name": "SK Hynix",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179054/thumb/skhynixs.png?1791047447",
+  "small": "https://coin-images.coingecko.com/coins/images/102179054/small/skhynixs.png?1791047447",
+  "large": "https://coin-images.coingecko.com/coins/images/102179054/large/skhynixs.png?1791047447"
+ },
+ "web_slug": "sk-hynix-inc",
+ "tokens": [
+  {
+   "id": "sk-hynix-stove-tokenized-stock",
+   "symbol": "skhynixs",
+   "name": "SK Hynix (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x3eda2d84dd4cee7d4cd226e4dbc9744bfb4114e8",
+    "binance-smart-chain": "0x7963058465890e128be95c14c432ae740cbbc31a",
+    "pharos": "0xa3da4e98cd7d02f263e12585a90c3b0dba6859e9"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

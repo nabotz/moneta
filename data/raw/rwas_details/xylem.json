@@ -1,0 +1,62 @@
+{
+ "id": "xylem",
+ "symbol": "xyl",
+ "name": "Xylem",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177814/thumb/finnhub_logo20260911-1-jbzj2l.png?1789120943",
+  "small": "https://coin-images.coingecko.com/coins/images/102177814/small/finnhub_logo20260911-1-jbzj2l.png?1789120943",
+  "large": "https://coin-images.coingecko.com/coins/images/102177814/large/finnhub_logo20260911-1-jbzj2l.png?1789120943"
+ },
+ "web_slug": "xylem",
+ "tokens": [
+  {
+   "id": "xylem-inc-rstock",
+   "symbol": "rxyl",
+   "name": "Xylem Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x49612dfed5d2fa20ea060bf4034ec432999c429b",
+    "morph-l2": "0x4f7d7514b43e54a97eb775c0a494d11108dbf833"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "xylem-xstock",
+   "symbol": "xylx",
+   "name": "Xylem xStock",
+   "platforms": {
+    "arbitrum-one": "0x0ca6992ef0b684ea09d99dae60accfa4a9f794a9",
+    "x-layer": "0x0ca6992ef0b684ea09d99dae60accfa4a9f794a9",
+    "binance-smart-chain": "0x0ca6992ef0b684ea09d99dae60accfa4a9f794a9",
+    "ethereum": "0x0ca6992ef0b684ea09d99dae60accfa4a9f794a9",
+    "hyperevm": "0x0ca6992ef0b684ea09d99dae60accfa4a9f794a9",
+    "ink": "0x0ca6992ef0b684ea09d99dae60accfa4a9f794a9",
+    "optimistic-ethereum": "0x0ca6992ef0b684ea09d99dae60accfa4a9f794a9",
+    "solana": "XsqFzD9CqfpnmTiFH631bcvQcDReVTMFZMSjk5aXQZL",
+    "the-open-network": "EQAINCyv5s-vhZpn6sX5yzVdI2tHHByG_dbApXYd44whqfD3",
+    "mantle": "0x0ca6992ef0b684ea09d99dae60accfa4a9f794a9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "xylem-stove-tokenized-stock",
+   "symbol": "xyls",
+   "name": "Xylem (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xf1ca62f5db3e4b718861a9b9a8918879d9b8a911",
+    "binance-smart-chain": "0x38d659b47a55ba13977f8a2ff11079df306369fb"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:00Z"
+}

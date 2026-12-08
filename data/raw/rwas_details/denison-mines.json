@@ -1,0 +1,42 @@
+{
+ "id": "denison-mines",
+ "symbol": "dnn",
+ "name": "Denison Mines",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71420/thumb/dnnon_160x160.png?1767881289",
+  "small": "https://coin-images.coingecko.com/coins/images/71420/small/dnnon_160x160.png?1767881289",
+  "large": "https://coin-images.coingecko.com/coins/images/71420/large/dnnon_160x160.png?1767881289"
+ },
+ "web_slug": "denison-mines",
+ "tokens": [
+  {
+   "id": "denison-mines-ondo-tokenized-stocks",
+   "symbol": "dnnon",
+   "name": "Denison Mines (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x7aa59a63d1d0c435a08bc96e11bef2e95ab66c40",
+    "binance-smart-chain": "0x70bd780076e25d087ed9c35f4e4a540522abe8cf",
+    "solana": "12J2LD3tuLfdiVKnWZMHRMrbnXDY9rM4yqVLUa5yondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "denison-mines-rstock",
+   "symbol": "rdnn",
+   "name": "Denison Mines Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdf18562db7fe99a71c98022c593fcf797d2d3244",
+    "morph-l2": "0xe9c3e2e89085915c5a2905cd1042606fd20b80d6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

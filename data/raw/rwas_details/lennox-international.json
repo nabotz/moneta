@@ -1,0 +1,49 @@
+{
+ "id": "lennox-international",
+ "symbol": "lii",
+ "name": "Lennox International",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177884/thumb/finnhub_logo20260911-1-dj5cxi.png?1789121158",
+  "small": "https://coin-images.coingecko.com/coins/images/102177884/small/finnhub_logo20260911-1-dj5cxi.png?1789121158",
+  "large": "https://coin-images.coingecko.com/coins/images/102177884/large/finnhub_logo20260911-1-dj5cxi.png?1789121158"
+ },
+ "web_slug": "lennox-international",
+ "tokens": [
+  {
+   "id": "lennox-international-inc-rstock",
+   "symbol": "rlii",
+   "name": "Lennox International Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc1078deff4dd8a9a9d1d94593147e956df781a21",
+    "morph-l2": "0x6619b3acae4b8ffed3c6f6207a28c33097282451"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "lennox-international-xstock",
+   "symbol": "liix",
+   "name": "Lennox International xStock",
+   "platforms": {
+    "arbitrum-one": "0xfb7cbf1ec71e07f9eb2566b8cb3bc43a528f18f1",
+    "binance-smart-chain": "0xfb7cbf1ec71e07f9eb2566b8cb3bc43a528f18f1",
+    "ethereum": "0xfb7cbf1ec71e07f9eb2566b8cb3bc43a528f18f1",
+    "hyperevm": "0xfb7cbf1ec71e07f9eb2566b8cb3bc43a528f18f1",
+    "ink": "0xfb7cbf1ec71e07f9eb2566b8cb3bc43a528f18f1",
+    "optimistic-ethereum": "0xfb7cbf1ec71e07f9eb2566b8cb3bc43a528f18f1",
+    "solana": "Xs4MEQwg4mtEjAbtBzKsmrDccxX64Y4emF2yJptPJ3q",
+    "the-open-network": "EQAsdOBtQwTv9zZ5okCCHproavovz4X0DFPlUqL0-3jH-YUU",
+    "x-layer": "0xfb7cbf1ec71e07f9eb2566b8cb3bc43a528f18f1",
+    "mantle": "0xfb7cbf1ec71e07f9eb2566b8cb3bc43a528f18f1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-14T14:52:10Z"
+}

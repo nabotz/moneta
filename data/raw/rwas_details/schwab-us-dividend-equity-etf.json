@@ -1,0 +1,39 @@
+{
+ "id": "schwab-us-dividend-equity-etf",
+ "symbol": "schd",
+ "name": "Schwab US Dividend Equity ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177547/thumb/086f2c3a158b37e4b7dd45419e0ee49e.png?1789118278",
+  "small": "https://coin-images.coingecko.com/coins/images/102177547/small/086f2c3a158b37e4b7dd45419e0ee49e.png?1789118278",
+  "large": "https://coin-images.coingecko.com/coins/images/102177547/large/086f2c3a158b37e4b7dd45419e0ee49e.png?1789118278"
+ },
+ "web_slug": "schwab-us-dividend-equity-etf",
+ "tokens": [
+  {
+   "id": "schwab-us-dividend-equity-etf-rstock",
+   "symbol": "rschd",
+   "name": "Schwab US Dividend Equity ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4bd0a505c071f9268f0e7db6ec54a7cdb8807c3d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "schwab-us-dividend-equity-etf-robinhood-token",
+   "symbol": "schd",
+   "name": "Schwab US Dividend Equity ETF • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xd63abb2c13d7a8421a8017a712802053568e3c1d"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

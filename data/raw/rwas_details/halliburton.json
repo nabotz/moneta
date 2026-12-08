@@ -1,0 +1,75 @@
+{
+ "id": "halliburton",
+ "symbol": "hal",
+ "name": "Halliburton",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173901/thumb/halon_160x160.png?1781494466",
+  "small": "https://coin-images.coingecko.com/coins/images/102173901/small/halon_160x160.png?1781494466",
+  "large": "https://coin-images.coingecko.com/coins/images/102173901/large/halon_160x160.png?1781494466"
+ },
+ "web_slug": "halliburton",
+ "tokens": [
+  {
+   "id": "halliburton-ondo-tokenized",
+   "symbol": "halon",
+   "name": "Halliburton (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x596b790ccee1032f6658ac2c78a119cce69727fc",
+    "binance-smart-chain": "0x7a18bb5fd6ba6343180afdcf6dc406ef17f7fc04",
+    "solana": "iFcwEB2LfeYLWKgZ2vogEzC5dP7s7xbhVX81XFwondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "halliburton-rstock",
+   "symbol": "rhal",
+   "name": "Halliburton Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xddd269151ca405238cb359321ec5cf8e3f1a53bb"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "halliburton-xstock",
+   "symbol": "halx",
+   "name": "Halliburton xStock",
+   "platforms": {
+    "arbitrum-one": "0x371c1bfc134e750fe349000aeddf4086c2227ab1",
+    "binance-smart-chain": "0x371c1bfc134e750fe349000aeddf4086c2227ab1",
+    "ethereum": "0x371c1bfc134e750fe349000aeddf4086c2227ab1",
+    "hyperevm": "0x371c1bfc134e750fe349000aeddf4086c2227ab1",
+    "ink": "0x371c1bfc134e750fe349000aeddf4086c2227ab1",
+    "optimistic-ethereum": "0x371c1bfc134e750fe349000aeddf4086c2227ab1",
+    "solana": "XsYq2q3UxkwdHmhxJf5wbuXfDWuy5mYP5xsDBVEDK8Q",
+    "the-open-network": "EQD-G0JD7DIXozZjuNhcpq71Iy77Oyknoba12NTOcDfcpa2z",
+    "x-layer": "0x371c1bfc134e750fe349000aeddf4086c2227ab1",
+    "mantle": "0x371c1bfc134e750fe349000aeddf4086c2227ab1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "halliburton-stove-tokenized-stock",
+   "symbol": "hals",
+   "name": "Halliburton (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x099ad5296629b3f5de51c45509603cb28ec7df68",
+    "binance-smart-chain": "0x5152b2d21a4223b31353db7bab7430605d7c49e4"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T13:33:50Z"
+}

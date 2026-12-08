@@ -1,0 +1,90 @@
+{
+ "id": "caterpillar",
+ "symbol": "cat",
+ "name": "Caterpillar",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175006/thumb/dinari-logo-green-with-margin.png?1785402871",
+  "small": "https://coin-images.coingecko.com/coins/images/102175006/small/dinari-logo-green-with-margin.png?1785402871",
+  "large": "https://coin-images.coingecko.com/coins/images/102175006/large/dinari-logo-green-with-margin.png?1785402871"
+ },
+ "web_slug": "caterpillar",
+ "tokens": [
+  {
+   "id": "caterpillar-dinari-tokenized-stock",
+   "symbol": "cat",
+   "name": "Caterpillar (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4cfba646ca9c05ad653fea94d485d15cfc449b2d",
+    "base": "0x903ce8c6196a78e5b6df62897a864951e71b6b34",
+    "arbitrum-one": "0xe649980d1b911756f217e4b61de76a7d2a3b108a",
+    "avalanche": "0x757d6e9b133655e797246d0fe6b83dffbbc7e0cd"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "caterpillar-ondo-tokenized-stock",
+   "symbol": "caton",
+   "name": "Caterpillar (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf719b02079e0faa5450392da2d3e11a1e5b0eadb",
+    "binance-smart-chain": "0x274b0cb6db9473245a31cdea9b789786f4108e4b",
+    "solana": "AErxJJxGbc9cZzZoZepN62BNfg5RXns8tmEc3Zpondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "caterpillar-xstock",
+   "symbol": "catx",
+   "name": "Caterpillar xStock",
+   "platforms": {
+    "arbitrum-one": "0x54d883064b634390c30b780d0cad761be8bfaae9",
+    "binance-smart-chain": "0x54d883064b634390c30b780d0cad761be8bfaae9",
+    "ethereum": "0x54d883064b634390c30b780d0cad761be8bfaae9",
+    "hyperevm": "0x54d883064b634390c30b780d0cad761be8bfaae9",
+    "ink": "0x54d883064b634390c30b780d0cad761be8bfaae9",
+    "optimistic-ethereum": "0x54d883064b634390c30b780d0cad761be8bfaae9",
+    "solana": "XsRvd1meWQ9kW1SrZPa1jokQqmBoPWWjd6wGTgdp5E6",
+    "the-open-network": "EQCSfdSYtoYoZw5xBBJy-ofik_gfXz-I5kTgM3aZZAp0mZtI",
+    "x-layer": "0x54d883064b634390c30b780d0cad761be8bfaae9",
+    "mantle": "0x54d883064b634390c30b780d0cad761be8bfaae9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "cat-rstock",
+   "symbol": "rcat",
+   "name": "Caterpillar Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x95a5a56ee02baf4b8b6a5c041f89913a7cf80f5c",
+    "morph-l2": "0x216b494f10ad97e8d9e710f954084663308cfa50"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "caterpillar-inc-coinbase-tokenized-stock",
+   "symbol": "catc",
+   "name": "Caterpillar Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000005de7f2e0aca219c070"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

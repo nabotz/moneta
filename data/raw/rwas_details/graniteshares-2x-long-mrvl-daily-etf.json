@@ -1,0 +1,61 @@
+{
+ "id": "graniteshares-2x-long-mrvl-daily-etf",
+ "symbol": "mvll",
+ "name": "GraniteShares 2X Long MRVL Daily ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174763/thumb/MVLLB.png?1784796608",
+  "small": "https://coin-images.coingecko.com/coins/images/102174763/small/MVLLB.png?1784796608",
+  "large": "https://coin-images.coingecko.com/coins/images/102174763/large/MVLLB.png?1784796608"
+ },
+ "web_slug": "graniteshares-2x-long-mrvl-daily-etf",
+ "tokens": [
+  {
+   "id": "graniteshares-2x-long-mrvl-etf-bstocks-tokenized-stock",
+   "symbol": "mvllb",
+   "name": "GraniteShares 2X Long MRVL ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x7c26a12f20507e2cee22ceebed9e88fda47f866c"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "graniteshares-2x-long-mrvl-daily-etf-rstock",
+   "symbol": "rmvll",
+   "name": "GraniteShares 2X Long MRVL Daily ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x63d88d4185a81640cad80194fb5a8c975b0f43f6",
+    "morph-l2": "0x5f34ce02a1c6bc336dc1868b87e84520c5ede458"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "marvell-2x-long-etf-xstock",
+   "symbol": "mvllx",
+   "name": "Marvell 2x Long ETF xStock",
+   "platforms": {
+    "arbitrum-one": "0xd4272b4d50ffed57da20c02ab6d3ea3324bdcae2",
+    "binance-smart-chain": "0xd4272b4d50ffed57da20c02ab6d3ea3324bdcae2",
+    "ethereum": "0xd4272b4d50ffed57da20c02ab6d3ea3324bdcae2",
+    "hyperevm": "0xd4272b4d50ffed57da20c02ab6d3ea3324bdcae2",
+    "ink": "0xd4272b4d50ffed57da20c02ab6d3ea3324bdcae2",
+    "mantle": "0xd4272b4d50ffed57da20c02ab6d3ea3324bdcae2",
+    "optimistic-ethereum": "0xd4272b4d50ffed57da20c02ab6d3ea3324bdcae2",
+    "solana": "XsVEdRV17tPdXHamAi6TVFjyeSRHnCjdY5GXqAaevuk",
+    "the-open-network": "EQBvgCEeke-LdQjatFwmfmOr2WQnOHsVl4kgrqsCcI3JoMZe",
+    "x-layer": "0xd4272b4d50ffed57da20c02ab6d3ea3324bdcae2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

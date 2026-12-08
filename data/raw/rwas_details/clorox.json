@@ -1,0 +1,49 @@
+{
+ "id": "clorox",
+ "symbol": "clx",
+ "name": "Clorox",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178102/thumb/finnhub_logo20260911-1-vrswgt.png?1789121833",
+  "small": "https://coin-images.coingecko.com/coins/images/102178102/small/finnhub_logo20260911-1-vrswgt.png?1789121833",
+  "large": "https://coin-images.coingecko.com/coins/images/102178102/large/finnhub_logo20260911-1-vrswgt.png?1789121833"
+ },
+ "web_slug": "clorox",
+ "tokens": [
+  {
+   "id": "the-clorox-company-rstock",
+   "symbol": "rclx",
+   "name": "Clorox Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9a7e696502332654a6895727346beef20f4d2d26",
+    "morph-l2": "0x2210714fa3db805816b073dcbf0a58ba2c0aefad"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "clorox-xstock",
+   "symbol": "clxx",
+   "name": "Clorox xStock",
+   "platforms": {
+    "arbitrum-one": "0x8e38da2ed94e3779da83075d8c73ea98fbf934f4",
+    "binance-smart-chain": "0x8e38da2ed94e3779da83075d8c73ea98fbf934f4",
+    "ethereum": "0x8e38da2ed94e3779da83075d8c73ea98fbf934f4",
+    "hyperevm": "0x8e38da2ed94e3779da83075d8c73ea98fbf934f4",
+    "ink": "0x8e38da2ed94e3779da83075d8c73ea98fbf934f4",
+    "optimistic-ethereum": "0x8e38da2ed94e3779da83075d8c73ea98fbf934f4",
+    "solana": "XshmkFbMrRMtVb2HoJw1nc9jGMKNjTWcutT86YpMbKi",
+    "the-open-network": "EQADc-YiPoQBer7bt9wJnR46ElrcA1ToHpF-6R7pm-Tf1QwV",
+    "x-layer": "0x8e38da2ed94e3779da83075d8c73ea98fbf934f4",
+    "mantle": "0x8e38da2ed94e3779da83075d8c73ea98fbf934f4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-02T19:03:20Z"
+}

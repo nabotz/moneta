@@ -1,0 +1,48 @@
+{
+ "id": "waters",
+ "symbol": "wat",
+ "name": "Waters",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177606/thumb/6ba3490579c6f8c8c141011c2890e791.png?1789118464",
+  "small": "https://coin-images.coingecko.com/coins/images/102177606/small/6ba3490579c6f8c8c141011c2890e791.png?1789118464",
+  "large": "https://coin-images.coingecko.com/coins/images/102177606/large/6ba3490579c6f8c8c141011c2890e791.png?1789118464"
+ },
+ "web_slug": "waters",
+ "tokens": [
+  {
+   "id": "waters-rstock",
+   "symbol": "rwat",
+   "name": "Waters Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2e84841f2cf726669fd295cbdf7b333c24e029e9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "waters-xstock",
+   "symbol": "watx",
+   "name": "Waters xStock",
+   "platforms": {
+    "arbitrum-one": "0x72b203cfdbcb3e54b03a98d854296b659d9c0776",
+    "binance-smart-chain": "0x72b203cfdbcb3e54b03a98d854296b659d9c0776",
+    "ethereum": "0x72b203cfdbcb3e54b03a98d854296b659d9c0776",
+    "hyperevm": "0x72b203cfdbcb3e54b03a98d854296b659d9c0776",
+    "ink": "0x72b203cfdbcb3e54b03a98d854296b659d9c0776",
+    "optimistic-ethereum": "0x72b203cfdbcb3e54b03a98d854296b659d9c0776",
+    "solana": "XsGmxpiwpg9oBuRoyczLkXs7j82v9Rb4BTHwTkvXnNA",
+    "the-open-network": "EQCNOjFqI6HwHcRZrElba2P1gG74LXYRX5wcwj63KSMBVS4I",
+    "x-layer": "0x72b203cfdbcb3e54b03a98d854296b659d9c0776",
+    "mantle": "0x72b203cfdbcb3e54b03a98d854296b659d9c0776"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T14:38:30Z"
+}

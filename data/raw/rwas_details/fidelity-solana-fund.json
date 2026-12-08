@@ -1,0 +1,42 @@
+{
+ "id": "fidelity-solana-fund",
+ "symbol": "fsol",
+ "name": "Fidelity Solana Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172487/thumb/fsolon_160x160.png?1773507075",
+  "small": "https://coin-images.coingecko.com/coins/images/102172487/small/fsolon_160x160.png?1773507075",
+  "large": "https://coin-images.coingecko.com/coins/images/102172487/large/fsolon_160x160.png?1773507075"
+ },
+ "web_slug": "fidelity-solana-fund",
+ "tokens": [
+  {
+   "id": "fidelity-solana-fund-ondo-tokenized",
+   "symbol": "fsolon",
+   "name": "Fidelity Solana Fund (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x224b381cfae8ccaf2e4d32d827467c2331ce04be",
+    "binance-smart-chain": "0x54b92fd77229269ff6484942c123cca72f2d6fec",
+    "solana": "BJhPr9SM7uZTZXHeSLYmUk7CjGQq1esFkVxPF5tondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "fidelity-solana-fund-etf-rstock",
+   "symbol": "rfsol",
+   "name": "Fidelity Solana Fund Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9229876cac7046bc9f34d74d3df88a04c125debd",
+    "morph-l2": "0xfb6159c8861e2adac5dab7e63b2c6db28fd79c6a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T14:07:20Z"
+}

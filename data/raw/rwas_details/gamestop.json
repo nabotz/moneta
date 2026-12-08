@@ -1,0 +1,138 @@
+{
+ "id": "gamestop",
+ "symbol": "gme",
+ "name": "GameStop",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175530/thumb/gamestop_bstock.png?1786614133",
+  "small": "https://coin-images.coingecko.com/coins/images/102175530/small/gamestop_bstock.png?1786614133",
+  "large": "https://coin-images.coingecko.com/coins/images/102175530/large/gamestop_bstock.png?1786614133"
+ },
+ "web_slug": "gamestop",
+ "tokens": [
+  {
+   "id": "gamestop-bstocks-tokenized-stock",
+   "symbol": "gmeb",
+   "name": "GameStop (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x46ceefda28dd7207059ed19b0acdc026955bb15c"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "gamestop-robinhood-tokenized-stock",
+   "symbol": "gme",
+   "name": "GameStop • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x1b0e319c6a659f002271b69db8a7df2f911c153e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "gamestop-xstock",
+   "symbol": "gmex",
+   "name": "Gamestop xStock",
+   "platforms": {
+    "arbitrum-one": "0xe5f6d3b2405abdfe6f660e63202b25d23763160d",
+    "binance-smart-chain": "0xe5f6d3b2405abdfe6f660e63202b25d23763160d",
+    "ethereum": "0xe5f6d3b2405abdfe6f660e63202b25d23763160d",
+    "solana": "Xsf9mBktVB9BSU5kf4nHxPq5hCBJ2j2ui3ecFGxPRGc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "gamestop-ondo-tokenized-stock",
+   "symbol": "gmeon",
+   "name": "GameStop (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x71d24baeb0a033ec5f90ff65c4210545af378d97",
+    "binance-smart-chain": "0xdabb9aff4cf02f26d2014e4ca9f94ac6fe6572a3",
+    "solana": "aznKt8v32CwYMEcTcB4bGTv8DXWStCpHrcCtyy7ondo",
+    "robinhood": "0xb094d0d3221d7f7a9f14b0f78c34cd38d7acf6f2"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "gamestop-corp-coinbase-tokenized-stock",
+   "symbol": "gmec",
+   "name": "GameStop Corp. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000007790ed6e48e06ed935"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "gamestop-rstock",
+   "symbol": "rgme",
+   "name": "GameStop Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9eae13a89c01b035c0897b4525e8a1a2e3b780e4",
+    "morph-l2": "0x444c8672b00fd1da2c135552a1ae06923424f5cc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "gamestop-dinari-tokenized-stock",
+   "symbol": "gme",
+   "name": "GameStop (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x7fb5da212239593f4bf544fbe2ec70ce91f0afdb",
+    "base": "0x2bb9282552228734cca01a1671605122258e276a",
+    "arbitrum-one": "0xb415998a7bb6f11dc589e0eb20adf586ba32f12a",
+    "avalanche": "0x187da07e0d34244f24150c3554dbb8f72d992127"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "gamestop-astock",
+   "symbol": "agme",
+   "name": "GameStop aStock",
+   "platforms": {
+    "arbitrum-one": "0x8e18ac2b7ebdd781e7a15c333f3b80eed8de4a27",
+    "monad": "0x8e18ac2b7ebdd781e7a15c333f3b80eed8de4a27",
+    "ethereum": "0x8e18ac2b7ebdd781e7a15c333f3b80eed8de4a27",
+    "base": "0x8e18ac2b7ebdd781e7a15c333f3b80eed8de4a27",
+    "robinhood": "0x8e18ac2b7ebdd781e7a15c333f3b80eed8de4a27",
+    "binance-smart-chain": "0x8e18ac2b7ebdd781e7a15c333f3b80eed8de4a27"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "wrapped-gamestop-xstock",
+   "symbol": "wgmex",
+   "name": "Wrapped Gamestop xStock",
+   "platforms": {
+    "arbitrum-one": "0xb2f6ed0ed3eeb22bef7a648794ffc19b8af3761c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

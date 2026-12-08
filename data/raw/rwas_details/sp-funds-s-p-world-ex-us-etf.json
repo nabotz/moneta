@@ -1,0 +1,30 @@
+{
+ "id": "sp-funds-s-p-world-ex-us-etf",
+ "symbol": "spwo",
+ "name": "SP Funds S&P World (ex-US) ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174973/thumb/dinari-logo-green-with-margin.png?1785402755",
+  "small": "https://coin-images.coingecko.com/coins/images/102174973/small/dinari-logo-green-with-margin.png?1785402755",
+  "large": "https://coin-images.coingecko.com/coins/images/102174973/large/dinari-logo-green-with-margin.png?1785402755"
+ },
+ "web_slug": "sp-funds-s-p-world-ex-us-etf",
+ "tokens": [
+  {
+   "id": "sp-funds-s-p-world-ex-us-etf-dinari-tokenized-etf",
+   "symbol": "spwo",
+   "name": "SP Funds S&P World (ex-US) ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xfae8f97cafea5133159992e83a4b30e1aae88328",
+    "base": "0x1bc7cd640fba3d157f152665b7bf5cbe4a50d26a",
+    "arbitrum-one": "0xccf43c38fe53c633425e14f6aba50a98e5ab1408",
+    "avalanche": "0xe47cb8683620773f0316c09f805dcfc1145793e8"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T20:00:50Z"
+}

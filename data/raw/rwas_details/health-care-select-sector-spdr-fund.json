@@ -1,0 +1,27 @@
+{
+ "id": "health-care-select-sector-spdr-fund",
+ "symbol": "xlv",
+ "name": "Health Care Select Sector SPDR Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177603/thumb/699f356fe118de11b541c39c32b9bdb4.png?1789118455",
+  "small": "https://coin-images.coingecko.com/coins/images/102177603/small/699f356fe118de11b541c39c32b9bdb4.png?1789118455",
+  "large": "https://coin-images.coingecko.com/coins/images/102177603/large/699f356fe118de11b541c39c32b9bdb4.png?1789118455"
+ },
+ "web_slug": "health-care-select-sector-spdr-fund",
+ "tokens": [
+  {
+   "id": "health-care-select-sector-spdr-fund-rstock",
+   "symbol": "rxlv",
+   "name": "Health Care Select Sector SPDR Fund Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xda69cb94869f5a246cb7ef7eb239ca4cb6b9e893"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

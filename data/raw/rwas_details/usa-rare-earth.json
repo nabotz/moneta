@@ -1,0 +1,85 @@
+{
+ "id": "usa-rare-earth",
+ "symbol": "usar",
+ "name": "USA Rare Earth",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175309/thumb/USARB.png?1786084833",
+  "small": "https://coin-images.coingecko.com/coins/images/102175309/small/USARB.png?1786084833",
+  "large": "https://coin-images.coingecko.com/coins/images/102175309/large/USARB.png?1786084833"
+ },
+ "web_slug": "usa-rare-earth",
+ "tokens": [
+  {
+   "id": "usa-rare-earth-bstocks-tokenized-stock",
+   "symbol": "usarb",
+   "name": "USA Rare Earth (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xcd345d4450e04cdef422a60b97d9265d24e0bcee"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "usa-rare-earth-robinhood-tokenized-stock",
+   "symbol": "usar",
+   "name": "USA Rare Earth • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xd917b029c761d264c6a312bbbcda868658ef86a6"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "usa-rare-earth-ondo-tokenized",
+   "symbol": "usaron",
+   "name": "USA Rare Earth (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xe2c149fa719d43912bfe584c71c9a6a018a5e916",
+    "binance-smart-chain": "0x2206e07410a8fe9ef595e7184b2e9d160fdb7211",
+    "solana": "aA1dRckexLmQyppFoWmjKDFjrNFUsZeGzZ7L5xpondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "usa-rare-earth-rstock",
+   "symbol": "rusar",
+   "name": "USA Rare Earth Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x09a0730a63ac8a16a257700a9b7d8a7d50ca0e69",
+    "morph-l2": "0xccd6e0250bbe06be34ebda190d8fc23695c51737"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "usa-rare-earth-inc-xstock",
+   "symbol": "usarx",
+   "name": "USA Rare Earth Inc. xStock",
+   "platforms": {
+    "binance-smart-chain": "0x6ee270d24b593f85863e95b6a7dd916a5957719f",
+    "ethereum": "0x6ee270d24b593f85863e95b6a7dd916a5957719f",
+    "ink": "0x6ee270d24b593f85863e95b6a7dd916a5957719f",
+    "optimistic-ethereum": "0x6ee270d24b593f85863e95b6a7dd916a5957719f",
+    "solana": "XsJJneENiaBPqqcdK1gMsfwi9cbw111azigzRYHoctX",
+    "the-open-network": "EQAPX5FuQVI2iFni4m4vL3l4_8mObBCPJHscQFc_j1bGop99",
+    "x-layer": "0x6ee270d24b593f85863e95b6a7dd916a5957719f",
+    "mantle": "0x6ee270d24b593f85863e95b6a7dd916a5957719f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

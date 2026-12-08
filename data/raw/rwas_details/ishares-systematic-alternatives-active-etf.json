@@ -1,0 +1,29 @@
+{
+ "id": "ishares-systematic-alternatives-active-etf",
+ "symbol": "ialt",
+ "name": "iShares Systematic Alternatives Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173890/thumb/ialton_160x160.png?1781494435",
+  "small": "https://coin-images.coingecko.com/coins/images/102173890/small/ialton_160x160.png?1781494435",
+  "large": "https://coin-images.coingecko.com/coins/images/102173890/large/ialton_160x160.png?1781494435"
+ },
+ "web_slug": "ishares-systematic-alternatives-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-systematic-alternatives-active-etf-ondo-tokenized",
+   "symbol": "ialton",
+   "name": "iShares Systematic Alternatives Active ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x9ed446b5cc93803291bfda5346a5b634a93a500c",
+    "binance-smart-chain": "0x879fc0d8dfdb13b4af3513d9838f82c4df8f57e8",
+    "solana": "gfKuBLive7Q35MYgxPgNx7qx524zQJ9RiDZJFZoondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

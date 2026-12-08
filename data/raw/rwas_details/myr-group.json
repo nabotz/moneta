@@ -1,0 +1,29 @@
+{
+ "id": "myr-group",
+ "symbol": "myrg",
+ "name": "MYR Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173777/thumb/myrgon_160x160.png?1781494273",
+  "small": "https://coin-images.coingecko.com/coins/images/102173777/small/myrgon_160x160.png?1781494273",
+  "large": "https://coin-images.coingecko.com/coins/images/102173777/large/myrgon_160x160.png?1781494273"
+ },
+ "web_slug": "myr-group",
+ "tokens": [
+  {
+   "id": "myr-group-ondo-tokenized",
+   "symbol": "myrgon",
+   "name": "MYR Group (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1db23e5c0da6b960d0cf3d9939cbf50a2514bfc2",
+    "binance-smart-chain": "0x93b83111c54aa3993b2de5fccd4c70b26c522d5d",
+    "solana": "auLvQAhUzPuy2SQBSq2T6AofPGNkR4nZ83P8pjuondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T05:00:20Z"
+}

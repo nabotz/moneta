@@ -1,0 +1,69 @@
+{
+ "id": "gemini-space-station",
+ "symbol": "gemi",
+ "name": "Gemini Space Station",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177287/thumb/GEMI.png?1789117420",
+  "small": "https://coin-images.coingecko.com/coins/images/102177287/small/GEMI.png?1789117420",
+  "large": "https://coin-images.coingecko.com/coins/images/102177287/large/GEMI.png?1789117420"
+ },
+ "web_slug": "gemini-space-station",
+ "tokens": [
+  {
+   "id": "gemini-space-station-rstock",
+   "symbol": "rgemi",
+   "name": "Gemini Space Station Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3ab2c738d30b76db1c29f2824f537e742fa8da23",
+    "morph-l2": "0x479cc51437a975d9908090af044fc2ce61a03744"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "gemini-space-station-ondo-tokenized-stock",
+   "symbol": "gemion",
+   "name": "Gemini Space Station (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xb51db25c920c16f2865c37011c3eec91db946b07",
+    "binance-smart-chain": "0x817942d5de16092656568e9f67f54ccb462f8989",
+    "solana": "NrTdGMA3ujUvWXkwXyZKnhoByb32KTjRh5Vo47yondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "gemini-space-station-dinari-tokenized-stock",
+   "symbol": "gemi",
+   "name": "Gemini Space Station (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xb6d5d730f447bf4cccb7894b67e2140acf9f35c7",
+    "base": "0xb6d5d730f447bf4cccb7894b67e2140acf9f35c7",
+    "arbitrum-one": "0xf0741fd7d7b55fdaf2cdcde5e13d09e2d1f18487",
+    "avalanche": "0xb6d5d730f447bf4cccb7894b67e2140acf9f35c7"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "gemini-space-station-inc-coinbase-tokenized-stock",
+   "symbol": "gemic",
+   "name": "Gemini Space Station, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000009c52748e1d1cbd5fd6"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

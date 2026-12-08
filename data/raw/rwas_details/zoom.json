@@ -1,0 +1,84 @@
+{
+ "id": "zoom",
+ "symbol": "zm",
+ "name": "Zoom",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178978/thumb/bstocks_zmb_64.jpg?1790819933",
+  "small": "https://coin-images.coingecko.com/coins/images/102178978/small/bstocks_zmb_64.jpg?1790819933",
+  "large": "https://coin-images.coingecko.com/coins/images/102178978/large/bstocks_zmb_64.jpg?1790819933"
+ },
+ "web_slug": "zoom",
+ "tokens": [
+  {
+   "id": "zoom-bstocks-tokenized-stock",
+   "symbol": "zmb",
+   "name": "Zoom (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xf4ddb292fe88e476eddd9869d386705e6bfab7a2"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "zoom-robinhood-tokenized-stock",
+   "symbol": "zm",
+   "name": "Zoom • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x44c4f142009036cf477ed2d09932051843137cf1"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "zoom-communications-rstock",
+   "symbol": "rzm",
+   "name": "Zoom Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9207af15921f8bcffde1ffa3f8aaadb39a18a209"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "zoom-communications-xstock",
+   "symbol": "zmx",
+   "name": "Zoom Communications xStock",
+   "platforms": {
+    "arbitrum-one": "0x979ce3d15b845e7471a667338b7122e12ab66b52",
+    "mantle": "0x979ce3d15b845e7471a667338b7122e12ab66b52",
+    "binance-smart-chain": "0x979ce3d15b845e7471a667338b7122e12ab66b52",
+    "ethereum": "0x979ce3d15b845e7471a667338b7122e12ab66b52",
+    "hyperevm": "0x979ce3d15b845e7471a667338b7122e12ab66b52",
+    "ink": "0x979ce3d15b845e7471a667338b7122e12ab66b52",
+    "optimistic-ethereum": "0x979ce3d15b845e7471a667338b7122e12ab66b52",
+    "solana": "XsgDPEr2Zk1YkWnw1Mm77APoZpeTj8BQZeGSMVtBZGd",
+    "the-open-network": "EQBJmUJwyOdcZxSS_CBsKjnNuA-QysqgIaOmmbXw9rQCmngk",
+    "x-layer": "0x979ce3d15b845e7471a667338b7122e12ab66b52"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "zoom-communications-inc-coinbase-tokenized-stock",
+   "symbol": "zmc",
+   "name": "Zoom Communications, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000000e63b7b0b6bc5b9213"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

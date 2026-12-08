@@ -1,0 +1,28 @@
+{
+ "id": "pan-american-silver-corp",
+ "symbol": "paas",
+ "name": "Pan American Silver Corp.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177899/thumb/finnhub_logo20260911-1-98bz4k.png?1789121204",
+  "small": "https://coin-images.coingecko.com/coins/images/102177899/small/finnhub_logo20260911-1-98bz4k.png?1789121204",
+  "large": "https://coin-images.coingecko.com/coins/images/102177899/large/finnhub_logo20260911-1-98bz4k.png?1789121204"
+ },
+ "web_slug": "pan-american-silver-corp",
+ "tokens": [
+  {
+   "id": "pan-american-silver-corp-rstock",
+   "symbol": "rpaas",
+   "name": "Pan American Silver Corp. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x145df5514ee4a024e64075248a7f393069a9bebb",
+    "morph-l2": "0x2f2038e8e7a1f1cfecc43d002c7f0d493392feff"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

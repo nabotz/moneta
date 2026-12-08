@@ -1,0 +1,29 @@
+{
+ "id": "breakwave-tanker-shipping-etf",
+ "symbol": "bwet",
+ "name": "Breakwave Tanker Shipping ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173815/thumb/bweton_160x160.png?1781494553",
+  "small": "https://coin-images.coingecko.com/coins/images/102173815/small/bweton_160x160.png?1781494553",
+  "large": "https://coin-images.coingecko.com/coins/images/102173815/large/bweton_160x160.png?1781494553"
+ },
+ "web_slug": "breakwave-tanker-shipping-etf",
+ "tokens": [
+  {
+   "id": "breakwave-tanker-shipping-etf-ondo-tokenized",
+   "symbol": "bweton",
+   "name": "Breakwave Tanker Shipping ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xeca55ac71f83931b7e074228aebc9104f13d8c02",
+    "binance-smart-chain": "0x472f46c5d7409c82234701eff7d4dda4c28b5a93",
+    "solana": "m7mWfvhyPikY3esNwTk8U1JRbcBijmzHgqiqx3xondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T18:53:10Z"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "us-natural-gas-fund",
+ "symbol": "ung",
+ "name": "US Natural Gas Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172447/thumb/ungon_160x160.png?1773420007",
+  "small": "https://coin-images.coingecko.com/coins/images/102172447/small/ungon_160x160.png?1773420007",
+  "large": "https://coin-images.coingecko.com/coins/images/102172447/large/ungon_160x160.png?1773420007"
+ },
+ "web_slug": "us-natural-gas-fund",
+ "tokens": [
+  {
+   "id": "us-natural-gas-fund-ondo-tokenized",
+   "symbol": "ungon",
+   "name": "US Natural Gas Fund (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x7c488cfc874ca9f34e7bdbd0410c27ce6d6af5f9",
+    "binance-smart-chain": "0xa5351c9bf08055e03642b6b8649a0f7e895501bf",
+    "solana": "Es2ipHL7qXBcLmZ4N7LP9PHBHaWaTMTAkxDwGGjondo",
+    "hyperevm": "0x2c81466c9b144e3b6e9d6e8858bc0973a953fb0a"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "united-states-natural-gas-rstock",
+   "symbol": "rung",
+   "name": "US Natural Gas Fund Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7af1fc5b4cedb33afbdd254e84a9304df68ab546",
+    "morph-l2": "0x4224d4ffb805091f024d11122a60b193cd29ee19"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

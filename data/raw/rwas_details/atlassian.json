@@ -1,0 +1,73 @@
+{
+ "id": "atlassian",
+ "symbol": "team",
+ "name": "Atlassian",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177150/thumb/e2ff870bfd78537565ad863c6281f7aa.png?1789116986",
+  "small": "https://coin-images.coingecko.com/coins/images/102177150/small/e2ff870bfd78537565ad863c6281f7aa.png?1789116986",
+  "large": "https://coin-images.coingecko.com/coins/images/102177150/large/e2ff870bfd78537565ad863c6281f7aa.png?1789116986"
+ },
+ "web_slug": "atlassian",
+ "tokens": [
+  {
+   "id": "atlassian-rstock",
+   "symbol": "rteam",
+   "name": "Atlassian Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe4daefbde7361c57d9f26e0a915707fdfc2cf096",
+    "morph-l2": "0x0c21c92737fab62a1abf47653d65952153477527"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "atlassian-corporation-robinhood-token",
+   "symbol": "team",
+   "name": "Atlassian Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x5b97476b922f3305131b8f0b9d333172e87f4aae"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "atlassian-xstock",
+   "symbol": "teamx",
+   "name": "Atlassian xStock",
+   "platforms": {
+    "arbitrum-one": "0x592c21777443d7f857fb517c799abfb6c36e730f",
+    "binance-smart-chain": "0x592c21777443d7f857fb517c799abfb6c36e730f",
+    "ethereum": "0x592c21777443d7f857fb517c799abfb6c36e730f",
+    "hyperevm": "0x592c21777443d7f857fb517c799abfb6c36e730f",
+    "ink": "0x592c21777443d7f857fb517c799abfb6c36e730f",
+    "optimistic-ethereum": "0x592c21777443d7f857fb517c799abfb6c36e730f",
+    "solana": "XsLhefHBtc8r9nStXgXtu9tHeEWYRXxSXrpbnfwTJ7v",
+    "the-open-network": "EQDWO6LSPpdH2sM7RHjg-KRFLvYdFHgI6G498hDHXKXtmV9A",
+    "x-layer": "0x592c21777443d7f857fb517c799abfb6c36e730f",
+    "mantle": "0x592c21777443d7f857fb517c799abfb6c36e730f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "atlassian-corporation-coinbase-tokenized-stock",
+   "symbol": "teamc",
+   "name": "Atlassian Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000004217b9b4f6f6acb7b8"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "teekay-tankers",
+ "symbol": "tnk",
+ "name": "Teekay Tankers",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173817/thumb/tnkon_160x160.png?1781494558",
+  "small": "https://coin-images.coingecko.com/coins/images/102173817/small/tnkon_160x160.png?1781494558",
+  "large": "https://coin-images.coingecko.com/coins/images/102173817/large/tnkon_160x160.png?1781494558"
+ },
+ "web_slug": "teekay-tankers",
+ "tokens": [
+  {
+   "id": "teekay-tankers-ondo-tokenized",
+   "symbol": "tnkon",
+   "name": "Teekay Tankers (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x90c06bccb5bd20c5a84cbd59a43aa22ca96e588d",
+    "binance-smart-chain": "0x2bbf5ab85f9ceb595dd785db15cc9f2931c6ea64",
+    "solana": "mPAqB3y5N7fWmEh1BoVtrLhZKBkQe7LjBCrYUNbondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T15:35:50Z"
+}

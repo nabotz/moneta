@@ -1,0 +1,29 @@
+{
+ "id": "ishares-us-industry-rotation-active-etf",
+ "symbol": "inro",
+ "name": "iShares US Industry Rotation Active ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173884/thumb/inroon_160x160.png?1781494420",
+  "small": "https://coin-images.coingecko.com/coins/images/102173884/small/inroon_160x160.png?1781494420",
+  "large": "https://coin-images.coingecko.com/coins/images/102173884/large/inroon_160x160.png?1781494420"
+ },
+ "web_slug": "ishares-us-industry-rotation-active-etf",
+ "tokens": [
+  {
+   "id": "ishares-us-industry-rotation-active-etf-ondo-tokenized",
+   "symbol": "inroon",
+   "name": "iShares US Industry Rotation Active ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xcafc59d86fad601ea321c44439fe9d5b8f02ef0f",
+    "binance-smart-chain": "0x790cfb394b1f399a3543ba1f835dde114a387eeb",
+    "solana": "g4kT9HEg7rN4e5ZaEGHmzpkdM8qMbsZSHJojKeCondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "verisign",
+ "symbol": "vrsn",
+ "name": "VeriSign",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177668/thumb/finnhub_logo20260911-1-akf7wb.png?1789120496",
+  "small": "https://coin-images.coingecko.com/coins/images/102177668/small/finnhub_logo20260911-1-akf7wb.png?1789120496",
+  "large": "https://coin-images.coingecko.com/coins/images/102177668/large/finnhub_logo20260911-1-akf7wb.png?1789120496"
+ },
+ "web_slug": "verisign",
+ "tokens": [
+  {
+   "id": "verisign-rstock",
+   "symbol": "rvrsn",
+   "name": "VeriSign Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7cd5240e4bc376a29c3dd95e26f76a4e207212a2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "verisign-ondo-tokenized",
+   "symbol": "vrsnon",
+   "name": "VeriSign (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc5a72b01cc9e2721dc6de1a35ab8d92a6aa273e6",
+    "binance-smart-chain": "0x37ff203ac221313b620d047eddd7bd6f68d656a6",
+    "solana": "ja4bMvHL3Hw9Ey33VGWyDeXvrHvQWyBnK4GSmCUondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "verisign-xstock",
+   "symbol": "vrsnx",
+   "name": "VeriSign xStock",
+   "platforms": {
+    "arbitrum-one": "0x767761d9ed36e645f2f686b51ff851299bd942ff",
+    "binance-smart-chain": "0x767761d9ed36e645f2f686b51ff851299bd942ff",
+    "ethereum": "0x767761d9ed36e645f2f686b51ff851299bd942ff",
+    "hyperevm": "0x767761d9ed36e645f2f686b51ff851299bd942ff",
+    "ink": "0x767761d9ed36e645f2f686b51ff851299bd942ff",
+    "optimistic-ethereum": "0x767761d9ed36e645f2f686b51ff851299bd942ff",
+    "solana": "Xsy4NX4cCf4YjN6iwypnQ8crXtNkyA2K3jypAX5NfQ6",
+    "the-open-network": "EQCfeXnwKRPGKKepMrGnZw-GOwvqQ9uPghhMvWG1hAve9Pdy",
+    "x-layer": "0x767761d9ed36e645f2f686b51ff851299bd942ff",
+    "mantle": "0x767761d9ed36e645f2f686b51ff851299bd942ff"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T15:59:10Z"
+}

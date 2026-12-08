@@ -1,0 +1,63 @@
+{
+ "id": "occidental-petroleum",
+ "symbol": "oxy",
+ "name": "Occidental Petroleum",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71448/thumb/oxyon_160x160.png?1767889881",
+  "small": "https://coin-images.coingecko.com/coins/images/71448/small/oxyon_160x160.png?1767889881",
+  "large": "https://coin-images.coingecko.com/coins/images/71448/large/oxyon_160x160.png?1767889881"
+ },
+ "web_slug": "occidental-petroleum",
+ "tokens": [
+  {
+   "id": "occidental-petroleum-ondo-tokenized",
+   "symbol": "oxyon",
+   "name": "Occidental Petroleum (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xeedc48205852e9d83ea5ca92fa8656597788601f",
+    "binance-smart-chain": "0x01b5a4ac600be98448dbefbb78bcdf38262552cc",
+    "solana": "1GNFMryQ6c9ZpMhgNimmsbtgYM21qnBJgRAFoNiondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "occidental-petroleum-xstock",
+   "symbol": "oxyx",
+   "name": "Occidental Petroleum xStock",
+   "platforms": {
+    "arbitrum-one": "0x7758b37789015b5e8036e44f82de5f4871e648bb",
+    "binance-smart-chain": "0x7758b37789015b5e8036e44f82de5f4871e648bb",
+    "ethereum": "0x7758b37789015b5e8036e44f82de5f4871e648bb",
+    "hyperevm": "0x7758b37789015b5e8036e44f82de5f4871e648bb",
+    "ink": "0x7758b37789015b5e8036e44f82de5f4871e648bb",
+    "optimistic-ethereum": "0x7758b37789015b5e8036e44f82de5f4871e648bb",
+    "solana": "XsRNiTxDeRvxTEMTV5BC98N7cTZXxjNdLnudR8YeB2b",
+    "the-open-network": "EQAUwwxWwnM3duow5_9e0CBND4CypJiPmCKIGebii9EOq2pu",
+    "x-layer": "0x7758b37789015b5e8036e44f82de5f4871e648bb",
+    "mantle": "0x7758b37789015b5e8036e44f82de5f4871e648bb"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "occidental-petroleum-rstock",
+   "symbol": "roxy",
+   "name": "Occidental Petroleum Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf2b52ee2c3c7e1ea865c7f60c33f7afcdc929498",
+    "morph-l2": "0x2670fd63d3580f657a8582466e61e5ddce81a82f"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "telus-corporation",
+ "symbol": "tu",
+ "name": "TELUS Corporation",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177926/thumb/finnhub_logo20260911-1-k15zk2.png?1789121283",
+  "small": "https://coin-images.coingecko.com/coins/images/102177926/small/finnhub_logo20260911-1-k15zk2.png?1789121283",
+  "large": "https://coin-images.coingecko.com/coins/images/102177926/large/finnhub_logo20260911-1-k15zk2.png?1789121283"
+ },
+ "web_slug": "telus-corporation",
+ "tokens": [
+  {
+   "id": "telus-corporation-rstock",
+   "symbol": "rtu",
+   "name": "TELUS Corporation Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf6fed26c3d5149e58f146e452e532f41a219cb69",
+    "morph-l2": "0xdae2745ce4cb4648cada0827c39f7b42e5019a3b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-09-18T16:05:00Z"
+}

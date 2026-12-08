@@ -1,0 +1,49 @@
+{
+ "id": "edwards-lifesciences",
+ "symbol": "ew",
+ "name": "Edwards Lifesciences",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177506/thumb/EW.png?1789118144",
+  "small": "https://coin-images.coingecko.com/coins/images/102177506/small/EW.png?1789118144",
+  "large": "https://coin-images.coingecko.com/coins/images/102177506/large/EW.png?1789118144"
+ },
+ "web_slug": "edwards-lifesciences",
+ "tokens": [
+  {
+   "id": "edwards-lifesciences-rstock",
+   "symbol": "rew",
+   "name": "Edwards Lifesciences Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3be47bc9b6abb4f76c978c3f8c3b5ee3a65f7a87",
+    "morph-l2": "0xf19a3073597c38b2889f04dbdb3f621008cf8de0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "edwards-lifesciences-xstock",
+   "symbol": "ewx",
+   "name": "Edwards Lifesciences xStock",
+   "platforms": {
+    "arbitrum-one": "0xcbb0cd953871c8333f4b03aa1966b4abdf16aaf4",
+    "binance-smart-chain": "0xcbb0cd953871c8333f4b03aa1966b4abdf16aaf4",
+    "ethereum": "0xcbb0cd953871c8333f4b03aa1966b4abdf16aaf4",
+    "hyperevm": "0xcbb0cd953871c8333f4b03aa1966b4abdf16aaf4",
+    "ink": "0xcbb0cd953871c8333f4b03aa1966b4abdf16aaf4",
+    "optimistic-ethereum": "0xcbb0cd953871c8333f4b03aa1966b4abdf16aaf4",
+    "solana": "XsSfT8eYeR2NqYFwCNLRNfDARHUTXvLeSnGbw2UKqrA",
+    "the-open-network": "EQBppK5LFnw0-NtMDOnpqk-BkNYtjb0sQ9j7VNqmG_Vm9pqH",
+    "x-layer": "0xcbb0cd953871c8333f4b03aa1966b4abdf16aaf4",
+    "mantle": "0xcbb0cd953871c8333f4b03aa1966b4abdf16aaf4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-07T14:38:10Z"
+}

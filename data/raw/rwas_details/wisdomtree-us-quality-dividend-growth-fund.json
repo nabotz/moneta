@@ -1,0 +1,42 @@
+{
+ "id": "wisdomtree-us-quality-dividend-growth-fund",
+ "symbol": "dgrw",
+ "name": "WisdomTree US Quality Dividend Growth Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71397/thumb/dgrwon_160x160.png?1767869674",
+  "small": "https://coin-images.coingecko.com/coins/images/71397/small/dgrwon_160x160.png?1767869674",
+  "large": "https://coin-images.coingecko.com/coins/images/71397/large/dgrwon_160x160.png?1767869674"
+ },
+ "web_slug": "wisdomtree-us-quality-dividend-growth-fund",
+ "tokens": [
+  {
+   "id": "wisdomtree-us-quality-dividend-growth-fund-ondo-tokenized",
+   "symbol": "dgrwon",
+   "name": "WisdomTree US Quality Dividend Growth Fund (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x81eb954936a7062d1758fc0e6e3b88d42d9c361c",
+    "binance-smart-chain": "0x1cd89241b26fcdc421fd02907d6504c8abbfe1bc",
+    "solana": "gnoSQSNTNZHViqVfxCcPDVxcRA29mrJL7C6JqYLondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "wisdomtree-us-quality-dividend-growth-etf-rstock",
+   "symbol": "rdgrw",
+   "name": "WisdomTree US Quality Dividend Growth Fund Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc0287371e27b9abfb22222a074124516b8ebd4b3",
+    "morph-l2": "0x804717aea0ab0cf4b0ea4ffbbf9514c4cf444608"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

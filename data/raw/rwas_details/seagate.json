@@ -1,0 +1,83 @@
+{
+ "id": "seagate",
+ "symbol": "stx",
+ "name": "Seagate",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179143/thumb/stxb.png?1791294259",
+  "small": "https://coin-images.coingecko.com/coins/images/102179143/small/stxb.png?1791294259",
+  "large": "https://coin-images.coingecko.com/coins/images/102179143/large/stxb.png?1791294259"
+ },
+ "web_slug": "seagate",
+ "tokens": [
+  {
+   "id": "seagate-bstocks-tokenized-stock",
+   "symbol": "stxb",
+   "name": "Seagate (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x2e065f65f1699964f4092de1d39a8efe6c8d6f32"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "seagate-technology-rstock",
+   "symbol": "rstx",
+   "name": "Seagate Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf1d1ba0fc7829648906657e75436e45662586ebc",
+    "morph-l2": "0x2c0e3307fdf0798a422e39d548cbbabf7145316b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "seagate-ondo-tokenized",
+   "symbol": "stxon",
+   "name": "Seagate (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb53894f82a6b2d3b7365f24932b5bde1c5fb51ff",
+    "binance-smart-chain": "0x966ebcba3c51e81f5cf159a1eabefd2327ab5e8d",
+    "solana": "EXtprP1wzrNo2bByrU9JyzqEg2hQMSCVJakeHHYondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "seagate-technology-astock",
+   "symbol": "astx",
+   "name": "Seagate Technology aStock",
+   "platforms": {
+    "arbitrum-one": "0xc060d393df9ca0e96fb5434ff3223c085c4b2e2a",
+    "monad": "0xc060d393df9ca0e96fb5434ff3223c085c4b2e2a",
+    "ethereum": "0xc060d393df9ca0e96fb5434ff3223c085c4b2e2a",
+    "base": "0xc060d393df9ca0e96fb5434ff3223c085c4b2e2a",
+    "robinhood": "0xc060d393df9ca0e96fb5434ff3223c085c4b2e2a",
+    "binance-smart-chain": "0xc060d393df9ca0e96fb5434ff3223c085c4b2e2a"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "seagate-technology-stove-tokenized-stock",
+   "symbol": "stxs",
+   "name": "Seagate Technology (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x6f59bd5446ec4b06138686fc3341905cd489e869"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

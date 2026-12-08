@@ -1,0 +1,54 @@
+{
+ "id": "enphase-energy",
+ "symbol": "enph",
+ "name": "Enphase Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172485/thumb/enphon_160x160.png?1773506999",
+  "small": "https://coin-images.coingecko.com/coins/images/102172485/small/enphon_160x160.png?1773506999",
+  "large": "https://coin-images.coingecko.com/coins/images/102172485/large/enphon_160x160.png?1773506999"
+ },
+ "web_slug": "enphase-energy",
+ "tokens": [
+  {
+   "id": "enphase-energy-ondo-tokenized",
+   "symbol": "enphon",
+   "name": "Enphase Energy (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x4f3b49ac895a29c0908c57538932967cdc8e3c80",
+    "binance-smart-chain": "0x30938154e2697694f41592c2e48459287debe4bf",
+    "solana": "Bp26APthMuM46gMFTo5KYpo7b92GN2xSCor7f9oondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "enphase-energy-rstock",
+   "symbol": "renph",
+   "name": "Enphase Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf561b65606398aab4facafce06d7576c8d820b01",
+    "morph-l2": "0x90aa7f33fc781418756a4f5c125bf45f7981fd7e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "enphase-energy-inc-coinbase-tokenized-stock",
+   "symbol": "enphc",
+   "name": "Enphase Energy, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000007a90b2d9ed101035a8"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

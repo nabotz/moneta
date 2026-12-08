@@ -1,0 +1,30 @@
+{
+ "id": "listed-funds-trust-wahed-ftse-usa-shariah-etf",
+ "symbol": "hlal",
+ "name": "Listed Funds Trust Wahed FTSE USA Shariah ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175045/thumb/dinari-logo-green-with-margin.png?1785403009",
+  "small": "https://coin-images.coingecko.com/coins/images/102175045/small/dinari-logo-green-with-margin.png?1785403009",
+  "large": "https://coin-images.coingecko.com/coins/images/102175045/large/dinari-logo-green-with-margin.png?1785403009"
+ },
+ "web_slug": "listed-funds-trust-wahed-ftse-usa-shariah-etf",
+ "tokens": [
+  {
+   "id": "listed-funds-trust-wahed-ftse-usa-shariah-etf-dinari-tokenized-etf",
+   "symbol": "hlal",
+   "name": "Listed Funds Trust Wahed FTSE USA Shariah ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x61c50c0b84ec03f3435aeb363a0a811c510d16a2",
+    "base": "0x8358276ae5f7bbf1d2497e8c3a4b95c95852afef",
+    "arbitrum-one": "0x1f30a22503f29bdbc6b9f05db68afe003eeffe83",
+    "avalanche": "0x282e10e2e85387c1f9214ecac11f0b27af3c4a36"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-07T09:46:00Z"
+}

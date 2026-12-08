@@ -1,0 +1,49 @@
+{
+ "id": "t-rowe-price",
+ "symbol": "trow",
+ "name": "T. Rowe Price",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177841/thumb/finnhub_logo20260911-1-qrorkc.png?1789121026",
+  "small": "https://coin-images.coingecko.com/coins/images/102177841/small/finnhub_logo20260911-1-qrorkc.png?1789121026",
+  "large": "https://coin-images.coingecko.com/coins/images/102177841/large/finnhub_logo20260911-1-qrorkc.png?1789121026"
+ },
+ "web_slug": "t-rowe-price",
+ "tokens": [
+  {
+   "id": "t-rowe-price-group-inc-rstock",
+   "symbol": "rtrow",
+   "name": "T. Rowe Price Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbd88cce4af79eea19b700ae17d585f0e9cae2849",
+    "morph-l2": "0x98f7314554b1e9a0f4e518c3a5a58742c024e68b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "t-rowe-price-xstock",
+   "symbol": "trowx",
+   "name": "T. Rowe Price xStock",
+   "platforms": {
+    "arbitrum-one": "0xe7c7f0422ed5419608e7a95970d9d2462b591b65",
+    "binance-smart-chain": "0xe7c7f0422ed5419608e7a95970d9d2462b591b65",
+    "ethereum": "0xe7c7f0422ed5419608e7a95970d9d2462b591b65",
+    "hyperevm": "0xe7c7f0422ed5419608e7a95970d9d2462b591b65",
+    "ink": "0xe7c7f0422ed5419608e7a95970d9d2462b591b65",
+    "optimistic-ethereum": "0xe7c7f0422ed5419608e7a95970d9d2462b591b65",
+    "solana": "Xs8urJdzBSFLaKqxZiMackbXDkyZbwPeAwz7PepQ1eD",
+    "the-open-network": "EQCR0eltJm_erk9qnOA0m5eraQJqE83bR_j6t0kL0dqJ5slm",
+    "x-layer": "0xe7c7f0422ed5419608e7a95970d9d2462b591b65",
+    "mantle": "0xe7c7f0422ed5419608e7a95970d9d2462b591b65"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-23T19:06:00Z"
+}

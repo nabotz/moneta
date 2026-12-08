@@ -1,0 +1,69 @@
+{
+ "id": "vanguard-total-stock-market-etf",
+ "symbol": "vti",
+ "name": "Vanguard Total Stock Market ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/66697/thumb/Ticker_VTI__Company_Name_Vanguard__size_200x200_2x.png?1750266977",
+  "small": "https://coin-images.coingecko.com/coins/images/66697/small/Ticker_VTI__Company_Name_Vanguard__size_200x200_2x.png?1750266977",
+  "large": "https://coin-images.coingecko.com/coins/images/66697/large/Ticker_VTI__Company_Name_Vanguard__size_200x200_2x.png?1750266977"
+ },
+ "web_slug": "vanguard-total-stock-market-etf",
+ "tokens": [
+  {
+   "id": "vanguard-xstock",
+   "symbol": "vtix",
+   "name": "Vanguard xStock",
+   "platforms": {
+    "arbitrum-one": "0xbd730e618bcd88c82ddee52e10275cf2f88a4777",
+    "solana": "XsssYEQjzxBCFgvYFFNuhJFBeHNdLWYeUSP8F45cDr9",
+    "ethereum": "0xbd730e618bcd88c82ddee52e10275cf2f88a4777",
+    "binance-smart-chain": "0xbd730e618bcd88c82ddee52e10275cf2f88a4777"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "vanguard-total-stock-market-etf-ondo-tokenized",
+   "symbol": "vtion",
+   "name": "Vanguard Total Stock Market ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x57b392146848c6321bb2a3d4358df1bdeacdc62a",
+    "binance-smart-chain": "0x158734153f354cb326ee690c3d55f810dcb0fc90",
+    "solana": "jCCU4GwukjNxAXJowG2S4KCrr5g6YyUB61WHYvGondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vanguard-morningstar-total-stock-market-etf-robinhood-token",
+   "symbol": "vti",
+   "name": "Vanguard Morningstar Total Stock Market ETF • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x0594134df3f171a354d9c85ebd65b7a6148f6d09"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "vanguard-total-stock-market-etf-rstock",
+   "symbol": "rvti",
+   "name": "Vanguard Total Stock Market ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2ef2d356886a862d870c0f2c7d623ac2a25fc297",
+    "morph-l2": "0xe3fe710976559ae3395def536fc10b01e8b1fbad"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

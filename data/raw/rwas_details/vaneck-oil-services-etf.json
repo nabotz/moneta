@@ -1,0 +1,42 @@
+{
+ "id": "vaneck-oil-services-etf",
+ "symbol": "oih",
+ "name": "VanEck Oil Services ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172448/thumb/oihon_160x160.png?1773420046",
+  "small": "https://coin-images.coingecko.com/coins/images/102172448/small/oihon_160x160.png?1773420046",
+  "large": "https://coin-images.coingecko.com/coins/images/102172448/large/oihon_160x160.png?1773420046"
+ },
+ "web_slug": "vaneck-oil-services-etf",
+ "tokens": [
+  {
+   "id": "vaneck-oil-services-etf-ondo-tokenized",
+   "symbol": "oihon",
+   "name": "VanEck Oil Services ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xbca31049ab4782f0ffa9cffcb2cf48e8d6de4fb8",
+    "binance-smart-chain": "0x31d6011023d6c7695efc29bb016830f3f36de40a",
+    "solana": "DnvbCqRuUYssmKVRBRNwkUnptHitH4ZZTt1KVuZondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vaneck-oil-services-etf-rstock",
+   "symbol": "roih",
+   "name": "VanEck Oil Services ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x488588ea726bceeb68eab048f12bf549c4bcca63",
+    "morph-l2": "0x6a97640d2cab70b11da57feafe5404a4d59cdcec"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T10:27:30Z"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "nuscale-power",
+ "symbol": "smr",
+ "name": "NuScale Power",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177086/thumb/fd42e4830a9a3cd4e76d02887c08ad7c.png?1789116784",
+  "small": "https://coin-images.coingecko.com/coins/images/102177086/small/fd42e4830a9a3cd4e76d02887c08ad7c.png?1789116784",
+  "large": "https://coin-images.coingecko.com/coins/images/102177086/large/fd42e4830a9a3cd4e76d02887c08ad7c.png?1789116784"
+ },
+ "web_slug": "nuscale-power",
+ "tokens": [
+  {
+   "id": "nuscale-power-rstock",
+   "symbol": "rsmr",
+   "name": "NuScale Power Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5e649cef961a2ca19dc5eef07ae5504eb973f17a",
+    "morph-l2": "0x5d791f1e5742229921b70a19b25bd0b93b36eb20"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "nuscale-power-ondo-tokenized",
+   "symbol": "smron",
+   "name": "NuScale Power (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x0a600856eedce367ed49c3cd399775dc95d8bb5a",
+    "binance-smart-chain": "0xf4b674d4e33c36f8db4b928a5eec4e1f87b386e3",
+    "solana": "bGy2covWNf5qyzoNdV1pWXuLmFi6Dq927o7JXzWondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "nuscale-power-corporation-robinhood-token",
+   "symbol": "smr",
+   "name": "NuScale Power Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x1eebee7f74517e0279dfb09d25b0407beec3fdd6"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "nuscale-power-corporation-xstock",
+   "symbol": "smrx",
+   "name": "NuScale Power Corporation xStock",
+   "platforms": {
+    "binance-smart-chain": "0xf8228d64435b55687157a5c9b132642fe04ac381",
+    "ethereum": "0xf8228d64435b55687157a5c9b132642fe04ac381",
+    "ink": "0xf8228d64435b55687157a5c9b132642fe04ac381",
+    "optimistic-ethereum": "0xf8228d64435b55687157a5c9b132642fe04ac381",
+    "solana": "XsrwdnwLHjVnyy7fgE2Pdwjp3czEm73jPjkSC5xzUBw",
+    "the-open-network": "EQB6mT4AC7ofN7H4Sb2BEZeKYmq1GHjyyhXKI_X2PF9Ce7Fk",
+    "x-layer": "0xf8228d64435b55687157a5c9b132642fe04ac381",
+    "mantle": "0xf8228d64435b55687157a5c9b132642fe04ac381"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "nuscale-power-corporation-coinbase-tokenized-stock",
+   "symbol": "smrc",
+   "name": "NuScale Power Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000978546fe604b8dcbc6"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

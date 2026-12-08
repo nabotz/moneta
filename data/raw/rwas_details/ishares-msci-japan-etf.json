@@ -1,0 +1,54 @@
+{
+ "id": "ishares-msci-japan-etf",
+ "symbol": "ewj",
+ "name": "iShares MSCI Japan ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172426/thumb/ewjon_160x160.png?1773395316",
+  "small": "https://coin-images.coingecko.com/coins/images/102172426/small/ewjon_160x160.png?1773395316",
+  "large": "https://coin-images.coingecko.com/coins/images/102172426/large/ewjon_160x160.png?1773395316"
+ },
+ "web_slug": "ishares-msci-japan-etf",
+ "tokens": [
+  {
+   "id": "ishares-msci-japan-etf-ondo-tokenized",
+   "symbol": "ewjon",
+   "name": "iShares MSCI Japan ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x625fb557cad6d4638dae420626f3f08a485b43a8",
+    "binance-smart-chain": "0x82715299f3f132fb85f3de1f7e8fafd3d79f3eb5",
+    "solana": "C6c7VcxuUYcV5YTsky5HM4PUmfwHTwsDD5DNwwPondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-msci-japan-etf-rstock",
+   "symbol": "rewj",
+   "name": "iShares MSCI Japan ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x045f98dc4f51aadd1da4deddf6eed11549f60de0",
+    "morph-l2": "0xd41fedcae040c8aaca93ca8012147260716e5ec2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ishares-msci-japan-etf-bstocks-tokenized-etf",
+   "symbol": "ewjb",
+   "name": "iShares MSCI Japan ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x26e32dab9f844d7256db4195b3a43750272a51e9"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "tradr-2x-short-spacex-daily-etf",
+ "symbol": "spcg",
+ "name": "Tradr 2X Short SpaceX Daily ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175726/thumb/SPCG.png?1787292403",
+  "small": "https://coin-images.coingecko.com/coins/images/102175726/small/SPCG.png?1787292403",
+  "large": "https://coin-images.coingecko.com/coins/images/102175726/large/SPCG.png?1787292403"
+ },
+ "web_slug": "tradr-2x-short-spacex-daily-etf",
+ "tokens": [
+  {
+   "id": "tradr-2x-short-spacex-daily-etf-astock",
+   "symbol": "aspcg",
+   "name": "Tradr 2X Short SpaceX Daily ETF aStock",
+   "platforms": {
+    "arbitrum-one": "0xa67f4594e3c8441a58d1df95f1ab7d3d65367afd",
+    "monad": "0xa67f4594e3c8441a58d1df95f1ab7d3d65367afd",
+    "ethereum": "0xa67f4594e3c8441a58d1df95f1ab7d3d65367afd",
+    "base": "0xa67f4594e3c8441a58d1df95f1ab7d3d65367afd",
+    "robinhood": "0xa67f4594e3c8441a58d1df95f1ab7d3d65367afd",
+    "binance-smart-chain": "0xa67f4594e3c8441a58d1df95f1ab7d3d65367afd"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:10Z"
+}

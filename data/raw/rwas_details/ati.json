@@ -1,0 +1,49 @@
+{
+ "id": "ati",
+ "symbol": "ati",
+ "name": "ATI",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177832/thumb/finnhub_logo20260911-1-asnv29.png?1789120999",
+  "small": "https://coin-images.coingecko.com/coins/images/102177832/small/finnhub_logo20260911-1-asnv29.png?1789120999",
+  "large": "https://coin-images.coingecko.com/coins/images/102177832/large/finnhub_logo20260911-1-asnv29.png?1789120999"
+ },
+ "web_slug": "ati",
+ "tokens": [
+  {
+   "id": "ati-inc-rstock",
+   "symbol": "rati",
+   "name": "ATI Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x475b6e9b0e79f9a854372bdccc58e332d1673f50",
+    "morph-l2": "0xe91cbf2980176967ddd9cfa57a668bffb29c9382"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ati-xstock",
+   "symbol": "atix",
+   "name": "ATI xStock",
+   "platforms": {
+    "arbitrum-one": "0x9d05846ceb65e27052ad783181cf8364460b1fab",
+    "binance-smart-chain": "0x9d05846ceb65e27052ad783181cf8364460b1fab",
+    "ethereum": "0x9d05846ceb65e27052ad783181cf8364460b1fab",
+    "hyperevm": "0x9d05846ceb65e27052ad783181cf8364460b1fab",
+    "ink": "0x9d05846ceb65e27052ad783181cf8364460b1fab",
+    "optimistic-ethereum": "0x9d05846ceb65e27052ad783181cf8364460b1fab",
+    "solana": "Xs7jmdBozN4RTu3YgSZeLcimiHJcsovXjvRtHhJbafT",
+    "the-open-network": "EQAgwA0mOESYLsP3am5IAq00lQFdlDXSB4DWZ2HvXhEy-4VA",
+    "x-layer": "0x9d05846ceb65e27052ad783181cf8364460b1fab",
+    "mantle": "0x9d05846ceb65e27052ad783181cf8364460b1fab"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-11T15:37:30Z"
+}

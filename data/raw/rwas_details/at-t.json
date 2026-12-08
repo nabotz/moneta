@@ -1,0 +1,55 @@
+{
+ "id": "at-t",
+ "symbol": "t",
+ "name": "AT&T",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71570/thumb/ton_160x160.webp?1768403639",
+  "small": "https://coin-images.coingecko.com/coins/images/71570/small/ton_160x160.webp?1768403639",
+  "large": "https://coin-images.coingecko.com/coins/images/71570/large/ton_160x160.webp?1768403639"
+ },
+ "web_slug": "at-t",
+ "tokens": [
+  {
+   "id": "atnt-ondo-tokenized-stock",
+   "symbol": "ton",
+   "name": "AT&T (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x3361a73262199873b74d6835760a59b8817fa592",
+    "binance-smart-chain": "0x4255279af47cf10efb9a5c8839f90170f4ef759f",
+    "solana": "WKMZummev5UcXz5nNKQZvTD6QjNSM2X58uwmDReondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "at-t-xstock",
+   "symbol": "tx",
+   "name": "AT&T xStock",
+   "platforms": {
+    "ethereum": "0x75639ae3a05079873d7189dcbdbc455898cae904",
+    "solana": "XsqML71RLbyUM3CmY4EYN88zE6BJkpvJACnUKBdGD3x"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "at-t-rstock",
+   "symbol": "rt",
+   "name": "AT&T Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7ea159b4a91f637d0c4114ad20cdf4a544389c5f",
+    "morph-l2": "0x6cfb07223fca4fdbd901781a3621f42febae4af4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:40Z"
+}

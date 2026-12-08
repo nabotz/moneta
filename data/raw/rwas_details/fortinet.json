@@ -1,0 +1,61 @@
+{
+ "id": "fortinet",
+ "symbol": "ftnt",
+ "name": "Fortinet ",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177146/thumb/37a9ce6ada6ed8ee0c04a32f6f22eefa.png?1789116973",
+  "small": "https://coin-images.coingecko.com/coins/images/102177146/small/37a9ce6ada6ed8ee0c04a32f6f22eefa.png?1789116973",
+  "large": "https://coin-images.coingecko.com/coins/images/102177146/large/37a9ce6ada6ed8ee0c04a32f6f22eefa.png?1789116973"
+ },
+ "web_slug": "fortinet",
+ "tokens": [
+  {
+   "id": "fortinet-rstock",
+   "symbol": "rftnt",
+   "name": "Fortinet Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7341b1cff41be13724dec130115b8ecc77f9afef",
+    "morph-l2": "0xd00385aee7012543c95cc3d880b55b28ea2c7996"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "fortinet-inc-robinhood-token",
+   "symbol": "ftnt",
+   "name": "Fortinet, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x3fb8976980d486084b2eb4a404bd12e72823958f"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "fortinet-xstock",
+   "symbol": "ftntx",
+   "name": "Fortinet xStock",
+   "platforms": {
+    "arbitrum-one": "0x9a9a9463d115242ff134ad4bb0010a50ca1befcb",
+    "binance-smart-chain": "0x9a9a9463d115242ff134ad4bb0010a50ca1befcb",
+    "ethereum": "0x9a9a9463d115242ff134ad4bb0010a50ca1befcb",
+    "hyperevm": "0x9a9a9463d115242ff134ad4bb0010a50ca1befcb",
+    "ink": "0x9a9a9463d115242ff134ad4bb0010a50ca1befcb",
+    "optimistic-ethereum": "0x9a9a9463d115242ff134ad4bb0010a50ca1befcb",
+    "solana": "XsWrVR5F8eUgoienkVAQLwjvtzEAUoWWcwhcDzu3qRX",
+    "the-open-network": "EQApe_ccfcYeYI2_5lHBp-sclD3-UreDWVl2l7aPMU1CiEjc",
+    "x-layer": "0x9a9a9463d115242ff134ad4bb0010a50ca1befcb",
+    "mantle": "0x9a9a9463d115242ff134ad4bb0010a50ca1befcb"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

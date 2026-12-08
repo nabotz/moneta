@@ -1,0 +1,41 @@
+{
+ "id": "lightpath-technologies",
+ "symbol": "lpth",
+ "name": "LightPath Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173803/thumb/lpthon_160x160.png?1781494348",
+  "small": "https://coin-images.coingecko.com/coins/images/102173803/small/lpthon_160x160.png?1781494348",
+  "large": "https://coin-images.coingecko.com/coins/images/102173803/large/lpthon_160x160.png?1781494348"
+ },
+ "web_slug": "lightpath-technologies",
+ "tokens": [
+  {
+   "id": "lightpath-technologies-ondo-tokenized",
+   "symbol": "lpthon",
+   "name": "LightPath Technologies (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x9a73a9cc7c5889c521423870e896904f71562504",
+    "binance-smart-chain": "0x6ad19e0a57cfea0bc521a12c6c82372852842933",
+    "solana": "dhEXYTmQKbYBH3wbWTMqeZZpADSRprM4jiGYbUMondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "lightpath-technologies-rstock",
+   "symbol": "rlpth",
+   "name": "LightPath Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbcf2d792ec791bed869c97b22acde9cf2015ddde"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T16:19:00Z"
+}

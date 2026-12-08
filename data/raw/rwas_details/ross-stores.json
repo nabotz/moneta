@@ -1,0 +1,49 @@
+{
+ "id": "ross-stores",
+ "symbol": "rost",
+ "name": "Ross Stores",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177447/thumb/ROST.png?1789117947",
+  "small": "https://coin-images.coingecko.com/coins/images/102177447/small/ROST.png?1789117947",
+  "large": "https://coin-images.coingecko.com/coins/images/102177447/large/ROST.png?1789117947"
+ },
+ "web_slug": "ross-stores",
+ "tokens": [
+  {
+   "id": "ross-stores-rstock",
+   "symbol": "rrost",
+   "name": "Ross Stores Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd9068c24ba024fea9381f42de7ab61edc228f764",
+    "morph-l2": "0xc7e719388e0ad9ccdd047b2417e801467246483b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ross-stores-xstock",
+   "symbol": "rostx",
+   "name": "Ross Stores xStock",
+   "platforms": {
+    "arbitrum-one": "0x4b3f9028dd0d64d1857bdbab1a27314040cc7188",
+    "binance-smart-chain": "0x4b3f9028dd0d64d1857bdbab1a27314040cc7188",
+    "ethereum": "0x4b3f9028dd0d64d1857bdbab1a27314040cc7188",
+    "hyperevm": "0x4b3f9028dd0d64d1857bdbab1a27314040cc7188",
+    "ink": "0x4b3f9028dd0d64d1857bdbab1a27314040cc7188",
+    "optimistic-ethereum": "0x4b3f9028dd0d64d1857bdbab1a27314040cc7188",
+    "solana": "XsPYJyoTnjc471VCHEERVBVrJ7xuQhDYWddPw6koNVV",
+    "the-open-network": "EQDtclWTZDpy69LIDM6vMOsVFh5s7n5uaVq_bG1Xwrl5CyMk",
+    "x-layer": "0x4b3f9028dd0d64d1857bdbab1a27314040cc7188",
+    "mantle": "0x4b3f9028dd0d64d1857bdbab1a27314040cc7188"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:00Z"
+}

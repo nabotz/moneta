@@ -1,0 +1,111 @@
+{
+ "id": "asml-holding-nv",
+ "symbol": "asml",
+ "name": "ASML Holding NV",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68642/thumb/asmlon_160x160.png?1756156077",
+  "small": "https://coin-images.coingecko.com/coins/images/68642/small/asmlon_160x160.png?1756156077",
+  "large": "https://coin-images.coingecko.com/coins/images/68642/large/asmlon_160x160.png?1756156077"
+ },
+ "web_slug": "asml-holding-nv",
+ "tokens": [
+  {
+   "id": "asml-holding-nv-ondo-tokenized-stock",
+   "symbol": "asmlon",
+   "name": "ASML Holding NV (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xe51ba774ebf6392c45bf1d9e6b334d07992460d3",
+    "binance-smart-chain": "0xb034f6cb52b7f2fd5a7eeeffca6b9adcd6b9a6f6",
+    "solana": "1eLZPRsn8bAKmoxsqDMH9Q2m2k7GMNp6RLSQGm8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "asml-bstocks-tokenized-stock",
+   "symbol": "asmlb",
+   "name": "ASML (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xfbfb4f79cfb4c34dcd7c82bdee5a0fa199b2e7f9"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "asml-xstock",
+   "symbol": "asmlx",
+   "name": "ASML xStock",
+   "platforms": {
+    "ethereum": "0xc0b417e7f83db438631eb5e096684dd742e5294f",
+    "solana": "XshuHQ6o6SVpUNawvnnTMxsZ4tacZsNgVCLorv7TkFq"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "asml-holding-rstock",
+   "symbol": "rasml",
+   "name": "ASML Holding NV Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x10d1107c665ae9c1d0c2de4d90222289dc8d317e",
+    "morph-l2": "0xa9120cfa0be0da161a91efa71f474338aa9e8ff2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "asml-holding-nv-robinhood-tokenized-stock",
+   "symbol": "asml",
+   "name": "ASML Holding NV • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x47f93d52cbec7c6d2cfc080e154002370a60daea"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "asml-holding-dinari-tokenized-stock",
+   "symbol": "asml",
+   "name": "ASML Holding (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xe888c87f50c2f326b5d5f33571de1204fe9d68e6",
+    "base": "0x94659ba5f3a5dbbd2a648616fe7bb400ca06fc1c",
+    "arbitrum-one": "0xf0f9a47ed3806b3149d76e56698e22d4ce2d9b97",
+    "avalanche": "0xe888c87f50c2f326b5d5f33571de1204fe9d68e6"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "asml-astock",
+   "symbol": "aasml",
+   "name": "ASML aStock",
+   "platforms": {
+    "arbitrum-one": "0xfae6ba6d36a6388c5a944a9366e55b6597e4f8af",
+    "monad": "0xfae6ba6d36a6388c5a944a9366e55b6597e4f8af",
+    "ethereum": "0xfae6ba6d36a6388c5a944a9366e55b6597e4f8af",
+    "base": "0xfae6ba6d36a6388c5a944a9366e55b6597e4f8af",
+    "robinhood": "0xfae6ba6d36a6388c5a944a9366e55b6597e4f8af",
+    "binance-smart-chain": "0xfae6ba6d36a6388c5a944a9366e55b6597e4f8af"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

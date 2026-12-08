@@ -1,0 +1,28 @@
+{
+ "id": "brookfield-infrastructure-partners-l-p",
+ "symbol": "bip",
+ "name": "Brookfield Infrastructure Partners L.P.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177915/thumb/finnhub_logo20260911-1-uvfs3k.png?1789121252",
+  "small": "https://coin-images.coingecko.com/coins/images/102177915/small/finnhub_logo20260911-1-uvfs3k.png?1789121252",
+  "large": "https://coin-images.coingecko.com/coins/images/102177915/large/finnhub_logo20260911-1-uvfs3k.png?1789121252"
+ },
+ "web_slug": "brookfield-infrastructure-partners-l-p",
+ "tokens": [
+  {
+   "id": "brookfield-infrastructure-partners-l-p-rstock",
+   "symbol": "rbip",
+   "name": "Brookfield Infrastructure Partners L.P. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5ec5af59d34bbb6336e5bfc6739b955c658fb657",
+    "morph-l2": "0x2d59abf6b20ce094b7efdedafb4a765a1d710c68"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T10:52:30Z"
+}

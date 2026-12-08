@@ -1,0 +1,49 @@
+{
+ "id": "colgate-palmolive",
+ "symbol": "cl",
+ "name": "Colgate-Palmolive",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177456/thumb/CL.png?1789117976",
+  "small": "https://coin-images.coingecko.com/coins/images/102177456/small/CL.png?1789117976",
+  "large": "https://coin-images.coingecko.com/coins/images/102177456/large/CL.png?1789117976"
+ },
+ "web_slug": "colgate-palmolive",
+ "tokens": [
+  {
+   "id": "colgate-palmolive-rstock",
+   "symbol": "rcl",
+   "name": "Colgate-Palmolive Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc59128e69125a44a252233bc3e145a640a36142e",
+    "morph-l2": "0x5835fd284249c4dae4f93e2bbdfee6fa55425278"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "colgate-palmolive-xstock",
+   "symbol": "clx",
+   "name": "Colgate-Palmolive xStock",
+   "platforms": {
+    "arbitrum-one": "0x9d13e2a71d55497241aee64b48992a2ce3bbf98e",
+    "binance-smart-chain": "0x9d13e2a71d55497241aee64b48992a2ce3bbf98e",
+    "ethereum": "0x9d13e2a71d55497241aee64b48992a2ce3bbf98e",
+    "hyperevm": "0x9d13e2a71d55497241aee64b48992a2ce3bbf98e",
+    "ink": "0x9d13e2a71d55497241aee64b48992a2ce3bbf98e",
+    "optimistic-ethereum": "0x9d13e2a71d55497241aee64b48992a2ce3bbf98e",
+    "solana": "XsWzjAeMsR9pMX1aKkq7uDKpr11daUHkmjXya15yCqd",
+    "the-open-network": "EQBMX-RTI9vFNh7a4azCxhMGHEweVXxd3wo9brU21Ul0ULFK",
+    "x-layer": "0x9d13e2a71d55497241aee64b48992a2ce3bbf98e",
+    "mantle": "0x9d13e2a71d55497241aee64b48992a2ce3bbf98e"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-05T14:04:40Z"
+}

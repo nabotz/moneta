@@ -1,0 +1,81 @@
+{
+ "id": "shopify",
+ "symbol": "shop",
+ "name": "Shopify",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68584/thumb/shopon_160x160.png?1756129783",
+  "small": "https://coin-images.coingecko.com/coins/images/68584/small/shopon_160x160.png?1756129783",
+  "large": "https://coin-images.coingecko.com/coins/images/68584/large/shopon_160x160.png?1756129783"
+ },
+ "web_slug": "shopify",
+ "tokens": [
+  {
+   "id": "shopify-ondo-tokenized-stock",
+   "symbol": "shopon",
+   "name": "Shopify (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x908266c1192628371cff7ad2f5eba4de061a0ac5",
+    "binance-smart-chain": "0x43d0b380c33cd004a6a69abd61843881a2de4113",
+    "solana": "ivdDracs2s7jCP698dJXKSEQdVrNj9hasJL1Uq1ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "shopify-backpack-securities",
+   "symbol": "shop",
+   "name": "Shopify (Backpack Securities)",
+   "platforms": {
+    "solana": "SH55hfaipFAbwT42nQYhRoM5o5t61QpkmJ6p62vXB3m"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "shopify-robinhood-tokenized-stock",
+   "symbol": "shop",
+   "name": "Shopify • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xf53f66751b1eff985311b693531e3290f600c410"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "shopify-rstock",
+   "symbol": "rshop",
+   "name": "Shopify Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3b735796658e6f1e4d8abf98c281015e2ebc1c09",
+    "morph-l2": "0x0df212e80ee89593835b781f6b1816755288ca7c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "shopify-dinari-tokenized-stock",
+   "symbol": "shop",
+   "name": "Shopify (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x63d4b201e966a50086273b72464ae3e1faf6defc",
+    "base": "0x471630dfda7582a200e0c5c990236c351bee4978",
+    "arbitrum-one": "0x60596ff9ffb4c25d9fe78ff0361c41e5e3b2fd6b",
+    "avalanche": "0x63d4b201e966a50086273b72464ae3e1faf6defc"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

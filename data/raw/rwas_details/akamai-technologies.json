@@ -1,0 +1,48 @@
+{
+ "id": "akamai-technologies",
+ "symbol": "akam",
+ "name": "Akamai Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177709/thumb/finnhub_logo20260911-1-pw5r9r.png?1789120622",
+  "small": "https://coin-images.coingecko.com/coins/images/102177709/small/finnhub_logo20260911-1-pw5r9r.png?1789120622",
+  "large": "https://coin-images.coingecko.com/coins/images/102177709/large/finnhub_logo20260911-1-pw5r9r.png?1789120622"
+ },
+ "web_slug": "akamai-technologies",
+ "tokens": [
+  {
+   "id": "akamai-rstock",
+   "symbol": "rakam",
+   "name": "Akamai Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5f0cd815b954d6edf2141cecb13dbe9c0ccf7ffc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "akamai-technologies-xstock",
+   "symbol": "akamx",
+   "name": "Akamai Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0x9d651601f24d162800b816b22bde370e9b277e7f",
+    "binance-smart-chain": "0x9d651601f24d162800b816b22bde370e9b277e7f",
+    "ethereum": "0x9d651601f24d162800b816b22bde370e9b277e7f",
+    "hyperevm": "0x9d651601f24d162800b816b22bde370e9b277e7f",
+    "ink": "0x9d651601f24d162800b816b22bde370e9b277e7f",
+    "optimistic-ethereum": "0x9d651601f24d162800b816b22bde370e9b277e7f",
+    "solana": "XsJW9EhZBVQawVj1aGFweU2LwQjZCvyHVYb3vXq8s99",
+    "the-open-network": "EQCkLkHTGlLfRcFiN_fBEb9BAVTPKCmuPKdWlKAvNnWM35CO",
+    "x-layer": "0x9d651601f24d162800b816b22bde370e9b277e7f",
+    "mantle": "0x9d651601f24d162800b816b22bde370e9b277e7f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

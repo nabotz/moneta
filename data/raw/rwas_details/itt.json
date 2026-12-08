@@ -1,0 +1,49 @@
+{
+ "id": "itt",
+ "symbol": "itt",
+ "name": "ITT",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176168/thumb/ITTx.png?1787821930",
+  "small": "https://coin-images.coingecko.com/coins/images/102176168/small/ITTx.png?1787821930",
+  "large": "https://coin-images.coingecko.com/coins/images/102176168/large/ITTx.png?1787821930"
+ },
+ "web_slug": "itt",
+ "tokens": [
+  {
+   "id": "itt-xstock",
+   "symbol": "ittx",
+   "name": "ITT xStock",
+   "platforms": {
+    "arbitrum-one": "0x2318c8a06a522572604fb0247827b8dd9c5681ce",
+    "binance-smart-chain": "0x2318c8a06a522572604fb0247827b8dd9c5681ce",
+    "ethereum": "0x2318c8a06a522572604fb0247827b8dd9c5681ce",
+    "hyperevm": "0x2318c8a06a522572604fb0247827b8dd9c5681ce",
+    "ink": "0x2318c8a06a522572604fb0247827b8dd9c5681ce",
+    "optimistic-ethereum": "0x2318c8a06a522572604fb0247827b8dd9c5681ce",
+    "solana": "Xsva3qbt1TDUgQPnU3vVDasaPoUHXPU9FjYXzEUYY8G",
+    "the-open-network": "EQB26UuKJzpODEqRldQmEEdaIspENqI6JBz792ZxSv2xIvsG",
+    "x-layer": "0x2318c8a06a522572604fb0247827b8dd9c5681ce",
+    "mantle": "0x2318c8a06a522572604fb0247827b8dd9c5681ce"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "itt-inc-rstock",
+   "symbol": "ritt",
+   "name": "ITT Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x7aadb43a73c152f708f232d056d69aed4eb00d51",
+    "morph-l2": "0xe6cecd58a0c0efc38b54849c0c04f694396042dd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-02T12:37:10Z"
+}

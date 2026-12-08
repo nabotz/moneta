@@ -1,0 +1,63 @@
+{
+ "id": "southern-copper",
+ "symbol": "scco",
+ "name": "Southern Copper",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177155/thumb/708344082a5b468461cb938109c42a20.png?1789117002",
+  "small": "https://coin-images.coingecko.com/coins/images/102177155/small/708344082a5b468461cb938109c42a20.png?1789117002",
+  "large": "https://coin-images.coingecko.com/coins/images/102177155/large/708344082a5b468461cb938109c42a20.png?1789117002"
+ },
+ "web_slug": "southern-copper",
+ "tokens": [
+  {
+   "id": "southern-copper-rstock",
+   "symbol": "rscco",
+   "name": "Southern Copper Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0bd69366144749abeaf26534a8be3be905dc25a4",
+    "morph-l2": "0x773f1fd627dd76f4c61fdafe143f51a155a4f335"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "southern-copper-ondo-tokenized",
+   "symbol": "sccoon",
+   "name": "Southern Copper (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xda81da76070a7377eaeeb2978f0e13c5d57fadb7",
+    "binance-smart-chain": "0xf15b8f7465b92799f6ee440f86b3cab5a4dbc65a",
+    "solana": "EANjzFjj3nPXHdzN5CE3Z8LLVn69Ce77FE8X4cvondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "southern-copper-xstock",
+   "symbol": "sccox",
+   "name": "Southern Copper xStock",
+   "platforms": {
+    "arbitrum-one": "0x59fb22b2ee80d5630db4aebb80fac4a9a5fb778c",
+    "binance-smart-chain": "0x59fb22b2ee80d5630db4aebb80fac4a9a5fb778c",
+    "ethereum": "0x59fb22b2ee80d5630db4aebb80fac4a9a5fb778c",
+    "hyperevm": "0x59fb22b2ee80d5630db4aebb80fac4a9a5fb778c",
+    "ink": "0x59fb22b2ee80d5630db4aebb80fac4a9a5fb778c",
+    "optimistic-ethereum": "0x59fb22b2ee80d5630db4aebb80fac4a9a5fb778c",
+    "solana": "XsQD8itHh5CdrWMiH8cZPB55KSATjdXsxcSJJ14YCFD",
+    "the-open-network": "EQBM1aTDmzA_AOeFsdgxE7Qhw8sZOPEm5PdsIwoeRFKrwras",
+    "x-layer": "0x59fb22b2ee80d5630db4aebb80fac4a9a5fb778c",
+    "mantle": "0x59fb22b2ee80d5630db4aebb80fac4a9a5fb778c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

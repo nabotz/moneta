@@ -1,0 +1,29 @@
+{
+ "id": "global-x-data-center-digital-infrastructure-etf",
+ "symbol": "dtcr",
+ "name": "Global X Data Center & Digital Infrastructure ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173852/thumb/dtcron_160x160.png?1781494643",
+  "small": "https://coin-images.coingecko.com/coins/images/102173852/small/dtcron_160x160.png?1781494643",
+  "large": "https://coin-images.coingecko.com/coins/images/102173852/large/dtcron_160x160.png?1781494643"
+ },
+ "web_slug": "global-x-data-center-digital-infrastructure-etf",
+ "tokens": [
+  {
+   "id": "global-x-data-center-digital-infrastructure-etf-ondo-tokenized",
+   "symbol": "dtcron",
+   "name": "Global X Data Center & Digital Infrastructure ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x4d9216151dad1af871a6eec623e2f04e7a2717b3",
+    "binance-smart-chain": "0xec4c1944682b8c7ba6c825e9a8b2b32cb5ecace5",
+    "solana": "t29YBAB7g6xzgRJkzmc5NkQ7YRjE3NF8mhsLgppondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T21:56:50Z"
+}

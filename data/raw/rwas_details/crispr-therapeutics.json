@@ -1,0 +1,28 @@
+{
+ "id": "crispr-therapeutics",
+ "symbol": "crsp",
+ "name": "CRISPR Therapeutics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177209/thumb/c0787306a24f8a584eb9283559ddd186.png?1789117169",
+  "small": "https://coin-images.coingecko.com/coins/images/102177209/small/c0787306a24f8a584eb9283559ddd186.png?1789117169",
+  "large": "https://coin-images.coingecko.com/coins/images/102177209/large/c0787306a24f8a584eb9283559ddd186.png?1789117169"
+ },
+ "web_slug": "crispr-therapeutics",
+ "tokens": [
+  {
+   "id": "crispr-therapeutics-rstock",
+   "symbol": "rcrsp",
+   "name": "CRISPR Therapeutics Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x33587ee65ff7b77088c5d1352425a745474f88c0",
+    "morph-l2": "0xbc797f2543e8a2243cfbc245371283ed9e965f16"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T19:45:00Z"
+}

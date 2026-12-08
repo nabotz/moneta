@@ -34,6 +34,16 @@ ALPHAVANTAGE_API_KEY=…     npx tsx scripts/data/build-etf-profiles.ts
 Keys are read from the environment only — never hardcoded, never logged, and
 never written into `data/`.
 
+On Windows, use Node to load the main checkout's environment directly:
+
+```powershell
+node --env-file=F:/Hackathon/Longtail/.env node_modules/tsx/dist/cli.mjs scripts/data/build-catalog.ts --rpc-url=https://api.mainnet-beta.solana.com
+```
+
+Run again with `--details-only` to resume against the cached asset index after
+an interrupted run. Use `--refresh` when starting a new snapshot so the
+builder refetches the cached issuer lists and liquidity.
+
 ## Files
 
 | Output | Builder | Source |
@@ -49,8 +59,8 @@ never written into `data/`.
 
 | Path | Contents |
 |---|---|
-| `rwas_asset_index.json` | the paged `/rwas/markets` universe (743 assets) |
-| `rwas_details/<id>.json` | `/rwas/{id}?tokens=true` per asset (≈800 on a full run) |
+| `rwas_asset_index.json` | the paged `/rwas/markets` universe |
+| `rwas_details/<id>.json` | `/rwas/{id}?tokens=true` per asset |
 | `onchain_tokens_multi/<hash>.json` | 30-mint `/onchain` batches (liquidity + decimals) |
 | `solana_token_programs.json` | mint → token program + decimals, from the public Solana RPC |
 | `alphavantage/<SYMBOL>.json` | raw ETF profiles (free tier is 25 calls/day) |
@@ -60,8 +70,7 @@ never written into `data/`.
 
 1. Every issuer token with a `platforms.solana` mint is a candidate
    (`/rwas/{id}?tokens=true`).
-2. Liquidity comes from `total_reserve_in_usd` in the 30-mint `/onchain` batch
-   (this is the onchain token price, not the exchange price).
+2. Liquidity comes from `total_reserve_in_usd` in the 30-mint `/onchain` batch.
 3. The candidate with the **highest liquidity** wins; `buyable` is
    `liquidityUsd >= BUYABLE_MIN_LIQUIDITY_USD` (from `@moneta/shared`).
 4. Token program + decimals come from the public Solana RPC
@@ -76,9 +85,9 @@ a wrong program id builds a failing instruction.
 
 ## Rate limits
 
-- `/rwas/*` is throttled to 240 req/min (below the 300/min Pro ceiling) with
+- CoinGecko requests share a 240 req/min limiter with
   exponential backoff on 429 and `Retry-After` support (`scripts/data/lib/http.ts`).
-- `/onchain/*` is throttled separately (180/min).
+- `/onchain/*` also has a 180 req/min limit.
 - Alpha Vantage free tier allows 25 calls/day: cached symbols are skipped, so
   rerunning on the next day continues where the previous run stopped.
 - Wikimedia Commons throttles anonymous bursts: `fetch-eval-photos.ts` spaces

@@ -1,0 +1,90 @@
+{
+ "id": "mp-materials",
+ "symbol": "mp",
+ "name": "MP Materials",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71444/thumb/mpon_160x160.png?1767889675",
+  "small": "https://coin-images.coingecko.com/coins/images/71444/small/mpon_160x160.png?1767889675",
+  "large": "https://coin-images.coingecko.com/coins/images/71444/large/mpon_160x160.png?1767889675"
+ },
+ "web_slug": "mp-materials",
+ "tokens": [
+  {
+   "id": "mp-materials-ondo-tokenized",
+   "symbol": "mpon",
+   "name": "MP Materials (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x75846a2b2eeee6575ac775f9984be54fd1d08189",
+    "binance-smart-chain": "0x4baf4dc56cf6a525a0874e25cc6372a6a8915135",
+    "solana": "XwFm5GiKPVTvPiEbQpdc6vJbFEpsUXRMf6TcSxnondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "mp-materials-rstock",
+   "symbol": "rmp",
+   "name": "MP Materials Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x583c87f50594cefb90f329b5d8beb88f6c64196d",
+    "morph-l2": "0xefc8944ddcc84712d4a56c480e87dc41b936d2bc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mp-materials-dinari-tokenized-stock",
+   "symbol": "mp",
+   "name": "MP Materials (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x751ef3bc42413194e41540403419de5f585b1fbc",
+    "base": "0x7dcada74c7c8d5847436f94058b10ccc310ebf21",
+    "arbitrum-one": "0x9f4cf3f16389993df36c4064ac4e4bca6227d402",
+    "avalanche": "0x751ef3bc42413194e41540403419de5f585b1fbc"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "mp-materials-xstock",
+   "symbol": "mpx",
+   "name": "MP Materials xStock",
+   "platforms": {
+    "arbitrum-one": "0x75d3c07dce9f1424dce574f78242e7ef1696b8a2",
+    "binance-smart-chain": "0x75d3c07dce9f1424dce574f78242e7ef1696b8a2",
+    "ethereum": "0x75d3c07dce9f1424dce574f78242e7ef1696b8a2",
+    "hyperevm": "0x75d3c07dce9f1424dce574f78242e7ef1696b8a2",
+    "ink": "0x75d3c07dce9f1424dce574f78242e7ef1696b8a2",
+    "mantle": "0x75d3c07dce9f1424dce574f78242e7ef1696b8a2",
+    "optimistic-ethereum": "0x75d3c07dce9f1424dce574f78242e7ef1696b8a2",
+    "solana": "XsFARXCfXKCdu6BxV2WACBt3Dk88nxLujoqPzyyBib9",
+    "the-open-network": "EQA6gnuGKk3duhHXmyLrGh0Sks06I4Gi4FD5lLhOYFl8U2Ur",
+    "x-layer": "0x75d3c07dce9f1424dce574f78242e7ef1696b8a2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "mp-materials-corp-coinbase-tokenized-stock",
+   "symbol": "mpc",
+   "name": "MP Materials Corp. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000003958003d801724f9d3"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

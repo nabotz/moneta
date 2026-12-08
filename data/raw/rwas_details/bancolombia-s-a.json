@@ -1,0 +1,28 @@
+{
+ "id": "bancolombia-s-a",
+ "symbol": "cib",
+ "name": "BanColombia S.A.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177888/thumb/finnhub_logo20260911-1-87tixn.png?1789121170",
+  "small": "https://coin-images.coingecko.com/coins/images/102177888/small/finnhub_logo20260911-1-87tixn.png?1789121170",
+  "large": "https://coin-images.coingecko.com/coins/images/102177888/large/finnhub_logo20260911-1-87tixn.png?1789121170"
+ },
+ "web_slug": "bancolombia-s-a",
+ "tokens": [
+  {
+   "id": "bancolombia-s-a-rstock",
+   "symbol": "rcib",
+   "name": "BanColombia S.A. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xcde98b2dce21c7bb9a6edb0ef34c9ca4fbc883df",
+    "morph-l2": "0x0896a5d46d9de9e0e8b3d2196b8719d6c429652d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-16T15:10:40Z"
+}

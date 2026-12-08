@@ -1,0 +1,73 @@
+{
+ "id": "ups",
+ "symbol": "ups",
+ "name": "UPS",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178278/thumb/UPS.png?1789233649",
+  "small": "https://coin-images.coingecko.com/coins/images/102178278/small/UPS.png?1789233649",
+  "large": "https://coin-images.coingecko.com/coins/images/102178278/large/UPS.png?1789233649"
+ },
+ "web_slug": "ups",
+ "tokens": [
+  {
+   "id": "ups-robinhood-tokenized-stock",
+   "symbol": "ups",
+   "name": "UPS • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xf23250dac154d05bb671cb0d0ebef3c635c79ce2"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "united-parcel-service-backpack-securities",
+   "symbol": "ups",
+   "name": "United Parcel Service (Backpack Securities)",
+   "platforms": {
+    "solana": "UPSqUeMHcWbkdg784XuBUEF9DtySSnW9ur5LAVdcuB9"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "united-parcel-service-rstock",
+   "symbol": "rups",
+   "name": "UPS Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x25eafa9f9832e068b3023458d3f1e259eaf9bbef",
+    "morph-l2": "0xbf10d43e78b0ed31c8cee9a81bc69c4f4a60ecb1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "united-parcel-service-xstock",
+   "symbol": "upsx",
+   "name": "United Parcel Service xStock",
+   "platforms": {
+    "arbitrum-one": "0xf19423dea91ace37fba0edd46a521be6330b791a",
+    "binance-smart-chain": "0xf19423dea91ace37fba0edd46a521be6330b791a",
+    "ethereum": "0xf19423dea91ace37fba0edd46a521be6330b791a",
+    "hyperevm": "0xf19423dea91ace37fba0edd46a521be6330b791a",
+    "ink": "0xf19423dea91ace37fba0edd46a521be6330b791a",
+    "optimistic-ethereum": "0xf19423dea91ace37fba0edd46a521be6330b791a",
+    "solana": "XsnqNkeDhvaK8C5B3Z4D1ciCupVAgkw1AdS3U2uEn26",
+    "the-open-network": "EQBxmApQysTmtiRzWnZ3xoGZ8MwALD3OxooAZlrDkML6Jw8q",
+    "x-layer": "0xf19423dea91ace37fba0edd46a521be6330b791a",
+    "mantle": "0xf19423dea91ace37fba0edd46a521be6330b791a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:40Z"
+}

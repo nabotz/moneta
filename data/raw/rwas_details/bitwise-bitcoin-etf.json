@@ -1,0 +1,30 @@
+{
+ "id": "bitwise-bitcoin-etf",
+ "symbol": "bitb",
+ "name": "Bitwise Bitcoin ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174933/thumb/dinari-logo-green-with-margin.png?1785402613",
+  "small": "https://coin-images.coingecko.com/coins/images/102174933/small/dinari-logo-green-with-margin.png?1785402613",
+  "large": "https://coin-images.coingecko.com/coins/images/102174933/large/dinari-logo-green-with-margin.png?1785402613"
+ },
+ "web_slug": "bitwise-bitcoin-etf",
+ "tokens": [
+  {
+   "id": "bitwise-bitcoin-etf-dinari-tokenized-etf",
+   "symbol": "bitb",
+   "name": "Bitwise Bitcoin ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xc4a217a8b2cdf85eb8206391ae3723d72b3a4e04",
+    "base": "0x5ea14145f62dbf26fc7b0eb8fa8c71e1af468207",
+    "arbitrum-one": "0x769ff50fd49900a6c53b2af049eacb83dad52bdf",
+    "avalanche": "0xcb6ee756b9df78c84c6bd380b5ac8b10c3843f1d"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T23:28:20Z"
+}

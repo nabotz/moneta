@@ -1,0 +1,63 @@
+{
+ "id": "deere",
+ "symbol": "de",
+ "name": "Deere",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71419/thumb/deon_160x160.png?1767881213",
+  "small": "https://coin-images.coingecko.com/coins/images/71419/small/deon_160x160.png?1767881213",
+  "large": "https://coin-images.coingecko.com/coins/images/71419/large/deon_160x160.png?1767881213"
+ },
+ "web_slug": "deere",
+ "tokens": [
+  {
+   "id": "deere-ondo-tokenized-stocks",
+   "symbol": "deon",
+   "name": "Deere (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x32d7c413fd3477e86b8ec6b0bb8f3ac510eafaae",
+    "binance-smart-chain": "0x90ccbb75d61cb65cd73a3abb5df04a75961612b7",
+    "solana": "CqQyAZjB9LGFTG95eiadGTkfhd9QA12ProeKsQmondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "deere-rstock",
+   "symbol": "rde",
+   "name": "Deere Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x733e47774530a3cb37ef4878a59698b3cb8b9f5f",
+    "morph-l2": "0xf511c98731044ed1b5147802da38925a0bb52285"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "deere-xstock",
+   "symbol": "dex",
+   "name": "Deere xStock",
+   "platforms": {
+    "arbitrum-one": "0x6b530e7df5a66422672632ca1a3277c497f0afcb",
+    "binance-smart-chain": "0x6b530e7df5a66422672632ca1a3277c497f0afcb",
+    "ethereum": "0x6b530e7df5a66422672632ca1a3277c497f0afcb",
+    "hyperevm": "0x6b530e7df5a66422672632ca1a3277c497f0afcb",
+    "ink": "0x6b530e7df5a66422672632ca1a3277c497f0afcb",
+    "optimistic-ethereum": "0x6b530e7df5a66422672632ca1a3277c497f0afcb",
+    "solana": "Xsh3Lt6pLpH65udstiFuZThJ6gyQTL6ryVXtNwEy5zd",
+    "the-open-network": "EQB_MteXYzBuO6Ax5tY_CVM_FvcxTvykZ-kjE8E9tjYIO5F-",
+    "x-layer": "0x6b530e7df5a66422672632ca1a3277c497f0afcb",
+    "mantle": "0x6b530e7df5a66422672632ca1a3277c497f0afcb"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:10Z"
+}

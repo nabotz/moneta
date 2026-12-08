@@ -1,0 +1,28 @@
+{
+ "id": "korea-electric-power-corporation-kepco",
+ "symbol": "kep",
+ "name": "Korea Electric Power Corporation (KEPCO)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177968/thumb/finnhub_logo20260911-1-29g8t2.png?1789121413",
+  "small": "https://coin-images.coingecko.com/coins/images/102177968/small/finnhub_logo20260911-1-29g8t2.png?1789121413",
+  "large": "https://coin-images.coingecko.com/coins/images/102177968/large/finnhub_logo20260911-1-29g8t2.png?1789121413"
+ },
+ "web_slug": "korea-electric-power-corporation-kepco",
+ "tokens": [
+  {
+   "id": "korea-electric-power-corporation-kepco-rstock",
+   "symbol": "rkep",
+   "name": "Korea Electric Power Corporation (KEPCO) Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x13a594d6bd91bb936ca67da2948dee11e5d79716",
+    "morph-l2": "0x91ca5b21f61a0944ff034fb13d9419ab0e7e7ecb"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-20T19:37:20Z"
+}

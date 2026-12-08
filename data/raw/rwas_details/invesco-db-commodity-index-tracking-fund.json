@@ -1,0 +1,42 @@
+{
+ "id": "invesco-db-commodity-index-tracking-fund",
+ "symbol": "dbc",
+ "name": "Invesco DB Commodity Index Tracking Fund",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71429/thumb/dbcon_160x160.png?1767882634",
+  "small": "https://coin-images.coingecko.com/coins/images/71429/small/dbcon_160x160.png?1767882634",
+  "large": "https://coin-images.coingecko.com/coins/images/71429/large/dbcon_160x160.png?1767882634"
+ },
+ "web_slug": "invesco-db-commodity-index-tracking-fund",
+ "tokens": [
+  {
+   "id": "invesco-db-commodity-index-tracking-fund-ondo-tokenized-etf",
+   "symbol": "dbcon",
+   "name": "Invesco DB Commodity Index Tracking Fund (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x20224080ad516769723c9a4a18325fc4e8c9ab5d",
+    "binance-smart-chain": "0xfc2067e3e6a289c205151d96ef67a032f339566d",
+    "solana": "td1aY5AvYQuwGD75qNq9aPipMexraN9mQXJwqifondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "invesco-db-commodity-index-tracking-fund-rstock",
+   "symbol": "rdbc",
+   "name": "Invesco DB Commodity Index Tracking Fund Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xed56f12a5d50935624ba7483c9461120c2d3d3f0",
+    "morph-l2": "0xe071a0cf381ea038ff4f2ae21ca85295dac119d7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:33:30Z"
+}

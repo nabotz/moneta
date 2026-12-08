@@ -1,0 +1,28 @@
+{
+ "id": "rio-tinto",
+ "symbol": "rio",
+ "name": "Rio Tinto",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177374/thumb/RIO.png?1789117708",
+  "small": "https://coin-images.coingecko.com/coins/images/102177374/small/RIO.png?1789117708",
+  "large": "https://coin-images.coingecko.com/coins/images/102177374/large/RIO.png?1789117708"
+ },
+ "web_slug": "rio-tinto",
+ "tokens": [
+  {
+   "id": "rio-tinto-rstock",
+   "symbol": "rrio",
+   "name": "Rio Tinto Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x680a4e8752dde9859c7b981308d2085202fded65",
+    "morph-l2": "0x83e3a714ec681c72ae7fa2f034e45f29ad350cfa"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:20Z"
+}

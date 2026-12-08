@@ -1,0 +1,30 @@
+{
+ "id": "american-bitcoin",
+ "symbol": "abtc",
+ "name": "American Bitcoin",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175172/thumb/dinari-logo-green-with-margin.png?1785403458",
+  "small": "https://coin-images.coingecko.com/coins/images/102175172/small/dinari-logo-green-with-margin.png?1785403458",
+  "large": "https://coin-images.coingecko.com/coins/images/102175172/large/dinari-logo-green-with-margin.png?1785403458"
+ },
+ "web_slug": "american-bitcoin",
+ "tokens": [
+  {
+   "id": "american-bitcoin-dinari-tokenized-stock",
+   "symbol": "abtc",
+   "name": "American Bitcoin (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc8b23d3fa71c9c8586f50d32a98a6678253c91ba",
+    "base": "0x1ea213f74f5ee89e98cc46ad4ee017cdde319fd8",
+    "arbitrum-one": "0x545b758c84a7806a22091a573131812bce81c4a4",
+    "avalanche": "0xc8b23d3fa71c9c8586f50d32a98a6678253c91ba"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:40Z"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "ishares-expanded-tech-software-etf",
+ "symbol": "igv",
+ "name": "iShares Expanded Tech-Software ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173912/thumb/igvon_160x160.png?1781494503",
+  "small": "https://coin-images.coingecko.com/coins/images/102173912/small/igvon_160x160.png?1781494503",
+  "large": "https://coin-images.coingecko.com/coins/images/102173912/large/igvon_160x160.png?1781494503"
+ },
+ "web_slug": "ishares-expanded-tech-software-etf",
+ "tokens": [
+  {
+   "id": "ishares-expanded-tech-software-etf-ondo-tokenized",
+   "symbol": "igvon",
+   "name": "iShares Expanded Tech-Software ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa9e5c59f34397fe6baa9e4da139ba4e63bd84324",
+    "binance-smart-chain": "0xa046c2f0a1ac0a0e8829efc12163ae892ceafac2",
+    "solana": "jYxKRFuXr6PEkzPpf1wWF7DhLL4gxGJ95Pv2NGrondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-expanded-tech-software-sector-etf-bstocks-tokenized-etf",
+   "symbol": "igvb",
+   "name": "iShares Expanded Tech-Software Sector ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x3f9550a5355e11c4c4e24a82e47b53a4a5d1e17d"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "ishares-expanded-tech-software-sector-etf-rstock",
+   "symbol": "rigv",
+   "name": "iShares Expanded Tech-Software ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x54130d9e1ba0b42e6ff88bf44d46143976c6ed9b",
+    "morph-l2": "0x91bd7a6f8970a889972c7ba1d2d5ea4ce9017051"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:10Z"
+}

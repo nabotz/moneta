@@ -1,0 +1,54 @@
+{
+ "id": "symbotic",
+ "symbol": "sym",
+ "name": "Symbotic",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173834/thumb/symon_160x160.png?1781494591",
+  "small": "https://coin-images.coingecko.com/coins/images/102173834/small/symon_160x160.png?1781494591",
+  "large": "https://coin-images.coingecko.com/coins/images/102173834/large/symon_160x160.png?1781494591"
+ },
+ "web_slug": "symbotic",
+ "tokens": [
+  {
+   "id": "symbotic-ondo-tokenized",
+   "symbol": "symon",
+   "name": "Symbotic (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x41d022c6008fbf431c5e5e88246a948b9e941ea3",
+    "binance-smart-chain": "0xc79fc7af952c8b41c6b7b7657dd24f44f7c10f2a",
+    "solana": "nP42LxpSZkUfnBUxiFsHxL5GKYWRZ1VxqGkMTNwondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "symbotic-inc-rstock",
+   "symbol": "rsym",
+   "name": "Symbotic Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x13ec25cfac61bf0729dca7397d1eca205209fd70",
+    "morph-l2": "0xe073926499857cc5285a5c8dc45c2577dafd0213"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "symbotic-inc-coinbase-tokenized-stock",
+   "symbol": "symc",
+   "name": "Symbotic Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000047984ecae84db5fcf9"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

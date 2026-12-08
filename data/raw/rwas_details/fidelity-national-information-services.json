@@ -1,0 +1,77 @@
+{
+ "id": "fidelity-national-information-services",
+ "symbol": "fis",
+ "name": "Fidelity National Information Services",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177710/thumb/finnhub_logo20260911-1-zani0z.png?1789120625",
+  "small": "https://coin-images.coingecko.com/coins/images/102177710/small/finnhub_logo20260911-1-zani0z.png?1789120625",
+  "large": "https://coin-images.coingecko.com/coins/images/102177710/large/finnhub_logo20260911-1-zani0z.png?1789120625"
+ },
+ "web_slug": "fidelity-national-information-services",
+ "tokens": [
+  {
+   "id": "fidelity-national-information-services-rstock",
+   "symbol": "rfis",
+   "name": "Fidelity National Information Services Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe7422d75cbb35f44ae86ab3e4b88b8bfa0a8a3ea"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "fidelity-national-information-services-dinari-tokenized-stock",
+   "symbol": "fis",
+   "name": "Fidelity National Information Services (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc6cc91506b22d68437b1e5be4bdc1818a7fd74eb",
+    "base": "0xc6cc91506b22d68437b1e5be4bdc1818a7fd74eb",
+    "arbitrum-one": "0x04390c214d786806cf5b8db37294f6a30c69b3cd",
+    "avalanche": "0xc6cc91506b22d68437b1e5be4bdc1818a7fd74eb"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "fidelity-national-information-services-xstock",
+   "symbol": "fisx",
+   "name": "Fidelity National Information Services xStock",
+   "platforms": {
+    "arbitrum-one": "0x41dbd486e11dc88ac498d740ed3d7a4985ce07f5",
+    "binance-smart-chain": "0x41dbd486e11dc88ac498d740ed3d7a4985ce07f5",
+    "ethereum": "0x41dbd486e11dc88ac498d740ed3d7a4985ce07f5",
+    "hyperevm": "0x41dbd486e11dc88ac498d740ed3d7a4985ce07f5",
+    "ink": "0x41dbd486e11dc88ac498d740ed3d7a4985ce07f5",
+    "optimistic-ethereum": "0x41dbd486e11dc88ac498d740ed3d7a4985ce07f5",
+    "solana": "XsTdkPyDNVtJYUjV7VhyZwtqQmA2Lg4DdTkRjYPD2gQ",
+    "the-open-network": "EQB7TieAeLJABWBG5MwdSjWv1Era8hefxfDOnSP3UpxovMSr",
+    "x-layer": "0x41dbd486e11dc88ac498d740ed3d7a4985ce07f5",
+    "mantle": "0x41dbd486e11dc88ac498d740ed3d7a4985ce07f5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "fidelity-national-information-services-stove-tokenized-stock",
+   "symbol": "fiss",
+   "name": "Fidelity National Information Services (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x051a0c09b9a907896b4fca46e82b45d71bc046e6",
+    "pharos": "0xb8a76e9967d66a357833c9dfed40797c3df2327d",
+    "binance-smart-chain": "0x39a95f551146b2f669dd3f481bb746bdc7b3bc2a"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T23:30:40Z"
+}

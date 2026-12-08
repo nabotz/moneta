@@ -1,0 +1,33 @@
+{
+ "id": "ishares-treasury-bond-1-3yr-ucits-etf",
+ "symbol": "ibta.l",
+ "name": "iShares $ Treasury Bond 1-3yr UCITS ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/31880/thumb/200p_bIBTA_3.png?1740625665",
+  "small": "https://coin-images.coingecko.com/coins/images/31880/small/200p_bIBTA_3.png?1740625665",
+  "large": "https://coin-images.coingecko.com/coins/images/31880/large/200p_bIBTA_3.png?1740625665"
+ },
+ "web_slug": "ishares-treasury-bond-1-3yr-ucits-etf",
+ "tokens": [
+  {
+   "id": "backed-ibta-treasury-bond-1-3yr",
+   "symbol": "bibta",
+   "name": "Backed IBTA $ Treasury Bond 1-3yr",
+   "platforms": {
+    "ethereum": "0x52d134c6db5889fad3542a09eaf7aa90c0fdf9e4",
+    "base": "0x52d134c6db5889fad3542a09eaf7aa90c0fdf9e4",
+    "arbitrum-one": "0x52d134c6db5889fad3542a09eaf7aa90c0fdf9e4",
+    "polygon-pos": "0x52d134c6db5889fad3542a09eaf7aa90c0fdf9e4",
+    "binance-smart-chain": "0x52d134c6db5889fad3542a09eaf7aa90c0fdf9e4",
+    "avalanche": "0x52d134c6db5889fad3542a09eaf7aa90c0fdf9e4",
+    "xdai": "0x52d134c6db5889fad3542a09eaf7aa90c0fdf9e4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-17T05:13:40Z"
+}

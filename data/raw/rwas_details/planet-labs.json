@@ -1,0 +1,66 @@
+{
+ "id": "planet-labs",
+ "symbol": "pl",
+ "name": "Planet Labs",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173775/thumb/plon_160x160.png?1781494268",
+  "small": "https://coin-images.coingecko.com/coins/images/102173775/small/plon_160x160.png?1781494268",
+  "large": "https://coin-images.coingecko.com/coins/images/102173775/large/plon_160x160.png?1781494268"
+ },
+ "web_slug": "planet-labs",
+ "tokens": [
+  {
+   "id": "planet-labs-pbc-robinhood-token",
+   "symbol": "pl",
+   "name": "Planet Labs PBC • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xaa4d64474c172010ab57719cb9951e6142a100d3"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "planet-labs-ondo-tokenized",
+   "symbol": "plon",
+   "name": "Planet Labs (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa656c5dd6b64b3acb6e32af8a876a48b5748f858",
+    "binance-smart-chain": "0xf9015e0b3ab4ddd216f522d6150db826c9be83f8",
+    "solana": "aq2zXUHqx7Zk6HSJH2GYsNajQJZj9f3dV7gAzfuondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "planet-labs-rstock",
+   "symbol": "rpl",
+   "name": "Planet Labs Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe11d163ef4f0a4d2b951a9b0ce2309b9968756b2",
+    "morph-l2": "0x01712ffaddebf5a7e5c93cbf99ec24bef0a87d68"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "planet-labs-pbc-coinbase-tokenized-stock",
+   "symbol": "plc",
+   "name": "Planet Labs PBC (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000cb6b2f4e33f0471556"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:50Z"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "paychex",
+ "symbol": "payx",
+ "name": "Paychex",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177607/thumb/49bf869dce5e31f31af0157c417a879e.png?1789118467",
+  "small": "https://coin-images.coingecko.com/coins/images/102177607/small/49bf869dce5e31f31af0157c417a879e.png?1789118467",
+  "large": "https://coin-images.coingecko.com/coins/images/102177607/large/49bf869dce5e31f31af0157c417a879e.png?1789118467"
+ },
+ "web_slug": "paychex",
+ "tokens": [
+  {
+   "id": "paychex-rstock",
+   "symbol": "rpayx",
+   "name": "Paychex Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x467eb67f5f370560e11baa5cf7a1474e069eb2d3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "paychex-xstock",
+   "symbol": "payxx",
+   "name": "Paychex xStock",
+   "platforms": {
+    "arbitrum-one": "0xcd3da7bfcaf214cbabb74fcf00d40952f83646e8",
+    "binance-smart-chain": "0xcd3da7bfcaf214cbabb74fcf00d40952f83646e8",
+    "ethereum": "0xcd3da7bfcaf214cbabb74fcf00d40952f83646e8",
+    "hyperevm": "0xcd3da7bfcaf214cbabb74fcf00d40952f83646e8",
+    "ink": "0xcd3da7bfcaf214cbabb74fcf00d40952f83646e8",
+    "optimistic-ethereum": "0xcd3da7bfcaf214cbabb74fcf00d40952f83646e8",
+    "solana": "Xsuo3Vd8T7MVAx3miKJ1beX4sGutzdL3GJsjk1yFbxA",
+    "the-open-network": "EQAeCysQU9W-DlTUFkmtPBHehHJDuzlUyhCmhzgbEYC91JXB",
+    "x-layer": "0xcd3da7bfcaf214cbabb74fcf00d40952f83646e8",
+    "mantle": "0xcd3da7bfcaf214cbabb74fcf00d40952f83646e8"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T14:38:20Z"
+}

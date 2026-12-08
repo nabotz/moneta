@@ -1,0 +1,27 @@
+{
+ "id": "royalty-pharma",
+ "symbol": "rprx",
+ "name": "Royalty Pharma",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177628/thumb/45d79f5a4579e1b95113a3e3612c62c3.png?1789118534",
+  "small": "https://coin-images.coingecko.com/coins/images/102177628/small/45d79f5a4579e1b95113a3e3612c62c3.png?1789118534",
+  "large": "https://coin-images.coingecko.com/coins/images/102177628/large/45d79f5a4579e1b95113a3e3612c62c3.png?1789118534"
+ },
+ "web_slug": "royalty-pharma",
+ "tokens": [
+  {
+   "id": "royalty-pharma-rstock",
+   "symbol": "rrprx",
+   "name": "Royalty Pharma Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdb2405655e9f2b4e329631b65cb98bd850c20c14"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-14T15:05:40Z"
+}

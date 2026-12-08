@@ -1,0 +1,164 @@
+{
+ "id": "palantir-technologies",
+ "symbol": "pltr",
+ "name": "Palantir Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68594/thumb/pltron_160x160.png?1756129883",
+  "small": "https://coin-images.coingecko.com/coins/images/68594/small/pltron_160x160.png?1756129883",
+  "large": "https://coin-images.coingecko.com/coins/images/68594/large/pltron_160x160.png?1756129883"
+ },
+ "web_slug": "palantir-technologies",
+ "tokens": [
+  {
+   "id": "palantir-technologies-ondo-tokenized-stock",
+   "symbol": "pltron",
+   "name": "Palantir Technologies (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x0c666485b02f7a87d21add7aeb9f5e64975aa490",
+    "binance-smart-chain": "0x9351abd19f42101dd36025e495b98e910b255d78",
+    "hyperevm": "0x039358ab6919159f6026ea4428595a5aaf12a35c",
+    "solana": "HfsnTS5qtdStwec9DfBrunRqnAMYMMz1kjv9Hu9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "palantir-xstock",
+   "symbol": "pltrx",
+   "name": "Palantir xStock",
+   "platforms": {
+    "arbitrum-one": "0x6d482cec5f9dd1f05ccee9fd3ff79b246170f8e2",
+    "binance-smart-chain": "0x6d482cec5f9dd1f05ccee9fd3ff79b246170f8e2",
+    "ethereum": "0x6d482cec5f9dd1f05ccee9fd3ff79b246170f8e2",
+    "solana": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "palantir-technologies-robinhood-tokenized-stock",
+   "symbol": "pltr",
+   "name": "Palantir Technologies • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "palantir-technologies-bstocks-tokenized-stock",
+   "symbol": "pltrb",
+   "name": "Palantir Technologies (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x0ca5d51d0277bd006fd9607d3e560785ebad8222"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "palantir-rstock",
+   "symbol": "rpltr",
+   "name": "Palantir Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdb1a79026ba57e67c0e769e8be8318fdcacbc909",
+    "morph-l2": "0xd927809f659430b4a9271bfc625a398f6f97c38a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "palantir-coinbase-tokenized-stock",
+   "symbol": "pltrc",
+   "name": "Palantir (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000007d16372840df4dabbe"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "palantir-securitize-tokenized-stock",
+   "symbol": "pltr",
+   "name": "Palantir (Securitize Tokenized Stock)",
+   "platforms": {
+    "solana": "hRhNSeHmMDuUntu44WSu5D25gy8R35ctw3UG3HeCHKi"
+   },
+   "issuer_details": {
+    "id": "securitize-ecosystem",
+    "name": "Securitize"
+   }
+  },
+  {
+   "id": "palantir-technologies-dinari-tokenized-stock",
+   "symbol": "pltr",
+   "name": "Palantir Technologies (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xa5a5710877caa36587f458af803e7312bb7ae934",
+    "base": "0x4439039df7b1215a5fecc54beda747b5c0048fdb",
+    "arbitrum-one": "0x157187a8e2215bb2ef86d38c17ebb3286b5ba53d",
+    "avalanche": "0x9662bfbae559e6b959fd02064c0eadef0d330737"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "palantir-astock",
+   "symbol": "apltr",
+   "name": "Palantir aStock",
+   "platforms": {
+    "arbitrum-one": "0xb95956daace89226185fb696c2cc3f0d9bbfd4e3",
+    "monad": "0xb95956daace89226185fb696c2cc3f0d9bbfd4e3",
+    "ethereum": "0xb95956daace89226185fb696c2cc3f0d9bbfd4e3",
+    "base": "0xb95956daace89226185fb696c2cc3f0d9bbfd4e3",
+    "robinhood": "0xb95956daace89226185fb696c2cc3f0d9bbfd4e3",
+    "binance-smart-chain": "0xb95956daace89226185fb696c2cc3f0d9bbfd4e3"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "palantir-technologies-backpack-securities",
+   "symbol": "pltr",
+   "name": "Palantir Technologies (Backpack Securities)",
+   "platforms": {
+    "solana": "PLTRu9F7TDWqMePPuRSopGFm2tQbrYtiJsFpHQJjafF"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "palantir-stove-tokenized-stock",
+   "symbol": "pltrs",
+   "name": "Palantir (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xc8c76fb02c267e7d309bc489275959878d5de809",
+    "pharos": "0x74cfb201b44430142b2eeafb10bf32ccb0f5c150",
+    "binance-smart-chain": "0x9568f898f0bca7de373baa9b6f6a074ca48f793e"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

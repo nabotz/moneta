@@ -1,0 +1,28 @@
+{
+ "id": "takeda-pharmaceutical-company-limited",
+ "symbol": "tak",
+ "name": "Takeda Pharmaceutical Company Limited",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177760/thumb/finnhub_logo20260911-1-3do3tg.png?1789120773",
+  "small": "https://coin-images.coingecko.com/coins/images/102177760/small/finnhub_logo20260911-1-3do3tg.png?1789120773",
+  "large": "https://coin-images.coingecko.com/coins/images/102177760/large/finnhub_logo20260911-1-3do3tg.png?1789120773"
+ },
+ "web_slug": "takeda-pharmaceutical-company-limited",
+ "tokens": [
+  {
+   "id": "takeda-pharmaceutical-company-limited-rstock",
+   "symbol": "rtak",
+   "name": "Takeda Pharmaceutical Company Limited Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x87f3dc29165e41c5cf34cf2b1563701cd5cef620",
+    "morph-l2": "0x4f313de9adc3aff3721633dd279db9241c1a7334"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-25T09:18:00Z"
+}

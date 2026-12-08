@@ -1,0 +1,68 @@
+{
+ "id": "strive",
+ "symbol": "asst",
+ "name": "Strive",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177548/thumb/7e8a121bedc9fee29d5b59ae0e723256.png?1789118281",
+  "small": "https://coin-images.coingecko.com/coins/images/102177548/small/7e8a121bedc9fee29d5b59ae0e723256.png?1789118281",
+  "large": "https://coin-images.coingecko.com/coins/images/102177548/large/7e8a121bedc9fee29d5b59ae0e723256.png?1789118281"
+ },
+ "web_slug": "strive",
+ "tokens": [
+  {
+   "id": "strive-rstock",
+   "symbol": "rasst",
+   "name": "Strive Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa1dcfeb1a6747dfda294b915d2b7c5951b9af4b2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "strive-dinari-tokenized-stock",
+   "symbol": "asst",
+   "name": "Strive (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x81f7c5d0d1a8a61a66d52af4bb3f8b67c5873451",
+    "base": "0xcc7cef3de42be48110e1fb753e4a314cf6a574f2",
+    "arbitrum-one": "0xade3da26fa78ef08960ba17285e963bcc3e286fb",
+    "avalanche": "0x36e78da8653946108c83941cf5818013cca86eda"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "strive-ondo-tokenized",
+   "symbol": "asston",
+   "name": "Strive (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x6e8cbac353079ec3a31ae950961e6ade258cf597",
+    "binance-smart-chain": "0x80d672ea969ea634345618312c8ccf4322f0675c",
+    "solana": "qe2YvLAnZ2SjwQahVRPiaJPMWwemEZ9GFamxdeMondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "strive-inc-coinbase-tokenized-stock",
+   "symbol": "asstc",
+   "name": "Strive, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000002cd78d7c981e97c330"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

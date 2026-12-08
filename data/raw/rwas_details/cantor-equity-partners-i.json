@@ -1,0 +1,30 @@
+{
+ "id": "cantor-equity-partners-i",
+ "symbol": "cepo",
+ "name": "Cantor Equity Partners I",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175153/thumb/dinari-logo-green-with-margin.png?1785403391",
+  "small": "https://coin-images.coingecko.com/coins/images/102175153/small/dinari-logo-green-with-margin.png?1785403391",
+  "large": "https://coin-images.coingecko.com/coins/images/102175153/large/dinari-logo-green-with-margin.png?1785403391"
+ },
+ "web_slug": "cantor-equity-partners-i",
+ "tokens": [
+  {
+   "id": "cantor-equity-partners-i-dinari-tokenized-stock",
+   "symbol": "cepo",
+   "name": "Cantor Equity Partners I (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x004e6c2902e82038d683261f04ea955f47d2d66c",
+    "base": "0xed0832d550a5174fed3e8c7abc3ddb9ce27dc265",
+    "arbitrum-one": "0x2e98093f5757f7bd7485c58bae62c622e75dd047",
+    "avalanche": "0x004e6c2902e82038d683261f04ea955f47d2d66c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-11-07T05:00:30Z"
+}

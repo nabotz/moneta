@@ -1,0 +1,55 @@
+{
+ "id": "sony-group",
+ "symbol": "sony",
+ "name": "Sony Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179421/thumb/SONYc-icon-200.png?1791737658",
+  "small": "https://coin-images.coingecko.com/coins/images/102179421/small/SONYc-icon-200.png?1791737658",
+  "large": "https://coin-images.coingecko.com/coins/images/102179421/large/SONYc-icon-200.png?1791737658"
+ },
+ "web_slug": "sony-group",
+ "tokens": [
+  {
+   "id": "sony-group-corporation-coinbase-tokenized-stock",
+   "symbol": "sonyc",
+   "name": "Sony Group Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000a26326a922ffa87f6c"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "sony-rstock",
+   "symbol": "rsony",
+   "name": "Sony Group Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8fdcd0fc31bd583878a49163ad470065f325fc21",
+    "morph-l2": "0x488e1292da6332844e6bb3679b51219fcf83e56a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "sony-group-dinari-tokenized-stock",
+   "symbol": "sony",
+   "name": "Sony Group (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xb49e40e97b41b253ecfe6b01a11f1a4f021724f9",
+    "base": "0x62cc07128dec1451ca55d20465cca80dbc24ca6d",
+    "arbitrum-one": "0x5644fe2f365397a0313ee323da3ead314405c09a",
+    "avalanche": "0xa159af47d6c3aa5e3846cdf7de9cb18ef051522f"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

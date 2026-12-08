@@ -1,0 +1,53 @@
+{
+ "id": "tempus-ai",
+ "symbol": "tem",
+ "name": "Tempus AI",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177238/thumb/e2e3f2b6253892310c99ff43e6694c40.png?1789117262",
+  "small": "https://coin-images.coingecko.com/coins/images/102177238/small/e2e3f2b6253892310c99ff43e6694c40.png?1789117262",
+  "large": "https://coin-images.coingecko.com/coins/images/102177238/large/e2e3f2b6253892310c99ff43e6694c40.png?1789117262"
+ },
+ "web_slug": "tempus-ai",
+ "tokens": [
+  {
+   "id": "tempus-ai-rstock",
+   "symbol": "rtem",
+   "name": "Tempus AI Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x006bc18bb00314e6146099e44c1b271cecc6888a",
+    "morph-l2": "0x66d5ed1631d0f55bad634613bc1c00641891fd1b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "tempus-ai-inc-robinhood-token",
+   "symbol": "tem",
+   "name": "Tempus AI, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xb1cc0ec7db69cf43539119814df40071b9d61793"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "tempus-ai-xstock",
+   "symbol": "temx",
+   "name": "Tempus AI xStock",
+   "platforms": {
+    "ethereum": "0x61aee4f4e6b62806c26eaff921e7f41782ca2e03",
+    "solana": "XsBgbNRDujfznQq8P4NLKEkRTbPxUVt4v1xwkDzMMtQ"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

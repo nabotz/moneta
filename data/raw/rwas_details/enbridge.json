@@ -1,0 +1,42 @@
+{
+ "id": "enbridge",
+ "symbol": "enb",
+ "name": "Enbridge",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173776/thumb/enbon_160x160.png?1781494270",
+  "small": "https://coin-images.coingecko.com/coins/images/102173776/small/enbon_160x160.png?1781494270",
+  "large": "https://coin-images.coingecko.com/coins/images/102173776/large/enbon_160x160.png?1781494270"
+ },
+ "web_slug": "enbridge",
+ "tokens": [
+  {
+   "id": "enbridge-ondo-tokenized",
+   "symbol": "enbon",
+   "name": "Enbridge (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb2e9ec5c62f78596ca4a21a21570b9a00c6d226c",
+    "binance-smart-chain": "0x5397cb3f1e419050d9d7160756de0f4ed4f5f898",
+    "solana": "aqEnHXRnXEQwDXEiFSEU4xHziw3Fco4b5JPkTtnondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "enbridge-rstock",
+   "symbol": "renb",
+   "name": "Enbridge Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x02145f18a02e26e9ec2a2076ac6590e391d23151",
+    "morph-l2": "0x7398743d02ef6f57d1e2048070bc8cec6faf84c5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T08:55:40Z"
+}

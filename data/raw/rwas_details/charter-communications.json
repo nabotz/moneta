@@ -1,0 +1,49 @@
+{
+ "id": "charter-communications",
+ "symbol": "chtr",
+ "name": "Charter Communications",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177936/thumb/finnhub_logo20260911-1-az3zsc.png?1789121314",
+  "small": "https://coin-images.coingecko.com/coins/images/102177936/small/finnhub_logo20260911-1-az3zsc.png?1789121314",
+  "large": "https://coin-images.coingecko.com/coins/images/102177936/large/finnhub_logo20260911-1-az3zsc.png?1789121314"
+ },
+ "web_slug": "charter-communications",
+ "tokens": [
+  {
+   "id": "charter-communications-inc-rstock",
+   "symbol": "rchtr",
+   "name": "Charter Communications Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x89a4c014f853a83fd61ddebdfa9c46ecd63f0582",
+    "morph-l2": "0x61ddc795f9446a92b1a751d0cd5d5419f9ee34fb"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "charter-communications-xstock",
+   "symbol": "chtrx",
+   "name": "Charter Communications xStock",
+   "platforms": {
+    "arbitrum-one": "0xef0a450dc85989ca228fa7198e17c834218c5334",
+    "binance-smart-chain": "0xef0a450dc85989ca228fa7198e17c834218c5334",
+    "ethereum": "0xef0a450dc85989ca228fa7198e17c834218c5334",
+    "hyperevm": "0xef0a450dc85989ca228fa7198e17c834218c5334",
+    "ink": "0xef0a450dc85989ca228fa7198e17c834218c5334",
+    "optimistic-ethereum": "0xef0a450dc85989ca228fa7198e17c834218c5334",
+    "solana": "XstvDoqmcKjMHZP8FoWy3Ee2EkCf4KZgqNtg21WFW3X",
+    "the-open-network": "EQAdFDGj9IGM0L_dlreliTGUJvR74A6p2o-SlyMMjZLxVwte",
+    "x-layer": "0xef0a450dc85989ca228fa7198e17c834218c5334",
+    "mantle": "0xef0a450dc85989ca228fa7198e17c834218c5334"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-26T16:51:10Z"
+}

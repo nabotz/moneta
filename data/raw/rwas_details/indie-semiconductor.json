@@ -1,0 +1,53 @@
+{
+ "id": "indie-semiconductor",
+ "symbol": "indi",
+ "name": "indie Semiconductor",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178356/thumb/indi.png?1789384212",
+  "small": "https://coin-images.coingecko.com/coins/images/102178356/small/indi.png?1789384212",
+  "large": "https://coin-images.coingecko.com/coins/images/102178356/large/indi.png?1789384212"
+ },
+ "web_slug": "indie-semiconductor",
+ "tokens": [
+  {
+   "id": "indie-semiconductor-inc-astock",
+   "symbol": "aindi",
+   "name": "indie Semiconductor Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x7fe49b79e7acf9fbd840c8f11035c618425c36ca",
+    "robinhood": "0x7fe49b79e7acf9fbd840c8f11035c618425c36ca",
+    "base": "0x7fe49b79e7acf9fbd840c8f11035c618425c36ca",
+    "ethereum": "0x7fe49b79e7acf9fbd840c8f11035c618425c36ca",
+    "monad": "0x7fe49b79e7acf9fbd840c8f11035c618425c36ca",
+    "binance-smart-chain": "0x7fe49b79e7acf9fbd840c8f11035c618425c36ca"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "indie-semiconductor-xstock",
+   "symbol": "indix",
+   "name": "Indie Semiconductor xStock",
+   "platforms": {
+    "arbitrum-one": "0xdf4e8de684eab404a46af6140369d7905f3f2821",
+    "binance-smart-chain": "0xdf4e8de684eab404a46af6140369d7905f3f2821",
+    "ethereum": "0xdf4e8de684eab404a46af6140369d7905f3f2821",
+    "hyperevm": "0xdf4e8de684eab404a46af6140369d7905f3f2821",
+    "ink": "0xdf4e8de684eab404a46af6140369d7905f3f2821",
+    "mantle": "0xdf4e8de684eab404a46af6140369d7905f3f2821",
+    "optimistic-ethereum": "0xdf4e8de684eab404a46af6140369d7905f3f2821",
+    "solana": "XsHYm9cRdEJoogpxDSZVDa4g19fKqUFXWxKisLpEuVm",
+    "the-open-network": "EQAkAwDgT8eX1j5pPPbJxx9ji1zngSPhiiR3r4FJc2OTukD2",
+    "x-layer": "0xdf4e8de684eab404a46af6140369d7905f3f2821"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:30Z"
+}

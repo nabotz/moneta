@@ -1,0 +1,49 @@
+{
+ "id": "zimmer-biomet",
+ "symbol": "zbh",
+ "name": "Zimmer Biomet",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177895/thumb/finnhub_logo20260911-1-1ok1iu.png?1789121192",
+  "small": "https://coin-images.coingecko.com/coins/images/102177895/small/finnhub_logo20260911-1-1ok1iu.png?1789121192",
+  "large": "https://coin-images.coingecko.com/coins/images/102177895/large/finnhub_logo20260911-1-1ok1iu.png?1789121192"
+ },
+ "web_slug": "zimmer-biomet",
+ "tokens": [
+  {
+   "id": "zimmer-biomet-holdings-inc-rstock",
+   "symbol": "rzbh",
+   "name": "Zimmer Biomet Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xeb36108f700a608b9d8b5c8bdd7ce5f740b2a6b0",
+    "morph-l2": "0xfba98b25c5f457d414e52c4bb253788397fb7e42"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "zimmer-biomet-xstock",
+   "symbol": "zbhx",
+   "name": "Zimmer Biomet xStock",
+   "platforms": {
+    "arbitrum-one": "0x004de17f31eec9b7f601b662f234c6e484da8f77",
+    "binance-smart-chain": "0x004de17f31eec9b7f601b662f234c6e484da8f77",
+    "ethereum": "0x004de17f31eec9b7f601b662f234c6e484da8f77",
+    "hyperevm": "0x004de17f31eec9b7f601b662f234c6e484da8f77",
+    "ink": "0x004de17f31eec9b7f601b662f234c6e484da8f77",
+    "optimistic-ethereum": "0x004de17f31eec9b7f601b662f234c6e484da8f77",
+    "solana": "XsE48wmot6dKRcCGVQUXFSrpnRZ4U4yC762ZktjkoGW",
+    "the-open-network": "EQC4-qC3Y5yi_R_TcegFABmMLySbepYHEWqvnLyj9QjcJjtk",
+    "x-layer": "0x004de17f31eec9b7f601b662f234c6e484da8f77",
+    "mantle": "0x004de17f31eec9b7f601b662f234c6e484da8f77"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T08:30:10Z"
+}

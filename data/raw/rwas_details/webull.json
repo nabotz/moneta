@@ -1,0 +1,56 @@
+{
+ "id": "webull",
+ "symbol": "bull",
+ "name": "Webull",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178271/thumb/BULL.png?1789233189",
+  "small": "https://coin-images.coingecko.com/coins/images/102178271/small/BULL.png?1789233189",
+  "large": "https://coin-images.coingecko.com/coins/images/102178271/large/BULL.png?1789233189"
+ },
+ "web_slug": "webull",
+ "tokens": [
+  {
+   "id": "webull-corporation-robinhood-token",
+   "symbol": "bull",
+   "name": "Webull Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xcef9027c7d6985b85f0ba431125073529a947a68"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "webull-corporation-class-a-ordinary-shares-backpack-securities",
+   "symbol": "bull",
+   "name": "Webull Corporation Class A Ordinary Shares (Backpack Securities)",
+   "platforms": {
+    "solana": "BULL151gUXcFV5wXEUqu9Am2L7Qt4bTJRLRuAUjkcspC"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "webull-corp-astock",
+   "symbol": "abull",
+   "name": "Webull Corp aStock",
+   "platforms": {
+    "arbitrum-one": "0xff7fb9f9044523dfcab1f65f204ac79e6327a1cc",
+    "robinhood": "0xff7fb9f9044523dfcab1f65f204ac79e6327a1cc",
+    "base": "0xff7fb9f9044523dfcab1f65f204ac79e6327a1cc",
+    "ethereum": "0xff7fb9f9044523dfcab1f65f204ac79e6327a1cc",
+    "monad": "0xff7fb9f9044523dfcab1f65f204ac79e6327a1cc",
+    "binance-smart-chain": "0xff7fb9f9044523dfcab1f65f204ac79e6327a1cc"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

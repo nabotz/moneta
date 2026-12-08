@@ -1,0 +1,29 @@
+{
+ "id": "ceva",
+ "symbol": "ceva",
+ "name": "CEVA",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173826/thumb/cevaon_160x160.png?1781494585",
+  "small": "https://coin-images.coingecko.com/coins/images/102173826/small/cevaon_160x160.png?1781494585",
+  "large": "https://coin-images.coingecko.com/coins/images/102173826/large/cevaon_160x160.png?1781494585"
+ },
+ "web_slug": "ceva",
+ "tokens": [
+  {
+   "id": "ceva-ondo-tokenized",
+   "symbol": "cevaon",
+   "name": "CEVA (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc4881ce8269744b9255b926b76728eadcb240a3b",
+    "binance-smart-chain": "0x8b68b3d3173c406d2c5f4f2107d54e6562a23120",
+    "solana": "nLTgFdT7x37oXMbZoZxbQ1787qSPVRLXo7JPRkLondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T15:05:20Z"
+}

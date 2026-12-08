@@ -1,0 +1,547 @@
+[
+ {
+  "id": "solana_tzuC3sZnHg7spuAFhdCqivx9qtJg15qUBUpCJx1ondo",
+  "type": "token",
+  "attributes": {
+   "address": "tzuC3sZnHg7spuAFhdCqivx9qtJg15qUBUpCJx1ondo",
+   "name": "iShares Global Government Bond USD Hedged Active ETF (Ondo Tokenized)",
+   "symbol": "GGOVon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173857/large/ggovon_160x160.png?1781494657",
+   "coingecko_coin_id": "ishares-global-government-bond-usd-hedged-active-etf-ondo-tokenized",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_ucQ3VfWAx9pkCN4Kg84zE56FtB4FJN2kQH4ArYYondo",
+  "type": "token",
+  "attributes": {
+   "address": "ucQ3VfWAx9pkCN4Kg84zE56FtB4FJN2kQH4ArYYondo",
+   "name": "VanEck CLO ETF (Ondo Tokenized)",
+   "symbol": "CLOIon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/71585/large/cloion_160x160.webp?1768406304",
+   "coingecko_coin_id": "vaneck-clo-etf-ondo-tokenized-stock",
+   "total_supply": "15685667.0",
+   "normalized_total_supply": "0.015685667",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_BJhPr9SM7uZTZXHeSLYmUk7CjGQq1esFkVxPF5tondo",
+  "type": "token",
+  "attributes": {
+   "address": "BJhPr9SM7uZTZXHeSLYmUk7CjGQq1esFkVxPF5tondo",
+   "name": "Fidelity Solana Fund (Ondo Tokenized)",
+   "symbol": "FSOLon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102172487/large/fsolon_160x160.png?1773507075",
+   "coingecko_coin_id": "fidelity-solana-fund-ondo-tokenized",
+   "total_supply": "7501912861.0",
+   "normalized_total_supply": "7.501912861",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_th3tot4SRq6jgEyJ568NEh42MM82RSJ3NkiWeNzondo",
+  "type": "token",
+  "attributes": {
+   "address": "th3tot4SRq6jgEyJ568NEh42MM82RSJ3NkiWeNzondo",
+   "name": "iShares Defense Industrials Active ETF (Ondo Tokenized)",
+   "symbol": "IDEFon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173856/large/idefon_160x160.png?1781494655",
+   "coingecko_coin_id": "ishares-defense-industrials-active-etf-ondo-tokenized",
+   "total_supply": "143271379.0",
+   "normalized_total_supply": "0.143271379",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_teZfcA6zpP476eKzED1daqBWDtuwbk9e2Ejk2cpondo",
+  "type": "token",
+  "attributes": {
+   "address": "teZfcA6zpP476eKzED1daqBWDtuwbk9e2Ejk2cpondo",
+   "name": "iShares J.P. Morgan EM Local Currency Bond ETF (Ondo Tokenized)",
+   "symbol": "LEMBon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173855/large/lembon_160x160.png?1781494652",
+   "coingecko_coin_id": "ishares-j-p-morgan-em-local-currency-bond-etf-ondo-tokenized",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_fcfpT8y5fpEBJjqmjKLpscZYzVjxR95ErJsb31jondo",
+  "type": "token",
+  "attributes": {
+   "address": "fcfpT8y5fpEBJjqmjKLpscZYzVjxR95ErJsb31jondo",
+   "name": "iShares Floating Rate Loan Active ETF (Ondo Tokenized)",
+   "symbol": "BRLNon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173879/large/brlnon_160x160.png?1781494406",
+   "coingecko_coin_id": "ishares-floating-rate-loan-active-etf-ondo-tokenized",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_i5v9NSDKnEVcTG9CzXJDR2XyhrtNUqFQ3qC5Ka3ondo",
+  "type": "token",
+  "attributes": {
+   "address": "i5v9NSDKnEVcTG9CzXJDR2XyhrtNUqFQ3qC5Ka3ondo",
+   "name": "Franklin US Equity Index ETF (Ondo Tokenized)",
+   "symbol": "USPXon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102180309/large/uspxon_160x160.png?1794909512",
+   "coingecko_coin_id": "franklin-us-equity-index-etf-ondo-tokenized-etf",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsBNz5UKYqcALjS5Xnm7HesMapyKLxkmfWPGHBek36x",
+  "type": "token",
+  "attributes": {
+   "address": "XsBNz5UKYqcALjS5Xnm7HesMapyKLxkmfWPGHBek36x",
+   "name": "Franklin U.S. Equity Index xStock",
+   "symbol": "USPXx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176419/large/USPXx.png?1787822909",
+   "coingecko_coin_id": "franklin-u-s-equity-index-xstock",
+   "total_supply": "18604489416143.0",
+   "normalized_total_supply": "186044.89416143",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_5U9o49BoQNU6bBMswvmBs3R4GZmYSyrnTN4ncX4ondo",
+  "type": "token",
+  "attributes": {
+   "address": "5U9o49BoQNU6bBMswvmBs3R4GZmYSyrnTN4ncX4ondo",
+   "name": "iShares Systematic Bond ETF (Ondo Tokenized)",
+   "symbol": "SYSBon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102174742/large/sysbon_160x160.png?1784768286",
+   "coingecko_coin_id": "ishares-systematic-bond-etf-ondo-tokenized",
+   "total_supply": "504882758.0",
+   "normalized_total_supply": "0.504882758",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_ngU3GCAVPPNWtgxdJgjmBDorqfi9Tp5UkwMoetHondo",
+  "type": "token",
+  "attributes": {
+   "address": "ngU3GCAVPPNWtgxdJgjmBDorqfi9Tp5UkwMoetHondo",
+   "name": "Franklin US Core Bond ETF (Ondo Tokenized)",
+   "symbol": "FLCBon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102180310/large/flcbon_160x160.png?1794909969",
+   "coingecko_coin_id": "franklin-us-core-bond-etf-ondo-tokenized-etf",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_foyZp6T4LDjUnv5fpC1syw1oCEDtqE5EtwvWnARondo",
+  "type": "token",
+  "attributes": {
+   "address": "foyZp6T4LDjUnv5fpC1syw1oCEDtqE5EtwvWnARondo",
+   "name": "Franklin US Equity Bitcoin DRIP Index ETF (Ondo Tokenized)",
+   "symbol": "FBEQon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102180297/large/fbeqon_160x160.png?1794898433",
+   "coingecko_coin_id": "franklin-us-equity-bitcoin-drip-index-etf-ondo-tokenized-etf",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Q9JtighCHY2qJg6agoWhNzCKk6Xe5EuRehv2sz5ondo",
+  "type": "token",
+  "attributes": {
+   "address": "Q9JtighCHY2qJg6agoWhNzCKk6Xe5EuRehv2sz5ondo",
+   "name": "Franklin US Treasury Bond ETF (Ondo Tokenized)",
+   "symbol": "FLGVon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102180311/large/flgvon_160x160.png?1794910224",
+   "coingecko_coin_id": "franklin-us-treasury-bond-etf-ondo-tokenized-etf",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_71VH3YQkjqqGxzwYvGhsCsJNQYzkMo9Rg72aVxqondo",
+  "type": "token",
+  "attributes": {
+   "address": "71VH3YQkjqqGxzwYvGhsCsJNQYzkMo9Rg72aVxqondo",
+   "name": "iShares High Yield Systematic Bond ETF (Ondo Tokenized)",
+   "symbol": "HYDBon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176868/large/hybdon.png?1788933998",
+   "coingecko_coin_id": "ishares-high-yield-systematic-bond-etf-ondo-tokenized-etf",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_CBKcmEvVg5EgE3W5hVSPcBYWh6TFVjQwbmYod9Pondo",
+  "type": "token",
+  "attributes": {
+   "address": "CBKcmEvVg5EgE3W5hVSPcBYWh6TFVjQwbmYod9Pondo",
+   "name": "iShares MSCI Brazil ETF (Ondo Tokenized)",
+   "symbol": "EWZon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102172423/large/ewzon_160x160.png?1773395129",
+   "coingecko_coin_id": "ishares-msci-brazil-etf-ondo-tokenized",
+   "total_supply": "1262726212908.0",
+   "normalized_total_supply": "1262.726212908",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW",
+  "type": "token",
+  "attributes": {
+   "address": "5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW",
+   "name": "PAX Gold",
+   "symbol": "PAXG",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/9519/large/asset-paxg.png?1785284785",
+   "coingecko_coin_id": "pax-gold",
+   "total_supply": "4926865882.0",
+   "normalized_total_supply": "4926.865882",
+   "price_usd": "3739.0776801409",
+   "fdv_usd": "18421934.252434",
+   "total_reserve_in_usd": "184129.49845033800184009",
+   "volume_usd": {
+    "h24": "347639.84578779"
+   },
+   "market_cap_usd": "1672493721.91375"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_2yfN16vb3Fmmj7uFYPbfzyvYNAvSxEtNyd1dtXzzPvEx",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_AymATz4TCL9sWNEEV9Kvyz45CHVhDZ6kUgjTJPzLpU9P",
+  "type": "token",
+  "attributes": {
+   "address": "AymATz4TCL9sWNEEV9Kvyz45CHVhDZ6kUgjTJPzLpU9P",
+   "name": "Tether Gold",
+   "symbol": "XAUt0",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/66560/large/XAUt0_Token_Icon_Gold.png?1749747942",
+   "coingecko_coin_id": "tether-gold-tokens",
+   "total_supply": "2328058432.0",
+   "normalized_total_supply": "2328.058432",
+   "price_usd": "3753.9923655669",
+   "fdv_usd": "8739513.58032166",
+   "total_reserve_in_usd": "884837.477280228560973249",
+   "volume_usd": {
+    "h24": "634975.457320533"
+   },
+   "market_cap_usd": "106974685.357055"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_6QMHKtrN8f6aqDphoFFcbYWAm7m2KwXyfFFRDUiA9bum",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_5aLhp9VnUEKcsdtkfsf2DUgpJfomx7GmYVny24dHUZoB",
+  "type": "token",
+  "attributes": {
+   "address": "5aLhp9VnUEKcsdtkfsf2DUgpJfomx7GmYVny24dHUZoB",
+   "name": "Matrixdock Gold",
+   "symbol": "XAUM",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/51962/large/xaum_200px_logo_1x.png?1733560735",
+   "coingecko_coin_id": "matrixdock-gold",
+   "total_supply": "1575245335244.0",
+   "normalized_total_supply": "1575.245335244",
+   "price_usd": "3769.296572474",
+   "fdv_usd": "5937566.84294088",
+   "total_reserve_in_usd": "84389.26197262969893917591",
+   "volume_usd": {
+    "h24": "4416.4395505338"
+   },
+   "market_cap_usd": "65434662.7846417"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_GxmnK8EyEhNebxCGiosFmG7Vjk2Njvt2cMcz2uUhWxL1",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_dg1dmo6NZNagkwB6EAfUeaco6CFXFLRhb1KCrsqXTVz",
+  "type": "token",
+  "attributes": {
+   "address": "dg1dmo6NZNagkwB6EAfUeaco6CFXFLRhb1KCrsqXTVz",
+   "name": "Digital Gold",
+   "symbol": "DGLD",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/71141/large/DGLD_Medallion_Square_BlackOnGold_200.png?1785998896",
+   "coingecko_coin_id": "gold-token-sa-dgld-tokenized-gold",
+   "total_supply": "812343000000.0",
+   "normalized_total_supply": "812.343",
+   "price_usd": "3788.075854933",
+   "fdv_usd": "3077216.90422385",
+   "total_reserve_in_usd": "616343.55166466934939785396",
+   "volume_usd": {
+    "h24": "15346.837614726"
+   },
+   "market_cap_usd": "10671725.6296829"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_rQsUkcKpia3v3VykWVNZWALuYehNZSTTjDa7qJ3oxWs",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_9TPL8droGJ7jThsq4momaoz6uhTcvX2SeMqipoPmNa8R",
+  "type": "token",
+  "attributes": {
+   "address": "9TPL8droGJ7jThsq4momaoz6uhTcvX2SeMqipoPmNa8R",
+   "name": "VNX Gold",
+   "symbol": "VNXAU",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/28019/large/VNX_Token_logo_%283%29.png?1696527035",
+   "coingecko_coin_id": "vnx-gold",
+   "total_supply": "9112205498931.0",
+   "normalized_total_supply": "9112.205498931",
+   "price_usd": "119.415441868",
+   "fdv_usd": "1088138.04604718",
+   "total_reserve_in_usd": "262042.9284650837059594507886",
+   "volume_usd": {
+    "h24": "16551.2175750234"
+   },
+   "market_cap_usd": "5254279.44219354"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_2heEe7SnmSap5CvYaEPLLws8kaYJtzA5k2Chwnm5ed3V",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_JPGCPKWfGCEMRraSKhsCcn1qvs7qVaLjmq6ihveXn62",
+  "type": "token",
+  "attributes": {
+   "address": "JPGCPKWfGCEMRraSKhsCcn1qvs7qVaLjmq6ihveXn62",
+   "name": "JP Gold Coin",
+   "symbol": "JPGC",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102171905/large/Jpgc_logo.jpg?1770313155",
+   "coingecko_coin_id": "jp-gold-coin",
+   "total_supply": "1057600000000000.0",
+   "normalized_total_supply": "10576000.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ }
+]

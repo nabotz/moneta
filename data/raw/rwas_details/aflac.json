@@ -1,0 +1,49 @@
+{
+ "id": "aflac",
+ "symbol": "afl",
+ "name": "Aflac",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177475/thumb/AFL.png?1789118040",
+  "small": "https://coin-images.coingecko.com/coins/images/102177475/small/AFL.png?1789118040",
+  "large": "https://coin-images.coingecko.com/coins/images/102177475/large/AFL.png?1789118040"
+ },
+ "web_slug": "aflac",
+ "tokens": [
+  {
+   "id": "aflac-inc-rstock",
+   "symbol": "rafl",
+   "name": "Aflac Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xffd0f6b26a64fc2e69cbde037fd5e81ff1b2405b",
+    "morph-l2": "0xed81c5624b5608433271aaba0d00ecf264bce5b6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "aflac-xstock",
+   "symbol": "aflx",
+   "name": "Aflac xStock",
+   "platforms": {
+    "arbitrum-one": "0xfbcda977c2991ecfb3bf4d7af2848e5510081b8f",
+    "binance-smart-chain": "0xfbcda977c2991ecfb3bf4d7af2848e5510081b8f",
+    "ethereum": "0xfbcda977c2991ecfb3bf4d7af2848e5510081b8f",
+    "hyperevm": "0xfbcda977c2991ecfb3bf4d7af2848e5510081b8f",
+    "ink": "0xfbcda977c2991ecfb3bf4d7af2848e5510081b8f",
+    "optimistic-ethereum": "0xfbcda977c2991ecfb3bf4d7af2848e5510081b8f",
+    "solana": "XsQ2JJPzG5EMvkRPSshA1mmpVvGPKBNYQmvuEnzpJhZ",
+    "the-open-network": "EQDxFLlTvM0GroSd7JWf4gvZfeOBCGnJoBmS7OkyICVJsZa1",
+    "x-layer": "0xfbcda977c2991ecfb3bf4d7af2848e5510081b8f",
+    "mantle": "0xfbcda977c2991ecfb3bf4d7af2848e5510081b8f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-09-26T03:28:20Z"
+}

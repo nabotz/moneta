@@ -1,0 +1,75 @@
+{
+ "id": "vertex-pharmaceuticals",
+ "symbol": "vrtx",
+ "name": "Vertex Pharmaceuticals",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172450/thumb/vrtxon_160x160.png?1773420136",
+  "small": "https://coin-images.coingecko.com/coins/images/102172450/small/vrtxon_160x160.png?1773420136",
+  "large": "https://coin-images.coingecko.com/coins/images/102172450/large/vrtxon_160x160.png?1773420136"
+ },
+ "web_slug": "vertex-pharmaceuticals",
+ "tokens": [
+  {
+   "id": "vertex-pharmaceuticals-ondo-tokenized",
+   "symbol": "vrtxon",
+   "name": "Vertex Pharmaceuticals (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xfc003a764a7b5054cc6fdb6b511f35dec8022751",
+    "binance-smart-chain": "0x8c9979dc208f74a5602c38691aa920f121e2f863",
+    "solana": "FL7QzUq58pvkDxkftJm7RqRWgqYEFZwXuvAMsUnondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vertex-pharmaceuticals-rstock",
+   "symbol": "rvrtx",
+   "name": "Vertex Pharmaceuticals Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x263b917321ded29312bd57a9142c872e88ca21ea",
+    "morph-l2": "0xd0c2af661b5d236b8eeeb9d77a3e412e479cb5b9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "vertex-pharmaceuticals-xstock",
+   "symbol": "vrtxx",
+   "name": "Vertex Pharmaceuticals xStock",
+   "platforms": {
+    "arbitrum-one": "0xc2451449a633dc7ff2020f30b5ba4887b7214eb6",
+    "binance-smart-chain": "0xc2451449a633dc7ff2020f30b5ba4887b7214eb6",
+    "ethereum": "0xc2451449a633dc7ff2020f30b5ba4887b7214eb6",
+    "hyperevm": "0xc2451449a633dc7ff2020f30b5ba4887b7214eb6",
+    "ink": "0xc2451449a633dc7ff2020f30b5ba4887b7214eb6",
+    "optimistic-ethereum": "0xc2451449a633dc7ff2020f30b5ba4887b7214eb6",
+    "solana": "XsgCWpLUC3pv6JmNAFtkYmuwSaikShy8QZRuripgBzn",
+    "the-open-network": "EQDqlDYRvQkCy6SCYwpJnbeFVldXe9VEzEeqr6f-MeJld3qd",
+    "x-layer": "0xc2451449a633dc7ff2020f30b5ba4887b7214eb6",
+    "mantle": "0xc2451449a633dc7ff2020f30b5ba4887b7214eb6"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "vertex-pharmaceuticals-incorporated-coinbase-tokenized-stock",
+   "symbol": "vrtxc",
+   "name": "Vertex Pharmaceuticals Incorporated (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000b92922f6d0c592a456"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

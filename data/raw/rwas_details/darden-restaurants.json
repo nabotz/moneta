@@ -1,0 +1,49 @@
+{
+ "id": "darden-restaurants",
+ "symbol": "dri",
+ "name": "Darden Restaurants",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177857/thumb/finnhub_logo20260911-1-7h2gsw.png?1789121075",
+  "small": "https://coin-images.coingecko.com/coins/images/102177857/small/finnhub_logo20260911-1-7h2gsw.png?1789121075",
+  "large": "https://coin-images.coingecko.com/coins/images/102177857/large/finnhub_logo20260911-1-7h2gsw.png?1789121075"
+ },
+ "web_slug": "darden-restaurants",
+ "tokens": [
+  {
+   "id": "darden-restaurants-inc-rstock",
+   "symbol": "rdri",
+   "name": "Darden Restaurants Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfb0a7578f8485431e58eed870192da3ee20f2fbf",
+    "morph-l2": "0x43d0bbd5917378fe3795e46fa5680e72a41d7c52"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "darden-restaurants-xstock",
+   "symbol": "drix",
+   "name": "Darden Restaurants xStock",
+   "platforms": {
+    "arbitrum-one": "0xd80840f51367e5f22d29c2de161d86fe992ebf77",
+    "binance-smart-chain": "0xd80840f51367e5f22d29c2de161d86fe992ebf77",
+    "ethereum": "0xd80840f51367e5f22d29c2de161d86fe992ebf77",
+    "hyperevm": "0xd80840f51367e5f22d29c2de161d86fe992ebf77",
+    "ink": "0xd80840f51367e5f22d29c2de161d86fe992ebf77",
+    "optimistic-ethereum": "0xd80840f51367e5f22d29c2de161d86fe992ebf77",
+    "solana": "XsTNaRrDQtFJi56TAQbmk6tHzWQvihWGoafKSJzbJdY",
+    "the-open-network": "EQAIrG7eAlBc9vdabj8A1uLTBa6j15rwNQItLfStpikFk7xo",
+    "x-layer": "0xd80840f51367e5f22d29c2de161d86fe992ebf77",
+    "mantle": "0xd80840f51367e5f22d29c2de161d86fe992ebf77"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:20Z"
+}

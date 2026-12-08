@@ -1,0 +1,80 @@
+{
+ "id": "ondas-holdings",
+ "symbol": "onds",
+ "name": "Ondas Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71451/thumb/ondson_160x160.png?1767889983",
+  "small": "https://coin-images.coingecko.com/coins/images/71451/small/ondson_160x160.png?1767889983",
+  "large": "https://coin-images.coingecko.com/coins/images/71451/large/ondson_160x160.png?1767889983"
+ },
+ "web_slug": "ondas-holdings",
+ "tokens": [
+  {
+   "id": "ondas-holdings-ondo-tokenized",
+   "symbol": "ondson",
+   "name": "Ondas Holdings (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x818234860a647d480b9bbcc9a47a23889f2ec900",
+    "binance-smart-chain": "0xd85d4ce29b4ca361ff72ef0e53d6236e334c5db6",
+    "solana": "7qy1j4Mechfyr6uAST3djH4vk4kiEYC2cjEytXdondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ondas-rstock",
+   "symbol": "ronds",
+   "name": "Ondas Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdc52742fcabb45045c99285f08ff360fa18d0f1a",
+    "morph-l2": "0xb6af60361cf44214cbd373e9aebfe01a169553c7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ondas-xstock",
+   "symbol": "ondsx",
+   "name": "Ondas xStock",
+   "platforms": {
+    "arbitrum-one": "0x50343212d7aadd7a104dcc7ed751514aa174d9dc",
+    "binance-smart-chain": "0x50343212d7aadd7a104dcc7ed751514aa174d9dc",
+    "ethereum": "0x50343212d7aadd7a104dcc7ed751514aa174d9dc",
+    "hyperevm": "0x50343212d7aadd7a104dcc7ed751514aa174d9dc",
+    "ink": "0x50343212d7aadd7a104dcc7ed751514aa174d9dc",
+    "optimistic-ethereum": "0x50343212d7aadd7a104dcc7ed751514aa174d9dc",
+    "solana": "Xsgc9YTqdAH1GzDLBGQcScCMgkKsVBn4hBmqtNRospY",
+    "the-open-network": "EQCcANf2AigwtdXirTBmJVb--iRs8nINJcCdwZXP_uwHPMzX",
+    "x-layer": "0x50343212d7aadd7a104dcc7ed751514aa174d9dc",
+    "mantle": "0x50343212d7aadd7a104dcc7ed751514aa174d9dc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "ondas-inc-astock",
+   "symbol": "aonds",
+   "name": "Ondas Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x049cbb2180dcced2b69fcad0a98f6d046cce1c6e",
+    "robinhood": "0x049cbb2180dcced2b69fcad0a98f6d046cce1c6e",
+    "base": "0x049cbb2180dcced2b69fcad0a98f6d046cce1c6e",
+    "ethereum": "0x049cbb2180dcced2b69fcad0a98f6d046cce1c6e",
+    "monad": "0x049cbb2180dcced2b69fcad0a98f6d046cce1c6e",
+    "binance-smart-chain": "0x049cbb2180dcced2b69fcad0a98f6d046cce1c6e"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:40Z"
+}

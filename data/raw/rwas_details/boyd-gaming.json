@@ -1,0 +1,30 @@
+{
+ "id": "boyd-gaming",
+ "symbol": "byd",
+ "name": "Boyd Gaming",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175103/thumb/dinari-logo-green-with-margin.png?1785403214",
+  "small": "https://coin-images.coingecko.com/coins/images/102175103/small/dinari-logo-green-with-margin.png?1785403214",
+  "large": "https://coin-images.coingecko.com/coins/images/102175103/large/dinari-logo-green-with-margin.png?1785403214"
+ },
+ "web_slug": "boyd-gaming",
+ "tokens": [
+  {
+   "id": "boyd-gaming-dinari-tokenized-stock",
+   "symbol": "byd",
+   "name": "Boyd Gaming (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x132b6a2b80c9f577f73483efab0c70285d14289a",
+    "base": "0x35dbd02359c34776efbc3067722be37c54186cb5",
+    "arbitrum-one": "0x90c0fc58cdcfbc5ebad37e7d613aa6d486fc163a",
+    "avalanche": "0x132b6a2b80c9f577f73483efab0c70285d14289a"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-10-14T17:53:20Z"
+}

@@ -1,0 +1,132 @@
+{
+ "id": "ionq",
+ "symbol": "ionq",
+ "name": "IonQ",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172417/thumb/ionqon_160x160.png?1773394394",
+  "small": "https://coin-images.coingecko.com/coins/images/102172417/small/ionqon_160x160.png?1773394394",
+  "large": "https://coin-images.coingecko.com/coins/images/102172417/large/ionqon_160x160.png?1773394394"
+ },
+ "web_slug": "ionq",
+ "tokens": [
+  {
+   "id": "ionq-ondo-tokenized",
+   "symbol": "ionqon",
+   "name": "IonQ (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x2f2e4b09b99fbf018f600e031aafd9da6347cc75",
+    "binance-smart-chain": "0x40d8e1fbaf69173c47fa493feb50a84eec6b57ee",
+    "solana": "DDZQijTbaSd3Kas1r1bgCnHPayk8vTP8SfZWp5Tondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ionq-rstock",
+   "symbol": "rionq",
+   "name": "IonQ Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd2ec64a82a212d6833d0bf851237091a4197aa76",
+    "morph-l2": "0xa382bb7692f15cff44878c564c47aa1111e4543e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ionq-robinhood-tokenized-stock",
+   "symbol": "ionq",
+   "name": "IonQ • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x558378e000d634a36593e338ebacdd6207640efe"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "ionq-dinari-tokenized-stock",
+   "symbol": "ionq",
+   "name": "IonQ (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x0400d732a87d2727d0e2909b791eae31c67b0d56",
+    "base": "0xbc5a3e15553d81ad692e0ce14b94a4d7d76af61d",
+    "arbitrum-one": "0x80470c86af83629139158300340563590b8af1a9",
+    "avalanche": "0x0400d732a87d2727d0e2909b791eae31c67b0d56"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "ionq-astock",
+   "symbol": "aionq",
+   "name": "IONQ aStock",
+   "platforms": {
+    "arbitrum-one": "0xc8c3bbd0af3f10293d75dd468c51f3f81fc22fee",
+    "robinhood": "0xc8c3bbd0af3f10293d75dd468c51f3f81fc22fee",
+    "monad": "0xc8c3bbd0af3f10293d75dd468c51f3f81fc22fee",
+    "ethereum": "0xc8c3bbd0af3f10293d75dd468c51f3f81fc22fee",
+    "base": "0xc8c3bbd0af3f10293d75dd468c51f3f81fc22fee",
+    "binance-smart-chain": "0xc8c3bbd0af3f10293d75dd468c51f3f81fc22fee"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "ionq-xstock",
+   "symbol": "ionqx",
+   "name": "IonQ xStock",
+   "platforms": {
+    "arbitrum-one": "0x7dcdbb780db10a9a0f8d2a0b6ab00f02b1974df4",
+    "binance-smart-chain": "0x7dcdbb780db10a9a0f8d2a0b6ab00f02b1974df4",
+    "ethereum": "0x7dcdbb780db10a9a0f8d2a0b6ab00f02b1974df4",
+    "hyperevm": "0x7dcdbb780db10a9a0f8d2a0b6ab00f02b1974df4",
+    "ink": "0x7dcdbb780db10a9a0f8d2a0b6ab00f02b1974df4",
+    "mantle": "0x7dcdbb780db10a9a0f8d2a0b6ab00f02b1974df4",
+    "optimistic-ethereum": "0x7dcdbb780db10a9a0f8d2a0b6ab00f02b1974df4",
+    "solana": "XsqFgFeprZEpayi92MTQGheZiNFmTi2TRJRmrHjCzMx",
+    "the-open-network": "EQCoe4C3W9ULrRXpDYMV2FSNXfJ98c-E423Hqstv3K3MReOu",
+    "x-layer": "0x7dcdbb780db10a9a0f8d2a0b6ab00f02b1974df4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "ionq-inc-coinbase-tokenized-stock",
+   "symbol": "ionqc",
+   "name": "IonQ, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000058f143099d5f79b0ec"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "ionq-inc-stove-tokenized-stock",
+   "symbol": "ionqs",
+   "name": "IonQ Inc (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x73cfd0a402fe604e104137e1ca3488f15395e36b",
+    "binance-smart-chain": "0x2bc0267fa543f9eed41f1dd8f1c1bfb5e75ce426"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

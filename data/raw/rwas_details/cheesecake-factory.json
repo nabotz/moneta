@@ -1,0 +1,27 @@
+{
+ "id": "cheesecake-factory",
+ "symbol": "cake",
+ "name": "Cheesecake Factory",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179167/thumb/CAKEc-icon-200.png?1791299680",
+  "small": "https://coin-images.coingecko.com/coins/images/102179167/small/CAKEc-icon-200.png?1791299680",
+  "large": "https://coin-images.coingecko.com/coins/images/102179167/large/CAKEc-icon-200.png?1791299680"
+ },
+ "web_slug": "cheesecake-factory",
+ "tokens": [
+  {
+   "id": "cheesecake-factory-inc-coinbase-tokenized-stock",
+   "symbol": "cakec",
+   "name": "Cheesecake Factory Inc (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000f215e4c890cfb7176b"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-10-22T09:17:50Z"
+}

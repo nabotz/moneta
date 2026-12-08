@@ -1,0 +1,136 @@
+{
+ "id": "oracle",
+ "symbol": "orcl",
+ "name": "Oracle",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174766/thumb/oracle.png?1784797651",
+  "small": "https://coin-images.coingecko.com/coins/images/102174766/small/oracle.png?1784797651",
+  "large": "https://coin-images.coingecko.com/coins/images/102174766/large/oracle.png?1784797651"
+ },
+ "web_slug": "oracle",
+ "tokens": [
+  {
+   "id": "oracle-bstocks-tokenized-stock",
+   "symbol": "orclb",
+   "name": "Oracle (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x4684d9887fc1c71cba7bab8e88835cec217eb598"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "oracle-xstock",
+   "symbol": "orclx",
+   "name": "Oracle xStock",
+   "platforms": {
+    "arbitrum-one": "0x548308e91ec9f285c7bff05295badbd56a6e4971",
+    "ethereum": "0x548308e91ec9f285c7bff05295badbd56a6e4971",
+    "binance-smart-chain": "0x548308e91ec9f285c7bff05295badbd56a6e4971",
+    "solana": "XsjFwUPiLofddX5cWFHW35GCbXcSu1BCUGfxoQAQjeL"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "oracle-ondo-tokenized-stock",
+   "symbol": "orclon",
+   "name": "Oracle (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8a23c6baadb88512b30475c83df6a63881e33e1e",
+    "binance-smart-chain": "0x03e4bd1ea53f1da84513da0319d1f03dd1bbcf93",
+    "hyperevm": "0x4775e99a13651b1d077c2fa04eb9bf007f684af5",
+    "solana": "GmDADFpfwjfzZq9MfCafMDTS69MgVjtzD7Fd9a4ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "oracle-rstock",
+   "symbol": "rorcl",
+   "name": "Oracle Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6b45804a1996365f774e87da6fa2debf1eb026ab",
+    "morph-l2": "0x8fdb963ef90e76b14648270b5bc844230f2d7a12"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "oracle-robinhood-tokenized-stock",
+   "symbol": "orcl",
+   "name": "Oracle • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xb0992820e760d836549ba69bc7598b4af75dee03"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "oracle-corporation-coinbase-tokenized-stock",
+   "symbol": "orclc",
+   "name": "Oracle Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000347afba223d7b6b63c"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "oracle-dinari-tokenized-stock",
+   "symbol": "orcl",
+   "name": "Oracle (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x41fdd3dc1d84ec0216787d50e11532f85d2e7744",
+    "base": "0x80e1c6d72ffa832415d82a01216eb4362aeaeed2",
+    "arbitrum-one": "0x8679b2d91e4f65236e1c28c9cd0d5a6f6e734cdd",
+    "avalanche": "0xa771a7e3bb88846396e415cd8be920c767672aad"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-oracle-xstock",
+   "symbol": "worclx",
+   "name": "Wrapped Oracle xStock",
+   "platforms": {
+    "arbitrum-one": "0x54f34ceb15313caaee838f77c1c3c2fe2e94526a",
+    "x-layer": "0x1349456830ddc3d8599e4d6a63698883eca67ada"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "oracle-stove-tokenized-stock",
+   "symbol": "orcls",
+   "name": "Oracle (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xc4d4ba785dddb467689aa7e840319dedb7ab532a",
+    "binance-smart-chain": "0xf8b864f2657ed3ed8f87217b27a30403fb7c59f5",
+    "pharos": "0x2623547d515c16e1f0a04297c0eabecead8b79d2"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

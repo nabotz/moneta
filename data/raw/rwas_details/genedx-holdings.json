@@ -1,0 +1,32 @@
+{
+ "id": "genedx-holdings",
+ "symbol": "wgs",
+ "name": "GeneDx Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178343/thumb/sema4.png?1789377734",
+  "small": "https://coin-images.coingecko.com/coins/images/102178343/small/sema4.png?1789377734",
+  "large": "https://coin-images.coingecko.com/coins/images/102178343/large/sema4.png?1789377734"
+ },
+ "web_slug": "genedx-holdings",
+ "tokens": [
+  {
+   "id": "genedx-holdings-corp-astock",
+   "symbol": "awgs",
+   "name": "GeneDx Holdings Corp aStock",
+   "platforms": {
+    "arbitrum-one": "0xd13163b837a3736c0ac4da9239b108fe0e04dbae",
+    "robinhood": "0xd13163b837a3736c0ac4da9239b108fe0e04dbae",
+    "base": "0xd13163b837a3736c0ac4da9239b108fe0e04dbae",
+    "ethereum": "0xd13163b837a3736c0ac4da9239b108fe0e04dbae",
+    "monad": "0xd13163b837a3736c0ac4da9239b108fe0e04dbae",
+    "binance-smart-chain": "0xd13163b837a3736c0ac4da9239b108fe0e04dbae"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:30Z"
+}

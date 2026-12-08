@@ -1,0 +1,39 @@
+{
+ "id": "quantinuum",
+ "symbol": "qnt",
+ "name": "Quantinuum",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174765/thumb/qntb.png?1784797341",
+  "small": "https://coin-images.coingecko.com/coins/images/102174765/small/qntb.png?1784797341",
+  "large": "https://coin-images.coingecko.com/coins/images/102174765/large/qntb.png?1784797341"
+ },
+ "web_slug": "quantinuum",
+ "tokens": [
+  {
+   "id": "quantinuum-bstocks-tokenized-stock",
+   "symbol": "qntb",
+   "name": "Quantinuum (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xd721c192d612db77621df57a9fab38418033c02e"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "quantinuum-rstock",
+   "symbol": "rqnt",
+   "name": "Quantinuum Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xea64dd3aa8ac78bb02588cbfb68768ea0e97285d"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

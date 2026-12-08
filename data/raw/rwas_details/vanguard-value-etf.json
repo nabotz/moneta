@@ -1,0 +1,42 @@
+{
+ "id": "vanguard-value-etf",
+ "symbol": "vtv",
+ "name": "Vanguard Value ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71474/thumb/vtvon_160x160.png?1767892219",
+  "small": "https://coin-images.coingecko.com/coins/images/71474/small/vtvon_160x160.png?1767892219",
+  "large": "https://coin-images.coingecko.com/coins/images/71474/large/vtvon_160x160.png?1767892219"
+ },
+ "web_slug": "vanguard-value-etf",
+ "tokens": [
+  {
+   "id": "vanguard-value-etf-ondo-tokenized",
+   "symbol": "vtvon",
+   "name": "Vanguard Value ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x84e8f1b9b40dd1832925702459d12ffb14d97bf3",
+    "binance-smart-chain": "0xc2dd31b1b3a2f515ce0d48de712c6744c3475170",
+    "solana": "KuiYLPVq65qixD9TgvxBC576C4gG6vVTCdbh2zFondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vanguard-value-etf-rstock",
+   "symbol": "rvtv",
+   "name": "Vanguard Value ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x118b7971b0ce54d32a284e2bcc0303a464c0e710",
+    "morph-l2": "0xc48e14d19ed66e9242202b93d37abf4f1afa23ec"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T23:18:10Z"
+}

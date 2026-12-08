@@ -1,0 +1,99 @@
+{
+ "id": "axt",
+ "symbol": "axti",
+ "name": "AXT",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174759/thumb/axtbstock.png?1784795690",
+  "small": "https://coin-images.coingecko.com/coins/images/102174759/small/axtbstock.png?1784795690",
+  "large": "https://coin-images.coingecko.com/coins/images/102174759/large/axtbstock.png?1784795690"
+ },
+ "web_slug": "axt",
+ "tokens": [
+  {
+   "id": "axt-bstocks-tokenized-stock",
+   "symbol": "axtib",
+   "name": "AXT (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x9bdc8b470dbf89dbcb123587c6f5e49cca3463be"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "axt-inc-rstock",
+   "symbol": "raxti",
+   "name": "AXT Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb3619c2a4604273f465742a35ff3603feed54ebb",
+    "morph-l2": "0x226243f685ab3125c7bd4e4416e4aa497976a472"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "axt-ondo-tokenized",
+   "symbol": "axtion",
+   "name": "AXT (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x6a3e77d984e22bed6a036d3da79d7857936a593f",
+    "binance-smart-chain": "0x0c50323af81d5c33822c6add256fb9093d42bc74",
+    "solana": "Z1K14ngynqmrmfRSC2dRZGs1ghmnDKiiahjaM2condo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "axt-inc-robinhood-token",
+   "symbol": "axti",
+   "name": "AXT Inc • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x141eea040c2250eec0314e336975e81f85f6585e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "axt-xstock",
+   "symbol": "axtix",
+   "name": "AXT xStock",
+   "platforms": {
+    "arbitrum-one": "0xce1c7dc7d320a5e11d8921c0124efea4b577c47c",
+    "binance-smart-chain": "0xce1c7dc7d320a5e11d8921c0124efea4b577c47c",
+    "ethereum": "0xce1c7dc7d320a5e11d8921c0124efea4b577c47c",
+    "hyperevm": "0xce1c7dc7d320a5e11d8921c0124efea4b577c47c",
+    "ink": "0xce1c7dc7d320a5e11d8921c0124efea4b577c47c",
+    "mantle": "0xce1c7dc7d320a5e11d8921c0124efea4b577c47c",
+    "optimistic-ethereum": "0xce1c7dc7d320a5e11d8921c0124efea4b577c47c",
+    "solana": "XswiwGt897dzZU8eHoojgUu2ka34brmPGvWeVHcHho9",
+    "the-open-network": "EQB5craJZM4qNzIX7CiaIXBQhhS0UDDSEp_hMHkBujzg-rcO",
+    "x-layer": "0xce1c7dc7d320a5e11d8921c0124efea4b577c47c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "axt-inc-coinbase-tokenized-stock",
+   "symbol": "axtic",
+   "name": "AXT Inc (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000a640ec8c1de0efb484"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

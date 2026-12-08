@@ -1,0 +1,98 @@
+{
+ "id": "rigetti-computing",
+ "symbol": "rgti",
+ "name": "Rigetti Computing",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71462/thumb/rgtion_160x160.png?1767890590",
+  "small": "https://coin-images.coingecko.com/coins/images/71462/small/rgtion_160x160.png?1767890590",
+  "large": "https://coin-images.coingecko.com/coins/images/71462/large/rgtion_160x160.png?1767890590"
+ },
+ "web_slug": "rigetti-computing",
+ "tokens": [
+  {
+   "id": "rigetti-computing-ondo-tokenized",
+   "symbol": "rgtion",
+   "name": "Rigetti Computing (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xfdfdf5db2f4a72cb754ffa8896ea012dc2cc0f5e",
+    "binance-smart-chain": "0xed2a500eb2b66679e0bbd76e51a60049ae5f3271",
+    "solana": "dwEPNKQab3iwRmjGvZPXhAmws1W5NsQGwuXwi8oondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "rigetti-computing-rstock",
+   "symbol": "rrgti",
+   "name": "Rigetti Computing Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x57d62254c7d4d7aa78c4973bb709369b8f2e750f",
+    "morph-l2": "0xf939e118b4d075e95ae7e2c00fc1b5e35292a1a4"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "rigetti-computing-robinhood-tokenized-stock",
+   "symbol": "rgti",
+   "name": "Rigetti Computing • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x284358abc07f9359f19f4b5b4ac91901be2597ba"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "rigetti-computing-dinari-tokenized-stock",
+   "symbol": "rgti",
+   "name": "Rigetti Computing (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x6bbc7fdf5c80717194d79b0d5147f3e07e6eb474",
+    "base": "0x95d01e4ae9dca53dcda8693c014339d23121a9dd",
+    "arbitrum-one": "0x570fb099aaf7794a35f52a54251d25984fdda905",
+    "avalanche": "0x6bbc7fdf5c80717194d79b0d5147f3e07e6eb474"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "rigetti-computing-astock",
+   "symbol": "argti",
+   "name": "Rigetti Computing aStock",
+   "platforms": {
+    "arbitrum-one": "0xc3b236fb3cd15e3d996f3b49c0ee034bc18accf9",
+    "monad": "0xc3b236fb3cd15e3d996f3b49c0ee034bc18accf9",
+    "ethereum": "0xc3b236fb3cd15e3d996f3b49c0ee034bc18accf9",
+    "base": "0xc3b236fb3cd15e3d996f3b49c0ee034bc18accf9",
+    "robinhood": "0xc3b236fb3cd15e3d996f3b49c0ee034bc18accf9",
+    "binance-smart-chain": "0xc3b236fb3cd15e3d996f3b49c0ee034bc18accf9"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "rigetti-computing-inc-coinbase-tokenized-stock",
+   "symbol": "rgtic",
+   "name": "Rigetti Computing, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000c22fff2785bb27b39a"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

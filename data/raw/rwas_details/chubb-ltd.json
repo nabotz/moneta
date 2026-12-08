@@ -1,0 +1,28 @@
+{
+ "id": "chubb-ltd",
+ "symbol": "cb",
+ "name": "Chubb Ltd",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177385/thumb/CB.png?1789117744",
+  "small": "https://coin-images.coingecko.com/coins/images/102177385/small/CB.png?1789117744",
+  "large": "https://coin-images.coingecko.com/coins/images/102177385/large/CB.png?1789117744"
+ },
+ "web_slug": "chubb-ltd",
+ "tokens": [
+  {
+   "id": "chubb-ltd-rstock",
+   "symbol": "rcb",
+   "name": "Chubb Ltd Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb36ae5ebc56c1813d315087ea989595f716b190b",
+    "morph-l2": "0x713f83117e09c3a142e47ed05ddd4961ad9bdb6a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-02T17:57:20Z"
+}

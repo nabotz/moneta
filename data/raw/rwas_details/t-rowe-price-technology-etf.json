@@ -1,0 +1,27 @@
+{
+ "id": "t-rowe-price-technology-etf",
+ "symbol": "tteq",
+ "name": "T Rowe Price Technology ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180341/thumb/TTEQ.png?1795157177",
+  "small": "https://coin-images.coingecko.com/coins/images/102180341/small/TTEQ.png?1795157177",
+  "large": "https://coin-images.coingecko.com/coins/images/102180341/large/TTEQ.png?1795157177"
+ },
+ "web_slug": "t-rowe-price-technology-etf",
+ "tokens": [
+  {
+   "id": "t-rowe-price-technology-etf-robinhood-token",
+   "symbol": "tteq",
+   "name": "T Rowe Price Technology ETF • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x80e10255a83b257f5a8674d363f547842aa53b8e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}

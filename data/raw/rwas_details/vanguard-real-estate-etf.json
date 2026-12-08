@@ -1,0 +1,42 @@
+{
+ "id": "vanguard-real-estate-etf",
+ "symbol": "vnq",
+ "name": "Vanguard Real Estate ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172449/thumb/vnqon_160x160.png?1773420094",
+  "small": "https://coin-images.coingecko.com/coins/images/102172449/small/vnqon_160x160.png?1773420094",
+  "large": "https://coin-images.coingecko.com/coins/images/102172449/large/vnqon_160x160.png?1773420094"
+ },
+ "web_slug": "vanguard-real-estate-etf",
+ "tokens": [
+  {
+   "id": "vanguard-real-estate-etf-ondo-tokenized",
+   "symbol": "vnqon",
+   "name": "Vanguard Real Estate ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xccae8843e26259278c200c6506f6e5a3bdd524cd",
+    "binance-smart-chain": "0x10b58a3d9dcec59bb1c3bf6b9c9414eafce711c9",
+    "solana": "F3dMJ9H137YUNc9cpN3gBWDSq4MSRbTFtojH65Uondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vanguard-real-estate-etf-rstock",
+   "symbol": "rvnq",
+   "name": "Vanguard Real Estate ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x145072491f1032bf73521b2e068428930f073c0d",
+    "morph-l2": "0xb7268b0276f2698a1597b92a50e0aa7462f566b3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:10Z"
+}

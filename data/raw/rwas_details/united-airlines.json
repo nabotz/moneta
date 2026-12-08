@@ -1,0 +1,61 @@
+{
+ "id": "united-airlines",
+ "symbol": "ual",
+ "name": "United Airlines",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177604/thumb/3168eac79116bfad955c1d37297a3b86.png?1789118458",
+  "small": "https://coin-images.coingecko.com/coins/images/102177604/small/3168eac79116bfad955c1d37297a3b86.png?1789118458",
+  "large": "https://coin-images.coingecko.com/coins/images/102177604/large/3168eac79116bfad955c1d37297a3b86.png?1789118458"
+ },
+ "web_slug": "united-airlines",
+ "tokens": [
+  {
+   "id": "united-airlines-holdings-inc-rstock",
+   "symbol": "rual",
+   "name": "United Airlines Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x620e51d4bfb5b46a0b168e290bd9cff3fba2a91e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "united-airlines-xstock",
+   "symbol": "ualx",
+   "name": "United Airlines xStock",
+   "platforms": {
+    "arbitrum-one": "0xdd9b0df2a2f17e16f7d5f9da87c0c03429c2437c",
+    "binance-smart-chain": "0xdd9b0df2a2f17e16f7d5f9da87c0c03429c2437c",
+    "ethereum": "0xdd9b0df2a2f17e16f7d5f9da87c0c03429c2437c",
+    "hyperevm": "0xdd9b0df2a2f17e16f7d5f9da87c0c03429c2437c",
+    "ink": "0xdd9b0df2a2f17e16f7d5f9da87c0c03429c2437c",
+    "optimistic-ethereum": "0xdd9b0df2a2f17e16f7d5f9da87c0c03429c2437c",
+    "solana": "XsKq6Ac27X857u18jH8MrWQ3bEA5ZfUSGriawpyu8xw",
+    "the-open-network": "EQAgOBO7fMpUCwBKO-ti2ZD9WooMJ2_N4waiUo_JW1rp7Q1f",
+    "x-layer": "0xdd9b0df2a2f17e16f7d5f9da87c0c03429c2437c",
+    "mantle": "0xdd9b0df2a2f17e16f7d5f9da87c0c03429c2437c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "united-airlines-stove-tokenized-stock",
+   "symbol": "uals",
+   "name": "United Airlines (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xa54e9ad4658fe9de70727262904551e08ecb8cf2",
+    "binance-smart-chain": "0x489ae85f0c06f883470ce2a5a11ba5d10d9872b3"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-17T15:43:20Z"
+}

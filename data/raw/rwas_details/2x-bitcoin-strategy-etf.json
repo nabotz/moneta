@@ -1,0 +1,51 @@
+{
+ "id": "2x-bitcoin-strategy-etf",
+ "symbol": "bitx",
+ "name": "2x Bitcoin Strategy ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175106/thumb/dinari-logo-green-with-margin.png?1785403225",
+  "small": "https://coin-images.coingecko.com/coins/images/102175106/small/dinari-logo-green-with-margin.png?1785403225",
+  "large": "https://coin-images.coingecko.com/coins/images/102175106/large/dinari-logo-green-with-margin.png?1785403225"
+ },
+ "web_slug": "2x-bitcoin-strategy-etf",
+ "tokens": [
+  {
+   "id": "2x-bitcoin-strategy-etf-dinari-tokenized-etf",
+   "symbol": "bitx",
+   "name": "2x Bitcoin Strategy ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xe16e62ba2679a23880990cf7c8c5673302609b63",
+    "base": "0xcd44835e3b032520025b05d10e082daa95acd0ca",
+    "arbitrum-one": "0x5bd802da2ad3264af15b4a61b6076b13687ad8b9",
+    "avalanche": "0xe16e62ba2679a23880990cf7c8c5673302609b63"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "volatility-shares-2x-bitcoin-strategy-xstock",
+   "symbol": "bitxx",
+   "name": "Volatility Shares 2x Bitcoin Strategy xStock",
+   "platforms": {
+    "arbitrum-one": "0xe1435b2f302edf42ae84a306a5e1948b270b6ccb",
+    "binance-smart-chain": "0xe1435b2f302edf42ae84a306a5e1948b270b6ccb",
+    "ethereum": "0xe1435b2f302edf42ae84a306a5e1948b270b6ccb",
+    "hyperevm": "0xe1435b2f302edf42ae84a306a5e1948b270b6ccb",
+    "ink": "0xe1435b2f302edf42ae84a306a5e1948b270b6ccb",
+    "optimistic-ethereum": "0xe1435b2f302edf42ae84a306a5e1948b270b6ccb",
+    "solana": "XsraCsjDB8cYn672MZSxCzZBhrodEPXD7pWd5EiRUhm",
+    "the-open-network": "EQA8BpPZsq3X5yPfPAMe337MfV2Wi-0g6L8Ka6EdVI3e_AKQ",
+    "x-layer": "0xe1435b2f302edf42ae84a306a5e1948b270b6ccb",
+    "mantle": "0xe1435b2f302edf42ae84a306a5e1948b270b6ccb"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:40Z"
+}

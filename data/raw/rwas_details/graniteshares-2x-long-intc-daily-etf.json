@@ -1,0 +1,60 @@
+{
+ "id": "graniteshares-2x-long-intc-daily-etf",
+ "symbol": "intw",
+ "name": "GraniteShares 2X Long INTC Daily ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174761/thumb/intwb.png?1784796126",
+  "small": "https://coin-images.coingecko.com/coins/images/102174761/small/intwb.png?1784796126",
+  "large": "https://coin-images.coingecko.com/coins/images/102174761/large/intwb.png?1784796126"
+ },
+ "web_slug": "graniteshares-2x-long-intc-daily-etf",
+ "tokens": [
+  {
+   "id": "graniteshares-2x-long-intc-etf-bstocks-tokenized-stock",
+   "symbol": "intwb",
+   "name": "GraniteShares 2X Long INTC ETF (bStocks Tokenized ETF)",
+   "platforms": {
+    "binance-smart-chain": "0x0735d9904b7e34e6fe39b0f66e00c111b3f2b681"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "graniteshares-2x-long-intc-daily-etf-rstock",
+   "symbol": "rintw",
+   "name": "GraniteShares 2X Long INTC Daily ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8ca85a7b48ead7d261751f1f47e29fca924afc99"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "intc-2x-long-etf-xstock",
+   "symbol": "intwx",
+   "name": "INTC 2x Long ETF xStock",
+   "platforms": {
+    "arbitrum-one": "0xf9afa9dacbe613696e2747c29b930a51ada284e5",
+    "binance-smart-chain": "0xf9afa9dacbe613696e2747c29b930a51ada284e5",
+    "ethereum": "0xf9afa9dacbe613696e2747c29b930a51ada284e5",
+    "hyperevm": "0xf9afa9dacbe613696e2747c29b930a51ada284e5",
+    "ink": "0xf9afa9dacbe613696e2747c29b930a51ada284e5",
+    "mantle": "0xf9afa9dacbe613696e2747c29b930a51ada284e5",
+    "optimistic-ethereum": "0xf9afa9dacbe613696e2747c29b930a51ada284e5",
+    "solana": "Xs7zs57saNfGWUn3h5d2rFxxs43uVqzAY7iQVPHFbwE",
+    "the-open-network": "EQAHtLTrXZq8GshYOoMYfXT6moEhwEYSeeG-6T7KPppVlM9z",
+    "x-layer": "0xf9afa9dacbe613696e2747c29b930a51ada284e5"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:50Z"
+}

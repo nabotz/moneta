@@ -1,0 +1,49 @@
+{
+ "id": "evercore",
+ "symbol": "evr",
+ "name": "Evercore",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178034/thumb/finnhub_logo20260911-1-nldz5c.png?1789121616",
+  "small": "https://coin-images.coingecko.com/coins/images/102178034/small/finnhub_logo20260911-1-nldz5c.png?1789121616",
+  "large": "https://coin-images.coingecko.com/coins/images/102178034/large/finnhub_logo20260911-1-nldz5c.png?1789121616"
+ },
+ "web_slug": "evercore",
+ "tokens": [
+  {
+   "id": "evercore-inc-rstock",
+   "symbol": "revr",
+   "name": "Evercore Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9572dfcde1669ac88f2d8d9e6f20d9c41bad0e4e",
+    "morph-l2": "0x51f1a97b071cf23ddbae3d8b49a62a5ba04164f3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "evercore-xstock",
+   "symbol": "evrx",
+   "name": "Evercore xStock",
+   "platforms": {
+    "arbitrum-one": "0x8ab6a088c597f5ca7239aea70e51a5ace8228654",
+    "binance-smart-chain": "0x8ab6a088c597f5ca7239aea70e51a5ace8228654",
+    "ethereum": "0x8ab6a088c597f5ca7239aea70e51a5ace8228654",
+    "hyperevm": "0x8ab6a088c597f5ca7239aea70e51a5ace8228654",
+    "ink": "0x8ab6a088c597f5ca7239aea70e51a5ace8228654",
+    "optimistic-ethereum": "0x8ab6a088c597f5ca7239aea70e51a5ace8228654",
+    "solana": "XsmTgboNTsssYV1VZrS4u1YMkcNWTKVMzUjghkXa3RF",
+    "the-open-network": "EQCxU1uwdrl_CqKctojbrBoymvRzYft0657AIA2JFZSXrMb5",
+    "x-layer": "0x8ab6a088c597f5ca7239aea70e51a5ace8228654",
+    "mantle": "0x8ab6a088c597f5ca7239aea70e51a5ace8228654"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-16T18:49:00Z"
+}

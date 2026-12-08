@@ -1,0 +1,29 @@
+{
+ "id": "keel-infrastructure",
+ "symbol": "keel",
+ "name": "Keel Infrastructure",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173922/thumb/keelon_160x160.png?1781494529",
+  "small": "https://coin-images.coingecko.com/coins/images/102173922/small/keelon_160x160.png?1781494529",
+  "large": "https://coin-images.coingecko.com/coins/images/102173922/large/keelon_160x160.png?1781494529"
+ },
+ "web_slug": "keel-infrastructure",
+ "tokens": [
+  {
+   "id": "keel-infrastructure-ondo-tokenized",
+   "symbol": "keelon",
+   "name": "Keel Infrastructure (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x96c662b152bec886facab388bd98470fd3aa9737",
+    "binance-smart-chain": "0x5e3ca19c533c8c0381eac5319624596557c279ed",
+    "solana": "kSbeWEe64qpoVb1ZSVxgRnekZ1PwGNJkLyL5gJWondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:10Z"
+}

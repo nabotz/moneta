@@ -1,0 +1,28 @@
+{
+ "id": "agnico-eagle",
+ "symbol": "aem",
+ "name": "Agnico Eagle",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177425/thumb/AEM.png?1789117875",
+  "small": "https://coin-images.coingecko.com/coins/images/102177425/small/AEM.png?1789117875",
+  "large": "https://coin-images.coingecko.com/coins/images/102177425/large/AEM.png?1789117875"
+ },
+ "web_slug": "agnico-eagle",
+ "tokens": [
+  {
+   "id": "agnico-eagle-rstock",
+   "symbol": "raem",
+   "name": "Agnico Eagle Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2dccbdacd566703a78bf7f638d1e848f30a6660f",
+    "morph-l2": "0x7c77cf07de2beabef4737cbb3372a2fd6aea6d7a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T09:26:10Z"
+}

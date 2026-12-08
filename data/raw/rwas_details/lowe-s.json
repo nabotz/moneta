@@ -1,0 +1,63 @@
+{
+ "id": "lowe-s",
+ "symbol": "low",
+ "name": "Lowe's",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71440/thumb/lowon_160x160.png?1767889494",
+  "small": "https://coin-images.coingecko.com/coins/images/71440/small/lowon_160x160.png?1767889494",
+  "large": "https://coin-images.coingecko.com/coins/images/71440/large/lowon_160x160.png?1767889494"
+ },
+ "web_slug": "lowe-s",
+ "tokens": [
+  {
+   "id": "lowe-s-ondo-tokenized",
+   "symbol": "lowon",
+   "name": "Lowe's (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x84328d8b85019fdcecf4c82fbe076bf350fc0cab",
+    "binance-smart-chain": "0x2ec46eed30c94caa5979e6a0395abe824138335f",
+    "solana": "edLdFJVVR532qhcrNTJjLAmhmyV7NsctbWVokMBondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "lowe-s-companies-rstock",
+   "symbol": "rlow",
+   "name": "Lowe's Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe89524c4e80b76474624ca4dedc57f4485e8b3a1",
+    "morph-l2": "0xb5fc1715b2cd4281e04cf0fc4ef94c065a44aa79"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "lowe-s-companies-xstock",
+   "symbol": "lowx",
+   "name": "Lowe's Companies xStock",
+   "platforms": {
+    "arbitrum-one": "0x391470973adbbbab50ec69be24918ce6b84399d8",
+    "binance-smart-chain": "0x391470973adbbbab50ec69be24918ce6b84399d8",
+    "ethereum": "0x391470973adbbbab50ec69be24918ce6b84399d8",
+    "hyperevm": "0x391470973adbbbab50ec69be24918ce6b84399d8",
+    "ink": "0x391470973adbbbab50ec69be24918ce6b84399d8",
+    "optimistic-ethereum": "0x391470973adbbbab50ec69be24918ce6b84399d8",
+    "solana": "XsixDLxXcKZBcRBddYiPZjB9FJcKMTLd4B7VBeKo3pB",
+    "the-open-network": "EQBLZTgGu4fWStBmz1f7VdFNft9VNscLyYtnXDSvuZqu2PxP",
+    "x-layer": "0x391470973adbbbab50ec69be24918ce6b84399d8",
+    "mantle": "0x391470973adbbbab50ec69be24918ce6b84399d8"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T16:42:40Z"
+}

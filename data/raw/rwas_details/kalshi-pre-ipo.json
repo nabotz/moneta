@@ -1,0 +1,39 @@
+{
+ "id": "kalshi-pre-ipo",
+ "symbol": "kalshi",
+ "name": "Kalshi (Pre-IPO)",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173280/thumb/tokenicon_T-Kalshi.png?1778770943",
+  "small": "https://coin-images.coingecko.com/coins/images/102173280/small/tokenicon_T-Kalshi.png?1778770943",
+  "large": "https://coin-images.coingecko.com/coins/images/102173280/large/tokenicon_T-Kalshi.png?1778770943"
+ },
+ "web_slug": "kalshi-pre-ipo",
+ "tokens": [
+  {
+   "id": "tessera-kalshi-tokenized-share",
+   "symbol": "tkalshi",
+   "name": "Kalshi (Tessera Pre-IPO)",
+   "platforms": {
+    "solana": "TKLSidmLVt3cqGaaodG8tyRzoANfQwoh67AccjmubeZ"
+   },
+   "issuer_details": {
+    "id": "tessera-tokenized-pre-ipo-assets",
+    "name": "Tessera Tokenized Pre-IPO Assets"
+   }
+  },
+  {
+   "id": "kalshi-prestocks",
+   "symbol": "kalshi",
+   "name": "Kalshi PreStocks",
+   "platforms": {
+    "solana": "PreLWGkkeqG1s4HEfFZSy9moCrJ7btsHuUtfcCeoRua"
+   },
+   "issuer_details": {
+    "id": "prestocks-ecosystem",
+    "name": "PreStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

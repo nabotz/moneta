@@ -1,0 +1,43 @@
+{
+ "id": "ares-capital",
+ "symbol": "arcc",
+ "name": "Ares Capital",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178019/thumb/finnhub_logo20260911-1-z93r00.png?1789121569",
+  "small": "https://coin-images.coingecko.com/coins/images/102178019/small/finnhub_logo20260911-1-z93r00.png?1789121569",
+  "large": "https://coin-images.coingecko.com/coins/images/102178019/large/finnhub_logo20260911-1-z93r00.png?1789121569"
+ },
+ "web_slug": "ares-capital",
+ "tokens": [
+  {
+   "id": "ares-capital-corporation-rstock",
+   "symbol": "rarcc",
+   "name": "Ares Capital Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8f1e068daca2d40eae19590fb48f11d9aea227d0",
+    "morph-l2": "0x946a6d82b9ae5094087cbb3c7716e03ef57d4b8a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ares-capital-dinari-tokenized-stock",
+   "symbol": "arcc",
+   "name": "Ares Capital (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x008c18cb86214b7d96a9cdbc23580e54bcfee3db",
+    "base": "0xc3393969a7078a4bceb2c53f76a9271f8ffff044",
+    "arbitrum-one": "0xedaaa08b77ade52199140c7cd9fe3bb873b7ab3a",
+    "avalanche": "0x008c18cb86214b7d96a9cdbc23580e54bcfee3db"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:20Z"
+}

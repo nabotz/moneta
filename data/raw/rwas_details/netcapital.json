@@ -1,0 +1,30 @@
+{
+ "id": "netcapital",
+ "symbol": "ncpl",
+ "name": "Netcapital",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175041/thumb/dinari-logo-green-with-margin.png?1785402995",
+  "small": "https://coin-images.coingecko.com/coins/images/102175041/small/dinari-logo-green-with-margin.png?1785402995",
+  "large": "https://coin-images.coingecko.com/coins/images/102175041/large/dinari-logo-green-with-margin.png?1785402995"
+ },
+ "web_slug": "netcapital",
+ "tokens": [
+  {
+   "id": "netcapital-dinari-tokenized-stock",
+   "symbol": "ncpl",
+   "name": "Netcapital (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xe8f2b6b63d4d982412a3e373b51082112a0b95c5",
+    "base": "0x59a96e5cb91baefbdb5c2a645209abb90cb3a97e",
+    "arbitrum-one": "0xedb8291259e0703f36b085c1c19c2a95c032bc34",
+    "avalanche": "0x6cf16148943b6f2d31a510885841925545a4f989"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:10Z"
+}

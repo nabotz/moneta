@@ -1,0 +1,48 @@
+{
+ "id": "the-hartford-insurance",
+ "symbol": "hig",
+ "name": "The Hartford Insurance",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177609/thumb/acddecdc9afd54da7301ce6b8a132a73.png?1789118474",
+  "small": "https://coin-images.coingecko.com/coins/images/102177609/small/acddecdc9afd54da7301ce6b8a132a73.png?1789118474",
+  "large": "https://coin-images.coingecko.com/coins/images/102177609/large/acddecdc9afd54da7301ce6b8a132a73.png?1789118474"
+ },
+ "web_slug": "the-hartford-insurance",
+ "tokens": [
+  {
+   "id": "hartford-insurance-rstock",
+   "symbol": "rhig",
+   "name": "The Hartford Insurance Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8026a4bcdc9855ff827ddf440a51ce04c42fbaee"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "the-hartford-insurance-xstock",
+   "symbol": "higx",
+   "name": "The Hartford Insurance xStock",
+   "platforms": {
+    "arbitrum-one": "0xe2a85396fe2c2dc1ea57e97d93596334a40a8515",
+    "binance-smart-chain": "0xe2a85396fe2c2dc1ea57e97d93596334a40a8515",
+    "ethereum": "0xe2a85396fe2c2dc1ea57e97d93596334a40a8515",
+    "hyperevm": "0xe2a85396fe2c2dc1ea57e97d93596334a40a8515",
+    "ink": "0xe2a85396fe2c2dc1ea57e97d93596334a40a8515",
+    "optimistic-ethereum": "0xe2a85396fe2c2dc1ea57e97d93596334a40a8515",
+    "solana": "XsLw8Pw975zbR4QPQkAorVYM6qQq21jSztyDoskVz5x",
+    "the-open-network": "EQBOz-CCTJJ-Vh32Ikx8KNpJNQKQWT1QxA1Yg0ZMtXIwnW8H",
+    "x-layer": "0xe2a85396fe2c2dc1ea57e97d93596334a40a8515",
+    "mantle": "0xe2a85396fe2c2dc1ea57e97d93596334a40a8515"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T14:39:20Z"
+}

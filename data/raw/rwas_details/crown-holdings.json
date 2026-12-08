@@ -1,0 +1,49 @@
+{
+ "id": "crown-holdings",
+ "symbol": "cck",
+ "name": "Crown Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178062/thumb/finnhub_logo20260911-1-u5k1oq.png?1789121704",
+  "small": "https://coin-images.coingecko.com/coins/images/102178062/small/finnhub_logo20260911-1-u5k1oq.png?1789121704",
+  "large": "https://coin-images.coingecko.com/coins/images/102178062/large/finnhub_logo20260911-1-u5k1oq.png?1789121704"
+ },
+ "web_slug": "crown-holdings",
+ "tokens": [
+  {
+   "id": "crown-holdings-inc-rstock",
+   "symbol": "rcck",
+   "name": "Crown Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6b6009c545eba19df681549109c82eb1916f09a9",
+    "morph-l2": "0x7008bf8e40ea5b02b51c8c0fef2579bfb7e1841a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "crown-xstock",
+   "symbol": "cckx",
+   "name": "Crown xStock",
+   "platforms": {
+    "arbitrum-one": "0xd7b67b7fc787fbce0adeac16c2ccb1c8047d8cca",
+    "binance-smart-chain": "0xd7b67b7fc787fbce0adeac16c2ccb1c8047d8cca",
+    "ethereum": "0xd7b67b7fc787fbce0adeac16c2ccb1c8047d8cca",
+    "hyperevm": "0xd7b67b7fc787fbce0adeac16c2ccb1c8047d8cca",
+    "ink": "0xd7b67b7fc787fbce0adeac16c2ccb1c8047d8cca",
+    "mantle": "0xd7b67b7fc787fbce0adeac16c2ccb1c8047d8cca",
+    "optimistic-ethereum": "0xd7b67b7fc787fbce0adeac16c2ccb1c8047d8cca",
+    "solana": "XsHjSQhp7Eac5azSKy7cZbZGCrpEUAA3RseKh2X7c8C",
+    "the-open-network": "EQCzqa1poJR09qeg73WzSKYaAXk8k1ONQZeqL44UYJHpHb2q",
+    "x-layer": "0xd7b67b7fc787fbce0adeac16c2ccb1c8047d8cca"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-16T13:05:40Z"
+}

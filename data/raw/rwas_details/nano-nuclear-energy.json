@@ -1,0 +1,53 @@
+{
+ "id": "nano-nuclear-energy",
+ "symbol": "nne",
+ "name": "Nano Nuclear Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173788/thumb/nneon_160x160.png?1781494305",
+  "small": "https://coin-images.coingecko.com/coins/images/102173788/small/nneon_160x160.png?1781494305",
+  "large": "https://coin-images.coingecko.com/coins/images/102173788/large/nneon_160x160.png?1781494305"
+ },
+ "web_slug": "nano-nuclear-energy",
+ "tokens": [
+  {
+   "id": "nano-nuclear-energy-robinhood-tokenized-stock",
+   "symbol": "nne",
+   "name": "Nano Nuclear Energy • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xbef75684c43c4ea7bd18dd532a2244674ee8b926"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "nano-nuclear-energy-ondo-tokenized",
+   "symbol": "nneon",
+   "name": "NANO Nuclear Energy (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb5dd7ff8e2e4019ca7a55f10c13282071a5775d4",
+    "binance-smart-chain": "0x3c276dd9f9eab5510f9eafd3a6ea54879b27ca3d",
+    "solana": "bz2iUTXWkutnfwG32ziABcTzXoM91sdcgdiJJJdondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "nano-nuclear-energy-inc-coinbase-tokenized-stock",
+   "symbol": "nnec",
+   "name": "NANO Nuclear Energy Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000069d694d397b9388dac"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "axcelis-technologies",
+ "symbol": "acls",
+ "name": "Axcelis Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173909/thumb/aclson_160x160.png?1781494494",
+  "small": "https://coin-images.coingecko.com/coins/images/102173909/small/aclson_160x160.png?1781494494",
+  "large": "https://coin-images.coingecko.com/coins/images/102173909/large/aclson_160x160.png?1781494494"
+ },
+ "web_slug": "axcelis-technologies",
+ "tokens": [
+  {
+   "id": "axcelis-technologies-ondo-tokenized",
+   "symbol": "aclson",
+   "name": "Axcelis Technologies (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x6785ce8060655b1f4991c3893dc41814154a1808",
+    "binance-smart-chain": "0xf2e14fce9259c8a7903c4be5326058ae2d004fc7",
+    "solana": "jDoTgDRKSgVzkKdkaHZL3DiVmDM4YtYWwRG6Tgfondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-11-24T17:44:20Z"
+}

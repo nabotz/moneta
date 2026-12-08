@@ -1,0 +1,49 @@
+{
+ "id": "leidos",
+ "symbol": "ldos",
+ "name": "Leidos",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178018/thumb/finnhub_logo20260911-1-3djyqn.png?1789121566",
+  "small": "https://coin-images.coingecko.com/coins/images/102178018/small/finnhub_logo20260911-1-3djyqn.png?1789121566",
+  "large": "https://coin-images.coingecko.com/coins/images/102178018/large/finnhub_logo20260911-1-3djyqn.png?1789121566"
+ },
+ "web_slug": "leidos",
+ "tokens": [
+  {
+   "id": "leidos-holdings-inc-rstock",
+   "symbol": "rldos",
+   "name": "Leidos Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xcdfdbc9576016a43944c1c2fefb6b43595793007",
+    "morph-l2": "0xca7f5d89f0d25af23d29cd6674a323030435b7d5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "leidos-xstock",
+   "symbol": "ldosx",
+   "name": "Leidos xStock",
+   "platforms": {
+    "arbitrum-one": "0x080bce6ba1cbed26d071df86eb4cd3a627e283dd",
+    "binance-smart-chain": "0x080bce6ba1cbed26d071df86eb4cd3a627e283dd",
+    "ethereum": "0x080bce6ba1cbed26d071df86eb4cd3a627e283dd",
+    "hyperevm": "0x080bce6ba1cbed26d071df86eb4cd3a627e283dd",
+    "ink": "0x080bce6ba1cbed26d071df86eb4cd3a627e283dd",
+    "optimistic-ethereum": "0x080bce6ba1cbed26d071df86eb4cd3a627e283dd",
+    "solana": "Xs5VFGqt7aQ3Dykyk7A4NFL9K2z3x2BAnEDzvokY9Us",
+    "the-open-network": "EQAEbOjLGpyLF6cAPrNrew29u3y4WwD8s_oVsBAvbXADOu6_",
+    "x-layer": "0x080bce6ba1cbed26d071df86eb4cd3a627e283dd",
+    "mantle": "0x080bce6ba1cbed26d071df86eb4cd3a627e283dd"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-04T18:00:20Z"
+}

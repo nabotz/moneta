@@ -1,0 +1,30 @@
+{
+ "id": "direxion-shares-etf-trust-direxion-daily-tsla-bull-2x-etf",
+ "symbol": "tsll",
+ "name": "Direxion Shares ETF Trust Direxion Daily TSLA Bull 2X ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175069/thumb/dinari-logo-green-with-margin.png?1785403094",
+  "small": "https://coin-images.coingecko.com/coins/images/102175069/small/dinari-logo-green-with-margin.png?1785403094",
+  "large": "https://coin-images.coingecko.com/coins/images/102175069/large/dinari-logo-green-with-margin.png?1785403094"
+ },
+ "web_slug": "direxion-shares-etf-trust-direxion-daily-tsla-bull-2x-etf",
+ "tokens": [
+  {
+   "id": "direxion-shares-etf-trust-direxion-daily-tsla-bull-2x-etf-dinari-tokenized-etf",
+   "symbol": "tsll",
+   "name": "Direxion Shares ETF Trust Direxion Daily TSLA Bull 2X ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x4c2545c920d75711d8978592916725afcde67da9",
+    "base": "0x2ec4cfc684f9a3b74c5876058ffffd31bdea0464",
+    "arbitrum-one": "0x263486cc3f4f17de3d82d923f24ffb55f7a0d805",
+    "avalanche": "0x4c2545c920d75711d8978592916725afcde67da9"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:00Z"
+}

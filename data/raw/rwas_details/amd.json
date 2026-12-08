@@ -1,0 +1,150 @@
+{
+ "id": "amd",
+ "symbol": "amd",
+ "name": "Advanced Micro Devices",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/69642/thumb/Ticker_AMDx__Company_Name_AMD__size_200x200.png?1759233775",
+  "small": "https://coin-images.coingecko.com/coins/images/69642/small/Ticker_AMDx__Company_Name_AMD__size_200x200.png?1759233775",
+  "large": "https://coin-images.coingecko.com/coins/images/69642/large/Ticker_AMDx__Company_Name_AMD__size_200x200.png?1759233775"
+ },
+ "web_slug": "amd",
+ "tokens": [
+  {
+   "id": "amd-xstock",
+   "symbol": "amdx",
+   "name": "AMD xStock",
+   "platforms": {
+    "ethereum": "0x3522513e5f146a2006e2901b05f16b2821485e19",
+    "solana": "XsXcJ6GZ9kVnjqGsjBnktRcuwMBmvKWh8S93RefZ1rF"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "advanced-micro-devices-bstocks-tokenized-stock",
+   "symbol": "amdb",
+   "name": "Advanced Micro Devices (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x75fd4cf6f8392e41e70391d60c90c0d5211603a1"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "amd-ondo-tokenized-stock",
+   "symbol": "amdon",
+   "name": "AMD (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x0c1f3412a44ff99e40bf14e06e5ea321ae7b3938",
+    "binance-smart-chain": "0x9f16e46c73b43bdb70861247d537bee4ea18f639",
+    "hyperevm": "0x33706203a7a7c82b6f6c09dd9ae4e6e881d36386",
+    "solana": "14diAn5z8kjrKwSC8WLqvBqqe5YmihJhjxRxd8Z6ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "amd-robinhood-tokenized-stock",
+   "symbol": "amd",
+   "name": "AMD • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "advanced-micro-devices-rstock",
+   "symbol": "ramd",
+   "name": "AMD Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x3fde83d2d577f21f1c0f61c7a53f4f578f8d800f",
+    "morph-l2": "0x7d221afb07957a27e52b60d99dcac18822ba6b75"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "advanced-micro-devices-backpack-securities",
+   "symbol": "amd",
+   "name": "Advanced Micro Devices (Backpack Securities)",
+   "platforms": {
+    "solana": "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "advanced-micro-devices-inc-coinbase-tokenized-stock",
+   "symbol": "amdc",
+   "name": "Advanced Micro Devices, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000000d8ce462e99ee7a47b"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "advanced-micro-devices-dinari-tokenized-stock",
+   "symbol": "amd",
+   "name": "Advanced Micro Devices (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x0b955628acf18834a7bf81fbe303c36221f2fd26",
+    "base": "0xaaf450456949eb5fc77987f619653e77383a8170",
+    "arbitrum-one": "0xd8f728adb72a46ae2c92234ae8870d04907786c5",
+    "avalanche": "0x2b7c9a6448576790aa6ce639e4c70bbb32e65c43"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "advanced-micro-devices-astock",
+   "symbol": "aamd",
+   "name": "Advanced Micro Devices aStock",
+   "platforms": {
+    "arbitrum-one": "0xbdf82c0dafcf73834d10639c0f0bf14b84808c43",
+    "monad": "0xbdf82c0dafcf73834d10639c0f0bf14b84808c43",
+    "ethereum": "0xbdf82c0dafcf73834d10639c0f0bf14b84808c43",
+    "base": "0xbdf82c0dafcf73834d10639c0f0bf14b84808c43",
+    "robinhood": "0xbdf82c0dafcf73834d10639c0f0bf14b84808c43",
+    "binance-smart-chain": "0xbdf82c0dafcf73834d10639c0f0bf14b84808c43"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "advanced-micro-devices-stove-tokenized-stock",
+   "symbol": "amds",
+   "name": "Advanced Micro Devices (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xfcf8a981faef857b294c97485e89fe0317dd416d",
+    "binance-smart-chain": "0xfb618679a73391fa0b048a20d43c6ae306da2288",
+    "pharos": "0x1343ad432f3c9015f5203d48198ddfc1a5e161f4"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

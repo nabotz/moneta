@@ -1,0 +1,29 @@
+{
+ "id": "iridium-communications",
+ "symbol": "irdm",
+ "name": "Iridium Communications",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173892/thumb/irdmon_160x160.png?1781494440",
+  "small": "https://coin-images.coingecko.com/coins/images/102173892/small/irdmon_160x160.png?1781494440",
+  "large": "https://coin-images.coingecko.com/coins/images/102173892/large/irdmon_160x160.png?1781494440"
+ },
+ "web_slug": "iridium-communications",
+ "tokens": [
+  {
+   "id": "iridium-communications-ondo-tokenized",
+   "symbol": "irdmon",
+   "name": "Iridium Communications (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd0e60d2ef0841e49700772d9889123b9886194c7",
+    "binance-smart-chain": "0x3ce678692a60fb5f31963b05cb158f0ce0ff1736",
+    "solana": "go6DXMdM5zHTC9G16BwAYA8rKwGRhy9M5uudNdBondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T13:34:40Z"
+}

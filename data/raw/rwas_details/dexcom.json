@@ -1,0 +1,48 @@
+{
+ "id": "dexcom",
+ "symbol": "dxcm",
+ "name": "DexCom",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177637/thumb/cb51baa6ca73c0442addc1d2c4825587.png?1789118561",
+  "small": "https://coin-images.coingecko.com/coins/images/102177637/small/cb51baa6ca73c0442addc1d2c4825587.png?1789118561",
+  "large": "https://coin-images.coingecko.com/coins/images/102177637/large/cb51baa6ca73c0442addc1d2c4825587.png?1789118561"
+ },
+ "web_slug": "dexcom",
+ "tokens": [
+  {
+   "id": "dexcom-rstock",
+   "symbol": "rdxcm",
+   "name": "DexCom Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x6bad20fea56de1cd67e929a94f9f880cc54b7093"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "dexcom-xstock",
+   "symbol": "dxcmx",
+   "name": "DexCom xStock",
+   "platforms": {
+    "arbitrum-one": "0x67bd52640b0c14260f7732ae6f464ea59658cf6d",
+    "binance-smart-chain": "0x67bd52640b0c14260f7732ae6f464ea59658cf6d",
+    "ethereum": "0x67bd52640b0c14260f7732ae6f464ea59658cf6d",
+    "hyperevm": "0x67bd52640b0c14260f7732ae6f464ea59658cf6d",
+    "ink": "0x67bd52640b0c14260f7732ae6f464ea59658cf6d",
+    "optimistic-ethereum": "0x67bd52640b0c14260f7732ae6f464ea59658cf6d",
+    "solana": "Xsspestq9YiZofYG2pvuHgYM1aKdRNocveBodzrGjbg",
+    "the-open-network": "EQCCtK3feZDEA_0uFo01lW0U5imlTKpr9mHmMSwKOU7hHCUI",
+    "x-layer": "0x67bd52640b0c14260f7732ae6f464ea59658cf6d",
+    "mantle": "0x67bd52640b0c14260f7732ae6f464ea59658cf6d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-17T22:12:20Z"
+}

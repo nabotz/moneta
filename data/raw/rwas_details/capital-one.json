@@ -1,0 +1,63 @@
+{
+ "id": "capital-one",
+ "symbol": "cof",
+ "name": "Capital One",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71571/thumb/cofon_160x160.webp?1768403857",
+  "small": "https://coin-images.coingecko.com/coins/images/71571/small/cofon_160x160.webp?1768403857",
+  "large": "https://coin-images.coingecko.com/coins/images/71571/large/cofon_160x160.webp?1768403857"
+ },
+ "web_slug": "capital-one",
+ "tokens": [
+  {
+   "id": "capital-one-ondo-tokenized-stock",
+   "symbol": "cofon",
+   "name": "Capital One (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x3d07c3161f355cb9e5b524bef8d113c96e0263ab",
+    "binance-smart-chain": "0x53a8c5fc5643b437779742f494691e6b7c660a8b",
+    "solana": "R2uDbMtmHq5xSS5SserrovdRKdpiqnVBCd2AHLhondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "capital-one-financial-rstock",
+   "symbol": "rcof",
+   "name": "Capital One Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe027917fa9eddefbd9d324c2bd062d31c83b8cc0",
+    "morph-l2": "0x0432e7290a394a83b3dafe77075ade5d73dcbbdd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "capital-one-financial-xstock",
+   "symbol": "cofx",
+   "name": "Capital One Financial xStock",
+   "platforms": {
+    "arbitrum-one": "0xf6d5373b0cafc08da97ccb0a38db60c73494d586",
+    "binance-smart-chain": "0xf6d5373b0cafc08da97ccb0a38db60c73494d586",
+    "ethereum": "0xf6d5373b0cafc08da97ccb0a38db60c73494d586",
+    "hyperevm": "0xf6d5373b0cafc08da97ccb0a38db60c73494d586",
+    "ink": "0xf6d5373b0cafc08da97ccb0a38db60c73494d586",
+    "optimistic-ethereum": "0xf6d5373b0cafc08da97ccb0a38db60c73494d586",
+    "solana": "Xstd4ems8vhfGwTngpXCzgnSvJ4oD7E5gExUue2KEZX",
+    "the-open-network": "EQB4RMckbXatW87Hb5q_gGdQGP0-zk0f74Q3Bchkwq-CH-wN",
+    "x-layer": "0xf6d5373b0cafc08da97ccb0a38db60c73494d586",
+    "mantle": "0xf6d5373b0cafc08da97ccb0a38db60c73494d586"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T13:21:10Z"
+}

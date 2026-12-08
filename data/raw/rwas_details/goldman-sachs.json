@@ -1,0 +1,96 @@
+{
+ "id": "goldman-sachs",
+ "symbol": "gs",
+ "name": "Goldman Sachs",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68621/thumb/gson_160x160.png?1756130252",
+  "small": "https://coin-images.coingecko.com/coins/images/68621/small/gson_160x160.png?1756130252",
+  "large": "https://coin-images.coingecko.com/coins/images/68621/large/gson_160x160.png?1756130252"
+ },
+ "web_slug": "goldman-sachs",
+ "tokens": [
+  {
+   "id": "goldman-sachs-ondo-tokenized-stock",
+   "symbol": "gson",
+   "name": "Goldman Sachs (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xdb57d9c14e357fc01e49035a808779df41e9b4e2",
+    "binance-smart-chain": "0x0d4f9b25f81163fb4840ba4f434672543823000c",
+    "solana": "BchJRy2snmhJZf3rQ9LJ3ePs2BGfYgfvQNo31d2ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "goldman-sachs-bstocks-tokenized-stock",
+   "symbol": "gsb",
+   "name": "Goldman Sachs (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x20cce6656e5f7f79f280e2d0f5db55b401bdbfce"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "goldman-sachs-xstock",
+   "symbol": "gsx",
+   "name": "Goldman Sachs xStock",
+   "platforms": {
+    "arbitrum-one": "0x3ee7e9b3a992fd23cd1c363b0e296856b04ab149",
+    "ethereum": "0x3ee7e9b3a992fd23cd1c363b0e296856b04ab149",
+    "binance-smart-chain": "0x3ee7e9b3a992fd23cd1c363b0e296856b04ab149",
+    "solana": "XsgaUyp4jd1fNBCxgtTKkW64xnnhQcvgaxzsbAq5ZD1"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "goldman-sachs-rstock",
+   "symbol": "rgs",
+   "name": "Goldman Sachs Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfa24a4fbcf56ff18422f9004af1cb1aebb8b5f42",
+    "morph-l2": "0x5e07f761575f58d47f6286d74d8ee3870fa59f37"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "goldman-sachs-group-dinari-tokenized-stock",
+   "symbol": "gs",
+   "name": "Goldman Sachs Group (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xc5384fc7f79163b2133a4767c30b9fe916e1d4d4",
+    "base": "0xc4190b8b18d6b1a8888272a64b9536cde884e41d",
+    "arbitrum-one": "0x72fadfa9767fe47fde2650b64766abbc6639ff95",
+    "avalanche": "0xed70ac7a22ae2f8417a5fc3a41fdff64f5c9cb52"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-goldman-sachs-xstock",
+   "symbol": "wgsx",
+   "name": "Wrapped Goldman Sachs xStock",
+   "platforms": {
+    "arbitrum-one": "0x6eed78e2780d82be4e37d9937c27bcf32c8da072"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

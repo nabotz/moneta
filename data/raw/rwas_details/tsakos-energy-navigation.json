@@ -1,0 +1,29 @@
+{
+ "id": "tsakos-energy-navigation",
+ "symbol": "ten",
+ "name": "Tsakos Energy Navigation",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173819/thumb/tenon_160x160.png?1781494565",
+  "small": "https://coin-images.coingecko.com/coins/images/102173819/small/tenon_160x160.png?1781494565",
+  "large": "https://coin-images.coingecko.com/coins/images/102173819/large/tenon_160x160.png?1781494565"
+ },
+ "web_slug": "tsakos-energy-navigation",
+ "tokens": [
+  {
+   "id": "tsakos-energy-navigation-ondo-tokenized",
+   "symbol": "tenon",
+   "name": "Tsakos Energy Navigation (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xdb2e166f0c76b05bc07700cbf74cc36ae2603624",
+    "binance-smart-chain": "0x686f8264625fe4e51f520db856003a4dd52a49ff",
+    "solana": "micfqeFfvD9iDKKzuqRHXerFxG8K5VfY8CgrcQoondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T10:01:10Z"
+}

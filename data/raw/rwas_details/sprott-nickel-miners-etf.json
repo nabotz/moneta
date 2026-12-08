@@ -1,0 +1,42 @@
+{
+ "id": "sprott-nickel-miners-etf",
+ "symbol": "nikl",
+ "name": "Sprott Nickel Miners ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71468/thumb/niklon_160x160.png?1767891579",
+  "small": "https://coin-images.coingecko.com/coins/images/71468/small/niklon_160x160.png?1767891579",
+  "large": "https://coin-images.coingecko.com/coins/images/71468/large/niklon_160x160.png?1767891579"
+ },
+ "web_slug": "sprott-nickel-miners-etf",
+ "tokens": [
+  {
+   "id": "sprott-nickel-miners-etf-ondo-tokenized",
+   "symbol": "niklon",
+   "name": "Sprott Nickel Miners ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xbf54eb503bb350583d11f4348086dc3608fa245c",
+    "binance-smart-chain": "0xe23f03d2907cdc38a10f6ccdc1a157bf1afe51de",
+    "solana": "V8LRV7kWjrx6Prke9oHEHNUiR122BVtyuPciTCTondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "sprott-nickel-miners-etf-rstock",
+   "symbol": "rnikl",
+   "name": "Sprott Nickel Miners ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x82caf72f8d27edae0f6214ed7a974c5587f637c7",
+    "morph-l2": "0xdf3dcea1a572ce0a0438f8430941715e3c1f66f9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-28T02:01:00Z"
+}

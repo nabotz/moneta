@@ -1,0 +1,797 @@
+[
+ {
+  "id": "solana_dSHPFuMMjZqt7xDYGWrexXTSkdEZAiZngqymQF2ondo",
+  "type": "token",
+  "attributes": {
+   "address": "dSHPFuMMjZqt7xDYGWrexXTSkdEZAiZngqymQF2ondo",
+   "name": "iShares Russell 1000 Growth ETF (Ondo Tokenized)",
+   "symbol": "IWFon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68570/large/iwfon_160x160.png?1756106267",
+   "coingecko_coin_id": "ishares-russell-1000-growth-etf-ondo-tokenized-etf",
+   "total_supply": "3041938961.0",
+   "normalized_total_supply": "3.041938961",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_C8pSaSgjkiTWixS3GM6Hxd6HKnKrgAbY9WDgfVeondo",
+  "type": "token",
+  "attributes": {
+   "address": "C8pSaSgjkiTWixS3GM6Hxd6HKnKrgAbY9WDgfVeondo",
+   "name": "iShares MSCI South Korea ETF (Ondo Tokenized)",
+   "symbol": "EWYon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102172427/large/ewyon_160x160.png?1773395377",
+   "coingecko_coin_id": "ishares-msci-south-korea-etf-ondo-tokenized",
+   "total_supply": "83602323980.0",
+   "normalized_total_supply": "83.60232398",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XswenHXJtDWYMh89uRYx2tZcABxwXSn7j3jidDPS1Yo",
+  "type": "token",
+  "attributes": {
+   "address": "XswenHXJtDWYMh89uRYx2tZcABxwXSn7j3jidDPS1Yo",
+   "name": "iShares MSCI South Korea xStock",
+   "symbol": "EWYx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176074/large/EWYx.png?1787821542",
+   "coingecko_coin_id": "ishares-msci-south-korea-xstock",
+   "total_supply": "7650265726878.0",
+   "normalized_total_supply": "76502.65726878",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "1.65480669682641908325",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_g4kT9HEg7rN4e5ZaEGHmzpkdM8qMbsZSHJojKeCondo",
+  "type": "token",
+  "attributes": {
+   "address": "g4kT9HEg7rN4e5ZaEGHmzpkdM8qMbsZSHJojKeCondo",
+   "name": "iShares US Industry Rotation Active ETF (Ondo Tokenized)",
+   "symbol": "INROon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173884/large/inroon_160x160.png?1781494420",
+   "coingecko_coin_id": "ishares-us-industry-rotation-active-etf-ondo-tokenized",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_g3jQMP79SxnH1KisVw3C4SBpa8gSbPAocNJruJFondo",
+  "type": "token",
+  "attributes": {
+   "address": "g3jQMP79SxnH1KisVw3C4SBpa8gSbPAocNJruJFondo",
+   "name": "iShares Large Cap Core Active ETF (Ondo Tokenized)",
+   "symbol": "BLCRon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173883/large/blcron_160x160.png?1781494417",
+   "coingecko_coin_id": "ishares-large-cap-core-active-etf-ondo-tokenized",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs3EFHHyP27EsAw3ftS8UFsN8kwkhFvbppji6bbkkPn",
+  "type": "token",
+  "attributes": {
+   "address": "Xs3EFHHyP27EsAw3ftS8UFsN8kwkhFvbppji6bbkkPn",
+   "name": "SNDK 2x Long ETF xStock",
+   "symbol": "SNXXx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178706/large/SNXXx.png?1790152819",
+   "coingecko_coin_id": "sndk-2x-long-etf-xstock",
+   "total_supply": "2162402477943301.0",
+   "normalized_total_supply": "21624024.779433",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_rpydAzWdCy85HEmoQkH5PVxYtDYQWjmLxgHHadxondo",
+  "type": "token",
+  "attributes": {
+   "address": "rpydAzWdCy85HEmoQkH5PVxYtDYQWjmLxgHHadxondo",
+   "name": "United States Oil Fund (Ondo Tokenized)",
+   "symbol": "USOon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/71471/large/usoon_160x160.png?1767892001",
+   "coingecko_coin_id": "united-states-oil-fund-ondo-tokenized",
+   "total_supply": "1263316812856.0",
+   "normalized_total_supply": "1263.316812856",
+   "price_usd": "135.2791681094",
+   "fdv_usd": "170900.447501817",
+   "total_reserve_in_usd": "28002.6485540343273233547905",
+   "volume_usd": {
+    "h24": "10.681456096"
+   },
+   "market_cap_usd": "4054265.61402589"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_GP5xZ6VCcY42ZR8vZd88Nytn36yKSHB5vuABNNWCA7iu",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_USNv3NkKA27Dh4nsHJDPhW4VoEcTQmjoZyJt2dqdwFu",
+  "type": "token",
+  "attributes": {
+   "address": "USNv3NkKA27Dh4nsHJDPhW4VoEcTQmjoZyJt2dqdwFu",
+   "name": "United States Oil Fund, LP - Backpack Securities",
+   "symbol": "USO",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178791/large/USO.png?1790313464",
+   "coingecko_coin_id": "united-states-oil-fund-lp-backpack-securities",
+   "total_supply": "555286265.0",
+   "normalized_total_supply": "555.286265",
+   "price_usd": "137.3720328797",
+   "fdv_usd": "76280.8030532151",
+   "total_reserve_in_usd": "42256.420709917937521173",
+   "volume_usd": {
+    "h24": "1878.0035616998"
+   },
+   "market_cap_usd": "76280.8030532151"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_GjkPpgKRki76BraFQJev5pWh7JE6cpRtnRUv8msL3vkH",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_916SDKz7y5ZcEZC9CtnQ5Djs1Y8Yv3UAPb6bak8ondo",
+  "type": "token",
+  "attributes": {
+   "address": "916SDKz7y5ZcEZC9CtnQ5Djs1Y8Yv3UAPb6bak8ondo",
+   "name": "iShares MSCI Emerging Markets ETF (Ondo Tokenized)",
+   "symbol": "EEMon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68550/large/eemon_160x160.png?1756105571",
+   "coingecko_coin_id": "ishares-msci-emerging-markets-etf-ondo-tokenized-etf",
+   "total_supply": "3303734318984.0",
+   "normalized_total_supply": "3303.734318984",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_DX7g7WNjDpVzNK9CG81v7wb6ZbiNzYfkdzH2Xs5ondo",
+  "type": "token",
+  "attributes": {
+   "address": "DX7g7WNjDpVzNK9CG81v7wb6ZbiNzYfkdzH2Xs5ondo",
+   "name": "iShares Russell 2000 Value ETF (Ondo Tokenized)",
+   "symbol": "IWNon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68540/large/iwnon_160x160.png?1756105013",
+   "coingecko_coin_id": "ishares-russell-2000-value-etf-ondo-tokenized-etf",
+   "total_supply": "4824225782.0",
+   "normalized_total_supply": "4.824225782",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_gKkrSgVjRjdQX4LFErBka1izQhoW2VHXFcCS5Vbondo",
+  "type": "token",
+  "attributes": {
+   "address": "gKkrSgVjRjdQX4LFErBka1izQhoW2VHXFcCS5Vbondo",
+   "name": "iShares A.I. Innovation and Tech Active ETF (Ondo Tokenized)",
+   "symbol": "BAIon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173886/large/baion_160x160.png?1781494426",
+   "coingecko_coin_id": "ishares-a-i-innovation-and-tech-active-etf-ondo-tokenized",
+   "total_supply": "9033374.0",
+   "normalized_total_supply": "0.009033374",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_6JLG8iUkAuqiBhL3j2ckDMDf5oWAa6awmyaWezKondo",
+  "type": "token",
+  "attributes": {
+   "address": "6JLG8iUkAuqiBhL3j2ckDMDf5oWAa6awmyaWezKondo",
+   "name": "iShares Bitcoin Trust (Ondo Tokenized)",
+   "symbol": "IBITon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102172420/large/ibiton_160x160.png?1773394618",
+   "coingecko_coin_id": "ishares-bitcoin-trust-ondo-tokenized",
+   "total_supply": "167550626619.0",
+   "normalized_total_supply": "167.550626619",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_ivnSAcjCqEtWYTKFbqYe8YoqRZqCBfT4BGP5G1nondo",
+  "type": "token",
+  "attributes": {
+   "address": "ivnSAcjCqEtWYTKFbqYe8YoqRZqCBfT4BGP5G1nondo",
+   "name": "Direxion Daily Semi Bear 3X ETF (Ondo Tokenized)",
+   "symbol": "SOXSon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173927/large/soxson_160x160.png?1781494489",
+   "coingecko_coin_id": "direxion-daily-semi-bear-3x-etf-ondo-tokenized",
+   "total_supply": "933943034568.0",
+   "normalized_total_supply": "933.943034568",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_SoXSQS1y1d8UFUhJVr1WU9yUH5wnmok39GfRjASTnT4",
+  "type": "token",
+  "attributes": {
+   "address": "SoXSQS1y1d8UFUhJVr1WU9yUH5wnmok39GfRjASTnT4",
+   "name": "Direxion Daily Semiconductor Bear 3X ETF - Backpack Securities",
+   "symbol": "SOXS",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102174779/large/SOXS.png?1784799812",
+   "coingecko_coin_id": "direxion-daily-semiconductor-bear-3x-etf-backpack-securities",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsCucuUESBi3ZjRxmjwUzGYuf6ZrtZDUvK6XhRA4RR3",
+  "type": "token",
+  "attributes": {
+   "address": "XsCucuUESBi3ZjRxmjwUzGYuf6ZrtZDUvK6XhRA4RR3",
+   "name": "3x Short Semiconductor ETF xStock",
+   "symbol": "SOXSx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178707/large/SOXSx.png?1790152823",
+   "coingecko_coin_id": "3x-short-semiconductor-etf-xstock",
+   "total_supply": "25459112425473.0",
+   "normalized_total_supply": "254591.12425473",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_o6U1Sm6Vd7EofMyCrL28mrp2QLzgYGgjveHiEQ5ondo",
+  "type": "token",
+  "attributes": {
+   "address": "o6U1Sm6Vd7EofMyCrL28mrp2QLzgYGgjveHiEQ5ondo",
+   "name": "WisdomTree Floating Rate Treasury Fund (Ondo Tokenized)",
+   "symbol": "USFRon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/71478/large/usfron_160x160.png?1767892375",
+   "coingecko_coin_id": "wisdomtree-floating-rate-treasury-fund-ondo-tokenized",
+   "total_supply": "117582422301.0",
+   "normalized_total_supply": "117.582422301",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_dvj2kKFSyjpnyYSYppgFdAEVfgjMEoQGi9VaV23ondo",
+  "type": "token",
+  "attributes": {
+   "address": "dvj2kKFSyjpnyYSYppgFdAEVfgjMEoQGi9VaV23ondo",
+   "name": "iShares Russell 2000 ETF (Ondo Tokenized)",
+   "symbol": "IWMon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68646/large/iwmon_160x160.png?1756156170",
+   "coingecko_coin_id": "ishares-russell-2000-etf-ondo-tokenized-etf",
+   "total_supply": "39980309714.0",
+   "normalized_total_supply": "39.980309714",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsbELVbLGBkn7xfMfyYuUipKGt1iRUc2B7pYRvFTFu3",
+  "type": "token",
+  "attributes": {
+   "address": "XsbELVbLGBkn7xfMfyYuUipKGt1iRUc2B7pYRvFTFu3",
+   "name": "Russell 2000 xStock",
+   "symbol": "IWMx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/69663/large/Ticker_IWMx__Company_Name_Russell_2000__size_200x200.png?1759233850",
+   "coingecko_coin_id": "russell-2000-xstock",
+   "total_supply": "5797775387225.0",
+   "normalized_total_supply": "57977.75387225",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_D1tu7Fnm3cCpKyyPXrqm5GXShPqMj7a2SEjjq9fondo",
+  "type": "token",
+  "attributes": {
+   "address": "D1tu7Fnm3cCpKyyPXrqm5GXShPqMj7a2SEjjq9fondo",
+   "name": "ProShares UltraPro Short QQQ (Ondo Tokenized)",
+   "symbol": "SQQQon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/71461/large/sqqqon_160x160.png?1767890553",
+   "coingecko_coin_id": "proshares-ultrapro-short-qqq-ondo-tokenized",
+   "total_supply": "181641103256.0",
+   "normalized_total_supply": "181.641103256",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs7zs57saNfGWUn3h5d2rFxxs43uVqzAY7iQVPHFbwE",
+  "type": "token",
+  "attributes": {
+   "address": "Xs7zs57saNfGWUn3h5d2rFxxs43uVqzAY7iQVPHFbwE",
+   "name": "INTC 2x Long ETF xStock",
+   "symbol": "INTWx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178672/large/INTWx.png?1790152698",
+   "coingecko_coin_id": "intc-2x-long-etf-xstock",
+   "total_supply": "247207085095540.0",
+   "normalized_total_supply": "2472070.8509554",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "2.52288552482356463136",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_CeFbGYXDmkyfo1TXXzzZ512mtnCCewNohu6V15vondo",
+  "type": "token",
+  "attributes": {
+   "address": "CeFbGYXDmkyfo1TXXzzZ512mtnCCewNohu6V15vondo",
+   "name": "iShares China Large-Cap ETF (Ondo Tokenized)",
+   "symbol": "FXIon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102172421/large/fxion_160x160.png?1773394705",
+   "coingecko_coin_id": "ishares-china-large-cap-etf-ondo-tokenized",
+   "total_supply": "360715992861.0",
+   "normalized_total_supply": "360.715992861",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XstuBvLo7soZzj3beCCPonHpR3eUfPNSeQzw35Swons",
+  "type": "token",
+  "attributes": {
+   "address": "XstuBvLo7soZzj3beCCPonHpR3eUfPNSeQzw35Swons",
+   "name": "VanEck Semiconductor ETF xStock",
+   "symbol": "SMHx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176352/large/SMHx.png?1787822653",
+   "coingecko_coin_id": "vaneck-semiconductor-etf-xstock",
+   "total_supply": "2299999998114.0",
+   "normalized_total_supply": "22999.99998114",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.03905158737271897555",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_cfPLN9WXD2BTkbZhRZMVXPmVSiRo44hJWRtnaC8ondo",
+  "type": "token",
+  "attributes": {
+   "address": "cfPLN9WXD2BTkbZhRZMVXPmVSiRo44hJWRtnaC8ondo",
+   "name": "iShares Core S&amp;P MidCap ETF (Ondo Tokenized)",
+   "symbol": "IJHon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68611/large/ijhon_160x160.png?1756130078",
+   "coingecko_coin_id": "ishares-core-s-p-midcap-etf-ondo-tokenized-etf",
+   "total_supply": "399346365378.0",
+   "normalized_total_supply": "399.346365378",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_EN5pHc1LccUSojxb7kkyQi7v7iJN5RpDq6qz3DHondo",
+  "type": "token",
+  "attributes": {
+   "address": "EN5pHc1LccUSojxb7kkyQi7v7iJN5RpDq6qz3DHondo",
+   "name": "iShares Semiconductor ETF (Ondo Tokenized)",
+   "symbol": "SOXXon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102172428/large/soxxon_160x160.png?1773395427",
+   "coingecko_coin_id": "ishares-semiconductor-etf-ondo-tokenized",
+   "total_supply": "814724407101.0",
+   "normalized_total_supply": "814.724407101",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsEsHeiNZf88sABxu74TPuXbQThdaQGdzPVZUBicjtQ",
+  "type": "token",
+  "attributes": {
+   "address": "XsEsHeiNZf88sABxu74TPuXbQThdaQGdzPVZUBicjtQ",
+   "name": "iShares Semiconductor xStock",
+   "symbol": "SOXXx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102176365/large/SOXXx.png?1787822705",
+   "coingecko_coin_id": "ishares-semiconductor-xstock",
+   "total_supply": "2433045622688.0",
+   "normalized_total_supply": "24330.45622688",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_gPwmyo4BM4qgYYCTVgA4eJmzsnYNVMUJYBecYkCondo",
+  "type": "token",
+  "attributes": {
+   "address": "gPwmyo4BM4qgYYCTVgA4eJmzsnYNVMUJYBecYkCondo",
+   "name": "iShares Total Return Active ETF (Ondo Tokenized)",
+   "symbol": "BRTRon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173889/large/brtron_160x160.png?1781494432",
+   "coingecko_coin_id": "ishares-total-return-active-etf-ondo-tokenized",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsssYEQjzxBCFgvYFFNuhJFBeHNdLWYeUSP8F45cDr9",
+  "type": "token",
+  "attributes": {
+   "address": "XsssYEQjzxBCFgvYFFNuhJFBeHNdLWYeUSP8F45cDr9",
+   "name": "Vanguard xStock",
+   "symbol": "VTIx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/66697/large/Ticker_VTI__Company_Name_Vanguard__size_200x200_2x.png?1750266977",
+   "coingecko_coin_id": "vanguard-xstock",
+   "total_supply": "4929399999925.0",
+   "normalized_total_supply": "49293.99999925",
+   "price_usd": "447.4839423109",
+   "fdv_usd": "22058273.4519386",
+   "total_reserve_in_usd": "654.10770227634120718944",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": "2147894.66354685"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_5NMrGLireBuyT49sFm7tYj7KL1Psbd1mMsJUN8nLzj1T",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_jCCU4GwukjNxAXJowG2S4KCrr5g6YyUB61WHYvGondo",
+  "type": "token",
+  "attributes": {
+   "address": "jCCU4GwukjNxAXJowG2S4KCrr5g6YyUB61WHYvGondo",
+   "name": "Vanguard Total Stock Market ETF (Ondo Tokenized)",
+   "symbol": "VTIon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/71473/large/vtion_160x160.png?1767892132",
+   "coingecko_coin_id": "vanguard-total-stock-market-etf-ondo-tokenized",
+   "total_supply": "1081638541519.0",
+   "normalized_total_supply": "1081.638541519",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_M77ZvkZ8zW5udRbuJCbuwSwavRa7bGAZYMTwru8ondo",
+  "type": "token",
+  "attributes": {
+   "address": "M77ZvkZ8zW5udRbuJCbuwSwavRa7bGAZYMTwru8ondo",
+   "name": "iShares Gold Trust (Ondo Tokenized)",
+   "symbol": "IAUon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68653/large/iauon_160x160.png?1756156321",
+   "coingecko_coin_id": "ishares-gold-trust-ondo-tokenized-stock",
+   "total_supply": "1768097036048.0",
+   "normalized_total_supply": "1768.097036048",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsjZG9MgLMECjzSSxq3G7rabDceoaDqhN4C4zwce4i8",
+  "type": "token",
+  "attributes": {
+   "address": "XsjZG9MgLMECjzSSxq3G7rabDceoaDqhN4C4zwce4i8",
+   "name": "Micron 2x Long ETF xStock",
+   "symbol": "MUUx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102178687/large/MUUx.png?1790152751",
+   "coingecko_coin_id": "micron-2x-long-etf-xstock",
+   "total_supply": "106377909012714.0",
+   "normalized_total_supply": "1063779.09012714",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ }
+]

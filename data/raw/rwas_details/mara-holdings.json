@@ -1,0 +1,82 @@
+{
+ "id": "mara-holdings",
+ "symbol": "mara",
+ "name": "MARA Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/69623/thumb/Ticker_MARAx__Company_Name_MARA__size_200x200.png?1759233240",
+  "small": "https://coin-images.coingecko.com/coins/images/69623/small/Ticker_MARAx__Company_Name_MARA__size_200x200.png?1759233240",
+  "large": "https://coin-images.coingecko.com/coins/images/69623/large/Ticker_MARAx__Company_Name_MARA__size_200x200.png?1759233240"
+ },
+ "web_slug": "mara-holdings",
+ "tokens": [
+  {
+   "id": "mara-xstock",
+   "symbol": "marax",
+   "name": "MARA xStock",
+   "platforms": {
+    "ethereum": "0x9d692bffef6f6bedf4274053ff9998efe3b2539e",
+    "solana": "XsguBZPkM9BDmxspmWe29EmrYZBv21ENcC27Pqh7grB"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "mara-holdings-rstock",
+   "symbol": "rmara",
+   "name": "MARA Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc9a0946e8402b602e3e1bcb9861876c97957ae19",
+    "morph-l2": "0x624520d890299cd3146fad2acf25126b73e43a53"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mara-holdings-ondo-tokenized-stock",
+   "symbol": "maraon",
+   "name": "MARA Holdings (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x4604b0b581269843ac7a6b70a5fc019e7762e511",
+    "binance-smart-chain": "0xd226d8170ee38793430c7dec6903df4b818bb74c",
+    "solana": "ETCJUmuhs5aY62xgEVWCZ5JR8KPdeXUaJz3LuC5ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "mara-holdings-dinari-tokenized-stock",
+   "symbol": "mara",
+   "name": "MARA Holdings (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xa8510eb43e33fa4e75e0c5cf5b91d8d02c8f139a",
+    "base": "0xa483eca53adfef52f614ba1f76d5f49b0caeb7df",
+    "arbitrum-one": "0xc0ce7221db1508529752339c3bd5dcf01fa1b0ca",
+    "avalanche": "0xf0df57a259807f75f74a64ba72b6113f5089a421"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "mara-holdings-inc-coinbase-tokenized-stock",
+   "symbol": "marac",
+   "name": "MARA Holdings, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000a310e034e09186fb2d"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

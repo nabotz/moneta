@@ -1,0 +1,42 @@
+{
+ "id": "rambus",
+ "symbol": "rmbs",
+ "name": "Rambus",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173916/thumb/rambus.png?1781589919",
+  "small": "https://coin-images.coingecko.com/coins/images/102173916/small/rambus.png?1781589919",
+  "large": "https://coin-images.coingecko.com/coins/images/102173916/large/rambus.png?1781589919"
+ },
+ "web_slug": "rambus",
+ "tokens": [
+  {
+   "id": "rambus-ondo-tokenized",
+   "symbol": "rmbson",
+   "name": "Rambus (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xae1c6e353cdc9dc3cc01124ffb62a0d0ce64a401",
+    "binance-smart-chain": "0x49ccb157c77afe5f264c35f0e9178a98d77815ab",
+    "solana": "jjnSEAsi8UbCez7x9XCbWntLWRHBdc2tWSdC3uoondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "rambus-rstock",
+   "symbol": "rrmbs",
+   "name": "Rambus Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2d2a35a4929a38282a6b46738dd339dd67c6d8cf",
+    "morph-l2": "0xa05a6f23cc859c7b265753f5a89045a5674c7e1c"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:10Z"
+}

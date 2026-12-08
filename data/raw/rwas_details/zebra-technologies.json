@@ -1,0 +1,61 @@
+{
+ "id": "zebra-technologies",
+ "symbol": "zbra",
+ "name": "Zebra Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178041/thumb/finnhub_logo20260911-1-1i7oo8.png?1789121637",
+  "small": "https://coin-images.coingecko.com/coins/images/102178041/small/finnhub_logo20260911-1-1i7oo8.png?1789121637",
+  "large": "https://coin-images.coingecko.com/coins/images/102178041/large/finnhub_logo20260911-1-1i7oo8.png?1789121637"
+ },
+ "web_slug": "zebra-technologies",
+ "tokens": [
+  {
+   "id": "zebra-technologies-corporation-rstock",
+   "symbol": "rzbra",
+   "name": "Zebra Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x61348098440fb919f65d2849ae5cc538e88d49e3",
+    "morph-l2": "0xc5347436d39177bd4b335b85357011dc9d387a53"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "zebra-technologies-xstock",
+   "symbol": "zbrax",
+   "name": "Zebra Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0xee891968a2755ab5dd4c785a10beeb08b395811c",
+    "binance-smart-chain": "0xee891968a2755ab5dd4c785a10beeb08b395811c",
+    "ethereum": "0xee891968a2755ab5dd4c785a10beeb08b395811c",
+    "hyperevm": "0xee891968a2755ab5dd4c785a10beeb08b395811c",
+    "ink": "0xee891968a2755ab5dd4c785a10beeb08b395811c",
+    "optimistic-ethereum": "0xee891968a2755ab5dd4c785a10beeb08b395811c",
+    "solana": "Xsxe5ypvCfynj9q9bJgB2Y88sZNCnxtEb9icgdbsPFT",
+    "the-open-network": "EQCEFKB4mc6QXnTivIVMQN1y8yh9KwJBF9yXO8ibSdyznxj3",
+    "x-layer": "0xee891968a2755ab5dd4c785a10beeb08b395811c",
+    "mantle": "0xee891968a2755ab5dd4c785a10beeb08b395811c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "zebra-technologies-corporation-coinbase-tokenized-stock",
+   "symbol": "zbrac",
+   "name": "Zebra Technologies Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000e2c4cb0f18b68cc776"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-11-13T14:35:20Z"
+}

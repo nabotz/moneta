@@ -1,0 +1,32 @@
+{
+ "id": "proshares-ultrashort-20-year-treasury",
+ "symbol": "tbt",
+ "name": "ProShares UltraShort 20+ Year Treasury",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175730/thumb/TBT.png?1787292416",
+  "small": "https://coin-images.coingecko.com/coins/images/102175730/small/TBT.png?1787292416",
+  "large": "https://coin-images.coingecko.com/coins/images/102175730/large/TBT.png?1787292416"
+ },
+ "web_slug": "proshares-ultrashort-20-year-treasury",
+ "tokens": [
+  {
+   "id": "proshares-ultrashort-20-year-treasury-astock",
+   "symbol": "atbt",
+   "name": "ProShares UltraShort 20+ Year Treasury aStock",
+   "platforms": {
+    "arbitrum-one": "0xc614d4ad49ec4f4854d70cb4fd788ddb5c3fe41e",
+    "monad": "0xc614d4ad49ec4f4854d70cb4fd788ddb5c3fe41e",
+    "ethereum": "0xc614d4ad49ec4f4854d70cb4fd788ddb5c3fe41e",
+    "base": "0xc614d4ad49ec4f4854d70cb4fd788ddb5c3fe41e",
+    "robinhood": "0xc614d4ad49ec4f4854d70cb4fd788ddb5c3fe41e",
+    "binance-smart-chain": "0xc614d4ad49ec4f4854d70cb4fd788ddb5c3fe41e"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:00Z"
+}

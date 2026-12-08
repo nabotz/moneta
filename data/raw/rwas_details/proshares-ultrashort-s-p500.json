@@ -1,0 +1,32 @@
+{
+ "id": "proshares-ultrashort-s-p500",
+ "symbol": "sds",
+ "name": "ProShares UltraShort S&P500",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175719/thumb/SDS.png?1787292380",
+  "small": "https://coin-images.coingecko.com/coins/images/102175719/small/SDS.png?1787292380",
+  "large": "https://coin-images.coingecko.com/coins/images/102175719/large/SDS.png?1787292380"
+ },
+ "web_slug": "proshares-ultrashort-s-p500",
+ "tokens": [
+  {
+   "id": "proshares-ultrashort-s-p500-astock",
+   "symbol": "asds",
+   "name": "ProShares UltraShort S&P500 aStock",
+   "platforms": {
+    "arbitrum-one": "0x9b5803e173b3118d70a17c3be0babdd912a4000e",
+    "monad": "0x9b5803e173b3118d70a17c3be0babdd912a4000e",
+    "ethereum": "0x9b5803e173b3118d70a17c3be0babdd912a4000e",
+    "base": "0x9b5803e173b3118d70a17c3be0babdd912a4000e",
+    "robinhood": "0x9b5803e173b3118d70a17c3be0babdd912a4000e",
+    "binance-smart-chain": "0x9b5803e173b3118d70a17c3be0babdd912a4000e"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:02:10Z"
+}

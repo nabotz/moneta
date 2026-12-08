@@ -1,0 +1,29 @@
+{
+ "id": "acm-research",
+ "symbol": "acmr",
+ "name": "ACM Research",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173840/thumb/acmron_160x160.png?1781494608",
+  "small": "https://coin-images.coingecko.com/coins/images/102173840/small/acmron_160x160.png?1781494608",
+  "large": "https://coin-images.coingecko.com/coins/images/102173840/large/acmron_160x160.png?1781494608"
+ },
+ "web_slug": "acm-research",
+ "tokens": [
+  {
+   "id": "acm-research-ondo-tokenized",
+   "symbol": "acmron",
+   "name": "ACM Research (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x8379c5595b8148a9968bee6d8110b2b4a627a9dd",
+    "binance-smart-chain": "0xc5efd0c3a8ff6d9816da7b56625ab4c398eb9e08",
+    "solana": "nkbH2doD7nU4CkKVwzmd6UV4d2AaGy24NHzsh6tondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T12:04:10Z"
+}

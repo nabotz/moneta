@@ -1,0 +1,48 @@
+{
+ "id": "dollar-general",
+ "symbol": "dg",
+ "name": "Dollar General",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177679/thumb/finnhub_logo20260911-1-h4ztm8.png?1789120530",
+  "small": "https://coin-images.coingecko.com/coins/images/102177679/small/finnhub_logo20260911-1-h4ztm8.png?1789120530",
+  "large": "https://coin-images.coingecko.com/coins/images/102177679/large/finnhub_logo20260911-1-h4ztm8.png?1789120530"
+ },
+ "web_slug": "dollar-general",
+ "tokens": [
+  {
+   "id": "dollar-general-rstock",
+   "symbol": "rdg",
+   "name": "Dollar General Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2cd281d63db2e1de9d13d6a02328963de2539d00"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "dollar-general-xstock",
+   "symbol": "dgx",
+   "name": "Dollar General xStock",
+   "platforms": {
+    "arbitrum-one": "0xe4f827151471be4c2f0e5c754e74f89f3d6888c0",
+    "binance-smart-chain": "0xe4f827151471be4c2f0e5c754e74f89f3d6888c0",
+    "ethereum": "0xe4f827151471be4c2f0e5c754e74f89f3d6888c0",
+    "hyperevm": "0xe4f827151471be4c2f0e5c754e74f89f3d6888c0",
+    "ink": "0xe4f827151471be4c2f0e5c754e74f89f3d6888c0",
+    "optimistic-ethereum": "0xe4f827151471be4c2f0e5c754e74f89f3d6888c0",
+    "solana": "Xsuex5gGigmPKMs6hsYpHbcg8HwBbBdWkGKub9MQbea",
+    "the-open-network": "EQBCQl-hfH8j8lqCiN6wY93YlX8XzUmw8bxGvDlYEPu_Avd9",
+    "x-layer": "0xe4f827151471be4c2f0e5c754e74f89f3d6888c0",
+    "mantle": "0xe4f827151471be4c2f0e5c754e74f89f3d6888c0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-21T20:56:10Z"
+}

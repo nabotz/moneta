@@ -1,0 +1,28 @@
+{
+ "id": "pt-telkom-indonesia-persero-tbk",
+ "symbol": "tlk",
+ "name": "PT Telkom Indonesia (Persero) Tbk",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178006/thumb/finnhub_logo20260911-1-gpn3sb.png?1789121530",
+  "small": "https://coin-images.coingecko.com/coins/images/102178006/small/finnhub_logo20260911-1-gpn3sb.png?1789121530",
+  "large": "https://coin-images.coingecko.com/coins/images/102178006/large/finnhub_logo20260911-1-gpn3sb.png?1789121530"
+ },
+ "web_slug": "pt-telkom-indonesia-persero-tbk",
+ "tokens": [
+  {
+   "id": "pt-telkom-indonesia-persero-tbk-rstock",
+   "symbol": "rtlk",
+   "name": "PT Telkom Indonesia (Persero) Tbk Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xc0cb7d8efc2f13639f609f468dd43e7fd2cfe8f6",
+    "morph-l2": "0xec98e336a677bf40d45ab5f1269e96d83a40da60"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-17T16:08:00Z"
+}

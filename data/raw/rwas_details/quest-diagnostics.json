@@ -1,0 +1,49 @@
+{
+ "id": "quest-diagnostics",
+ "symbol": "dgx",
+ "name": "Quest Diagnostics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177852/thumb/finnhub_logo20260911-1-y4yko7.png?1789121060",
+  "small": "https://coin-images.coingecko.com/coins/images/102177852/small/finnhub_logo20260911-1-y4yko7.png?1789121060",
+  "large": "https://coin-images.coingecko.com/coins/images/102177852/large/finnhub_logo20260911-1-y4yko7.png?1789121060"
+ },
+ "web_slug": "quest-diagnostics",
+ "tokens": [
+  {
+   "id": "quest-diagnostics-incorporated-rstock",
+   "symbol": "rdgx",
+   "name": "Quest Diagnostics Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xfc9f335c1ef1f33403b6034bfead1c75c0b2c5f7",
+    "morph-l2": "0xe8bed007788b00a77cb44cd85cb0d997c45f37a3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "quest-diagnostics-xstock",
+   "symbol": "dgxx",
+   "name": "Quest Diagnostics xStock",
+   "platforms": {
+    "arbitrum-one": "0x14c7a3738fd283e04d1082db86f3410de2354e2d",
+    "binance-smart-chain": "0x14c7a3738fd283e04d1082db86f3410de2354e2d",
+    "ethereum": "0x14c7a3738fd283e04d1082db86f3410de2354e2d",
+    "hyperevm": "0x14c7a3738fd283e04d1082db86f3410de2354e2d",
+    "ink": "0x14c7a3738fd283e04d1082db86f3410de2354e2d",
+    "optimistic-ethereum": "0x14c7a3738fd283e04d1082db86f3410de2354e2d",
+    "solana": "XsFyCPFNa7os3PvzuYQJcpws9WQS6bci2W8zqesHwPN",
+    "the-open-network": "EQBVS4o37p-QqP_Am126TN6ixHZqY9MLb17AzVShpX_N3a5X",
+    "x-layer": "0x14c7a3738fd283e04d1082db86f3410de2354e2d",
+    "mantle": "0x14c7a3738fd283e04d1082db86f3410de2354e2d"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:40Z"
+}

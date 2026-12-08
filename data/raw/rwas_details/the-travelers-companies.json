@@ -1,0 +1,49 @@
+{
+ "id": "the-travelers-companies",
+ "symbol": "trv",
+ "name": "The Travelers Companies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177468/thumb/TRV.png?1789118017",
+  "small": "https://coin-images.coingecko.com/coins/images/102177468/small/TRV.png?1789118017",
+  "large": "https://coin-images.coingecko.com/coins/images/102177468/large/TRV.png?1789118017"
+ },
+ "web_slug": "the-travelers-companies",
+ "tokens": [
+  {
+   "id": "the-travelers-companies-rstock",
+   "symbol": "rtrv",
+   "name": "The Travelers Companies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x4ec6556983d09e58882e60c01dc71f6528ee2453",
+    "morph-l2": "0x46007afb3e52f5f1f5f416b85dc9f3aaeb4af062"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "the-travelers-companies-xstock",
+   "symbol": "trvx",
+   "name": "The Travelers Companies xStock",
+   "platforms": {
+    "arbitrum-one": "0xf7e82dd4b9556fd71735767a41672022445a760b",
+    "binance-smart-chain": "0xf7e82dd4b9556fd71735767a41672022445a760b",
+    "ethereum": "0xf7e82dd4b9556fd71735767a41672022445a760b",
+    "hyperevm": "0xf7e82dd4b9556fd71735767a41672022445a760b",
+    "ink": "0xf7e82dd4b9556fd71735767a41672022445a760b",
+    "optimistic-ethereum": "0xf7e82dd4b9556fd71735767a41672022445a760b",
+    "solana": "Xsxd1sqLaPsmmmYTZHr2GnNufXXiH5rZcahP99TyeDr",
+    "the-open-network": "EQAUXN8atEOBPcinA-y-DCvyKNkWAumr6c-qJjk5lc1l0cp0",
+    "x-layer": "0xf7e82dd4b9556fd71735767a41672022445a760b",
+    "mantle": "0xf7e82dd4b9556fd71735767a41672022445a760b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:41:50Z"
+}

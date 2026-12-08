@@ -1,0 +1,884 @@
+[
+ {
+  "id": "solana_Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+  "type": "token",
+  "attributes": {
+   "address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+   "name": "NVIDIA xStock",
+   "symbol": "NVDAx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
+   "coingecko_coin_id": "nvidia-xstock",
+   "total_supply": "55961169368649.0",
+   "normalized_total_supply": "559611.69368649",
+   "price_usd": "133.4426567911",
+   "fdv_usd": "74676071.1769022",
+   "total_reserve_in_usd": "4017216.4840744867995780601",
+   "volume_usd": {
+    "h24": "7205829.24812684"
+   },
+   "market_cap_usd": "121731417.872013",
+   "launchpad_details": {
+    "graduation_percentage": null,
+    "completed": false,
+    "completed_at": null,
+    "migrated_destination_pool_address": null
+   }
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo",
+  "type": "token",
+  "attributes": {
+   "address": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo",
+   "name": "NVIDIA (Ondo Tokenized)",
+   "symbol": "NVDAon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68623/large/nvdaon_160x160.png?1756130268",
+   "coingecko_coin_id": "nvidia-ondo-tokenized-stock",
+   "total_supply": "6269064810330.0",
+   "normalized_total_supply": "6269.06481033",
+   "price_usd": "125.8631705581",
+   "fdv_usd": "789044.373462536",
+   "total_reserve_in_usd": "1628.898721789487631575076",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": "31496746.6011549"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_Hrxr1QebBryjbHkfpE2t8sBNRNe2hFcRfToaNmkLtEgT",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv",
+  "type": "token",
+  "attributes": {
+   "address": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv",
+   "name": "Nvidia - Backpack Securities",
+   "symbol": "NVDA",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102174828/large/NVDA.png?1785008323",
+   "coingecko_coin_id": "nvidia-backpack-securities",
+   "total_supply": "21093445489.0",
+   "normalized_total_supply": "21093.445489",
+   "price_usd": "133.2017656413",
+   "fdv_usd": "2809684.18259286",
+   "total_reserve_in_usd": "942086.609310122172487492",
+   "volume_usd": {
+    "h24": "1149849.61244975"
+   },
+   "market_cap_usd": "2808214.46974244"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_8HLazC9JupCbmQViNXmZCaQAHZ5opSk2YHH1Yim5SLaQ",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_6yqHep7MGiy3tTkQv54BkjiATGdVszWZCp36j1VPCsF3",
+  "type": "token",
+  "attributes": {
+   "address": "6yqHep7MGiy3tTkQv54BkjiATGdVszWZCp36j1VPCsF3",
+   "name": "NVIDIA - Securitize",
+   "symbol": "NVDA",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102180534/large/nvda.png?1796286192",
+   "coingecko_coin_id": "nvdia-securitize-tokenized-stock",
+   "total_supply": "211000000.0",
+   "normalized_total_supply": "211.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+  "type": "token",
+  "attributes": {
+   "address": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+   "name": "Circle xStock",
+   "symbol": "CRCLx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/66918/large/CRCLx.png?1751052233",
+   "coingecko_coin_id": "circle-xstock",
+   "total_supply": "115691344300587.0",
+   "normalized_total_supply": "1156913.44300587",
+   "price_usd": "46.1540987393",
+   "fdv_usd": "53396297.2813044",
+   "total_reserve_in_usd": "2438219.823266862869379303003",
+   "volume_usd": {
+    "h24": "4172806.12531656"
+   },
+   "market_cap_usd": "98709184.6011694"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_GYqHjuDzTiw7i52Xv1qohDE6eJr6eSZpsrBVikGZyaFV",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo",
+  "type": "token",
+  "attributes": {
+   "address": "6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo",
+   "name": "Circle Internet Group (Ondo Tokenized)",
+   "symbol": "CRCLon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68595/large/crclon_160x160.png?1756129889",
+   "coingecko_coin_id": "circle-internet-group-ondo-tokenized-stock",
+   "total_supply": "39215797279439.0",
+   "normalized_total_supply": "39215.797279439",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_8NxJNxfZKW2ST1ZmNbthRoHbXB9yB4Gi7V7vVV3KH38h",
+  "type": "token",
+  "attributes": {
+   "address": "8NxJNxfZKW2ST1ZmNbthRoHbXB9yB4Gi7V7vVV3KH38h",
+   "name": "Circle - Securitize",
+   "symbol": "CRCL",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102180496/large/crcl-sec.png?1796190765",
+   "coingecko_coin_id": "circle-internet-group-securitize-tokenized-stock",
+   "total_supply": "620000000.0",
+   "normalized_total_supply": "620.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_CRCL4kkDNmBCRjfrKJGqSnx7UsboEnjFpTTEvs5KmNmi",
+  "type": "token",
+  "attributes": {
+   "address": "CRCL4kkDNmBCRjfrKJGqSnx7UsboEnjFpTTEvs5KmNmi",
+   "name": "Circle Internet Group - Backpack Securities",
+   "symbol": "CRCL",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102174827/large/CRCL.png?1785008127",
+   "coingecko_coin_id": "circle-internet-group-backpack-securities",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+  "type": "token",
+  "attributes": {
+   "address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+   "name": "SpaceX xStock",
+   "symbol": "SPCXx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173688/large/SPCXx.png?1780961372",
+   "coingecko_coin_id": "spacex-xstocks",
+   "total_supply": "55996608912866.0",
+   "normalized_total_supply": "559966.08912866",
+   "price_usd": "129.3581957585",
+   "fdv_usd": "72436202.9756528",
+   "total_reserve_in_usd": "2179473.24880411600882014246",
+   "volume_usd": {
+    "h24": "2461298.51886949"
+   },
+   "market_cap_usd": "74244601.8795408"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_AHNN6JmvaGG6XUoSg7sEr38gRYDB2jTbUvqXVuqaRHpq",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_wzAyQTorWyoVXuJKj2x8EqKEGJpS13z6EWE9z5Aondo",
+  "type": "token",
+  "attributes": {
+   "address": "wzAyQTorWyoVXuJKj2x8EqKEGJpS13z6EWE9z5Aondo",
+   "name": "SpaceX (Ondo Tokenized)",
+   "symbol": "SPCXon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173730/large/spcxon.png?1781148349",
+   "coingecko_coin_id": "spacex-ondo-tokenized-stock",
+   "total_supply": "2795133055088.0",
+   "normalized_total_supply": "2795.133055088",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+  "type": "token",
+  "attributes": {
+   "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+   "name": "SpaceX - Backpack Securities",
+   "symbol": "SPCX",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061",
+   "coingecko_coin_id": "spacex-backpack-securities",
+   "total_supply": "107006905117.0",
+   "normalized_total_supply": "107006.905117",
+   "price_usd": "130.6534072625",
+   "fdv_usd": "13980816.7541548",
+   "total_reserve_in_usd": "4385768.236287932885781278",
+   "volume_usd": {
+    "h24": "17210610.6348155"
+   },
+   "market_cap_usd": "13988899.3559586"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_CkZoZ5vu2uuayHzJgavBjARyEeGrTMWMmbbt867jAFrj",
+  "type": "token",
+  "attributes": {
+   "address": "CkZoZ5vu2uuayHzJgavBjARyEeGrTMWMmbbt867jAFrj",
+   "name": "SpaceX Class A - Securitize",
+   "symbol": "SPCX",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102180535/large/spcx.png?1796286792",
+   "coingecko_coin_id": "space-exploration-technologies-securitize-tokenized-stock",
+   "total_supply": "302000000.0",
+   "normalized_total_supply": "302.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+  "type": "token",
+  "attributes": {
+   "address": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+   "name": "Alphabet xStock",
+   "symbol": "GOOGLx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/55610/large/Ticker_GOOG__Company_Name_Alphabet_Inc.__size_200x200_2x.png?1746858803",
+   "coingecko_coin_id": "alphabet-xstock",
+   "total_supply": "16040206057671.0",
+   "normalized_total_supply": "160402.06057671",
+   "price_usd": "291.3017704688",
+   "fdv_usd": "46725404.2328328",
+   "total_reserve_in_usd": "1517122.31968221211708430785",
+   "volume_usd": {
+    "h24": "1652581.95086999"
+   },
+   "market_cap_usd": "66487967.7865599",
+   "launchpad_details": {
+    "graduation_percentage": 0,
+    "completed": false,
+    "completed_at": null,
+    "migrated_destination_pool_address": null
+   }
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_B8YAwjGYk6qidWzGBXMAxP7nYfG8g74EZ3Y4gFSsobRw",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo",
+  "type": "token",
+  "attributes": {
+   "address": "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo",
+   "name": "Alphabet Class A (Ondo Tokenized)",
+   "symbol": "GOOGLon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68606/large/googlon_160x160.png?1756130033",
+   "coingecko_coin_id": "alphabet-class-a-ondo-tokenized-stock",
+   "total_supply": "2440205250012.0",
+   "normalized_total_supply": "2440.205250012",
+   "price_usd": "293.9107515522",
+   "fdv_usd": "717202.558972647",
+   "total_reserve_in_usd": "3203.274911311662460411636",
+   "volume_usd": {
+    "h24": "54.5655071557"
+   },
+   "market_cap_usd": "23642835.5216494"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_2YAewxH8qce5g7Z6F139LcurXZDEFbWi56NFJjSKXzWS",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_GooGLMvZtJZXHdNZy95RUrAMCCKxV6ghK3qE5ddBgVm5",
+  "type": "token",
+  "attributes": {
+   "address": "GooGLMvZtJZXHdNZy95RUrAMCCKxV6ghK3qE5ddBgVm5",
+   "name": "Alphabet - Backpack Securities",
+   "symbol": "GOOGL",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102174832/large/GOOGL.png?1785008918",
+   "coingecko_coin_id": "alphabet-backpack-securities",
+   "total_supply": "1855770718.0",
+   "normalized_total_supply": "1855.770718",
+   "price_usd": "290.0726736847",
+   "fdv_usd": "538308.373916007",
+   "total_reserve_in_usd": "216865.3711839638037885",
+   "volume_usd": {
+    "h24": "71832.9941503631"
+   },
+   "market_cap_usd": "538308.373916007"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_JCTYQ5RdzEe9zFTbzhHDRaAMrLW5EY99wAiwpGYmnqNp",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_2qXFRgxeYUkc19JBAzRvZZReAhVTWFd31m9qM2C3a2GK",
+  "type": "token",
+  "attributes": {
+   "address": "2qXFRgxeYUkc19JBAzRvZZReAhVTWFd31m9qM2C3a2GK",
+   "name": "Alphabet Class A - Securitize",
+   "symbol": "GOOGL",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102180497/large/googl-sec.png?1796191028",
+   "coingecko_coin_id": "alphabet-class-a-securitize-tokenized-stock",
+   "total_supply": "150000000.0",
+   "normalized_total_supply": "150.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
+  "type": "token",
+  "attributes": {
+   "address": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
+   "name": "Strategy PP Variable xStock",
+   "symbol": "STRCx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/71033/large/Ticker_STRCx__Company_Name_Strategy_PP_Variable__size_200x200.png?1765380234",
+   "coingecko_coin_id": "strategy-pp-variable-xstock",
+   "total_supply": "46991914805501.0",
+   "normalized_total_supply": "469919.14805501",
+   "price_usd": "102.370303286",
+   "fdv_usd": "48105765.7062924",
+   "total_reserve_in_usd": "172546.104775843074748636904",
+   "volume_usd": {
+    "h24": "113053.60099088"
+   },
+   "market_cap_usd": "109388447.811851"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_DU9dgBU6Yh2JjsYcjtRY21G14dhQxn6Xm5PT949Sa4tA",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo",
+  "type": "token",
+  "attributes": {
+   "address": "y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo",
+   "name": "Strategy Stretch Preferred (Ondo Tokenized)",
+   "symbol": "STRCon",
+   "decimals": 7,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102173053/large/stretch.png?1777525062",
+   "coingecko_coin_id": "strategy-stretch-preferred-ondo-tokenized",
+   "total_supply": "344172461866.0",
+   "normalized_total_supply": "34417.2461866",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_STRCfnmWSabEJzhJdT1zNYv1Aub82Zf1JqeyzCHCsPT",
+  "type": "token",
+  "attributes": {
+   "address": "STRCfnmWSabEJzhJdT1zNYv1Aub82Zf1JqeyzCHCsPT",
+   "name": "Strategy Stretch Preferred Stock - Backpack Securities",
+   "symbol": "STRC",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102174834/large/STRC.png?1785009197",
+   "coingecko_coin_id": "strategy-stretch-preferred-stock-backpack-securities",
+   "total_supply": "0.0",
+   "normalized_total_supply": "0.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+  "type": "token",
+  "attributes": {
+   "address": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+   "name": "MicroStrategy xStock",
+   "symbol": "MSTRx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/55631/large/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1746862528",
+   "coingecko_coin_id": "microstrategy-xstock",
+   "total_supply": "86011480837549.0",
+   "normalized_total_supply": "860114.80837549",
+   "price_usd": "65.193248902",
+   "fdv_usd": "56073678.7867107",
+   "total_reserve_in_usd": "895652.024604534470554830697",
+   "volume_usd": {
+    "h24": "1708545.33464765"
+   },
+   "market_cap_usd": "81248409.0730234"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_2ngTuP7xA581dqX9uJkGRqxmKuehY3k4SDfPebeoRG2J",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo",
+  "type": "token",
+  "attributes": {
+   "address": "FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo",
+   "name": "MicroStrategy (Ondo Tokenized)",
+   "symbol": "MSTRon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68530/large/mstron_160x160.png?1756100941",
+   "coingecko_coin_id": "microstrategy-ondo-tokenized-stock",
+   "total_supply": "1788563820214.0",
+   "normalized_total_supply": "1788.563820214",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "0.0",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz",
+  "type": "token",
+  "attributes": {
+   "address": "MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz",
+   "name": "Strategy - Backpack Securities",
+   "symbol": "MSTR",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102174826/large/MSTR.png?1785231700",
+   "coingecko_coin_id": "strategy-backpack-securities",
+   "total_supply": "7042893724.0",
+   "normalized_total_supply": "7042.893724",
+   "price_usd": "65.8361256174",
+   "fdv_usd": "463676.83592348",
+   "total_reserve_in_usd": "135089.3871601166148213336",
+   "volume_usd": {
+    "h24": "924593.547778852"
+   },
+   "market_cap_usd": "463676.83592348"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_CxEUkLtuPsmiVgmnaCnEM7Ki6yzLiuP8wE7dVKUTWXdQ",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+  "type": "token",
+  "attributes": {
+   "address": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+   "name": "Tesla xStock",
+   "symbol": "TSLAx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/55638/large/Ticker_TSLA__Company_Name_Tesla_Inc.__size_200x200_2x.png?1746863299",
+   "coingecko_coin_id": "tesla-xstock",
+   "total_supply": "22963264578814.0",
+   "normalized_total_supply": "229632.64578814",
+   "price_usd": "360.5632783576",
+   "fdv_usd": "82797099.583304",
+   "total_reserve_in_usd": "2023647.30937940652054200452",
+   "volume_usd": {
+    "h24": "4741353.06238009"
+   },
+   "market_cap_usd": "58177886.707293"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo",
+  "type": "token",
+  "attributes": {
+   "address": "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo",
+   "name": "Tesla (Ondo Tokenized)",
+   "symbol": "TSLAon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68628/large/tslaon_160x160.png?1756130306",
+   "coingecko_coin_id": "tesla-ondo-tokenized-stock",
+   "total_supply": "1300267041188.0",
+   "normalized_total_supply": "1300.267041188",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": "1966.825985231546922464281",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S",
+  "type": "token",
+  "attributes": {
+   "address": "TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S",
+   "name": "Tesla - Backpack Securities",
+   "symbol": "TSLA",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102174829/large/TSLA.png?1785008430",
+   "coingecko_coin_id": "tesla-backpack-securities",
+   "total_supply": "3295489195.0",
+   "normalized_total_supply": "3295.489195",
+   "price_usd": "360.9336207788",
+   "fdv_usd": "1189452.84738877",
+   "total_reserve_in_usd": "714069.374850093845395175",
+   "volume_usd": {
+    "h24": "1946949.76443216"
+   },
+   "market_cap_usd": "1189452.84738877"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_4hZm9mBGP4A8hXM9TB7DnfqfYT7qrXr58q8jYXcXLDo3",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_HMgreFGFGZswE8L2zF2hNeWaSunwFAV93gWiTB9tjFUv",
+  "type": "token",
+  "attributes": {
+   "address": "HMgreFGFGZswE8L2zF2hNeWaSunwFAV93gWiTB9tjFUv",
+   "name": "Tesla - Securitize",
+   "symbol": "TSLA",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102180536/large/tsla.png?1796286946",
+   "coingecko_coin_id": "tesla-securitize-tokenized-stock",
+   "total_supply": "133000000.0",
+   "normalized_total_supply": "133.0",
+   "price_usd": null,
+   "fdv_usd": null,
+   "total_reserve_in_usd": null,
+   "volume_usd": {
+    "h24": null
+   },
+   "market_cap_usd": null
+  },
+  "relationships": {
+   "top_pools": {
+    "data": []
+   }
+  }
+ },
+ {
+  "id": "solana_Fz9edBpaURPPzpKVRR1A8PENYDEgHqwx5D5th28ondo",
+  "type": "token",
+  "attributes": {
+   "address": "Fz9edBpaURPPzpKVRR1A8PENYDEgHqwx5D5th28ondo",
+   "name": "Micron Technology (Ondo Tokenized)",
+   "symbol": "MUon",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68574/large/muon_160x160.png?1756106401",
+   "coingecko_coin_id": "micron-technology-ondo-tokenized-stock",
+   "total_supply": "8158270149070.0",
+   "normalized_total_supply": "8158.27014907",
+   "price_usd": "747.9562167372",
+   "fdv_usd": "6102028.87581821",
+   "total_reserve_in_usd": "1532.476389126983555320815",
+   "volume_usd": {
+    "h24": "0.0"
+   },
+   "market_cap_usd": "25459076.4699169"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_6hmXEwMhSFKw8cpVjPudk15vR2WKL2ppzunT2nJzN9V6",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1",
+  "type": "token",
+  "attributes": {
+   "address": "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1",
+   "name": "Micron Technology - Backpack Securities",
+   "symbol": "MU",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102174045/large/PNG_image.png?1782139114",
+   "coingecko_coin_id": "micron-technology-backpack-securities",
+   "total_supply": "8482236813.0",
+   "normalized_total_supply": "8482.236813",
+   "price_usd": "693.1231771614",
+   "fdv_usd": "5879234.92926221",
+   "total_reserve_in_usd": "3005703.918456272675961353",
+   "volume_usd": {
+    "h24": "1471010.61991086"
+   },
+   "market_cap_usd": "5879234.92926221"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav",
+  "type": "token",
+  "attributes": {
+   "address": "XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav",
+   "name": "Micron Technology xStock",
+   "symbol": "MUx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/69649/large/Ticker_MUx__Company_Name_Micron_Technology__size_200x200.png?1759233782",
+   "coingecko_coin_id": "micron-technology-xstock",
+   "total_supply": "4219794040172.0",
+   "normalized_total_supply": "42197.94040172",
+   "price_usd": "702.2386203924",
+   "fdv_usd": "29633023.4511054",
+   "total_reserve_in_usd": "3572.45629987454924738123",
+   "volume_usd": {
+    "h24": "228.1750420645"
+   },
+   "market_cap_usd": "64770134909737.5"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_42TQjQmt2NjRFiUmEshJJ3KngFpQzTJV2K898JqR2pBD",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "solana_XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+  "type": "token",
+  "attributes": {
+   "address": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+   "name": "Anthropic xStock",
+   "symbol": "ANTx",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/102180104/large/ANTx.png?1793861573",
+   "coingecko_coin_id": "anthropic-xstock",
+   "total_supply": "1500009998841396.0",
+   "normalized_total_supply": "15000099.988414",
+   "price_usd": "116.0362243525",
+   "fdv_usd": "1740554967.56577",
+   "total_reserve_in_usd": "65783.018046865373170862164",
+   "volume_usd": {
+    "h24": "1141698.63631412"
+   },
+   "market_cap_usd": "25894101.4845466"
+  },
+  "relationships": {
+   "top_pools": {
+    "data": [
+     {
+      "id": "solana_4ucRRukotNEH4egVhR3xyQ7biLs5YWzNuCJwbas2TCpr",
+      "type": "pool"
+     }
+    ]
+   }
+  }
+ }
+]

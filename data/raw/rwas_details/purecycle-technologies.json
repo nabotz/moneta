@@ -1,0 +1,53 @@
+{
+ "id": "purecycle-technologies",
+ "symbol": "pct",
+ "name": "Purecycle Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178348/thumb/purecycle.png?1789379807",
+  "small": "https://coin-images.coingecko.com/coins/images/102178348/small/purecycle.png?1789379807",
+  "large": "https://coin-images.coingecko.com/coins/images/102178348/large/purecycle.png?1789379807"
+ },
+ "web_slug": "purecycle-technologies",
+ "tokens": [
+  {
+   "id": "purecycle-technologies-inc-astock",
+   "symbol": "apct",
+   "name": "Purecycle Technologies Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x13077a525ae6ca771e04fc91871b2f8f55ecfe3a",
+    "robinhood": "0x13077a525ae6ca771e04fc91871b2f8f55ecfe3a",
+    "base": "0x13077a525ae6ca771e04fc91871b2f8f55ecfe3a",
+    "ethereum": "0x13077a525ae6ca771e04fc91871b2f8f55ecfe3a",
+    "monad": "0x13077a525ae6ca771e04fc91871b2f8f55ecfe3a",
+    "binance-smart-chain": "0x13077a525ae6ca771e04fc91871b2f8f55ecfe3a"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "purecycle-technologies-xstock",
+   "symbol": "pctx",
+   "name": "PureCycle Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0x667d0001065df1a94bc19e54497e9aa6cf6b6dfa",
+    "binance-smart-chain": "0x667d0001065df1a94bc19e54497e9aa6cf6b6dfa",
+    "ethereum": "0x667d0001065df1a94bc19e54497e9aa6cf6b6dfa",
+    "hyperevm": "0x667d0001065df1a94bc19e54497e9aa6cf6b6dfa",
+    "ink": "0x667d0001065df1a94bc19e54497e9aa6cf6b6dfa",
+    "mantle": "0x667d0001065df1a94bc19e54497e9aa6cf6b6dfa",
+    "optimistic-ethereum": "0x667d0001065df1a94bc19e54497e9aa6cf6b6dfa",
+    "solana": "XsyQipBmDKeSy78zCSMp4BY91Cd46Dx3q4eBoSqbBDX",
+    "the-open-network": "EQD_jGay4S4QePonHYf1p0V4ZsWoGxsNleAaEfH2RtMMChxN",
+    "x-layer": "0x667d0001065df1a94bc19e54497e9aa6cf6b6dfa"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:20Z"
+}

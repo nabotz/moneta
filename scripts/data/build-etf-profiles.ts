@@ -111,12 +111,14 @@ export function toEtfProfile(
   const sectors = (raw.sectors ?? [])
     .map((sector) => ({ sector: titleize(sector.sector), weight: pct(sector.weight) ?? 0 }))
     .filter((sector) => sector.weight > 0);
+  const leveraged = raw.leveraged?.trim().toLowerCase();
 
   const profile: EtfProfileType = {
     netAssetsUsd: num(raw.net_assets),
     expenseRatio: pct(raw.net_expense_ratio) ?? 0,
     dividendYield: pct(raw.dividend_yield),
-    leveraged: /yes|true/i.test(raw.leveraged ?? '') || context.leveragedFallback,
+    leveraged: leveraged === 'yes' || leveraged === 'true'
+      || (!['no', 'false'].includes(leveraged ?? '') && context.leveragedFallback),
     sectors,
     holdings,
     updatedAt: raw.last_updated ? new Date(raw.last_updated.replace(' ', 'T').replace(' UTC', 'Z')).toISOString() : new Date().toISOString(),
@@ -126,12 +128,14 @@ export function toEtfProfile(
 
 async function fetchAlphaVantage(symbol: string, apiKey: string): Promise<AlphaVantageEtfProfile> {
   const url = `${AV_BASE}?function=ETF_PROFILE&symbol=${encodeURIComponent(symbol)}&apikey=${encodeURIComponent(apiKey)}`;
-  const res = await fetch(url);
+  const res = await fetch(url, { redirect: 'error', signal: AbortSignal.timeout(30_000) }).catch(() => {
+    throw new Error('Alpha Vantage request failed');
+  });
   if (!res.ok) throw new Error(`Alpha Vantage HTTP ${res.status}`);
-  const body = (await res.json()) as AlphaVantageEtfProfile;
-  if (body.Information) throw new Error(`Alpha Vantage: ${body.Information.slice(0, 160)}`);
-  if (body.Note) throw new Error(`Alpha Vantage rate limit: ${body.Note.slice(0, 160)}`);
-  if (body['Error Message']) throw new Error(`Alpha Vantage: ${body['Error Message']}`);
+  const body = (await res.json().catch(() => {
+    throw new Error('Alpha Vantage returned invalid JSON');
+  })) as AlphaVantageEtfProfile;
+  if (body.Information || body.Note || body['Error Message']) throw new Error('Alpha Vantage did not return a profile');
   return body;
 }
 
@@ -142,7 +146,7 @@ async function main(): Promise<void> {
   // even when the sample catalog has no buyable ETF of its own.
   const allEtfs = process.argv.includes('--all-etfs') || fromSamples;
   const onlySymbols = arg('symbols')?.split(',').map((s) => normalizeSymbol(s));
-  const maxCalls = intArg('max');
+  const maxCalls = Math.min(intArg('max', 25) ?? 25, 25);
   const outPath = arg('out') ?? 'data/etf_profiles.json';
   const apiKey = offline || fromSamples ? undefined : process.env.ALPHAVANTAGE_API_KEY;
 
@@ -190,10 +194,10 @@ async function main(): Promise<void> {
       if (raw) fromSample += 1;
     }
 
-    if (!raw && !offline && !fromSamples && apiKey && (maxCalls === undefined || liveCalls < maxCalls)) {
+    if (!raw && !offline && !fromSamples && apiKey && liveCalls < maxCalls) {
       try {
-        raw = await fetchAlphaVantage(symbol, apiKey);
         liveCalls += 1;
+        raw = await fetchAlphaVantage(symbol, apiKey);
         await mkdir(PATHS.avCache, { recursive: true });
         await writeFile(cachePath, `${JSON.stringify(raw, null, 1)}\n`, 'utf8');
       } catch (error) {

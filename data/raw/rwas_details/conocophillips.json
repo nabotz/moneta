@@ -1,0 +1,63 @@
+{
+ "id": "conocophillips",
+ "symbol": "cop",
+ "name": "ConocoPhillips",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177249/thumb/10e2e5ac541da7b3d1de1edeffec01aa.png?1789117297",
+  "small": "https://coin-images.coingecko.com/coins/images/102177249/small/10e2e5ac541da7b3d1de1edeffec01aa.png?1789117297",
+  "large": "https://coin-images.coingecko.com/coins/images/102177249/large/10e2e5ac541da7b3d1de1edeffec01aa.png?1789117297"
+ },
+ "web_slug": "conocophillips",
+ "tokens": [
+  {
+   "id": "conocophillips-rstock",
+   "symbol": "rcop",
+   "name": "ConocoPhillips Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1eaf6268adc04eae15bd5e4d83391105f53a08e8",
+    "morph-l2": "0x8b5075eb19346ff16a31cfe085a2ccfbc9abaed3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "conocophillips-ondo-tokenized-stocks",
+   "symbol": "copon",
+   "name": "ConocoPhillips (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x8e6a5338eac4b6fe8d51a7653fad3b9da755eea6",
+    "binance-smart-chain": "0x0d586b51a90dc999f9bb6a0506da7f034a1d3a2e",
+    "solana": "X68p9qTpEMkR1TLpXUP2ZJo8PG4Qge2Y2ZLdjA2ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "conocophillips-xstock",
+   "symbol": "copx",
+   "name": "ConocoPhillips xStock",
+   "platforms": {
+    "arbitrum-one": "0xf50631342bb3b83cd2be267c11da3a97d803dc27",
+    "binance-smart-chain": "0xf50631342bb3b83cd2be267c11da3a97d803dc27",
+    "ethereum": "0xf50631342bb3b83cd2be267c11da3a97d803dc27",
+    "hyperevm": "0xf50631342bb3b83cd2be267c11da3a97d803dc27",
+    "ink": "0xf50631342bb3b83cd2be267c11da3a97d803dc27",
+    "optimistic-ethereum": "0xf50631342bb3b83cd2be267c11da3a97d803dc27",
+    "solana": "Xs58CxmUcgT17reeVV64se747XuRfjsJQnpb8DX9TDq",
+    "the-open-network": "EQBAodYo4OT_ub0udfeuBbNEVoZa7s4NCxMz-FJanBwpKDcx",
+    "x-layer": "0xf50631342bb3b83cd2be267c11da3a97d803dc27",
+    "mantle": "0xf50631342bb3b83cd2be267c11da3a97d803dc27"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

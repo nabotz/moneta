@@ -1,0 +1,110 @@
+{
+ "id": "bank-of-america",
+ "symbol": "bac",
+ "name": "Bank of America",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55595/thumb/Ticker_BAC__Company_Name_Bank_of_America_Corporation__size_200x200_2x.png?1746809283",
+  "small": "https://coin-images.coingecko.com/coins/images/55595/small/Ticker_BAC__Company_Name_Bank_of_America_Corporation__size_200x200_2x.png?1746809283",
+  "large": "https://coin-images.coingecko.com/coins/images/55595/large/Ticker_BAC__Company_Name_Bank_of_America_Corporation__size_200x200_2x.png?1746809283"
+ },
+ "web_slug": "bank-of-america",
+ "tokens": [
+  {
+   "id": "bank-of-america-xstock",
+   "symbol": "bacx",
+   "name": "Bank of America xStock",
+   "platforms": {
+    "arbitrum-one": "0x314938c596f5ce31c3f75307d2979338c346d7f2",
+    "binance-smart-chain": "0x314938c596f5ce31c3f75307d2979338c346d7f2",
+    "ethereum": "0x314938c596f5ce31c3f75307d2979338c346d7f2",
+    "solana": "XswsQk4duEQmCbGzfqUUWYmi7pV7xpJ9eEmLHXCaEQP"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "bank-of-america-rstock",
+   "symbol": "rbac",
+   "name": "Bank of America Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xeb9841b1a057f2ceca4f5c89197fd3fb5650a320",
+    "morph-l2": "0x029b1698266b84e59dc142b05c32640717f1be53"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "bank-of-america-ondo-tokenized-stocks",
+   "symbol": "bacon",
+   "name": "Bank of America (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x576e9ca70e3a040c00d8139b0665a2b7b7b64844",
+    "binance-smart-chain": "0xd615468088b19fb9d4f03cb3ce9e33876ff3db99",
+    "solana": "Wk8gC6iTNp8dqd4ghkJ3h1giiUnyhykwHh7tYWjondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "bank-of-america-dinari-tokenized-stock",
+   "symbol": "bac",
+   "name": "Bank of America (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x6c1aa3dd4195522ffd963215a13416324eaf9216",
+    "base": "0x408e16d4e07812a963189dc15fa61806eb8a4e9d",
+    "arbitrum-one": "0x23f318840a200fa488627849a369a138f66b3577",
+    "avalanche": "0x0e18613c15891272be75f75b2108a8c68ac30738"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-bank-of-america-xstock",
+   "symbol": "wbacx",
+   "name": "Wrapped Bank of America xStock",
+   "platforms": {
+    "arbitrum-one": "0xa2b1335256cd663da89f650180508dd1f0dc3baa"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "bank-of-america-stove-tokenized-stock",
+   "symbol": "bacs",
+   "name": "Bank of America (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x2f11a7529199b4a1f00db87632f5ab3121d25298",
+    "binance-smart-chain": "0x1bbd98b38c2d84a7af3a6cc7f92df686fd98e54f",
+    "pharos": "0x845150250d33af9e6079f91f46e6fbffc9217a44"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "bank-of-america-corporation-coinbase-tokenized-stock",
+   "symbol": "bacc",
+   "name": "Bank of America Corporation (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000e3e784cdf88df2959d"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

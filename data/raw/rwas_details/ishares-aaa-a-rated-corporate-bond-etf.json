@@ -1,0 +1,29 @@
+{
+ "id": "ishares-aaa-a-rated-corporate-bond-etf",
+ "symbol": "qlta",
+ "name": "iShares Aaa - A Rated Corporate Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173881/thumb/qltaon_160x160.png?1781494412",
+  "small": "https://coin-images.coingecko.com/coins/images/102173881/small/qltaon_160x160.png?1781494412",
+  "large": "https://coin-images.coingecko.com/coins/images/102173881/large/qltaon_160x160.png?1781494412"
+ },
+ "web_slug": "ishares-aaa-a-rated-corporate-bond-etf",
+ "tokens": [
+  {
+   "id": "ishares-aaa-a-rated-corporate-bond-etf-ondo-tokenized",
+   "symbol": "qltaon",
+   "name": "iShares Aaa - A Rated Corporate Bond ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd175b950b71f623bcd31c430c23e3e4a3487bda3",
+    "binance-smart-chain": "0xbc34d36b70e5a256f3d16f9ca9d3ca3838f6cc4f",
+    "solana": "fkznXN9GALK7f9zVr2RwRHWCPhwoima4zB3JbbNondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

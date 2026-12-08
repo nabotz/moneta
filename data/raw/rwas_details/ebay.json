@@ -1,0 +1,58 @@
+{
+ "id": "ebay",
+ "symbol": "ebay",
+ "name": "eBay",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177364/thumb/EBAY.png?1789117674",
+  "small": "https://coin-images.coingecko.com/coins/images/102177364/small/EBAY.png?1789117674",
+  "large": "https://coin-images.coingecko.com/coins/images/102177364/large/EBAY.png?1789117674"
+ },
+ "web_slug": "ebay",
+ "tokens": [
+  {
+   "id": "ebay-rstock",
+   "symbol": "rebay",
+   "name": "eBay Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdbdf2332ea27103ac019dd250a2c671826a0a9c6",
+    "morph-l2": "0x2a9dd35f84e4334c37b4a9d66a87a66b67949eb3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "ebay-xstock",
+   "symbol": "ebayx",
+   "name": "eBay xStock",
+   "platforms": {
+    "ethereum": "0x4c7610990cb63cdca174ce61822f7693b49fce93",
+    "solana": "XsDYSbgLh3T7oh59UmRX1F5WjDgJD3nmzACaG5LR1MB"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "ebay-astock",
+   "symbol": "aebay",
+   "name": "eBay aStock",
+   "platforms": {
+    "arbitrum-one": "0x33f74ac6aa7a73aca8ab09c52d9158061f634ff3",
+    "monad": "0x33f74ac6aa7a73aca8ab09c52d9158061f634ff3",
+    "ethereum": "0x33f74ac6aa7a73aca8ab09c52d9158061f634ff3",
+    "base": "0x33f74ac6aa7a73aca8ab09c52d9158061f634ff3",
+    "robinhood": "0x33f74ac6aa7a73aca8ab09c52d9158061f634ff3",
+    "binance-smart-chain": "0x33f74ac6aa7a73aca8ab09c52d9158061f634ff3"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:30Z"
+}

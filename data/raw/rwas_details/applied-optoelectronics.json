@@ -1,0 +1,112 @@
+{
+ "id": "applied-optoelectronics",
+ "symbol": "aaoi",
+ "name": "Applied Optoelectronics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102174590/thumb/aaoib-bstocks.png?1784150365",
+  "small": "https://coin-images.coingecko.com/coins/images/102174590/small/aaoib-bstocks.png?1784150365",
+  "large": "https://coin-images.coingecko.com/coins/images/102174590/large/aaoib-bstocks.png?1784150365"
+ },
+ "web_slug": "applied-optoelectronics",
+ "tokens": [
+  {
+   "id": "applied-optoelectronics-bstocks-tokenized-stock",
+   "symbol": "aaoib",
+   "name": "Applied Optoelectronics (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x10343ef7da3301493d7ecb647d68a288c6c1db2f"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "applied-optoelectronics-rstock",
+   "symbol": "raaoi",
+   "name": "Applied Optoelectronics Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x09cef543943c8092a59c4191b434cf626c43a324",
+    "morph-l2": "0x7d011b9c9ad8263862b1d7a5d875b000bde4be9a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "applied-optoelectronics-ondo-tokenized",
+   "symbol": "aaoion",
+   "name": "Applied Optoelectronics (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x99888f2ccd08258ed5f66e94ba59d7e75016900f",
+    "binance-smart-chain": "0x149bda9e7251dc36f536d1fe7f92a5ea203f4f3d",
+    "solana": "YuFZvc8JCN3a6BUAqwnbY4AnhuVEXD4V7QnBTmwondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "applied-optoelectronics-inc-coinbase-tokenized-stock",
+   "symbol": "aaoic",
+   "name": "Applied Optoelectronics Inc (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000cf36d05963a3e2205c"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "applied-optoelectronics-robinhood-tokenized-stock",
+   "symbol": "aaoi",
+   "name": "Applied Optoelectronics • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x521cf887e6531c6f667b5bc4d896e5d9bfe8eb2e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "applied-optoelectronics-xstock",
+   "symbol": "aaoix",
+   "name": "Applied Optoelectronics xStock",
+   "platforms": {
+    "arbitrum-one": "0xed242f35bf53ce7757c74ecb9e6de070157a74c0",
+    "mantle": "0xed242f35bf53ce7757c74ecb9e6de070157a74c0",
+    "binance-smart-chain": "0xed242f35bf53ce7757c74ecb9e6de070157a74c0",
+    "ethereum": "0xed242f35bf53ce7757c74ecb9e6de070157a74c0",
+    "hyperevm": "0xed242f35bf53ce7757c74ecb9e6de070157a74c0",
+    "ink": "0xed242f35bf53ce7757c74ecb9e6de070157a74c0",
+    "optimistic-ethereum": "0xed242f35bf53ce7757c74ecb9e6de070157a74c0",
+    "solana": "XsGHwSbPaUJu6r5dtJLHXkXenPgCQf4Sx2hb4e2sbCZ",
+    "the-open-network": "EQDKyJYeGZtyeYsZ7dp0DtS_ZAeA_y3dMtPwPe-028d8qoCC",
+    "x-layer": "0xed242f35bf53ce7757c74ecb9e6de070157a74c0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "applied-optoelectronics-stove-tokenized-stock",
+   "symbol": "aaois",
+   "name": "Applied Optoelectronics (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xe14218a084d1b88a6dc870cbb969d80c4ce9ef31",
+    "binance-smart-chain": "0x25b29ff85462a9725e81587e6c5115522a05c036"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

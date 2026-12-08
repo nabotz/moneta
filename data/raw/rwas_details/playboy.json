@@ -1,0 +1,27 @@
+{
+ "id": "playboy",
+ "symbol": "plby",
+ "name": "Playboy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178259/thumb/PLBY.png?1789228950",
+  "small": "https://coin-images.coingecko.com/coins/images/102178259/small/PLBY.png?1789228950",
+  "large": "https://coin-images.coingecko.com/coins/images/102178259/large/PLBY.png?1789228950"
+ },
+ "web_slug": "playboy",
+ "tokens": [
+  {
+   "id": "playboy-st0x-tokenized-stock",
+   "symbol": "wtplby",
+   "name": "Playboy (ST0x Tokenized Stock)",
+   "platforms": {
+    "base": "0x35fde767dbfaa610d12cf99914bcd6cfeda73b7b"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:30Z"
+}

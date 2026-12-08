@@ -1,0 +1,54 @@
+{
+ "id": "vishay-precision-group",
+ "symbol": "vpg",
+ "name": "Vishay Precision Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173802/thumb/vpgon_160x160.png?1781494345",
+  "small": "https://coin-images.coingecko.com/coins/images/102173802/small/vpgon_160x160.png?1781494345",
+  "large": "https://coin-images.coingecko.com/coins/images/102173802/large/vpgon_160x160.png?1781494345"
+ },
+ "web_slug": "vishay-precision-group",
+ "tokens": [
+  {
+   "id": "vishay-precision-group-ondo-tokenized",
+   "symbol": "vpgon",
+   "name": "Vishay Precision Group (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1c4c8a66884f1eec60aa203c6cb51fd6cb76dbb9",
+    "binance-smart-chain": "0xad8920afa9d158f5ebab77c9ffcad650d72e473d",
+    "solana": "dYF78b65HS62V3pku2uYFyektYzAhx9YACv4hWfondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "vishay-precision-group-rstock",
+   "symbol": "rvpg",
+   "name": "Vishay Precision Group Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xaa4a8253039a63e3dd062cc18a0d1d74b6bd66cc",
+    "morph-l2": "0x0173b608562afe6be3bb616d994f36f1bb5e9552"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "vishay-precision-group-inc-coinbase-tokenized-stock",
+   "symbol": "vpgc",
+   "name": "Vishay Precision Group, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000051b531471096c5caf6"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

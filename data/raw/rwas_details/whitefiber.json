@@ -1,0 +1,91 @@
+{
+ "id": "whitefiber",
+ "symbol": "wyfi",
+ "name": "WhiteFiber",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173919/thumb/wyfion_160x160.png?1781494520",
+  "small": "https://coin-images.coingecko.com/coins/images/102173919/small/wyfion_160x160.png?1781494520",
+  "large": "https://coin-images.coingecko.com/coins/images/102173919/large/wyfion_160x160.png?1781494520"
+ },
+ "web_slug": "whitefiber",
+ "tokens": [
+  {
+   "id": "whitefiber-inc-robinhood-token",
+   "symbol": "wyfi",
+   "name": "WhiteFiber, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x9e7abd3c9139d14e4c86dce0e455aab7a0c2fb3e"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "whitefiber-ondo-tokenized",
+   "symbol": "wyfion",
+   "name": "WhiteFiber (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xceb37ad46957047e22f726a7b25b134fc53ad753",
+    "binance-smart-chain": "0xce128edcf46b281b7df8880867b74e11b055e8e7",
+    "solana": "jtnRMv1U3bJHQCsi47E6Lf8Nzkaqsisef7SkHBgondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "whitefiber-rstock",
+   "symbol": "rwyfi",
+   "name": "WhiteFiber Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xed284a408bba4a5c0bc92674e1ad2908593cd8db"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "whitefiber-inc-astock",
+   "symbol": "awyfi",
+   "name": "WhiteFiber Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0xa359b67304f183d3308577d856eed0d98dfb715d",
+    "robinhood": "0xa359b67304f183d3308577d856eed0d98dfb715d",
+    "base": "0xa359b67304f183d3308577d856eed0d98dfb715d",
+    "ethereum": "0xa359b67304f183d3308577d856eed0d98dfb715d",
+    "monad": "0xa359b67304f183d3308577d856eed0d98dfb715d",
+    "binance-smart-chain": "0xa359b67304f183d3308577d856eed0d98dfb715d"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "whitefiber-xstock",
+   "symbol": "wyfix",
+   "name": "Whitefiber xStock",
+   "platforms": {
+    "arbitrum-one": "0x9861604f392f025f69a7ff1f5c8044d0f15c8c35",
+    "binance-smart-chain": "0x9861604f392f025f69a7ff1f5c8044d0f15c8c35",
+    "ethereum": "0x9861604f392f025f69a7ff1f5c8044d0f15c8c35",
+    "hyperevm": "0x9861604f392f025f69a7ff1f5c8044d0f15c8c35",
+    "ink": "0x9861604f392f025f69a7ff1f5c8044d0f15c8c35",
+    "mantle": "0x9861604f392f025f69a7ff1f5c8044d0f15c8c35",
+    "optimistic-ethereum": "0x9861604f392f025f69a7ff1f5c8044d0f15c8c35",
+    "solana": "XsLkMYrJVUPJv23tH3PB167BV6kpdubPe5F3KfVvSFN",
+    "the-open-network": "EQA_XI8lcLj7lA4IvPcgLwxadiPW1xnioV2Ikvg-0ipHiNHg",
+    "x-layer": "0x9861604f392f025f69a7ff1f5c8044d0f15c8c35"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

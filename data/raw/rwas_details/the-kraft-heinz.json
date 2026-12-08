@@ -1,0 +1,61 @@
+{
+ "id": "the-kraft-heinz",
+ "symbol": "khc",
+ "name": "The Kraft Heinz",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177655/thumb/finnhub_logo20260911-1-7kmv35.png?1789120459",
+  "small": "https://coin-images.coingecko.com/coins/images/102177655/small/finnhub_logo20260911-1-7kmv35.png?1789120459",
+  "large": "https://coin-images.coingecko.com/coins/images/102177655/large/finnhub_logo20260911-1-7kmv35.png?1789120459"
+ },
+ "web_slug": "the-kraft-heinz",
+ "tokens": [
+  {
+   "id": "the-kraft-heinz-company-rstock",
+   "symbol": "rkhc",
+   "name": "The Kraft Heinz Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x32568ae3a74703534e054216cb9c7ba059d58fef"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "the-kraft-heinz-xstock",
+   "symbol": "khcx",
+   "name": "The Kraft Heinz xStock",
+   "platforms": {
+    "arbitrum-one": "0x89270a1931de4405db73e4364f2882b6f010c32b",
+    "binance-smart-chain": "0x89270a1931de4405db73e4364f2882b6f010c32b",
+    "ethereum": "0x89270a1931de4405db73e4364f2882b6f010c32b",
+    "hyperevm": "0x89270a1931de4405db73e4364f2882b6f010c32b",
+    "ink": "0x89270a1931de4405db73e4364f2882b6f010c32b",
+    "optimistic-ethereum": "0x89270a1931de4405db73e4364f2882b6f010c32b",
+    "solana": "XszMPpjvc5nyynUGktkn7JkqkfFYxunE29Rxi4Vo8C5",
+    "the-open-network": "EQBplrL2Wotm_0WSpFohHUKkJSmpXega8A-EZuj7f0rpda5v",
+    "x-layer": "0x89270a1931de4405db73e4364f2882b6f010c32b",
+    "mantle": "0x89270a1931de4405db73e4364f2882b6f010c32b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "the-kraft-heinz-stove-tokenized-stock",
+   "symbol": "khcs",
+   "name": "The Kraft Heinz (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x5096a0f33d8c40bcb864f0cae9165ebbdbdf9de1",
+    "binance-smart-chain": "0xb45a2afef9996e65210dda12c1f896c6011c7512"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T16:28:30Z"
+}

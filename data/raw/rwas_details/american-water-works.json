@@ -1,0 +1,49 @@
+{
+ "id": "american-water-works",
+ "symbol": "awk",
+ "name": "American Water Works",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177827/thumb/finnhub_logo20260911-1-wegea1.png?1789120983",
+  "small": "https://coin-images.coingecko.com/coins/images/102177827/small/finnhub_logo20260911-1-wegea1.png?1789120983",
+  "large": "https://coin-images.coingecko.com/coins/images/102177827/large/finnhub_logo20260911-1-wegea1.png?1789120983"
+ },
+ "web_slug": "american-water-works",
+ "tokens": [
+  {
+   "id": "american-water-works-company-inc-rstock",
+   "symbol": "rawk",
+   "name": "American Water Works Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xab59e47eb33c9f7c52e2470ca9552f24860e5f1b",
+    "morph-l2": "0x90bfa9593b97938db3f5243283b9f0c548cd539a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "american-water-works-xstock",
+   "symbol": "awkx",
+   "name": "American Water Works xStock",
+   "platforms": {
+    "arbitrum-one": "0x12b4675e66d1c43ff8550ffa63251c6c2c99c2a9",
+    "binance-smart-chain": "0x12b4675e66d1c43ff8550ffa63251c6c2c99c2a9",
+    "ethereum": "0x12b4675e66d1c43ff8550ffa63251c6c2c99c2a9",
+    "hyperevm": "0x12b4675e66d1c43ff8550ffa63251c6c2c99c2a9",
+    "ink": "0x12b4675e66d1c43ff8550ffa63251c6c2c99c2a9",
+    "optimistic-ethereum": "0x12b4675e66d1c43ff8550ffa63251c6c2c99c2a9",
+    "solana": "XsUQA7YBvJyBXDrQy23WNydKWdhVCPRVMxEF6MgXytd",
+    "the-open-network": "EQCoL_d1qABWv64-YNwmtK6_i2cckYE0deB8vZEfsWBUrXeU",
+    "x-layer": "0x12b4675e66d1c43ff8550ffa63251c6c2c99c2a9",
+    "mantle": "0x12b4675e66d1c43ff8550ffa63251c6c2c99c2a9"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-16T04:25:50Z"
+}

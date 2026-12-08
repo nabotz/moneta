@@ -1,0 +1,73 @@
+{
+ "id": "fiserv",
+ "symbol": "fisv",
+ "name": "Fiserv",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177650/thumb/finnhub_logo20260911-1-sx0ia6.png?1789120444",
+  "small": "https://coin-images.coingecko.com/coins/images/102177650/small/finnhub_logo20260911-1-sx0ia6.png?1789120444",
+  "large": "https://coin-images.coingecko.com/coins/images/102177650/large/finnhub_logo20260911-1-sx0ia6.png?1789120444"
+ },
+ "web_slug": "fiserv",
+ "tokens": [
+  {
+   "id": "fiserv-inc-robinhood-token",
+   "symbol": "fisv",
+   "name": "Fiserv, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x9ece29a4a2397c0a35fb5fa8ee2b9509130a98cc"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "fiserv-inc-rstock",
+   "symbol": "rfisv",
+   "name": "Fiserv Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x98a159de8d3f9b5e2cd14c1dbbd2e123d871aa5a"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "fiserv-xstock",
+   "symbol": "fisvx",
+   "name": "Fiserv xStock",
+   "platforms": {
+    "arbitrum-one": "0xc930c017431cbb6dc3672389fc5779843804c71f",
+    "binance-smart-chain": "0xc930c017431cbb6dc3672389fc5779843804c71f",
+    "ethereum": "0xc930c017431cbb6dc3672389fc5779843804c71f",
+    "hyperevm": "0xc930c017431cbb6dc3672389fc5779843804c71f",
+    "ink": "0xc930c017431cbb6dc3672389fc5779843804c71f",
+    "optimistic-ethereum": "0xc930c017431cbb6dc3672389fc5779843804c71f",
+    "solana": "XsXU2DbkVLWPRBG3QEpEXCTKS8Jv8VCxkB7e7ThdyLC",
+    "the-open-network": "EQDycmAkCJOSdBl6jsTulNOEECYCEDCOsiGFkOxNaitgmPsA",
+    "x-layer": "0xc930c017431cbb6dc3672389fc5779843804c71f",
+    "mantle": "0xc930c017431cbb6dc3672389fc5779843804c71f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "fiserv-stove-tokenized-stock",
+   "symbol": "fisvs",
+   "name": "Fiserv (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x95f704519c89b6a3699779a8e7e6d852efd4fc36",
+    "binance-smart-chain": "0xf35e1b99db2728b5e73fa813988f1fcbf6b42eab"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:20Z"
+}

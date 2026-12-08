@@ -1,0 +1,39 @@
+{
+ "id": "stablecoinx",
+ "symbol": "usde",
+ "name": "Stablecoinx",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179334/thumb/usdeb.png?1791471953",
+  "small": "https://coin-images.coingecko.com/coins/images/102179334/small/usdeb.png?1791471953",
+  "large": "https://coin-images.coingecko.com/coins/images/102179334/large/usdeb.png?1791471953"
+ },
+ "web_slug": "stablecoinx",
+ "tokens": [
+  {
+   "id": "stablecoinx-bstocks-tokenized-stock",
+   "symbol": "usdeb",
+   "name": "StablecoinX (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xdfd3ba51d4591f243481a6f26059d1a5ee95252f"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "stablecoinx-inc-coinbase-tokenized-stock",
+   "symbol": "usdec",
+   "name": "StablecoinX Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000009426b660396ebcf343"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

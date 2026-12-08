@@ -1,0 +1,49 @@
+{
+ "id": "firstenergy",
+ "symbol": "fe",
+ "name": "FirstEnergy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177822/thumb/finnhub_logo20260911-1-nfcnm9.png?1789120968",
+  "small": "https://coin-images.coingecko.com/coins/images/102177822/small/finnhub_logo20260911-1-nfcnm9.png?1789120968",
+  "large": "https://coin-images.coingecko.com/coins/images/102177822/large/finnhub_logo20260911-1-nfcnm9.png?1789120968"
+ },
+ "web_slug": "firstenergy",
+ "tokens": [
+  {
+   "id": "firstenergy-corp-rstock",
+   "symbol": "rfe",
+   "name": "FirstEnergy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xa09d072c7c22252fc83bdd7666caa43d963cfd03",
+    "morph-l2": "0x8ce84bf65873f60c6af6915bf6b57c7b91511854"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "firstenergy-xstock",
+   "symbol": "fex",
+   "name": "FirstEnergy xStock",
+   "platforms": {
+    "arbitrum-one": "0xb934888ce2a1ac898e7c0d07c5720092596d5727",
+    "binance-smart-chain": "0xb934888ce2a1ac898e7c0d07c5720092596d5727",
+    "ethereum": "0xb934888ce2a1ac898e7c0d07c5720092596d5727",
+    "hyperevm": "0xb934888ce2a1ac898e7c0d07c5720092596d5727",
+    "ink": "0xb934888ce2a1ac898e7c0d07c5720092596d5727",
+    "optimistic-ethereum": "0xb934888ce2a1ac898e7c0d07c5720092596d5727",
+    "solana": "XsLpCFJxUb43H6da8YzrS4j79wuddw8Z4GETup7hKMc",
+    "the-open-network": "EQBOPi4GeA7djUfqlNCC1QmMLVIipK9D9KAv0ybe2Vs3kWxv",
+    "x-layer": "0xb934888ce2a1ac898e7c0d07c5720092596d5727",
+    "mantle": "0xb934888ce2a1ac898e7c0d07c5720092596d5727"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-10T17:50:20Z"
+}

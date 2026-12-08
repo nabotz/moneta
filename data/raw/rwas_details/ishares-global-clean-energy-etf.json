@@ -1,0 +1,28 @@
+{
+ "id": "ishares-global-clean-energy-etf",
+ "symbol": "icln",
+ "name": "iShares Global Clean Energy ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177176/thumb/1b59e66a9292825e499c09fbf15cf087.png?1789117064",
+  "small": "https://coin-images.coingecko.com/coins/images/102177176/small/1b59e66a9292825e499c09fbf15cf087.png?1789117064",
+  "large": "https://coin-images.coingecko.com/coins/images/102177176/large/1b59e66a9292825e499c09fbf15cf087.png?1789117064"
+ },
+ "web_slug": "ishares-global-clean-energy-etf",
+ "tokens": [
+  {
+   "id": "ishares-global-clean-energy-etf-rstock",
+   "symbol": "ricln",
+   "name": "iShares Global Clean Energy ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x01caccdc8042c95bbbe9a730f7f19093018f15ba",
+    "morph-l2": "0x6d8b6e181aaece4a23ee820ff6d4ff038eca61e1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-12T17:17:10Z"
+}

@@ -1,0 +1,94 @@
+{
+ "id": "galaxy-digital",
+ "symbol": "glxy",
+ "name": "Galaxy Digital",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172495/thumb/glxyon_160x160.png?1773507327",
+  "small": "https://coin-images.coingecko.com/coins/images/102172495/small/glxyon_160x160.png?1773507327",
+  "large": "https://coin-images.coingecko.com/coins/images/102172495/large/glxyon_160x160.png?1773507327"
+ },
+ "web_slug": "galaxy-digital",
+ "tokens": [
+  {
+   "id": "galaxy-digital-inc-robinhood-token",
+   "symbol": "glxy",
+   "name": "Galaxy Digital Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x2d427692e928fa156ec22acfabafa0447c5805b7"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "galaxy-digital-ondo-tokenized",
+   "symbol": "glxyon",
+   "name": "Galaxy Digital (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xe668e08a6f5792cef0e63e9d98524968fdb5882f",
+    "binance-smart-chain": "0xf98b89825233808cd37706a53d2b4ae3e359d442",
+    "solana": "CkWmEM2J79k6AjAwyQVHXteFucAL1zQrKLxLqJHondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "galaxy-digital-rstock",
+   "symbol": "rglxy",
+   "name": "Galaxy Digital Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb5c9c0823d83103e6bcb83b3c68aa9afedc7306b",
+    "morph-l2": "0x50dcd9306449b4b23b66e1698c939fd1fb4a65bd"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "galaxy-digital-dinari-tokenized-stock",
+   "symbol": "glxy",
+   "name": "Galaxy Digital (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x174bd9752d7e444307fe1b40e731b94fa062a310",
+    "base": "0x7b9323d68aaf7bd01748287badedc029db1ba628",
+    "arbitrum-one": "0x299703a669b747ee27da0d941854a8c10e79f304",
+    "avalanche": "0xe12712ec991dd6beb17c0e540c5634c9254fd81e"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "galaxy-digital-xstock",
+   "symbol": "glxyx",
+   "name": "Galaxy Digital xStock",
+   "platforms": {
+    "ethereum": "0xf7f4fac56f012de7dd6adff54c761986b9e0655a",
+    "solana": "Xs3c2aZenyRQwXjki5MDxJEJ2km27ef2rWQMFWx7QKJ"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "galaxy-digital-inc-coinbase-tokenized-stock",
+   "symbol": "glxyc",
+   "name": "Galaxy Digital Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000006de7888c3fffd803ac"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

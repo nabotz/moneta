@@ -1,0 +1,49 @@
+{
+ "id": "hilton-worldwide",
+ "symbol": "hlt",
+ "name": "Hilton Worldwide",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177435/thumb/HLT.png?1789117908",
+  "small": "https://coin-images.coingecko.com/coins/images/102177435/small/HLT.png?1789117908",
+  "large": "https://coin-images.coingecko.com/coins/images/102177435/large/HLT.png?1789117908"
+ },
+ "web_slug": "hilton-worldwide",
+ "tokens": [
+  {
+   "id": "hilton-worldwide-rstock",
+   "symbol": "rhlt",
+   "name": "Hilton Worldwide Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xcfd59e0b86c86e61fafc7fc3a62b72619b82c26c",
+    "morph-l2": "0x1a9cbac4b2db1c89a00db19a7546dda95560c09b"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "hilton-worldwide-xstock",
+   "symbol": "hltx",
+   "name": "Hilton Worldwide xStock",
+   "platforms": {
+    "arbitrum-one": "0x2cc707fabd22b802b205d7cb2fa792d12a5e19f0",
+    "binance-smart-chain": "0x2cc707fabd22b802b205d7cb2fa792d12a5e19f0",
+    "ethereum": "0x2cc707fabd22b802b205d7cb2fa792d12a5e19f0",
+    "hyperevm": "0x2cc707fabd22b802b205d7cb2fa792d12a5e19f0",
+    "ink": "0x2cc707fabd22b802b205d7cb2fa792d12a5e19f0",
+    "optimistic-ethereum": "0x2cc707fabd22b802b205d7cb2fa792d12a5e19f0",
+    "solana": "Xs66hB4NftAJmu73aeBc6RXQC4DX4LwU4xvnfsz581r",
+    "the-open-network": "EQAoruz8PeJJBL8gcG4r4Kqy14Q0MvqYismLPRi4vAEfG5_8",
+    "x-layer": "0x2cc707fabd22b802b205d7cb2fa792d12a5e19f0",
+    "mantle": "0x2cc707fabd22b802b205d7cb2fa792d12a5e19f0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:30Z"
+}

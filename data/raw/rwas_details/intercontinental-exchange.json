@@ -1,0 +1,49 @@
+{
+ "id": "intercontinental-exchange",
+ "symbol": "ice",
+ "name": "Intercontinental Exchange",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177431/thumb/ICE.png?1789117895",
+  "small": "https://coin-images.coingecko.com/coins/images/102177431/small/ICE.png?1789117895",
+  "large": "https://coin-images.coingecko.com/coins/images/102177431/large/ICE.png?1789117895"
+ },
+ "web_slug": "intercontinental-exchange",
+ "tokens": [
+  {
+   "id": "intercontinental-exchange-rstock",
+   "symbol": "rice",
+   "name": "Intercontinental Exchange Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xaff6409b9a4940014d9cdddd6f005f8ef8847777",
+    "morph-l2": "0xc03d81d2056187f9aab19a173ead447a0ce645a6"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "intercontinental-exchange-xstock",
+   "symbol": "icex",
+   "name": "Intercontinental Exchange xStock",
+   "platforms": {
+    "arbitrum-one": "0xde916b8089cbd5e52551bd933c3ea2ea5c903465",
+    "binance-smart-chain": "0xde916b8089cbd5e52551bd933c3ea2ea5c903465",
+    "ethereum": "0xde916b8089cbd5e52551bd933c3ea2ea5c903465",
+    "hyperevm": "0xde916b8089cbd5e52551bd933c3ea2ea5c903465",
+    "ink": "0xde916b8089cbd5e52551bd933c3ea2ea5c903465",
+    "optimistic-ethereum": "0xde916b8089cbd5e52551bd933c3ea2ea5c903465",
+    "solana": "XsG6o69zE7mQCeFf6utyMx9Q89cJjGV4vTwi3wFHrkN",
+    "the-open-network": "EQBo7xb_aYYJEHB1xslsoeymHK_bzBYslgFHwMusnoQGdNmZ",
+    "x-layer": "0xde916b8089cbd5e52551bd933c3ea2ea5c903465",
+    "mantle": "0xde916b8089cbd5e52551bd933c3ea2ea5c903465"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:00Z"
+}

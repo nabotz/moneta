@@ -1,0 +1,49 @@
+{
+ "id": "becton-dickinson",
+ "symbol": "bdx",
+ "name": "Becton Dickinson",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177528/thumb/BDX.png?1789118218",
+  "small": "https://coin-images.coingecko.com/coins/images/102177528/small/BDX.png?1789118218",
+  "large": "https://coin-images.coingecko.com/coins/images/102177528/large/BDX.png?1789118218"
+ },
+ "web_slug": "becton-dickinson",
+ "tokens": [
+  {
+   "id": "becton-dickinson-co-rstock",
+   "symbol": "rbdx",
+   "name": "Becton Dickinson Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x139c8884a2dc9d3ea435f6c0ed222252fa4aa446",
+    "morph-l2": "0xf15665dd6fcc2996d5d0faf5f034e88a5878d979"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "becton-dickinson-xstock",
+   "symbol": "bdxx",
+   "name": "Becton Dickinson xStock",
+   "platforms": {
+    "arbitrum-one": "0x83a53e205cd5dba6ca2eea5cb2345638279ddbbc",
+    "mantle": "0x83a53e205cd5dba6ca2eea5cb2345638279ddbbc",
+    "binance-smart-chain": "0x83a53e205cd5dba6ca2eea5cb2345638279ddbbc",
+    "ethereum": "0x83a53e205cd5dba6ca2eea5cb2345638279ddbbc",
+    "hyperevm": "0x83a53e205cd5dba6ca2eea5cb2345638279ddbbc",
+    "ink": "0x83a53e205cd5dba6ca2eea5cb2345638279ddbbc",
+    "optimistic-ethereum": "0x83a53e205cd5dba6ca2eea5cb2345638279ddbbc",
+    "solana": "Xs3yrczxLidKAArdTKepU5NV8KUmwFM11NMyYbGqWDZ",
+    "the-open-network": "EQBR9x6Nuqm-PcOi0F6gukRdrXN8h3MYeFeF3HnJp1z3xLq2",
+    "x-layer": "0x83a53e205cd5dba6ca2eea5cb2345638279ddbbc"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:41:30Z"
+}

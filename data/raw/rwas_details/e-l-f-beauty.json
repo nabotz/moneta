@@ -1,0 +1,39 @@
+{
+ "id": "e-l-f-beauty",
+ "symbol": "elf",
+ "name": "e.l.f. Beauty",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179269/thumb/ELFc-icon-200.png?1791375835",
+  "small": "https://coin-images.coingecko.com/coins/images/102179269/small/ELFc-icon-200.png?1791375835",
+  "large": "https://coin-images.coingecko.com/coins/images/102179269/large/ELFc-icon-200.png?1791375835"
+ },
+ "web_slug": "e-l-f-beauty",
+ "tokens": [
+  {
+   "id": "e-l-f-beauty-robinhood-tokenized-stock",
+   "symbol": "elf",
+   "name": "e.l.f. Beauty • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x39ec44bee4f6a116c6f9b8de566848a985c53c60"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "e-l-f-beauty-inc-coinbase-tokenized-stock",
+   "symbol": "elfc",
+   "name": "e.l.f. Beauty, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000006b7f6966ee0453e251"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T06:57:10Z"
+}

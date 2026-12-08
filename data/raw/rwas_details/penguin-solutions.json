@@ -1,0 +1,53 @@
+{
+ "id": "penguin-solutions",
+ "symbol": "peng",
+ "name": "Penguin Solutions",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179674/thumb/PENGB.png?1792547842",
+  "small": "https://coin-images.coingecko.com/coins/images/102179674/small/PENGB.png?1792547842",
+  "large": "https://coin-images.coingecko.com/coins/images/102179674/large/PENGB.png?1792547842"
+ },
+ "web_slug": "penguin-solutions",
+ "tokens": [
+  {
+   "id": "penguin-solutions-bstocks-tokenized-stock",
+   "symbol": "pengb",
+   "name": "Penguin Solutions (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0x7f732f9d2f2ea3e7e223c2e737e5257007f90e01"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "penguin-solutions-robinhood-tokenized-stock",
+   "symbol": "peng",
+   "name": "Penguin Solutions • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x9b23573b156b52565012f5ce02cdf60afbaa70be"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "penguin-solutions-ondo-tokenized",
+   "symbol": "pengon",
+   "name": "Penguin Solutions (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x41fa6d32917e17cf29a5e93940471492d7c301c8",
+    "binance-smart-chain": "0x2144d620e3471441b12bf256e01a09eaa5ea7f12",
+    "solana": "dWFwjcUKdc7bPH9GEebpJVmEmUjvQTgEWGVR9WYondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

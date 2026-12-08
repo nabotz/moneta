@@ -1,0 +1,178 @@
+{
+ "id": "microstrategy",
+ "symbol": "mstr",
+ "name": "Strategy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55631/thumb/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1746862528",
+  "small": "https://coin-images.coingecko.com/coins/images/55631/small/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1746862528",
+  "large": "https://coin-images.coingecko.com/coins/images/55631/large/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1746862528"
+ },
+ "web_slug": "microstrategy",
+ "tokens": [
+  {
+   "id": "microstrategy-xstock",
+   "symbol": "mstrx",
+   "name": "MicroStrategy xStock",
+   "platforms": {
+    "arbitrum-one": "0xae2f842ef90c0d5213259ab82639d5bbf649b08e",
+    "binance-smart-chain": "0xae2f842ef90c0d5213259ab82639d5bbf649b08e",
+    "ethereum": "0xae2f842ef90c0d5213259ab82639d5bbf649b08e",
+    "solana": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "strategy-tokenized-bstocks",
+   "symbol": "mstrb",
+   "name": "Strategy (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xe87afb3076aeb0f9b14e368de8145ae6a2826a14"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "microstrategy-ondo-tokenized-stock",
+   "symbol": "mstron",
+   "name": "MicroStrategy (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xcabd955322dfbf94c084929ac5e9eca3feb5556f",
+    "binance-smart-chain": "0x7313ea16493b2f55054df0131a3a14b043ec8992",
+    "hyperevm": "0x8a64fdf0857c1c734a594cd1db20b3f8e3f133f6",
+    "solana": "FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo",
+    "robinhood": "0x09dedc334fc47ab543e5d70c7fd9d2b1aea175bd"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "microstrategy-rstock",
+   "symbol": "rmstr",
+   "name": "Strategy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x10fe806857055d3b5ae00d2eabafd3e61f0e89aa",
+    "morph-l2": "0xecbe05d15bbab573ed1d6b8dac3b259cf1047460"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "strategy-inc-robinhood-tokenized-stock",
+   "symbol": "mstr",
+   "name": "Strategy Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xec262a75e413fafd0df80480274532c79d42da09"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "microstrategy-coinbase-tokenized-stock",
+   "symbol": "mstrc",
+   "name": "MicroStrategy (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000004884b426556b92883d"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  },
+  {
+   "id": "strategy-dinari-tokenized-stock",
+   "symbol": "mstr",
+   "name": "Strategy (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xcd08eb87d94bdb0957541a86e2252c81c0c8a9d1",
+    "base": "0x5de98c65a9a3c414550e6663666bc725c23c2e7b",
+    "arbitrum-one": "0xdf7a6ce3b9087251f5859f42ca79ce34f4a88460",
+    "avalanche": "0x7944e6f238f13740121323f837f2f1022b38525e"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "strategy-backpack-securities",
+   "symbol": "mstr",
+   "name": "Strategy (Backpack Securities)",
+   "platforms": {
+    "solana": "MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "wrapped-microstrategy-xstock",
+   "symbol": "wmstrx",
+   "name": "Wrapped MicroStrategy xStock",
+   "platforms": {
+    "arbitrum-one": "0x266e5923f6118f8b340ca5a23ae7f71897361476",
+    "x-layer": "0x30987adf0b11dc698438a99ba04ec3a1ab2c7eab"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "microstrategy-incorporated-st0x",
+   "symbol": "wtmstr",
+   "name": "MicroStrategy Incorporated ST0x",
+   "platforms": {
+    "base": "0xff05e1bd696900dc6a52ca35ca61bb1024eda8e2"
+   },
+   "issuer_details": {
+    "id": "st0x-ecosystem",
+    "name": "ST0x"
+   }
+  },
+  {
+   "id": "strategy-astock",
+   "symbol": "amstr",
+   "name": "Strategy aStock",
+   "platforms": {
+    "arbitrum-one": "0x294f40996134d067b56dcbacbf6a36396bbbea7a",
+    "monad": "0x294f40996134d067b56dcbacbf6a36396bbbea7a",
+    "ethereum": "0x294f40996134d067b56dcbacbf6a36396bbbea7a",
+    "base": "0x294f40996134d067b56dcbacbf6a36396bbbea7a",
+    "robinhood": "0x294f40996134d067b56dcbacbf6a36396bbbea7a",
+    "binance-smart-chain": "0x294f40996134d067b56dcbacbf6a36396bbbea7a"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "strategy-stove-tokenized-stock",
+   "symbol": "mstrs",
+   "name": "Strategy (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xce6c2305476b7294542b4a5be826e71afd93f451",
+    "binance-smart-chain": "0xf052fb3b9b34d4bf78525c2080786cd777a7f752",
+    "pharos": "0xfe6b58b39b7f726eaa47de1efff62b140db6ffa0"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:30Z"
+}

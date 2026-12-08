@@ -1,0 +1,100 @@
+{
+ "id": "chipotle",
+ "symbol": "cmg",
+ "name": "Chipotle",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68567/thumb/cmgon_160x160.png?1756106157",
+  "small": "https://coin-images.coingecko.com/coins/images/68567/small/cmgon_160x160.png?1756106157",
+  "large": "https://coin-images.coingecko.com/coins/images/68567/large/cmgon_160x160.png?1756106157"
+ },
+ "web_slug": "chipotle",
+ "tokens": [
+  {
+   "id": "chipotle-ondo-tokenized-stock",
+   "symbol": "cmgon",
+   "name": "Chipotle (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x25018520138bbab60684ad7983d4432e8b8e926b",
+    "binance-smart-chain": "0xaed5985afc12aa09d87f55b4b1e6bc3b8f7b0208",
+    "solana": "5owVsVFSHACQuippFYdLp3qWRobp2EGcwxMmsr6ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "chipotle-mexican-grill-rstock",
+   "symbol": "rcmg",
+   "name": "Chipotle Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1ac387f7020605e561da781d95e693b37db52c68",
+    "morph-l2": "0xdde222ada700138a9ff6ff84b6f4b248394a7cf0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "chipotle-mexican-grill-xstock",
+   "symbol": "cmgx",
+   "name": "Chipotle Mexican Grill xStock",
+   "platforms": {
+    "arbitrum-one": "0xdad1865dd327fd305df6ec6accede2b5faaec9ca",
+    "binance-smart-chain": "0xdad1865dd327fd305df6ec6accede2b5faaec9ca",
+    "ethereum": "0xdad1865dd327fd305df6ec6accede2b5faaec9ca",
+    "hyperevm": "0xdad1865dd327fd305df6ec6accede2b5faaec9ca",
+    "ink": "0xdad1865dd327fd305df6ec6accede2b5faaec9ca",
+    "optimistic-ethereum": "0xdad1865dd327fd305df6ec6accede2b5faaec9ca",
+    "solana": "XsR1ktNCRYDoDNxhaSxF6NX2HyT4ACSQBgPRLpXTWmm",
+    "the-open-network": "EQDxO9u65gYhrd1cMLXRAuLHA50m0vHQRjZu0vLxc9p2EyST",
+    "x-layer": "0xdad1865dd327fd305df6ec6accede2b5faaec9ca",
+    "mantle": "0xdad1865dd327fd305df6ec6accede2b5faaec9ca"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "chipotle-mexican-grill-inc-robinhood-token",
+   "symbol": "cmg",
+   "name": "Chipotle Mexican Grill, Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x677406e6d47a78dd9416cad79d93f8551282e5f6"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "chipotle-mexican-grill-stove-tokenized-stock",
+   "symbol": "cmgs",
+   "name": "Chipotle Mexican Grill (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0xfd1576522a568500d0a95f2c859d47ad34405a18",
+    "binance-smart-chain": "0xd8601e46fb3c3421c83311ac3b127d035e860b82"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "chipotle-mexican-grill-inc-coinbase-tokenized-stock",
+   "symbol": "cmgc",
+   "name": "Chipotle Mexican Grill, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000e4a60215e10d6d8c2b"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

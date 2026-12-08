@@ -1,0 +1,29 @@
+{
+ "id": "camtek",
+ "symbol": "camt",
+ "name": "Camtek",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173760/thumb/camton_160x160.png?1781494225",
+  "small": "https://coin-images.coingecko.com/coins/images/102173760/small/camton_160x160.png?1781494225",
+  "large": "https://coin-images.coingecko.com/coins/images/102173760/large/camton_160x160.png?1781494225"
+ },
+ "web_slug": "camtek",
+ "tokens": [
+  {
+   "id": "camtek-ondo-tokenized",
+   "symbol": "camton",
+   "name": "Camtek (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc087ea645a1efe021577c19413fbe39d617a3196",
+    "binance-smart-chain": "0xc2f65e745fd13af1d00d5c81dd33f762fb81c264",
+    "solana": "ZcS6FuJ1nAjgwJejUsxkasM6JpEDkdowVyohBCzondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-01T09:21:30Z"
+}

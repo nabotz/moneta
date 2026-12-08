@@ -1,0 +1,98 @@
+{
+ "id": "merck",
+ "symbol": "mrk",
+ "name": "Merck",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/55629/thumb/Ticker_MRK__Company_Name_Merck__size_200x200_2x.png?1746862482",
+  "small": "https://coin-images.coingecko.com/coins/images/55629/small/Ticker_MRK__Company_Name_Merck__size_200x200_2x.png?1746862482",
+  "large": "https://coin-images.coingecko.com/coins/images/55629/large/Ticker_MRK__Company_Name_Merck__size_200x200_2x.png?1746862482"
+ },
+ "web_slug": "merck",
+ "tokens": [
+  {
+   "id": "merck-xstock",
+   "symbol": "mrkx",
+   "name": "Merck xStock",
+   "platforms": {
+    "arbitrum-one": "0x17d8186ed8f68059124190d147174d0f6697dc40",
+    "ethereum": "0x17d8186ed8f68059124190d147174d0f6697dc40",
+    "binance-smart-chain": "0x17d8186ed8f68059124190d147174d0f6697dc40",
+    "mantle": "0x17d8186ed8f68059124190d147174d0f6697dc40",
+    "solana": "XsnQnU7AdbRZYe2akqqpibDdXjkieGFfSkbkjX1Sd1X",
+    "the-open-network": "EQBLlZZ0J5jePwk4IZSmx4ZMy7m9cQ-bviiQdCfClBNufg9A"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "merck-ondo-tokenized",
+   "symbol": "mrkon",
+   "name": "Merck (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xdc8a7db05ea704227d56f5d4a4b77a2d1bba29c0",
+    "binance-smart-chain": "0x869027261075c3c239d6a26842579b93802606f4",
+    "solana": "bn1fb8dwzafGePqNPrM8m8cbAKQiFqeEPuZkPySondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "merck-dinari-tokenized-stock",
+   "symbol": "mrk",
+   "name": "Merck (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x62df8a2c737cbb95db6c31c7a28c683cdf656c2b",
+    "base": "0xf91db67940c63517217991685c8841388443077a",
+    "arbitrum-one": "0x3c778191370f76cfc8887856092dda098135b625",
+    "avalanche": "0xdb73aceef131cd2800eccd1383207339b92b3d49"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-merck-xstock",
+   "symbol": "wmrkx",
+   "name": "Wrapped Merck xStock",
+   "platforms": {
+    "arbitrum-one": "0x4728e48c2c201e32fe210aab68a71e419feac74a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "merck-co-rstock",
+   "symbol": "rmrk",
+   "name": "Merck Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb2dd47d47373fe8b70454cc512daf8739cea72f6",
+    "morph-l2": "0xbed29b6245220b72e33094682a4093529237ebdc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "merck-co-inc-coinbase-tokenized-stock",
+   "symbol": "mrkc",
+   "name": "Merck & Co., Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000241fe94fe97fcbf034"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:30Z"
+}

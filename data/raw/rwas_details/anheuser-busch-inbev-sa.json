@@ -1,0 +1,27 @@
+{
+ "id": "anheuser-busch-inbev-sa",
+ "symbol": "bud",
+ "name": "Anheuser-Busch Inbev SA",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102179388/thumb/BUDc-icon-200.png?1791655282",
+  "small": "https://coin-images.coingecko.com/coins/images/102179388/small/BUDc-icon-200.png?1791655282",
+  "large": "https://coin-images.coingecko.com/coins/images/102179388/large/BUDc-icon-200.png?1791655282"
+ },
+ "web_slug": "anheuser-busch-inbev-sa",
+ "tokens": [
+  {
+   "id": "anheuser-busch-inbev-sa-nv-coinbase-tokenized-stock",
+   "symbol": "budc",
+   "name": "Anheuser-Busch InBev SA/NV (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000c36ce081dd09e86ca2"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T00:36:50Z"
+}

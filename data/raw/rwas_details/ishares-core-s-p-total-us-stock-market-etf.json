@@ -1,0 +1,42 @@
+{
+ "id": "ishares-core-s-p-total-us-stock-market-etf",
+ "symbol": "itot",
+ "name": "iShares Core S&P Total US Stock Market ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68543/thumb/itoton_160x160.png?1756105177",
+  "small": "https://coin-images.coingecko.com/coins/images/68543/small/itoton_160x160.png?1756105177",
+  "large": "https://coin-images.coingecko.com/coins/images/68543/large/itoton_160x160.png?1756105177"
+ },
+ "web_slug": "ishares-core-s-p-total-us-stock-market-etf",
+ "tokens": [
+  {
+   "id": "ishares-core-s-p-total-us-stock-market-etf-ondo-tokenized-etf",
+   "symbol": "itoton",
+   "name": "iShares Core S&P Total US Stock Market ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x0692481c369e2bdc728a69ae31b848343a4567be",
+    "binance-smart-chain": "0xcf9caf83053213c44dd7027db3e1e4ac98e55f8f",
+    "solana": "CPWkMURVvcnX8hGjqCTb8i5LkzV3VSvyk7SeJi8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-core-s-p-total-us-stock-market-etf-rstock",
+   "symbol": "ritot",
+   "name": "iShares Core S&P Total US Stock Market ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1e19a175a6f5fbe99d5d844564d2a46432fafc98",
+    "morph-l2": "0x0bf57bca1c30435c2ad93cdeeac23a15ab6433e9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T15:46:50Z"
+}

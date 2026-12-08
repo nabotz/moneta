@@ -1,0 +1,49 @@
+{
+ "id": "marriott-international",
+ "symbol": "mar",
+ "name": "Marriott International",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177399/thumb/MAR.png?1789117789",
+  "small": "https://coin-images.coingecko.com/coins/images/102177399/small/MAR.png?1789117789",
+  "large": "https://coin-images.coingecko.com/coins/images/102177399/large/MAR.png?1789117789"
+ },
+ "web_slug": "marriott-international",
+ "tokens": [
+  {
+   "id": "marriott-international-rstock",
+   "symbol": "rmar",
+   "name": "Marriott International Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbd66eae9adfad36f1ce77a01a59adb1f9eba97a8",
+    "morph-l2": "0xfed9b65574f57c21a2120785f2a26b10f3e731fc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "marriott-international-xstock",
+   "symbol": "marx",
+   "name": "Marriott International xStock",
+   "platforms": {
+    "arbitrum-one": "0xb0c14176d72b47e962286da1ce49d49996c5f0ac",
+    "binance-smart-chain": "0xb0c14176d72b47e962286da1ce49d49996c5f0ac",
+    "ethereum": "0xb0c14176d72b47e962286da1ce49d49996c5f0ac",
+    "hyperevm": "0xb0c14176d72b47e962286da1ce49d49996c5f0ac",
+    "ink": "0xb0c14176d72b47e962286da1ce49d49996c5f0ac",
+    "optimistic-ethereum": "0xb0c14176d72b47e962286da1ce49d49996c5f0ac",
+    "solana": "Xs85zRMSv4KTRqSNjZSFWgEXEyb3esxUBzhTj377DH8",
+    "the-open-network": "EQBH0UurNIfKYzNnPJUbIngiWhbuYyoc7l9qZEpP9JPOx8Jz",
+    "x-layer": "0xb0c14176d72b47e962286da1ce49d49996c5f0ac",
+    "mantle": "0xb0c14176d72b47e962286da1ce49d49996c5f0ac"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:20Z"
+}

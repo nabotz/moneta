@@ -1,0 +1,49 @@
+{
+ "id": "netapp",
+ "symbol": "ntap",
+ "name": "NetApp",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177013/thumb/316ab37b9c82e06e56ddfc9e5acfe959.png?1789116407",
+  "small": "https://coin-images.coingecko.com/coins/images/102177013/small/316ab37b9c82e06e56ddfc9e5acfe959.png?1789116407",
+  "large": "https://coin-images.coingecko.com/coins/images/102177013/large/316ab37b9c82e06e56ddfc9e5acfe959.png?1789116407"
+ },
+ "web_slug": "netapp",
+ "tokens": [
+  {
+   "id": "netapp-rstock",
+   "symbol": "rntap",
+   "name": "NetApp Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x9cfca4c22830c4b9a166b688253973969ee43d59",
+    "morph-l2": "0xcffcf2f5e7528874b45a4c6d0699b7d43f7ce391"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "netapp-xstock",
+   "symbol": "ntapx",
+   "name": "NetApp xStock",
+   "platforms": {
+    "arbitrum-one": "0x662b4e85462d7a293b70d47292cd10113be6cf63",
+    "binance-smart-chain": "0x662b4e85462d7a293b70d47292cd10113be6cf63",
+    "ethereum": "0x662b4e85462d7a293b70d47292cd10113be6cf63",
+    "hyperevm": "0x662b4e85462d7a293b70d47292cd10113be6cf63",
+    "ink": "0x662b4e85462d7a293b70d47292cd10113be6cf63",
+    "optimistic-ethereum": "0x662b4e85462d7a293b70d47292cd10113be6cf63",
+    "solana": "XsjLc87ewHkMhsxhNRLy4TZFG64ycoZb23hLc2WW7iZ",
+    "the-open-network": "EQAtKtxhwglP0v_QIuZ5SQv1YTrPA8pv298kf8BJQ5XCV650",
+    "x-layer": "0x662b4e85462d7a293b70d47292cd10113be6cf63",
+    "mantle": "0x662b4e85462d7a293b70d47292cd10113be6cf63"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

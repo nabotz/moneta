@@ -1,0 +1,29 @@
+{
+ "id": "global-x-nasdaq-100-covered-call-etf",
+ "symbol": "qyld",
+ "name": "Global X NASDAQ 100 Covered Call ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173858/thumb/qyldon_160x160.png?1781494660",
+  "small": "https://coin-images.coingecko.com/coins/images/102173858/small/qyldon_160x160.png?1781494660",
+  "large": "https://coin-images.coingecko.com/coins/images/102173858/large/qyldon_160x160.png?1781494660"
+ },
+ "web_slug": "global-x-nasdaq-100-covered-call-etf",
+ "tokens": [
+  {
+   "id": "global-x-nasdaq-100-covered-call-etf-ondo-tokenized",
+   "symbol": "qyldon",
+   "name": "Global X NASDAQ 100 Covered Call ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xa7776b3d801a6626807e0db357c7ee2a8962903b",
+    "binance-smart-chain": "0x64e023411215c3b75b9f339b7b77f179cd04c527",
+    "solana": "ueEYw3Djy9GVu9mrP6jum8qNpxshgcy7gMfmntWondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-04T18:35:20Z"
+}

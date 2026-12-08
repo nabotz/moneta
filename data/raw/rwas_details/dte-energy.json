@@ -1,0 +1,48 @@
+{
+ "id": "dte-energy",
+ "symbol": "dte",
+ "name": "DTE Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177634/thumb/27e6b04d0c9791519f1b02a2e6a4472b.png?1789118552",
+  "small": "https://coin-images.coingecko.com/coins/images/102177634/small/27e6b04d0c9791519f1b02a2e6a4472b.png?1789118552",
+  "large": "https://coin-images.coingecko.com/coins/images/102177634/large/27e6b04d0c9791519f1b02a2e6a4472b.png?1789118552"
+ },
+ "web_slug": "dte-energy",
+ "tokens": [
+  {
+   "id": "dte-energy-rstock",
+   "symbol": "rdte",
+   "name": "DTE Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1450b764df648ee9ba0b5fe50a8d269602d7a898"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "dte-energy-xstock",
+   "symbol": "dtex",
+   "name": "DTE Energy xStock",
+   "platforms": {
+    "arbitrum-one": "0x573833074a35e5ccf1835646f0d4a15ced7527d7",
+    "binance-smart-chain": "0x573833074a35e5ccf1835646f0d4a15ced7527d7",
+    "ethereum": "0x573833074a35e5ccf1835646f0d4a15ced7527d7",
+    "hyperevm": "0x573833074a35e5ccf1835646f0d4a15ced7527d7",
+    "ink": "0x573833074a35e5ccf1835646f0d4a15ced7527d7",
+    "optimistic-ethereum": "0x573833074a35e5ccf1835646f0d4a15ced7527d7",
+    "solana": "XsVK4gk4X1ANBSKF9DGjy9WseKhBfMUuEmP8v7J8u2G",
+    "the-open-network": "EQAiyGaUgowuxXZwEdpWAh4dd86oQktpmlzaOIQGsv4ey15-",
+    "x-layer": "0x573833074a35e5ccf1835646f0d4a15ced7527d7",
+    "mantle": "0x573833074a35e5ccf1835646f0d4a15ced7527d7"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-12T09:39:00Z"
+}

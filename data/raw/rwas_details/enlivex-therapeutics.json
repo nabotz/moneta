@@ -1,0 +1,41 @@
+{
+ "id": "enlivex-therapeutics",
+ "symbol": "enlv",
+ "name": "Enlivex Therapeutics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172484/thumb/enlvon_160x160.png?1773506977",
+  "small": "https://coin-images.coingecko.com/coins/images/102172484/small/enlvon_160x160.png?1773506977",
+  "large": "https://coin-images.coingecko.com/coins/images/102172484/large/enlvon_160x160.png?1773506977"
+ },
+ "web_slug": "enlivex-therapeutics",
+ "tokens": [
+  {
+   "id": "enlivex-therapeutics-ondo-tokenized",
+   "symbol": "enlvon",
+   "name": "Enlivex Therapeutics (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xc4e6e80295154d3968519851f73f8dc1a227286f",
+    "binance-smart-chain": "0x5a9d924fc336a5ec8cf3b1909aa660533b50b015",
+    "solana": "BncvtBGs4JqgYZwUoq3EN9q9HUFqJKTfWpvCsHCondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "enlivex-rstock",
+   "symbol": "renlv",
+   "name": "Enlivex Therapeutics Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb7a36ea7ba8bc4a7c93f344891e69762fc2de039"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T05:00:30Z"
+}

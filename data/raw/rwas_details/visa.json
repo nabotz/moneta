@@ -1,0 +1,98 @@
+{
+ "id": "visa",
+ "symbol": "v",
+ "name": "Visa",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68626/thumb/von_160x160.png?1756130294",
+  "small": "https://coin-images.coingecko.com/coins/images/68626/small/von_160x160.png?1756130294",
+  "large": "https://coin-images.coingecko.com/coins/images/68626/large/von_160x160.png?1756130294"
+ },
+ "web_slug": "visa",
+ "tokens": [
+  {
+   "id": "visa-ondo-tokenized-stock",
+   "symbol": "von",
+   "name": "Visa (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xac37c20c1d0e5285035e056101a64e263ff94a41",
+    "binance-smart-chain": "0x1cde419fae0ef7f7931ae3e29e5f411c8c5e5fa1",
+    "solana": "kxEW4oJL75K37VeXaZF1ynbHQATQwhECQKN1374ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "visa-xstock",
+   "symbol": "vx",
+   "name": "Visa xStock",
+   "platforms": {
+    "arbitrum-one": "0x2363fd1235c1b6d3a5088ddf8df3a0b3a30c5293",
+    "ethereum": "0x2363fd1235c1b6d3a5088ddf8df3a0b3a30c5293",
+    "binance-smart-chain": "0x2363fd1235c1b6d3a5088ddf8df3a0b3a30c5293",
+    "mantle": "0x2363fd1235c1b6d3a5088ddf8df3a0b3a30c5293",
+    "solana": "XsqgsbXwWogGJsNcVZ3TyVouy2MbTkfCFhCGGGcQZ2p",
+    "the-open-network": "EQC5UZZAuR4MM3arEdJ6WWXfFeyESatfrDy12_7g_g0sqFK4"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "visa-rstock",
+   "symbol": "rv",
+   "name": "Visa Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x5e6706ee5d47a84a708116b903855c54e3bda241",
+    "morph-l2": "0x871dc99e35ae355d7052a831fe1c352b610b43d5"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "visa-inc-robinhood-token",
+   "symbol": "v",
+   "name": "Visa Inc. • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x9bff87700337babf5099e99f322f888dafb1d551"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "visa-dinari-tokenized-stock",
+   "symbol": "v",
+   "name": "Visa (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x842227039640c7d38e3b307a3ab556a7baeee730",
+    "base": "0x6743d7d8de84021b4fec049a1f1278be9cd95b6e",
+    "arbitrum-one": "0x96e1951c8fcecc43e7366261f7e342a06047da8e",
+    "avalanche": "0xe2dc24f54ee2100274b77e3c41d464a556a0ec6b"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "visa-inc-coinbase-tokenized-stock",
+   "symbol": "vc",
+   "name": "Visa Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000054b11fd279a4f7d4ef"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

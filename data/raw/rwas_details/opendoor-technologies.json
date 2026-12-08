@@ -1,0 +1,83 @@
+{
+ "id": "opendoor-technologies",
+ "symbol": "open",
+ "name": "Opendoor Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68187/thumb/Ticker_OPENx_200x200.png?1755024065",
+  "small": "https://coin-images.coingecko.com/coins/images/68187/small/Ticker_OPENx_200x200.png?1755024065",
+  "large": "https://coin-images.coingecko.com/coins/images/68187/large/Ticker_OPENx_200x200.png?1755024065"
+ },
+ "web_slug": "opendoor-technologies",
+ "tokens": [
+  {
+   "id": "open-xstock",
+   "symbol": "openx",
+   "name": "OPEN xStock",
+   "platforms": {
+    "solana": "XsGtpmjhmC8kyjVSWL4VicGu36ceq9u55PTgF8bhGv6",
+    "ethereum": "0xbee6b69345f376598fe16abd5592c6f844825e66",
+    "binance-smart-chain": "0xbee6b69345f376598fe16abd5592c6f844825e66"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "opendoor-technologies-rstock",
+   "symbol": "ropen",
+   "name": "Opendoor Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe0f1c21a21b9318e0c8fe919c9eefaa906f1a140",
+    "morph-l2": "0xe514d40c63a7d8cc75cc8ae37b4d27bfe0511972"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "opendoor-technologies-ondo-tokenized",
+   "symbol": "openon",
+   "name": "Opendoor Technologies (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xb22d83e228c4266075ec75c32acc3bc059b6f248",
+    "binance-smart-chain": "0xa09699fc0cbb1f85128450a0ff6a3c4d3a7e7b9b",
+    "solana": "ou1uE526v7zmUYP2qCb2LJgfXAyWAtWS9SETtr8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "opendoor-technologies-dinari-tokenized-stock",
+   "symbol": "open",
+   "name": "Opendoor Technologies (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x776db557d30e74dbea0b806a37da19110a82ddfa",
+    "base": "0xf6eb34c28654c685b1f156deb2879cdd87911539",
+    "arbitrum-one": "0x7ec1fca636d6114b2c61b45db14b8e8ca96d4424",
+    "avalanche": "0x776db557d30e74dbea0b806a37da19110a82ddfa"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "opendoor-technologies-inc-coinbase-tokenized-stock",
+   "symbol": "openc",
+   "name": "Opendoor Technologies Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb200000000000000000000259694b27bf052e7d7"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:50Z"
+}

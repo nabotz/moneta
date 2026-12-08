@@ -1,0 +1,101 @@
+{
+ "id": "sofi-technologies",
+ "symbol": "sofi",
+ "name": "SoFi Technologies",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71579/thumb/sofion_160x160.webp?1768405245",
+  "small": "https://coin-images.coingecko.com/coins/images/71579/small/sofion_160x160.webp?1768405245",
+  "large": "https://coin-images.coingecko.com/coins/images/71579/large/sofion_160x160.webp?1768405245"
+ },
+ "web_slug": "sofi-technologies",
+ "tokens": [
+  {
+   "id": "sofi-technologies-ondo-tokenized-stock",
+   "symbol": "sofion",
+   "name": "SoFi Technologies (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x9f2e3eb0160117c56b07652fe66a08a48b5bd7b5",
+    "binance-smart-chain": "0x71507068e98049cba81e9bbc8d901e4a2f4222eb",
+    "solana": "mqL8yXQpeSvc7NgrAtLLPtRvUiWyLoG5RWLv16iondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "sofi-technologies-rstock",
+   "symbol": "rsofi",
+   "name": "SoFi Technologies Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd7f64f582ef3c1a5a7bf332f0735fe44bb90e5f8",
+    "morph-l2": "0x85e403a80be21c8f0822e46b611e61c274368ab1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "sofi-technologies-robinhood-tokenized-stock",
+   "symbol": "sofi",
+   "name": "SoFi Technologies • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x98e75885157c80992a8d41b696d8c9c6fb30a926"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "sofi-technologies-xstock",
+   "symbol": "sofix",
+   "name": "SoFi Technologies xStock",
+   "platforms": {
+    "arbitrum-one": "0xcf8e8e4d348502d5ab212ceaaa6062a6de1a53e2",
+    "binance-smart-chain": "0xcf8e8e4d348502d5ab212ceaaa6062a6de1a53e2",
+    "ethereum": "0xcf8e8e4d348502d5ab212ceaaa6062a6de1a53e2",
+    "hyperevm": "0xcf8e8e4d348502d5ab212ceaaa6062a6de1a53e2",
+    "ink": "0xcf8e8e4d348502d5ab212ceaaa6062a6de1a53e2",
+    "optimistic-ethereum": "0xcf8e8e4d348502d5ab212ceaaa6062a6de1a53e2",
+    "solana": "Xsipo31rLh5EqPMR2cArn6kVPAD83C6rxbmCrT9Wu5u",
+    "the-open-network": "EQDt1YroLAsFyqAdjw_GHY9snCwMM6GUPqlbq-_whiGVYKqc",
+    "x-layer": "0xcf8e8e4d348502d5ab212ceaaa6062a6de1a53e2",
+    "mantle": "0xcf8e8e4d348502d5ab212ceaaa6062a6de1a53e2"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "sofi-technologies-stove-tokenized-stock",
+   "symbol": "sofis",
+   "name": "SoFi Technologies (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x4f43fc1e1973dcd6d99624f9e92010ade308294a",
+    "binance-smart-chain": "0x35c486c5448b3cb1ade45c75de302ab291442576",
+    "pharos": "0x0a8f81ec521f765eca833f40d82f814382e2926f"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  },
+  {
+   "id": "sofi-technologies-inc-coinbase-tokenized-stock",
+   "symbol": "sofic",
+   "name": "SoFi Technologies, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb2000000000000000000003ef37a7c863dc1482a"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:40Z"
+}

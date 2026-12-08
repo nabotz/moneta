@@ -1,0 +1,28 @@
+{
+ "id": "bp-plc",
+ "symbol": "bp",
+ "name": "BP PLC",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177394/thumb/BP.png?1789117773",
+  "small": "https://coin-images.coingecko.com/coins/images/102177394/small/BP.png?1789117773",
+  "large": "https://coin-images.coingecko.com/coins/images/102177394/large/BP.png?1789117773"
+ },
+ "web_slug": "bp-plc",
+ "tokens": [
+  {
+   "id": "bp-plc-rstock",
+   "symbol": "rbp",
+   "name": "BP PLC Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x8fa0e8677f4ee83153f75cbb7f795ec0041b4f25",
+    "morph-l2": "0xae89a25ada06590b38ace0c1f0b35e53baeb5618"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:30Z"
+}

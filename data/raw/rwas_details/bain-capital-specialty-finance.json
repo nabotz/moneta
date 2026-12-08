@@ -1,0 +1,30 @@
+{
+ "id": "bain-capital-specialty-finance",
+ "symbol": "bcsf",
+ "name": "Bain Capital Specialty Finance",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102175063/thumb/dinari-logo-green-with-margin.png?1785403072",
+  "small": "https://coin-images.coingecko.com/coins/images/102175063/small/dinari-logo-green-with-margin.png?1785403072",
+  "large": "https://coin-images.coingecko.com/coins/images/102175063/large/dinari-logo-green-with-margin.png?1785403072"
+ },
+ "web_slug": "bain-capital-specialty-finance",
+ "tokens": [
+  {
+   "id": "bain-capital-specialty-finance-dinari-tokenized-stock",
+   "symbol": "bcsf",
+   "name": "Bain Capital Specialty Finance (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xe443513c20ea2cbc5002dd410b707df877395b9c",
+    "base": "0xbd816ff1578d178cea69c8d51418f2edbe673860",
+    "arbitrum-one": "0xb173ea5a46224eb6ef54f7345624124bb39b2fcc",
+    "avalanche": "0xe443513c20ea2cbc5002dd410b707df877395b9c"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-10-14T15:43:20Z"
+}

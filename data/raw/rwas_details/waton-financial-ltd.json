@@ -1,0 +1,32 @@
+{
+ "id": "waton-financial-ltd",
+ "symbol": "wtf",
+ "name": "Waton Financial Ltd",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102178329/thumb/awtf.png?1789372492",
+  "small": "https://coin-images.coingecko.com/coins/images/102178329/small/awtf.png?1789372492",
+  "large": "https://coin-images.coingecko.com/coins/images/102178329/large/awtf.png?1789372492"
+ },
+ "web_slug": "waton-financial-ltd",
+ "tokens": [
+  {
+   "id": "waton-financial-limited-astock",
+   "symbol": "awtf",
+   "name": "Waton Financial Limited aStock",
+   "platforms": {
+    "arbitrum-one": "0xe1e495fa46eed2b6da96fcedc051de23166fa892",
+    "base": "0xe1e495fa46eed2b6da96fcedc051de23166fa892",
+    "ethereum": "0xe1e495fa46eed2b6da96fcedc051de23166fa892",
+    "monad": "0xe1e495fa46eed2b6da96fcedc051de23166fa892",
+    "binance-smart-chain": "0xe1e495fa46eed2b6da96fcedc051de23166fa892",
+    "robinhood": "0xe1e495fa46eed2b6da96fcedc051de23166fa892"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:40Z"
+}

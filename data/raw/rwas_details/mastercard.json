@@ -1,0 +1,110 @@
+{
+ "id": "mastercard",
+ "symbol": "ma",
+ "name": "Mastercard",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68617/thumb/maon_160x160.png?1756130130",
+  "small": "https://coin-images.coingecko.com/coins/images/68617/small/maon_160x160.png?1756130130",
+  "large": "https://coin-images.coingecko.com/coins/images/68617/large/maon_160x160.png?1756130130"
+ },
+ "web_slug": "mastercard",
+ "tokens": [
+  {
+   "id": "mastercard-ondo-tokenized-stock",
+   "symbol": "maon",
+   "name": "Mastercard (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xa29dc2102dfc2a0a4a5dcb84af984315567c9858",
+    "binance-smart-chain": "0x25ffda07f585c39848db6573e533d7585679c52d",
+    "solana": "EsVHcyRxXFJCLMiuYLWhoDygrNe1BJGpYeZ17X7ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "mastercard-xstock",
+   "symbol": "max",
+   "name": "Mastercard xStock",
+   "platforms": {
+    "arbitrum-one": "0xb365cd2588065f522d379ad19e903304f6b622c6",
+    "ethereum": "0xb365cd2588065f522d379ad19e903304f6b622c6",
+    "binance-smart-chain": "0xb365cd2588065f522d379ad19e903304f6b622c6",
+    "mantle": "0xb365cd2588065f522d379ad19e903304f6b622c6",
+    "solana": "XsApJFV9MAktqnAc6jqzsHVujxkGm9xcSUffaBoYLKC",
+    "the-open-network": "EQAOmHLi4y5uSiAg5lBah8pi6R4w0jhU_ib0T5H-xwn4CLj0"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "mastercard-rstock",
+   "symbol": "rma",
+   "name": "Mastercard Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x694b799c37482a040af7f369b3a2329221355318",
+    "morph-l2": "0xa161cedd142b99f3909415201a4f88e202f8f3a9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "mastercard-dinari-tokenized-stock",
+   "symbol": "ma",
+   "name": "Mastercard (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xf354829a49f08ede646aa9b6ba0cc08b3cb9f525",
+    "base": "0x6a089fb3b1d5d0c22b34e6104a56c19b8d944562",
+    "arbitrum-one": "0x919eacb804ef060c3270cc29c66e4d5ff1dfbd48",
+    "avalanche": "0x48fae96733c9b511cfa14cb401ffc65cfd64a1cf"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "wrapped-mastercard-xstock",
+   "symbol": "wmax",
+   "name": "Wrapped Mastercard xStock",
+   "platforms": {
+    "arbitrum-one": "0x5b32624f352d2fc6cc70889967a143ba1814f82b"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "mastercard-backpack-securities",
+   "symbol": "ma",
+   "name": "Mastercard (Backpack Securities)",
+   "platforms": {
+    "solana": "MAmmpuFSY2QkdyFFe8YJmZ1rtJTYVx4B3cNCFxsPo2w"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "mastercard-incorporated-robinhood-token",
+   "symbol": "ma",
+   "name": "Mastercard Incorporated • Robinhood Token",
+   "platforms": {
+    "robinhood": "0xe5885d12fa0ef15c0493b5f3bc2580d693ded777"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:00Z"
+}

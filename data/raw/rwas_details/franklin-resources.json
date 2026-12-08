@@ -1,0 +1,49 @@
+{
+ "id": "franklin-resources",
+ "symbol": "ben",
+ "name": "Franklin Resources",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177918/thumb/finnhub_logo20260911-1-6sllmx.png?1789121261",
+  "small": "https://coin-images.coingecko.com/coins/images/102177918/small/finnhub_logo20260911-1-6sllmx.png?1789121261",
+  "large": "https://coin-images.coingecko.com/coins/images/102177918/large/finnhub_logo20260911-1-6sllmx.png?1789121261"
+ },
+ "web_slug": "franklin-resources",
+ "tokens": [
+  {
+   "id": "franklin-resources-inc-rstock",
+   "symbol": "rben",
+   "name": "Franklin Resources Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xd695435c4eb14d95899b91b1bf15f610b40f491d",
+    "morph-l2": "0xc6f2cceb877603c0a58bf7cf307b5830ecf7a4ab"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "franklin-templeton-xstock",
+   "symbol": "benx",
+   "name": "Franklin Templeton xStock",
+   "platforms": {
+    "arbitrum-one": "0xb100ee83b2f3e591c84354db63850677925b704f",
+    "binance-smart-chain": "0xb100ee83b2f3e591c84354db63850677925b704f",
+    "ethereum": "0xb100ee83b2f3e591c84354db63850677925b704f",
+    "hyperevm": "0xb100ee83b2f3e591c84354db63850677925b704f",
+    "ink": "0xb100ee83b2f3e591c84354db63850677925b704f",
+    "mantle": "0xb100ee83b2f3e591c84354db63850677925b704f",
+    "optimistic-ethereum": "0xb100ee83b2f3e591c84354db63850677925b704f",
+    "solana": "XsHXhZf6yLqBvcbuswpbio7m6yNTMrMiQWWN7csQMAr",
+    "the-open-network": "EQDJgPwDG7Twy-ZOUb1dcKUJQhKv2FJcJVxIdTkzjTRYTDfN",
+    "x-layer": "0xb100ee83b2f3e591c84354db63850677925b704f"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T13:42:00Z"
+}

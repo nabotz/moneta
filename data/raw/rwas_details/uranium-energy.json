@@ -1,0 +1,42 @@
+{
+ "id": "uranium-energy",
+ "symbol": "uec",
+ "name": "Uranium Energy",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102172445/thumb/uecon_160x160.png?1773419902",
+  "small": "https://coin-images.coingecko.com/coins/images/102172445/small/uecon_160x160.png?1773419902",
+  "large": "https://coin-images.coingecko.com/coins/images/102172445/large/uecon_160x160.png?1773419902"
+ },
+ "web_slug": "uranium-energy",
+ "tokens": [
+  {
+   "id": "uranium-energy-ondo-tokenized",
+   "symbol": "uecon",
+   "name": "Uranium Energy (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x0f8887772262c449793890dcd3bf320308db423b",
+    "binance-smart-chain": "0xe7ddf606841ee278a30e5c90486681e68ddd8cbf",
+    "solana": "EYo8D3cLdF1CDeGms5M5VHyU52HJYinkMZ1cqvYondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "uranium-energy-rstock",
+   "symbol": "ruec",
+   "name": "Uranium Energy Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xf7bd66faa048640252a13479aaf4729ce759a7e5",
+    "morph-l2": "0x97de6638af13bc329c185bfe8a902f0b8a626cf7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

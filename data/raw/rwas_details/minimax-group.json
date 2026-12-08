@@ -1,0 +1,27 @@
+{
+ "id": "minimax-group",
+ "symbol": "100.hk",
+ "name": "MiniMax Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102180521/thumb/minimax.png?1796211276",
+  "small": "https://coin-images.coingecko.com/coins/images/102180521/small/minimax.png?1796211276",
+  "large": "https://coin-images.coingecko.com/coins/images/102180521/large/minimax.png?1796211276"
+ },
+ "web_slug": "minimax-group",
+ "tokens": [
+  {
+   "id": "minimax-bstocks-tokenized-stock",
+   "symbol": "minimaxb",
+   "name": "Minimax (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xe5f1ac04227347fb57542e627c117c1e61b787ea"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:56:10Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "ishares-broad-usd-high-yield-corporate-bond-etf",
+ "symbol": "ushy",
+ "name": "iShares Broad USD High Yield Corporate Bond ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102176869/thumb/ushyon.png?1788934277",
+  "small": "https://coin-images.coingecko.com/coins/images/102176869/small/ushyon.png?1788934277",
+  "large": "https://coin-images.coingecko.com/coins/images/102176869/large/ushyon.png?1788934277"
+ },
+ "web_slug": "ishares-broad-usd-high-yield-corporate-bond-etf",
+ "tokens": [
+  {
+   "id": "ishares-broad-usd-high-yield-corporate-bond-etf-ondo-tokenized-etf",
+   "symbol": "ushyon",
+   "name": "iShares Broad USD High Yield Corporate Bond ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x6830f7bbfd274e393a32846918da9de210879ae4",
+    "binance-smart-chain": "0xc992e5f8da1b99cb941b0a259be9014cffe89ccf",
+    "solana": "aau4XCAZR6p9uC4vgdHdh4ip3oW5pr5PrNs3FJ8ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ishares-broad-usd-high-yield-corporate-bond-etf-dinari-tokenized-etf",
+   "symbol": "ushy",
+   "name": "iShares Broad USD High Yield Corporate Bond ETF (Dinari Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0xd16acb3147bcafd8469ffb288f45db52cc04ae68",
+    "base": "0xd194fdcbc9b98d829f7a35fde25feef8f8e41ef1",
+    "arbitrum-one": "0xeb32d26ab45b5c6cfe6c924adf00f8d5953dadf3",
+    "avalanche": "0x636b63003fa40e4c00d7d7f1315ae73cae5da782"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:00Z"
+}

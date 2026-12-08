@@ -1,0 +1,42 @@
+{
+ "id": "capricor-therapeutics",
+ "symbol": "capr",
+ "name": "Capricor Therapeutics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177129/thumb/f50afc45d28221b0c90ed31e6ef02f9f.png?1789116920",
+  "small": "https://coin-images.coingecko.com/coins/images/102177129/small/f50afc45d28221b0c90ed31e6ef02f9f.png?1789116920",
+  "large": "https://coin-images.coingecko.com/coins/images/102177129/large/f50afc45d28221b0c90ed31e6ef02f9f.png?1789116920"
+ },
+ "web_slug": "capricor-therapeutics",
+ "tokens": [
+  {
+   "id": "capricor-therapeutics-rstock",
+   "symbol": "rcapr",
+   "name": "Capricor Therapeutics Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xb6b2cd68f8ec2d22272d97638706b06eea684ee7",
+    "morph-l2": "0x3fd0ac97f2efb7ff9b9e899711cf0029d67adc90"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "capricor-therapeutics-ondo-tokenized",
+   "symbol": "capron",
+   "name": "Capricor Therapeutics (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x70ec0f5b23404c0cd6f29ce88f4af00a0b0d895d",
+    "binance-smart-chain": "0x812fc2943371c952c6c8daf99fe665eb0e40cd27",
+    "solana": "BS8zoc6pmALQnBhBDFak6eFhgGHjpebnHzsxApgondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:00Z"
+}

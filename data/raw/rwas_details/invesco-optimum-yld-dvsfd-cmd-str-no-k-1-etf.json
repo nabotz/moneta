@@ -1,0 +1,42 @@
+{
+ "id": "invesco-optimum-yld-dvsfd-cmd-str-no-k-1-etf",
+ "symbol": "pdbc",
+ "name": "Invesco Optimum Yld Dvsfd Cmd Str No K-1 ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/71430/thumb/pdbcon_160x160.png?1767882707",
+  "small": "https://coin-images.coingecko.com/coins/images/71430/small/pdbcon_160x160.png?1767882707",
+  "large": "https://coin-images.coingecko.com/coins/images/71430/large/pdbcon_160x160.png?1767882707"
+ },
+ "web_slug": "invesco-optimum-yld-dvsfd-cmd-str-no-k-1-etf",
+ "tokens": [
+  {
+   "id": "invesco-optimum-yld-dvsfd-cmd-str-no-k-1-etf-ondo-tokenized-etf",
+   "symbol": "pdbcon",
+   "name": "Invesco Optimum Yld Dvsfd Cmd Str No K-1 ETF (Ondo Tokenized ETF)",
+   "platforms": {
+    "ethereum": "0x46c0a02a877c1412cb32b57028b2f771c0364a7e",
+    "binance-smart-chain": "0xcf3e84e62002ca459db81b2032d7fe13715bad51",
+    "solana": "M6agiXbNgy8Xon9ngiW4ZDPbMFcNCTMkMMkshZyondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "invesco-optimum-yield-diversified-commodity-strategy-no-k-1-etf-rstock",
+   "symbol": "rpdbc",
+   "name": "Invesco Optimum Yld Dvsfd Cmd Str No K-1 ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x460be88524d86b4acb7195ae34ff5a457bb58be9",
+    "morph-l2": "0x81b8e7b5923637977f475fd4ee75cbce930036b1"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T05:00:30Z"
+}

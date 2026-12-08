@@ -1,0 +1,61 @@
+{
+ "id": "huntington-bancshares",
+ "symbol": "hban",
+ "name": "Huntington Bancshares",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177615/thumb/e41685b286510540236d2b421936106e.png?1789118492",
+  "small": "https://coin-images.coingecko.com/coins/images/102177615/small/e41685b286510540236d2b421936106e.png?1789118492",
+  "large": "https://coin-images.coingecko.com/coins/images/102177615/large/e41685b286510540236d2b421936106e.png?1789118492"
+ },
+ "web_slug": "huntington-bancshares",
+ "tokens": [
+  {
+   "id": "huntington-bancshares-rstock",
+   "symbol": "rhban",
+   "name": "Huntington Bancshares Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x20095ded76f2d13ae2c282398573e848159c79b3"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "huntington-bancshares-xstock",
+   "symbol": "hbanx",
+   "name": "Huntington Bancshares xStock",
+   "platforms": {
+    "arbitrum-one": "0xdd21daf8f0bf0a39c9a113a617d6aee3fcac6655",
+    "binance-smart-chain": "0xdd21daf8f0bf0a39c9a113a617d6aee3fcac6655",
+    "ethereum": "0xdd21daf8f0bf0a39c9a113a617d6aee3fcac6655",
+    "hyperevm": "0xdd21daf8f0bf0a39c9a113a617d6aee3fcac6655",
+    "ink": "0xdd21daf8f0bf0a39c9a113a617d6aee3fcac6655",
+    "optimistic-ethereum": "0xdd21daf8f0bf0a39c9a113a617d6aee3fcac6655",
+    "solana": "XsuFbhEyBaWikFEfA3QM92rr9VVYm79Lip4cC5rnSp5",
+    "the-open-network": "EQDoe33jL0ZaB1F19_tZ2UDeaViU4tMc7RQo67o3bGBO_YNT",
+    "x-layer": "0xdd21daf8f0bf0a39c9a113a617d6aee3fcac6655",
+    "mantle": "0xdd21daf8f0bf0a39c9a113a617d6aee3fcac6655"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "huntington-bancshares-stove-tokenized-stock",
+   "symbol": "hbans",
+   "name": "Huntington Bancshares (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x03b0b3f4e9a987a05abeea215aa0121a18789aea",
+    "binance-smart-chain": "0xbb4f48cc5b086642128e7cbeab7efe725c87874d"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:58:40Z"
+}

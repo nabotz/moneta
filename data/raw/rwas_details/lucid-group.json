@@ -1,0 +1,57 @@
+{
+ "id": "lucid-group",
+ "symbol": "lcid",
+ "name": "Lucid Group",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177217/thumb/82c846ff545f175fd95b587fa88a803f.png?1789117194",
+  "small": "https://coin-images.coingecko.com/coins/images/102177217/small/82c846ff545f175fd95b587fa88a803f.png?1789117194",
+  "large": "https://coin-images.coingecko.com/coins/images/102177217/large/82c846ff545f175fd95b587fa88a803f.png?1789117194"
+ },
+ "web_slug": "lucid-group",
+ "tokens": [
+  {
+   "id": "lucid-group-rstock",
+   "symbol": "rlcid",
+   "name": "Lucid Group Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x06d1fb8e7d9eb7e51da2d90151452d8ac2dab4c6",
+    "morph-l2": "0x492bc5ad87514b6a0f8f37ed005dba79e010a5d9"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "lucid-group-inc-astock",
+   "symbol": "alcid",
+   "name": "Lucid Group Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0x490c6311948ae3e3a6a96d3842e333302034d4d3",
+    "robinhood": "0x490c6311948ae3e3a6a96d3842e333302034d4d3",
+    "base": "0x490c6311948ae3e3a6a96d3842e333302034d4d3",
+    "ethereum": "0x490c6311948ae3e3a6a96d3842e333302034d4d3",
+    "monad": "0x490c6311948ae3e3a6a96d3842e333302034d4d3",
+    "binance-smart-chain": "0x490c6311948ae3e3a6a96d3842e333302034d4d3"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  },
+  {
+   "id": "lucid-group-inc-coinbase-tokenized-stock",
+   "symbol": "lcidc",
+   "name": "Lucid Group, Inc. (Coinbase Tokenized Stock)",
+   "platforms": {
+    "base": "0xb20000000000000000000081050ac3d4395df527"
+   },
+   "issuer_details": {
+    "id": "coinbase-ecosystem",
+    "name": "Coinbase"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:40Z"
+}

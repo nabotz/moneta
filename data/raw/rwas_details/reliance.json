@@ -1,0 +1,49 @@
+{
+ "id": "reliance",
+ "symbol": "rs",
+ "name": "Reliance",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177879/thumb/finnhub_logo20260911-1-nha9t8.png?1789121143",
+  "small": "https://coin-images.coingecko.com/coins/images/102177879/small/finnhub_logo20260911-1-nha9t8.png?1789121143",
+  "large": "https://coin-images.coingecko.com/coins/images/102177879/large/finnhub_logo20260911-1-nha9t8.png?1789121143"
+ },
+ "web_slug": "reliance",
+ "tokens": [
+  {
+   "id": "reliance-inc-rstock",
+   "symbol": "rrs",
+   "name": "Reliance Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x2f9aefc936b61959d73b1a5a86a6055cd9f77fef",
+    "morph-l2": "0xece93f31744571f99e046aa4924d125a81ec8ecf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "reliance-xstock",
+   "symbol": "rsx",
+   "name": "Reliance xStock",
+   "platforms": {
+    "arbitrum-one": "0x7b2f4c88e5c990833e6c0af33372f967af80fc83",
+    "binance-smart-chain": "0x7b2f4c88e5c990833e6c0af33372f967af80fc83",
+    "ethereum": "0x7b2f4c88e5c990833e6c0af33372f967af80fc83",
+    "hyperevm": "0x7b2f4c88e5c990833e6c0af33372f967af80fc83",
+    "ink": "0x7b2f4c88e5c990833e6c0af33372f967af80fc83",
+    "optimistic-ethereum": "0x7b2f4c88e5c990833e6c0af33372f967af80fc83",
+    "solana": "XskVwPpXzyc9Fc4vqvHJ5v4ojMDWyjzcdPYTK8vFrUy",
+    "the-open-network": "EQBKiarS5vpXDJVR0ZeV2AJ_XmIp9JLB-MG-CYAN21OdMx94",
+    "x-layer": "0x7b2f4c88e5c990833e6c0af33372f967af80fc83",
+    "mantle": "0x7b2f4c88e5c990833e6c0af33372f967af80fc83"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-10-08T14:09:10Z"
+}

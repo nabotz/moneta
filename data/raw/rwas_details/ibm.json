@@ -1,0 +1,121 @@
+{
+ "id": "ibm",
+ "symbol": "ibm",
+ "name": "IBM",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/68608/thumb/ibmon_160x160.png?1756130056",
+  "small": "https://coin-images.coingecko.com/coins/images/68608/small/ibmon_160x160.png?1756130056",
+  "large": "https://coin-images.coingecko.com/coins/images/68608/large/ibmon_160x160.png?1756130056"
+ },
+ "web_slug": "ibm",
+ "tokens": [
+  {
+   "id": "ibm-ondo-tokenized-stock",
+   "symbol": "ibmon",
+   "name": "IBM (Ondo Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0x25d3f236b2d61656eebdea86ac6d42168e340011",
+    "binance-smart-chain": "0xe8ff70859ce4cbd72e4352b4fb45f5bf39d07464",
+    "solana": "C8bZkgSxXkyT1RgxByp2teJ24hgimPLoyEYoNa9ondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "ibm-bstocks-tokenized-stock",
+   "symbol": "ibmb",
+   "name": "IBM (bStocks Tokenized Stock)",
+   "platforms": {
+    "binance-smart-chain": "0xfa273b076feb8c0fb34e554ae341082323d016a3"
+   },
+   "issuer_details": {
+    "id": "bstocks-ecosystem",
+    "name": "BTech Holdings Limited"
+   }
+  },
+  {
+   "id": "international-business-machines-xstock",
+   "symbol": "ibmx",
+   "name": "International Business Machines xStock",
+   "platforms": {
+    "arbitrum-one": "0xd9913208647671fe0f48f7f260076b2c6f310aac",
+    "binance-smart-chain": "0xd9913208647671fe0f48f7f260076b2c6f310aac",
+    "ethereum": "0xd9913208647671fe0f48f7f260076b2c6f310aac",
+    "solana": "XspwhyYPdWVM8XBHZnpS9hgyag9MKjLRyE3tVfmCbSr"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "international-business-machines-corporation-robinhood-token",
+   "symbol": "ibm",
+   "name": "International Business Machines Corporation • Robinhood Token",
+   "platforms": {
+    "robinhood": "0x980dcf6766fa79f5cf0c4aadb3ab477ff15a9619"
+   },
+   "issuer_details": {
+    "id": "robinhood-chain-stocks-ecosystem",
+    "name": "Robinhood Assets (Jersey) Limited"
+   }
+  },
+  {
+   "id": "international-business-machines-backpack-securities",
+   "symbol": "ibm",
+   "name": "International Business Machines (Backpack Securities)",
+   "platforms": {
+    "solana": "BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk"
+   },
+   "issuer_details": {
+    "id": "backpack-securities-ecosystem",
+    "name": "Backpack Securities"
+   }
+  },
+  {
+   "id": "ibm-rstock",
+   "symbol": "ribm",
+   "name": "IBM Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x054cc8ef9a3d8accdb8f906e941d2298da8ada5a",
+    "morph-l2": "0x8b85d8721ef2318ac3d0e2681f01011713b64aaf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "international-business-machines-dinari-tokenized-stock",
+   "symbol": "ibm",
+   "name": "International Business Machines (Dinari Tokenized Stock)",
+   "platforms": {
+    "ethereum": "0xd3dfb805730087e7581d7a6e12366ac8bb2d2b3d",
+    "base": "0xb9bd4717f85f603cde3596c13d88404cb98d8400",
+    "arbitrum-one": "0xb5f6996883b21af3662728aa0df70ec6671500a9",
+    "avalanche": "0x6c37f91dde919fa6740678bcb6222c84f6bb1adb"
+   },
+   "issuer_details": {
+    "id": "dinari-ecosystem",
+    "name": "Dinari"
+   }
+  },
+  {
+   "id": "ibm-corp-stove-tokenized-stock",
+   "symbol": "ibms",
+   "name": "IBM Corp (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x9483eef58e65b7afee450baacbb6e552a19fef7e",
+    "binance-smart-chain": "0x27477a44754f84c00a072f42229e0d8c90a9a4a3"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:55:50Z"
+}

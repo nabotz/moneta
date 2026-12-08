@@ -1,0 +1,28 @@
+{
+ "id": "steris-plc",
+ "symbol": "ste",
+ "name": "STERIS plc",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177861/thumb/finnhub_logo20260911-1-civqrk.png?1789121087",
+  "small": "https://coin-images.coingecko.com/coins/images/102177861/small/finnhub_logo20260911-1-civqrk.png?1789121087",
+  "large": "https://coin-images.coingecko.com/coins/images/102177861/large/finnhub_logo20260911-1-civqrk.png?1789121087"
+ },
+ "web_slug": "steris-plc",
+ "tokens": [
+  {
+   "id": "steris-plc-rstock",
+   "symbol": "rste",
+   "name": "STERIS plc Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x843cd460889866c6ab0434bfd13c6290c510fd2c",
+    "morph-l2": "0xe0c527f75ed0fa024cc21c863809ef2fdd60e5fc"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-10-01T16:43:50Z"
+}

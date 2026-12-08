@@ -1,0 +1,27 @@
+{
+ "id": "canadian-solar",
+ "symbol": "csiq",
+ "name": "Canadian Solar",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177557/thumb/2d3a16ce9dbd544db004abd05284614c.png?1789118311",
+  "small": "https://coin-images.coingecko.com/coins/images/102177557/small/2d3a16ce9dbd544db004abd05284614c.png?1789118311",
+  "large": "https://coin-images.coingecko.com/coins/images/102177557/large/2d3a16ce9dbd544db004abd05284614c.png?1789118311"
+ },
+ "web_slug": "canadian-solar",
+ "tokens": [
+  {
+   "id": "canadian-solar-rstock",
+   "symbol": "rcsiq",
+   "name": "Canadian Solar Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x0af0534703b0868bb3b3043af495630782c658cf"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T15:28:10Z"
+}

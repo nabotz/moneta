@@ -1,0 +1,28 @@
+{
+ "id": "clearwater-paper",
+ "symbol": "clw",
+ "name": "Clearwater Paper",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177008/thumb/526c1b6e84b6940d452e2f39400ba5f1.png?1789116391",
+  "small": "https://coin-images.coingecko.com/coins/images/102177008/small/526c1b6e84b6940d452e2f39400ba5f1.png?1789116391",
+  "large": "https://coin-images.coingecko.com/coins/images/102177008/large/526c1b6e84b6940d452e2f39400ba5f1.png?1789116391"
+ },
+ "web_slug": "clearwater-paper",
+ "tokens": [
+  {
+   "id": "clearwater-paper-rstock",
+   "symbol": "rclw",
+   "name": "Clearwater Paper Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xed4cb1b0e4c0d05f41cb1897589664105a905c2f",
+    "morph-l2": "0x9040a693466eec5f7633f32543f3057261ff9e35"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-11-14T18:50:50Z"
+}

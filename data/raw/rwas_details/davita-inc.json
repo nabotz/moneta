@@ -1,0 +1,49 @@
+{
+ "id": "davita-inc",
+ "symbol": "dva",
+ "name": "DaVita Inc.",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177964/thumb/finnhub_logo20260911-1-908a8h.png?1789121400",
+  "small": "https://coin-images.coingecko.com/coins/images/102177964/small/finnhub_logo20260911-1-908a8h.png?1789121400",
+  "large": "https://coin-images.coingecko.com/coins/images/102177964/large/finnhub_logo20260911-1-908a8h.png?1789121400"
+ },
+ "web_slug": "davita-inc",
+ "tokens": [
+  {
+   "id": "davita-inc-rstock",
+   "symbol": "rdva",
+   "name": "DaVita Inc. Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xe6577ac7a1d3a8dafb825b500b1020b91ca960fe",
+    "morph-l2": "0x6fe7e7b966078c789930e9737a372abc2e726da7"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "davita-xstock",
+   "symbol": "dvax",
+   "name": "DaVita xStock",
+   "platforms": {
+    "arbitrum-one": "0xb5638d3ccf90d90b9ec38bd876d406f4f92df70c",
+    "binance-smart-chain": "0xb5638d3ccf90d90b9ec38bd876d406f4f92df70c",
+    "ethereum": "0xb5638d3ccf90d90b9ec38bd876d406f4f92df70c",
+    "hyperevm": "0xb5638d3ccf90d90b9ec38bd876d406f4f92df70c",
+    "ink": "0xb5638d3ccf90d90b9ec38bd876d406f4f92df70c",
+    "mantle": "0xb5638d3ccf90d90b9ec38bd876d406f4f92df70c",
+    "optimistic-ethereum": "0xb5638d3ccf90d90b9ec38bd876d406f4f92df70c",
+    "solana": "XsS3GWSysqkDJZYFSuMDFZ2ELSjQAWwMH28vxLThnb4",
+    "the-open-network": "EQBj4WjModG-JFd4MBwo7CwSeh-EexQNP7xBsi4tUyNT-G_w",
+    "x-layer": "0xb5638d3ccf90d90b9ec38bd876d406f4f92df70c"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-11-14T14:42:40Z"
+}

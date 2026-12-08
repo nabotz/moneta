@@ -1,0 +1,48 @@
+{
+ "id": "sterling-infrastructure",
+ "symbol": "strl",
+ "name": "Sterling Infrastructure",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177657/thumb/finnhub_logo20260911-1-uixol.png?1789120465",
+  "small": "https://coin-images.coingecko.com/coins/images/102177657/small/finnhub_logo20260911-1-uixol.png?1789120465",
+  "large": "https://coin-images.coingecko.com/coins/images/102177657/large/finnhub_logo20260911-1-uixol.png?1789120465"
+ },
+ "web_slug": "sterling-infrastructure",
+ "tokens": [
+  {
+   "id": "sterling-infrastructure-inc-rstock",
+   "symbol": "rstrl",
+   "name": "Sterling Infrastructure Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xbff8f9a92213ec04e4124d0441a31686cbe3eb62"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "sterling-infrastructure-xstock",
+   "symbol": "strlx",
+   "name": "Sterling Infrastructure xStock",
+   "platforms": {
+    "arbitrum-one": "0xcdf976c44cb357977712c362407a823825e33e2a",
+    "binance-smart-chain": "0xcdf976c44cb357977712c362407a823825e33e2a",
+    "ethereum": "0xcdf976c44cb357977712c362407a823825e33e2a",
+    "hyperevm": "0xcdf976c44cb357977712c362407a823825e33e2a",
+    "ink": "0xcdf976c44cb357977712c362407a823825e33e2a",
+    "mantle": "0xcdf976c44cb357977712c362407a823825e33e2a",
+    "optimistic-ethereum": "0xcdf976c44cb357977712c362407a823825e33e2a",
+    "solana": "XsHLmetWDLLqs613YVRnkUsEZP4V1FSA3gTt33Dc66Y",
+    "the-open-network": "EQBFudrYCjex283OiVk0sDSYBasyE7oFlUdv4urueChW1Fib",
+    "x-layer": "0xcdf976c44cb357977712c362407a823825e33e2a"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-05T18:42:50Z"
+}

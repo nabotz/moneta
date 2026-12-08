@@ -1,0 +1,44 @@
+{
+ "id": "rackspace-technology",
+ "symbol": "rxt",
+ "name": "Rackspace Technology",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177542/thumb/bdcd2d05cf966ca1d43be925f20691a5.png?1789118262",
+  "small": "https://coin-images.coingecko.com/coins/images/102177542/small/bdcd2d05cf966ca1d43be925f20691a5.png?1789118262",
+  "large": "https://coin-images.coingecko.com/coins/images/102177542/large/bdcd2d05cf966ca1d43be925f20691a5.png?1789118262"
+ },
+ "web_slug": "rackspace-technology",
+ "tokens": [
+  {
+   "id": "rackspace-technology-rstock",
+   "symbol": "rrxt",
+   "name": "Rackspace Technology Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x344ffaa1ce405693b4ca2c934a3968c947ac3947"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "rackspace-technology-inc-astock",
+   "symbol": "arxt",
+   "name": "Rackspace Technology Inc aStock",
+   "platforms": {
+    "arbitrum-one": "0xb2eaa18aaab01d049edf2b845c9ea0480f72c18a",
+    "robinhood": "0xb2eaa18aaab01d049edf2b845c9ea0480f72c18a",
+    "base": "0xb2eaa18aaab01d049edf2b845c9ea0480f72c18a",
+    "ethereum": "0xb2eaa18aaab01d049edf2b845c9ea0480f72c18a",
+    "monad": "0xb2eaa18aaab01d049edf2b845c9ea0480f72c18a",
+    "binance-smart-chain": "0xb2eaa18aaab01d049edf2b845c9ea0480f72c18a"
+   },
+   "issuer_details": {
+    "id": "anchored-ecosystem",
+    "name": "Anchored Capital Ltd (BVI)"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:00:40Z"
+}

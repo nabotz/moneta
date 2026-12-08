@@ -1,0 +1,29 @@
+{
+ "id": "ishares-msci-eafe-value-etf",
+ "symbol": "efv",
+ "name": "iShares MSCI EAFE Value ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173862/thumb/efvon_160x160.png?1781494671",
+  "small": "https://coin-images.coingecko.com/coins/images/102173862/small/efvon_160x160.png?1781494671",
+  "large": "https://coin-images.coingecko.com/coins/images/102173862/large/efvon_160x160.png?1781494671"
+ },
+ "web_slug": "ishares-msci-eafe-value-etf",
+ "tokens": [
+  {
+   "id": "ishares-msci-eafe-value-etf-ondo-tokenized",
+   "symbol": "efvon",
+   "name": "iShares MSCI EAFE Value ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x1252c5fa0a4031f6843d5cf8d4986ba99a8a9b42",
+    "binance-smart-chain": "0x40375e3dd70232eaf264706e5662b90a079e3d31",
+    "solana": "uzQx2MnWr7drR5gdNXssJrFKQkLFSdw4EpfaQ5Nondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T13:39:00Z"
+}

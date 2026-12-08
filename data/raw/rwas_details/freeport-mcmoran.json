@@ -1,0 +1,77 @@
+{
+ "id": "freeport-mcmoran",
+ "symbol": "fcx",
+ "name": "Freeport-McMoRan",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177154/thumb/bd760dda18877873c2756d4050e33fd5.png?1789116999",
+  "small": "https://coin-images.coingecko.com/coins/images/102177154/small/bd760dda18877873c2756d4050e33fd5.png?1789116999",
+  "large": "https://coin-images.coingecko.com/coins/images/102177154/large/bd760dda18877873c2756d4050e33fd5.png?1789116999"
+ },
+ "web_slug": "freeport-mcmoran",
+ "tokens": [
+  {
+   "id": "freeport-mcmoran-rstock",
+   "symbol": "rfcx",
+   "name": "Freeport-McMoRan Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x93bd5a03ea5daf40a587c3e445d9acd475704c76",
+    "morph-l2": "0xa6dfbcfb01439c16eb467550c658aa9fcc38c5b0"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "freeport-mcmoran-ondo-tokenized",
+   "symbol": "fcxon",
+   "name": "Freeport-McMoRan (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xeb08d539be0f6a6c90ea24276196e348f5688a02",
+    "binance-smart-chain": "0xe3b17e6d290a0f28bd32af4064637057627004d5",
+    "solana": "CY8ttw5rYCT6fFBJwqXofefqa7Ji9E8zfLmhRLmondo",
+    "hyperevm": "0xa019295d44677dd2f5b066245453938b1b1c483b"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "freeport-mcmoran-xstock",
+   "symbol": "fcxx",
+   "name": "Freeport-McMoRan xStock",
+   "platforms": {
+    "arbitrum-one": "0x9f37aec0200892d5a9d612a7b5ec8f59c2719fad",
+    "binance-smart-chain": "0x9f37aec0200892d5a9d612a7b5ec8f59c2719fad",
+    "ethereum": "0x9f37aec0200892d5a9d612a7b5ec8f59c2719fad",
+    "hyperevm": "0x9f37aec0200892d5a9d612a7b5ec8f59c2719fad",
+    "ink": "0x9f37aec0200892d5a9d612a7b5ec8f59c2719fad",
+    "optimistic-ethereum": "0x9f37aec0200892d5a9d612a7b5ec8f59c2719fad",
+    "solana": "XsT9Z9BYM5Bp2JAuKVgw1XLdENGyvQwC5C2gAuzeKyY",
+    "the-open-network": "EQDELquzw-asWiFT44iVbdXvA05NVanecBntmTv-f1pZUNcq",
+    "x-layer": "0x9f37aec0200892d5a9d612a7b5ec8f59c2719fad",
+    "mantle": "0x9f37aec0200892d5a9d612a7b5ec8f59c2719fad"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  },
+  {
+   "id": "freeport-mcmoran-stove-tokenized-stock",
+   "symbol": "fcxs",
+   "name": "Freeport-McMoRan (Stove Tokenized Stock)",
+   "platforms": {
+    "arbitrum-one": "0x61f88567d4e8f4408d2a91e39ae425f25891b7da",
+    "binance-smart-chain": "0x5585d6565b7757a882cb29f3d4a19d6bec2490c2"
+   },
+   "issuer_details": {
+    "id": "stove-ecosystem",
+    "name": "Stove Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:57:00Z"
+}

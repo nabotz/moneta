@@ -1,0 +1,28 @@
+{
+ "id": "yum-china-holdings",
+ "symbol": "yumc",
+ "name": "Yum China Holdings",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177963/thumb/finnhub_logo20260911-1-r7t17q.png?1789121397",
+  "small": "https://coin-images.coingecko.com/coins/images/102177963/small/finnhub_logo20260911-1-r7t17q.png?1789121397",
+  "large": "https://coin-images.coingecko.com/coins/images/102177963/large/finnhub_logo20260911-1-r7t17q.png?1789121397"
+ },
+ "web_slug": "yum-china-holdings",
+ "tokens": [
+  {
+   "id": "yum-china-holdings-inc-rstock",
+   "symbol": "ryumc",
+   "name": "Yum China Holdings Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x903f44a9ef4de4de738ffd5f75dac64176c3a526",
+    "morph-l2": "0x3efa5d3b97525930e95c336af728b685c36aedc2"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  }
+ ],
+ "last_updated": "2026-12-03T15:05:30Z"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "general-dynamics",
+ "symbol": "gd",
+ "name": "General Dynamics",
+ "asset_type": "stock",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102173895/thumb/gdon_160x160.png?1781494449",
+  "small": "https://coin-images.coingecko.com/coins/images/102173895/small/gdon_160x160.png?1781494449",
+  "large": "https://coin-images.coingecko.com/coins/images/102173895/large/gdon_160x160.png?1781494449"
+ },
+ "web_slug": "general-dynamics",
+ "tokens": [
+  {
+   "id": "general-dynamics-ondo-tokenized",
+   "symbol": "gdon",
+   "name": "General Dynamics (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0xd68fa0978c257aace5bec5246b201b56e838d45d",
+    "binance-smart-chain": "0x5d1a9d8aa362a6424b65fcb601e52fefce5b4efa",
+    "solana": "hESwwvKsJH4p7Xib5rrM921Ng19cwcQGtxyrgSJondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  },
+  {
+   "id": "general-dynamics-rstock",
+   "symbol": "rgd",
+   "name": "General Dynamics Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0x1bb46415b64a967802f61e72b6c91ca760d826fb",
+    "morph-l2": "0xbea1e539a282ce135eb4e556028686e9b150f500"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "general-dynamics-xstock",
+   "symbol": "gdx",
+   "name": "General Dynamics xStock",
+   "platforms": {
+    "arbitrum-one": "0xe2cb2ebad874f7c8afaccf7b1341332ffa20beab",
+    "binance-smart-chain": "0xe2cb2ebad874f7c8afaccf7b1341332ffa20beab",
+    "ethereum": "0xe2cb2ebad874f7c8afaccf7b1341332ffa20beab",
+    "hyperevm": "0xe2cb2ebad874f7c8afaccf7b1341332ffa20beab",
+    "ink": "0xe2cb2ebad874f7c8afaccf7b1341332ffa20beab",
+    "optimistic-ethereum": "0xe2cb2ebad874f7c8afaccf7b1341332ffa20beab",
+    "solana": "Xsgk6nv6V81zQms4mcvUiEtLDdVueXfWPRCaxayqkSN",
+    "the-open-network": "EQCREhKmliml0swJzUCYbG66rUiHwthi3tbaajWpxFX2-MAb",
+    "x-layer": "0xe2cb2ebad874f7c8afaccf7b1341332ffa20beab",
+    "mantle": "0xe2cb2ebad874f7c8afaccf7b1341332ffa20beab"
+   },
+   "issuer_details": {
+    "id": "xstocks-ecosystem",
+    "name": "xStocks"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T11:59:50Z"
+}

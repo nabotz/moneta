@@ -1,0 +1,42 @@
+{
+ "id": "first-trust-nasdaq-cybersecurity-etf",
+ "symbol": "cibr",
+ "name": "First Trust NASDAQ Cybersecurity ETF",
+ "asset_type": "etf",
+ "image": {
+  "thumb": "https://coin-images.coingecko.com/coins/images/102177271/thumb/CIBR.png?1789117368",
+  "small": "https://coin-images.coingecko.com/coins/images/102177271/small/CIBR.png?1789117368",
+  "large": "https://coin-images.coingecko.com/coins/images/102177271/large/CIBR.png?1789117368"
+ },
+ "web_slug": "first-trust-nasdaq-cybersecurity-etf",
+ "tokens": [
+  {
+   "id": "first-trust-exch-traded-fund-2-nasdaq-cybersecurity-etf-rstock",
+   "symbol": "rcibr",
+   "name": "First Trust NASDAQ Cybersecurity ETF Tokenized Stock (Reality)",
+   "platforms": {
+    "arbitrum-one": "0xdb9709ce674c9c4e2993dcc15693fb036c6f07e4",
+    "morph-l2": "0x899bb6aeaa8130c394d7d3b4455e212b55246c2e"
+   },
+   "issuer_details": {
+    "id": "reality-ecosystem",
+    "name": "Reality"
+   }
+  },
+  {
+   "id": "first-trust-nasdaq-cybersecurity-etf-ondo-tokenized",
+   "symbol": "cibron",
+   "name": "First Trust NASDAQ Cybersecurity ETF (Ondo Tokenized)",
+   "platforms": {
+    "ethereum": "0x42d6e274b8631e5289a8f853e8d1a7baeff3c8d1",
+    "binance-smart-chain": "0xdcd4536508060dab8f43c334b3a6c72c39528da5",
+    "solana": "BVdL3WUxtxUD4vXRWwqChJLbGxvfzZjBGPp63Wtondo"
+   },
+   "issuer_details": {
+    "id": "ondo-tokenized-assets",
+    "name": "Ondo Finance"
+   }
+  }
+ ],
+ "last_updated": "2026-12-08T12:01:20Z"
+}
