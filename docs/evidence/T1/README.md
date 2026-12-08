@@ -62,10 +62,20 @@ BUILD SUCCESSFUL in 3m 14s
 
 - [Fake Wallet message approval](fake-wallet-sign-message.png) covers `Moneta T1 sign-only message`. The template action returned `Message signed` after approval.
 - [Fake Wallet memo approval](fake-wallet-sign-memo.png) covers `Moneta T1 sign-only memo`. The template action returned `Transaction signed`, and devnet `getSignatureStatuses` returned `null` for its signature.
+- [Memo signing approval](fake-wallet-sign-and-send.png) and [cluster send confirmation](fake-wallet-send-confirmation.png) show the two Fake Wallet approvals for the Jar submit action.
+- [Memo success in Jar](memo-success.png) shows `Transaction sent` with the devnet signature for `Moneta T1 test`.
 
 The sign-only checks mounted the existing template actions in a scratch copy. The scratch copy temporarily omitted the template's balance preflight for signing the memo without broadcasting it. The app branch retains the fee check in the sign-and-send action.
 
-The sign-and-send action reached its fee check and reported `Not enough SOL to pay transaction fees on this cluster.` The persistent Fake Wallet test account had zero confirmed lamports, and the public RPC returned HTTP 410 for `requestAirdrop`. Sign-and-send approval, memo submission, and an on-chain signature are pending test-wallet funding. [Solana RPC documentation](https://solana.com/developers/docs/rpc/http/requestairdrop)
+The public RPC faucet returned HTTP 410. Once the Fake Wallet test account was funded, the first submission failed RPC preflight with `BlockhashNotFound`. Starting the memo action again fetched a fresh blockhash, and approving both wallet prompts in that attempt succeeded. [Solana RPC documentation](https://solana.com/developers/docs/rpc/http/requestairdrop)
+
+Devnet finalized `Moneta T1 test` at slot `530818877`. `getTransaction` verified the memo, a fee of 5,000 lamports, and `meta.err: null`.
+
+```text
+4E5kAWnAqkYVke41Gk2jz5SWf94rqVzYFvjgGvLrpfbHhrdSpiNQJz3uRcD7PkhgdtdmN72iUCNeCGKfsYbFxoYR
+```
+
+[View the finalized memo on Solana Explorer](https://explorer.solana.com/tx/4E5kAWnAqkYVke41Gk2jz5SWf94rqVzYFvjgGvLrpfbHhrdSpiNQJz3uRcD7PkhgdtdmN72iUCNeCGKfsYbFxoYR?cluster=devnet)
 
 ## Sample data
 
