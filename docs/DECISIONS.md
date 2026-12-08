@@ -30,3 +30,5 @@
 | 8 Dec | T1 (app shell + wallet) merged to main after Pi checklist review (9/9 pass, low findings F1-F6 in docs/HANDOFF.md) | coordinator |
 | 8 Dec | Design tool moves from Figma to **Penpot** (open source, official MCP). Figma Starter MCP quota exhausted; Figma v2 file kept as reference; docs/DESIGN.md stays the source of truth | owner |
 | 8 Dec | Coordinator role moves from Claude to **Codex** (Claude usage limit). Handoff in docs/HANDOFF.md | owner |
+| 8 Dec | The coordinator asks the owner before running any installation, including project dependencies and the Penpot MCP setup. | owner |
+| 8 Dec | T1 follow-up plan keeps the three-tab shell and removes the unreachable Wallet and Tools screens. Jar keeps the live template wallet actions. F5 covers both mobile JSON files flagged by Prettier on main. | coordinator |
