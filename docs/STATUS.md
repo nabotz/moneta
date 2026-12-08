@@ -11,9 +11,9 @@ Updated: 9 Dec 2026. Orca run `run_1aa35249ef7e`; worktrees under `C:/Users/nabo
 | T2 proxy core | Pi / DeepSeek → Codex review | ✅ **merged** (`a575df6`) and deployed to [workers.dev](https://moneta-proxy.kelavosy.workers.dev). | nabotz/t2-proxy | [Review](evidence/T2/review.md) and [live health check](https://moneta-proxy.kelavosy.workers.dev/health). | KV writes are the Free plan constraint. See the deployment notes below. |
 | T3 scan AI + eval | Codex | Scheduled for 12–13 Dec with T5. Uses Gemini Flash-Lite on the Gemini API free tier. | t3-scan | [T3 spec](specs/T3-scan-ai.md) and [scan privacy note](../README.md#scan-privacy) | Google AI Studio key and Worker vision bindings at T3 kickoff. |
 | T4 data builders | Pi / DeepSeek → Codex review | ✅ **merged** (3d09192): live catalog 1,092 assets, 783 Solana listings, 52 buyable; 33 tests | nabotz/t4-data | docs/evidence/T4/REVIEW.md | ETF profiles need Alpha Vantage key; eval photo files not downloaded yet |
-| T6 Buy + Demo mode | Codex | Ready after D1. | t6-buy-demo | [Spec](specs/T6-buy-demo.md) | Mainnet verification trade needs owner approval when ready. |
-| T7 Jar weekly save | Codex logic + Pi UI | Both lanes ready after D1. | t7-jar-logic, t7-jar-ui | [Spec](specs/T7-jar-weekly-save.md) | Owner approval pending for local notification dependency and dev-client installation. |
-| T8 Explore, ETF detail and custom basket | Pi → Codex review | Ready after D1. | t8-explore-etf | [Spec](specs/T8-explore-etf-basket.md) | — |
+| T6 Buy + Demo mode | Codex | Dispatched early on 9 Dec. | nabotz/t6-buy-demo | [Spec](specs/T6-buy-demo.md), dispatch `ctx_586384ab3ffb` | Mainnet verification trade needs owner approval when ready. |
+| T7 Jar weekly save | Codex logic + Pi UI | Two lanes dispatched early on 9 Dec. | nabotz/t7-jar-logic, nabotz/t7-jar-ui | [Spec](specs/T7-jar-weekly-save.md), logic `ctx_0abb18d1adc6`, UI `ctx_bf807aba334a` | Manual save and UI proceed. Owner approval pending for local notification dependency and dev-client installation. |
+| T8 Explore, ETF detail and custom basket | Pi → Codex review | Dispatched early on 9 Dec. Codex reviews after the branch is ready. | nabotz/t8-explore-etf | [Spec](specs/T8-explore-etf-basket.md), dispatch `ctx_becdbd19259a` | — |
 
 ## Main verification after T1
 
