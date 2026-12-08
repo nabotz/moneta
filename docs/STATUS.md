@@ -1,6 +1,6 @@
 # Status board (coordinator-owned)
 
-Updated: 8 Dec 2026. Orca run `run_1aa35249ef7e`; worktrees under `C:/Users/nabotz/orca/workspaces/Longtail/`. Deadline 15 Dec 23:59 UTC.
+Updated: 9 Dec 2026. Orca run `run_1aa35249ef7e`; worktrees under `C:/Users/nabotz/orca/workspaces/Longtail/`. Deadline 15 Dec 23:59 UTC.
 
 | Task | Agent | State | Branch | Evidence | Blockers |
 |---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Updated: 8 Dec 2026. Orca run `run_1aa35249ef7e`; worktrees under `C:/Users/nabo
 | T1 app shell + wallet | Codex → Pi review | ✅ **merged** into `main` at `013c64b`. **G2 passed.** Moneta stays on the Seeker track. | nabotz/t1-app-shell | [Devnet memo and Fake Wallet screenshots](evidence/T1/README.md), signature `4E5kAW…bFxoYR`, slot `530818877`. See the main verification below. | — |
 | T1 follow-up F1, F5 and F6 | Pi → Codex review | ✅ **merged** into `main` at `55c8c90`. | nabotz/t1-follow-up | [Review, checks and Android screenshots](evidence/T1/follow-up.md) | — |
 | T2 proxy core | Pi / DeepSeek → Codex review | ✅ **merged** (`a575df6`) and deployed to [workers.dev](https://moneta-proxy.kelavosy.workers.dev). | nabotz/t2-proxy | [Review](evidence/T2/review.md) and [live health check](https://moneta-proxy.kelavosy.workers.dev/health). | KV writes are the Free plan constraint. See the deployment notes below. |
-| T3 scan AI + eval | Codex | ⏹ **moved to the end (owner, 8 Dec)** — runs 12–13 Dec with T5 | t3-scan | — | owner decision · dedicated Surplus key for vision |
+| T3 scan AI + eval | Codex | Scheduled for 12–13 Dec with T5. Uses Gemini Flash-Lite on the Gemini API free tier. | t3-scan | [T3 spec](specs/T3-scan-ai.md) and [scan privacy note](../README.md#scan-privacy) | Google AI Studio key and Worker vision bindings at T3 kickoff. |
 | T4 data builders | Pi / DeepSeek → Codex review | ✅ **merged** (3d09192): live catalog 1,092 assets, 783 Solana listings, 52 buyable; 33 tests | nabotz/t4-data | docs/evidence/T4/REVIEW.md | ETF profiles need Alpha Vantage key; eval photo files not downloaded yet |
 
 ## Main verification after T1
@@ -54,10 +54,14 @@ Reviewed `nabotz/d1-moneta-theme` at `f09717a`. Repo Vitest passed all 115 tests
 
 The D1 branch stays separate while the native tab bar and loading states are open. A trial merge identified conflicts in Explore, Scan, the wallet account and `docs/DECISIONS.md`. Preserve the reviewed F1 and F5 changes and reconcile the F6 copy with the D1 layouts during integration.
 
+## T3 Worker configuration
+
+The local Orca automation `Moneta T3 Gemini kickoff` checks hourly on 12–13 Dec (WIB) for T3 to start in this run. At kickoff it sets `VISION_BASE_URL` and the initial `VISION_MODEL` on `moneta-proxy`. The initial candidate is `gemini-3.5-flash-lite`, subject to free-tier availability at kickoff. The T3 eval determines the model Moneta ships. The owner enters `VISION_API_KEY` as a Worker secret from their terminal.
+
 ## Owner to-do
 - [x] Fund the Fake Wallet on **devnet** at faucet.solana.com: `6xuM3akoxBgs6LDcxe1Jrr2DJYDxMarqMqPu6ZftYS1u` (any amount ≥ 0.01 SOL)
 - [x] Emulator and Fake Wallet ready for T1's G2 sign-and-send check
-- [ ] 2nd Surplus API key for the proxy/vision (put it in `.env` as `VISION_API_KEY`)
+- [ ] Set the Google AI Studio key as the `VISION_API_KEY` Worker secret from the owner's terminal at T3 kickoff on 12 Dec.
 - [ ] Alpha Vantage free key (`.env` → `ALPHAVANTAGE_API_KEY`)
 - [x] Cloudflare account, `RATE_LIMIT` KV namespaces and `COINGECKO_API_KEY` ready for the first proxy deploy
 - [x] Approve the v2 design direction (gate G1)
