@@ -9,7 +9,18 @@
   "scripts": {
     "typecheck:shared": "tsc -p packages/shared --noEmit",
     "test": "vitest run",
-    "mobile": "npm run dev --workspace @moneta/mobile"
+    "mobile": "npm run dev --workspace @moneta/mobile",
+    "data:catalog": "tsx scripts/data/build-catalog.ts",
+    "data:catalog:samples": "tsx scripts/data/build-catalog.ts --from-samples",
+    "data:etf": "tsx scripts/data/build-etf-profiles.ts",
+    "data:etf:samples": "tsx scripts/data/build-etf-profiles.ts --from-samples",
+    "data:aliases": "tsx scripts/data/validate-aliases.ts",
+    "data:themes": "tsx scripts/data/validate-themes.ts",
+    "data:photos": "tsx scripts/data/fetch-eval-photos.ts",
+    "data:photos:check": "tsx scripts/data/fetch-eval-photos.ts --check",
+    "data:validate:samples": "tsx scripts/data/validate-aliases.ts --from-samples && tsx scripts/data/validate-themes.ts --from-samples && tsx scripts/data/fetch-eval-photos.ts --check",
+    "typecheck:data": "tsc -p scripts/data/tsconfig.json",
+    "test:data": "vitest run scripts/data"
   },
   "devDependencies": {
     "tsx": "^4.23.15",
