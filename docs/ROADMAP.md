@@ -10,7 +10,7 @@ gantt
   axisFormat %d %b
   section Phase 0 Setup
   Repo, template, contract, specs, agent rules :p0, 2026-12-08, 1d
-  Design system + key screens (Figma)         :p0d, 2026-12-08, 1d
+  D1 Design system + key screens (Figma)      :p0d, 2026-12-08, 2d
   section Phase 1 Foundations
   T1 App shell + wallet (Codex)               :t1, 2026-12-09, 2d
   T3 Scan AI + matcher + eval (Codex)         :t3, 2026-12-09, 2d
@@ -32,7 +32,7 @@ gantt
 |---|---|---|
 | Owner | finish Android Studio wizard + emulator · install Fake Wallet on it · app name · OK for `git init` · Cloudflare account · 2nd Surplus key (proxy) · Alpha Vantage key | each item confirmed |
 | Coordinator | `git init` · scaffold `apps/mobile` with `npx solana-mobile@latest create -t expo-kit-wallet` · npm workspaces (`apps/proxy`, `packages/shared`) · contract v1 (zod) + fixtures · `docs/samples/` (public API samples, no keys) · `AGENTS.md` + `CLAUDE.md`/`GEMINI.md` pointers · specs T1–T4 · `STATUS.md`, `DECISIONS.md` · register the repo in Orca as git + worktree setup script | repo builds, specs ready |
-| Coordinator | Figma design system + 5 key screens (Scan, Results, Asset detail, Jar, Explore/ETF) | owner approves |
+| Coordinator | **D1** Figma design system + 5 key screens (Scan, Results, Asset detail, Jar, Explore/ETF) → turned into `apps/mobile/src/theme/` + base components before Phase 2 | owner approves (G1) |
 **Gate G1** (8 Dec evening): structure, contract, design direction.
 
 ## Phase 1 — Foundations, 4 workers in parallel (9–10 Dec)

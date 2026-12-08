@@ -5,7 +5,7 @@ Updated: 8 Dec 2026. Deadline 15 Dec 23:59 UTC.
 | Task | Agent | State | Branch | Evidence | Blockers |
 |---|---|---|---|---|---|
 | T0 repo, template, contract v1, specs, agent rules | Coordinator | ✅ done | main | contract tests 8/8, `tsc` clean | — |
-| Design system + 5 screens (Figma) | Coordinator | ⏳ next | — | — | — |
+| D1 design system + 5 screens (Figma) → `src/theme/` | Coordinator | ⏳ next (parallel with T1–T4) | d1-design | Figma link + theme file | owner approval (G1) |
 | T1 app shell + wallet | Codex | ⏸ ready | t1-app-shell | — | emulator (owner) for the final sign step |
 | T2 proxy core | Pi / DeepSeek | ⏸ ready | t2-proxy | — | — |
 | T3 scan AI + eval | Codex | ⏸ ready (mocked) | t3-scan | — | dedicated Surplus key for vision (owner) |
