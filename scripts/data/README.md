@@ -52,8 +52,14 @@ builder refetches the cached issuer lists and liquidity.
 | `data/aliases.json` | hand-written, checked by `validate-aliases.ts` | brand/product → asset id |
 | `data/themes.json` | hand-written, checked by `validate-themes.ts` | fallback themes → ETF/commodity |
 | `data/etf_profiles.json` | `build-etf-profiles.ts` | Alpha Vantage `ETF_PROFILE` |
-| `data/eval/photos.json` + `data/eval/photos/` | `fetch-eval-photos.ts` | Wikimedia Commons, openly licensed only |
+| `data/eval/photos.json`, `data/eval/verified/` and `data/eval/review.json` | `fetch-eval-photos.ts`, followed by visual review and curation | Wikimedia Commons, openly licensed only |
 | `docs/evidence/T4/COUNTS.md` | `collect-evidence.ts` | summary of the above |
+
+### Scan evaluation photos
+
+Use `data/eval/photos.json` as the manifest, `data/eval/verified/` as the photo directory, and `data/eval/review.json` as the visual review and SHA-256 inventory. Each image's author, license and original Commons file page are recorded in the manifest. The committed files are Wikimedia thumbnails. Some were resized again to keep the long side at 1,024 pixels or less.
+
+`npm run data:photos` creates candidate photos and updates the manifest. Run it when rebuilding the dataset and review the results before scoring them. `npm run data:photos:check` validates the manifest without network calls or writes.
 
 ### Caches (`data/raw/`, safe to delete)
 

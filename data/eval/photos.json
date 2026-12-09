@@ -1,272 +1,571 @@
 [
- {
-  "id": "phone-apple-01",
-  "description": "Close-up of an iPhone standing on a desk, home screen lit",
-  "expectedAssetIds": ["apple"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=iPhone+front+screen&title=Special:MediaSearch&type=image",
-  "searchQuery": "iPhone smartphone front",
-  "category": "phones-laptops"
- },
- {
-  "id": "phone-samsung-01",
-  "description": "Samsung Galaxy phone held in hand, back panel visible",
-  "expectedAssetIds": ["samsung-electronics"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Samsung+Galaxy+smartphone&title=Special:MediaSearch&type=image",
-  "searchQuery": "Samsung Galaxy smartphone",
-  "category": "phones-laptops"
- },
- {
-  "id": "laptop-apple-01",
-  "description": "MacBook laptop open on a table with the desktop showing",
-  "expectedAssetIds": ["apple"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=MacBook+laptop&title=Special:MediaSearch&type=image",
-  "searchQuery": "MacBook laptop open",
-  "category": "phones-laptops"
- },
- {
-  "id": "laptop-dell-01",
-  "description": "Dell laptop on a work desk next to a notebook",
-  "expectedAssetIds": ["dell"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Dell+laptop&title=Special:MediaSearch&type=image",
-  "searchQuery": "Dell laptop",
-  "category": "phones-laptops"
- },
- {
-  "id": "console-playstation-01",
-  "description": "PlayStation 5 console and controller on a TV stand",
-  "expectedAssetIds": ["sony-group"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=PlayStation+5+console&title=Special:MediaSearch&type=image",
-  "searchQuery": "PlayStation console controller",
-  "category": "games-consoles"
- },
- {
-  "id": "console-xbox-01",
-  "description": "Xbox console with its controller resting on top",
-  "expectedAssetIds": ["microsoft"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Xbox+console&title=Special:MediaSearch&type=image",
-  "searchQuery": "Xbox console controller",
-  "category": "games-consoles"
- },
- {
-  "id": "drink-coca-cola-01",
-  "description": "Chilled Coca-Cola can on a table with condensation",
-  "expectedAssetIds": ["coca-cola"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Coca-Cola+can&title=Special:MediaSearch&type=image",
-  "searchQuery": "Coca-Cola can",
-  "category": "drinks-food"
- },
- {
-  "id": "drink-pepsi-01",
-  "description": "Pepsi bottle on a white background",
-  "expectedAssetIds": ["pepsico"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Pepsi+bottle&title=Special:MediaSearch&type=image",
-  "searchQuery": "Pepsi bottle",
-  "category": "drinks-food"
- },
- {
-  "id": "drink-starbucks-01",
-  "description": "Starbucks paper cup with the green logo facing the camera",
-  "expectedAssetIds": ["starbucks"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Starbucks+coffee+cup&title=Special:MediaSearch&type=image",
-  "searchQuery": "Starbucks coffee cup",
-  "category": "drinks-food"
- },
- {
-  "id": "food-mcdonalds-01",
-  "description": "McDonald's burger and fries on a tray",
-  "expectedAssetIds": ["mcdonald-s"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=McDonald%27s+burger+fries&title=Special:MediaSearch&type=image",
-  "searchQuery": "McDonald's burger fries",
-  "category": "drinks-food"
- },
- {
-  "id": "food-chipotle-01",
-  "description": "Burrito bowl from a fast-casual Mexican chain",
-  "expectedAssetIds": ["chipotle"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=burrito+bowl&title=Special:MediaSearch&type=image",
-  "searchQuery": "burrito bowl",
-  "category": "drinks-food"
- },
- {
-  "id": "food-donut-01",
-  "description": "Box of glazed doughnuts on a counter",
-  "expectedAssetIds": ["krispy-kreme"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=doughnuts+box&title=Special:MediaSearch&type=image",
-  "searchQuery": "doughnuts box glazed",
-  "category": "drinks-food"
- },
- {
-  "id": "car-tesla-01",
-  "description": "Tesla Model 3 parked on a street, front three-quarter view",
-  "expectedAssetIds": ["tesla"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Tesla+Model+3&title=Special:MediaSearch&type=image",
-  "searchQuery": "Tesla Model 3 car",
-  "category": "cars"
- },
- {
-  "id": "car-toyota-01",
-  "description": "Toyota sedan parked in a driveway",
-  "expectedAssetIds": ["toyota"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Toyota+sedan&title=Special:MediaSearch&type=image",
-  "searchQuery": "Toyota sedan car",
-  "category": "cars"
- },
- {
-  "id": "car-ford-01",
-  "description": "Ford pickup truck on a gravel road",
-  "expectedAssetIds": ["ford-motor"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Ford+pickup+truck&title=Special:MediaSearch&type=image",
-  "searchQuery": "Ford pickup truck",
-  "category": "cars"
- },
- {
-  "id": "car-nio-01",
-  "description": "Chinese electric SUV charging at a public charger",
-  "expectedAssetIds": ["nio", "tesla"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=electric+SUV+charging+station&title=Special:MediaSearch&type=image",
-  "searchQuery": "electric SUV charging station",
-  "category": "cars"
- },
- {
-  "id": "shoe-nike-01",
-  "description": "Pair of Nike running shoes photographed from above",
-  "expectedAssetIds": ["nike"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=Nike+running+shoes&title=Special:MediaSearch&type=image",
-  "searchQuery": "Nike running shoes",
-  "category": "shoes-apparel"
- },
- {
-  "id": "shoe-sneaker-01",
-  "description": "Generic white sneakers with no visible brand",
-  "expectedAssetIds": [],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=white+sneakers&title=Special:MediaSearch&type=image",
-  "searchQuery": "white sneakers unbranded",
-  "category": "shoes-apparel"
- },
- {
-  "id": "apparel-leggings-01",
-  "description": "Athletic leggings folded on a plain surface",
-  "expectedAssetIds": ["lululemon"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=athletic+leggings&title=Special:MediaSearch&type=image",
-  "searchQuery": "athletic leggings yoga pants",
-  "category": "shoes-apparel"
- },
- {
-  "id": "apparel-jacket-01",
-  "description": "Outdoor waterproof jacket hanging on a hook",
-  "expectedAssetIds": ["deckers-outdoor"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=waterproof+outdoor+jacket&title=Special:MediaSearch&type=image",
-  "searchQuery": "waterproof jacket outdoor",
-  "category": "shoes-apparel"
- },
- {
-  "id": "payment-card-01",
-  "description": "Visa credit card held in front of a payment terminal",
-  "expectedAssetIds": ["visa"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=credit+card+payment+terminal&title=Special:MediaSearch&type=image",
-  "searchQuery": "credit card payment terminal",
-  "category": "payment-cards"
- },
- {
-  "id": "payment-card-02",
-  "description": "Contactless card tap on a card reader at a shop counter",
-  "expectedAssetIds": ["mastercard", "visa"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=contactless+payment+card+reader&title=Special:MediaSearch&type=image",
-  "searchQuery": "contactless payment card reader",
-  "category": "payment-cards"
- },
- {
-  "id": "jewelry-gold-01",
-  "description": "Gold chain necklace on a dark velvet display",
-  "expectedAssetIds": ["gold"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=gold+chain+necklace&title=Special:MediaSearch&type=image",
-  "searchQuery": "gold chain necklace",
-  "category": "jewelry"
- },
- {
-  "id": "jewelry-gold-bar-01",
-  "description": "Small gold bullion bar photographed flat",
-  "expectedAssetIds": ["gold"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=gold+bar+bullion&title=Special:MediaSearch&type=image",
-  "searchQuery": "gold bar bullion",
-  "category": "jewelry"
- },
- {
-  "id": "jewelry-silver-01",
-  "description": "Silver rings arranged on a jewellery tray",
-  "expectedAssetIds": ["silver"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=silver+rings+jewellery&title=Special:MediaSearch&type=image",
-  "searchQuery": "silver rings jewellery",
-  "category": "jewelry"
- },
- {
-  "id": "gadget-headphones-01",
-  "description": "Over-ear noise-cancelling headphones on a stand",
-  "expectedAssetIds": [],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=over-ear+headphones&title=Special:MediaSearch&type=image",
-  "searchQuery": "over-ear headphones",
-  "category": "phones-laptops"
- },
- {
-  "id": "gadget-camera-01",
-  "description": "Mirrorless camera with lens on a wooden table",
-  "expectedAssetIds": ["sony-group"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=mirrorless+camera+lens&title=Special:MediaSearch&type=image",
-  "searchQuery": "mirrorless camera lens",
-  "category": "phones-laptops"
- },
- {
-  "id": "generic-mug-01",
-  "description": "Plain ceramic mug with no brand, on a kitchen counter",
-  "expectedAssetIds": [],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=plain+ceramic+mug&title=Special:MediaSearch&type=image",
-  "searchQuery": "plain ceramic mug",
-  "category": "generic-fallback"
- },
- {
-  "id": "generic-cardboard-01",
-  "description": "Blank cardboard shipping box with no labels",
-  "expectedAssetIds": [],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=blank+cardboard+box&title=Special:MediaSearch&type=image",
-  "searchQuery": "blank cardboard box",
-  "category": "generic-fallback"
- },
- {
-  "id": "generic-tools-01",
-  "description": "Hand tools laid out on a workbench, no branding visible",
-  "expectedAssetIds": ["home-depot"],
-  "license": "free (Wikimedia Commons or Unsplash; resolved at download time)",
-  "sourceUrl": "https://commons.wikimedia.org/w/index.php?search=hand+tools+workbench&title=Special:MediaSearch&type=image",
-  "searchQuery": "hand tools workbench",
-  "category": "generic-fallback"
- }
+  {
+    "id": "phone-apple-01",
+    "description": "Backs of three Apple iPhones with their logos visible.",
+    "expectedAssetIds": [
+      "apple"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iphone_back.jpg",
+    "searchQuery": "Iphone back.jpg",
+    "category": "phones-laptops",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Iphone_back.jpg",
+    "author": "Pang Kakit",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 960,
+    "height": 720,
+    "localFile": "data/eval/verified/phone-apple-01.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Iphone_back.jpg/960px-Iphone_back.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "phone-samsung-01",
+    "description": "Samsung Galaxy phone held in hand, back panel visible",
+    "expectedAssetIds": [
+      "samsung-electronics"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_%28Onyx_Black%29_-_Back.jpg",
+    "searchQuery": "Samsung Galaxy smartphone",
+    "category": "phones-laptops",
+    "status": "downloaded",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Samsung_Galaxy_%28Onyx_Black%29_-_Back.jpg",
+    "author": "Beamish4",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 767,
+    "height": 1024,
+    "localFile": "data/eval/verified/phone-samsung-01.jpg"
+  },
+  {
+    "id": "laptop-apple-01",
+    "description": "MacBook laptop open on a table with the desktop showing",
+    "expectedAssetIds": [
+      "apple"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_MacBook_Pro%2C_model_A1278-8109.jpg",
+    "searchQuery": "MacBook laptop open",
+    "category": "phones-laptops",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Apple_MacBook_Pro%2C_model_A1278-8109.jpg",
+    "author": "Raimond Spekking",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 1024,
+    "height": 684,
+    "localFile": "data/eval/verified/laptop-apple-01.jpg",
+    "status": "downloaded"
+  },
+  {
+    "id": "laptop-dell-01",
+    "description": "An open Dell Inspiron laptop.",
+    "expectedAssetIds": [
+      "dell"
+    ],
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dell_Inspiron_6400_(open).jpg",
+    "searchQuery": "Dell Inspiron 6400 (open).jpg",
+    "category": "phones-laptops",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Dell_Inspiron_6400_%28open%29.jpg",
+    "author": "Kansir",
+    "resolvedLicense": "CC BY 2.0",
+    "width": 960,
+    "height": 720,
+    "localFile": "data/eval/verified/laptop-dell-01.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Dell_Inspiron_6400_%28open%29.jpg/960px-Dell_Inspiron_6400_%28open%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "id": "console-playstation-01",
+    "description": "PlayStation 5 console and DualSense controller.",
+    "expectedAssetIds": [
+      "sony-group"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+    "searchQuery": "PlayStation 5 and DualSense.jpg",
+    "category": "games-consoles",
+    "status": "downloaded",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/PlayStation_5_and_DualSense.jpg",
+    "author": "Osh33m",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 850,
+    "height": 1024,
+    "localFile": "data/eval/verified/console-playstation-01.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/PlayStation_5_and_DualSense.jpg/960px-PlayStation_5_and_DualSense.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "console-xbox-01",
+    "description": "Xbox console with its controller resting on top",
+    "expectedAssetIds": [
+      "microsoft"
+    ],
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-One-Console-Set-wKinect.jpg",
+    "searchQuery": "Xbox console controller",
+    "category": "games-consoles",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Microsoft-Xbox-One-Console-Set-wKinect.jpg",
+    "author": "Evan-Amos",
+    "resolvedLicense": "Public domain",
+    "width": 1024,
+    "height": 672,
+    "localFile": "data/eval/verified/console-xbox-01.jpg",
+    "status": "downloaded"
+  },
+  {
+    "id": "drink-coca-cola-01",
+    "description": "Coca-Cola can with a visible label.",
+    "expectedAssetIds": [
+      "coca-cola"
+    ],
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Can_of_Coca_Cola_(26899145485).jpg",
+    "searchQuery": "Can of Coca Cola (26899145485).jpg",
+    "category": "drinks-food",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Can_of_Coca_Cola_%2826899145485%29.jpg",
+    "author": "Willis Lam",
+    "resolvedLicense": "CC BY-SA 2.0",
+    "width": 960,
+    "height": 720,
+    "status": "downloaded",
+    "localFile": "data/eval/verified/drink-coca-cola-01.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Can_of_Coca_Cola_%2826899145485%29.jpg/960px-Can_of_Coca_Cola_%2826899145485%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "id": "drink-pepsi-01",
+    "description": "Pepsi bottle on a white background",
+    "expectedAssetIds": [
+      "pepsico"
+    ],
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bottle_of_Pepsi_2024-11-29.jpg",
+    "searchQuery": "Pepsi bottle",
+    "category": "drinks-food",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/A_bottle_of_Pepsi_2024-11-29.jpg",
+    "author": "Andy Li",
+    "resolvedLicense": "CC0",
+    "width": 771,
+    "height": 1024,
+    "localFile": "data/eval/verified/drink-pepsi-01.jpg",
+    "status": "downloaded"
+  },
+  {
+    "id": "drink-starbucks-01",
+    "description": "Starbucks paper cup with the green logo facing the camera",
+    "expectedAssetIds": [
+      "starbucks"
+    ],
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starbucks_Coffee_Fukuoka_%C5%8Chori_Park_The_interior_of_the_caf%C3%A9_%C5%8Chorik%C5%8Den_Ch%C5%AB%C5%8D-ku_Fukuoka_20260804_173234.jpg",
+    "searchQuery": "Starbucks coffee cup",
+    "category": "drinks-food",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Starbucks_Coffee_Fukuoka_%C5%8Chori_Park_The_interior_of_the_caf%C3%A9_%C5%8Chorik%C5%8Den_Ch%C5%AB%C5%8D-ku_Fukuoka_20260804_173234.jpg",
+    "author": "Hirho",
+    "resolvedLicense": "CC BY 4.0",
+    "width": 768,
+    "height": 1024,
+    "localFile": "data/eval/verified/drink-starbucks-01.jpg",
+    "status": "downloaded"
+  },
+  {
+    "id": "food-mcdonalds-01",
+    "description": "McDonald's burger and fries on a tray.",
+    "expectedAssetIds": [
+      "mcdonald-s"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:McDonald%27s_fast_food_meal_tray_with_wrapped_burger,_French_fries,_soft_drink,_and_ketchup_sachets_in_India.jpg",
+    "searchQuery": "McDonald's fast food meal tray with wrapped burger, French fries, soft drink, and ketchup sachets in India.jpg",
+    "category": "drinks-food",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/McDonald%27s_fast_food_meal_tray_with_wrapped_burger%2C_French_fries%2C_soft_drink%2C_and_ketchup_sachets_in_India.jpg",
+    "author": "Dev Jadiya",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 960,
+    "height": 540,
+    "status": "downloaded",
+    "localFile": "data/eval/verified/food-mcdonalds-01.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/McDonald%27s_fast_food_meal_tray_with_wrapped_burger%2C_French_fries%2C_soft_drink%2C_and_ketchup_sachets_in_India.jpg/960px-McDonald%27s_fast_food_meal_tray_with_wrapped_burger%2C_French_fries%2C_soft_drink%2C_and_ketchup_sachets_in_India.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "food-chipotle-01",
+    "description": "Chipotle Mexican Grill storefront with a visible sign.",
+    "expectedAssetIds": [
+      "chipotle"
+    ],
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chipotle_Mexican_Grill_(48069356197).jpg",
+    "searchQuery": "Chipotle Mexican Grill (48069356197).jpg",
+    "category": "drinks-food",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Chipotle_Mexican_Grill_%2848069356197%29.jpg",
+    "author": "Tony Webster",
+    "resolvedLicense": "CC BY-SA 2.0",
+    "width": 960,
+    "height": 639,
+    "localFile": "data/eval/verified/food-chipotle-01.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Chipotle_Mexican_Grill_%2848069356197%29.jpg/960px-Chipotle_Mexican_Grill_%2848069356197%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "id": "food-donut-01",
+    "description": "Krispy Kreme Doughnuts sign outdoors.",
+    "expectedAssetIds": [
+      "krispy-kreme"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krispy_Kreme_sign.jpg",
+    "searchQuery": "Krispy Kreme sign.jpg",
+    "category": "drinks-food",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Krispy_Kreme_sign.jpg",
+    "author": "Tyler Lahti",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 768,
+    "height": 1024,
+    "localFile": "data/eval/verified/food-donut-01.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Krispy_Kreme_sign.jpg/960px-Krispy_Kreme_sign.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "car-tesla-01",
+    "description": "Tesla Model 3 parked on a street, front three-quarter view",
+    "expectedAssetIds": [
+      "tesla"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_and_Eden_Tower.jpg",
+    "searchQuery": "Tesla Model 3 car",
+    "category": "cars",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tesla_Model_3_and_Eden_Tower.jpg",
+    "author": "Ynhockey",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 1024,
+    "height": 658,
+    "localFile": "data/eval/verified/car-tesla-01.jpg",
+    "status": "downloaded"
+  },
+  {
+    "id": "car-toyota-01",
+    "description": "Front view of a Toyota Corolla sedan.",
+    "expectedAssetIds": [
+      "toyota"
+    ],
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_front_20080331.jpg",
+    "searchQuery": "Toyota Corolla front 20080331.jpg",
+    "category": "cars",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Toyota_Corolla_front_20080331.jpg",
+    "author": "Rudolf Stricker",
+    "resolvedLicense": "CC BY-SA 3.0",
+    "width": 960,
+    "height": 534,
+    "localFile": "data/eval/verified/car-toyota-01.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Toyota_Corolla_front_20080331.jpg/960px-Toyota_Corolla_front_20080331.jpg",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": "car-ford-01",
+    "description": "Front view of a Ford F-150 pickup truck.",
+    "expectedAssetIds": [
+      "ford-motor"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Ford_F-150_SuperCrew,_front_4.28.21.jpg",
+    "searchQuery": "2021 Ford F-150 SuperCrew, front 4.28.21.jpg",
+    "category": "cars",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/2021_Ford_F-150_SuperCrew%2C_front_4.28.21.jpg",
+    "author": "Kevauto",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 960,
+    "height": 552,
+    "localFile": "data/eval/verified/car-ford-01.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2021_Ford_F-150_SuperCrew%2C_front_4.28.21.jpg/960px-2021_Ford_F-150_SuperCrew%2C_front_4.28.21.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "car-nio-01",
+    "description": "A NIO ET7 electric car charging.",
+    "expectedAssetIds": [
+      "nio"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NIO_ET7_charging,_front_quarter_view.jpg",
+    "searchQuery": "NIO ET7 charging, front quarter view.jpg",
+    "category": "cars",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/NIO_ET7_charging%2C_front_quarter_view.jpg",
+    "author": "GZrex",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 960,
+    "height": 720,
+    "localFile": "data/eval/verified/car-nio-01.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/NIO_ET7_charging%2C_front_quarter_view.jpg/960px-NIO_ET7_charging%2C_front_quarter_view.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "shoe-nike-01",
+    "description": "Pair of Nike running shoes photographed from above",
+    "expectedAssetIds": [
+      "nike"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nike_Running_Shoes.jpg",
+    "searchQuery": "Nike running shoes",
+    "category": "shoes-apparel",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Nike_Running_Shoes.jpg",
+    "author": "GautamSudhanshu",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 1024,
+    "height": 472,
+    "localFile": "data/eval/verified/shoe-nike-01.jpg",
+    "status": "downloaded"
+  },
+  {
+    "id": "shoe-sneaker-01",
+    "description": "Plain white shoes, with no brand in view.",
+    "expectedAssetIds": [],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_pair_of_white_shoes.jpg",
+    "searchQuery": "A pair of white shoes.jpg",
+    "category": "shoes-apparel",
+    "status": "downloaded",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/A_pair_of_white_shoes.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/A_pair_of_white_shoes.jpg/960px-A_pair_of_white_shoes.jpg",
+    "author": "JustinLiang522",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "localFile": "data/eval/verified/shoe-sneaker-01.jpg",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "id": "apparel-leggings-01",
+    "description": "Lululemon athletic apparel storefront with a visible sign.",
+    "expectedAssetIds": [
+      "lululemon"
+    ],
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lululemon_Storefront_(48089720021).jpg",
+    "searchQuery": "Lululemon Storefront (48089720021).jpg",
+    "category": "shoes-apparel",
+    "status": "downloaded",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Lululemon_Storefront_%2848089720021%29.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lululemon_Storefront_%2848089720021%29.jpg/960px-Lululemon_Storefront_%2848089720021%29.jpg",
+    "author": "Ajay Suresh from New York, NY, USA",
+    "resolvedLicense": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "localFile": "data/eval/verified/apparel-leggings-01.jpg",
+    "width": 960,
+    "height": 600
+  },
+  {
+    "id": "apparel-jacket-01",
+    "description": "A Hoka running shoe with the Hoka mark visible.",
+    "expectedAssetIds": [
+      "deckers-outdoor"
+    ],
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoka_Running_Shoe.jpg",
+    "searchQuery": "Hoka Running Shoe.jpg",
+    "category": "shoes-apparel",
+    "status": "downloaded",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Hoka_Running_Shoe.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Hoka_Running_Shoe.jpg/960px-Hoka_Running_Shoe.jpg",
+    "author": "Mimimccraney",
+    "resolvedLicense": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localFile": "data/eval/verified/apparel-jacket-01.jpg",
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "id": "payment-card-01",
+    "description": "Visa acceptance sticker from a shop.",
+    "expectedAssetIds": [
+      "visa"
+    ],
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Israeli_Visa_Acceptance_Sticker.jpg",
+    "searchQuery": "Old Israeli Visa Acceptance Sticker.jpg",
+    "category": "payment-cards",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Old_Israeli_Visa_Acceptance_Sticker.jpg",
+    "author": "User:Matan2001",
+    "resolvedLicense": "CC BY-SA 3.0",
+    "width": 960,
+    "height": 756,
+    "localFile": "data/eval/verified/payment-card-01.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Old_Israeli_Visa_Acceptance_Sticker.jpg/960px-Old_Israeli_Visa_Acceptance_Sticker.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "id": "payment-card-02",
+    "description": "Payment acceptance sign with Visa and Mastercard logos.",
+    "expectedAssetIds": [
+      "mastercard",
+      "visa"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_%E8%A7%80%E5%A1%98_Kwun_Tong_%E6%88%90%E6%A5%AD%E8%A1%97_Shing_Yip_Street_%E6%9D%B1%E5%BB%A3%E5%A0%B4_EPlaza_November_2018_IX2_Visa_Alipay_MasterCard_Payment_stickers.jpg",
+    "searchQuery": "HK ?? Kwun Tong ??? Shing Yip Street ??? EPlaza November 2018 IX2 Visa Alipay MasterCard Payment stickers.jpg",
+    "category": "payment-cards",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/HK_%E8%A7%80%E5%A1%98_Kwun_Tong_%E6%88%90%E6%A5%AD%E8%A1%97_Shing_Yip_Street_%E6%9D%B1%E5%BB%A3%E5%A0%B4_EPlaza_November_2018_IX2_Visa_Alipay_MasterCard_Payment_stickers.jpg",
+    "author": "Wingz Limarrdo",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 683,
+    "height": 1024,
+    "localFile": "data/eval/verified/payment-card-02.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/HK_%E8%A7%80%E5%A1%98_Kwun_Tong_%E6%88%90%E6%A5%AD%E8%A1%97_Shing_Yip_Street_%E6%9D%B1%E5%BB%A3%E5%A0%B4_EPlaza_November_2018_IX2_Visa_Alipay_MasterCard_Payment_stickers.jpg/960px-HK_%E8%A7%80%E5%A1%98_Kwun_Tong_%E6%88%90%E6%A5%AD%E8%A1%97_Shing_Yip_Street_%E6%9D%B1%E5%BB%A3%E5%A0%B4_EPlaza_November_2018_IX2_Visa_Alipay_MasterCard_Payment_stickers.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "jewelry-gold-01",
+    "description": "Gold chain necklace on a dark velvet display",
+    "expectedAssetIds": [
+      "gold"
+    ],
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_chain_with_gemstones_and_enamel%2C_late_16th_century%2C_The_Royal_Armoury%2C_Sweden.jpg",
+    "searchQuery": "gold chain necklace",
+    "category": "jewelry",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Gold_chain_with_gemstones_and_enamel%2C_late_16th_century%2C_The_Royal_Armoury%2C_Sweden.jpg",
+    "author": "Unknown authorUnknown author",
+    "resolvedLicense": "Public domain",
+    "width": 768,
+    "height": 1024,
+    "localFile": "data/eval/verified/jewelry-gold-01.jpg",
+    "status": "downloaded"
+  },
+  {
+    "id": "jewelry-gold-bar-01",
+    "description": "Small gold bullion bar photographed flat",
+    "expectedAssetIds": [
+      "gold"
+    ],
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bullion_Gold_bar_at_Swiss_Money_Museum_%28Ank_Kumar%2C_Infosys%29.jpg",
+    "searchQuery": "gold bar bullion",
+    "category": "jewelry",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Bullion_Gold_bar_at_Swiss_Money_Museum_%28Ank_Kumar%2C_Infosys%29.jpg",
+    "author": "Ank Kumar",
+    "resolvedLicense": "CC BY-SA 4.0",
+    "width": 1024,
+    "height": 682,
+    "localFile": "data/eval/verified/jewelry-gold-bar-01.jpg",
+    "status": "downloaded"
+  },
+  {
+    "id": "jewelry-silver-01",
+    "description": "Silver rings arranged on a jewellery tray",
+    "expectedAssetIds": [
+      "silver"
+    ],
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_rings_on_licorice_candy_rolls_by_ASQ.jpg",
+    "searchQuery": "silver rings jewellery",
+    "category": "jewelry",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Silver_rings_on_licorice_candy_rolls_by_ASQ.jpg",
+    "author": "W.carter",
+    "resolvedLicense": "CC BY 4.0",
+    "width": 1024,
+    "height": 769,
+    "localFile": "data/eval/verified/jewelry-silver-01.jpg",
+    "status": "downloaded"
+  },
+  {
+    "id": "gadget-headphones-01",
+    "description": "Over-ear noise-cancelling headphones on a stand",
+    "expectedAssetIds": [],
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones_with_Carry_Case.jpg",
+    "searchQuery": "over-ear headphones",
+    "category": "phones-laptops",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones_with_Carry_Case.jpg",
+    "author": "Florian Fuchs",
+    "resolvedLicense": "CC BY-SA 3.0",
+    "width": 1024,
+    "height": 768,
+    "localFile": "data/eval/verified/gadget-headphones-01.jpg",
+    "status": "downloaded"
+  },
+  {
+    "id": "gadget-camera-01",
+    "description": "Sony Alpha mirrorless camera with a lens attached.",
+    "expectedAssetIds": [
+      "sony-group"
+    ],
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sony_a6000_with_Sony_16-50mm_lens.jpg",
+    "searchQuery": "Sony a6000 with Sony 16-50mm lens.jpg",
+    "category": "phones-laptops",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Sony_a6000_with_Sony_16-50mm_lens.jpg",
+    "author": "Akairom",
+    "resolvedLicense": "CC0",
+    "width": 960,
+    "height": 731,
+    "localFile": "data/eval/verified/gadget-camera-01.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Sony_a6000_with_Sony_16-50mm_lens.jpg/960px-Sony_a6000_with_Sony_16-50mm_lens.jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": "generic-mug-01",
+    "description": "Unbranded white ceramic cup on a surface.",
+    "expectedAssetIds": [],
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Ceramic_Cup_(28217866307).jpg",
+    "searchQuery": "White Ceramic Cup (28217866307).jpg",
+    "category": "generic-fallback",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/White_Ceramic_Cup_%2828217866307%29.jpg",
+    "author": "Saif Selim",
+    "resolvedLicense": "CC0",
+    "width": 960,
+    "height": 740,
+    "localFile": "data/eval/verified/generic-mug-01.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/White_Ceramic_Cup_%2828217866307%29.jpg/960px-White_Ceramic_Cup_%2828217866307%29.jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": "generic-cardboard-01",
+    "description": "Blank cardboard shipping box with no labels",
+    "expectedAssetIds": [],
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Overview_of_Moving_Companies_and_Their_Use_of_Moving_Boxes.jpg",
+    "searchQuery": "blank cardboard box",
+    "category": "generic-fallback",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/An_Overview_of_Moving_Companies_and_Their_Use_of_Moving_Boxes.jpg",
+    "author": "brownpau",
+    "resolvedLicense": "CC BY 2.0",
+    "width": 1024,
+    "height": 768,
+    "localFile": "data/eval/verified/generic-cardboard-01.jpg",
+    "status": "downloaded"
+  },
+  {
+    "id": "generic-tools-01",
+    "description": "Entrance of a Home Depot store with its orange sign.",
+    "expectedAssetIds": [
+      "home-depot"
+    ],
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Home_Depot_entrance_(14300302234).jpg",
+    "searchQuery": "The Home Depot entrance (14300302234).jpg",
+    "category": "generic-fallback",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/The_Home_Depot_entrance_%2814300302234%29.jpg",
+    "author": "Willis Lam",
+    "resolvedLicense": "CC BY-SA 2.0",
+    "width": 960,
+    "height": 720,
+    "localFile": "data/eval/verified/generic-tools-01.jpg",
+    "status": "downloaded",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/The_Home_Depot_entrance_%2814300302234%29.jpg/960px-The_Home_Depot_entrance_%2814300302234%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  }
 ]

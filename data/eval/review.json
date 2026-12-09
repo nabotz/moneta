@@ -1,0 +1,122 @@
+{
+  "phone-apple-01": {
+    "sha256": "0f8ab7151294655b101033448ebbec44d21778623b5036dc0ea4fbeeac5b3e3d",
+    "scene": "Backs of three Apple iPhones with their logos visible."
+  },
+  "phone-samsung-01": {
+    "sha256": "b9ea33fa220fa881f2653808ad6b6d3a46747ba735323e14eabef098654de97d",
+    "scene": "Samsung Galaxy phone held in hand, back panel visible"
+  },
+  "laptop-apple-01": {
+    "sha256": "b326370a318cc13953b87152ae0be586dcfbbaf3ea8c96d3e31102cc33984cb4",
+    "scene": "MacBook laptop open on a table with the desktop showing"
+  },
+  "laptop-dell-01": {
+    "sha256": "04005e1ee5ed8bb586571640512c27f77f363d6e6c73da00c62eff5a80830de0",
+    "scene": "An open Dell Inspiron laptop."
+  },
+  "console-playstation-01": {
+    "sha256": "f05f449885811a648d53081f122779813221757e6637a125c2403660e845b1a8",
+    "scene": "PlayStation 5 console and DualSense controller."
+  },
+  "console-xbox-01": {
+    "sha256": "26733febeccc37b4ef8592b41e1b6502a3bf1b240390109131137c38852d6bfb",
+    "scene": "Xbox console with its controller resting on top"
+  },
+  "drink-coca-cola-01": {
+    "sha256": "fee7fea23da7a9d59690ea49d9bb08b4646391c67231e6441175d3ad09949a21",
+    "scene": "Coca-Cola can with a visible label."
+  },
+  "drink-pepsi-01": {
+    "sha256": "2f0036055f8569932b11a30917884ac80a0f53ba7c711947f9e07cccab1dfcb3",
+    "scene": "Pepsi bottle on a white background"
+  },
+  "drink-starbucks-01": {
+    "sha256": "96924d5754dccc7878d416465c8346a8bae222bbaacc9708347f04c321675031",
+    "scene": "Starbucks paper cup with the green logo facing the camera"
+  },
+  "food-mcdonalds-01": {
+    "sha256": "485a9bec15c4ca27bdb527c33f2539a9ba84ddff9f2740c41d80b2e648343d34",
+    "scene": "McDonald's burger and fries on a tray."
+  },
+  "food-chipotle-01": {
+    "sha256": "e516cdda49d2833b1da7d200a98eb9b13927d2cb7c697804a2033e12e8872c80",
+    "scene": "Chipotle Mexican Grill storefront with a visible sign."
+  },
+  "food-donut-01": {
+    "sha256": "9dccf60ced4a80696ac5f2de90cfb84b9d3e2453faa1b754b48ed16018f40695",
+    "scene": "Krispy Kreme Doughnuts sign outdoors."
+  },
+  "car-tesla-01": {
+    "sha256": "c9dadd006a7cb75c17060d95226c527e276ab8eecca893ef56c0455ffef89619",
+    "scene": "Tesla Model 3 parked on a street, front three-quarter view"
+  },
+  "car-toyota-01": {
+    "sha256": "5335feea231cb75bac8f8d2333f371545ad57fc07f3a2eb8a8ba8d93f3d68b1b",
+    "scene": "Front view of a Toyota Corolla sedan."
+  },
+  "car-ford-01": {
+    "sha256": "4d4df730b1652a0fc83cca59b76597d402779978ddc47d78e6b94ebf316b2d46",
+    "scene": "Front view of a Ford F-150 pickup truck."
+  },
+  "car-nio-01": {
+    "sha256": "e8c94c2d5516fd084dd610a7d224aa0713d3ac9bb047f7a0bfa0fb3180dc9f6c",
+    "scene": "A NIO ET7 electric car charging."
+  },
+  "shoe-nike-01": {
+    "sha256": "d7a38a9ef8a1cfcd5563f8ba1d1f6e48f7d1b7f70bac72fdc75314a154c05e34",
+    "scene": "Pair of Nike running shoes photographed from above"
+  },
+  "shoe-sneaker-01": {
+    "sha256": "6c3bf4e0e3500c3f98fd2096224c43f00ead63a83f7c8a6a2126f5e684b83a88",
+    "scene": "Plain white shoes, with no brand in view."
+  },
+  "apparel-leggings-01": {
+    "sha256": "80346e8474b9b764fc72a3f0697c65b16912ea015b80b30183fdbbc6efcdfa5a",
+    "scene": "Lululemon athletic apparel storefront with a visible sign."
+  },
+  "apparel-jacket-01": {
+    "sha256": "a93db4a0f834a1219c1858db54410d78226387a80e64de74237f302b696a7d1e",
+    "scene": "A Hoka running shoe with the Hoka mark visible."
+  },
+  "payment-card-01": {
+    "sha256": "d2357050d2194fa3cb5d7806607564c52bb2731c27d60cfb3fb995d1472df15a",
+    "scene": "Visa acceptance sticker from a shop."
+  },
+  "payment-card-02": {
+    "sha256": "dbc28e6cdcf1fef8fa89536332c945fccb12857d4d097d26ae69d14b22e2cc7b",
+    "scene": "Payment acceptance sign with Visa and Mastercard logos."
+  },
+  "jewelry-gold-01": {
+    "sha256": "3242972d21ba56a207137016486c6c67efa01184ae1c796b4a13fe61d5195db1",
+    "scene": "Gold chain necklace on a dark velvet display"
+  },
+  "jewelry-gold-bar-01": {
+    "sha256": "7ecd623c457d32e04304e0a8bd5f45e58e3538ca514b693c39a252b423cab26a",
+    "scene": "Small gold bullion bar photographed flat"
+  },
+  "jewelry-silver-01": {
+    "sha256": "a3b5e4ac1c1dde578e9970702b1a42b04792cb5433b1689a2cc4907e418b7aa3",
+    "scene": "Silver rings arranged on a jewellery tray"
+  },
+  "gadget-headphones-01": {
+    "sha256": "9b458fcefdb9443b42ac565fea6ed0e65d4c2fad22fdc5bb73033f05a204af02",
+    "scene": "Over-ear noise-cancelling headphones on a stand"
+  },
+  "gadget-camera-01": {
+    "sha256": "14663f138a00bb2bb0f313a0569211bf5bf18dc660f821ff163fe6883aaaa3f4",
+    "scene": "Sony Alpha mirrorless camera with a lens attached."
+  },
+  "generic-mug-01": {
+    "sha256": "71f276d9ab647b007bbce2e1593ba87f3a68d8181f0d00cea7e8a1cda3f379df",
+    "scene": "Unbranded white ceramic cup on a surface."
+  },
+  "generic-cardboard-01": {
+    "sha256": "4f6a45ba66af4fde1bf7775a423c49652edce7bb23fcf94531cd263a44fcdbc0",
+    "scene": "Blank cardboard shipping box with no labels"
+  },
+  "generic-tools-01": {
+    "sha256": "dd081adaf7143299a3be1a683d4783d285baf9290b86614c116460ebe19efa21",
+    "scene": "Entrance of a Home Depot store with its orange sign."
+  }
+}
