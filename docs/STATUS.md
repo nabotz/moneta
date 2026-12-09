@@ -30,6 +30,10 @@ T3 merge verification passed 129 Vitest tests and the proxy and eval runner type
 
 The owner requested a pause on December 10. Pi's T5 release-sample review `ctx_5d1fb80d1719` is complete and passed. Fix `6f1a313` is on `main` through merge `be49b41`. Claude already signed the owner-approved replacement build from `de3a51e`. The verified universal APK and optional arm64-v8a APK are in `release-artifacts/de3a51e/`. Any additional signed build waits for owner approval through Claude. [Build and device evidence](evidence/T12/README.md#replacement-apks-december-10)
 
+Claude backed up both replacement APKs outside the repository in `%USERPROFILE%\moneta-release\de3a51e\`. The backup file hashes match the verified release artifacts.
+
+Cancelled the two stale Orca tasks blocked by the 8 December shutdown. The Jar UI task `task_0d8e3bc30304` was replaced by `task_e333d95101f8` (commit `439ab76`), and the logic review `task_59f35f057a1b` was replaced by `task_98ba069aa93e`. Both replacement tasks completed. T7 merged at `c87bf23`.
+
 - Time a clean install of the universal APK through live bundled-photo recognition, one MWA Demo signature and the first $5 Jar holding. Target about 60 seconds. The saved example has separate timing evidence.
 - Check MWA identity and Demo signing in Phantom or Solflare on Seeker or another compatible Android phone. The optional 54.4 MB arm64-v8a APK is ready for the device check.
 - For video day, the Worker allows 30 live scans per UTC day per installation and IP address, including scans of the bundled sample. Reserve quota for recording, schedule the live take after 00:00 UTC (07:00 WIB), and keep the labeled saved example available if the live scan fails.

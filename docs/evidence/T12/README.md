@@ -49,7 +49,7 @@ Pi passed the source fix `6f1a313` in `ctx_5d1fb80d1719`. It merged at `be49b41`
 
 ## Replacement APKs, December 10
 
-Claude built and signed both variants on the owner's machine from `de3a51e0602e8061541487e0c24c251e440ebaf2`. The coordinator verified the package, ABI set, one signer and 16 KiB ZIP alignment for each file. The local archive is `release-artifacts/de3a51e/`.
+Claude built and signed both variants on the owner's machine from `de3a51e0602e8061541487e0c24c251e440ebaf2`. The coordinator verified the package, ABI set, one signer and 16 KiB ZIP alignment for each file. The local archive is `release-artifacts/de3a51e/`. Claude also backed up both APKs outside the repository under `%USERPROFILE%\moneta-release\de3a51e\`. Both backup hashes match the table below.
 
 | APK                            | Intended device                                                |       Bytes | File SHA-256                                                       |
 | ------------------------------ | -------------------------------------------------------------- | ----------: | ------------------------------------------------------------------ |
