@@ -79,9 +79,9 @@ Both must return `200`. `/health` answers `{"ok":true,"version":"0.1.0","contrac
 
 The Gradle init script selects the Moneta release signing configuration for the generated Android app. Set up the external credentials in [Phase D](#phase-d-create-and-back-up-the-release-key) before building.
 
-From the release worktree root, run the installed Expo CLI to generate Android files without installing packages.
+Before running `expo prebuild`, archive any signed APKs still in `apps/mobile/android` to the git-ignored `release-artifacts/<commit>/` directory. Use the commit that produced each APK and verify the archived file's SHA-256 against the release evidence. Prebuild can recreate the entire Android directory and delete APKs left there.
 
-Keep verified APKs in `release-artifacts/<commit>/` before running prebuild. Expo can recreate `apps/mobile/android` and remove artifacts stored there. Preserve the hash beside each build in the release evidence.
+From the release worktree root, run the installed Expo CLI to generate Android files without installing packages.
 
 ```powershell
 cd apps\mobile
