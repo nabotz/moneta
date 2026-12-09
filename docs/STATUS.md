@@ -17,6 +17,9 @@ The [Seeker win plan](WIN_PLAN.md) now sets delivery priorities. Phase 4 include
 | T6 Buy + Demo mode | Codex → Pi review | ✅ **merged** after Pi review passed at `2aaa7ee`. | nabotz/t6-buy-demo | [Android](evidence/T6/fee-free-demo.md) shows a $5 Demo message from a fresh wallet and the receipt persisting after restart. [Review](evidence/T6/review.md) records 139 passing tests on the combined T3 and T6 candidate. | Positive Seeker identity, signed APK timing, and a compatible wallet beyond Fake Wallet remain to be checked. The video trade requires separate owner approval of the exact trade. |
 | T7 Jar weekly save | Codex logic + Pi UI | ✅ **merged** after Pi re-review passed at `88c385b` and closed the three blockers. | nabotz/t7-jar-integration | [Android and review](evidence/T7/integration/README.md). First $5 holding before setup, same weekly save after a decline and restart, one $5 credit on confirmation, and zero reminders after disconnect. All 218 combined tests passed. | Positive SKR and weekly delivery at the scheduled time still need evidence. |
 | T8 Explore and ETF detail | Pi → Codex review | ✅ **core merged** after review of `4be9dd7` and `ddad625`. The optional basket stays on the task branch at `d3a165a`. | nabotz/t8-explore-etf, nabotz/phase2a-android | [Android and core integration](evidence/T8/core-integration.md). Buy NVDA opens T6's $5 Demo review. All 165 combined tests passed, including 26 for Explore. | Offline, leveraged and missing-profile Android coverage still awaits live data or a permitted mock setup. |
+| T3 live Scan reliability | Codex → Pi review | Worker retry, deadline and Workers AI fallback dispatched in `ctx_d4a659673a35`. | nabotz/t3-live-fallback | The task will measure the 30 verified JPEGs and retain the 29-photo frozen scoring set. [Baseline](evidence/T3/worker.md) | No fallback deployed yet. Live controlled evaluation and cross-review pending. |
+| T9 clean live judge path | Codex → Pi review | Baseline Android run dispatched in `ctx_1584299070f2`. Uses the existing dev client and Fake Wallet. | T5 native-build worktree, separate T9 branch | Live sample, first $5 Demo receipt and Jar with an unused test wallet are in scope. [Fixture baseline](evidence/T5/judge-path.md) | Confirm live app configuration, then repeat after Worker fallback deployment. Signed APK timing is a separate check. |
+| T12 release documentation and kit | Pi → Codex review | Drafting dispatched in `ctx_03c0e5e5a72a`. | nabotz/t12-release-docs | README sections, APK build and signing steps, and dApp Store kit checklist. [Win plan](WIN_PLAN.md) | Keystore decision and clean release APK installation approval requested via Claude. Publication follows G3. |
 
 T3 merge verification passed 129 Vitest tests and the proxy and eval runner typechecks. The inventory passed for all 30 JPEGs. Wrangler dry-run compiled the Worker with the catalog, ETF profiles, aliases and themes embedded by the configured build hook. [T3 review](evidence/T3/review.md)
 
@@ -24,9 +27,9 @@ T3 merge verification passed 129 Vitest tests and the proxy and eval runner type
 
 T5 and Phase 2a are on `main`. T5 connects the camera, gallery and bundled sample to T3 Scan, T8 Explore detail and the $5 T6 Demo review. T9–T12 cover integration, security review, release and submission.
 
-1. Recheck Worker scan latency with live quotes when Gemini is responding consistently.
-2. Run T9 with a clean zero-balance wallet and verify the integrated live scan, saved sample and photo-to-Jar path. Time the signed release APK once it is available.
-3. Finish the three T8 Android data-state checks once live data or a permitted mock is available. Keep the feature freeze at the end of December 13 and the release kit in Phase 4.
+1. Review the bounded Gemini retry and Workers AI fallback, then evaluate the frozen photos and verify live quotes before rollout completion.
+2. Run T9 with a clean zero-balance wallet and verify live scan through the photo-to-Jar path. Time the signed release APK once it is available.
+3. Review the release documentation and kit. Finish the remaining T8 Android data-state checks before the December 13 feature freeze.
 
 The T8 evidence records an `npm install` in its worktree without recorded owner approval. The coordinator's integration checks reused the existing installed dependencies. Automatic execution review blocked launching Expo with the custom local QA proxy URL and gave no further reason.
 
