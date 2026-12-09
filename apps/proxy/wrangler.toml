@@ -20,6 +20,7 @@ ENVIRONMENT = "production"
 VISION_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai"
 VISION_MODEL = "gemini-3.1-flash-lite"
 # ANDROID_RELEASE_CERT_SHA256 is the public Android signing certificate fingerprint used by Digital Asset Links.
+ANDROID_RELEASE_CERT_SHA256 = "FA:40:EF:F8:96:4B:8B:54:27:94:D0:D7:39:C2:E3:ED:96:C0:C7:97:65:41:F9:C1:EA:82:2F:C9:93:EE:C6:36"
 
 [ai]
 binding = "AI"
