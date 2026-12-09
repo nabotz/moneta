@@ -15,4 +15,4 @@ The check used a temporary screen that called the production reminder manager an
 
 The one-off notification used the same channel, text, and feature marker as the weekly reminder. The test confirmed the registered weekly schedule and tap behavior. Weekly delivery at the selected local time remains subject to Android's best-effort scheduling.
 
-The coordinator removed the temporary screen and navigation wiring and restored the test notification permission to its initial state. The integrated Jar editor, Save now flow, and recap still need Android verification.
+The coordinator removed the temporary screen and navigation wiring and restored the test notification permission to its initial state. The follow-up integration tested the Jar editor and Save now flow. [Integrated Jar checks](integration/README.md)

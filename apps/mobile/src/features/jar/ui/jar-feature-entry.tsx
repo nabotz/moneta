@@ -1,78 +1,52 @@
 import { useMobileWallet } from '@wallet-ui/react-native-kit'
+import { useLocalSearchParams, useRouter } from 'expo-router'
 import { Button } from 'heroui-native/button'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Text, View } from 'react-native'
 
-import { isMockApi } from '@/features/api/data-access/moneta-api'
-import { useWalletSummary } from '@/features/api/data-access/use-moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
+import { isMockApi } from '@/features/api/data-access/moneta-api'
+import { useBuyLedger } from '@/features/buy/data-access/buy-receipts'
+import { modeForCluster } from '@/features/buy/util/buy-values'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
-import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
 import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
 import { ToolsFeatureSignAndSendTransaction } from '@/features/tools/tools-feature-sign-and-send-transaction'
 import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-button'
 import { WalletFeatureAccount } from '@/features/wallet/wallet-feature-account'
 import { typography } from '@/theme/typography'
 
-const usd = new Intl.NumberFormat('en-US', { currency: 'USD', style: 'currency' })
-const tokenAmount = new Intl.NumberFormat('en-US', { maximumFractionDigits: 12 })
+import { jarReminderManager } from '../data-access/expo-jar-reminders'
+import { useJar } from '../data-access/use-jar'
+import type { JarMode, JarPlan } from '../util/jar-plan'
+import { JarUiAccountHeading } from './jar-ui-account'
+import { JarPlanPanel } from './jar-plan-panel'
+import { holdingsView, nextSaveView, recapView } from './jar-ui-live-model'
 
 export function JarFeatureEntry() {
   const wallet = useMobileWallet()
   const { client, cluster } = useAppCluster()
   const { account, connect, disconnect, getTransactionSigner } = wallet
-  const holdings = useWalletSummary(account?.address ?? '')
+  const mode = modeForCluster(cluster.id)
+  const activeWallet = mode ? account?.address : undefined
+  const previousWallet = useRef(activeWallet)
+
+  useEffect(() => {
+    if (previousWallet.current && !activeWallet) void jarReminderManager.sync(null)
+    previousWallet.current = activeWallet
+  }, [activeWallet])
 
   return (
     <ShellUiPage contentContainerClassName="py-4">
       {account ? (
         <>
-          {isMockApi ? (
-            <Text className="text-muted" style={typography.caption}>
-              Sample holdings
+          <JarUiAccountHeading address={account.address} />
+          {mode ? (
+            <ConnectedJar key={mode + ':' + account.address} mode={mode} walletAddress={account.address} />
+          ) : (
+            <Text className="text-muted" style={typography.body}>
+              Choose Mainnet or Demo in Settings to use your Jar.
             </Text>
-          ) : null}
-          {holdings.isPending ? <ShellUiListSkeleton label="Loading holdings" showTotal /> : null}
-          {holdings.isError ? (
-            <View className="gap-2">
-              <Text className="text-foreground" style={typography.body}>
-                {holdings.error.message}
-              </Text>
-              <Button className="min-h-12 rounded-xl" variant="outline" onPress={() => void holdings.refetch()}>
-                Retry
-              </Button>
-            </View>
-          ) : null}
-          {holdings.data ? (
-            <View className="gap-3">
-              <Text className="text-muted" style={typography.label}>
-                Total value
-              </Text>
-              <Text className="text-foreground" style={[typography.hero, typography.amount]}>
-                {usd.format(holdings.data.data.totalUsd)}
-              </Text>
-              {holdings.data.data.holdings.length === 0 ? (
-                <Text className="text-muted" style={typography.body}>
-                  No holdings yet.
-                </Text>
-              ) : null}
-              <View>
-                {holdings.data.data.holdings.map((holding) => (
-                  <View
-                    key={holding.mint}
-                    className="flex-row flex-wrap justify-between gap-x-3 border-b border-border py-3"
-                  >
-                    <Text className="text-foreground" style={[typography.body, typography.amount]}>
-                      {tokenAmount.format(holding.amount)} {holding.symbol}
-                    </Text>
-                    <Text className="text-foreground" style={[typography.strong, typography.amount]}>
-                      {usd.format(holding.valueUsd)}
-                    </Text>
-                  </View>
-                ))}
-              </View>
-              <Attribution />
-            </View>
-          ) : null}
+          )}
           <WalletFeatureAccount account={account} disconnect={disconnect} />
           {cluster.id === 'solana:devnet' ? (
             <ToolsFeatureSignAndSendTransaction
@@ -85,15 +59,120 @@ export function JarFeatureEntry() {
           ) : null}
         </>
       ) : (
-        <>
-          <Text className="text-foreground" style={typography.body}>
-            Connect a wallet to view your holdings.
+        <View className="gap-2">
+          <Text className="text-foreground" style={typography.title}>
+            Your Jar
+          </Text>
+          <Text className="text-muted" style={typography.body}>
+            Connect a wallet to set up a weekly saving plan and see your holdings.
           </Text>
           <WalletUiConnectButton connect={connect} size="lg">
             Connect wallet
           </WalletUiConnectButton>
-        </>
+          <Attribution />
+        </View>
       )}
     </ShellUiPage>
+  )
+}
+
+function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: string }) {
+  const router = useRouter()
+  const { targets } = useLocalSearchParams<{ targets?: string | string[] }>()
+  const ledger = useBuyLedger(walletAddress, mode)
+  const jar = useJar({
+    mode,
+    walletAddress,
+    receipts: ledger.receipts,
+    pendingOccurrenceId: ledger.pending?.jarOccurrenceId,
+    proposedTargets: targets,
+  })
+  const [draft, setDraft] = useState<{ plan: JarPlan; source: 'editor' | 'basket' } | null>(null)
+  const [commitError, setCommitError] = useState(false)
+  const [dismissedProposal, setDismissedProposal] = useState<string | string[] | undefined>()
+  const catalog = useMemo(
+    () =>
+      jar.catalog.map((item) => ({
+        assetId: item.id,
+        symbol: item.symbol,
+        name: item.name,
+        buyable: Boolean(item.solana?.buyable),
+        leveraged: Boolean(item.leveraged),
+      })),
+    [jar.catalog],
+  )
+  const catalogState =
+    jar.catalogStatus === 'stale-catalog' ? 'stale' : jar.catalogStatus === 'sample-data' ? 'ready' : jar.catalogStatus
+  const mixHoldings = holdingsView(jar.valuation)
+  const holdings = jar.demoPortfolio ? holdingsView(jar.demoPortfolio) : mixHoldings
+  const proposal = dismissedProposal === targets ? null : jar.basketProposal
+
+  function commit(next: JarPlan) {
+    const result = jar.commitPlan(next)
+    setCommitError(!result.ok)
+    if (result.ok) {
+      setDraft(null)
+      setDismissedProposal(targets)
+    }
+  }
+
+  return (
+    <>
+      {proposal?.ok && !draft ? (
+        <Button
+          className="min-h-12 rounded-xl"
+          onPress={() => setDraft({ plan: { ...jar.plan, targets: proposal.value }, source: 'basket' })}
+          variant="outline"
+        >
+          Review suggested mix
+        </Button>
+      ) : null}
+      {proposal && !proposal.ok ? (
+        <Text className="text-muted" style={typography.body}>
+          This suggested mix could not be opened. You can still edit your plan.
+        </Text>
+      ) : null}
+      {commitError ? (
+        <Text accessibilityRole="alert" className="text-down" style={typography.body}>
+          This plan could not be saved. Check the settings or refresh the catalog.
+        </Text>
+      ) : null}
+      <JarPlanPanel
+        catalog={catalog}
+        catalogState={catalogState}
+        draft={draft?.plan ?? null}
+        draftSource={draft?.source}
+        holdings={holdings}
+        isSimulated={mode === 'demo'}
+        mixHoldings={mixHoldings}
+        nextSave={nextSaveView(jar.nextSave, catalog)}
+        onCancelEdit={() => {
+          if (draft?.source === 'basket') setDismissedProposal(targets)
+          setDraft(null)
+          setCommitError(false)
+        }}
+        onCommit={commit}
+        onDraftChange={(plan) => {
+          if (draft) setDraft({ ...draft, plan })
+          setCommitError(false)
+        }}
+        onEdit={() => setDraft({ plan: jar.plan, source: 'editor' })}
+        onRequestReminderPermission={jar.requestReminderPermission}
+        onRetry={() => void jar.retry()}
+        onReviewBuy={() => {
+          const route = jar.reviewBuy()
+          if (route) router.push(route)
+          else void jar.retry()
+        }}
+        plan={jar.plan}
+        recap={recapView(jar.recap, catalog)}
+        reminder={{ state: jar.reminderStatus }}
+      />
+      {isMockApi && mode === 'mainnet' ? (
+        <Text className="text-muted" style={typography.caption}>
+          Mainnet holdings require live market data.
+        </Text>
+      ) : null}
+    </>
   )
 }
