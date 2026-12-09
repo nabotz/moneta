@@ -17,3 +17,11 @@ With the owner's authorization, Claude set the `COINGECKO_API_KEY` and `VISION_A
 | PlayStation console | 502 | 761 ms |
 
 The follow-up Apple request returned 502 with `retryable: true`. The approved local runtime check with the same image, model and payload received HTTP 200 from Gemini in 5,001 ms and returned one company. The active Worker version lists both key bindings and both vision settings. These checks isolate the failure to the deployed vision call. Its upstream status is still unknown. [Local evaluation](eval.md)
+
+## Redirect fix and production retest
+
+The reviewed diagnostic in `eaa8ed4` reported `kind: upstream` with no upstream status on the first deploy. Claude traced this to `redirect: 'error'` in the Worker fetch call and replaced it with `'manual'` in `0b15c6e`. Claude reported one Tesla scan at HTTP 200 in 3.6 s with a current quote on deployment `10a7b505`. The request ran from the Singapore colo.
+
+Pi passed the cross-provider review in `ctx_b8640797160b`. The host stays pinned. A redirect response fails before a request can reach its destination with the key or photo. The coordinator added a mocked 302 regression that asserts one call and the manual redirect setting.
+
+In the coordinator's later five-photo retest, `/health` and `/catalog` still returned 200 with 1,092 assets and 52 prices. All five scans returned 502 in 4.42–8.80 s. Further traced calls identified one Gemini 503 and two 12-second vision timeouts. The redirect fix allows a live upstream response. Successful latency across a fresh sample still depends on upstream availability.

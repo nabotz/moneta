@@ -43,6 +43,17 @@ describe('Gemini scan client', () => {
     expect(payload.messages[1].content[0].image_url.url).toBe(`data:image/jpeg;base64,${imageBase64}`);
   });
 
+  it('rejects a Gemini redirect without resending the photo or key', async () => {
+    const fetchImpl = vi.fn<typeof fetch>().mockResolvedValue(Response.redirect('https://example.invalid/', 302));
+
+    await expect(analyzePhoto(imageBase64, env, { fetchImpl })).rejects.toMatchObject({
+      kind: 'upstream',
+      upstreamStatus: 302,
+    });
+    expect(fetchImpl).toHaveBeenCalledTimes(1);
+    expect(fetchImpl.mock.calls[0][1]?.redirect).toBe('manual');
+  });
+
   it('retries with prompt-only JSON if Gemini rejects the response format', async () => {
     const fetchImpl = vi
       .fn<typeof fetch>()
