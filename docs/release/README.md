@@ -40,8 +40,8 @@ Verified read-only on 9 December 2026:
 
 Still open, in priority order:
 
-1. Have Claude build the reviewed bundled-photo fix after owner confirmation, then repeat clean-device timing with live recognition. A clean reinstall of the first signed APK reached the $5 holding in 35.94 seconds via the saved result. [Phase F evidence](../evidence/T12/README.md)
-2. The first APK verified in Fake Wallet. Check the identity and Demo signature on a Seeker with a compatible production wallet.
+1. Repeat clean-device timing with live recognition after the scan quota resets. Both replacement APKs have been signed and verified. The universal build reached the live Worker with the bundled photo and displayed the photo in the saved result. [Phase F evidence](../evidence/T12/README.md#replacement-apks-december-10)
+2. The replacement universal APK verified in Fake Wallet. Check the identity and Demo signature on a Seeker using the arm64-v8a APK and a compatible production wallet.
 3. The owner keeps the release key. Retain its secure backup for future updates.
 4. Publisher website, terms of service page, hosting for the privacy policy, and a support email. The privacy policy text is drafted but its public page is unpublished.
 5. Icon and screenshot exports in store dimensions.

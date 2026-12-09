@@ -81,6 +81,8 @@ The Gradle init script selects the Moneta release signing configuration for the 
 
 From the release worktree root, run the installed Expo CLI to generate Android files without installing packages.
 
+Keep verified APKs in `release-artifacts/<commit>/` before running prebuild. Expo can recreate `apps/mobile/android` and remove artifacts stored there. Preserve the hash beside each build in the release evidence.
+
 ```powershell
 cd apps\mobile
 & '../../node_modules/.bin/expo.cmd' prebuild --platform android --no-install
@@ -92,7 +94,9 @@ Claude builds and signs from the exact commit supplied by the coordinator. The i
 
 ```powershell
 $env:MONETA_RELEASE_PROPERTIES = "$env:USERPROFILE\.gradle\moneta-release.properties"
-.\gradlew.bat --init-script ..\release-signing.init.gradle :app:assembleRelease --offline --no-configuration-cache --no-daemon
+$monetaAbi = 'armeabi-v7a,arm64-v8a,x86,x86_64'
+$monetaArtifact = 'moneta-release-universal.apk'
+.\gradlew.bat --init-script ..\release-signing.init.gradle :app:assembleRelease --offline --no-configuration-cache --no-daemon "-PreactNativeArchitectures=$monetaAbi"
 if ($LASTEXITCODE -ne 0) { throw 'Release build failed.' }
 ```
 
@@ -111,18 +115,26 @@ if ($monetaReport -notmatch '(?im)^Number of signers: 1[ \t]*\r?$' -or $monetaCe
 }
 $monetaBadging = & "$env:ANDROID_HOME\build-tools\37.0.0\aapt.exe" dump badging $monetaApk
 if ($LASTEXITCODE -ne 0) { throw 'APK package verification failed.' }
-if (-not ($monetaBadging -match "^package: name='app\.moneta\.own' ") -or
-    -not ($monetaBadging -match "^native-code:.*'arm64-v8a'")) {
-    throw 'APK must have package app.moneta.own and support arm64-v8a.'
+$expectedAbis = (($monetaAbi -split ',') | Sort-Object) -join ','
+$nativeLine = ($monetaBadging -match '^native-code:') -join ''
+$nativeAbis = ([regex]::Matches($nativeLine, "'([^']+)'") | ForEach-Object { $_.Groups[1].Value } | Sort-Object) -join ','
+if (-not ($monetaBadging -match "^package: name='app\.moneta\.own' ") -or $nativeAbis -ne $expectedAbis) {
+    throw 'APK package or ABI set did not match the intended variant.'
 }
 & "$env:ANDROID_HOME\build-tools\37.0.0\zipalign.exe" -c -P 16 4 $monetaApk
 if ($LASTEXITCODE -ne 0) { throw 'APK alignment verification failed.' }
-Copy-Item -LiteralPath $monetaApk -Destination .\moneta-release.apk -Force
-(Resolve-Path -LiteralPath .\moneta-release.apk).Path
+$monetaCommit = git rev-parse --short HEAD
+$monetaArchive = Join-Path (git rev-parse --show-toplevel) "release-artifacts/$monetaCommit"
+New-Item -Path $monetaArchive -ItemType Directory -Force | Out-Null
+$monetaOutput = Join-Path $monetaArchive $monetaArtifact
+Copy-Item -LiteralPath $monetaApk -Destination $monetaOutput
+(Resolve-Path -LiteralPath $monetaOutput).Path
+$monetaFileHash = Get-FileHash -LiteralPath $monetaOutput -Algorithm SHA256
+$monetaFileHash.Hash
 $monetaCertificates[0]
 ```
 
-Claude sends the verified APK path and public certificate SHA-256 to the coordinator for Phase E. [Android APK signing](https://developer.android.com/studio/publish/app-signing)
+After archiving the universal APK, repeat the Gradle build and verification from the same commit with `$monetaAbi = 'arm64-v8a'` and `$monetaArtifact = 'moneta-release-arm64-v8a.apk'`. Both APKs use the same public certificate. Claude sends their paths, hashes and public certificate SHA-256 to the coordinator for Phase E. [Android APK signing](https://developer.android.com/studio/publish/app-signing)
 
 ## Phase D. Create and back up the release key
 
@@ -168,8 +180,9 @@ The owner approved installing the signed release APK and Fake Wallet if needed o
 ```powershell
 adb devices -l
 $monetaQaSerial = 'REPLACE_WITH_CLEAN_EMULATOR_SERIAL'
+$monetaUniversalApk = 'F:\Hackathon\Longtail\release-artifacts\REPLACE_WITH_COMMIT\moneta-release-universal.apk'
 adb -s $monetaQaSerial emu avd name
-adb -s $monetaQaSerial install .\moneta-release.apk
+adb -s $monetaQaSerial install $monetaUniversalApk
 adb -s $monetaQaSerial shell dumpsys package app.moneta.own | Select-String -Pattern 'versionName|versionCode'
 ```
 
@@ -186,26 +199,28 @@ Record the timings and one screenshot per checkpoint in `docs/evidence/T12/`. Ti
 
 ## Phase G. SHA-256 for the release asset
 
-Judges and the dApp Store benefit from being able to check the file they downloaded. Compute this after the final signing and never before, because any re-sign changes it.
+Judges and the dApp Store benefit from being able to check the file they downloaded. From the `release-artifacts/<commit>/` directory, record a hash and size for each signed file.
 
 ```powershell
-Get-FileHash .\moneta-release.apk -Algorithm SHA256 | Format-List
-(Get-Item .\moneta-release.apk).Length
+Get-FileHash .\moneta-release-universal.apk, .\moneta-release-arm64-v8a.apk -Algorithm SHA256 | Format-List
+Get-Item .\moneta-release-universal.apk, .\moneta-release-arm64-v8a.apk | Select-Object Name, Length
 ```
 
 Also record the certificate fingerprint, which is stable across re-signs with the same key, unlike the file hash:
 
 ```powershell
-apksigner verify --print-certs .\moneta-release.apk
+apksigner verify --print-certs .\moneta-release-universal.apk
+apksigner verify --print-certs .\moneta-release-arm64-v8a.apk
 ```
 
 Publish both in the release body:
 
 ```text
 Moneta <version> for Android. Package app.moneta.own. minSdk 24.
-SHA-256 (file):  <hash>
+SHA-256 (universal APK): <hash>
+SHA-256 (arm64-v8a APK): <hash>
 SHA-256 (cert):  <certificate fingerprint>
-Signed with the Moneta release key. Verify with: apksigner verify --print-certs moneta-release.apk
+Signed with the Moneta release key. Verify either APK with apksigner verify --print-certs.
 ```
 
 ## Phase H. GitHub release, after gate G3
@@ -217,7 +232,7 @@ Owner-only actions, because they publish:
 1. Create the public GitHub repository.
 2. Add it as `origin` and push `main`, after the key grep in [Pre-publication key check](#pre-publication-key-check).
 3. Tag the release commit, for example `v0.1.0`, and push the tag.
-4. Create the release on the tag, give it the title `Moneta v0.1.0`, attach only `moneta-release.apk`, and paste the release body from Phase G.
+4. Create the release on the tag, give it the title `Moneta v0.1.0`, attach the arm64-v8a APK for phones and Seeker and the universal APK for emulators, and paste the release body from Phase G.
 5. Add the release asset link to the README judge quickstart and to the submission form.
 
 Worker actions stop before step 1: prepare the text, the hash and the checklist, and hand them over. Do not create the repository, add a remote, push, tag or upload anything.

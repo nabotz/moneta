@@ -46,3 +46,18 @@ Reinstalled the same APK on the separate test emulator and connected a fresh Fak
 The signed APK includes `app.moneta.own:drawable/assets_scan_phoneapple01`. Android resolved it to `res/d6.jpg`, whose SHA-256 matched the bundled source JPEG. Logs showed Glide interpreting the resource name as `/assets_scan_phoneapple01`, followed by `FileNotFoundException`. The release app needs to pass an Android resource URI to the image manipulator. Retest the live bundled sample and one gallery photo in the next signed APK. Production-wallet and physical Seeker checks remain open.
 
 Pi passed the source fix `6f1a313` in `ctx_5d1fb80d1719`. It merged at `be49b41`. The fix supplies Glide's Android resource URI only for the bundled drawable and keeps other inputs on the existing JPEG path. All 284 Vitest tests, mobile TypeScript and Expo lint passed. The next signed build still needs to demonstrate live recognition and the photo rendering behind the tags.
+
+## Replacement APKs, December 10
+
+Claude built and signed both variants on the owner's machine from `de3a51e0602e8061541487e0c24c251e440ebaf2`. The coordinator verified the package, ABI set, one signer and 16 KiB ZIP alignment for each file. The local archive is `release-artifacts/de3a51e/`.
+
+| APK                            | Intended device                                                |       Bytes | File SHA-256                                                       |
+| ------------------------------ | -------------------------------------------------------------- | ----------: | ------------------------------------------------------------------ |
+| `moneta-release-universal.apk` | Emulator or Android with arm64-v8a, armeabi-v7a, x86 or x86_64 | 163,848,757 | `dfd91609f519b74046dcfbeaa7d9acdefb1da8a2c5625de1179cef3784dde002` |
+| `moneta-release-arm64-v8a.apk` | arm64 Android phone or Seeker                                  |  54,393,154 | `9bce3c49efe742d3b07563b6a118e5cce17690df271529875304c6f00e30353d` |
+
+Both identify as `app.moneta.own` version `0.0.0` (1). Their Hermes bundles share SHA-256 `4e24339983951f0d28a41b6b7c58de71146a9b497746150654e4b6f2c4db54db`. The signer matches the production Digital Asset Links response, which still returned HTTP 200 with exact `application/json`.
+
+On the separate QA emulator, a clean install of the replacement universal APK reached [Fake Wallet's successful identity check](replacement/universal-mwa-verified.png) in 13.70 seconds from the harness start. The bundled sample reached the production Worker and displayed the [daily scan limit](replacement/universal-sample-rate-limit.png) at 23.39 seconds. The [saved result](replacement/universal-sample-photo-results.png) displayed the bundled photo behind the AAPL tag. Live recognition and timed live photo-to-Jar verification remain open after quota reset at 07:00 WIB. The arm64-v8a APK passed packaging checks and awaits a physical-device run.
+
+Expo prebuild removed the first APK from the generated Android directory. The hashes and screenshots above retain its QA evidence. The replacement files are archived outside that directory.
