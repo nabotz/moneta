@@ -1,69 +1,127 @@
-/**
- * `POST /scan` — STUB. Owned by T3, which replaces this file's body with the vision → matcher →
- * quotes pipeline. The exported signature is the contract between T2 and T3:
- *
- *     handleScan(request, env, context?) -> Promise<Response>
- *
- * T3's spec documents `handleScan(request, env)`; the optional third argument is additive and lets
- * the router hand over the per-request services (Coingecko client, quote service) so T3 does not have
- * to build them again. Everything T2 owes T3 is already here:
- *   1. request validation against `ScanRequest`,
- *   2. body-size enforcement (`image_too_large`) before any paid vision call,
- *   3. the `ApiError` shape for failures.
- *
- * Not implemented yet (T3): vision call, catalog matcher, quotes, fallback themes, scanId.
- */
-import { ScanRequest, type ApiError } from '@moneta/shared';
+import { MAX_IMAGE_BYTES, ScanRequest, ScanResponse, type AssetQuote } from '@moneta/shared';
+import { loadCatalog } from '../catalog';
+import { aliasesJson, themesJson } from '../data.generated';
+import { ProxyServices } from '../deps';
 import type { Env } from '../env';
-import type { ProxyServices } from '../deps';
-import { errorBody } from '../errors';
+import { HttpError, errorBody } from '../errors';
+import { meta } from '../http';
 import { MAX_BODY_BYTES } from '../limits';
+import { createMatcher } from './matcher';
+import { VisionError, analyzePhoto } from './vision';
 
 export interface ScanContext {
-  /** Per-request services (quotes, Coingecko client, cache). Optional so `handleScan(request, env)` works. */
   services?: ProxyServices;
-  /** Override for tests; defaults to the spec's 1.5 MB body cap. */
   maxBodyBytes?: number;
+  analyze?: typeof analyzePhoto;
 }
 
-export async function handleScan(request: Request, _env: Env, context: ScanContext = {}): Promise<Response> {
-  const maxBytes = context.maxBodyBytes ?? MAX_BODY_BYTES;
+let matcher: ReturnType<typeof createMatcher> | undefined;
 
-  const declaredLength = Number(request.headers.get('content-length') ?? '0');
-  if (Number.isFinite(declaredLength) && declaredLength > maxBytes) {
-    return errorResponse(413, 'image_too_large', tooLargeMessage(maxBytes), false);
-  }
-
-  let body: unknown;
+export async function handleScan(request: Request, env: Env, context: ScanContext = {}): Promise<Response> {
   try {
-    const text = await request.text();
-    // `content-length` can lie or be absent; measure what we actually received.
-    if (new TextEncoder().encode(text).length > maxBytes) {
-      return errorResponse(413, 'image_too_large', tooLargeMessage(maxBytes), false);
+    const body = await readRequest(request, context.maxBodyBytes ?? MAX_BODY_BYTES);
+    const parsed = ScanRequest.safeParse(body);
+    if (!parsed.success) throw new HttpError(400, 'bad_request', 'Send a JPEG photo in the scan request.');
+
+    const { imageBase64, currency } = parsed.data;
+    validateImage(imageBase64);
+    const result = await (context.analyze ?? analyzePhoto)(imageBase64, env);
+    matcher ??= createMatcher(loadCatalog(), aliasesJson, themesJson);
+    const matches = matcher.matchCompanies(result.companies);
+    const fallback = matches.length === 0 ? matcher.fallbackFor(result.seen) : undefined;
+    const services = context.services ?? (env.COINGECKO_API_KEY ? new ProxyServices(env) : undefined);
+    let quotes = new Map<string, AssetQuote | null>();
+    if (matches.length && services) {
+      try {
+        quotes = await services.quotes.quotesFor(
+          matches.map(({ entry }) => entry),
+          currency,
+        );
+      } catch {
+        // A successful scan can show its catalog matches with null quotes.
+      }
     }
-    body = JSON.parse(text);
-  } catch {
-    return errorResponse(400, 'bad_request', 'The request body must be JSON.', false);
-  }
 
-  const parsed = ScanRequest.safeParse(body);
-  if (!parsed.success) {
-    return errorResponse(400, 'bad_request', 'The request body does not match ScanRequest v1.', false);
+    const output = ScanResponse.parse({
+      data: {
+        scanId: crypto.randomUUID(),
+        seen: result.seen,
+        companies: matches.map(({ entry, company }) => ({
+          assetId: entry.id,
+          name: entry.name,
+          symbol: entry.symbol,
+          relation: company.relation,
+          why: company.why,
+          confidence: company.confidence,
+          quote: quotes.get(entry.id) ?? null,
+        })),
+        ...(fallback ? { fallback } : {}),
+      },
+      meta: meta(services?.stale.isStale),
+    });
+    return Response.json(output, { headers: { 'cache-control': 'no-store' } });
+  } catch (error) {
+    if (error instanceof VisionError) {
+      const status = error.kind === 'timeout' ? 504 : error.kind === 'config' ? 503 : 502;
+      const message =
+        error.kind === 'timeout'
+          ? 'The photo scan timed out. Please try again.'
+          : 'The photo scan is temporarily unavailable. Please try again later.';
+      const retryable = error.kind !== 'config' && ![400, 401, 403, 404].includes(error.upstreamStatus ?? 0);
+      return Response.json(errorBody('vision_failed', message, retryable), { status });
+    }
+    if (error instanceof HttpError) {
+      return Response.json(errorBody(error.code, error.message, error.retryable), { status: error.status });
+    }
+    return Response.json(errorBody('internal', 'Something went wrong on our side.', true), { status: 500 });
   }
-
-  // TODO(T3): vision → matcher → quotes. Keep the signature; replace this return.
-  return errorResponse(501, 'internal', 'scan not implemented', false);
 }
 
-/** 1.5 MB is a ceiling, not the product limit: the contract caps the decoded JPEG at 1 MB. */
-function tooLargeMessage(maxBytes: number): string {
-  const mb = (maxBytes / 1_000_000).toFixed(1).replace(/\.0$/, '');
-  return `That request body is larger than ${mb} MB. Please retake the photo.`;
+async function readRequest(request: Request, limit: number): Promise<unknown> {
+  const tooLarge = () =>
+    new HttpError(413, 'image_too_large', 'That request body is too large. Please retake the photo.');
+  if (Number(request.headers.get('content-length')) > limit) throw tooLarge();
+
+  const reader = request.body?.getReader();
+  const decoder = new TextDecoder();
+  let size = 0;
+  let body = '';
+  try {
+    if (reader) {
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        size += value.byteLength;
+        if (size > limit) {
+          void reader.cancel().catch(() => undefined);
+          throw tooLarge();
+        }
+        body += decoder.decode(value, { stream: true });
+      }
+    }
+    return JSON.parse(body + decoder.decode());
+  } catch (error) {
+    if (error instanceof HttpError) throw error;
+    throw new HttpError(400, 'bad_request', 'The request body must be JSON.');
+  } finally {
+    reader?.releaseLock();
+  }
 }
 
-function errorResponse(status: number, code: ApiError['error']['code'], message: string, retryable: boolean): Response {
-  return new Response(JSON.stringify(errorBody(code, message, retryable)), {
-    status,
-    headers: { 'content-type': 'application/json; charset=utf-8' },
-  });
+function validateImage(base64: string) {
+  const padding = base64.endsWith('==') ? 2 : Number(base64.endsWith('='));
+  const unpaddedLength = base64.length - padding;
+  if (Math.floor((unpaddedLength * 3) / 4) > MAX_IMAGE_BYTES) {
+    throw new HttpError(413, 'image_too_large', 'The JPEG is larger than 1 MB. Please retake the photo.');
+  }
+  // The first four base64 characters encode the JPEG FF D8 FF signature.
+  if (
+    !base64.startsWith('/9j/') ||
+    !/^[A-Za-z0-9+/]+={0,2}$/.test(base64) ||
+    /\s/.test(base64) ||
+    unpaddedLength % 4 === 1 ||
+    (padding !== 0 && base64.length % 4 !== 0)
+  ) {
+    throw new HttpError(400, 'bad_request', 'Send the JPEG photo as base64.');
+  }
 }

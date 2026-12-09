@@ -1,0 +1,11 @@
+{
+  "extends": "../data/tsconfig.json",
+  "compilerOptions": {
+    "types": ["node", "@cloudflare/workers-types"],
+    "paths": {
+      "@moneta/shared": ["../../packages/shared/src/index.ts"],
+      "@moneta/shared/fixtures": ["../../packages/shared/src/fixtures.ts"]
+    }
+  },
+  "include": ["**/*.ts"]
+}

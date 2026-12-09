@@ -23,5 +23,9 @@ Only the Codex eval process may load `VISION_API_KEY` from the main checkout via
 - 3 example `/scan` responses (photo name + JSON) in `docs/evidence/T3/`.
 - Target: p50 < 5 s end-to-end.
 
+## Demo model decision, 9 Dec 2026
+
+The coordinator selected `gemini-3.1-flash-lite` under the closest-model criterion. The frozen company labels allow at most 24 correct results in 69 slots, so the 80% fixed precision@3 target remains unmet. Gemini 3.1 reached the 34.8% ceiling, found a correct company in all 23 labeled scenes, and scored 95.7% precision among returned top-three companies. It was the cheapest model measured. Workers AI was left untested because the same labels impose the same ceiling. The local p50 was 2.04 s. The deployed Worker still needs an end-to-end latency check with live quotes. [Eval results](../evidence/T3/eval.md) · [Decision log](../DECISIONS.md)
+
 ## Out of scope
 App camera UI (T5), catalog building (T4), deployment.

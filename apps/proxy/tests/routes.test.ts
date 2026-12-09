@@ -345,18 +345,17 @@ describe('GET /recap/:address', () => {
   });
 });
 
-describe('POST /scan (T3 stub)', () => {
-  it('answers "scan not implemented" with a contract error shape', async () => {
-    const { app } = harness();
+describe('POST /scan', () => {
+  it('returns a contract error when vision is unconfigured', async () => {
+    const { app, calls } = harness();
     const response = await get(app, '/scan', {
       method: 'POST',
-      body: JSON.stringify({ imageBase64: 'aGVsbG8=', mimeType: 'image/jpeg', currency: 'usd' }),
+      body: JSON.stringify({ imageBase64: '/9j/2Q==', mimeType: 'image/jpeg', currency: 'usd' }),
       headers: { 'content-type': 'application/json' },
     });
-    expect(response.status).toBe(501);
-    const body = (await response.json()) as { error: { code: string; message: string } };
-    expect(body.error.code).toBe('internal');
-    expect(body.error.message).toBe('scan not implemented');
+    expect(response.status).toBe(503);
+    expect(await response.json()).toMatchObject({ error: { code: 'vision_failed', retryable: false } });
+    expect(calls).toHaveLength(0);
   });
 
   it('rejects a body over 1.5 MB with image_too_large', async () => {
