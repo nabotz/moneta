@@ -1,8 +1,6 @@
 # Release kit
 
-Everything needed to ship Moneta: the signed Android APK, the GitHub release, and the Solana dApp Store submission. Written on 9 December 2026 against `main` at `faa3dd8`, with the shipped T5, T6, T7 and T8 source read directly.
-
-Scope: documentation only. Nothing here was executed. No key was generated, no keystore opened, no APK signed, no repository pushed and no listing submitted. The commands are for the owner to run, and the actions that publish are owner-only.
+Runbooks for the signed Android APK, GitHub release and Solana dApp Store submission. The first signed APK and its separate clean-emulator run are recorded in the [Phase F evidence](../evidence/T12/README.md). The owner controls publication.
 
 ## Files
 
@@ -19,8 +17,8 @@ Scope: documentation only. Nothing here was executed. No key was generated, no k
 2. **Owner draws the release key.** Once, outside the repository, kept out of git and out of chat.
 3. **Build and sign on the owner’s machine.** Claude uses the external signing configuration in [Phase C](android-apk.md#phase-c-build-and-sign-on-the-owners-machine).
 4. **Verify the artifact.** `apksigner verify --print-certs`, package name, `arm64-v8a`, file size.
-5. **Clean-device run of the judge path.** Separate test device, timed, screenshots into `docs/evidence/T12/`.
-6. **Release identity check.** Publish the verified APK’s public signer fingerprint in the Worker, then verify authorization and Demo signing with the signed release APK.
+5. **Publish the verified APK’s public signer fingerprint in the Worker.** Confirm the Digital Asset Links statement directly from the HTTPS origin.
+6. **Clean-device run of the judge path.** Verify MWA authorization and Demo signing with the signed APK. Time the first run on a separate device and save screenshots in `docs/evidence/T12/`.
 7. **Gate G3.** The coordinator's readiness gate. Nothing is published before it.
 8. **Public repository and GitHub release.** Owner only.
 9. **dApp Store submission.** Owner only, after the website, terms and privacy pages are live.
@@ -42,9 +40,9 @@ Verified read-only on 9 December 2026:
 
 Still open, in priority order:
 
-1. Signed release APK, and its timed clean-device run. No clean-device timing exists yet. The 57-second figure in [the T9 report](../evidence/T9/README.md) is a debug baseline only: a warm-Metro dev-client pass with the wallet already connected, excluding the first bundle and three earlier failed scans. Never restate it as first-install timing for the signed APK, and never restate it as a release number without measuring.
-2. Verify MWA authorization on the signed APK. The historical debug build used `moneta://moneta` and Fake Wallet displayed "Verification failed".
-3. The owner created the release keystore. Keep a secure backup for future releases. A separate clean-emulator install is approved.
+1. Fix the release-only bundled sample error and repeat the clean-device timing with live recognition. The [first signed APK pass](../evidence/T12/README.md) reached the $5 holding in 120.43 seconds using the saved result, with a harness interruption and a catalog re-review.
+2. The first APK verified in Fake Wallet. Check the identity and Demo signature on a Seeker with a compatible production wallet.
+3. The owner keeps the release key. Retain its secure backup for future updates.
 4. Publisher website, terms of service page, hosting for the privacy policy, and a support email. The privacy policy text is drafted but its public page is unpublished.
 5. Icon and screenshot exports in store dimensions.
 6. The CoinGecko attribution string question. `Data by CoinGecko API` is a paraphrase of the four accepted forms, and the onchain layer is attributed to GeckoTerminal separately. Both are contract or coordinator decisions.
@@ -54,9 +52,6 @@ Still open, in priority order:
 
 | Dependency                                               | Blocks                                          |
 | -------------------------------------------------------- | ----------------------------------------------- |
-| Release keystore generated and stored outside the repo   | Any signed APK                                  |
-| Owner-provided signed APK                                | Clean-emulator verification and timing          |
-| Worker statement with release certificate                | MWA release identity check                      |
 | Website, terms page, privacy page hosting, support email | dApp Store submission                           |
 | Publisher wallet with a small SOL balance, KYC or KYB    | dApp Store submission                           |
 | Decision on the attribution string                       | Final store copy and the CoinGecko track answer |

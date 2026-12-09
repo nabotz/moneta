@@ -2,7 +2,7 @@
 
 This is the runbook for turning `main` into a signed release APK that a judge can install from a GitHub release. It assumes a Windows workstation with the Android toolchain this project already uses. Timestamps and hashes are recorded so the coordinator can cross-check the result.
 
-Nothing in this file was executed by a worker. Every command is written for the owner to run, and the paths, versions and tool locations below were verified read-only on 9 December 2026 against the existing toolchain in `C:\Users\nabotz\AppData\Local\Android\Sdk` and the generated Android project in the T5 worktree.
+Claude ran the first release build on the owner’s machine. The owner manages the key, and the coordinator checks the resulting APK and device behavior. [Phase F evidence](../evidence/T12/README.md)
 
 Two rules up front:
 
@@ -20,9 +20,9 @@ Two rules up front:
 | Package id and versions                                                 | `applicationId 'app.moneta.own'`, `versionCode 1`, `versionName "0.0.0"`                                                                                                     |
 | ABI filter                                                              | Builds `armeabi-v7a, arm64-v8a, x86, x86_64` (`reactNativeArchitectures` in `gradle.properties`). A physical Seeker needs `arm64-v8a`, so a universal APK is the safe choice |
 | minSdk / targetSdk in the merged debug manifest                         | 24 / 36, so Android 7.0 and newer                                                                                                                                            |
-| A signed release APK                                                    | Pending the build and signing delegated to Claude. The separate clean-emulator install is approved.                                                                          |
+| A signed release APK                                                    | Claude built and signed from `748a74f`. The separate clean-emulator run found a bundled-photo decode error. [Phase F evidence](../evidence/T12/README.md)                    |
 | Repository remote                                                       | None configured yet, so Phase H is the first push                                                                                                                            |
-| MWA dApp identity verification                                          | Not satisfied. See [Phase E](#phase-e-release-identity-check)                                                                                                                |
+| MWA dApp identity verification                                          | Verified with Fake Wallet on the separate clean emulator. See [Phase E](#phase-e-release-identity-check).                                                                    |
 
 ## Phase A. Prepare the shell
 
@@ -44,7 +44,7 @@ zipalign -h
 
 The React Native Gradle plugin needs a Java 17 compiler. Android Studio's bundled JBR reports Java 25, and Gradle provisioned a JDK 17 automatically in previous builds. If that stops working, run `winget install Microsoft.OpenJDK.17` and point `JAVA_HOME` at that JDK.
 
-Long generated paths broke Ninja 1.10.2 in an earlier pass. If the native build fails on `mkdir`, install CMake 3.31.6 and set:
+Use the installed CMake 3.31.6 for Windows release builds. Ninja from CMake 3.22.1 hit the Windows path length limit during native compilation. Set these options before running Gradle:
 
 ```powershell
 $env:GRADLE_OPTS = '-Dorg.gradle.project.android.cmakeVersion=3.31.6 -Dorg.gradle.workers.max=6'
@@ -88,7 +88,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Expo prebuild failed.' }
 cd android
 ```
 
-Claude builds and signs from the exact commit supplied by the coordinator. The init script sets the release signer before Gradle creates variants. Debug builds keep their template settings. The offline build uses the existing Gradle cache. Android Gradle Plugin handles APK alignment during packaging.
+Claude builds and signs from the exact commit supplied by the coordinator. The init script sets the release signer before Gradle creates variants. Debug builds keep their template settings. The offline build uses the existing Gradle cache. For the first release, the owner approved one online retry to fetch AndroidX Lifecycle 2.9.3 from Google Maven. Android Gradle Plugin handles APK alignment during packaging.
 
 ```powershell
 $env:MONETA_RELEASE_PROPERTIES = "$env:USERPROFILE\.gradle\moneta-release.properties"
@@ -100,11 +100,13 @@ Gradle produces `app\build\outputs\apk\release\app-release.apk`. A build that om
 
 ```powershell
 $monetaApk = '.\app\build\outputs\apk\release\app-release.apk'
-$monetaVerified = apksigner verify --print-certs $monetaApk
+$monetaVerified = apksigner verify --verbose --print-certs $monetaApk
 if ($LASTEXITCODE -ne 0) { throw 'APK signature verification failed.' }
 $monetaReport = $monetaVerified -join "`n"
-$monetaSigners = [regex]::Matches($monetaReport, '(?im)^Signer #\d+ certificate SHA-256 digest:\s*([a-f0-9]{64})[ \t]*\r?$')
-if ($monetaSigners.Count -ne 1 -or $monetaReport -match '(?im)^Signer #\d+ certificate DN:.*\bCN\s*=\s*Android Debug\b') {
+$monetaDigests = [regex]::Matches($monetaReport, '(?im)^(?:Signer #\d+|V\d+ Signer:) certificate SHA-256 digest:\s*([a-f0-9]{64})[ \t]*\r?$')
+$monetaCertificates = @($monetaDigests | ForEach-Object { $_.Groups[1].Value.ToUpperInvariant() } | Select-Object -Unique)
+if ($monetaReport -notmatch '(?im)^Number of signers: 1[ \t]*\r?$' -or $monetaCertificates.Count -ne 1 -or
+    $monetaReport -match '(?im)^(?:Signer #\d+|V\d+ Signer:) certificate DN:.*\bCN\s*=\s*Android Debug\b') {
     throw 'APK must have exactly one release signer.'
 }
 $monetaBadging = & "$env:ANDROID_HOME\build-tools\37.0.0\aapt.exe" dump badging $monetaApk
@@ -115,7 +117,7 @@ if (-not ($monetaBadging -match "^package: name='app\.moneta\.own' ") -or
 }
 Copy-Item -LiteralPath $monetaApk -Destination .\moneta-release.apk -Force
 (Resolve-Path -LiteralPath .\moneta-release.apk).Path
-$monetaSigners[0].Groups[1].Value
+$monetaCertificates[0]
 ```
 
 Claude sends the verified APK path and public certificate SHA-256 to the coordinator for Phase E. [Android APK signing](https://developer.android.com/studio/publish/app-signing)
@@ -178,7 +180,7 @@ adb -s $monetaQaSerial shell dumpsys package app.moneta.own | Select-String -Pat
 5. Confirm the app is talking to production, not fixtures. Either scan and check that the Apple price matches the current `/assets/apple` quote, or intentionally run with the network off and observe the error state rather than sample prices.
 6. Re-run the same path with the mainnet settings only if the owner has approved a real trade, and never with movement beyond the approved amount.
 
-Record the timings and one screenshot per checkpoint in `docs/evidence/T12/`. The T9 reference point is about 57 seconds from cold launch to the Jar holding on a warm Metro dev client, which excludes connection time and the first bundle, from [the T9 report](../evidence/T9/README.md). A release build has no Metro, so the number should be smaller; report what you measure, not what you expect.
+Record the timings and one screenshot per checkpoint in `docs/evidence/T12/`. Time a clean first install and record the first-launch timestamp separately. The T9 reference point is about 57 seconds from cold launch to the Jar holding on a warm Metro dev client, excluding connection time and the first bundle. [T9 debug report](../evidence/T9/README.md)
 
 ## Phase G. SHA-256 for the release asset
 
