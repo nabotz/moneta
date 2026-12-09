@@ -5,6 +5,7 @@
 .dev.vars
 *.keystore
 *.jks
+moneta-release.properties
 
 # deps / build
 node_modules/

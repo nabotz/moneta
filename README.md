@@ -177,7 +177,7 @@ Everything needed for shipping lives in [docs/release](docs/release/README.md): 
 
 Open items, listed so they are not mistaken for finished work:
 
-- Signed release APK, its clean-device run and its timing are pending owner key generation and installation approval.
+- The approved clean-emulator run is pending the owner's signed release APK.
 - MWA release identity verification needs an owner HTTPS origin and an `assetlinks.json` that lists package `app.moneta.own` and the release certificate SHA-256.
 - Scan latency and availability are a best-effort budget. On the 30-photo evaluation the whole path succeeded on 21 photos with a p50 of 7.69 seconds and nine deadline expirations, and Gemini's own live responses have ranged from about 3.4 to 8.5 seconds. See [the T3 eval](docs/evidence/T3/live-fallback.md).
 - Wallet compatibility beyond Fake Wallet is unverified.

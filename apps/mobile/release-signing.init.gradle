@@ -1,0 +1,43 @@
+def externalFile = { String path, File checkout, String label ->
+    if (!path || !new File(path).isAbsolute()) {
+        throw new GradleException("Set ${label} to an absolute file path outside the checkout.")
+    }
+
+    def file = new File(path).canonicalFile
+    if (file.toPath().startsWith(checkout.toPath()) || !file.isFile()) {
+        throw new GradleException("${label} must point to an existing file outside the checkout.")
+    }
+    return file
+}
+
+gradle.beforeProject { project ->
+    if (project.path != ':app' || project.gradle.parent != null) return
+
+    project.pluginManager.withPlugin('com.android.application') {
+        project.extensions.getByName('androidComponents').finalizeDsl { android ->
+            def checkout = new File(project.rootDir, '../../..').canonicalFile
+            def propertiesPath = project.providers.environmentVariable('MONETA_RELEASE_PROPERTIES').orNull
+            def propertiesFile = externalFile(propertiesPath, checkout, 'MONETA_RELEASE_PROPERTIES')
+            def credentials = new Properties()
+            try {
+                propertiesFile.withReader('UTF-8') { credentials.load(it) }
+            } catch (IOException | IllegalArgumentException ignored) {
+                throw new GradleException('Could not load the external release signing properties.')
+            }
+
+            def required = ['storeFile', 'storePassword', 'keyAlias', 'keyPassword']
+            def missing = required.findAll { credentials.getProperty(it, '').isBlank() }
+            if (missing) {
+                throw new GradleException("Missing release signing properties: ${missing.join(', ')}.")
+            }
+
+            def signing = android.signingConfigs.create('monetaRelease')
+            signing.storeFile = externalFile(credentials.getProperty('storeFile'), checkout, 'storeFile')
+            signing.storeType = 'JKS'
+            signing.storePassword = credentials.getProperty('storePassword')
+            signing.keyAlias = credentials.getProperty('keyAlias')
+            signing.keyPassword = credentials.getProperty('keyPassword')
+            android.buildTypes.getByName('release').signingConfig = signing
+        }
+    }
+}
