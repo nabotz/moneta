@@ -1,18 +1,188 @@
 # Moneta
 
-Moneta is a native Android app for discovering the companies behind everyday objects and exploring tokenized stocks on Solana.
+Own what you see. Point the camera at something you use, see the listed companies behind it, and buy a slice of them as tokenized stocks on Solana with a $5 weekly save.
+
+Native Android app for the [Long Tail hackathon](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data), Seeker Mobile Apps track. Built from the official `expo-kit-wallet` template with Expo SDK 58, React Native, `@solana/kit` and Mobile Wallet Adapter. Market data by the CoinGecko API, reached through our own Cloudflare Worker so no key ever ships in the APK.
 
 ## Judge quickstart
 
-Use Moneta on Android with a Mobile Wallet Adapter-compatible wallet. Demo works with a zero-balance wallet.
+The signed APK and its GitHub release link are pending. [Android release runbook](docs/release/android-apk.md)
 
-1. Open **Settings ? Network** and choose **Demo**.
-2. Open **Jar** and connect your wallet. Return to **Scan** and tap **Try a sample photo**. If the scan service is unavailable, tap **View saved sample result**.
-3. Under Apple, tap **Review $5 demo buy**, then **Review demo amount** and **Sign Demo message**. Approve the message in your wallet.
-4. Tap **View Jar** on the receipt to see your simulated Apple holding.
+You need an Android 7.0 or newer device or emulator, and a Mobile Wallet Adapter wallet such as Fake Wallet, Phantom or Solflare. Demo works with a wallet that holds zero SOL. The labels are the exact strings in the app today.
 
-The Mobile Wallet Adapter signature authorizes a local simulation. Demo needs no funds and sends no transaction. [Android judge path screenshots](docs/evidence/T5/judge-path.md)
+1. Open **Moneta**. Tap the gear icon, then **Network**, then the **Demo** row.
+2. Open **Jar**, tap **Connect wallet** and approve. The Jar reads $0.00.
+3. Open **Scan** and tap **Try a sample photo**.
+4. Under Apple, tap **Review $5 demo buy**, then **Review demo amount**, then **Sign Demo message**, and approve the one message request in your wallet.
+5. The receipt reads **Demo confirmed**. Tap **View Jar** for the $5 simulated Apple holding.
 
-## Scan privacy
+If the live scan fails, tap **View saved sample result** to continue on the bundled Apple example.
 
-When Scan is enabled, Moneta sends the photo through its proxy to Google's Gemini API for visual analysis. On the Gemini API free tier, Google may use scan photos and other inputs to improve its products. Avoid scanning photos that contain sensitive, confidential, or personal information. [Gemini API Additional Terms of Service](https://ai.google.dev/gemini-api/terms)
+Demo uses an MWA message signature to add a local simulated holding. The signature requires zero SOL and incurs no network fee. [How Solana Mobile is used](#how-solana-mobile-is-used)
+
+### Verification
+
+| Item                                        | Status on 9 December 2026                                                                                                                                                                                                                                                                                                                                                               |
+| ------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Demo path on the Android dev client         | Verified end to end with a fresh wallet holding zero SOL. One MWA message signature, one simulated Apple holding in the Jar. [Live Android report](docs/evidence/T9/README.md)                                                                                                                                                                                                          |
+| Timing                                      | About 57 seconds from cold launch to the Apple holding in the Jar on the debug dev client, with Metro already warm, Demo already selected and the wallet already connected. That is a debug baseline, not first-install timing: the wallet connection, the first Metro bundle and three earlier failed scans are outside the number, and a signed release build has not been timed yet. |
+| Signed release APK timing on a clean device | Pending. It is the first item in [the release runbook](docs/release/android-apk.md).                                                                                                                                                                                                                                                                                                    |
+| Scan reliability                            | The evaluation of the two-provider path returned HTTP 200 on 21 of 30 photos. P50 was 7.69 seconds and nine requests reached the deadline. **Retry scan** is available after a retryable failure. [30-photo eval](docs/evidence/T3/live-fallback.md)                                                                                                                                    |
+| Wallet compatibility                        | Verified with Fake Wallet only. Fake Wallet showed "Verification failed" for the development app identity `moneta://moneta` and still allowed approval. The release identity check is open in [the release runbook](docs/release/android-apk.md#phase-e-release-identity-check).                                                                                                        |
+| Mainnet buy                                 | Implemented and validated in code. The real xStock buy for the video is waiting on owner approval of the exact trade.                                                                                                                                                                                                                                                                   |
+
+## Screenshots
+
+The Scan, review and receipt captures come from the live zero-SOL run on the Android development client. Explore shows fixture data from an earlier run.
+
+| Live scan with ticker tags                                                     | Live $5 Apple demo review                                                                    |
+| ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
+| ![Ticker tags and a live Apple quote](docs/evidence/T9/04-live-apple-scan.png) | ![Apple demo review with a live token price](docs/evidence/T9/05-live-apple-demo-review.png) |
+
+| Demo receipt after one wallet message                                              | Explore list                                                                      |
+| ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| ![Receipt with the wallet message signature](docs/evidence/T9/07-demo-receipt.png) | ![Explore list with buyable labels](docs/evidence/T8/shots/01-explore-stocks.png) |
+
+More Android evidence: [live judge path](docs/evidence/T9/README.md), [judge path](docs/evidence/T5/judge-path.md), [fee-free demo signing](docs/evidence/T6/fee-free-demo.md), [Jar weekly save](docs/evidence/T7/integration/README.md), [Explore and ETF detail](docs/evidence/T8/core-integration.md).
+
+## What Moneta does
+
+- **Scan.** The camera, the photo picker or a bundled sample photo becomes a list of listed companies. Each company gets a tag on the photo, a plain sentence about the visible evidence, and a live token price. When nothing in the catalog matches, the screen says so and shows a themed fallback instead of inventing a company.
+- **Explore.** 1,092 tokenized stocks, ETFs and commodities with a Stocks, ETFs and Gold tab, search by name or ticker, and a buyability label on every row. Asset detail has a 1W, 1M and 1Y chart, "Why it moved" sourced from CoinGecko insights, "About this token" with issuer, token program, decimals, mint, DEX liquidity, holder count and freeze or pause authority, and a fund overview for ETFs.
+- **Buy.** A $5 default review with the token price, the amount, and a high price impact warning. Demo signs a wallet message. Mainnet builds a Jupiter swap, checks it locally, and signs once through Mobile Wallet Adapter.
+- **Jar.** One weekly amount from $1, a mix of companies, a most-underweight next save, one optional local reminder, a weekly recap of how each holding moved, and holdings that reconcile against confirmed receipts.
+- **Seeker specifics.** Your `.skr` name and a Seeker verified badge for the Seeker Genesis Token appear on the Jar, the receipt and the wallet card.
+
+Not financial advice. Tokenized stocks are permissioned assets: the issuer can usually freeze transfers or change supply, and Moneta says so on the asset screen.
+
+## How CoinGecko API is used
+
+The CoinGecko API is the market data layer of the product, not a decoration. It sets the price of every token, decides what is buyable, explains why a token moved, fills the token facts, and values the Jar. The app never calls CoinGecko directly: it calls our Cloudflare Worker, the Worker calls CoinGecko with a secret key, and every response carries the attribution string.
+
+### Endpoint to feature map
+
+Upstream routes are the ones the Worker client actually calls, from `apps/proxy/src/coingecko.ts`. Cache times are the Worker's.
+
+| Feature in the app                              | App to Worker route                                                               | CoinGecko endpoint                                                                                              | Cache       |
+| ----------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ----------- |
+| Explore list, prices, 24h and 7d change         | `GET /catalog`                                                                    | `GET /rwas/markets` with `vs_currency`, `price_change_percentage=24h,7d`, `per_page=250`                        | 60 s        |
+| Price fallback for a token with no RWA row yet  | `GET /catalog`, `GET /assets/:id`                                                 | `GET /onchain/networks/solana/tokens/multi/{mints}` with `include=top_pools`, at most 30 mints per call         | 60 s        |
+| Buyability and DEX liquidity                    | `GET /catalog` (catalog listing built offline by `scripts/data/build-catalog.ts`) | `GET /rwas/{id}?tokens=true&tokenized_market_data=true` and `GET /onchain/networks/solana/tokens/multi/{mints}` | static data |
+| Price chart, 1W, 1M, 1Y                         | `GET /assets/:id?range=7d\|30d\|1y`                                               | `GET /rwas/{id}/market_chart` with `days=7\|30\|365`                                                            | 15 min      |
+| Why it moved                                    | `GET /assets/:id`                                                                 | `GET /insights?coin_id=` for the listing coin id, at most 3 rows                                                | 30 min      |
+| Holders on Solana                               | `GET /assets/:id`                                                                 | `GET /onchain/networks/solana/tokens/{mint}/holders_chart`                                                      | 6 h         |
+| About this token, issuer can freeze or pause    | `GET /assets/:id`                                                                 | `GET /onchain/networks/solana/tokens/{mint}/info` for `freeze_authority`, `mint_authority`, `decimals`          | 24 h        |
+| ETF price on the fund screen                    | `GET /etf/:id`                                                                    | `GET /rwas/markets` for one id                                                                                  | 60 s        |
+| Jar holdings and value                          | `GET /wallet/:address`                                                            | `GET /onchain/wallets/{address}/balances?networks=solana`                                                       | 30 s        |
+| Cost basis and P&L fields in the wallet payload | `GET /wallet/:address`                                                            | `GET /onchain/wallets/{address}/pnl?networks=solana&per_page=100`                                               | 30 s        |
+| Weekly recap in the Jar                         | `GET /recap/:address`                                                             | wallet balances, then `/rwas/markets` and `/insights` per held asset                                            | 1 h         |
+| Non-USD display currency                        | every route with `?currency=`                                                     | `GET /exchange_rates`, one cached table                                                                         | 1 h         |
+| Scan prices next to recognised companies        | `POST /scan`                                                                      | `/rwas/markets` for the matched catalog ids, after the vision step                                              | 60 s        |
+
+Vision is not CoinGecko. `POST /scan` sends the photo to Gemini through the Worker for recognition, falls back to Cloudflare Workers AI after two Gemini 503 responses or timeouts, then matches the answer against the bundled catalog built from CoinGecko data and attaches CoinGecko prices to the matched assets. A scan result can never contain an id that is not in the catalog.
+
+Read-only checks of the deployed Worker on 9 December 2026 returned 1,092 catalog entries (849 stocks, 241 ETFs, 2 commodities), 783 with a Solana listing and 52 buyable with a positive live quote. `GET /assets/apple` returned 169 chart points for 1W; `GET /assets/nvidia` returned 3 insight rows, a holder count of 235,953 and the issuer control note.
+
+### What we do not claim
+
+- CoinGecko RWA `tokenized_market_data` is the onchain token price, not the stock exchange price. The app labels it as a token price and never as a share price.
+- CoinGecko does not provide company fundamentals. There is no earnings, dividend calendar or share count in Moneta because that data is not in the API we call.
+- ETF holdings, sector weights, expense ratio, dividend yield and net assets come from Alpha Vantage profiles built by `scripts/data/build-etf-profiles.ts`, not from CoinGecko. Only one profile (`invesco-qqq-etf`) is bundled today, so other ETFs show their live token price and a clear "no fund profile yet" state.
+- WebSocket streams, webhooks, `/simple/price` and `/coins/markets` are available on our plan but unused. Nothing in the app depends on them.
+- The proxy requests wallet PnL and puts `avgBuyUsd` and `pnlUsd` on each holding, but no phone screen renders them yet. The contract allows both fields, so this is wired data that is not surfaced, not a feature to claim in a demo.
+
+### Attribution
+
+`Data by CoinGecko API` is shown on every screen that shows CoinGecko data: Scan results, Explore, asset detail, ETF detail, the buy review, the receipt and the Jar. The string comes from `ATTRIBUTION` in `packages/shared/src/schemas.ts` and is carried in every proxy response as `meta.attribution`, so a screen cannot show the data without the string it was served with.
+
+Two attribution points are open and are tracked in [docs/release/dapp-store-kit.md](docs/release/dapp-store-kit.md#5-open-attribution-questions):
+
+- The [CoinGecko attribution guide](https://brand.coingecko.com/resources/attribution-guide) lists four accepted text forms: "Data provided by Coingecko", "Price data by Coingecko", "Source: Coingecko" and "Powered by Coingecko API". Its onchain section accepts "Powered by Coingecko API" for onchain data too. Our string is a close paraphrase, not one of the four. Changing it is a contract change, so it is a coordinator decision.
+- Holders, liquidity, token security and wallet balances come from CoinGecko's onchain layer, which the guide attributes to GeckoTerminal on its own. Both layers currently share one footer string.
+
+## How Solana Mobile is used
+
+Mobile Wallet Adapter (MWA) is the wallet path. There is no custom key management, no embedded keypair and no second wallet library.
+
+- **Template base.** The app was scaffolded with `npx solana-mobile@latest create -t expo-kit-wallet`, so the connection plumbing, the provider tree and the `.skr` name resolution the template ships are ours to build on. Our own code is the Scan, Explore, Buy, Jar and Network features on top of it.
+- **Connect.** `MobileWalletProvider` from `@wallet-ui/react-native-kit` opens the MWA `authorize` flow. Its identity is `{ name: 'Moneta', uri: 'moneta://moneta' }`. The Jar, the buy review and the wallet card all read the authorized account from the same session.
+- **Demo signing.** Demo calls MWA `sign_messages` with one UTF-8 authorization message that names the wallet, the asset, the simulated USDC amount and an intent id. Per MWA 2.0 the wallet appends one 64 byte signature to the original bytes. `apps/mobile/src/features/buy/data-access/demo-buy.ts` checks the payload is exactly the reviewed message plus one signature, verifies it with `verifySignature` against the reviewed address, and only then writes the receipt. A wrong signer, a changed message, a corrupt signature or an extra payload leaves the ledger untouched.
+- **Mainnet guardrails.** Demo and Mainnet are not the same action. Demo produces an off-chain message signature that stays on the device; Mainnet submits a transaction to Solana. Before a Mainnet transaction reaches the wallet, `apps/mobile/src/features/buy/data-access/buy-transactions.ts` refuses to continue unless: the RPC reports the mainnet genesis hash; the mint is owned by the expected token program and its decimals match the catalog; the Token-2022 `scaledUiAmountConfig` multiplier is unchanged since the review; the Jupiter address lookup tables match what the build claims; the blockhash is valid and in a sane height window; a simulation moves exactly the reviewed USDC, at least the quoted minimum of the output mint, and nothing else; the estimated fee matches the reviewed fee and the wallet can pay it; and the compiled transaction has exactly one signer, the connected account. The quote expiry is checked again and an intent memo is added. Only then does one `sign_and_send_transactions` call run, and settlement is reconciled against that exact signature. The full list with comments is in that file.
+- **Token-2022 amounts.** xStocks are Token-2022 mints with a `scaledUiAmountConfig` (dividend) multiplier. The app reads the multiplier from the mint extension, picks `current` or `next` by the effective timestamp, and shows UI amounts. The proxy applies the same multiplier to wallet balances before display, so the Jar total equals the rows under it.
+- **`.skr`.** `@solana-mobile/skr-domain` resolves the primary `.skr` name on a mainnet RPC, and the name replaces the address in the Jar heading and on the receipt wallet row. `.skr` and the Genesis Token live on mainnet regardless of the cluster the app trades on.
+- **Seeker Genesis Token.** `@solana-mobile/skr-genesis-token` checks the connected account on mainnet, and the app shows `Seeker verified` on the Jar heading, the receipt and the wallet card. Nothing is gated behind it, so a wallet without one sees the same app minus the badge.
+- **Not used.** Seeker Connect, Seed Vault specific flows, NFC and any push service. Notifications are local Android notifications only.
+
+`uri: 'moneta://moneta'` is a custom scheme, so wallets cannot verify the app against a web domain yet. The [MWA dApp identity verification](https://solana-mobile.github.io/mobile-wallet-adapter/spec/spec.html#dapp-identity-verification) requirements and the fix are in [docs/release/android-apk.md](docs/release/android-apk.md#phase-e-release-identity-check).
+
+## Privacy
+
+What the current build does, in plain terms.
+
+- **No account, no login, no analytics.** There is no sign-up, no user id on a server, and no analytics or crash reporting SDK in the dependency tree. Nothing is profiled.
+- **Photos.** Moneta resizes and re-encodes a photo on the device to remove EXIF metadata. When you tap **Scan photo**, Moneta sends the JPEG to the proxy over HTTPS. Gemini handles the first attempt and one retry. If both attempts time out or return HTTP 503, the proxy can send the same JPEG to Cloudflare Workers AI within the 10-second scan budget. On its free tier, Google may use inputs to improve its products. Avoid scanning sensitive photos. [Gemini API Additional Terms of Service](https://ai.google.dev/gemini-api/terms)
+- **What the Worker logs.** Workers Logs and observability are enabled on the deployed Worker. A failed vision line records the provider (`gemini` or `workers_ai`), the failure kind and the upstream HTTP status. It does not record the image, the prompt or your wallet address. The CoinGecko key travels in a request header so it cannot appear in a logged URL.
+- **Cache on the server.** The Worker caches market data and public wallet data at the edge. Entries become stale after their freshness window and may be kept for up to seven days to serve during upstream errors.
+- **Wallet address.** The Worker sends the public wallet address to CoinGecko for balances and cost basis. Your wallet keeps the private keys. Demo signatures stay on the device. Mainnet transactions and their signatures go to Solana.
+- **Install id.** A random UUID is generated once, stored in MMKV, and sent as `x-moneta-install-id` for rate limiting only. It is not linked to your wallet.
+- **On-device storage.** The install id, the Jar plan, and Demo and mainnet receipts live in MMKV on the device. Clearing the app's data removes them. There is no server copy to delete because there is no server account.
+- **Bundled sample photo.** "Iphone back.jpg" by Pang Kakit, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), credited in the app and in `apps/mobile/assets/scan/CREDITS.md`. In a fixtures-only build photos stay on the device.
+
+## Run it locally
+
+Prerequisites: Node.js 24, Android Studio with the Android SDK, build-tools 37.0.0 and NDK 27.1.12297006, and JDK 17 for the React Native Gradle plugin. Full Windows notes, including the CMake 3.31.6 workaround for long paths, are in [apps/mobile/README-dev.md](apps/mobile/README-dev.md).
+
+```bash
+# from the repository root. The install step needs prior owner approval in an existing worktree.
+npm install                      # npm workspaces, run this first in a fresh worktree
+npx vitest run packages/shared   # contract tests
+npm run android --workspace @moneta/mobile
+```
+
+The app needs a development build, not Expo Go, because of `expo-dev-client` and native wallet modules.
+
+Environment. `.env.example` is tracked and declares only `COINGECKO_API_KEY`. Copy it to `.env`, fill in your own values, and never commit them. `.env` is git ignored.
+
+| Variable                          | Used by                      | Purpose                                                                                        |
+| --------------------------------- | ---------------------------- | ---------------------------------------------------------------------------------------------- |
+| `COINGECKO_API_KEY`               | `apps/proxy`, `scripts/data` | CoinGecko Pro key. Declared in `.env.example`. Set as a Worker secret in production            |
+| `VISION_API_KEY`                  | `apps/proxy`                 | Gemini API key for photo scan. Read from the environment, set as a Worker secret in production |
+| `VISION_BASE_URL`, `VISION_MODEL` | `apps/proxy`                 | Optional vision overrides. Both are public `[vars]` in `wrangler.toml`, not secrets            |
+| `SOLANA_RPC_URL`                  | `apps/proxy`                 | Optional mainnet RPC override for the Token-2022 multiplier lookup                             |
+| `ALPHAVANTAGE_API_KEY`            | `scripts/data`               | Optional, for rebuilding ETF profiles                                                          |
+| `EXPO_PUBLIC_PROXY_URL`           | `apps/mobile` at build time  | Public base URL of the deployed Worker. Unset means the app runs on bundled fixtures           |
+
+`EXPO_PUBLIC_PROXY_URL` is compiled into the JavaScript bundle. A release APK must be built with it pointing at the deployed Worker, otherwise the app runs on sample data with no live prices. The release runbook checks this.
+
+CoinGecko and vision keys exist only as Worker secrets. Nothing in `apps/mobile` can read them, so an unpacked APK yields no key. `.env`, `.dev.vars`, `*.keystore` and `*.jks` are git ignored.
+
+## Repository layout
+
+| Path              | Contents                                                                                                                   |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `apps/mobile`     | Expo Android app. Routes in `src/app`, features in `src/features/<name>/{data-access,ui,util}`                             |
+| `apps/proxy`      | Cloudflare Worker (Hono and zod) that serves contract v1, caches, degrades stale on error, rate limits and holds both keys |
+| `packages/shared` | API contract v1 as zod schemas, plus fixtures                                                                              |
+| `scripts/data`    | Catalog, ETF profiles, aliases and theme builders                                                                          |
+| `data`            | Generated JSON: catalog, aliases, themes, ETF profiles                                                                     |
+| `docs`            | Design, plan, specs, decisions, evidence, and the release kit in `docs/release`                                            |
+
+## Reproduce the APK
+
+Everything needed for shipping lives in [docs/release](docs/release/README.md): the Windows APK and signing runbook, the GitHub release steps after gate G3, the dApp Store kit with verified current requirements, and the privacy policy page text.
+
+## Status and known gaps
+
+Open items, listed so they are not mistaken for finished work:
+
+- Signed release APK, its clean-device run and its timing are pending owner key generation and installation approval.
+- MWA release identity verification needs an owner HTTPS origin and an `assetlinks.json` that lists package `app.moneta.own` and the release certificate SHA-256.
+- Scan latency and availability are a best-effort budget. On the 30-photo evaluation the whole path succeeded on 21 photos with a p50 of 7.69 seconds and nine deadline expirations, and Gemini's own live responses have ranged from about 3.4 to 8.5 seconds. See [the T3 eval](docs/evidence/T3/live-fallback.md).
+- Wallet compatibility beyond Fake Wallet is unverified.
+- One ETF has a fund profile. Other ETFs show the live token price and a clear missing-profile state.
+- Demo mode runs on the devnet cluster, so the Jar shows the template's memo transaction panel below the holdings. It is unused by the Demo path.
+- The optional Explore basket and the Jar handoff for it stay on a task branch and are not on `main`.
+
+## Credit
+
+Market data by the CoinGecko API. Wallet connection, `.skr` and the Seeker Genesis Token check use Solana Mobile's Mobile Wallet Adapter and libraries. Sample photo by Pang Kakit, CC BY-SA 4.0. Not financial advice.
