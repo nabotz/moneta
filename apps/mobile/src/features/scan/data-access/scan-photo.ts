@@ -1,9 +1,11 @@
 import { MAX_IMAGE_BYTES } from '@moneta/shared'
 import { Asset } from 'expo-asset'
+import Constants from 'expo-constants'
 import { File, Paths } from 'expo-file-system'
 import { ImageManipulator, SaveFormat } from 'expo-image-manipulator'
+import { Platform } from 'react-native'
 
-import { jpegByteLength, MAX_SCAN_EDGE, scanRequest, type ScanPhoto } from '../util/scan-image'
+import { jpegByteLength, MAX_SCAN_EDGE, scanImageInputUri, scanRequest, type ScanPhoto } from '../util/scan-image'
 
 export const sampleImage: number = require('@/assets/scan/phone-apple-01.jpg')
 export const samplePhotoSource = 'https://commons.wikimedia.org/wiki/File:Iphone_back.jpg'
@@ -26,7 +28,10 @@ export function removeScanCacheFile(uri: string) {
   }
 }
 
-export async function prepareScanPhoto({ uri }: ScanPhoto) {
+export async function prepareScanPhoto(photo: ScanPhoto) {
+  const androidPackage = Platform.OS === 'android' ? Constants.expoConfig?.android?.package : undefined
+  // Expo gives React Native Image a drawable name in Android release builds. Glide needs a URI.
+  const uri = scanImageInputUri(photo, androidPackage)
   const context = ImageManipulator.manipulate(uri, { maxWidth: MAX_SCAN_EDGE, maxHeight: MAX_SCAN_EDGE })
   try {
     const image = await context.renderAsync()
