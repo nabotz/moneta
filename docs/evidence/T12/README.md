@@ -7,6 +7,7 @@ December 9, 2026. The signed APK verified the HTTPS MWA identity in Fake Wallet 
 - Release source `748a74f76468232311e15287d6d63caf7350ed88`. Claude built and signed on the owner's machine using the owner's external Gradle properties.
 - `apps/mobile/android/moneta-release.apk` is 163,848,429 bytes. Its file SHA-256 is `519543242eb69605078821bd33b09f44ec394b5684c5488040c522f288b44bbe`.
 - Android build-tools 37 verified one v2 signer. The public certificate SHA-256 is `fa40eff8964b8b542794d0d739c2e3ed96c0c7976541f9c1ea822fc993eec636`.
+- Build-tools 37 passed the APK's 16 KiB ZIP alignment check with `zipalign -c -P 16 -v 4`.
 - Package `app.moneta.own`, version `0.0.0` (1), minSdk 24, targetSdk 36, and ABIs `arm64-v8a`, `armeabi-v7a`, `x86` and `x86_64`. The build bundled Hermes JavaScript with the production proxy URL.
 - Worker version `c3348bbb-ab6b-462b-81f7-bdd9dcbaee28` served the [Digital Asset Links statement](https://moneta-proxy.kelavosy.workers.dev/.well-known/assetlinks.json) with HTTP 200, exact `application/json` and the matching signer at 16:16 UTC. The statement names `app.moneta.own`. Health and catalog both returned HTTP 200. Catalog returned 1,092 assets with 52 live quotes.
 

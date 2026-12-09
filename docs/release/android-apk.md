@@ -115,6 +115,8 @@ if (-not ($monetaBadging -match "^package: name='app\.moneta\.own' ") -or
     -not ($monetaBadging -match "^native-code:.*'arm64-v8a'")) {
     throw 'APK must have package app.moneta.own and support arm64-v8a.'
 }
+& "$env:ANDROID_HOME\build-tools\37.0.0\zipalign.exe" -c -P 16 4 $monetaApk
+if ($LASTEXITCODE -ne 0) { throw 'APK alignment verification failed.' }
 Copy-Item -LiteralPath $monetaApk -Destination .\moneta-release.apk -Force
 (Resolve-Path -LiteralPath .\moneta-release.apk).Path
 $monetaCertificates[0]
