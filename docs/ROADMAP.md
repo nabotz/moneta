@@ -53,7 +53,7 @@ gantt
 | Task | Agent | Done when |
 |---|---|---|
 | T5 Scan flow: camera with pinned tags, gallery picker and bundled sample photo → compress → `/scan` → results → asset detail → buy or add to Jar | Codex (camera + integration) · Pi (cards/detail UI from mockups) | camera, gallery and bundled sample each reach tagged results through the scan flow. Demo sample leads to a $5 review. |
-| T6 Buy: Jupiter quote → cost vs CoinGecko price → swap tx → MWA sign & send → confirm; **Demo mode** (devnet memo + simulated holding), `.skr` receipt and Genesis Verified badge | Codex | Demo signature from a zero-balance wallet on the judge path. Owner-approved real $1–5 xStock buy with signature and explorer link for the video. |
+| T6 Buy: Jupiter quote → cost vs CoinGecko price → swap tx → MWA sign & send → confirm; **Demo mode** (MWA message signing + simulated holding), `.skr` receipt and Seeker verified badge | Codex | Demo signature from a zero-balance wallet on the judge path. Owner-approved real $1–5 xStock buy with signature and explorer link for the video. |
 | T7 Jar: confirmed Demo holding before setup, `.skr` identity, targets, most-underweight pick, weekly local notification and optional recap | Codex (logic, notifications) · Pi (UI) | initial Demo holding, allocation unit tests and screenshots |
 | T8 Explore: asset list, sourced stock details and ETF detail (holdings, sectors, fees, leverage warning). Custom basket is optional. | Pi · Codex review | screenshots · contract tests |
 Daily: reviews (other provider) → coordinator merges to main → `STATUS.md` updated.

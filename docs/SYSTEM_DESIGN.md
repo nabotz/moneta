@@ -8,7 +8,7 @@ One-line: **point the camera at anything → see the listed companies behind it 
 |---|---|
 | Seeker track: native Android, official Solana Mobile template, MWA connect + sign must work when judges install the APK | Expo/React Native from `npx solana-mobile@latest create`; wallet flow built first (T1) |
 | Coingecko key and vision key must never ship in the APK | Every data/AI call goes through our proxy |
-| Judges may have no funds | "Demo mode" with a real wallet signature on devnet, besides the real mainnet buy |
+| Judges may have no funds | Demo uses an MWA message signature authorizing a local simulated buy. Real buys execute on Mainnet. |
 | Tokenized stocks trade on mainnet only; only xStocks + Backpack have DEX liquidity on Solana | Catalog marks each asset `buyable` from real liquidity data |
 | 8 days, solo owner + agents | No database, no user accounts, no custom Solana program; local-first app state |
 | Cheap to run | Aggressive caching; cheapest vision model that passes the eval |
@@ -53,7 +53,7 @@ Why this shape: the proxy holds every key and every expensive call (vision, Coin
 | Styling | Uniwind ^1.7 (Tailwind ~4.1) | Figma tokens → Tailwind theme |
 | Server state | TanStack Query ^5.100 | |
 | Local state / storage | nanostores (template) + react-native-mmkv ^4.3 | Jar, settings, install id |
-| Solana | `@solana/kit` ^8.5, `@solana/kit-plugin-rpc`, `@solana-program/memo` (Demo mode memo tx) | Kit, not web3.js |
+| Solana | `@solana/kit` ^8.5, `@solana/kit-plugin-rpc`, `@solana-program/memo` (template devnet smoke test) | Kit, not web3.js |
 | Wallet | `@wallet-ui/react-native-kit` ^4.4 (Mobile Wallet Adapter) | |
 | Seeker bonus | `@solana-mobile/skr-genesis-token`, `@solana-mobile/skr-domain` (already in template) | Genesis Token badge / .skr name |
 | Added to app | expo-camera or expo-image-picker, expo-image-manipulator, expo-notifications, a chart lib (RN 0.88-compatible, picked in T1) | |
@@ -191,7 +191,7 @@ sequenceDiagram
   W->>R: submit
   A->>R: poll confirmation → refresh /wallet
 ```
-**Demo mode** (Settings → Network: Demo): no funds needed. The app builds a devnet memo transaction ("Jar buy AAPL $1"), the user signs it with MWA, it lands on devnet, and the Jar records a simulated holding. The README states this plainly; the demo video shows a real mainnet buy.
+**Demo mode** (Settings → Network: Demo). The user signs a readable purchase authorization message through MWA. Moneta verifies the wallet signature and records a local simulated holding in Jar. The action requires no funds, fee or transaction broadcast. The demo video shows a real Mainnet buy.
 
 ### 7.3 Weekly save (Jar)
 Local notification on the chosen weekday → open Jar → app picks the **most-underweight** asset:
@@ -220,7 +220,7 @@ Offline · no wallet / user rejected signature · asset not buyable on Solana ("
 |---|---|
 | Proxy | Cloudflare Workers (`wrangler deploy`), one prod env; must stay up until ≥ 22 Dec |
 | App | release APK signed locally (Gradle/EAS local), uploaded to GitHub Releases; `EXPO_PUBLIC_PROXY_URL` baked in (not a secret) |
-| Networks | mainnet for real buys; devnet for Demo mode |
+| Networks | Mainnet for real buys, off-chain MWA authorization for Demo, and devnet for the template wallet smoke test |
 
 ## 12. Testing
 Contract tests (zod) on every proxy route against recorded fixtures (`docs/samples/`) · matcher unit tests (aliases, fuzzy, rejection) · scan eval script (precision@3, latency, cost per scan) · Jar allocation unit tests · manual E2E on emulator with Fake Wallet + one real device run · secret scan.
