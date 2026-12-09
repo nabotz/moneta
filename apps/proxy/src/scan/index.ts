@@ -62,6 +62,12 @@ export async function handleScan(request: Request, env: Env, context: ScanContex
     return Response.json(output, { headers: { 'cache-control': 'no-store' } });
   } catch (error) {
     if (error instanceof VisionError) {
+      if (env.ENVIRONMENT === 'production') {
+        console.warn('vision_scan_failure', {
+          kind: error.kind,
+          upstreamStatus: error.upstreamStatus ?? null,
+        });
+      }
       const status = error.kind === 'timeout' ? 504 : error.kind === 'config' ? 503 : 502;
       const message =
         error.kind === 'timeout'
