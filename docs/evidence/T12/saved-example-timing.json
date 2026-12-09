@@ -1,0 +1,64 @@
+{
+  "apkCommit": "748a74f76468232311e15287d6d63caf7350ed88",
+  "emulator": "Moneta_Release_QA_API36",
+  "scanSource": "saved-example-result",
+  "timeBasis": "harness start",
+  "checkpoints": [
+    {
+      "stage": "install_started",
+      "seconds": 0.07
+    },
+    {
+      "stage": "installed",
+      "seconds": 1.51
+    },
+    {
+      "stage": "launch_started",
+      "seconds": 1.51
+    },
+    {
+      "stage": "app_ready",
+      "seconds": 5.53
+    },
+    {
+      "stage": "mwa_identity",
+      "seconds": 11.61
+    },
+    {
+      "stage": "wallet_connected",
+      "seconds": 14.29
+    },
+    {
+      "stage": "scan_tapped",
+      "seconds": 16.64
+    },
+    {
+      "stage": "scan_failed",
+      "seconds": 18.74
+    },
+    {
+      "stage": "scan_used_saved_sample",
+      "seconds": 19.19
+    },
+    {
+      "stage": "apple_results",
+      "seconds": 21.55
+    },
+    {
+      "stage": "buy_review_tapped",
+      "seconds": 24.3
+    },
+    {
+      "stage": "mwa_message_prompt",
+      "seconds": 31.02
+    },
+    {
+      "stage": "demo_receipt",
+      "seconds": 33.3
+    },
+    {
+      "stage": "first_jar_holding",
+      "seconds": 35.94
+    }
+  ]
+}

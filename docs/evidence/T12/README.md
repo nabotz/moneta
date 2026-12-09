@@ -34,6 +34,12 @@ The receipt shows a simulated $5.00 USDC purchase and 0.01418801 AAPL. The test 
 
 The gallery test selected the credited Apple JPEG through Android Photo Picker. The [preview](10-release-gallery-preview.png) loaded and the app then showed the [daily scan quota response](11-release-gallery-quota.png) from the production Worker. No live recognition result was available in this pass.
 
+## Timed repeat with the saved example
+
+Reinstalled the same APK on the separate test emulator and connected a fresh Fake Wallet test account. The repeat reached the first $5 holding in **35.94 seconds from the start of installation** and **34.43 seconds from the launch command**. Fake Wallet verified the release identity at 11.61 s, the bundled photo returned the same local error at 18.74 s, the saved result opened at 21.55 s, and one Demo message prompt appeared at 31.02 s. The receipt opened at 33.30 s. This measures the saved-example recovery path. Live recognition remains to be timed.
+
+[Repeat run checkpoints](saved-example-timing.json)
+
 ## Release-only sample failure
 
-The signed APK includes `app.moneta.own:drawable/assets_scan_phoneapple01`. Android logs showed Glide interpreting the resource name as `/assets_scan_phoneapple01`, followed by `FileNotFoundException`. The bundled file is present and the release app needs to pass an Android resource URI to the image manipulator. After the code is reviewed, retest the live bundled sample and one gallery photo in the next signed APK. Production-wallet and physical Seeker checks remain open.
+The signed APK includes `app.moneta.own:drawable/assets_scan_phoneapple01`. Android resolved it to `res/d6.jpg`, whose SHA-256 matched the bundled source JPEG. Logs showed Glide interpreting the resource name as `/assets_scan_phoneapple01`, followed by `FileNotFoundException`. The release app needs to pass an Android resource URI to the image manipulator. Retest the live bundled sample and one gallery photo in the next signed APK. Production-wallet and physical Seeker checks remain open.
