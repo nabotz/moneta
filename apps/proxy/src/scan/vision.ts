@@ -100,7 +100,8 @@ export async function analyzePhoto(imageBase64: string, env: Env, options: Visio
       const response = await fetchImpl(`${baseUrl}/chat/completions`, {
         method: 'POST',
         headers: { authorization: `Bearer ${apiKey}`, 'content-type': 'application/json' },
-        redirect: 'error',
+        // Workers only accept 'follow' or 'manual'; a 3xx is then a non-ok response and fails as upstream.
+        redirect: 'manual',
         signal: controller.signal,
         body: JSON.stringify({
           model,

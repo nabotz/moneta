@@ -38,7 +38,7 @@ describe('Gemini scan client', () => {
     const [url, init] = fetchImpl.mock.calls[0];
     const payload = JSON.parse(String(init?.body));
     expect(url).toBe(`${GEMINI_BASE_URL}/chat/completions`);
-    expect(init?.redirect).toBe('error');
+    expect(init?.redirect).toBe('manual');
     expect(payload.response_format.type).toBe('json_schema');
     expect(payload.messages[1].content[0].image_url.url).toBe(`data:image/jpeg;base64,${imageBase64}`);
   });
