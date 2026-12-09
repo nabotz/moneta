@@ -10,10 +10,10 @@ The [Seeker win plan](WIN_PLAN.md) now sets delivery priorities. Phase 4 include
 | D1 design and Android theme v2 | Codex → Pi | ✅ **merged** at `d895366`. Native tabs and loading skeletons reviewed by Pi. | nabotz/d1-moneta-theme | [Android evidence](evidence/D1/README.md). Penpot archive committed at `518ff3d`. | — |
 | T1 app shell + wallet | Codex → Pi review | ✅ **merged** into `main` at `013c64b`. **G2 passed.** Moneta stays on the Seeker track. | nabotz/t1-app-shell | [Devnet memo and Fake Wallet screenshots](evidence/T1/README.md), signature `4E5kAW…bFxoYR`, slot `530818877`. See the main verification below. | — |
 | T1 follow-up F1, F5 and F6 | Pi → Codex review | ✅ **merged** into `main` at `55c8c90`. | nabotz/t1-follow-up | [Review, checks and Android screenshots](evidence/T1/follow-up.md) | — |
-| T2 proxy core | Pi / DeepSeek → Codex review | ✅ **merged** (`a575df6`) and deployed. | nabotz/t2-proxy | [Review](evidence/T2/review.md). After the T3 merge, [health](https://moneta-proxy.kelavosy.workers.dev/health) returned 200 and [catalog](https://moneta-proxy.kelavosy.workers.dev/catalog?limit=1) still returned 500 with a configuration error. Wrangler reports the `COINGECKO_API_KEY` binding on the active Worker version. | The Worker still sees no usable CoinGecko binding at runtime. The owner can re-enter it in their terminal, then the coordinator can retest live quotes. |
-| T3 scan AI + eval | Codex → Pi review | ✅ **merged** after Pi review passed in `ctx_efa8a87e05aa`. Coordinator selected `gemini-3.1-flash-lite` under the closest-model criterion. | nabotz/t3-scan | [Eval](evidence/T3/eval.md). 23/23 labeled company scenes, 95.7% precision among returned top-three companies, and local p50 2.04 s / p95 8.82 s. | Fixed precision@3 reached the frozen dataset ceiling of 34.8%. The 80% target remains unmet. The owner-entered vision secret and live Worker latency with quotes are pending. |
+| T2 proxy core | Pi / DeepSeek → Codex review | ✅ **merged** (`a575df6`) and deployed. CoinGecko key replacement restored the catalog. | nabotz/t2-proxy | [Health](https://moneta-proxy.kelavosy.workers.dev/health) and [catalog](https://moneta-proxy.kelavosy.workers.dev/catalog) both returned HTTP 200 on the T3 deploy. The catalog has 1,092 assets and 52 positive live quotes. | — |
+| T3 scan AI + eval | Codex → Pi review | ✅ **merged** after Pi review passed in `ctx_efa8a87e05aa`. `gemini-3.1-flash-lite` is configured on Worker `5fd4b728`. | nabotz/t3-scan | [Local eval](evidence/T3/eval.md) measured p50 2.04 s / p95 8.82 s. [Production check](evidence/T3/worker.md) verified the build, bindings, health and live catalog. | Five deployed `/scan` calls returned HTTP 502. The local Gemini control returned HTTP 200. Successful Worker latency with live quotes is pending. The 80% fixed precision@3 target remains unmet at the 34.8% frozen-label ceiling. |
 | T4 data builders | Pi / DeepSeek → Codex review | ✅ **merged** (3d09192): live catalog 1,092 assets, 783 Solana listings, 52 buyable; 33 tests | nabotz/t4-data | [Data review](evidence/T4/REVIEW.md). The 30 curated eval JPEGs are in `3ba85e9`. | ETF profiles need Alpha Vantage key. |
-| T5 camera and scan UI | Codex + Pi | Codex sample integration `ctx_aedd6148c213` and Pi tagged results UI `ctx_064df7f27c53` are running. | nabotz/t5-scan-integration, nabotz/t5-scan-ui | [T5 spec](specs/T5-scan-camera.md) connects the bundled Apple photo to the $5 Demo flow. Both dispatches start with existing dependencies and mocks. | Native camera, gallery and image processing packages and the updated dev client need owner approval. Live Worker scan needs the vision secret. |
+| T5 camera and scan UI | Codex + Pi | Codex integration `ctx_aedd6148c213` and Pi tagged results UI `ctx_064df7f27c53` are running. The owner approved the three Expo modules and the dev client rebuild and reinstall. | nabotz/t5-scan-integration, nabotz/t5-scan-ui | [T5 spec](specs/T5-scan-camera.md) connects the bundled Apple photo to the $5 Demo flow. Codex owns the emulator for the approved rebuild and install. | Build and install evidence pending. Live T5 scan depends on restoring Worker `/scan`. |
 | T6 Buy + Demo mode | Codex → Pi review | ✅ **merged** after Pi review passed at `2aaa7ee`. | nabotz/t6-buy-demo | [Android](evidence/T6/fee-free-demo.md) shows a $5 Demo message from a fresh wallet and the receipt persisting after restart. [Review](evidence/T6/review.md) records 139 passing tests on the combined T3 and T6 candidate. | Positive Seeker identity, signed APK timing, and a compatible wallet beyond Fake Wallet remain to be checked. The video trade requires separate owner approval of the exact trade. |
 | T7 Jar weekly save | Codex logic + Pi UI | ✅ **merged** after Pi re-review passed at `88c385b` and closed the three blockers. | nabotz/t7-jar-integration | [Android and review](evidence/T7/integration/README.md). First $5 holding before setup, same weekly save after a decline and restart, one $5 credit on confirmation, and zero reminders after disconnect. All 218 combined tests passed. | Positive SKR and weekly delivery at the scheduled time still need evidence. |
 | T8 Explore and ETF detail | Pi → Codex review | ✅ **core merged** after review of `4be9dd7` and `ddad625`. The optional basket stays on the task branch at `d3a165a`. | nabotz/t8-explore-etf, nabotz/phase2a-android | [Android and core integration](evidence/T8/core-integration.md). Buy NVDA opens T6's $5 Demo review. All 165 combined tests passed, including 26 for Explore. | Offline, leveraged and missing-profile Android coverage still awaits live data or a permitted mock setup. |
@@ -24,7 +24,7 @@ T3 merge verification passed 129 Vitest tests and the proxy and eval runner type
 
 Phase 2a is on `main`. T5 connects the camera, gallery and bundled sample to T3 Scan, T8 Explore detail and the $5 T6 Demo review. T9–T12 remain queued for integration, security review, release and submission.
 
-1. When the owner has set the vision key, configure the model and endpoint, verify the CoinGecko binding, deploy the reviewed Worker, and measure live scan latency with quotes.
+1. Diagnose the deployed Gemini call, then measure successful Worker scan latency with live quotes.
 2. Implement T5. Reuse the verified T6 and T7 handoff to finish the photo-to-Jar judge path.
 3. Finish the three T8 Android data-state checks once live data or a permitted mock is available. Keep the feature freeze at the end of December 13 and the release kit in Phase 4.
 
@@ -33,7 +33,6 @@ The T8 evidence records an `npm install` in its worktree without recorded owner 
 ## Open owner decisions
 
 - When a fresh Mainnet review is available, approve the exact xStock trade for the video and sign with the owner wallet. T6's historical unsigned example used 1.26 USDC for AAPLx.
-- Confirm the production CoinGecko binding before the live-data device pass. Public requests currently show a configuration error on the catalog.
 
 ## Main verification after T1
 
@@ -74,13 +73,13 @@ F1 and F5 remain intact, and F6 copy works with the D1 list layouts. Pi noted th
 
 ## T3 Worker configuration
 
-The December 12–13 Orca kickoff automation is disabled after the early T3 start. Codex ran the local eval with Node's `--env-file`. Worker integration awaits the owner's confirmation that `VISION_API_KEY` is set. The public settings are `VISION_MODEL=gemini-3.1-flash-lite` and `VISION_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai`.
+The owner authorized Claude to set both Worker API key secrets without printing their values. The previous CoinGecko key was empty at runtime. The replacement restored live quotes. The coordinator deployed the reviewed Worker with the public Gemini endpoint and model in Wrangler's `[vars]`. The local eval used Node's `--env-file` and the early start superseded the scheduled December 12–13 kickoff. [Production evidence](evidence/T3/worker.md)
 
 ## Owner to-do
 - [x] Fund the Fake Wallet on **devnet** at faucet.solana.com: `6xuM3akoxBgs6LDcxe1Jrr2DJYDxMarqMqPu6ZftYS1u` (any amount ≥ 0.01 SOL)
 - [x] Emulator and Fake Wallet ready for T1's G2 sign-and-send check
-- [ ] Set the Google AI Studio key as the `VISION_API_KEY` Worker secret from the owner's terminal when requested for T3 Worker testing.
-- [ ] Re-enter `COINGECKO_API_KEY` on the production Worker. Binding metadata is present, and the catalog route still returns the missing-configuration error.
+- [x] Set the `VISION_API_KEY` and replace the `COINGECKO_API_KEY` Worker secrets through the owner's authorized setup.
+- [x] Approve `expo-camera`, `expo-image-picker`, `expo-image-manipulator`, and the T5 debug dev client rebuild and reinstall.
 - [ ] Alpha Vantage free key (`.env` → `ALPHAVANTAGE_API_KEY`)
 - [x] Cloudflare account, `RATE_LIMIT` KV namespaces and `COINGECKO_API_KEY` ready for the first proxy deploy
 - [x] Approve the v2 design direction (gate G1)
