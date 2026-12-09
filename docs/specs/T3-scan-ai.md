@@ -27,5 +27,11 @@ Only the Codex eval process may load `VISION_API_KEY` from the main checkout via
 
 The coordinator selected `gemini-3.1-flash-lite` under the closest-model criterion. The frozen company labels allow at most 24 correct results in 69 slots, so the 80% fixed precision@3 target remains unmet. Gemini 3.1 reached the 34.8% ceiling, found a correct company in all 23 labeled scenes, and scored 95.7% precision among returned top-three companies. It was the cheapest model measured. Workers AI was left untested because the same labels impose the same ceiling. The local p50 was 2.04 s. The deployed Worker still needs an end-to-end latency check with live quotes. [Eval results](../evidence/T3/eval.md) · [Decision log](../DECISIONS.md)
 
+## Live scan reliability, 9 Dec 2026
+
+The Worker keeps Gemini 3.1 Flash-Lite as primary. A 503 or attempt timeout allows one Gemini retry. Two consecutive eligible failures allow one `@cf/google/gemma-4-26b-a4b-it` attempt through the Workers AI binding. Invalid Gemini JSON and a Gemini 400 that explicitly rejects structured output can use the same single retry within Gemini. An explicit schema rejection uses prompt-only JSON on the retry. Redirects, configuration and auth errors do not allow provider failover.
+
+The 10-second deadline covers the scan route, including rate limiting, body reading, inference, matching and quote enrichment. Quotes are optional and time-bounded. An isolated eval uses a live AI binding and reports timing for all 30 frozen photos. The pre-existing cardboard scene exclusion applies to match scoring. [Reliability evidence](../evidence/T3/live-fallback.md)
+
 ## Out of scope
 App camera UI (T5), catalog building (T4), deployment.

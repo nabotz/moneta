@@ -111,9 +111,9 @@ export class QuoteService {
         for (const token of rows) {
           if (token.priceUsd !== undefined && token.priceUsd > 0) prices.set(token.address, token.priceUsd);
         }
-      } catch (error) {
+      } catch {
         // A missing price is not worth failing the whole catalog for.
-        console.warn('quotes: onchain price fallback failed', error instanceof Error ? error.message : error);
+        console.warn('quotes: onchain price fallback failed');
       }
     }
     return prices;

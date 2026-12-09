@@ -309,7 +309,7 @@ function ScanPrivacy() {
     <Text className="text-muted" style={typography.label}>
       {isMockApi
         ? 'This build uses sample results. Photos stay on this device.'
-        : 'Moneta sends scanned photos to Google Gemini. Google may use them to improve its products. Avoid personal photos.'}
+        : 'Moneta sends scanned photos to Google Gemini. If Gemini is unavailable, Moneta may use Cloudflare Workers AI. Google may use scans to improve its products. Avoid personal photos.'}
     </Text>
   )
 }

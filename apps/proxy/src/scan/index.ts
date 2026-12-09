@@ -6,6 +6,7 @@ import type { Env } from '../env';
 import { HttpError, errorBody } from '../errors';
 import { meta } from '../http';
 import { MAX_BODY_BYTES } from '../limits';
+import { DeadlineExceeded, SCAN_TIMEOUT_MS, beforeDeadline } from './deadline';
 import { createMatcher } from './matcher';
 import { VisionError, analyzePhoto } from './vision';
 
@@ -13,82 +14,125 @@ export interface ScanContext {
   services?: ProxyServices;
   maxBodyBytes?: number;
   analyze?: typeof analyzePhoto;
+  deadline?: number;
 }
 
+const QUOTE_TIMEOUT_MS = 700;
+const MIN_QUOTE_WINDOW_MS = 200;
+const RESPONSE_RESERVE_MS = 100;
+const noStore = { 'cache-control': 'no-store' };
 let matcher: ReturnType<typeof createMatcher> | undefined;
 
 export async function handleScan(request: Request, env: Env, context: ScanContext = {}): Promise<Response> {
+  const deadline = context.deadline ?? Date.now() + SCAN_TIMEOUT_MS;
   try {
-    const body = await readRequest(request, context.maxBodyBytes ?? MAX_BODY_BYTES);
-    const parsed = ScanRequest.safeParse(body);
-    if (!parsed.success) throw new HttpError(400, 'bad_request', 'Send a JPEG photo in the scan request.');
-
-    const { imageBase64, currency } = parsed.data;
-    validateImage(imageBase64);
-    const result = await (context.analyze ?? analyzePhoto)(imageBase64, env);
-    matcher ??= createMatcher(loadCatalog(), aliasesJson, themesJson);
-    const matches = matcher.matchCompanies(result.companies);
-    const fallback = matches.length === 0 ? matcher.fallbackFor(result.seen) : undefined;
-    const services = context.services ?? (env.COINGECKO_API_KEY ? new ProxyServices(env) : undefined);
-    let quotes = new Map<string, AssetQuote | null>();
-    if (matches.length && services) {
-      try {
-        quotes = await services.quotes.quotesFor(
-          matches.map(({ entry }) => entry),
-          currency,
-        );
-      } catch {
-        // A successful scan can show its catalog matches with null quotes.
-      }
-    }
-
-    const output = ScanResponse.parse({
-      data: {
-        scanId: crypto.randomUUID(),
-        seen: result.seen,
-        companies: matches.map(({ entry, company }) => ({
-          assetId: entry.id,
-          name: entry.name,
-          symbol: entry.symbol,
-          relation: company.relation,
-          why: company.why,
-          confidence: company.confidence,
-          quote: quotes.get(entry.id) ?? null,
-        })),
-        ...(fallback ? { fallback } : {}),
-      },
-      meta: meta(services?.stale.isStale),
-    });
-    return Response.json(output, { headers: { 'cache-control': 'no-store' } });
+    return await beforeDeadline(deadline, (signal) => scan(request, env, context, deadline, signal));
   } catch (error) {
-    if (error instanceof VisionError) {
-      if (env.ENVIRONMENT === 'production') {
-        console.warn('vision_scan_failure', {
-          kind: error.kind,
-          upstreamStatus: error.upstreamStatus ?? null,
-        });
-      }
-      const status = error.kind === 'timeout' ? 504 : error.kind === 'config' ? 503 : 502;
-      const message =
-        error.kind === 'timeout'
-          ? 'The photo scan timed out. Please try again.'
-          : 'The photo scan is temporarily unavailable. Please try again later.';
-      const retryable = error.kind !== 'config' && ![400, 401, 403, 404].includes(error.upstreamStatus ?? 0);
-      return Response.json(errorBody('vision_failed', message, retryable), { status });
-    }
-    if (error instanceof HttpError) {
-      return Response.json(errorBody(error.code, error.message, error.retryable), { status: error.status });
-    }
-    return Response.json(errorBody('internal', 'Something went wrong on our side.', true), { status: 500 });
+    return scanErrorResponse(error, env);
   }
 }
 
-async function readRequest(request: Request, limit: number): Promise<unknown> {
+async function scan(request: Request, env: Env, context: ScanContext, deadline: number, signal: AbortSignal) {
+  const body = await readRequest(request, context.maxBodyBytes ?? MAX_BODY_BYTES, signal);
+  signal.throwIfAborted();
+  const parsed = ScanRequest.safeParse(body);
+  if (!parsed.success) throw new HttpError(400, 'bad_request', 'Send a JPEG photo in the scan request.');
+
+  const { imageBase64, currency } = parsed.data;
+  validateImage(imageBase64);
+  const result = await (context.analyze ?? analyzePhoto)(imageBase64, env, {
+    deadline,
+  });
+  signal.throwIfAborted();
+  matcher ??= createMatcher(loadCatalog(), aliasesJson, themesJson);
+  const matches = matcher.matchCompanies(result.companies);
+  const fallback = matches.length === 0 ? matcher.fallbackFor(result.seen) : undefined;
+  const services = context.services ?? (env.COINGECKO_API_KEY ? new ProxyServices(env) : undefined);
+  const quoteDeadline = Math.min(Date.now() + QUOTE_TIMEOUT_MS, deadline - RESPONSE_RESERVE_MS);
+  let quotes = new Map<string, AssetQuote | null>();
+  if (matches.length && services && quoteDeadline - Date.now() >= MIN_QUOTE_WINDOW_MS) {
+    try {
+      quotes = await beforeDeadline(quoteDeadline, () =>
+        services.quotes.quotesFor(
+          matches.map(({ entry }) => entry),
+          currency,
+        ),
+      );
+    } catch {
+      // QuoteService can continue its cache work. The scan returns its matches with null quotes.
+    }
+  }
+
+  const output = ScanResponse.parse({
+    data: {
+      scanId: crypto.randomUUID(),
+      seen: result.seen,
+      companies: matches.map(({ entry, company }) => ({
+        assetId: entry.id,
+        name: entry.name,
+        symbol: entry.symbol,
+        relation: company.relation,
+        why: company.why,
+        confidence: company.confidence,
+        quote: quotes.get(entry.id) ?? null,
+      })),
+      ...(fallback ? { fallback } : {}),
+    },
+    meta: meta(quotes.size > 0 && services?.stale.isStale),
+  });
+  return Response.json(output, { headers: noStore });
+}
+
+export function scanErrorResponse(error: unknown, env?: Env): Response {
+  if (error instanceof DeadlineExceeded) {
+    return Response.json(errorBody('vision_failed', 'The photo scan timed out. Please try again.', true), {
+      status: 504,
+      headers: noStore,
+    });
+  }
+  if (error instanceof VisionError) {
+    if (env?.ENVIRONMENT === 'production') {
+      console.warn('vision_scan_failure', {
+        provider: error.provider,
+        kind: error.kind,
+        upstreamStatus: error.upstreamStatus ?? null,
+      });
+    }
+    const timedOut = error.kind === 'timeout';
+    const unconfigured = error.kind === 'config' || error.kind === 'fallback_unavailable';
+    const status = timedOut ? 504 : unconfigured ? 503 : 502;
+    const message = timedOut
+      ? 'The photo scan timed out. Please try again.'
+      : 'The photo scan is temporarily unavailable. Please try again later.';
+    const retryable =
+      error.kind !== 'config' && error.kind !== 'redirect' && ![400, 401, 403, 404].includes(error.upstreamStatus ?? 0);
+    return Response.json(errorBody('vision_failed', message, retryable), {
+      status,
+      headers: noStore,
+    });
+  }
+  if (error instanceof HttpError) {
+    return Response.json(errorBody(error.code, error.message, error.retryable), {
+      status: error.status,
+      headers: noStore,
+    });
+  }
+  return Response.json(errorBody('internal', 'Something went wrong on our side.', true), {
+    status: 500,
+    headers: noStore,
+  });
+}
+
+async function readRequest(request: Request, limit: number, signal: AbortSignal): Promise<unknown> {
   const tooLarge = () =>
     new HttpError(413, 'image_too_large', 'That request body is too large. Please retake the photo.');
   if (Number(request.headers.get('content-length')) > limit) throw tooLarge();
 
   const reader = request.body?.getReader();
+  const cancel = () => {
+    void reader?.cancel().catch(() => undefined);
+  };
+  signal.addEventListener('abort', cancel, { once: true });
   const decoder = new TextDecoder();
   let size = 0;
   let body = '';
@@ -99,7 +143,7 @@ async function readRequest(request: Request, limit: number): Promise<unknown> {
         if (done) break;
         size += value.byteLength;
         if (size > limit) {
-          void reader.cancel().catch(() => undefined);
+          cancel();
           throw tooLarge();
         }
         body += decoder.decode(value, { stream: true });
@@ -110,6 +154,7 @@ async function readRequest(request: Request, limit: number): Promise<unknown> {
     if (error instanceof HttpError) throw error;
     throw new HttpError(400, 'bad_request', 'The request body must be JSON.');
   } finally {
+    signal.removeEventListener('abort', cancel);
     reader?.releaseLock();
   }
 }

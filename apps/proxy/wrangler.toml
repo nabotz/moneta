@@ -20,6 +20,9 @@ ENVIRONMENT = "production"
 VISION_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai"
 VISION_MODEL = "gemini-3.1-flash-lite"
 
+[ai]
+binding = "AI"
+
 # Rate-limit counters (see src/limits.ts): 30 scans/day, 300 calls/hour, per install id and per IP.
 # One namespace is enough — keys are namespaced per bucket.
 #

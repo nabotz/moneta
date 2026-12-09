@@ -7,29 +7,44 @@ import { loadCatalog } from '../../apps/proxy/src/catalog';
 import { aliasesJson, themesJson } from '../../apps/proxy/src/data.generated';
 import { handleScan } from '../../apps/proxy/src/scan';
 import { createMatcher } from '../../apps/proxy/src/scan/matcher';
-import { GEMINI_BASE_URL, VisionError, analyzePhoto } from '../../apps/proxy/src/scan/vision';
+import {
+  GEMINI_BASE_URL,
+  GEMINI_MODEL,
+  WORKERS_AI_MODEL,
+  VisionError,
+  analyzePhoto,
+} from '../../apps/proxy/src/scan/vision';
 import { loadDataset } from './dataset';
+import { openLiveBinding } from './live-binding';
 
 type ResponseBody = ReturnType<typeof ScanResponse.parse>;
 const models = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'] as const;
 const latest = 'gemini-flash-lite-latest';
+const frozenManifest = '53d611ec14b2081cb3511938da2d83776b304d639880339b8d61ca4cb8e35ba0';
+const excludedScene = 'generic-cardboard-01';
 const prices: Record<string, { input: number; output: number }> = {
   'gemini-3.5-flash-lite': { input: 0.3, output: 2.5 },
   'gemini-3.1-flash-lite': { input: 0.25, output: 1.5 },
+  [WORKERS_AI_MODEL]: { input: 0.1, output: 0.3 },
 };
 
 interface Row {
   id: string;
   expected: string[];
   target: 'company' | 'theme' | 'unmatched';
+  excludedFromScoring?: boolean;
   returned: string[];
   fallback: string[];
   status: number;
   failure?: string;
   upstreamStatus?: number;
   latencyMs: number;
-  pacingMs: number;
   requests: number;
+  forced503s?: number;
+  workersAiRequests?: number;
+  workersAiInput?: number;
+  workersAiOutput?: number;
+  failureProvider?: string;
   meteredRequests: number;
   input: number;
   output: number;
@@ -39,14 +54,16 @@ interface Row {
 }
 
 function summarize(rows: Row[], catalog: ReadonlyMap<string, CatalogEntry['type']>, requestedModel: string) {
-  const positives = rows.filter(({ target }) => target === 'company');
-  const negatives = rows.filter(({ target }) => target === 'unmatched');
-  const themeTargets = rows.filter(({ target }) => target === 'theme');
+  const scored = rows.filter((row) => !row.excludedFromScoring);
+  const positives = scored.filter(({ target }) => target === 'company');
+  const negatives = scored.filter(({ target }) => target === 'unmatched');
+  const themeTargets = scored.filter(({ target }) => target === 'theme');
   const successfulLatency = rows
     .filter(({ status }) => status === 200)
     .map(({ latencyMs }) => latencyMs)
     .sort((a, b) => a - b);
-  const percentile = (p: number) => successfulLatency[Math.ceil(successfulLatency.length * p) - 1] ?? null;
+  const allLatency = rows.map(({ latencyMs }) => latencyMs).sort((a, b) => a - b);
+  const percentile = (sorted: number[], p: number) => sorted[Math.ceil(sorted.length * p) - 1] ?? null;
   const hitsAt3 = (row: Row) => row.returned.slice(0, 3).filter((id) => row.expected.includes(id)).length;
   const average = (values: number[]) =>
     values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null;
@@ -58,6 +75,7 @@ function summarize(rows: Row[], catalog: ReadonlyMap<string, CatalogEntry['type'
 
   return {
     scans: rows.length,
+    scored: scored.length,
     successful: successfulLatency.length,
     branded: positives.length,
     noCatalogCompany: negatives.length,
@@ -67,7 +85,7 @@ function summarize(rows: Row[], catalog: ReadonlyMap<string, CatalogEntry['type'
     precisionAmongReturnedAt3: average(positives.map((row) => hitsAt3(row) / (Math.min(3, row.returned.length) || 1))),
     correctCompanyRate: average(positives.map((row) => Number(row.returned.some((id) => row.expected.includes(id))))),
     correctCompanyRateAll: average(
-      rows.map((row) => Number(row.target === 'company' && row.returned.some((id) => row.expected.includes(id)))),
+      scored.map((row) => Number(row.target === 'company' && row.returned.some((id) => row.expected.includes(id)))),
     ),
     noCompanyFallbackRate: average(
       negatives.map((row) => Number(row.returned.length === 0 && row.fallback.length > 0)),
@@ -76,9 +94,14 @@ function summarize(rows: Row[], catalog: ReadonlyMap<string, CatalogEntry['type'
       themeTargets.map((row) => Number(row.fallback.some((id) => row.expected.includes(id)))),
     ),
     nonCatalogIds: rows.flatMap((row) => [...row.returned, ...row.fallback]).filter((id) => !catalog.has(id)).length,
-    p50Ms: percentile(0.5),
-    p95Ms: percentile(0.95),
+    p50Ms: percentile(successfulLatency, 0.5),
+    p95Ms: percentile(successfulLatency, 0.95),
+    allP50Ms: percentile(allLatency, 0.5),
+    allP95Ms: percentile(allLatency, 0.95),
+    maxMs: allLatency.at(-1) ?? null,
     requests: rows.reduce((total, row) => total + row.requests, 0),
+    workersAiRequests: rows.reduce((total, row) => total + (row.workersAiRequests ?? 0), 0),
+    workersAiSuccesses: rows.filter((row) => row.status === 200 && row.workersAiRequests).length,
     meanPaidEquivalentUsd: average(costs),
     scansWithMeasuredCost: costs.length,
   };
@@ -94,6 +117,8 @@ async function main() {
       ids: { type: 'string' },
       exclude: { type: 'string' },
       'check-thresholds': { type: 'boolean' },
+      'live-reliability': { type: 'boolean' },
+      'forced-only': { type: 'boolean' },
       examples: { type: 'string' },
       output: { type: 'string' },
     },
@@ -106,6 +131,12 @@ async function main() {
   }
   if (!values.review)
     throw new EvalError('Live evaluation requires --review to bind each inspected scene to its JPEG hash.');
+  const live = values['live-reliability'] === true || values['forced-only'] === true;
+  if (live && (dataset.manifestSha256 !== frozenManifest || dataset.photos.length !== 30 || values.exclude)) {
+    throw new EvalError(
+      'Reliability evaluation requires all 30 frozen, reviewed files and its built-in label exclusion.',
+    );
+  }
   const selected = values.ids?.split(',');
   const excluded = new Set(values.exclude?.split(','));
   const examples = new Set(values.examples?.split(','));
@@ -120,66 +151,77 @@ async function main() {
   const exclusions = [...dataset.exclusions];
   const photos = dataset.photos.filter((photo) => {
     if (selected && !selected.includes(photo.id)) return false;
+    if (live && photo.id === excludedScene) {
+      exclusions.push({
+        id: photo.id,
+        reason: 'excluded from match scoring in scene review',
+      });
+      return true;
+    }
     if (excluded.has(photo.id)) {
       exclusions.push({ id: photo.id, reason: 'excluded in scene review' });
       return false;
     }
     const missingIds = photo.expectedAssetIds.filter((id) => !catalog.has(id));
     if (missingIds.length)
-      exclusions.push({ id: photo.id, reason: `expected ids absent from catalog: ${missingIds.join(', ')}` });
+      exclusions.push({
+        id: photo.id,
+        reason: `expected ids absent from catalog: ${missingIds.join(', ')}`,
+      });
     return missingIds.length === 0;
   });
-  if (!photos.length)
+  if (!photos.length || (live && !selected && photos.length !== 30))
     throw new EvalError(
       'No reviewed photos with catalog-valid labels. Generate the proxy data first with the existing embed script.',
     );
-  const apiKey = process.env.VISION_API_KEY;
+  const apiKey = values['forced-only'] ? 'forced-503-eval' : process.env.VISION_API_KEY;
   if (!apiKey?.trim()) throw new EvalError('VISION_API_KEY is missing in this Node process.');
 
-  let nextRequestAt = 0;
   const requestTimes: number[] = [];
-  async function waitForSlot(signal?: AbortSignal | null) {
-    const remaining = nextRequestAt - performance.now();
-    if (remaining > 0) await delay(Math.ceil(remaining), undefined, { signal: signal ?? undefined });
+  async function waitForScanSlot() {
+    // Reserve two slots in the rolling window before the scan starts. The retry uses
+    // the same caps as production, so quota pacing cannot turn it into a local timeout.
+    const oldest = requestTimes.at(-14);
+    const remaining = oldest === undefined ? 0 : oldest + 60_100 - performance.now();
+    if (remaining > 0) await delay(Math.ceil(remaining));
   }
-  async function pacedFetch(url: string | URL | Request, init?: RequestInit, afterWait?: (ms: number) => void) {
+  const recordedFetch: typeof fetch = async (url, init) => {
     if (url !== `${GEMINI_BASE_URL}/models` && url !== `${GEMINI_BASE_URL}/chat/completions`)
       throw new EvalError('Unexpected Gemini endpoint.');
-    const waitStart = performance.now();
-    await waitForSlot(init?.signal);
     init?.signal?.throwIfAborted();
-    const now = performance.now();
-    afterWait?.(now - waitStart);
-    requestTimes.push(now);
-    nextRequestAt = now + 4_100;
-    return fetch(url, { ...init, redirect: 'error' });
-  }
+    requestTimes.push(performance.now());
+    return fetch(url, { ...init, redirect: 'manual' });
+  };
 
-  const discovery = await pacedFetch(`${GEMINI_BASE_URL}/models`, {
-    headers: { authorization: `Bearer ${apiKey}` },
-    signal: AbortSignal.timeout(12_000),
-  });
-  if (!discovery.ok) throw new EvalError(`Gemini model discovery returned HTTP ${discovery.status}.`);
-  const listed = (await discovery.json()) as { data?: { id: string }[] };
-  if (!Array.isArray(listed.data)) throw new EvalError('Gemini model discovery returned an unexpected shape.');
-  const relevantIds = [...models, latest];
-  const advertised = listed.data.map(({ id }) => id.replace(/^models\//, '')).filter((id) => relevantIds.includes(id));
-  console.error(
-    `Advertised Flash-Lite IDs: ${advertised.join(', ') || 'none'}. Evaluating ${photos.length} reviewed scene(s).`,
-  );
+  let advertised: string[] = [];
+  if (!live) {
+    const discovery = await recordedFetch(`${GEMINI_BASE_URL}/models`, {
+      headers: { authorization: `Bearer ${apiKey}` },
+      signal: AbortSignal.timeout(12_000),
+    });
+    if (!discovery.ok) throw new EvalError(`Gemini model discovery returned HTTP ${discovery.status}.`);
+    const listed = (await discovery.json()) as { data?: { id: string }[] };
+    if (!Array.isArray(listed.data)) throw new EvalError('Gemini model discovery returned an unexpected shape.');
+    const relevantIds = [...models, latest];
+    advertised = listed.data.map(({ id }) => id.replace(/^models\//, '')).filter((id) => relevantIds.includes(id));
+  }
+  console.error(`Evaluating ${photos.length} reviewed scene(s).`);
+  const binding = live ? await openLiveBinding() : undefined;
 
   const results = new Map<string, Row[]>();
   const unavailable = new Set<string>();
-  async function run(candidates: readonly string[]) {
-    for (const model of candidates) results.set(model, []);
+  async function run(candidates: readonly string[], force = false) {
+    const keyFor = (model: string) => (force ? 'forced-fallback' : live ? 'whole-path' : model);
+    for (const model of candidates) results.set(keyFor(model), []);
     for (const photo of photos) {
       for (const model of candidates) {
-        if (unavailable.has(model)) continue;
-        await waitForSlot();
+        if (!live && unavailable.has(model)) continue;
+        if (!force) await waitForScanSlot();
         const start = performance.now();
         const firstRequest = requestTimes.length;
         const row: Row = {
           id: photo.id,
+          ...(live && photo.id === excludedScene ? { excludedFromScoring: true } : {}),
           expected: photo.expectedAssetIds,
           target: photo.expectedAssetIds.some((id) => catalog.get(id) === 'stock')
             ? 'company'
@@ -190,7 +232,6 @@ async function main() {
           fallback: [],
           status: 0,
           latencyMs: 0,
-          pacingMs: 0,
           requests: 0,
           meteredRequests: 0,
           input: 0,
@@ -199,18 +240,39 @@ async function main() {
         const response = await handleScan(
           new Request('https://local.invalid/scan', {
             method: 'POST',
-            body: JSON.stringify({ imageBase64: photo.bytes.toString('base64'), mimeType: 'image/jpeg' }),
+            body: JSON.stringify({
+              imageBase64: photo.bytes.toString('base64'),
+              mimeType: 'image/jpeg',
+            }),
           }),
-          { VISION_API_KEY: apiKey, VISION_BASE_URL: GEMINI_BASE_URL, VISION_MODEL: model },
           {
-            analyze: async (image, env) => {
+            VISION_API_KEY: force ? 'forced-503-eval' : apiKey,
+            VISION_BASE_URL: GEMINI_BASE_URL,
+            VISION_MODEL: model,
+            AI: binding && {
+              run: (name, input) => {
+                row.workersAiRequests = (row.workersAiRequests ?? 0) + 1;
+                return binding.ai.run(name, input);
+              },
+            },
+          },
+          {
+            analyze: async (image, env, options) => {
               try {
                 const vision = await analyzePhoto(image, env, {
-                  fetchImpl: (url, init) =>
-                    pacedFetch(url, init, (ms) => {
-                      row.pacingMs += ms;
-                    }),
+                  ...options,
+                  fetchImpl: force
+                    ? async () => {
+                        row.forced503s = (row.forced503s ?? 0) + 1;
+                        return new Response(null, { status: 503 });
+                      }
+                    : recordedFetch,
                   onUsage: ({ input, output }, reportedModel) => {
+                    if (row.workersAiRequests) {
+                      row.workersAiInput = input;
+                      row.workersAiOutput = output;
+                      return;
+                    }
                     row.meteredRequests += 1;
                     row.input += input;
                     row.output += output;
@@ -229,6 +291,7 @@ async function main() {
               } catch (error) {
                 if (error instanceof VisionError) {
                   row.failure = error.kind;
+                  row.failureProvider = error.provider;
                   row.upstreamStatus = error.upstreamStatus;
                 }
                 throw error;
@@ -236,8 +299,7 @@ async function main() {
             },
           },
         );
-        row.latencyMs = Math.max(0, Math.round(performance.now() - start - row.pacingMs));
-        row.pacingMs = Math.round(row.pacingMs);
+        row.latencyMs = Math.round(performance.now() - start);
         row.status = response.status;
         row.requests = requestTimes.length - firstRequest;
         if (response.ok) {
@@ -247,21 +309,29 @@ async function main() {
           if (examples.has(photo.id)) row.example = body;
         }
         if ([401, 403, 404, 429].includes(row.upstreamStatus ?? 0)) unavailable.add(model);
-        results.get(model)?.push(row);
+        results.get(keyFor(model))?.push(row);
         console.error(
-          `${model} ${photo.id}: HTTP ${row.status}${row.upstreamStatus ? ` (Gemini ${row.upstreamStatus})` : ''}, ${row.latencyMs}ms, ${row.returned.join(', ') || 'no companies'}`,
+          `${keyFor(model)} ${photo.id}: HTTP ${row.status}${row.failure ? ` (${row.failureProvider}: ${row.failure}${row.upstreamStatus ? ` ${row.upstreamStatus}` : ''})` : ''}, ${row.latencyMs}ms, ${row.returned.join(', ') || 'no companies'}`,
         );
       }
     }
   }
 
-  await run(models);
-  // A moving alias is useful only when neither pinned ID is accessible and discovery lists it.
-  if (
-    models.every((model) => unavailable.has(model) && results.get(model)?.[0]?.upstreamStatus === 404) &&
-    advertised.includes(latest)
-  ) {
-    await run([latest]);
+  try {
+    if (live) {
+      // Score the fallback even if a Gemini incident or quota slows the whole-path pass.
+      await run([GEMINI_MODEL], true);
+      if (!values['forced-only']) await run([GEMINI_MODEL]);
+    } else {
+      await run(models);
+      if (
+        models.every((model) => unavailable.has(model) && results.get(model)?.[0]?.upstreamStatus === 404) &&
+        advertised.includes(latest)
+      )
+        await run([latest]);
+    }
+  } finally {
+    await binding?.dispose();
   }
   await print(
     {
@@ -271,11 +341,19 @@ async function main() {
       exclusions,
       advertised,
       requestCount: requestTimes.length,
+      ...(live ? { primary: GEMINI_MODEL, workersAi: WORKERS_AI_MODEL } : {}),
       peakRequestsIn60s: Math.max(
+        0,
         ...requestTimes.map((start, index) => requestTimes.slice(index).filter((time) => time - start < 60_000).length),
       ),
       results: Object.fromEntries(
-        [...results].map(([model, rows]) => [model, { ...summarize(rows, catalog, model), rows }]),
+        [...results].map(([model, rows]) => [
+          model,
+          {
+            ...summarize(rows, catalog, model === 'whole-path' ? GEMINI_MODEL : model),
+            rows,
+          },
+        ]),
       ),
     },
     values.output,

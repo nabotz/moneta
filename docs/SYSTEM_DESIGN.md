@@ -60,7 +60,7 @@ Why this shape: the proxy holds every key and every expensive call (vision, Coin
 | Swap | Jupiter Swap API over `fetch`; tx decoded/signed with Kit | version pinned in T6 |
 | Proxy | Cloudflare Workers + Hono + zod, Wrangler; Cache API (responses) + KV (rate limits) | free plan CPU limit per request is small → keep work I/O-bound; upgrade if it bites |
 | Coingecko | plain `fetch` with typed wrappers (no Node-only deps in the Worker) | |
-| Vision LLM | Gemini Flash-Lite on the Gemini API free tier. OpenAI-compatible `/chat/completions` accepts an image data URL and structured output where supported. | T3 eval chooses the model. Cloudflare Workers AI is the fallback if Gemini misses the eval bar. |
+| Vision LLM | Gemini 3.1 Flash-Lite on the Gemini API free tier. OpenAI-compatible `/chat/completions` accepts an image data URL and structured output where supported. | After two Gemini attempts end in HTTP 503 or time out, Scan can use one Gemma 4 vision call through Cloudflare Workers AI. The 10-second Worker budget includes rate limiting and optional quotes. |
 | Shared contract | `packages/shared`: zod schemas + types + fixtures | |
 | Monorepo | npm workspaces: `apps/mobile`, `apps/proxy`, `packages/shared` (+ `scripts/`) | npm is the safest with Metro |
 | Scripts | TypeScript via `tsx` on Node 24 | |

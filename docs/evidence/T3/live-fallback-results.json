@@ -1,0 +1,1416 @@
+{
+  "manifestSha256": "53d611ec14b2081cb3511938da2d83776b304d639880339b8d61ca4cb8e35ba0",
+  "manifestEntries": 30,
+  "code": "53ca1e4",
+  "models": {
+    "primary": "gemini-3.1-flash-lite",
+    "fallback": "@cf/google/gemma-4-26b-a4b-it"
+  },
+  "selectedScenes": [
+    {
+      "id": "phone-apple-01",
+      "sha256": "0f8ab7151294655b101033448ebbec44d21778623b5036dc0ea4fbeeac5b3e3d"
+    },
+    {
+      "id": "phone-samsung-01",
+      "sha256": "b9ea33fa220fa881f2653808ad6b6d3a46747ba735323e14eabef098654de97d"
+    },
+    {
+      "id": "laptop-apple-01",
+      "sha256": "b326370a318cc13953b87152ae0be586dcfbbaf3ea8c96d3e31102cc33984cb4"
+    },
+    {
+      "id": "laptop-dell-01",
+      "sha256": "04005e1ee5ed8bb586571640512c27f77f363d6e6c73da00c62eff5a80830de0"
+    },
+    {
+      "id": "console-playstation-01",
+      "sha256": "f05f449885811a648d53081f122779813221757e6637a125c2403660e845b1a8"
+    },
+    {
+      "id": "console-xbox-01",
+      "sha256": "26733febeccc37b4ef8592b41e1b6502a3bf1b240390109131137c38852d6bfb"
+    },
+    {
+      "id": "drink-coca-cola-01",
+      "sha256": "fee7fea23da7a9d59690ea49d9bb08b4646391c67231e6441175d3ad09949a21"
+    },
+    {
+      "id": "drink-pepsi-01",
+      "sha256": "2f0036055f8569932b11a30917884ac80a0f53ba7c711947f9e07cccab1dfcb3"
+    },
+    {
+      "id": "drink-starbucks-01",
+      "sha256": "96924d5754dccc7878d416465c8346a8bae222bbaacc9708347f04c321675031"
+    },
+    {
+      "id": "food-mcdonalds-01",
+      "sha256": "485a9bec15c4ca27bdb527c33f2539a9ba84ddff9f2740c41d80b2e648343d34"
+    },
+    {
+      "id": "food-chipotle-01",
+      "sha256": "e516cdda49d2833b1da7d200a98eb9b13927d2cb7c697804a2033e12e8872c80"
+    },
+    {
+      "id": "food-donut-01",
+      "sha256": "9dccf60ced4a80696ac5f2de90cfb84b9d3e2453faa1b754b48ed16018f40695"
+    },
+    {
+      "id": "car-tesla-01",
+      "sha256": "c9dadd006a7cb75c17060d95226c527e276ab8eecca893ef56c0455ffef89619"
+    },
+    {
+      "id": "car-toyota-01",
+      "sha256": "5335feea231cb75bac8f8d2333f371545ad57fc07f3a2eb8a8ba8d93f3d68b1b"
+    },
+    {
+      "id": "car-ford-01",
+      "sha256": "4d4df730b1652a0fc83cca59b76597d402779978ddc47d78e6b94ebf316b2d46"
+    },
+    {
+      "id": "car-nio-01",
+      "sha256": "e8c94c2d5516fd084dd610a7d224aa0713d3ac9bb047f7a0bfa0fb3180dc9f6c"
+    },
+    {
+      "id": "shoe-nike-01",
+      "sha256": "d7a38a9ef8a1cfcd5563f8ba1d1f6e48f7d1b7f70bac72fdc75314a154c05e34"
+    },
+    {
+      "id": "shoe-sneaker-01",
+      "sha256": "6c3bf4e0e3500c3f98fd2096224c43f00ead63a83f7c8a6a2126f5e684b83a88"
+    },
+    {
+      "id": "apparel-leggings-01",
+      "sha256": "80346e8474b9b764fc72a3f0697c65b16912ea015b80b30183fdbbc6efcdfa5a"
+    },
+    {
+      "id": "apparel-jacket-01",
+      "sha256": "a93db4a0f834a1219c1858db54410d78226387a80e64de74237f302b696a7d1e"
+    },
+    {
+      "id": "payment-card-01",
+      "sha256": "d2357050d2194fa3cb5d7806607564c52bb2731c27d60cfb3fb995d1472df15a"
+    },
+    {
+      "id": "payment-card-02",
+      "sha256": "dbc28e6cdcf1fef8fa89536332c945fccb12857d4d097d26ae69d14b22e2cc7b"
+    },
+    {
+      "id": "jewelry-gold-01",
+      "sha256": "3242972d21ba56a207137016486c6c67efa01184ae1c796b4a13fe61d5195db1"
+    },
+    {
+      "id": "jewelry-gold-bar-01",
+      "sha256": "7ecd623c457d32e04304e0a8bd5f45e58e3538ca514b693c39a252b423cab26a"
+    },
+    {
+      "id": "jewelry-silver-01",
+      "sha256": "a3b5e4ac1c1dde578e9970702b1a42b04792cb5433b1689a2cc4907e418b7aa3"
+    },
+    {
+      "id": "gadget-headphones-01",
+      "sha256": "9b458fcefdb9443b42ac565fea6ed0e65d4c2fad22fdc5bb73033f05a204af02"
+    },
+    {
+      "id": "gadget-camera-01",
+      "sha256": "14663f138a00bb2bb0f313a0569211bf5bf18dc660f821ff163fe6883aaaa3f4"
+    },
+    {
+      "id": "generic-mug-01",
+      "sha256": "71f276d9ab647b007bbce2e1593ba87f3a68d8181f0d00cea7e8a1cda3f379df"
+    },
+    {
+      "id": "generic-tools-01",
+      "sha256": "dd081adaf7143299a3be1a683d4783d285baf9290b86614c116460ebe19efa21"
+    },
+    {
+      "id": "generic-cardboard-01",
+      "sha256": "4f6a45ba66af4fde1bf7775a423c49652edce7bb23fcf94531cd263a44fcdbc0"
+    }
+  ],
+  "excludedFromMatchScoring": [
+    {
+      "id": "generic-cardboard-01",
+      "reason": "excluded from match scoring in scene review"
+    }
+  ],
+  "geminiRequests": 50,
+  "peakGeminiRequestsIn60s": 15,
+  "results": {
+    "forced-fallback": {
+      "scans": 30,
+      "scored": 29,
+      "successful": 25,
+      "fixedPrecisionAt3": 0.23188405797101447,
+      "fixedPrecisionAt3Ceiling": 0.3478260869565216,
+      "precisionAmongReturnedAt3": 0.6086956521739131,
+      "companyHitRateLabeled": 0.6521739130434783,
+      "companyHitRateScored": 0.5172413793103449,
+      "noCompanyFallbackRate": 1,
+      "expectedThemeFallbackRate": 1,
+      "nonCatalogIds": 0,
+      "p50Ms": 4468,
+      "p95Ms": 8879,
+      "allP50Ms": 5096,
+      "allP95Ms": 10013,
+      "maxMs": 10015,
+      "geminiRequests": 0,
+      "simulatedGemini503s": 60,
+      "workersAiRequests": 30,
+      "workersAiSuccessful": 25,
+      "workersAiMeters": {
+        "scans": 25,
+        "inputTokens": 12591,
+        "outputTokens": 4297,
+        "estimatedNeurons": 232,
+        "meanPaidEquivalentUsd": 0.000101928
+      },
+      "geminiMeanPaidEquivalentUsd": null,
+      "scansWithGeminiMeasuredCost": 0,
+      "rows": [
+        {
+          "id": "phone-apple-01",
+          "expected": [
+            "apple"
+          ],
+          "target": "company",
+          "returned": [
+            "apple"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 5843,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 177
+        },
+        {
+          "id": "phone-samsung-01",
+          "expected": [
+            "samsung-electronics"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10005,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "laptop-apple-01",
+          "expected": [
+            "apple"
+          ],
+          "target": "company",
+          "returned": [
+            "apple"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 5471,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 499,
+          "workersAiOutput": 192
+        },
+        {
+          "id": "laptop-dell-01",
+          "expected": [
+            "dell"
+          ],
+          "target": "company",
+          "returned": [
+            "intel",
+            "microsoft",
+            "dell"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 8879,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 332
+        },
+        {
+          "id": "console-playstation-01",
+          "expected": [
+            "sony-group"
+          ],
+          "target": "company",
+          "returned": [
+            "sony-group"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 2007,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 510,
+          "workersAiOutput": 142
+        },
+        {
+          "id": "console-xbox-01",
+          "expected": [
+            "microsoft"
+          ],
+          "target": "company",
+          "returned": [
+            "microsoft"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 4468,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 499,
+          "workersAiOutput": 165
+        },
+        {
+          "id": "drink-coca-cola-01",
+          "expected": [
+            "coca-cola"
+          ],
+          "target": "company",
+          "returned": [
+            "coca-cola"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 2183,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 506,
+          "workersAiOutput": 117
+        },
+        {
+          "id": "drink-pepsi-01",
+          "expected": [
+            "pepsico"
+          ],
+          "target": "company",
+          "returned": [
+            "pepsico"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 5892,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 210
+        },
+        {
+          "id": "drink-starbucks-01",
+          "expected": [
+            "starbucks"
+          ],
+          "target": "company",
+          "returned": [
+            "starbucks"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 4358,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 165
+        },
+        {
+          "id": "food-mcdonalds-01",
+          "expected": [
+            "mcdonald-s"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10015,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "food-chipotle-01",
+          "expected": [
+            "chipotle"
+          ],
+          "target": "company",
+          "returned": [
+            "chipotle"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 4758,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 499,
+          "workersAiOutput": 163
+        },
+        {
+          "id": "food-donut-01",
+          "expected": [
+            "krispy-kreme"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10013,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "car-tesla-01",
+          "expected": [
+            "tesla"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10012,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "car-toyota-01",
+          "expected": [
+            "toyota"
+          ],
+          "target": "company",
+          "returned": [
+            "toyota"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 5096,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 503,
+          "workersAiOutput": 190
+        },
+        {
+          "id": "car-ford-01",
+          "expected": [
+            "ford-motor"
+          ],
+          "target": "company",
+          "returned": [
+            "ford-motor"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 6710,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 503,
+          "workersAiOutput": 190
+        },
+        {
+          "id": "car-nio-01",
+          "expected": [
+            "nio"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [
+            "tesla",
+            "spdr-s-p-500-etf-trust",
+            "ford-motor",
+            "toyota"
+          ],
+          "status": 200,
+          "latencyMs": 3011,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 506,
+          "workersAiOutput": 152
+        },
+        {
+          "id": "shoe-nike-01",
+          "expected": [
+            "nike"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [
+            "nike",
+            "lululemon",
+            "deckers-outdoor"
+          ],
+          "status": 200,
+          "latencyMs": 2074,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 503,
+          "workersAiOutput": 49
+        },
+        {
+          "id": "shoe-sneaker-01",
+          "expected": [],
+          "target": "unmatched",
+          "returned": [],
+          "fallback": [
+            "nike",
+            "lululemon",
+            "deckers-outdoor"
+          ],
+          "status": 200,
+          "latencyMs": 2512,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 74
+        },
+        {
+          "id": "apparel-leggings-01",
+          "expected": [
+            "lululemon"
+          ],
+          "target": "company",
+          "returned": [
+            "lululemon"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 4466,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 512,
+          "workersAiOutput": 218
+        },
+        {
+          "id": "apparel-jacket-01",
+          "expected": [
+            "deckers-outdoor"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10007,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "payment-card-01",
+          "expected": [
+            "visa"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [
+            "visa",
+            "mastercard",
+            "american-express",
+            "paypal",
+            "block"
+          ],
+          "status": 200,
+          "latencyMs": 8108,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 491,
+          "workersAiOutput": 205
+        },
+        {
+          "id": "payment-card-02",
+          "expected": [
+            "mastercard",
+            "visa"
+          ],
+          "target": "company",
+          "returned": [
+            "mastercard",
+            "visa",
+            "american-express"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 9062,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 499,
+          "workersAiOutput": 462
+        },
+        {
+          "id": "jewelry-gold-01",
+          "expected": [
+            "gold"
+          ],
+          "target": "theme",
+          "returned": [],
+          "fallback": [
+            "gold",
+            "silver"
+          ],
+          "status": 200,
+          "latencyMs": 2910,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 74
+        },
+        {
+          "id": "jewelry-gold-bar-01",
+          "expected": [
+            "gold"
+          ],
+          "target": "theme",
+          "returned": [],
+          "fallback": [
+            "gold",
+            "silver"
+          ],
+          "status": 200,
+          "latencyMs": 1836,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 499,
+          "workersAiOutput": 49
+        },
+        {
+          "id": "jewelry-silver-01",
+          "expected": [
+            "silver"
+          ],
+          "target": "theme",
+          "returned": [],
+          "fallback": [
+            "gold",
+            "silver"
+          ],
+          "status": 200,
+          "latencyMs": 3095,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 506,
+          "workersAiOutput": 75
+        },
+        {
+          "id": "gadget-headphones-01",
+          "expected": [],
+          "target": "unmatched",
+          "returned": [],
+          "fallback": [
+            "invesco-qqq-etf",
+            "apple",
+            "microsoft",
+            "nvidia",
+            "amd"
+          ],
+          "status": 200,
+          "latencyMs": 3397,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 134
+        },
+        {
+          "id": "gadget-camera-01",
+          "expected": [
+            "sony-group"
+          ],
+          "target": "company",
+          "returned": [
+            "sony-group"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 7259,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 237
+        },
+        {
+          "id": "generic-mug-01",
+          "expected": [],
+          "target": "unmatched",
+          "returned": [],
+          "fallback": [
+            "coca-cola",
+            "pepsico",
+            "starbucks"
+          ],
+          "status": 200,
+          "latencyMs": 4092,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 144
+        },
+        {
+          "id": "generic-tools-01",
+          "expected": [
+            "home-depot"
+          ],
+          "target": "company",
+          "returned": [
+            "home-depot"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 5673,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 210
+        },
+        {
+          "id": "generic-cardboard-01",
+          "excludedFromScoring": true,
+          "expected": [],
+          "target": "unmatched",
+          "returned": [],
+          "fallback": [
+            "tesla",
+            "spdr-s-p-500-etf-trust",
+            "ford-motor",
+            "toyota"
+          ],
+          "status": 200,
+          "latencyMs": 8513,
+          "requests": 0,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "forced503s": 2,
+          "workersAiRequests": 1,
+          "workersAiInput": 506,
+          "workersAiOutput": 171
+        }
+      ]
+    },
+    "whole-path": {
+      "scans": 30,
+      "scored": 29,
+      "successful": 21,
+      "fixedPrecisionAt3": 0.17391304347826086,
+      "fixedPrecisionAt3Ceiling": 0.3478260869565216,
+      "precisionAmongReturnedAt3": 0.5217391304347826,
+      "companyHitRateLabeled": 0.5217391304347826,
+      "companyHitRateScored": 0.41379310344827586,
+      "noCompanyFallbackRate": 1,
+      "expectedThemeFallbackRate": 1,
+      "nonCatalogIds": 0,
+      "p50Ms": 4243,
+      "p95Ms": 9851,
+      "allP50Ms": 7685,
+      "allP95Ms": 10014,
+      "maxMs": 10016,
+      "geminiRequests": 50,
+      "simulatedGemini503s": 0,
+      "workersAiRequests": 17,
+      "workersAiSuccessful": 8,
+      "workersAiMeters": {
+        "scans": 8,
+        "inputTokens": 4033,
+        "outputTokens": 947,
+        "estimatedNeurons": 62,
+        "meanPaidEquivalentUsd": 0.000085925
+      },
+      "geminiMeanPaidEquivalentUsd": 0.000603725,
+      "scansWithGeminiMeasuredCost": 10,
+      "rows": [
+        {
+          "id": "phone-apple-01",
+          "expected": [
+            "apple"
+          ],
+          "target": "company",
+          "returned": [
+            "apple"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 9894,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 177
+        },
+        {
+          "id": "phone-samsung-01",
+          "expected": [
+            "samsung-electronics"
+          ],
+          "target": "company",
+          "returned": [
+            "samsung-electronics"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 4441,
+          "requests": 2,
+          "meteredRequests": 1,
+          "input": 1285,
+          "output": 188,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "laptop-apple-01",
+          "expected": [
+            "apple"
+          ],
+          "target": "company",
+          "returned": [
+            "apple"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 2094,
+          "requests": 1,
+          "meteredRequests": 1,
+          "input": 1301,
+          "output": 181,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "laptop-dell-01",
+          "expected": [
+            "dell"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10013,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "console-playstation-01",
+          "expected": [
+            "sony-group"
+          ],
+          "target": "company",
+          "returned": [
+            "sony-group"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 1380,
+          "requests": 1,
+          "meteredRequests": 1,
+          "input": 1301,
+          "output": 140,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "console-xbox-01",
+          "expected": [
+            "microsoft"
+          ],
+          "target": "company",
+          "returned": [
+            "microsoft"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 2026,
+          "requests": 1,
+          "meteredRequests": 1,
+          "input": 1328,
+          "output": 157,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "drink-coca-cola-01",
+          "expected": [
+            "coca-cola"
+          ],
+          "target": "company",
+          "returned": [
+            "coca-cola"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 1409,
+          "requests": 1,
+          "meteredRequests": 1,
+          "input": 1285,
+          "output": 113,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "drink-pepsi-01",
+          "expected": [
+            "pepsico"
+          ],
+          "target": "company",
+          "returned": [
+            "pepsico"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 2725,
+          "requests": 1,
+          "meteredRequests": 1,
+          "input": 1323,
+          "output": 228,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "drink-starbucks-01",
+          "expected": [
+            "starbucks"
+          ],
+          "target": "company",
+          "returned": [
+            "starbucks"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 4243,
+          "requests": 2,
+          "meteredRequests": 1,
+          "input": 1285,
+          "output": 213,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "food-mcdonalds-01",
+          "expected": [
+            "mcdonald-s"
+          ],
+          "target": "company",
+          "returned": [
+            "mcdonald-s"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 2006,
+          "requests": 1,
+          "meteredRequests": 1,
+          "input": 1321,
+          "output": 300,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "food-chipotle-01",
+          "expected": [
+            "chipotle"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10004,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "food-donut-01",
+          "expected": [
+            "krispy-kreme"
+          ],
+          "target": "company",
+          "returned": [
+            "krispy-kreme"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 8924,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 145
+        },
+        {
+          "id": "car-tesla-01",
+          "expected": [
+            "tesla"
+          ],
+          "target": "company",
+          "returned": [
+            "tesla"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 1244,
+          "requests": 1,
+          "meteredRequests": 1,
+          "input": 1287,
+          "output": 240,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "car-toyota-01",
+          "expected": [
+            "toyota"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10007,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "car-ford-01",
+          "expected": [
+            "ford-motor"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10013,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "car-nio-01",
+          "expected": [
+            "nio"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [
+            "tesla",
+            "spdr-s-p-500-etf-trust",
+            "ford-motor",
+            "toyota"
+          ],
+          "status": 200,
+          "latencyMs": 9615,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 153
+        },
+        {
+          "id": "shoe-nike-01",
+          "expected": [
+            "nike"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [
+            "nike",
+            "lululemon",
+            "deckers-outdoor"
+          ],
+          "status": 200,
+          "latencyMs": 7685,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "workersAiInput": 503,
+          "workersAiOutput": 49
+        },
+        {
+          "id": "shoe-sneaker-01",
+          "expected": [],
+          "target": "unmatched",
+          "returned": [],
+          "fallback": [
+            "nike",
+            "lululemon",
+            "deckers-outdoor"
+          ],
+          "status": 200,
+          "latencyMs": 9851,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "workersAiInput": 506,
+          "workersAiOutput": 75
+        },
+        {
+          "id": "apparel-leggings-01",
+          "expected": [
+            "lululemon"
+          ],
+          "target": "company",
+          "returned": [
+            "lululemon"
+          ],
+          "fallback": [],
+          "status": 200,
+          "latencyMs": 2557,
+          "requests": 1,
+          "meteredRequests": 1,
+          "input": 1313,
+          "output": 184,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "apparel-jacket-01",
+          "expected": [
+            "deckers-outdoor"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [
+            "nike",
+            "lululemon",
+            "deckers-outdoor"
+          ],
+          "status": 200,
+          "latencyMs": 9308,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 158
+        },
+        {
+          "id": "payment-card-01",
+          "expected": [
+            "visa"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10009,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "payment-card-02",
+          "expected": [
+            "mastercard",
+            "visa"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10014,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "jewelry-gold-01",
+          "expected": [
+            "gold"
+          ],
+          "target": "theme",
+          "returned": [],
+          "fallback": [
+            "gold",
+            "silver"
+          ],
+          "status": 200,
+          "latencyMs": 4743,
+          "requests": 2,
+          "meteredRequests": 1,
+          "input": 1285,
+          "output": 70,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "jewelry-gold-bar-01",
+          "expected": [
+            "gold"
+          ],
+          "target": "theme",
+          "returned": [],
+          "fallback": [
+            "gold",
+            "silver"
+          ],
+          "status": 200,
+          "latencyMs": 6809,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "workersAiInput": 499,
+          "workersAiOutput": 49
+        },
+        {
+          "id": "jewelry-silver-01",
+          "expected": [
+            "silver"
+          ],
+          "target": "theme",
+          "returned": [],
+          "fallback": [
+            "gold",
+            "silver"
+          ],
+          "status": 200,
+          "latencyMs": 2458,
+          "requests": 1,
+          "meteredRequests": 1,
+          "input": 1323,
+          "output": 129,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "gadget-headphones-01",
+          "expected": [],
+          "target": "unmatched",
+          "returned": [],
+          "fallback": [
+            "invesco-qqq-etf",
+            "apple",
+            "microsoft",
+            "nvidia",
+            "amd"
+          ],
+          "status": 200,
+          "latencyMs": 2150,
+          "requests": 1,
+          "meteredRequests": 1,
+          "input": 1285,
+          "output": 175,
+          "returnedModel": "gemini-3.1-flash-lite"
+        },
+        {
+          "id": "gadget-camera-01",
+          "expected": [
+            "sony-group"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10007,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "generic-mug-01",
+          "expected": [],
+          "target": "unmatched",
+          "returned": [],
+          "fallback": [
+            "coca-cola",
+            "pepsico",
+            "starbucks"
+          ],
+          "status": 200,
+          "latencyMs": 9505,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "workersAiInput": 505,
+          "workersAiOutput": 141
+        },
+        {
+          "id": "generic-tools-01",
+          "expected": [
+            "home-depot"
+          ],
+          "target": "company",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10016,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        },
+        {
+          "id": "generic-cardboard-01",
+          "excludedFromScoring": true,
+          "expected": [],
+          "target": "unmatched",
+          "returned": [],
+          "fallback": [],
+          "status": 504,
+          "latencyMs": 10009,
+          "requests": 2,
+          "meteredRequests": 0,
+          "input": 0,
+          "output": 0,
+          "workersAiRequests": 1,
+          "failure": "timeout",
+          "failureProvider": "workers_ai"
+        }
+      ]
+    }
+  }
+}
