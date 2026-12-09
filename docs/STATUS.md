@@ -17,7 +17,7 @@ The [Seeker win plan](WIN_PLAN.md) now sets delivery priorities. Phase 4 include
 | T6 Buy + Demo mode | Codex → Pi review | ✅ **merged** after Pi review passed at `2aaa7ee`. | nabotz/t6-buy-demo | [Android](evidence/T6/fee-free-demo.md) shows a $5 Demo message from a fresh wallet and the receipt persisting after restart. [Review](evidence/T6/review.md) records 139 passing tests on the combined T3 and T6 candidate. | Positive Seeker identity, signed APK timing, and a compatible wallet beyond Fake Wallet remain to be checked. The video trade requires separate owner approval of the exact trade. |
 | T7 Jar weekly save | Codex logic + Pi UI | ✅ **merged** after Pi re-review passed at `88c385b` and closed the three blockers. | nabotz/t7-jar-integration | [Android and review](evidence/T7/integration/README.md). First $5 holding before setup, same weekly save after a decline and restart, one $5 credit on confirmation, and zero reminders after disconnect. All 218 combined tests passed. | Positive SKR and weekly delivery at the scheduled time still need evidence. |
 | T8 Explore and ETF detail | Pi → Codex review | ✅ **core merged** after review of `4be9dd7` and `ddad625`. The optional basket stays on the task branch at `d3a165a`. | nabotz/t8-explore-etf, nabotz/phase2a-android | [Android and core integration](evidence/T8/core-integration.md). Buy NVDA opens T6's $5 Demo review. All 165 combined tests passed, including 26 for Explore. | Offline, leveraged and missing-profile Android coverage still awaits live data or a permitted mock setup. |
-| T3 live Scan reliability | Codex → Pi review | Worker candidate `53ca1e4` passed 275 tests and is in cross-review `ctx_cb38756850c2`. Private live corpus runs continue in `ctx_d4a659673a35`. | nabotz/t3-live-fallback | Remote Gemma 4 smoke recognized Apple. The full pass measures all 30 JPEGs, with 29 used for frozen-label accuracy. [Current production baseline](evidence/T3/worker.md) | Fallback remains undeployed. Complete the full eval and review, then rerun live Android and Worker canaries. |
+| T3 live Scan reliability | Codex → Pi review | Candidate `53ca1e4` and eval evidence `89d3225` are in cross-review `ctx_cb38756850c2`. Coordinator reran 275 tests and both Worker and eval typechecks. | nabotz/t3-live-fallback | Whole path succeeded on 21 of 30 photos. Gemma 4 recovered 8 of the 17 requests that reached it. Forced Gemma succeeded on 25 of 30. Whole-path p50 was 7.69 s, with nine deadlines. | Edge smoke test with quotes and rollout are pending. Production remains on `10a7b505`. |
 | T9 clean live judge path | Codex → Pi review | Live baseline `371021e` is committed and in cross-review `ctx_7f27adb5a37b`. | nabotz/t9-live-judge | Fresh Fake Wallet had zero SOL on Mainnet and Devnet. One Demo message added the first $5 Apple holding. Gallery succeeded on the first attempt and the bundled scan on the fourth. The successful cold-app debug pass with a warm Metro took about 57 s with the wallet already connected. | Retest after fallback deploy. The clean install and signed APK timing, physical camera evidence, and release wallet identity verification remain pending. |
 | T12 release documentation and kit | Pi → Codex review | Drafting dispatched in `ctx_03c0e5e5a72a`. | nabotz/t12-release-docs | README sections, APK build and signing steps, and dApp Store kit checklist. [Win plan](WIN_PLAN.md) | Keystore decision and clean release APK installation approval requested via Claude. Publication follows G3. |
 
@@ -27,14 +27,15 @@ T3 merge verification passed 129 Vitest tests and the proxy and eval runner type
 
 T5 and Phase 2a are on `main`. T5 connects the camera, gallery and bundled sample to T3 Scan, T8 Explore detail and the $5 T6 Demo review. T9–T12 cover integration, security review, release and submission.
 
-1. Review the bounded Gemini retry and Workers AI fallback, then evaluate the frozen photos and verify live quotes before rollout completion.
-2. Run T9 with a clean zero-balance wallet and verify live scan through the photo-to-Jar path. Time the signed release APK once it is available.
+1. Finish cross-review of the measured Gemini and Workers AI candidate, then test the Worker version at the edge with live quotes before promoting it.
+2. Verify the photo-to-Jar path on the promoted Worker with a fresh zero-balance wallet. Time a clean install of the signed release APK when the owner has signed it and approved installation.
 3. Review the release documentation and kit. Finish the remaining T8 Android data-state checks before the December 13 feature freeze.
 
 The T8 evidence records an `npm install` in its worktree without recorded owner approval. The coordinator's integration checks reused the existing installed dependencies. Automatic execution review blocked launching Expo with the custom local QA proxy URL and gave no further reason.
 
 ## Open owner decisions
 
+- Choose an existing owner-managed Moneta release key or approve creation of a new one in the owner's terminal. Approve a clean installation of the signed APK for T9. The coordinator sent both requests through Claude.
 - When a fresh Mainnet review is available, approve the exact xStock trade for the video and sign with the owner wallet. T6's historical unsigned example used 1.26 USDC for AAPLx.
 
 ## Main verification after T1
