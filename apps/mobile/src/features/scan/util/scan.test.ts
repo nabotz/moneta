@@ -4,7 +4,7 @@ import { describe, expect, it, vi } from 'vitest'
 
 import { MonetaApiError } from '../../api/data-access/moneta-api'
 import { parseBuyRoute } from '../../buy/util/buy-values'
-import { jpegByteLength, scanRequest, type ScanPhoto } from './scan-image'
+import { jpegByteLength, scanImageInputUri, scanRequest, type ScanPhoto } from './scan-image'
 import { scanAssetRoute, scanDemoRoute } from './scan-results'
 import { createScanUpload } from './scan-upload'
 
@@ -28,7 +28,25 @@ function adapters(isSampleData = false) {
   }
 }
 
-describe('scan image limits', () => {
+describe('scan image input', () => {
+  it('resolves the packaged Android sample drawable for the image manipulator', () => {
+    const packagedSample: ScanPhoto = { source: 'sample', uri: 'assets_scan_phoneapple01' }
+
+    expect(scanImageInputUri(packagedSample, 'app.moneta.own')).toBe(
+      'android.resource://app.moneta.own/drawable/assets_scan_phoneapple01',
+    )
+  })
+
+  it.each([
+    sample,
+    gallery,
+    { source: 'sample', uri: 'http://localhost:8081/assets/sample.jpg' },
+    { source: 'gallery', uri: 'content://media/picker/1' },
+    { source: 'camera', uri: 'file:///capture.jpg' },
+  ] satisfies ScanPhoto[])('keeps the $source URI $uri unchanged', (photo) => {
+    expect(scanImageInputUri(photo, 'app.moneta.own')).toBe(photo.uri)
+  })
+
   it('counts decoded bytes with or without base64 padding', () => {
     for (const bytes of [3, 4, 5, MAX_IMAGE_BYTES]) expect(jpegByteLength(jpegPayload(bytes))).toBe(bytes)
     expect(scanRequest(jpegPayload(MAX_IMAGE_BYTES), 1024, 768)).toMatchObject({ mimeType: 'image/jpeg' })

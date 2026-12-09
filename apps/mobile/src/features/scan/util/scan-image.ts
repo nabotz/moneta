@@ -9,6 +9,13 @@ export type ScanPhoto = {
 
 export class ScanImageError extends Error {}
 
+export function scanImageInputUri({ uri, source }: ScanPhoto, androidPackage?: string) {
+  if (source === 'sample' && androidPackage && /^[a-z0-9_]+$/.test(uri)) {
+    return `android.resource://${androidPackage}/drawable/${uri}`
+  }
+  return uri
+}
+
 export function jpegByteLength(base64: string) {
   if (!base64.startsWith('/9j/') || base64.length % 4 !== 0 || !/^[A-Za-z0-9+/]+={0,2}$/.test(base64)) {
     throw new ScanImageError('This photo could not be prepared as a JPEG. Choose another photo.')
