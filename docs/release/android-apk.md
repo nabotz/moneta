@@ -77,7 +77,7 @@ Both must return `200`. `/health` answers `{"ok":true,"version":"0.1.0","contrac
 
 ## Phase C. Build and sign in the owner's terminal
 
-The Gradle init script selects the Moneta release signing configuration for the generated Android app. It loads signing credentials from an external file. Prepare the key and credentials in [Phase D](#phase-d-create-and-back-up-the-release-key) first.
+The Gradle init script selects the Moneta release signing configuration for the generated Android app. Set up the external credentials in [Phase D](#phase-d-create-and-back-up-the-release-key) before building.
 
 From the release worktree root, run the installed Expo CLI to generate Android files without installing packages.
 
@@ -88,7 +88,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Expo prebuild failed.' }
 cd android
 ```
 
-Build and sign in the owner's terminal. The explicit init script replaces the generated release signing configuration before Gradle creates variants. Debug builds keep their template settings.
+Build and sign in the owner's terminal. Use the init script only for this release command. It sets the release signer before Gradle creates variants. Debug builds keep their template settings. The offline build uses the existing Gradle cache. Android Gradle Plugin handles APK alignment during packaging.
 
 ```powershell
 $env:MONETA_RELEASE_PROPERTIES = "$env:USERPROFILE\.gradle\moneta-release.properties"
@@ -96,16 +96,28 @@ $env:MONETA_RELEASE_PROPERTIES = "$env:USERPROFILE\.gradle\moneta-release.proper
 if ($LASTEXITCODE -ne 0) { throw 'Release build failed.' }
 ```
 
-Gradle produces `app\build\outputs\apk\release\app-release.apk`. Verify the signer against the owner's public certificate fingerprint from Phase D before copying the artifact. Keep the signing properties and private key outside the checkout.
+Gradle produces `app\build\outputs\apk\release\app-release.apk`. A build that omits the init script can leave a debug-signed APK at that path. Run this check from `apps\mobile\android` and supply the public certificate fingerprint from Phase D. Keep the signing properties and private key outside the checkout.
 
 ```powershell
 $monetaApk = '.\app\build\outputs\apk\release\app-release.apk'
-apksigner verify --print-certs --verbose $monetaApk
+$monetaExpected = (Read-Host 'Moneta release certificate SHA-256 from Phase D') -replace '[:\s]', ''
+if ($monetaExpected -notmatch '^[a-f0-9]{64}$') { throw 'Enter a SHA-256 certificate fingerprint.' }
+$monetaVerified = apksigner verify --print-certs $monetaApk
 if ($LASTEXITCODE -ne 0) { throw 'APK signature verification failed.' }
-& "$env:ANDROID_HOME\build-tools\37.0.0\aapt.exe" dump badging $monetaApk | Select-String -Pattern 'package: name=|versionName=|native-code'
+$monetaSigners = [regex]::Matches(($monetaVerified -join "`n"), '(?im)^Signer #\d+ certificate SHA-256 digest:\s*([a-f0-9]{64})[ \t]*\r?$')
+if ($monetaSigners.Count -ne 1 -or $monetaSigners[0].Groups[1].Value -ne $monetaExpected) {
+    throw 'APK must have exactly one signer matching the Moneta release certificate.'
+}
+$monetaBadging = & "$env:ANDROID_HOME\build-tools\37.0.0\aapt.exe" dump badging $monetaApk
+if ($LASTEXITCODE -ne 0) { throw 'APK package verification failed.' }
+if (-not ($monetaBadging -match "^package: name='app\.moneta\.own' ") -or
+    -not ($monetaBadging -match "^native-code:.*'arm64-v8a'")) {
+    throw 'APK must have package app.moneta.own and support arm64-v8a.'
+}
+Copy-Item -LiteralPath $monetaApk -Destination .\moneta-release.apk -Force
 ```
 
-Verify that there is one signer, its SHA-256 fingerprint matches the owner's release certificate, and the package is `app.moneta.own` with `arm64-v8a` support. Then copy that artifact as `moneta-release.apk` for Phase F. [Android APK signing](https://developer.android.com/studio/publish/app-signing)
+The verified copy is `apps\mobile\android\moneta-release.apk`. Use that file in Phase F. [Android APK signing](https://developer.android.com/studio/publish/app-signing)
 
 ## Phase D. Create and back up the release key
 
@@ -117,7 +129,7 @@ The owner runs this command once in their own PowerShell. The JDK prompts for pa
 
 Keep the keystore in the owner's custody. Back it up securely, store the passwords in a password manager, and reuse this signing key for future Moneta releases. Solana dApp Store updates require the same key. [Solana dApp Store signing guide](https://docs.solanamobile.com/dapp-store/build-and-sign-an-apk)
 
-In the owner's profile, create `%USERPROFILE%\.gradle\moneta-release.properties` with the four entries below. Replace the example path and password values on the owner's machine. Use the full path to the generated keystore and forward slashes in Windows paths. Escape literal backslashes as `\\` in the Java properties file. Use the store password for `keyPassword` too if you chose to reuse it at the keytool prompt.
+In the owner's profile, create `%USERPROFILE%\.gradle\moneta-release.properties` with the four entries below. Save as UTF-8 without a byte order mark. Replace the example path and password values on the owner's machine. Use the full keystore path and forward slashes in Windows paths. Escape literal backslashes as `\\` in the Java properties file. Use the store password for `keyPassword` too if you chose to reuse it at the keytool prompt.
 
 ```properties
 storeFile=C:/Users/OWNER/moneta-release.jks
@@ -263,7 +275,7 @@ From the dApp Store [Submit a New App](https://docs.solanamobile.com/dapp-store/
 
 | Item                                 | Owner action                                                  |
 | ------------------------------------ | ------------------------------------------------------------- |
-| Keystore creation and custody        | Generate once in Phase D, store outside the repo              |
+| Keystore custody and backup          | The owner created the key and keeps it outside the checkout.  |
 | Signing                              | Owner runs Phase C with the external properties from Phase D. |
 | Clean device available               | Provide a device or a fresh emulator image for Phase F        |
 | Clean-emulator install               | Approved for the release APK and Fake Wallet if needed.       |

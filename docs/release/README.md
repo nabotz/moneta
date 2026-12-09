@@ -25,7 +25,7 @@ Scope: documentation only. Nothing here was executed. No key was generated, no k
 8. **Public repository and GitHub release.** Owner only.
 9. **dApp Store submission.** Owner only, after the website, terms and privacy pages are live.
 
-The owner creates the key, keeps the credentials, signs the APK and handles publication. The coordinator can verify the APK and time the judge path on the approved clean emulator.
+The owner created the key, keeps the credentials, signs the APK and handles publication. The coordinator can verify the APK and time the judge path on the approved clean emulator.
 
 ## What is verified and what is still open
 
@@ -44,7 +44,7 @@ Still open, in priority order:
 
 1. Signed release APK, and its timed clean-device run. No clean-device timing exists yet. The 57-second figure in [the T9 report](../evidence/T9/README.md) is a debug baseline only: a warm-Metro dev-client pass with the wallet already connected, excluding the first bundle and three earlier failed scans. Never restate it as first-install timing for the signed APK, and never restate it as a release number without measuring.
 2. MWA dApp identity verification. Fake Wallet showed "Verification failed" for `moneta://moneta` and still allowed approval, so the release identity is unproven.
-3. The owner creates and backs up a new release keystore. A separate clean-emulator install is approved.
+3. The owner created the release keystore. Keep a secure backup for future releases. A separate clean-emulator install is approved.
 4. Publisher website, terms of service page, hosting for the privacy policy, and a support email. The privacy policy text is drafted but its public page is unpublished.
 5. Icon and screenshot exports in store dimensions.
 6. The CoinGecko attribution string question. `Data by CoinGecko API` is a paraphrase of the four accepted forms, and the onchain layer is attributed to GeckoTerminal separately. Both are contract or coordinator decisions.
