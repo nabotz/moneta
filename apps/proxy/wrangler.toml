@@ -19,6 +19,7 @@ command = "node scripts/embed-data.mjs"
 ENVIRONMENT = "production"
 VISION_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai"
 VISION_MODEL = "gemini-3.1-flash-lite"
+# ANDROID_RELEASE_CERT_SHA256 is the public Android signing certificate fingerprint used by Digital Asset Links.
 
 [ai]
 binding = "AI"

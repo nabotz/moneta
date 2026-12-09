@@ -1,9 +1,9 @@
 /**
- * Hono app — every public route of the Moneta proxy (contract v1).
+ * Hono app for the Moneta data API (contract v1) and public Android association metadata.
  *
  * Middleware order matters:
  *   1. CORS (the app is native; `wrangler dev` + browser tools need it)
- *   2. scan deadline and no-store policy
+ *   2. Android asset links served without upstream services or quotas, then scan deadline
  *   3. services (one `ProxyServices` bundle per request — holds cache, limiter, stale tracker)
  *   4. body cap (1.5 MB, spec step 6) — refuse oversized input before reading it
  *   5. rate limit (cheapest rejection before any paid upstream call)
@@ -25,6 +25,8 @@ import { walletRoute } from './routes/wallet';
 import { handleScan, scanErrorResponse } from './scan';
 import { DeadlineExceeded, SCAN_TIMEOUT_MS, beforeDeadline } from './scan/deadline';
 
+const ANDROID_CERT_SHA256 = /^(?:[0-9A-F]{2}:){31}[0-9A-F]{2}$/;
+
 export interface AppOptions extends ServiceOptions {
   /** Disable for unit tests that should not exercise limits. */
   rateLimit?: boolean;
@@ -39,6 +41,29 @@ export function createApp(options: AppOptions = {}) {
   const app = new Hono<{ Bindings: Env; Variables: Variables }>();
 
   app.use('*', cors({ origin: '*', allowHeaders: ['content-type', INSTALL_ID_HEADER], maxAge: 86400 }));
+
+  app.get('/.well-known/assetlinks.json', (c) => {
+    const fingerprint = (c.env?.ANDROID_RELEASE_CERT_SHA256 ?? options.env?.ANDROID_RELEASE_CERT_SHA256)?.trim();
+    if (!fingerprint || !ANDROID_CERT_SHA256.test(fingerprint)) {
+      return errorResponse(c, 503, 'internal', 'Android release identity is unavailable.', false, {
+        'cache-control': 'no-store',
+      });
+    }
+    return c.json(
+      [
+        {
+          relation: ['delegate_permission/common.handle_all_urls'],
+          target: {
+            namespace: 'android_app',
+            package_name: 'app.moneta.own',
+            sha256_cert_fingerprints: [fingerprint],
+          },
+        },
+      ],
+      200,
+      { 'cache-control': 'public, max-age=300' },
+    );
+  });
 
   app.use('/scan', async (c, next) => {
     if (c.req.method !== 'POST') return next();

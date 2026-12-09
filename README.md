@@ -107,7 +107,7 @@ Two attribution points are open and are tracked in [docs/release/dapp-store-kit.
 Mobile Wallet Adapter (MWA) is the wallet path. There is no custom key management, no embedded keypair and no second wallet library.
 
 - **Template base.** The app was scaffolded with `npx solana-mobile@latest create -t expo-kit-wallet`, so the connection plumbing, the provider tree and the `.skr` name resolution the template ships are ours to build on. Our own code is the Scan, Explore, Buy, Jar and Network features on top of it.
-- **Connect.** `MobileWalletProvider` from `@wallet-ui/react-native-kit` opens the MWA `authorize` flow. Its identity is `{ name: 'Moneta', uri: 'moneta://moneta' }`. The Jar, the buy review and the wallet card all read the authorized account from the same session.
+- **Connect.** `MobileWalletProvider` from `@wallet-ui/react-native-kit` opens the MWA `authorize` flow. It sends `https://moneta-proxy.kelavosy.workers.dev` as the MWA identity URI. The Jar, the buy review and the wallet card all read the authorized account from the same session.
 - **Demo signing.** Demo calls MWA `sign_messages` with one UTF-8 authorization message that names the wallet, the asset, the simulated USDC amount and an intent id. Per MWA 2.0 the wallet appends one 64 byte signature to the original bytes. `apps/mobile/src/features/buy/data-access/demo-buy.ts` checks the payload is exactly the reviewed message plus one signature, verifies it with `verifySignature` against the reviewed address, and only then writes the receipt. A wrong signer, a changed message, a corrupt signature or an extra payload leaves the ledger untouched.
 - **Mainnet guardrails.** Demo and Mainnet are not the same action. Demo produces an off-chain message signature that stays on the device; Mainnet submits a transaction to Solana. Before a Mainnet transaction reaches the wallet, `apps/mobile/src/features/buy/data-access/buy-transactions.ts` refuses to continue unless: the RPC reports the mainnet genesis hash; the mint is owned by the expected token program and its decimals match the catalog; the Token-2022 `scaledUiAmountConfig` multiplier is unchanged since the review; the Jupiter address lookup tables match what the build claims; the blockhash is valid and in a sane height window; a simulation moves exactly the reviewed USDC, at least the quoted minimum of the output mint, and nothing else; the estimated fee matches the reviewed fee and the wallet can pay it; and the compiled transaction has exactly one signer, the connected account. The quote expiry is checked again and an intent memo is added. Only then does one `sign_and_send_transactions` call run, and settlement is reconciled against that exact signature. The full list with comments is in that file.
 - **Token-2022 amounts.** xStocks are Token-2022 mints with a `scaledUiAmountConfig` (dividend) multiplier. The app reads the multiplier from the mint extension, picks `current` or `next` by the effective timestamp, and shows UI amounts. The proxy applies the same multiplier to wallet balances before display, so the Jar total equals the rows under it.
@@ -115,7 +115,7 @@ Mobile Wallet Adapter (MWA) is the wallet path. There is no custom key managemen
 - **Seeker Genesis Token.** `@solana-mobile/skr-genesis-token` checks the connected account on mainnet, and the app shows `Seeker verified` on the Jar heading, the receipt and the wallet card. Nothing is gated behind it, so a wallet without one sees the same app minus the badge.
 - **Not used.** Seeker Connect, Seed Vault specific flows, NFC and any push service. Notifications are local Android notifications only.
 
-`uri: 'moneta://moneta'` is a custom scheme, so wallets cannot verify the app against a web domain yet. The [MWA dApp identity verification](https://solana-mobile.github.io/mobile-wallet-adapter/spec/spec.html#dapp-identity-verification) requirements and the fix are in [docs/release/android-apk.md](docs/release/android-apk.md#phase-e-release-identity-check).
+Wallets can match the calling Android package and signing certificate against the Worker’s Digital Asset Links statement. The signed APK still needs the [release identity check](docs/release/android-apk.md#phase-e-release-identity-check).
 
 ## Privacy
 
@@ -178,7 +178,7 @@ Everything needed for shipping lives in [docs/release](docs/release/README.md): 
 Open items, listed so they are not mistaken for finished work:
 
 - The approved clean-emulator run is pending the owner's signed release APK.
-- MWA release identity verification needs an owner HTTPS origin and an `assetlinks.json` that lists package `app.moneta.own` and the release certificate SHA-256.
+- The signed APK still needs a clean-device check for MWA identity, authorization and Demo signing.
 - Scan latency and availability are a best-effort budget. On the 30-photo evaluation the whole path succeeded on 21 photos with a p50 of 7.69 seconds and nine deadline expirations, and Gemini's own live responses have ranged from about 3.4 to 8.5 seconds. See [the T3 eval](docs/evidence/T3/live-fallback.md).
 - Wallet compatibility beyond Fake Wallet is unverified.
 - One ETF has a fund profile. Other ETFs show the live token price and a clear missing-profile state.

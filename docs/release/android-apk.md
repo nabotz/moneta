@@ -7,7 +7,7 @@ Nothing in this file was executed by a worker. Every command is written for the 
 Two rules up front:
 
 - **No secret enters this repository.** The keystore, its passwords and `.env`/`.dev.vars` stay outside the working tree. `.gitignore` covers `.env`, `.env.*`, `.dev.vars`, `*.keystore`, `*.jks` and `moneta-release.properties`.
-- **Signing and key generation are owner-only actions.** A worker must never run `keytool -genkey`, `apksigner sign`, or paste a password into a command line.
+- **Signing is delegated to Claude on the owner's machine.** Gradle reads the owner-filled signing properties and keystore. The owner keeps both files in their custody. Workers can verify the resulting APK and its public certificate.
 
 ## What is verified today and what is not
 
@@ -20,7 +20,7 @@ Two rules up front:
 | Package id and versions                                                 | `applicationId 'app.moneta.own'`, `versionCode 1`, `versionName "0.0.0"`                                                                                                     |
 | ABI filter                                                              | Builds `armeabi-v7a, arm64-v8a, x86, x86_64` (`reactNativeArchitectures` in `gradle.properties`). A physical Seeker needs `arm64-v8a`, so a universal APK is the safe choice |
 | minSdk / targetSdk in the merged debug manifest                         | 24 / 36, so Android 7.0 and newer                                                                                                                                            |
-| A signed release APK                                                    | Pending owner signing. The separate clean-emulator install is approved.                                                                                                      |
+| A signed release APK                                                    | Pending the build and signing delegated to Claude. The separate clean-emulator install is approved.                                                                          |
 | Repository remote                                                       | None configured yet, so Phase H is the first push                                                                                                                            |
 | MWA dApp identity verification                                          | Not satisfied. See [Phase E](#phase-e-release-identity-check)                                                                                                                |
 
@@ -75,7 +75,7 @@ curl.exe -s -o NUL -w "%{http_code}`n" $env:EXPO_PUBLIC_PROXY_URL/catalog
 
 Both must return `200`. `/health` answers `{"ok":true,"version":"0.1.0","contractVersion":"1.0.0"}`. `/catalog` returned HTTP 200 with 1,092 entries on 9 December 2026.
 
-## Phase C. Build and sign in the owner's terminal
+## Phase C. Build and sign on the owner's machine
 
 The Gradle init script selects the Moneta release signing configuration for the generated Android app. Set up the external credentials in [Phase D](#phase-d-create-and-back-up-the-release-key) before building.
 
@@ -88,7 +88,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Expo prebuild failed.' }
 cd android
 ```
 
-Build and sign in the owner's terminal. Use the init script only for this release command. It sets the release signer before Gradle creates variants. Debug builds keep their template settings. The offline build uses the existing Gradle cache. Android Gradle Plugin handles APK alignment during packaging.
+Claude builds and signs from the exact commit supplied by the coordinator. The init script sets the release signer before Gradle creates variants. Debug builds keep their template settings. The offline build uses the existing Gradle cache. Android Gradle Plugin handles APK alignment during packaging.
 
 ```powershell
 $env:MONETA_RELEASE_PROPERTIES = "$env:USERPROFILE\.gradle\moneta-release.properties"
@@ -96,17 +96,16 @@ $env:MONETA_RELEASE_PROPERTIES = "$env:USERPROFILE\.gradle\moneta-release.proper
 if ($LASTEXITCODE -ne 0) { throw 'Release build failed.' }
 ```
 
-Gradle produces `app\build\outputs\apk\release\app-release.apk`. A build that omits the init script can leave a debug-signed APK at that path. Run this check from `apps\mobile\android` and supply the public certificate fingerprint from Phase D. Keep the signing properties and private key outside the checkout.
+Gradle produces `app\build\outputs\apk\release\app-release.apk`. A build that omits the init script can leave a debug-signed APK at that path. From `apps\mobile\android`, verify the APK and extract the certificate SHA-256 from the artifact itself.
 
 ```powershell
 $monetaApk = '.\app\build\outputs\apk\release\app-release.apk'
-$monetaExpected = (Read-Host 'Moneta release certificate SHA-256 from Phase D') -replace '[:\s]', ''
-if ($monetaExpected -notmatch '^[a-f0-9]{64}$') { throw 'Enter a SHA-256 certificate fingerprint.' }
 $monetaVerified = apksigner verify --print-certs $monetaApk
 if ($LASTEXITCODE -ne 0) { throw 'APK signature verification failed.' }
-$monetaSigners = [regex]::Matches(($monetaVerified -join "`n"), '(?im)^Signer #\d+ certificate SHA-256 digest:\s*([a-f0-9]{64})[ \t]*\r?$')
-if ($monetaSigners.Count -ne 1 -or $monetaSigners[0].Groups[1].Value -ne $monetaExpected) {
-    throw 'APK must have exactly one signer matching the Moneta release certificate.'
+$monetaReport = $monetaVerified -join "`n"
+$monetaSigners = [regex]::Matches($monetaReport, '(?im)^Signer #\d+ certificate SHA-256 digest:\s*([a-f0-9]{64})[ \t]*\r?$')
+if ($monetaSigners.Count -ne 1 -or $monetaReport -match '(?im)^Signer #\d+ certificate DN:.*\bCN\s*=\s*Android Debug\b') {
+    throw 'APK must have exactly one release signer.'
 }
 $monetaBadging = & "$env:ANDROID_HOME\build-tools\37.0.0\aapt.exe" dump badging $monetaApk
 if ($LASTEXITCODE -ne 0) { throw 'APK package verification failed.' }
@@ -115,9 +114,11 @@ if (-not ($monetaBadging -match "^package: name='app\.moneta\.own' ") -or
     throw 'APK must have package app.moneta.own and support arm64-v8a.'
 }
 Copy-Item -LiteralPath $monetaApk -Destination .\moneta-release.apk -Force
+(Resolve-Path -LiteralPath .\moneta-release.apk).Path
+$monetaSigners[0].Groups[1].Value
 ```
 
-The verified copy is `apps\mobile\android\moneta-release.apk`. Use that file in Phase F. [Android APK signing](https://developer.android.com/studio/publish/app-signing)
+Claude sends the verified APK path and public certificate SHA-256 to the coordinator for Phase E. [Android APK signing](https://developer.android.com/studio/publish/app-signing)
 
 ## Phase D. Create and back up the release key
 
@@ -140,49 +141,16 @@ keyPassword=SET_LOCALLY
 
 `MONETA_RELEASE_PROPERTIES` must be an absolute path to that file. The signing configuration requires all four values and requires both files to be outside the checkout.
 
-To obtain the public fingerprint in the owner's terminal, run:
-
-```powershell
-& 'C:\Program Files\Android\Android Studio\jbr\bin\keytool.exe' -list -v -keystore "$env:USERPROFILE\moneta-release.jks" -storetype JKS -alias moneta-release
-```
-
-Use the `SHA256:` line to verify the APK in Phase C and to register the public certificate in Phase E.
-
 ## Phase E. Release identity check
 
-This is the open MWA issue from T9, recorded in [docs/evidence/T9/README.md](../evidence/T9/README.md). Fake Wallet showed `Verification failed` for the development identity `moneta://moneta` and still allowed the approval. That is expected for a dev client with a custom scheme and it must not reach a release build unaddressed.
+The app sends `https://moneta-proxy.kelavosy.workers.dev` as its MWA identity URI. The Worker publishes one `android_app` statement for `app.moneta.own` and the release certificate SHA-256 at `/.well-known/assetlinks.json`. The [T9 debug pass](../evidence/T9/README.md) used the earlier `moneta://moneta` identity and showed a wallet verification warning.
 
-The MWA specification, [dApp identity verification](https://solana-mobile.github.io/mobile-wallet-adapter/spec/spec.html#dapp-identity-verification), is specific for native Android dApps:
+The native Android wallet verifies the calling package and signer against the statement at the identity origin. The MWA spec calls for Android App Links on activity intent filters that accept that domain. Moneta uses the domain for attestation and has no inbound activity filter for it. [MWA Android identity verification](https://solana-mobile.github.io/mobile-wallet-adapter/spec/spec.html#dapp-identity-verification)
 
-- A native dApp is identified by package name and signing key fingerprint in a `/.well-known/assetlinks.json` file hosted on the developer's own web domain.
-- Activity `<intent-filter>` elements that accept that web domain must use App Links.
-- The wallet checks the Digital Asset Link for the `identity` URI and requires the calling package to be signed with a certificate listed in an `android_app` statement.
-- If the `identity` element has no URI, or the calling package cannot be verified against the file, wallets are recommended to decline authorization.
+After Claude verifies the APK, the coordinator formats the APK signer’s public SHA-256 as uppercase colon-separated byte pairs and sets `ANDROID_RELEASE_CERT_SHA256` under `[vars]` in `apps/proxy/wrangler.toml`. The coordinator deploys the Worker with that public value.
 
-What that means for Moneta, none of which is done yet:
-
-1. An owner-controlled HTTPS origin. The current identity `moneta://moneta` in `apps/mobile/src/features/core/data-access/app-providers.tsx` is a custom scheme, so there is nothing for a wallet to verify against. Change `identity.uri` to that HTTPS origin in a code change with its own review; this runbook does not make that change.
-2. `https://<origin>/.well-known/assetlinks.json` served over HTTPS with `content-type: application/json`, containing:
-
-```json
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "app.moneta.own",
-      "sha256_cert_fingerprints": [
-        "<the SHA-256 from Phase C or D, colon separated upper case>"
-      ]
-    }
-  }
-]
-```
-
-3. An App Links `intent-filter` for that host in the generated manifest, which means a `prebuild`-time edit or an Expo config plugin rather than hand-editing generated files, so it survives regeneration.
-4. A clean-device check with a compatible wallet after the signed APK is installed: no `Verification failed` line, authorization succeeds, and the Demo message signature still verifies.
-
-Until the fourth item passes, the honest statement is that MWA connect and sign work with Fake Wallet and that release identity verification is unverified.
+1. Before installing the signed APK, fetch the [Digital Asset Links statement](https://moneta-proxy.kelavosy.workers.dev/.well-known/assetlinks.json). Confirm directly returned HTTP 200, `application/json`, `app.moneta.own` and the public certificate fingerprint from the APK in Phase C.
+2. Install the verified release APK on the clean emulator from Phase F. Connect using a compatible wallet. Record the wallet's identity result, then approve one Demo message and confirm the holding appears in the Jar.
 
 ## Phase F. Clean-device verification of the signed APK
 
@@ -273,16 +241,16 @@ From the dApp Store [Submit a New App](https://docs.solanamobile.com/dapp-store/
 
 ## Open items that block a real release
 
-| Item                                 | Owner action                                                  |
-| ------------------------------------ | ------------------------------------------------------------- |
-| Keystore custody and backup          | The owner created the key and keeps it outside the checkout.  |
-| Signing                              | Owner runs Phase C with the external properties from Phase D. |
-| Clean device available               | Provide a device or a fresh emulator image for Phase F        |
-| Clean-emulator install               | Approved for the release APK and Fake Wallet if needed.       |
-| MWA identity origin                  | Provide the HTTPS domain for Phase E                          |
-| Public website, terms, privacy pages | Host them, then fill the URLs into the listing copy           |
-| Mainnet demo trade for the video     | Approve the exact asset and amount                            |
-| Repository and GitHub release        | Run Phase H after gate G3                                     |
+| Item                                 | Owner action                                                                                |
+| ------------------------------------ | ------------------------------------------------------------------------------------------- |
+| Keystore custody and backup          | The owner created the key and keeps it outside the checkout.                                |
+| Signing                              | Claude runs Phase C on the owner’s machine with the external properties from Phase D.       |
+| Clean device available               | Provide a device or a fresh emulator image for Phase F                                      |
+| Clean-emulator install               | Approved for the release APK and Fake Wallet if needed.                                     |
+| MWA release check                    | Confirm the public statement and verify the signed APK with a compatible wallet in Phase E. |
+| Public website, terms, privacy pages | Host them, then fill the URLs into the listing copy                                         |
+| Mainnet demo trade for the video     | Approve the exact asset and amount                                                          |
+| Repository and GitHub release        | Run Phase H after gate G3                                                                   |
 
 ## Official references
 

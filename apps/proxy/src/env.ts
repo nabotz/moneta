@@ -31,6 +31,8 @@ export interface Env {
   VISION_BASE_URL?: string;
   VISION_MODEL?: string;
   AI?: ScanAiBinding;
+  /** Public signing certificate SHA-256 published at /.well-known/assetlinks.json. */
+  ANDROID_RELEASE_CERT_SHA256?: string;
   /** Rate-limit counters (KVs are eventually consistent; that is fine for abuse control). */
   RATE_LIMIT?: KvLike;
   /** Set by Wrangler; useful in logs. */

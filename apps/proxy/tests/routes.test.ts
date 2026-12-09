@@ -66,6 +66,43 @@ describe('GET /health', () => {
   });
 });
 
+describe('GET /.well-known/assetlinks.json', () => {
+  const url = 'https://proxy.moneta.test/.well-known/assetlinks.json';
+
+  it('serves Android Digital Asset Links without a wallet request header, KV or API keys', async () => {
+    const releaseFingerprint = Array(32).fill('A1').join(':');
+    const app = createApp();
+    const response = await app.request(
+      url,
+      {},
+      {
+        ENVIRONMENT: 'production',
+        ANDROID_RELEASE_CERT_SHA256: releaseFingerprint,
+      },
+    );
+    expect(response.status).toBe(200);
+    expect(response.headers.get('content-type')).toBe('application/json');
+    expect(response.headers.get('location')).toBeNull();
+    expect(await response.json()).toEqual([
+      {
+        relation: ['delegate_permission/common.handle_all_urls'],
+        target: {
+          namespace: 'android_app',
+          package_name: 'app.moneta.own',
+          sha256_cert_fingerprints: [releaseFingerprint],
+        },
+      },
+    ]);
+  });
+
+  it.each([undefined, 'invalid-fingerprint'])('declines to publish an invalid fingerprint: %s', async (fingerprint) => {
+    const app = createApp();
+    const response = await app.request(url, {}, { ANDROID_RELEASE_CERT_SHA256: fingerprint });
+    expect(response.status).toBe(503);
+    expect(response.headers.get('cache-control')).toBe('no-store');
+  });
+});
+
 describe('GET /catalog', () => {
   it('returns catalog entries with quotes and a contract-valid envelope', async () => {
     const { app } = harness();
