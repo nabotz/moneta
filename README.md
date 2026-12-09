@@ -18,6 +18,8 @@ You need an Android 7.0 or newer device or emulator, and a Mobile Wallet Adapter
 
 If the live scan fails, tap **View saved sample result** to continue on the bundled Apple example.
 
+The proxy allows 30 live scans per day for each installation and IP address. That includes live scans of the bundled photo. The saved sample result skips the live vision call.
+
 Demo uses an MWA message signature to add a local simulated holding. The signature requires zero SOL and incurs no network fee. [How Solana Mobile is used](#how-solana-mobile-is-used)
 
 ### Verification
