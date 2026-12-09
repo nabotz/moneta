@@ -1,0 +1,397 @@
+import { address } from '@solana/kit'
+import { Link, Stack, useRouter } from 'expo-router'
+import { useState } from 'react'
+import { Linking, ScrollView, Text, TextInput, View } from 'react-native'
+import { useSafeAreaInsets } from 'react-native-safe-area-context'
+import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg'
+
+import { isMockApi } from '@/features/api/data-access/moneta-api'
+import { Attribution } from '@/features/api/ui/attribution'
+import { useTheme } from '@/features/shell/data-access/use-theme'
+import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
+import { useGetPrimarySkrDomain } from '@/features/wallet/data-access/use-get-primary-skr-domain'
+import { useHasSeekerGenesisToken } from '@/features/wallet/data-access/use-has-seeker-genesis-token'
+import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-button'
+import { typography } from '@/theme/typography'
+import type { BuyReceipt } from '../data-access/buy-receipts'
+import { BUY_SLIPPAGE_BPS, HIGH_PRICE_IMPACT } from '../data-access/jupiter-build'
+import { useBuyFlow } from '../data-access/use-buy-flow'
+import { BuyError, dollarsToCents, formatCents, requireCatalogBuy, type parseBuyRoute } from '../util/buy-values'
+import { BuyButton, BuyRow, BuyWarning, buyExplorerLink, formatQuantity, formatUsd } from './buy-ui'
+
+type Route = NonNullable<ReturnType<typeof parseBuyRoute>>
+
+export function BuyHeader({ title }: { title: string }) {
+  const { navigationHeaderOptions } = useTheme()
+  return <Stack.Screen options={{ ...navigationHeaderOptions, title, headerShown: true }} />
+}
+
+export function BuyFeatureEntry({ route }: { route: Route }) {
+  const router = useRouter()
+  const { bottom } = useSafeAreaInsets()
+  const [amount, setAmount] = useState(formatCents(route.cents))
+  const [linkError, setLinkError] = useState<string>()
+  const cents = dollarsToCents(amount)
+  const flow = useBuyFlow(route.assetId, cents, route.jarOccurrenceId)
+  const { mode, asset, catalog, receipt, receiptAsset, prepared, pending, busy, notice, taker } = flow
+  const buy = prepared?.prepared
+  const demo = mode === 'demo'
+
+  function done() {
+    flow.markReceiptSeen()
+    if (router.canGoBack()) router.back()
+    else router.replace('/explore')
+  }
+
+  function openSignature(signature: string, demoSignature: boolean) {
+    setLinkError(undefined)
+    void Linking.openURL(buyExplorerLink(signature, demoSignature)).catch(() =>
+      setLinkError('Solana Explorer could not open. Copy the signature to check it later.'),
+    )
+  }
+
+  if (receipt) {
+    const messageProof = receipt.proof?.kind === 'wallet-message'
+    return (
+      <View className="flex-1 bg-background" style={{ paddingBottom: bottom }}>
+        <BuyHeader title={receipt.mode === 'demo' ? 'Demo confirmed' : 'Confirmed'} />
+        <Receipt
+          receipt={receipt}
+          assetName={receiptAsset?.name ?? receipt.assetId}
+          attributed={Boolean(receiptAsset)}
+          linkError={linkError}
+        />
+        <View className="gap-1 border-t border-border px-4 py-3">
+          <BuyButton onPress={done}>Done</BuyButton>
+          {receipt.mode === 'demo' ? (
+            <BuyButton
+              secondary
+              onPress={() => {
+                flow.markReceiptSeen()
+                router.replace('/jar')
+              }}
+            >
+              View Jar
+            </BuyButton>
+          ) : null}
+          {!messageProof ? (
+            <BuyButton secondary onPress={() => openSignature(receipt.signature, receipt.mode === 'demo')}>
+              View on Solana Explorer
+            </BuyButton>
+          ) : null}
+        </View>
+      </View>
+    )
+  }
+
+  const loading = catalog.isPending || busy === 'review'
+  let eligibilityError: string | undefined
+  if (catalog.data && !catalog.isError) {
+    try {
+      requireCatalogBuy(asset, { stale: catalog.data.meta.stale, sample: isMockApi })
+    } catch (error) {
+      eligibilityError = error instanceof BuyError ? error.message : 'The listing is unavailable. Refresh the catalog.'
+    }
+  }
+
+  const invalidNetwork =
+    !mode ||
+    (mode === 'demo' && flow.wallet.chain !== 'solana:devnet') ||
+    (mode === 'mainnet' && flow.wallet.chain !== 'solana:mainnet')
+  const reviewAllowed = !invalidNetwork && !eligibilityError && Boolean(cents) && !catalog.isError
+  const sampleMainnet = mode === 'mainnet' && isMockApi
+  const status = flow.settlementError ?? notice ?? linkError
+
+  return (
+    <View className="flex-1 bg-background" style={{ paddingBottom: bottom }}>
+      <BuyHeader title={pending ? 'Confirming purchase' : demo ? 'Review demo buy' : 'Review buy'} />
+      <ScrollView keyboardShouldPersistTaps="handled" contentContainerClassName="gap-4 px-4 pb-7 pt-3">
+        {pending ? (
+          <View className="gap-3">
+            <Text className="text-foreground" style={typography.title}>
+              {busy === 'submit' ? 'Waiting for your wallet' : 'Waiting for Solana confirmation'}
+            </Text>
+            <Text className="text-muted" style={typography.body}>
+              Purchase on mainnet
+            </Text>
+            {pending.signature ? <BuyRow label="Signature" value={pending.signature} amount={false} /> : null}
+            {pending.signature ? (
+              <BuyButton secondary onPress={() => pending.signature && openSignature(pending.signature, false)}>
+                View on Solana Explorer
+              </BuyButton>
+            ) : null}
+          </View>
+        ) : (
+          <>
+            {asset ? (
+              <View className="gap-1">
+                <Text className="text-foreground" style={typography.title}>
+                  {asset.name}
+                </Text>
+                <Text className="text-muted" style={typography.label}>
+                  {asset.symbol}
+                  {asset.solana?.issuer ? ` / ${asset.solana.issuer}` : ''}
+                </Text>
+              </View>
+            ) : null}
+            {!catalog.isPending && !catalog.isError && asset ? (
+              <View className="gap-1">
+                <Text className="text-muted" style={typography.label}>
+                  {demo ? 'Simulated amount in USDC' : 'Pay in USDC'}
+                </Text>
+                <View className="flex-row items-center gap-1 border-b border-border pb-2">
+                  <Text className="text-foreground" style={[typography.hero, typography.amount]}>
+                    $
+                  </Text>
+                  {route.jarOccurrenceId ? (
+                    <Text className="text-foreground" style={[typography.hero, typography.amount]}>
+                      {amount}
+                    </Text>
+                  ) : (
+                    <TextInput
+                      accessibilityLabel="Amount in USDC"
+                      className="min-h-14 flex-1 text-foreground"
+                      editable={!busy}
+                      inputMode="decimal"
+                      maxLength={19}
+                      onChangeText={setAmount}
+                      selectTextOnFocus
+                      style={[typography.hero, typography.amount, { padding: 0 }]}
+                      value={amount}
+                    />
+                  )}
+                </View>
+                {!cents ? (
+                  <Text accessibilityLiveRegion="polite" className="text-muted" style={typography.caption}>
+                    Enter a positive amount with up to two decimal places.
+                  </Text>
+                ) : null}
+              </View>
+            ) : null}
+            {invalidNetwork ? (
+              <View className="gap-2">
+                <Text className="text-muted" style={typography.body}>
+                  Choose Mainnet or Demo in Settings to continue.
+                </Text>
+                <BuyButton secondary onPress={() => router.push('/settings/network')}>
+                  Open network settings
+                </BuyButton>
+              </View>
+            ) : (
+              <Text className="text-muted" style={typography.body}>
+                {demo
+                  ? 'Sign a wallet message to add a simulated holding. No funds are needed.'
+                  : 'Mainnet uses real USDC and SOL. The swap may also create a token account with a SOL deposit.'}
+              </Text>
+            )}
+            {loading ? (
+              <ShellUiListSkeleton label={catalog.isPending ? 'Loading catalog' : 'Preparing buy review'} />
+            ) : null}
+            {catalog.isError || eligibilityError ? (
+              <View className="gap-2">
+                <Text className="text-foreground" style={typography.body}>
+                  {eligibilityError ?? 'The catalog is unavailable. Check your connection and try again.'}
+                </Text>
+                <BuyButton secondary onPress={() => void catalog.refetch()} disabled={catalog.isFetching}>
+                  Refresh catalog
+                </BuyButton>
+              </View>
+            ) : null}
+            {prepared && buy ? (
+              <View>
+                <BuyRow
+                  label={demo ? 'Simulated holding' : 'Estimated output'}
+                  value={`${formatQuantity(buy.quantityUi)} ${asset?.symbol ?? ''}`}
+                />
+                {buy.mode === 'mainnet' ? (
+                  <>
+                    <BuyRow label="Minimum output" value={`${formatQuantity(buy.minimumUi)} ${asset?.symbol ?? ''}`} />
+                    <BuyRow
+                      label="Price impact"
+                      value={
+                        buy.swap.priceImpact === undefined
+                          ? 'Unavailable'
+                          : `${(buy.swap.priceImpact * 100).toFixed(2)}%`
+                      }
+                    />
+                    <BuyRow label="Slippage tolerance" value={`${(BUY_SLIPPAGE_BPS / 100).toFixed(2)}%`} />
+                    <BuyRow
+                      label="Effective price per token"
+                      value={formatUsd(prepared.cents / 100 / Number(buy.quantityUi))}
+                    />
+                  </>
+                ) : null}
+                <BuyRow
+                  label={isMockApi ? 'Sample token price' : 'CoinGecko token price'}
+                  value={formatUsd(prepared.catalog.quote.price)}
+                />
+                {buy.mode === 'mainnet' ? (
+                  <BuyRow
+                    label="Estimated network fee"
+                    value={
+                      buy.fee === null
+                        ? 'Unavailable'
+                        : `${(Number(buy.fee) / 1_000_000_000).toFixed(9).replace(/0+$/, '')} SOL`
+                    }
+                  />
+                ) : null}
+              </View>
+            ) : null}
+            {buy?.mode === 'mainnet' &&
+            buy.swap.priceImpact !== undefined &&
+            buy.swap.priceImpact >= HIGH_PRICE_IMPACT ? (
+              <BuyWarning>Price impact is high. This trade may move the pool price. Try a smaller amount.</BuyWarning>
+            ) : null}
+            {asset?.leveraged ? (
+              <BuyWarning>
+                This leveraged ETF resets daily and can lose value quickly. Returns over multiple days can differ from
+                its daily target.
+              </BuyWarning>
+            ) : null}
+            {sampleMainnet ? (
+              <Text className="text-muted" style={typography.body}>
+                Sample catalog. Mainnet signing requires live CoinGecko prices.
+              </Text>
+            ) : null}
+            <View className="gap-1">
+              <Text className="text-muted" style={typography.caption}>
+                Not financial advice.
+              </Text>
+              {catalog.data ? <Attribution /> : null}
+            </View>
+          </>
+        )}
+        {status ? (
+          <Text accessibilityLiveRegion="polite" className="text-foreground" style={typography.body}>
+            {status}
+          </Text>
+        ) : null}
+      </ScrollView>
+      {!invalidNetwork && (pending || !eligibilityError) ? (
+        <View className="border-t border-border px-4 py-3">
+          {pending ? (
+            <BuyButton disabled={busy === 'submit'} onPress={() => void flow.recheck()}>
+              {busy === 'submit' ? 'Waiting for wallet' : 'Check confirmation'}
+            </BuyButton>
+          ) : !taker ? (
+            <WalletUiConnectButton connect={flow.wallet.connect}>Connect wallet</WalletUiConnectButton>
+          ) : buy ? (
+            <BuyButton
+              disabled={Boolean(busy) || sampleMainnet || !reviewAllowed}
+              onPress={() => void flow.run('submit')}
+            >
+              {busy === 'submit'
+                ? 'Waiting for wallet'
+                : demo
+                  ? 'Sign Demo message'
+                  : `Buy ${asset?.symbol ?? 'token'}`}
+            </BuyButton>
+          ) : (
+            <BuyButton disabled={loading || !reviewAllowed || Boolean(busy)} onPress={() => void flow.run('review')}>
+              {busy === 'review' ? 'Preparing review' : demo ? 'Review demo amount' : 'Get swap quote'}
+            </BuyButton>
+          )}
+        </View>
+      ) : null}
+    </View>
+  )
+}
+
+function Receipt({
+  receipt,
+  assetName,
+  attributed,
+  linkError,
+}: {
+  receipt: BuyReceipt
+  assetName: string
+  attributed: boolean
+  linkError?: string
+}) {
+  const demo = receipt.mode === 'demo'
+  const messageProof = receipt.proof?.kind === 'wallet-message'
+  const owner = address(receipt.walletAddress)
+  const { data: skrDomain } = useGetPrimarySkrDomain(owner)
+  const { data: seekerVerified } = useHasSeekerGenesisToken(owner)
+  return (
+    <ScrollView contentContainerClassName="gap-5 px-4 pb-7 pt-3">
+      <View className="gap-2">
+        <Text className="text-muted" style={typography.label}>
+          {demo ? 'Simulated holding' : assetName}
+        </Text>
+        <Text className="text-foreground" style={[typography.hero, typography.amount]}>
+          {formatQuantity(receipt.quantityUi)}
+        </Text>
+        <Text className="text-foreground" style={typography.title}>
+          {demo ? `${assetName} added in Demo` : `${assetName} tokens received`}
+        </Text>
+        <Text className="text-muted" style={[typography.body, typography.amount]}>
+          {demo
+            ? `Simulated $${formatCents(receipt.spentCents)} USDC.`
+            : `Spent ${formatCents(receipt.spentCents)} USDC.`}
+        </Text>
+        {seekerVerified ? (
+          <Text className="self-start rounded-md bg-default px-2 py-1 text-foreground" style={typography.label}>
+            Seeker verified
+          </Text>
+        ) : null}
+      </View>
+      <Svg accessible={false} width="100%" height={2}>
+        <Defs>
+          <LinearGradient id="solana-receipt" x1="0%" y1="0%" x2="100%" y2="0%">
+            <Stop offset="0%" stopColor="#9945FF" />
+            <Stop offset="100%" stopColor="#14F195" />
+          </LinearGradient>
+        </Defs>
+        <Rect width="100%" height={2} fill="url(#solana-receipt)" />
+      </Svg>
+      <View>
+        {!demo ? (
+          <BuyRow
+            label="Price paid per token"
+            value={formatUsd(receipt.spentCents / 100 / Number(receipt.quantityUi))}
+          />
+        ) : null}
+        <BuyRow label="Wallet" value={skrDomain || receipt.walletAddress} amount={false} />
+        <BuyRow
+          label={messageProof ? 'Mode' : 'Network'}
+          value={messageProof ? 'Demo' : demo ? 'Demo on devnet' : 'Solana mainnet'}
+          amount={false}
+        />
+        <BuyRow
+          label={messageProof ? 'Signed' : 'Finalized'}
+          value={new Date(receipt.confirmedAt).toLocaleString('en-US')}
+          amount={false}
+        />
+        <BuyRow
+          label={messageProof ? 'Wallet message signature' : 'Signature'}
+          value={receipt.signature}
+          amount={false}
+        />
+      </View>
+      {attributed ? <Attribution /> : null}
+      {linkError ? (
+        <Text className="text-muted" style={typography.body}>
+          {linkError}
+        </Text>
+      ) : null}
+    </ScrollView>
+  )
+}
+
+export function InvalidBuyEntry() {
+  return (
+    <View className="flex-1 gap-4 bg-background px-4 py-3">
+      <BuyHeader title="Review buy" />
+      <Text className="text-foreground" style={typography.title}>
+        This purchase link is invalid
+      </Text>
+      <Text className="text-muted" style={typography.body}>
+        Open an asset in Explore or start a new save from your Jar.
+      </Text>
+      <Link href="/explore" className="min-h-12 py-3 text-foreground" style={typography.strong}>
+        Open Explore
+      </Link>
+    </View>
+  )
+}

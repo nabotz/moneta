@@ -1,0 +1,337 @@
+import { responses } from '@moneta/shared/fixtures'
+import {
+  address,
+  generateKeyPair,
+  getAddressEncoder,
+  getAddressFromPublicKey,
+  getBase64Decoder,
+  getProgramDerivedAddress,
+  signBytes,
+} from '@solana/kit'
+import { describe, expect, it } from 'vitest'
+
+import {
+  clearIntent,
+  EMPTY_LEDGER,
+  isWalletCancellation,
+  recordSignature,
+  restoreBuyLedger,
+  saveDemoReceipt,
+  settleIntent,
+  startIntent,
+  type BuyIntent,
+} from './data-access/buy-ledger'
+import { validateJupiterBuild } from './data-access/jupiter-build'
+import { prepareDemoBuy, signDemoBuy } from './data-access/demo-buy'
+import {
+  centsToUsdcUnits,
+  demoQuantityUi,
+  dollarsToCents,
+  parseBuyRoute,
+  readMintAmounts,
+  requireCatalogBuy,
+  TOKEN_2022_PROGRAM,
+  TOKEN_PROGRAM,
+  tokenQuantityUi,
+  USDC_MINT,
+} from './util/buy-values'
+
+const apple = responses.catalog.data.find(({ id }) => id === 'apple')!
+const now = Date.parse('2026-12-08T18:00:00Z')
+const taker = address('9xQeWvG816bUx9EPjHmaT23yvVM2ZWmRJ3xFMJ7em1kL')
+const jupiter = 'JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4'
+const request = { taker, outputMint: address(apple.solana!.mint), cents: 100, outputProgram: TOKEN_2022_PROGRAM }
+
+async function build() {
+  const encoder = getAddressEncoder()
+  const ata = async (mint: string, program: string) =>
+    (
+      await getProgramDerivedAddress({
+        programAddress: address('ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL'),
+        seeds: [encoder.encode(taker), encoder.encode(address(program)), encoder.encode(address(mint))],
+      })
+    )[0]
+  const data = Uint8Array.of(0xbb, 0x64, 0xfa, 0xcc, 0x31, 0xc4, 0xaf, 0x14, ...new Uint8Array(26))
+  const view = new DataView(data.buffer)
+  view.setBigUint64(8, 1_000_000n, true)
+  view.setBigUint64(16, 300_000n, true)
+  view.setUint16(24, 50, true)
+  const accounts = [
+    taker,
+    await ata(USDC_MINT, TOKEN_PROGRAM),
+    await ata(request.outputMint, TOKEN_2022_PROGRAM),
+    USDC_MINT,
+    request.outputMint,
+    TOKEN_PROGRAM,
+    TOKEN_2022_PROGRAM,
+    jupiter,
+    jupiter,
+    jupiter,
+  ].map((pubkey, index) => ({ pubkey, isSigner: index === 0, isWritable: index === 1 || index === 2 }))
+  return {
+    inputMint: USDC_MINT,
+    outputMint: request.outputMint,
+    inAmount: '1000000',
+    outAmount: '300000',
+    otherAmountThreshold: '298500',
+    swapMode: 'ExactIn',
+    slippageBps: 50,
+    priceImpactPct: '0.02',
+    routePlan: [{}],
+    transactionVersion: 0,
+    setupInstructions: [],
+    otherInstructions: [],
+    computeBudgetInstructions: [],
+    cleanupInstruction: null,
+    tipInstruction: null,
+    addressesByLookupTableAddress: null,
+    blockhashWithMetadata: {
+      blockhash: new Array<number>(32).fill(1),
+      lastValidBlockHeight: 25,
+      fetchedAt: { secs_since_epoch: now / 1000, nanos_since_epoch: 0 },
+    },
+    swapInstruction: { programId: jupiter, accounts, data: getBase64Decoder().decode(data) },
+  }
+}
+
+describe('exact-input review', () => {
+  it('converts cents to native USDC base units without floating point', () => {
+    expect(centsToUsdcUnits(1)).toBe(10_000n)
+    expect(centsToUsdcUnits(123_456_789_012)).toBe(1_234_567_890_120_000n)
+    expect(() => centsToUsdcUnits(0.01)).toThrow()
+    expect(() => centsToUsdcUnits(Number.MAX_SAFE_INTEGER)).toThrow()
+    expect(dollarsToCents('12.05')).toBe(1205)
+    expect(dollarsToCents('1e2')).toBeUndefined()
+    expect(parseBuyRoute({ assetId: 'apple', amountCents: ['100', '200'] })).toBeUndefined()
+    expect(parseBuyRoute({ assetId: 'apple', amountCents: '100', jarOccurrenceId: 'demo:2026-12-08' })?.cents).toBe(100)
+  })
+
+  it('refuses stale or missing market data while allowing labeled sample review', () => {
+    expect(() => requireCatalogBuy(apple, { sample: false, now })).toThrow(/stale/)
+    expect(() => requireCatalogBuy(apple, { sample: true, stale: true })).toThrow(/stale/)
+    expect(() => requireCatalogBuy({ ...apple, quote: null }, { sample: false, now })).toThrow(/unavailable/)
+    expect(requireCatalogBuy(apple, { sample: true, now }).sample).toBe(true)
+  })
+
+  it('validates raw instructions and treats price impact as a fraction', async () => {
+    const candidate = await build()
+    const verified = await validateJupiterBuild(candidate, request, now)
+    expect(verified.minimum).toBe(298_500n)
+    expect(verified.priceImpact).toBe(0.02)
+    await expect(validateJupiterBuild(candidate, request, now + 31_000)).rejects.toThrow(/expired/)
+    for (const changed of [
+      { inAmount: '1000001' },
+      { outAmount: '300001' },
+      { outputMint: USDC_MINT },
+      { payer: request.outputMint },
+      { otherAmountThreshold: '298499' },
+      { slippageBps: 100 },
+      {
+        swapInstruction: {
+          ...candidate.swapInstruction,
+          accounts: [
+            ...candidate.swapInstruction.accounts,
+            { pubkey: request.outputMint, isSigner: true, isWritable: false },
+          ],
+        },
+      },
+    ]) {
+      await expect(validateJupiterBuild({ ...candidate, ...changed }, request, now)).rejects.toThrow(/did not match/)
+    }
+  })
+
+  it('reads mint decimals and applies the active scaled amount', () => {
+    const data = new Uint8Array(226)
+    data[44] = 8
+    data[45] = 1
+    data[165] = 1
+    const view = new DataView(data.buffer)
+    view.setUint16(166, 25, true)
+    view.setUint16(168, 56, true)
+    view.setFloat64(202, 1.25, true)
+    view.setBigInt64(210, 100n, true)
+    view.setFloat64(218, 1.5, true)
+    const mint = readMintAmounts(data, TOKEN_2022_PROGRAM, apple.solana!)
+    expect(tokenQuantityUi(100_000_000n, mint, 99)).toBe('1.25')
+    expect(tokenQuantityUi(100_000_000n, mint, 100)).toBe('1.5')
+    expect(tokenQuantityUi(3n, mint, 100)).toBe('0.00000004')
+    expect(tokenQuantityUi(123_456_789_000_000_001n, { decimals: 8 }, 100)).toBe('1234567890.00000001')
+    expect(demoQuantityUi(500, 250)).toBe('0.02')
+    expect(() => readMintAmounts(data, TOKEN_PROGRAM, apple.solana!)).toThrow()
+  })
+})
+
+describe('buy intent and receipt', () => {
+  const intent: BuyIntent = {
+    intentId: 'one',
+    walletAddress: taker,
+    mode: 'mainnet',
+    assetId: apple.id,
+    spentCents: 100,
+    jarOccurrenceId: '2026-12-08',
+    memo: 'Moneta AAPL $1.00 one',
+    messageBase64: 'AA==',
+    earliestSlot: '100',
+    blockhash: taker,
+    lastValidBlockHeight: '200',
+    settlement: { kind: 'mainnet', mint: apple.solana!.mint, mintAmounts: { decimals: 8 }, minimum: '300000' },
+  }
+  const result = { signature: 'signed', quantityUi: '0.003', confirmedAt: new Date(now).toISOString() }
+
+  it('only releases an explicitly canceled attempt', () => {
+    const pending = startIntent(EMPTY_LEDGER, intent)
+    expect(isWalletCancellation({ code: -3 })).toBe(true)
+    expect(isWalletCancellation({ code: 'ERROR_ASSOCIATION_CANCELLED' })).toBe(true)
+    expect(isWalletCancellation(new Error('Wallet disconnected'))).toBe(false)
+    expect(clearIntent(pending, 'another')).toBe(pending)
+    const canceled = clearIntent(pending, intent.intentId)
+    expect(canceled.receipts).toHaveLength(0)
+    expect(startIntent(canceled, { ...intent, intentId: 'retry' }).pending?.intentId).toBe('retry')
+  })
+
+  it('guards repeated taps and records one receipt across a restart', () => {
+    const pending = startIntent(EMPTY_LEDGER, intent)
+    expect(startIntent(pending, { ...intent, intentId: 'double-tap' })).toBe(pending)
+    const restored = JSON.parse(JSON.stringify(recordSignature(pending, intent.intentId, result.signature)))
+    const settled = settleIntent(restored, intent.intentId, result)
+    expect(settled.pending).toBeUndefined()
+    expect(settled.receipts).toEqual([
+      {
+        intentId: 'one',
+        walletAddress: taker,
+        mode: 'mainnet',
+        assetId: apple.id,
+        spentCents: 100,
+        jarOccurrenceId: intent.jarOccurrenceId,
+        ...result,
+      },
+    ])
+    expect(settleIntent(settled, intent.intentId, result)).toBe(settled)
+    expect(startIntent(settled, { ...intent, intentId: 'repeat-jar' })).toBe(settled)
+    const direct = startIntent(settled, { ...intent, intentId: 'different-attempt', jarOccurrenceId: undefined })
+    expect(settleIntent(direct, 'different-attempt', result).receipts).toBe(settled.receipts)
+  })
+
+  it('keeps historical Demo receipts and resumes only Mainnet transaction reconciliation', () => {
+    const legacyReceipt = {
+      ...settleIntent(startIntent(EMPTY_LEDGER, intent), intent.intentId, result).receipts[0],
+      mode: 'demo',
+    }
+    const legacyDemo = JSON.stringify({
+      pending: { ...intent, intentId: 'legacy-pending', mode: 'demo' },
+      receipts: [legacyReceipt],
+      unseenIntentId: legacyReceipt.intentId,
+    })
+    const restoredDemo = restoreBuyLedger(legacyDemo, 'demo')
+    expect(restoredDemo.pending).toBeUndefined()
+    expect(restoredDemo.receipts).toEqual([legacyReceipt])
+    expect(restoredDemo.unseenIntentId).toBe(legacyReceipt.intentId)
+    expect(restoredDemo.receipts[0].proof).toBeUndefined()
+    const mainnet = startIntent(EMPTY_LEDGER, intent)
+    expect(restoreBuyLedger(JSON.stringify(mainnet), 'mainnet')).toEqual(mainnet)
+  })
+})
+
+describe('fee-free Demo authorization', () => {
+  async function demo() {
+    const { privateKey, publicKey } = await generateKeyPair()
+    const walletAddress = await getAddressFromPublicKey(publicKey)
+    const catalog = requireCatalogBuy(apple, { sample: true })
+    const review = prepareDemoBuy(catalog, {
+      intentId: 'demo-one',
+      walletAddress,
+      spentCents: 500,
+      jarOccurrenceId: 'week-one',
+    })
+    const signedPayload = async (payload: Uint8Array, key = privateKey) => {
+      const signed = new Uint8Array(payload.length + 64)
+      signed.set(payload)
+      signed.set(await signBytes(key, payload), payload.length)
+      return signed
+    }
+    return { review, signedPayload }
+  }
+
+  it('signs one readable off-chain message and records one compatible receipt across restart', async () => {
+    const { review, signedPayload } = await demo()
+    const receipt = await signDemoBuy(review, async (payload) => {
+      expect(new TextDecoder().decode(payload)).toBe(
+        [
+          'Moneta Demo purchase authorization',
+          'This adds a simulated holding. No funds will move.',
+          '',
+          `Wallet: ${review.walletAddress}`,
+          'Asset: AAPL (apple)',
+          'Amount: $5.00 USDC (simulated)',
+          'Intent: demo-one',
+        ].join('\n'),
+      )
+      return [await signedPayload(payload)]
+    })
+    expect(receipt).toMatchObject({
+      mode: 'demo',
+      walletAddress: review.walletAddress,
+      intentId: review.intentId,
+      assetId: 'apple',
+      spentCents: 500,
+      quantityUi: review.quantityUi,
+      jarOccurrenceId: 'week-one',
+      proof: { kind: 'wallet-message', message: review.message },
+    })
+    const restored = restoreBuyLedger(JSON.stringify(saveDemoReceipt(EMPTY_LEDGER, receipt)), 'demo')
+    expect(restored.receipts).toEqual([receipt])
+    expect(restored.unseenIntentId).toBe(receipt.intentId)
+    expect(saveDemoReceipt(restored, receipt)).toBe(restored)
+    expect(saveDemoReceipt(restored, { ...receipt, signature: 'another-proof' })).toBe(restored)
+    expect(saveDemoReceipt(restored, { ...receipt, intentId: 'second', jarOccurrenceId: undefined })).toBe(restored)
+    expect(saveDemoReceipt(restored, { ...receipt, intentId: 'second', signature: 'another-proof' })).toBe(restored)
+    expect(saveDemoReceipt(EMPTY_LEDGER, { ...receipt, mode: 'mainnet' })).toBe(EMPTY_LEDGER)
+  })
+
+  it('leaves the Demo ledger unchanged on cancellation and permits retry with a fresh intent', async () => {
+    const { review, signedPayload } = await demo()
+    const canceled = { code: -3 }
+    let ledger = EMPTY_LEDGER
+    const attempt = async (sign: Parameters<typeof signDemoBuy>[1]) => {
+      ledger = saveDemoReceipt(ledger, await signDemoBuy(review, sign))
+    }
+    await expect(attempt(async () => Promise.reject(canceled))).rejects.toBe(canceled)
+    expect(ledger).toBe(EMPTY_LEDGER)
+    expect(isWalletCancellation(canceled)).toBe(true)
+    const retry = await signDemoBuy(
+      { ...review, intentId: 'retry', message: review.message.replace('demo-one', 'retry') },
+      async (payload) => [await signedPayload(payload)],
+    )
+    expect(saveDemoReceipt(ledger, retry).receipts).toEqual([retry])
+  })
+
+  it('rejects other wallets, changed bytes, malformed responses and invalid signatures before crediting', async () => {
+    const { review, signedPayload } = await demo()
+    const { privateKey: otherWallet } = await generateKeyPair()
+    let ledger = EMPTY_LEDGER
+    const attempt = async (sign: Parameters<typeof signDemoBuy>[1]) => {
+      ledger = saveDemoReceipt(ledger, await signDemoBuy(review, sign))
+    }
+    await expect(attempt(async (payload) => [await signedPayload(payload, otherWallet)])).rejects.toThrow(
+      /could not be verified/,
+    )
+    await expect(
+      attempt(async (payload) => {
+        payload[0] ^= 1
+        return [await signedPayload(payload)]
+      }),
+    ).rejects.toThrow(/could not be verified/)
+    await expect(
+      attempt(async (payload) => {
+        const signed = await signedPayload(payload)
+        signed[signed.length - 1] ^= 1
+        return [signed]
+      }),
+    ).rejects.toThrow(/could not be verified/)
+    await expect(attempt(async (payload) => [payload])).rejects.toThrow(/could not be verified/)
+    await expect(
+      attempt(async (payload) => [await signedPayload(payload), await signedPayload(payload)]),
+    ).rejects.toThrow(/could not be verified/)
+    expect(ledger).toBe(EMPTY_LEDGER)
+  })
+})

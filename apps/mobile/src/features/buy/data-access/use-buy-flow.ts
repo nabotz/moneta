@@ -1,0 +1,296 @@
+import { getBase58Decoder, signature } from '@solana/kit'
+import { useQuery, useQueryClient } from '@tanstack/react-query'
+import { transact, useAuthorization, useMobileWallet } from '@wallet-ui/react-native-kit'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { randomUUID } from 'react-native-quick-crypto'
+
+import { isMockApi } from '@/features/api/data-access/moneta-api'
+import { useCatalog } from '@/features/api/data-access/use-moneta-api'
+import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
+import {
+  BUY_CLUSTERS,
+  BuyError,
+  catalogBuyChanged,
+  centsToUsdcUnits,
+  modeForCluster,
+  requireCatalogBuy,
+  type CatalogBuy,
+} from '../util/buy-values'
+import {
+  clearIntent,
+  isWalletCancellation,
+  recordSignature,
+  saveDemoReceipt,
+  settleIntent,
+  startIntent,
+  type BuyIntent,
+  type BuyLedger,
+} from './buy-ledger'
+import { buyLedgerFor, useBuyLedger } from './buy-receipts'
+import { checkSettlement } from './buy-settlement'
+import { buyMessageBase64, prepareMainnetBuy, validateSubmission, type PreparedMainnetBuy } from './buy-transactions'
+import { prepareDemoBuy, signDemoBuy, type PreparedDemoBuy } from './demo-buy'
+
+const catalogParams = { currency: 'usd' } as const
+const activeDemoSigns = new Set<string>()
+
+type Review = {
+  intentId: string
+  session: string
+  cents: number
+  catalog: CatalogBuy
+  prepared: PreparedMainnetBuy | PreparedDemoBuy
+}
+
+function messageFor(error: unknown, fallback: string) {
+  return error instanceof BuyError ? error.message : fallback
+}
+
+function currentReceipt(ledger: BuyLedger, jarOccurrenceId?: string) {
+  return ledger.receipts.find((item) =>
+    jarOccurrenceId ? item.jarOccurrenceId === jarOccurrenceId : item.intentId === ledger.unseenIntentId,
+  )
+}
+
+export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurrenceId?: string) {
+  const { client, cluster } = useAppCluster()
+  const wallet = useMobileWallet()
+  const { authorizeSession } = useAuthorization(wallet)
+  const taker = wallet.account?.address
+  const mode = modeForCluster(cluster.id)
+  const session = JSON.stringify([cluster.id, cluster.url, wallet.chain, taker])
+  const ledger = useBuyLedger(taker, mode)
+  const queryClient = useQueryClient()
+  const catalog = useCatalog(catalogParams)
+  const asset = catalog.data?.data.find((entry) => entry.id === assetId)
+  const [review, setReview] = useState<Review>()
+  const [busy, setBusy] = useState<'review' | 'submit'>()
+  const [notice, setNotice] = useState<string>()
+  const busyLock = useRef(false)
+  const latest = useRef<{ session: string; cents: number | undefined } | null>(null)
+  useLayoutEffect(() => {
+    latest.current = { session, cents }
+    return () => {
+      latest.current = null
+    }
+  }, [session, cents])
+  const prepared = review?.session === session && review.cents === cents ? review : undefined
+  const expiresAt = prepared?.prepared.mode === 'mainnet' ? prepared.prepared.swap.expiresAt : undefined
+
+  useEffect(() => {
+    if (expiresAt === undefined) return
+    const timer = setTimeout(
+      () => {
+        setReview(undefined)
+        setNotice('The Jupiter quote expired. Request a new quote.')
+      },
+      Math.max(0, expiresAt - Date.now()),
+    )
+    return () => clearTimeout(timer)
+  }, [expiresAt])
+
+  const pending = mode === 'mainnet' ? ledger.pending : undefined
+  const settlement = useQuery({
+    queryKey: ['buy', 'settlement', pending?.intentId, pending?.signature, session],
+    enabled: Boolean(pending) && busy !== 'submit',
+    retry: false,
+    refetchInterval: 4500,
+    queryFn: async ({ signal }) => {
+      if (!pending) return null
+      const result = await checkSettlement(client.rpc, pending, signal)
+      const store = buyLedgerFor(pending.walletAddress, pending.mode)
+      if (result.status === 'waiting') {
+        if (result.signature) {
+          const submittedSignature = result.signature
+          store.update((current) => recordSignature(current, pending.intentId, submittedSignature))
+        }
+      } else if (result.status === 'confirmed') {
+        store.update((current) => settleIntent(current, pending.intentId, result.receipt))
+        void queryClient.invalidateQueries({ queryKey: ['moneta', 'wallet', pending.walletAddress] })
+      } else {
+        store.update((current) => clearIntent(current, pending.intentId))
+        setReview(undefined)
+        setNotice(
+          result.status === 'expired'
+            ? 'The transaction expired before it was finalized. Review a new purchase to try again.'
+            : 'The transaction failed on Solana. Review a new purchase to try again.',
+        )
+      }
+      return result.status
+    },
+  })
+
+  const receipt = currentReceipt(ledger, jarOccurrenceId)
+  const receiptAsset = catalog.data?.data.find((entry) => entry.id === receipt?.assetId)
+
+  function assertCurrent(expected: { session: string; cents: number }) {
+    if (
+      latest.current?.session !== expected.session ||
+      latest.current.cents !== expected.cents ||
+      wallet.store.$selectedAccount.get()?.address !== taker
+    ) {
+      throw new BuyError('Your wallet, network or amount changed. Review the purchase again.', true)
+    }
+  }
+
+  async function refreshCatalog() {
+    const { data, error } = await catalog.refetch()
+    if (error || !data) throw new BuyError('The catalog is unavailable. Refresh to try again.')
+    return requireCatalogBuy(
+      data.data.find((item) => item.id === assetId),
+      { stale: data.meta.stale, sample: isMockApi },
+    )
+  }
+
+  async function run(action: 'review' | 'submit') {
+    if (busyLock.current || !cents || !mode || !taker || wallet.chain !== BUY_CLUSTERS[mode]) return
+    const store = buyLedgerFor(taker, mode)
+    const current = store.store.get()
+    if (current.pending || currentReceipt(current, jarOccurrenceId)) return
+    const demoSigning = action === 'submit' && mode === 'demo'
+    if (demoSigning && activeDemoSigns.has(taker)) return
+    if (demoSigning) activeDemoSigns.add(taker)
+    busyLock.current = true
+    setBusy(action)
+    setNotice(undefined)
+    let intent: BuyIntent | undefined
+    let requestedWalletSend = false
+    try {
+      centsToUsdcUnits(cents)
+      assertCurrent({ session, cents })
+      const fresh = await refreshCatalog()
+      assertCurrent({ session, cents })
+      if (action === 'review') {
+        setReview(undefined)
+        const intentId = randomUUID()
+        const result =
+          mode === 'demo'
+            ? prepareDemoBuy(fresh, { intentId, walletAddress: taker, spentCents: cents, jarOccurrenceId })
+            : await prepareMainnetBuy(client.rpc, { taker, catalog: fresh, cents, intentId })
+        assertCurrent({ session, cents })
+        setReview({ intentId, session, cents, catalog: fresh, prepared: result })
+        return
+      }
+      if (!prepared || prepared.prepared.mode !== mode || catalogBuyChanged(prepared.catalog, fresh, mode)) {
+        throw new BuyError('The catalog changed. Review the updated purchase before signing.', true)
+      }
+      const { intentId, prepared: transactionReview } = prepared
+      if (transactionReview.mode === 'demo') {
+        const demoReceipt = await signDemoBuy(
+          transactionReview,
+          async (payload) =>
+            await transact(async (adapter) => {
+              assertCurrent({ session, cents })
+              const authorized = await authorizeSession(adapter)
+              if (authorized.address !== taker)
+                throw new BuyError('The wallet authorized a different account. Review the purchase again.', true)
+              assertCurrent({ session, cents })
+              return adapter.signMessages({ addresses: [authorized.addressBase64], payloads: [payload] })
+            }),
+        )
+        assertCurrent({ session, cents })
+        store.update((current) => saveDemoReceipt(current, demoReceipt))
+        setReview(undefined)
+        return
+      }
+      const { transaction, lifetime, minContextSlot } = await validateSubmission(
+        client.rpc,
+        transactionReview,
+        fresh,
+        taker,
+        cents,
+      )
+      assertCurrent({ session, cents })
+      intent = {
+        intentId,
+        walletAddress: taker,
+        mode: 'mainnet',
+        assetId,
+        spentCents: cents,
+        jarOccurrenceId,
+        memo: transactionReview.memo,
+        messageBase64: buyMessageBase64(transaction),
+        blockhash: lifetime.blockhash,
+        lastValidBlockHeight: lifetime.lastValidBlockHeight.toString(),
+        earliestSlot: minContextSlot.toString(),
+        settlement: {
+          kind: 'mainnet',
+          mint: fresh.listing.mint,
+          mintAmounts: transactionReview.mintAmounts,
+          minimum: transactionReview.swap.minimum.toString(),
+        },
+      }
+      if (store.update((current) => startIntent(current, intent!)).pending !== intent) return
+      const submittedSignature = await transact(async (adapter) => {
+        assertCurrent({ session, cents })
+        const authorized = await authorizeSession(adapter)
+        if (authorized.address !== taker)
+          throw new BuyError('The wallet authorized a different account. Review the purchase again.', true)
+        assertCurrent({ session, cents })
+        if (Date.now() >= transactionReview.swap.expiresAt) {
+          throw new BuyError('The Jupiter quote expired in the wallet. Request a new quote.', true)
+        }
+        requestedWalletSend = true
+        const [bytes] = await adapter.signAndSendTransactions({
+          transactions: [transaction],
+          minContextSlot: Number(minContextSlot),
+          commitment: 'confirmed',
+        })
+        return signature(getBase58Decoder().decode(bytes))
+      })
+      store.update((current) => recordSignature(current, intentId, submittedSignature))
+      setReview(undefined)
+    } catch (error) {
+      const canceled = isWalletCancellation(error)
+      if (intent && (!requestedWalletSend || canceled)) {
+        const id = intent.intentId
+        store.update((current) => clearIntent(current, id))
+      }
+      if (error instanceof BuyError && error.needsReview) setReview(undefined)
+      setNotice(
+        canceled
+          ? 'You canceled the wallet request. Review the purchase to try again.'
+          : requestedWalletSend
+            ? 'The wallet did not return a signature. Checking Solana for the transaction.'
+            : messageFor(
+                error,
+                demoSigning
+                  ? 'The wallet could not sign the Demo message. Try signing again.'
+                  : 'The network request failed. Check your connection and try again.',
+              ),
+      )
+      if (canceled) setReview(undefined)
+    } finally {
+      if (demoSigning) activeDemoSigns.delete(taker)
+      busyLock.current = false
+      setBusy(undefined)
+    }
+  }
+
+  function markReceiptSeen() {
+    if (!taker || !mode || !receipt) return
+    buyLedgerFor(taker, mode).update((current) =>
+      current.unseenIntentId === receipt.intentId ? { ...current, unseenIntentId: undefined } : current,
+    )
+  }
+
+  return {
+    mode,
+    wallet,
+    taker,
+    catalog,
+    asset,
+    prepared,
+    receipt,
+    receiptAsset,
+    pending,
+    busy,
+    notice,
+    settlementError: settlement.error
+      ? messageFor(settlement.error, 'Confirmation is unavailable from this RPC. Try checking again.')
+      : undefined,
+    recheck: settlement.refetch,
+    run,
+    markReceiptSeen,
+  }
+}
