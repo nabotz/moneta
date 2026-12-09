@@ -1,12 +1,10 @@
-# Development roadmap (single source for the schedule) — v2, 8 Dec 2026 (scan moved to the end)
+# Development roadmap (single source for the schedule) — 9 Dec 2026
 
 Deadline: **15 Dec 23:59 UTC = 16 Dec 06:59 WIB**. Target: submit **15 Dec evening WIB** (leave the night as buffer).
 Agents: Coordinator = Claude (this chat) · Critical = Codex · Volume = Pi + `surplus/deepseek-v4.1-flash-1017`. Max 4 workers at once.
 Supersedes the Task DAG in `BUILD_PLAN.md`.
 
-> **v2 change (owner, 8 Dec): the scan feature (T3 + T5) is built last**, on 12–13 Dec, after Buy/Jar/Explore. Prep that costs nothing (the T4 eval photo list, the vision key) should be ready by 11 Dec so T3 can start immediately. Risk: the demo's opening feature has the least buffer — if T3 misses precision@3 ≥ 0.8 by 13 Dec noon, fall back to the best model reached and narrow the demo to scenes it handles well.
-
-The [9 Dec Seeker win plan](WIN_PLAN.md) sets judging and release priorities. Starting T3 early is a proposal pending owner approval.
+The [9 Dec Seeker win plan](WIN_PLAN.md) sets judging and release priorities. Start T3 proxy vision and eval as soon as a Codex worker slot frees up. T5 camera UI follows T6–T8. If the eval misses precision@3 ≥ 0.8 by December 13 at noon, use the best measured model and choose demo scenes it handles well.
 
 ```mermaid
 gantt
@@ -23,8 +21,8 @@ gantt
   T6 Buy + Demo mode (Codex)                  :t6, 2026-12-10, 2d
   T7 Jar + weekly save                        :t7, 2026-12-10, 2d
   T8 Explore + ETF detail (Pi)                :t8, 2026-12-10, 2d
-  section Phase 2b Scan (last)
-  T3 Scan AI + eval (Codex)                   :t3, 2026-12-12, 1d
+  T3 Scan AI + eval (Codex, first free slot)  :t3, 2026-12-09, 1d
+  section Phase 2b Scan UI
   T5 Scan flow UI                             :t5, 2026-12-12, 2d
   section Phase 3 Harden
   Integration, reviews, security              :p3, 2026-12-13, 1d

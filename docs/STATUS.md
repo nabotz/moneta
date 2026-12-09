@@ -11,7 +11,7 @@ The [Seeker win plan](WIN_PLAN.md) now sets delivery priorities. Phase 4 include
 | T1 app shell + wallet | Codex → Pi review | ✅ **merged** into `main` at `013c64b`. **G2 passed.** Moneta stays on the Seeker track. | nabotz/t1-app-shell | [Devnet memo and Fake Wallet screenshots](evidence/T1/README.md), signature `4E5kAW…bFxoYR`, slot `530818877`. See the main verification below. | — |
 | T1 follow-up F1, F5 and F6 | Pi → Codex review | ✅ **merged** into `main` at `55c8c90`. | nabotz/t1-follow-up | [Review, checks and Android screenshots](evidence/T1/follow-up.md) | — |
 | T2 proxy core | Pi / DeepSeek → Codex review | ✅ **merged** (`a575df6`) and deployed. | nabotz/t2-proxy | [Review](evidence/T2/review.md). At the pause, [health](https://moneta-proxy.kelavosy.workers.dev/health) returned 200 and [catalog](https://moneta-proxy.kelavosy.workers.dev/catalog?limit=1) returned 500 with a configuration error. | Confirm the production CoinGecko binding with the owner before live evidence. Worker credentials were left alone. |
-| T3 scan AI + eval | Codex | Scheduled for 12–13 Dec with T5. Uses Gemini Flash-Lite on the Gemini API free tier. | t3-scan | [T3 spec](specs/T3-scan-ai.md) and [scan privacy note](../README.md#scan-privacy) | Worker vision bindings at kickoff. Starting T3 early is pending owner approval. |
+| T3 scan AI + eval | Codex | Early start approved. Queued for the first available slot in the four-worker run. Uses Gemini Flash-Lite on the Gemini API free tier. | t3-scan | [T3 spec](specs/T3-scan-ai.md) and [scan privacy note](../README.md#scan-privacy). The eval photo download is in progress. | Local eval uses a runtime-only key. Production checks need the owner to enter the Worker secret when requested. |
 | T4 data builders | Pi / DeepSeek → Codex review | ✅ **merged** (3d09192): live catalog 1,092 assets, 783 Solana listings, 52 buyable; 33 tests | nabotz/t4-data | docs/evidence/T4/REVIEW.md | ETF profiles need Alpha Vantage key; eval photo files not downloaded yet |
 | T5 camera and scan UI | Codex + Pi | Queued after Phase 2a. | — | [Judge path](WIN_PLAN.md) calls for camera tags, gallery pick and bundled sample. | T3 scan response and T6 $5 handoff. |
 | T6 Buy + Demo mode | Codex | Funded baseline `6e78613` and Android evidence `89b602b` committed. Fee-free Demo resumed in `ctx_fd49d815a068`, with the emulator reserved for T6. | nabotz/t6-buy-demo | [Spec](specs/T6-buy-demo.md). Baseline passed 121 tests and finalized a funded Fake Wallet devnet memo. Unsigned AAPLx review and simulation succeeded. The public devnet faucet returned 410. | Prove MWA message signing and the local receipt on a zero-balance wallet. Receipt identity and View Jar are pending. Real trade needs separate approval. |
@@ -28,7 +28,6 @@ Phase 2a candidates remain on their task branches. T6 needs the fee-free Android
 
 ## Open owner decisions
 
-- Should T3 start as soon as a worker slot opens, or stay scheduled for December 12? The early start is awaiting the owner's answer. At kickoff the owner enters the Google AI Studio key as a Worker secret from their own terminal.
 - When a fresh Mainnet review is available, approve the exact xStock trade for the video and sign with the owner wallet. T6's historical unsigned example used 1.26 USDC for AAPLx.
 - Confirm the production CoinGecko binding before the live-data device pass. Public requests currently show a configuration error on the catalog.
 
@@ -71,12 +70,12 @@ F1 and F5 remain intact, and F6 copy works with the D1 list layouts. Pi noted th
 
 ## T3 Worker configuration
 
-The local Orca automation `Moneta T3 Gemini kickoff` checks hourly on 12–13 Dec (WIB) for T3 to start in this run. At kickoff it sets `VISION_BASE_URL` and the initial `VISION_MODEL` on `moneta-proxy`. The initial candidate is `gemini-3.5-flash-lite`, subject to free-tier availability at kickoff. The T3 eval determines the model Moneta ships. The owner enters `VISION_API_KEY` as a Worker secret from their terminal.
+The December 12–13 Orca kickoff automation is disabled because T3 starts early. Codex runs Gemini Flash-Lite evals locally with Node's `--env-file` and uses no Worker secrets for that step. The coordinator asks the owner to enter `VISION_API_KEY` in their terminal when Worker testing requires it. Use the measured T3 model for `VISION_MODEL` and the Gemini OpenAI-compatible endpoint for `VISION_BASE_URL`.
 
 ## Owner to-do
 - [x] Fund the Fake Wallet on **devnet** at faucet.solana.com: `6xuM3akoxBgs6LDcxe1Jrr2DJYDxMarqMqPu6ZftYS1u` (any amount ≥ 0.01 SOL)
 - [x] Emulator and Fake Wallet ready for T1's G2 sign-and-send check
-- [ ] Set the Google AI Studio key as the `VISION_API_KEY` Worker secret from the owner's terminal at T3 kickoff on 12 Dec.
+- [ ] Set the Google AI Studio key as the `VISION_API_KEY` Worker secret from the owner's terminal when requested for T3 Worker testing.
 - [ ] Alpha Vantage free key (`.env` → `ALPHAVANTAGE_API_KEY`)
 - [x] Cloudflare account, `RATE_LIMIT` KV namespaces and `COINGECKO_API_KEY` ready for the first proxy deploy
 - [x] Approve the v2 design direction (gate G1)

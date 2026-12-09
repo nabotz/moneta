@@ -7,7 +7,7 @@
 `apps/proxy/src/scan/**`, `scripts/eval-scan/**`, `docs/evidence/T3/**`. Read (don't edit) `data/catalog.json`, `data/aliases.json`, `data/themes.json`, `data/eval/**` (T4 produces them; until then use `@moneta/shared/fixtures`).
 
 ## Secrets
-You may load keys at runtime only (e.g. `node --env-file=<main checkout>/.env`, or `.dev.vars` for `wrangler dev`). Never print, log, copy or commit them. Keys: `VISION_API_KEY` (a Google AI Studio key for the Gemini API free tier), `VISION_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai` (Gemini's OpenAI-compatible endpoint), `VISION_MODEL`. If the key isn't there yet, build everything with mocked model responses and ask the coordinator.
+Only the Codex eval process may load `VISION_API_KEY` from the main checkout via Node's `--env-file` at runtime. The rest of the task uses mocked responses and public settings. Never open, print, log, copy or commit secret files or values. Pi receives only the source and sanitized evidence. The owner enters `VISION_API_KEY` in their own terminal when the Worker needs it. The public setting `VISION_BASE_URL` is `https://generativelanguage.googleapis.com/v1beta/openai`. The eval determines `VISION_MODEL`.
 
 ## Steps
 1. `vision.ts`: OpenAI-compatible `POST {VISION_BASE_URL}/chat/completions`, image as a `data:image/jpeg;base64,...` URL, `response_format` JSON schema when the model supports it (else strict JSON instructions + parse). Timeout 12 s, 1 retry on invalid JSON. Model output schema: `{ seen: [{label, confidence}], companies: [{name, ticker?, relation, why, confidence}] }` with `relation ∈ makes|brand-owner|supplier|platform|retailer|theme`.

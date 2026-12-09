@@ -18,7 +18,7 @@ The goal is first place in the Seeker track. Prioritize what judges see, install
 - **Must work flawlessly:** the judge path, MWA connect + sign, scan with the sample photo, buy (Demo mode and a real mainnet buy), the Jar, attribution, and the README quickstart.
 - **Cut first if behind:** the custom basket in T8, the recap, settings extras, and every second variant of a screen.
 - Freeze features on 13 Dec at the end of the day. 14–15 Dec is only for the APK, README, video, dApp Store kit and submission.
-- Proposed, **waiting for the owner**: start the T3 scan AI and eval (proxy side) as soon as a worker slot frees up, instead of waiting for 12 Dec, because scan is the hero feature and the riskiest one. T5 (camera UI) stays after T6–T8.
+- The owner approved starting T3 scan AI and eval (proxy side) as soon as a worker slot frees up. Codex runs the Gemini Flash-Lite eval. T5 (camera UI) stays after T6–T8.
 
 ## Submission checklist
 Public GitHub repo, signed APK on GitHub Releases, demo video of 3 minutes or less (YouTube or X), one-line pitch, "How CoinGecko API is used", "How Solana Mobile is used" (MWA), 2–4 screenshots or GIFs, `.env.example` with no real keys, and the live proxy health link. Before the deadline: grep the repo and its git history for keys, then submit before 15 Dec 23:59 UTC (16 Dec 06:59 WIB).
