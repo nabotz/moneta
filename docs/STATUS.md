@@ -1,6 +1,6 @@
 # Status board (coordinator-owned)
 
-Updated December 10, 2026 after the owner's restart. Orca run `run_1aa35249ef7e`. Worktrees are under `C:/Users/nabotz/orca/workspaces/Longtail/`. Deadline December 15 at 23:59 UTC.
+Updated December 10, 2026 at the owner's pause. Orca run `run_1aa35249ef7e`. Worktrees are under `C:/Users/nabotz/orca/workspaces/Longtail/`. Deadline December 15 at 23:59 UTC.
 
 The [Seeker win plan](WIN_PLAN.md) now sets delivery priorities. Phase 4 includes the signed GitHub Releases APK, a clean-device run of the zero-funds Demo path, the video and the dApp Store kit. If time runs short, drop the T8 custom basket and then the Jar recap.
 
@@ -25,6 +25,14 @@ The [Seeker win plan](WIN_PLAN.md) now sets delivery priorities. Phase 4 include
 | T12 replacement signed APKs | Claude signing, coordinator verification | Built from `de3a51e` with the original release key. Both APKs independently verified. | main | The universal APK has four ABIs. The phone and Seeker APK has only arm64-v8a. Both match the published certificate and carry identical Hermes bundles. Copies are archived locally in `release-artifacts/de3a51e/`. [Artifact evidence](evidence/T12/README.md#replacement-apks-december-10) | Physical Seeker and production-wallet checks are pending. Publication follows G3. |
 
 T3 merge verification passed 129 Vitest tests and the proxy and eval runner typechecks. The inventory passed for all 30 JPEGs. Wrangler dry-run compiled the Worker with the catalog, ETF profiles, aliases and themes embedded by the configured build hook. [T3 review](evidence/T3/review.md)
+
+## Resume point
+
+The owner requested a pause on December 10. Pi's T5 release-sample review `ctx_5d1fb80d1719` is complete and passed. Fix `6f1a313` is on `main` through merge `be49b41`. Claude already signed the owner-approved replacement build from `de3a51e`. The verified universal APK and optional arm64-v8a APK are in `release-artifacts/de3a51e/`. Any additional signed build waits for owner approval through Claude. [Build and device evidence](evidence/T12/README.md#replacement-apks-december-10)
+
+- Time a clean install of the universal APK through live bundled-photo recognition, one MWA Demo signature and the first $5 Jar holding. Target about 60 seconds. The saved example has separate timing evidence.
+- Check MWA identity and Demo signing in Phantom or Solflare on Seeker or another compatible Android phone. The optional 54.4 MB arm64-v8a APK is ready for the device check.
+- For video day, the Worker allows 30 live scans per UTC day per installation and IP address, including scans of the bundled sample. Reserve quota for recording, schedule the live take after 00:00 UTC (07:00 WIB), and keep the labeled saved example available if the live scan fails.
 
 ## Merge readiness and next steps
 
