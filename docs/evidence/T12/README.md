@@ -44,3 +44,5 @@ Reinstalled the same APK on the separate test emulator and connected a fresh Fak
 ## Release-only sample failure
 
 The signed APK includes `app.moneta.own:drawable/assets_scan_phoneapple01`. Android resolved it to `res/d6.jpg`, whose SHA-256 matched the bundled source JPEG. Logs showed Glide interpreting the resource name as `/assets_scan_phoneapple01`, followed by `FileNotFoundException`. The release app needs to pass an Android resource URI to the image manipulator. Retest the live bundled sample and one gallery photo in the next signed APK. Production-wallet and physical Seeker checks remain open.
+
+Pi passed the source fix `6f1a313` in `ctx_5d1fb80d1719`. It merged at `be49b41`. The fix supplies Glide's Android resource URI only for the bundled drawable and keeps other inputs on the existing JPEG path. All 284 Vitest tests, mobile TypeScript and Expo lint passed. The next signed build still needs to demonstrate live recognition and the photo rendering behind the tags.
