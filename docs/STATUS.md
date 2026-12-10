@@ -28,6 +28,7 @@ The [Seeker win plan](WIN_PLAN.md) now sets delivery priorities. Phase 4 include
 | Genesis receipt perk | Codex → Pi review | `fec43db` passed `ctx_16e5fdcdcbdb` and merged at `727891b`. | nabotz/t12-genesis-receipt | A verified Genesis wallet can share a confirmed receipt via the native chooser. Source and mocked accessibility and privacy checks passed. [Anti-slop pre-flight](evidence/T12/genesis-receipt.md) | The final APK needs a verified-wallet chooser and large-text check. |
 | T10 independent release review | Pi | Baseline `db854d5` and docs delta `8561664` passed source review in `ctx_2f755f237a4b`. Genesis received a separate Pi pass. | main | [Baseline verdict and release gaps](evidence/T10/README.md) | P0 wallet repair has its own cross-provider review and device gate. |
 | P0 MWA recovery | Codex → Pi review | Pi passed `c0c5d9b` in `ctx_dbf4322f8d05`. Merged to `main` at `aacf3dd`. | nabotz/t12-p0-wallet-recovery | Connect and Buy use one authorization per association. An explicit reconnect starts a new association. Disconnect attempts remote revocation. All 300 tests passed on merged `main`, including 16 wallet regressions. Mobile and proxy typechecks, Expo lint and changed-file formatting passed. [P0 evidence](evidence/T12/wallet-p0/README.md) | The Phantom baseline and device verification of the fix remain open. |
+| T12 launcher and splash branding | Coordinator → cross-provider review after implementation | Three concepts are with Claude for owner selection. | Preview only | Pinned tag, Moneta coin and Scan pin each have a 512 × 512 PNG, light and dark launcher previews, and a proposed splash treatment. The local review board is at `release-artifacts/branding-preview/moneta-icon-concepts.png`. | After selection, export the production icon set, Android themed icon, splash and opaque store icon. Wire `app.json` and review before signing. |
 
 T3 merge verification passed 129 Vitest tests and the proxy and eval runner typechecks. The inventory passed for all 30 JPEGs. Wrangler dry-run compiled the Worker with the catalog, ETF profiles, aliases and themes embedded by the configured build hook. [T3 review](evidence/T3/review.md)
 
@@ -58,6 +59,7 @@ The T8 evidence records an `npm install` in its worktree without recorded owner 
 ## Open owner decisions
 
 - The owner created the Moneta release keystore, as confirmed via Claude. The owner keeps the key and passwords. Claude runs the authorized signing build on the owner’s machine. Clean-emulator installation is approved.
+- Choose the launcher icon and splash concept through Claude before the production asset work starts.
 - When a fresh Mainnet review is available, approve the exact xStock trade for the video and sign with the owner wallet. T6's historical unsigned example used 1.26 USDC for AAPLx.
 
 ## Main verification after T1
