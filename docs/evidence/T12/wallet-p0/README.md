@@ -23,7 +23,7 @@ The same commit's universal APK ran on `Moneta_Release_QA_API36` with the existi
 
 Fake Wallet reproduced the duplicate prompt and later recovered. The owner's repeated Phantom reconnect failure and unexpected disconnect still require a production-wallet trace. The owner approved a separate Google Play QA emulator and official Phantom installation with an empty test wallet. The existing emulator and T9 are separate from this setup. The owner has kept physical-phone logcat on hold.
 
-The separate `Moneta_Phantom_QA_API36` emulator booted with the checksum-verified Google Play system image and the signed baseline APK. The Play Store opened the official `app.phantom` listing and requires manual sign-in with a test Google account. Claude has the handoff for the owner.
+The separate `Moneta_Phantom_QA_API36` emulator booted with the checksum-verified Google Play system image. The installed universal APK hash matches `de3a51e`. The owner installed official Phantom through Google Play. Package metadata on emulator-5566 reports `app.phantom`, installer `com.android.vending`, version 26.45.0 and build 57035. Phantom was at its welcome screen. QA stopped at More Options, before the Create Recovery Phrase step. Claude has the handoff for the owner to complete a new empty wallet locally.
 
 ## Reviewed fix
 
@@ -43,7 +43,7 @@ The owner screenshot `phantom-connect-timeout-de3a51e.png`, kept outside the rep
 - In the installed Android TurboModule, `invoke` blocks on the response future. React Native dispatches both `invoke` and `endSession` on its native modules queue. A JavaScript timer can reject its own promise, but the queued teardown still depends on the native call returning. Releasing the Moneta lock early would expose a retry that the adapter cannot yet start.
 - Pi passed `eed0c68` in `ctx_993b315689a7`. It merged at `79d8963`. The installed Kotlin adapter rejects a response timeout with a stable code, React Native copies that code into the error, and the MWA JavaScript wrapper carries it forward. Moneta uses the code to show Recents recovery instructions during authorization. The regression test covers cache retention, teardown, and a new association on explicit retry. All 301 tests, mobile typecheck, Expo lint and changed-file formatting passed on merged `main`. The adapter's 90-second response deadline still applies.
 
-For dedicated-emulator QA, reproduce the declined Demo message and the Jar Connect retry. Record the Jar connection state after decline and whether a wallet sheet disappears. If it does, check for an MWA activity cancellation in the filtered lifecycle trace and compare with a retry after closing Phantom in Recents. Play Store sign-in is pending. The owner's Recents result and Phantom version are pending. Phone testing and phone logcat remain on hold.
+For dedicated-emulator QA, reproduce the declined Demo message and the Jar Connect retry. Record the Jar connection state after decline and whether a wallet sheet disappears. If it does, check for an MWA activity cancellation in the filtered lifecycle trace and compare with a retry after closing Phantom in Recents. New wallet setup is pending. The Phantom version on the owner's phone is still unknown. Phone testing and phone logcat remain on hold.
 
 ### Phantom shown in Moneta's task
 
