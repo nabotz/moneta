@@ -120,7 +120,7 @@ Then save weekly. Set one weekly amount from $1, pick the companies you want, an
 
 Try it without spending anything. Demo mode signs a plain wallet message instead of a transaction, adds a simulated holding, and costs no SOL and no fee. It is the fastest way to see the whole app.
 
-Seeker owners see their .skr name and a Seeker verified badge for the Seeker Genesis Token on the Jar and on every receipt.
+Seeker owners see their .skr name and a Seeker verified badge on the Jar and receipt. Verified Genesis wallets can share a confirmed receipt with the asset name and Demo or Mainnet label.
 
 Not financial advice. Tokenized stocks are permissioned tokens and the issuer can usually freeze transfers or change supply. Market data by the CoinGecko API.
 ```

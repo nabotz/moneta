@@ -1,6 +1,6 @@
 # Status board (coordinator-owned)
 
-Updated December 10, 2026 at the owner's pause. Orca run `run_1aa35249ef7e`. Worktrees are under `C:/Users/nabotz/orca/workspaces/Longtail/`. Deadline December 15 at 23:59 UTC.
+Updated December 10, 2026 during the release review. Orca run `run_1aa35249ef7e`. Worktrees are under `C:/Users/nabotz/orca/workspaces/Longtail/`. Deadline December 15 at 23:59 UTC.
 
 The [Seeker win plan](WIN_PLAN.md) now sets delivery priorities. Phase 4 includes the signed GitHub Releases APK, a clean-device run of the zero-funds Demo path, the video and the dApp Store kit. If time runs short, drop the T8 custom basket and then the Jar recap.
 
@@ -23,6 +23,9 @@ The [Seeker win plan](WIN_PLAN.md) now sets delivery priorities. Phase 4 include
 | T12 MWA release identity | Codex → Pi review | Merged at `748a74f` after PASS in `ctx_36ac4d4610d5`. Claude signed the APK from that commit. Public signer fingerprint deployed in Worker `c3348bbb`. | nabotz/mwa-release-identity | [Digital Asset Links](https://moneta-proxy.kelavosy.workers.dev/.well-known/assetlinks.json) returned HTTP 200 with exact `application/json` and the APK's signer. Fake Wallet showed “Verification successful” on a clean emulator and signed one off-chain message. [Phase F evidence](evidence/T12/README.md) | A production wallet and Seeker device are still untested for the release build. G3 and publication are pending. |
 | T5 packaged sample repair | Codex → Pi review | Source patch `6f1a313` passed `ctx_5d1fb80d1719` and merged at `be49b41`. | nabotz/t5-release-sample | All 284 tests passed. Mobile typecheck and lint passed. On the replacement universal APK the packaged sample reached the Worker, and the photo rendered behind the AAPL tag in the saved result. [Phase F evidence](evidence/T12/README.md#replacement-apks-december-10) | Production returned the daily scan limit. Retest live recognition and full timing after 07:00 WIB. |
 | T12 replacement signed APKs | Claude signing, coordinator verification | Built from `de3a51e` with the original release key. Both APKs independently verified. | main | The universal APK has four ABIs. The phone and Seeker APK has only arm64-v8a. Both match the published certificate and carry identical Hermes bundles. Copies are archived locally in `release-artifacts/de3a51e/`. [Artifact evidence](evidence/T12/README.md#replacement-apks-december-10) | Physical Seeker and production-wallet checks are pending. Publication follows G3. |
+| T11 pre-publication security | Codex | Audit complete in `ctx_cc7386658e84` on baseline `db854d5`. | main | Audited 259 reachable commits and both signed APKs. No credential findings. 118 proxy and shared tests passed, including mocked rate limits and UTC rollover. [T11 evidence](evidence/T11/README.md) | Recheck the exact final APK before publication. |
+| T12 release screenshots | Coordinator | Six verified portraits from the signed universal APK at `de3a51e`. | main | The capture used the labeled saved result, one Fake Wallet message and live catalog pricing. It made zero live Scan calls. [Screenshot index](evidence/T12/listing/README.md) | Live Scan timing remains paused at the owner's request. |
+| Genesis receipt perk | Codex → Pi review | `fec43db` passed `ctx_16e5fdcdcbdb` and merged at `727891b`. | nabotz/t12-genesis-receipt | A verified Genesis wallet can share a confirmed receipt via the native chooser. Source and mocked accessibility and privacy checks passed. [Anti-slop pre-flight](evidence/T12/genesis-receipt.md) | The final APK needs a verified-wallet chooser and large-text check. |
 
 T3 merge verification passed 129 Vitest tests and the proxy and eval runner typechecks. The inventory passed for all 30 JPEGs. Wrangler dry-run compiled the Worker with the catalog, ETF profiles, aliases and themes embedded by the configured build hook. [T3 review](evidence/T3/review.md)
 
@@ -30,12 +33,14 @@ T3 merge verification passed 129 Vitest tests and the proxy and eval runner type
 
 The owner resumed the release batch on December 10 and put all live Scan requests on hold until clearance through Claude. Pi's T5 release-sample review `ctx_5d1fb80d1719` passed. Fix `6f1a313` is on `main` through merge `be49b41`. Claude signed the replacement build from `de3a51e`. The verified universal and arm64-v8a APKs are in `release-artifacts/de3a51e/`. [Build and device evidence](evidence/T12/README.md#replacement-apks-december-10)
 
+**Release signing is on hold for P0 wallet recovery.** On the arm64 build `de3a51e`, the owner reported that a declined connection left later connection attempts failing and that a wallet later disconnected unexpectedly. App-side recovery and regression tests are in `task_7dd67cb195aa`. Verify reject and reconnect, one Demo signature, and process restoration with a production wallet before closing the device issue. Claude is coordinating approval for the official wallet install and redacted phone logcat.
+
 Claude backed up both replacement APKs outside the repository in `%USERPROFILE%\moneta-release\de3a51e\`. The backup file hashes match the verified release artifacts.
 
 Cancelled the two stale Orca tasks blocked by the 8 December shutdown. The Jar UI task `task_0d8e3bc30304` was replaced by `task_e333d95101f8` (commit `439ab76`), and the logic review `task_59f35f057a1b` was replaced by `task_98ba069aa93e`. Both replacement tasks completed. T7 merged at `c87bf23`.
 
 - After the owner clears live Scan through Claude, time a clean install through live bundled-photo recognition, one MWA Demo signature and the first $5 Jar holding. Target about 60 seconds. Budget at most five live scans on the test day. [Saved-example screenshots](evidence/T12/listing/README.md)
-- Check MWA identity and Demo signing in Phantom or Solflare on Seeker or another compatible Android phone. The optional 54.4 MB arm64-v8a APK is ready for the device check.
+- Reproduce the P0 regression with Phantom or Solflare, then verify the reviewed fix on a compatible production wallet. The 54.4 MB arm64-v8a APK is the current reproduction baseline.
 - For video day, the Worker allows 30 live scans per UTC day per installation and IP address, including scans of the bundled sample. Reserve quota for recording, schedule the live take after 00:00 UTC (07:00 WIB), and keep the labeled saved example available if the live scan fails.
 
 ## Merge readiness and next steps
