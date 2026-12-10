@@ -54,3 +54,19 @@ Android's `finishActivity(requestCode)` finishes an Activity linked to the origi
 The owner confirmed that after closing the apps from Recents and reopening Moneta, Connect worked again on `de3a51e`. This verifies the recovery step on their phone. The reset affected both apps, so the report does not isolate which task, Activity, process or session state was responsible. The result of closing only the Moneta card is pending through Claude.
 
 On the dedicated emulator, compare the Phantom component, Android task ID and result target while the MWA sheet is open and again just after decline, before pressing Back. Use only those fields and the lifecycle events already allowlisted for this pass. Compare the next Connect with and without a Recents task reset. Keep the authorization deadline and Activity cleanup separate so each can be verified independently.
+
+## Dedicated Phantom baseline reproduction
+
+The owner completed a fresh wallet on emulator-5566. The baseline ran the Play Store Phantom 26.45.0 with Testnet Mode enabled and Solana Devnet selected. The Moneta universal APK matched the verified hash for `de3a51e`. No live Scan, Mainnet transaction, physical-phone logcat or signing build was used. [Filtered adapter events](phantom-qa-logcat.txt)
+
+| Scenario | Observation |
+| --- | --- |
+| Close the Phantom Connect sheet | On task 16, `app.phantom/.MainActivity` targeted `app.moneta.own/.MainActivity` with request code 0 while the sheet was open. After Close and `endSession`, Phantom was still resumed with the same result target. The first Android Back showed Phantom Home. The second returned to Moneta with a disconnected Jar. |
+| Tap Jar Connect again | The adapter started a fresh session and called `authorize`. Phantom's Activity opened again, and no Connect control remained. After more than 90 seconds, the second Android Back returned to the Jar with the response timeout for RPC ID 1. The filter reported `association-cancelled` only after Back, adjacent to `endSession`. The interval from `authorize` to that teardown was about 127 seconds, which includes the wait before returning to Moneta. |
+| Clear only Moneta in Recents | Task 16 and the Moneta process were removed. Phantom's original task 15 and the same Phantom process remained. Connect after Moneta relaunched in task 17 again stalled in `authorize`. |
+| Force-stop and reopen only Phantom | Moneta kept the same process. Phantom restarted in a new process, the Connect sheet could be approved, and Moneta returned to a connected Jar at $0.00. |
+| Close an actual Demo message sheet | The Apple $5 Demo request reached `reauthorize` followed by `sign_messages`. After Close, the Phantom Activity finished and Moneta resumed in about half a second. The Jar stayed connected. A second Demo request opened normally. |
+| Force-stop Moneta with the second Demo message sheet open | The pending request received no approval. The cold launch restored the connected Jar, still at $0.00. |
+| Approve a new Demo message after the restart | Phantom closed its sheet and returned to Moneta. Moneta displayed “The wallet message could not be verified. Review the purchase and sign again.” No Demo receipt was confirmed. The signed response format was not collected. |
+
+The Activity result target confirms that scoped native Activity cleanup can address the leftover Connect page. The same-process Phantom stall survived Moneta's task and process reset, so Activity cleanup and the authorization timeout need independent verification. On this emulator the post-Demo-decline disconnect did not reproduce. The approval verification error is a separate P0.

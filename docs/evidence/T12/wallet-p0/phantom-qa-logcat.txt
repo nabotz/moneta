@@ -1,0 +1,44 @@
+Dedicated QA emulator-5566, December 10, 2026, device-local timestamps.
+The device-side filter emits only the adapter event or method name and the timestamp.
+
+Connect and decline. Phantom remains in Moneta's task after teardown.
+12-10 19:41:38.129 startSession
+12-10 19:41:39.689 authorize
+12-10 19:41:48.701 authorize
+12-10 19:41:49.016 endSession
+
+Connect retry. The old app shows a timeout for RPC ID 1 when Back restores the Jar.
+12-10 19:42:23.827 startSession
+12-10 19:42:25.361 authorize
+12-10 19:44:31.966 endSession
+12-10 19:44:31.967 association-cancelled
+
+Connect after removing only the Moneta card. Authorization again stalls.
+Force-stop of Phantom at 19:45:28 returns to the same Moneta process.
+12-10 19:45:09.946 startSession
+12-10 19:45:12.239 authorize
+12-10 19:45:28.713 association-cancelled
+12-10 19:45:28.748 endSession
+
+Connect succeeds after Phantom alone was restarted.
+12-10 19:45:54.078 startSession
+12-10 19:45:55.700 authorize
+12-10 19:46:04.809 endSession
+
+Demo signature attempt declined. Moneta returns immediately and Jar remains connected.
+12-10 19:47:54.014 startSession
+12-10 19:47:55.562 reauthorize
+12-10 19:47:56.164 sign_messages
+12-10 19:48:09.018 endSession
+
+Demo retry opens a second sheet. Moneta is force-stopped with that sheet open.
+12-10 19:49:09.167 startSession
+12-10 19:49:10.703 reauthorize
+12-10 19:49:11.088 sign_messages
+
+After Moneta restores Jar, the owner-authorized Demo test signature is approved.
+Moneta returns to the review with a message verification error.
+12-10 19:49:47.931 startSession
+12-10 19:49:49.467 reauthorize
+12-10 19:49:49.769 sign_messages
+12-10 19:49:59.033 endSession
