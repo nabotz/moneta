@@ -1,0 +1,4 @@
+12-10 14:22:41.739  1938  2138 D SolanaMobileWalletAdapterModule: endSession
+12-10 14:23:10.834  1938  2138 D SolanaMobileWalletAdapterModule: endSession
+12-10 14:24:09.926   678  1454 I ActivityManager: Force stopping app.moneta.own appid=10154 user=0: from pid 2785
+12-10 14:24:10.017   678   710 I ActivityManager: Start proc 2794:app.moneta.own/u0a154 for next-top-activity {app.moneta.own/app.moneta.own.MainActivity}
