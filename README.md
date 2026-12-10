@@ -4,6 +4,8 @@ Own what you see. Point the camera at something you use, see the listed companie
 
 Native Android app for the [Long Tail hackathon](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data), Seeker Mobile Apps track. Built from the official `expo-kit-wallet` template with Expo SDK 58, React Native, `@solana/kit` and Mobile Wallet Adapter. Market data by the CoinGecko API, reached through our own Cloudflare Worker so no key ever ships in the APK.
 
+[Live proxy health](https://moneta-proxy.kelavosy.workers.dev/health)
+
 ## Judge quickstart
 
 The universal and arm64 Android releases are signed. The GitHub release link follows the release gate. [Phase F evidence](docs/evidence/T12/README.md)

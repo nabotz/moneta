@@ -2,7 +2,7 @@
 
 > Draft for the dApp Store listing. Publish it at a publicly reachable HTTPS URL and add the support contact before submitting the listing.
 
-Last updated: 9 December 2026
+Last updated: 10 December 2026
 
 Moneta is an Android app that recognises the companies behind products you photograph and lets you buy tokenized stocks on Solana. This policy describes what the app and its server do today. It is written to match the current build and the currently deployed server, not a planned one.
 
@@ -37,6 +37,10 @@ When you connect a wallet, the app reads the public address your wallet authoriz
 
 The Seeker Genesis Token and `.skr` name lookups query a public Solana mainnet RPC with your address for the same reason.
 
+When you request a Mainnet buy review, Moneta sends your public wallet address, the USDC amount and the token mint addresses to Jupiter so it can build the proposed swap. Your wallet handles transaction approval. Demo purchases use simulated holdings and a local wallet message.
+
+If you use **Share receipt**, Android opens a share sheet. The shared text includes the asset, purchase mode and Seeker verification label. Android passes it to the destination you select. [Genesis receipt sharing](../evidence/T12/genesis-receipt.md)
+
 ## Demo mode
 
 Demo mode signs a plain text authorization message with your wallet, verifies the signature on your device, and stores the simulated holding locally. Nothing is submitted to Solana. The signature and the simulated receipt stay in the app's local storage.
@@ -59,6 +63,7 @@ Request metadata may be retained in Cloudflare's logs according to Cloudflare's 
 ## What is stored on your device
 
 - A random install identifier, used for rate limiting.
+- The Mobile Wallet Adapter authorization used to restore a wallet connection on this device.
 - Your Jar plan, targets, reminder schedule and weekly save state.
 - Your Demo and Mainnet receipts, including the transaction or message signature, so history survives an app restart.
 - Your last selected network and appearance settings.
