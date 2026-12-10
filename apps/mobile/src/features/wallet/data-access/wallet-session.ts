@@ -14,6 +14,7 @@ const messages = {
   canceled: 'The wallet request was canceled. Try again when ready.',
   declined: 'The wallet declined authorization. Try again and approve the connection in your wallet.',
   reconnect: 'The wallet could not renew this connection. Open Jar and choose Reconnect wallet.',
+  stalled: 'Your wallet did not respond. Close it from Recents, then try again.',
   'no-wallet': 'Install a compatible Solana wallet, then try again.',
   unavailable: 'Check that your wallet is available, then try again.',
   storage: 'Moneta could not update the wallet connection on this device. Try again.',
@@ -44,6 +45,7 @@ function authorizationError(error: unknown, usedCachedToken: boolean) {
   if (code === -1 || code === 'ERROR_AUTHORIZATION_FAILED') {
     return new WalletSessionError(usedCachedToken ? 'reconnect' : 'declined')
   }
+  if (code === 'Timed out waiting for response') return new WalletSessionError('stalled')
   return new WalletSessionError(code === 'ERROR_WALLET_NOT_FOUND' ? 'no-wallet' : 'unavailable')
 }
 

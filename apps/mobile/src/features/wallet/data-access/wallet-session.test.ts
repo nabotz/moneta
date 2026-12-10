@@ -165,6 +165,31 @@ describe('Moneta wallet authorization', () => {
     expect(f.authorize).toHaveBeenNthCalledWith(2, { chain: f.config.chain, identity, auth_token: cached.authToken })
   })
 
+  it('gives recovery steps for a native authorization timeout and allows a fresh association', async () => {
+    const f = fixture(cached)
+    const sign = vi.fn(async () => 'signature-fixture')
+    f.authorize.mockRejectedValueOnce({
+      code: 'Timed out waiting for response',
+      message: 'java.util.concurrent.TimeoutException: Timed out for response with id=1',
+    })
+
+    await expect(f.session.authorize(f.config, { expectedAddress: taker.address }, sign)).rejects.toMatchObject({
+      kind: 'stalled',
+      message: 'Your wallet did not respond. Close it from Recents, then try again.',
+    })
+    expect(f.endAssociation).toHaveBeenCalledTimes(1)
+    expect(f.writeCache).not.toHaveBeenCalled()
+    expect(f.config.store.$authToken.get()).toBe(cached.authToken)
+    expect(sign).not.toHaveBeenCalled()
+
+    await expect(f.session.authorize(f.config, { expectedAddress: taker.address }, sign)).resolves.toBe(
+      'signature-fixture',
+    )
+    expect(f.startAssociation).toHaveBeenCalledTimes(2)
+    expect(f.endAssociation).toHaveBeenCalledTimes(2)
+    expect(sign).toHaveBeenCalledTimes(1)
+  })
+
   it('keeps the wallet response if the SDK fails to close an association', async () => {
     const f = fixture(cached)
     await f.config.store.fetch()
