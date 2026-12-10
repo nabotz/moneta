@@ -38,7 +38,7 @@ T3 merge verification passed 129 Vitest tests and the proxy and eval runner type
 
 The owner resumed the release batch on December 10 and put all live Scan requests on hold until clearance through Claude. Pi's T5 release-sample review `ctx_5d1fb80d1719` passed. Fix `6f1a313` is on `main` through merge `be49b41`. Claude signed the replacement build from `de3a51e`. The verified universal and arm64-v8a APKs are in `release-artifacts/de3a51e/`. [Build and device evidence](evidence/T12/README.md#replacement-apks-december-10)
 
-**Final release signing is on hold pending owner clearance through Claude.** The owner approved one signed universal QA APK from `b2a3f25` for the dedicated Phantom emulator. QA verified its APK hash and public certificate independently. Live Scan, phone install and logcat, and publication remain on hold. [Signed Phantom QA](evidence/T12/wallet-p0/phantom-qa-b2a3f25.md)
+**Final release signing is on hold pending owner clearance through Claude.** The owner approved a manual phone install of the existing signed `b2a3f25` universal QA APK over `de3a51e`. Claude supplied the wallet test checklist. Phone results are pending. Live Scan, phone logcat and publication remain on hold. [Signed Phantom QA](evidence/T12/wallet-p0/phantom-qa-b2a3f25.md)
 
 Claude backed up both replacement APKs outside the repository in `%USERPROFILE%\moneta-release\de3a51e\`. The backup file hashes match the verified release artifacts.
 

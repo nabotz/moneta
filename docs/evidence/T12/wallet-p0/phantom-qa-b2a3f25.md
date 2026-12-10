@@ -67,4 +67,8 @@ Device-side filtering emitted only fixed MWA lifecycle labels and timestamps. QA
 20:45:31.906  endSession
 ```
 
-The authorization covered emulator QA. Live Scan, phone install and logcat, final signing and publication remain on hold.
+## Owner phone QA
+
+On December 11, the owner approved manual installation of the same signed universal QA APK on their phone as an update over `de3a51e`. The APK uses the same package and release certificate. The owner will report Connect Close and retry, Demo decline and retry in the same Phantom process, and whether an approved Demo holding persists after restarting Moneta. The optional case checks an unanswered Reconnect and recovery by restarting Phantom. Physical-device results are pending through Claude.
+
+Live Scan, phone logcat, final release signing and publication remain on hold.
