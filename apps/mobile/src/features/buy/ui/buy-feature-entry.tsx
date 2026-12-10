@@ -1,7 +1,7 @@
 import { address } from '@solana/kit'
 import { Link, Stack, useRouter } from 'expo-router'
-import { useState } from 'react'
-import { Linking, ScrollView, Text, TextInput, View } from 'react-native'
+import { type PropsWithChildren, useState } from 'react'
+import { Linking, ScrollView, Share, Text, TextInput, View } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg'
 
@@ -56,12 +56,12 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
       <View className="flex-1 bg-background" style={{ paddingBottom: bottom }}>
         <BuyHeader title={receipt.mode === 'demo' ? 'Demo confirmed' : 'Confirmed'} />
         <Receipt
+          key={receipt.intentId}
           receipt={receipt}
           assetName={receiptAsset?.name ?? receipt.assetId}
           attributed={Boolean(receiptAsset)}
           linkError={linkError}
-        />
-        <View className="gap-1 border-t border-border px-4 py-3">
+        >
           <BuyButton onPress={done}>Done</BuyButton>
           {receipt.mode === 'demo' ? (
             <BuyButton
@@ -79,7 +79,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               View on Solana Explorer
             </BuyButton>
           ) : null}
-        </View>
+        </Receipt>
       </View>
     )
   }
@@ -302,80 +302,111 @@ function Receipt({
   assetName,
   attributed,
   linkError,
-}: {
+  children,
+}: PropsWithChildren<{
   receipt: BuyReceipt
   assetName: string
   attributed: boolean
   linkError?: string
-}) {
+}>) {
   const demo = receipt.mode === 'demo'
   const messageProof = receipt.proof?.kind === 'wallet-message'
   const owner = address(receipt.walletAddress)
   const { data: skrDomain } = useGetPrimarySkrDomain(owner)
   const { data: seekerVerified } = useHasSeekerGenesisToken(owner)
+  const [shareError, setShareError] = useState<string>()
+
+  async function shareReceipt() {
+    setShareError(undefined)
+    try {
+      await Share.share({
+        message: `Moneta receipt\n${demo ? 'Simulated Demo buy' : 'Real Mainnet buy'} of ${assetName}.\nSeeker verified`,
+      })
+    } catch {
+      setShareError('Could not open the share sheet. Tap Share receipt to try again.')
+    }
+  }
+
   return (
-    <ScrollView contentContainerClassName="gap-5 px-4 pb-7 pt-3">
-      <View className="gap-2">
-        <Text className="text-muted" style={typography.label}>
-          {demo ? 'Simulated holding' : assetName}
-        </Text>
-        <Text className="text-foreground" style={[typography.hero, typography.amount]}>
-          {formatQuantity(receipt.quantityUi)}
-        </Text>
-        <Text className="text-foreground" style={typography.title}>
-          {demo ? `${assetName} added in Demo` : `${assetName} tokens received`}
-        </Text>
-        <Text className="text-muted" style={[typography.body, typography.amount]}>
-          {demo
-            ? `Simulated $${formatCents(receipt.spentCents)} USDC.`
-            : `Spent ${formatCents(receipt.spentCents)} USDC.`}
-        </Text>
-        {seekerVerified ? (
-          <Text className="self-start rounded-md bg-default px-2 py-1 text-foreground" style={typography.label}>
-            Seeker verified
+    <>
+      <ScrollView contentContainerClassName="gap-5 px-4 pb-7 pt-3">
+        <View className="gap-2">
+          <Text className="text-muted" style={typography.label}>
+            {demo ? 'Simulated holding' : assetName}
+          </Text>
+          <Text className="text-foreground" style={[typography.hero, typography.amount]}>
+            {formatQuantity(receipt.quantityUi)}
+          </Text>
+          <Text className="text-foreground" style={typography.title}>
+            {demo ? `${assetName} added in Demo` : `${assetName} tokens received`}
+          </Text>
+          <Text className="text-muted" style={[typography.body, typography.amount]}>
+            {demo
+              ? `Simulated $${formatCents(receipt.spentCents)} USDC.`
+              : `Spent ${formatCents(receipt.spentCents)} USDC.`}
+          </Text>
+          {seekerVerified ? (
+            <Text className="self-start rounded-md bg-default px-2 py-1 text-foreground" style={typography.label}>
+              Seeker verified
+            </Text>
+          ) : null}
+        </View>
+        <Svg accessible={false} width="100%" height={2}>
+          <Defs>
+            <LinearGradient id="solana-receipt" x1="0%" y1="0%" x2="100%" y2="0%">
+              <Stop offset="0%" stopColor="#9945FF" />
+              <Stop offset="100%" stopColor="#14F195" />
+            </LinearGradient>
+          </Defs>
+          <Rect width="100%" height={2} fill="url(#solana-receipt)" />
+        </Svg>
+        <View>
+          {!demo ? (
+            <BuyRow
+              label="Price paid per token"
+              value={formatUsd(receipt.spentCents / 100 / Number(receipt.quantityUi))}
+            />
+          ) : null}
+          <BuyRow label="Wallet" value={skrDomain || receipt.walletAddress} amount={false} />
+          <BuyRow
+            label={messageProof ? 'Mode' : 'Network'}
+            value={messageProof ? 'Demo' : demo ? 'Demo on devnet' : 'Solana mainnet'}
+            amount={false}
+          />
+          <BuyRow
+            label={messageProof ? 'Signed' : 'Finalized'}
+            value={new Date(receipt.confirmedAt).toLocaleString('en-US')}
+            amount={false}
+          />
+          <BuyRow
+            label={messageProof ? 'Wallet message signature' : 'Signature'}
+            value={receipt.signature}
+            amount={false}
+          />
+        </View>
+        {attributed ? <Attribution /> : null}
+        {linkError ? (
+          <Text className="text-muted" style={typography.body}>
+            {linkError}
           </Text>
         ) : null}
-      </View>
-      <Svg accessible={false} width="100%" height={2}>
-        <Defs>
-          <LinearGradient id="solana-receipt" x1="0%" y1="0%" x2="100%" y2="0%">
-            <Stop offset="0%" stopColor="#9945FF" />
-            <Stop offset="100%" stopColor="#14F195" />
-          </LinearGradient>
-        </Defs>
-        <Rect width="100%" height={2} fill="url(#solana-receipt)" />
-      </Svg>
-      <View>
-        {!demo ? (
-          <BuyRow
-            label="Price paid per token"
-            value={formatUsd(receipt.spentCents / 100 / Number(receipt.quantityUi))}
-          />
+      </ScrollView>
+      <View className="gap-1 border-t border-border px-4 py-3">
+        {children}
+        {seekerVerified ? (
+          <>
+            <BuyButton secondary onPress={() => void shareReceipt()}>
+              Share receipt
+            </BuyButton>
+            {shareError ? (
+              <Text accessibilityLiveRegion="polite" className="text-foreground" style={typography.body}>
+                {shareError}
+              </Text>
+            ) : null}
+          </>
         ) : null}
-        <BuyRow label="Wallet" value={skrDomain || receipt.walletAddress} amount={false} />
-        <BuyRow
-          label={messageProof ? 'Mode' : 'Network'}
-          value={messageProof ? 'Demo' : demo ? 'Demo on devnet' : 'Solana mainnet'}
-          amount={false}
-        />
-        <BuyRow
-          label={messageProof ? 'Signed' : 'Finalized'}
-          value={new Date(receipt.confirmedAt).toLocaleString('en-US')}
-          amount={false}
-        />
-        <BuyRow
-          label={messageProof ? 'Wallet message signature' : 'Signature'}
-          value={receipt.signature}
-          amount={false}
-        />
       </View>
-      {attributed ? <Attribution /> : null}
-      {linkError ? (
-        <Text className="text-muted" style={typography.body}>
-          {linkError}
-        </Text>
-      ) : null}
-    </ScrollView>
+    </>
   )
 }
 
