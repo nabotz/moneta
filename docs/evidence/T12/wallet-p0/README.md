@@ -23,6 +23,8 @@ The same commit's universal APK ran on `Moneta_Release_QA_API36` with the existi
 
 Fake Wallet reproduced the duplicate prompt and later recovered. The owner's repeated Phantom reconnect failure and unexpected disconnect still require a production-wallet trace. The owner approved a separate Google Play QA emulator and official Phantom installation with an empty test wallet. The existing emulator and T9 are separate from this setup. The owner has kept physical-phone logcat on hold.
 
+The separate `Moneta_Phantom_QA_API36` emulator booted with the checksum-verified Google Play system image and the signed baseline APK. The Play Store opened the official `app.phantom` listing and requires manual sign-in with a test Google account. Claude has the handoff for the owner.
+
 ## Candidate checks
 
 Commit `c0c5d9b` is under cross-provider review in `ctx_dbf4322f8d05`. The coordinator reran all 300 tests with dotenv loading disabled, including 16 new wallet tests. Mobile and proxy typechecks, Expo lint and changed-file formatting passed. The candidate requires runtime verification in the final signed APK.
