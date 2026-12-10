@@ -239,14 +239,32 @@ Worker actions stop before step 1: prepare the text, the hash and the checklist,
 
 ### Pre-publication key check
 
-Run this on the full history, not just the working tree. It is read-only.
+Check protected paths by filename across history. The first command lists path metadata only. The second examines the sources from every commit reachable from a local ref and prints only commit and filename pairs that match.
 
 ```bash
-git log -p --all | grep -nE 'x-cg-(pro-)?api-key|COINGECKO_API_KEY=[^[:space:]]|AIza[0-9A-Za-z_-]{35}|VISION_API_KEY=[^[:space:]]' | head
-git ls-files | grep -E '\.(env|dev\.vars|keystore|jks)$'
+protected_paths=(
+  ':(glob)**/.env' ':(glob)**/.env.*' ':(glob)**/.dev.vars'
+  ':(glob)**/*.keystore' ':(glob)**/*.jks' ':(glob)**/moneta-release.properties'
+  ':(glob)**/.pi' ':(glob)**/.pi/**'
+)
+git log --all --format= --name-only -- "${protected_paths[@]}" ':(exclude,glob)**/.env.example' | sort -u
+
+exclusions=()
+for path in "${protected_paths[@]}"; do
+  exclusions+=(":(exclude,glob)${path#':(glob)'}")
+done
+pattern='x-cg-(pro-)?api-key|COINGECKO_API_KEY=[^[:space:]]|AIza[0-9A-Za-z_-]{35}|VISION_API_KEY=[^[:space:]]'
+while IFS= read -r commit; do
+  git grep -I -l -E -e "$pattern" "$commit" -- . "${exclusions[@]}"
+  result=$?
+  if [ "$result" -gt 1 ]; then exit "$result"; fi
+  git grep -I -l -E -e "$pattern" "$commit" -- ':(glob)**/.env.example'
+  result=$?
+  if [ "$result" -gt 1 ]; then exit "$result"; fi
+done < <(git rev-list --all)
 ```
 
-Expect no output from both. `.env.example` contains only empty assignment lines and is tracked on purpose. `gitleaks` over the full history is the stronger check and is listed in the security task.
+Expect no protected paths in the first result. The pattern scan can match public header names or examples. Classify matches without printing values, and record candidate counts, paths and commit IDs. The public `.env.example` is checked separately. Use the approved security tools available on the machine.
 
 ## Rejection risks this runbook closes
 

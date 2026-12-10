@@ -12,7 +12,7 @@ Source: [Submit a New App](https://docs.solanamobile.com/dapp-store/submit-new-a
 
 | Requirement                              | Detail                                                                                                             |
 | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| Signed release APK                       | Debug builds are rejected. Must support `arm64-v8a`. At most 2 GB                                                  |
+| Signed release APK                       | Verified universal and arm64-v8a artifacts from the same commit                                                    | [Artifact evidence](../evidence/T12/README.md#replacement-apks-december-10) |
 | Icon                                     | 512 x 512, with a background color, no transparency                                                                |
 | Banner                                   | 1200 x 600                                                                                                         |
 | Screenshots or videos                    | 4 to 8 items                                                                                                       |
@@ -55,31 +55,31 @@ The Long Tail Seeker track adds rules the store review does not cover, in [the t
 
 ## 2. What we have
 
-| Asset                        | Status                                                                                                                                                | Where                                                |
-| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
-| App name                     | **Moneta**, 6 characters, under the 25 limit                                                                                                          | `app.json` `expo.name`                               |
-| Package name                 | `app.moneta.own`                                                                                                                                      | `app.json` `expo.android.package`                    |
-| Version                      | `versionName "0.0.0"`, `versionCode 1` in the generated project; `package.json` version `0.0.0`                                                       | This should be raised before the first store release |
-| Icon source                  | 1024 x 1024 RGBA PNG, but with a small alpha range (237 to 255) rather than full opacity, which is not the "flat background color" the store asks for | `apps/mobile/assets/images/icon.png`                 |
-| Adaptive icon set            | Background 512 x 512, foreground 512 x 512, monochrome 432 x 432                                                                                      | `apps/mobile/assets/images/android-icon-*.png`       |
-| Short description candidates | "Own what you see." 17 chars, "Point, see the company, save weekly." 36 chars, "Scan things. Own the companies behind them." 43 chars, all under 50   | below                                                |
-| Long description draft       | Yes                                                                                                                                                   | below                                                |
-| Privacy policy text          | Drafted and updated for the live two-provider scan, needs hosting and a contact email. The page itself is unpublished                                 | [privacy-policy.md](privacy-policy.md)               |
-| Terms of service text        | Not drafted. Needs a page even though the app has no accounts                                                                                         | missing                                              |
-| Signed release APK           | Not built                                                                                                                                             | [android-apk.md](android-apk.md)                     |
-| Publisher website            | Not built                                                                                                                                             | missing                                              |
-| Banner 1200 x 600            | Not produced                                                                                                                                          | missing                                              |
-| Store-ready screenshot set   | Candidates exist but not in store dimensions                                                                                                          | [evidence candidates](#4-evidence-candidates)        |
-| Demo video                   | Owner records it                                                                                                                                      | missing                                              |
+| Asset                        | Status                                                                                                                                                | Where                                                                       |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| App name                     | **Moneta**, 6 characters, under the 25 limit                                                                                                          | `app.json` `expo.name`                                                      |
+| Package name                 | `app.moneta.own`                                                                                                                                      | `app.json` `expo.android.package`                                           |
+| Version                      | `versionName "0.0.0"`, `versionCode 1` in the generated project; `package.json` version `0.0.0`                                                       | This should be raised before the first store release                        |
+| Icon source                  | 1024 x 1024 RGBA PNG, but with a small alpha range (237 to 255) rather than full opacity, which is not the "flat background color" the store asks for | `apps/mobile/assets/images/icon.png`                                        |
+| Adaptive icon set            | Background 512 x 512, foreground 512 x 512, monochrome 432 x 432                                                                                      | `apps/mobile/assets/images/android-icon-*.png`                              |
+| Short description candidates | "Own what you see." 17 chars, "Point, see the company, save weekly." 36 chars, "Scan things. Own the companies behind them." 43 chars, all under 50   | below                                                                       |
+| Long description draft       | Yes                                                                                                                                                   | below                                                                       |
+| Privacy policy text          | Drafted and updated for the live two-provider scan, needs hosting and a contact email. The page itself is unpublished                                 | [privacy-policy.md](privacy-policy.md)                                      |
+| Terms of service text        | Not drafted. Needs a page even though the app has no accounts                                                                                         | missing                                                                     |
+| Signed release APK           | Verified universal and arm64-v8a artifacts from the same commit                                                                                       | [Artifact evidence](../evidence/T12/README.md#replacement-apks-december-10) |
+| Publisher website            | Not built                                                                                                                                             | missing                                                                     |
+| Banner 1200 x 600            | Not produced                                                                                                                                          | missing                                                                     |
+| Store-ready screenshot set   | Six portrait PNGs from the signed APK. All are 1080 × 1920 and below 3 MB.                                                                            | [Release screenshots](../evidence/T12/listing/README.md)                    |
+| Demo video                   | Owner records it                                                                                                                                      | missing                                                                     |
 
 ### Realistic gaps, stated plainly
 
 1. **The icon does not meet the requirement as it stands.** The 1024 px source has partial alpha (min 237), and the requirement is a 512 x 512 icon with a flat background color and no transparency. The adaptive background and foreground images exist, but a store listing icon is a single flat PNG. Fix by exporting a 512 x 512 icon flattened onto the brand background color `#E6F4FE` (the adaptive icon background in `app.json`) or the splash blue `#208AEF`. This is a design-owned change, not a code change.
-2. **Screenshots are 1080 x 2400.** That is 9:20, not 9:16, and the guidelines require every preview to match the first one exactly, either portrait 9:16 or landscape 16:9. They satisfy "at least 1080 px on both edges" and the file-size limit, but a strict reviewer can reject them on aspect ratio. Either pad or crop to 1080 x 1920, or accept the risk and submit 9:20 consistently across all four to eight items. Recommend exporting a 9:16 set.
+2. **Release screenshots are ready.** Six 9:16 captures cover the saved scan, Demo review, receipt, Jar, Explore and QQQ. Add live-scan or Genesis captures after those device checks if they improve the listing.
 3. **No terms of service page.** The portal checks two separate HTTPS URLs. A short terms page is needed even with no accounts.
 4. **No publisher website.** The most common rejection reason is an unreachable or irrelevant website, so this is not optional.
 5. **The privacy policy text is ready but unpublished.** The store requires it on its own public HTTPS URL, and the portal checks the link. The text is in [privacy-policy.md](privacy-policy.md); hosting and the contact email are owner actions.
-6. **The APK is not signed yet** and the release identity is not verified. See [android-apk.md](android-apk.md) phases C to F.
+6. **Release APKs are signed and the HTTPS identity verified in Fake Wallet.** Physical Seeker and production-wallet verification remain open. [Phase F evidence](../evidence/T12/README.md)
 7. **Version is 0.0.0.** Bump `versionName` and `versionCode` in `app.json` and the generated project before the first release, and remember that every later store update needs a higher `versionCode`.
 8. **Scan now has two AI providers.** The live Worker sends a photo to Gemini first and to Cloudflare Workers AI after two Gemini 503 responses or two timeouts. The privacy policy draft and the in-app notice both say so. A store reviewer reading the listing should not be told the app has a single vision provider.
 
@@ -147,25 +147,11 @@ The dApp Store assigns a category on approval. Suggest **Finance** and mention t
 | Terms of use      | `https://<origin>/terms`   | Missing, draft needed       |
 | Privacy policy    | `https://<origin>/privacy` | Text ready, hosting missing |
 
-## 4. Evidence candidates
+## 4. Release screenshots
 
-The store needs four to eight items that share one aspect ratio. These are the strongest existing Android captures, with what each proves and its gap. All are PNG at 1080 x 2400 and well under 3 MB.
+Use the six [signed-release PNGs](../evidence/T12/listing/README.md) in their listed order. They share the same 1080 × 1920 dimensions and each is under the 3 MB limit. [Solana Mobile screenshot guidelines](https://docs.solanamobile.com/dapp-store/listing-page-guidelines#screenshots)
 
-| Candidate              | File                                                     | What it proves                                                                          | Gap                                                                                               |
-| ---------------------- | -------------------------------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| 1. Live scan with tags | `docs/evidence/T9/04-live-apple-scan.png`                | The hero moment: ticker tags on the user's own photo, live CoinGecko price, attribution | Live production capture, but from the dev client; a release-build recapture is better             |
-| 2. Demo review         | `docs/evidence/T9/05-live-apple-demo-review.png`         | The $5 review with token price, simulated holding size and attribution                  | Same dev-client caveat                                                                            |
-| 3. Wallet signature    | `docs/evidence/T9/06-fake-wallet-sign-message.png`       | MWA message signing in a compatible wallet, one payload                                 | Shows Fake Wallet, which is honest for judge reproduction but a real wallet looks more convincing |
-| 4. Receipt             | `docs/evidence/T9/07-demo-receipt.png`                   | Confirmed state, `.skr` or address, signature, attribution                              | No Genesis badge because the test wallet has no token                                             |
-| 5. First Jar holding   | `docs/evidence/T9/08-first-demo-apple-holding.png`       | The $5 simulated holding in the Jar before any plan is set                              | Dev-client memo panel is visible on devnet                                                        |
-| 6. Explore list        | `docs/evidence/T8/shots/01-explore-stocks.png`           | Catalog with buyability labels and attribution                                          | Taken against fixtures                                                                            |
-| 7. Asset detail        | `docs/evidence/T8/shots/06-detail-nvidia.png`            | Chart, token facts and issuer controls                                                  | Taken against fixtures                                                                            |
-| 8. ETF holdings        | `docs/evidence/T8/shots/10-etf-holdings.png`             | Fund overview with sectors and holdings, plus the leveraged warning on the fund         | Fixture data; only one fund profile is bundled                                                    |
-| 9. Weekly save         | `docs/evidence/T7/integration/02-weekly-save-nvidia.png` | Weekly plan and next save                                                               | Dev client                                                                                        |
-
-Recommended store set of six, in story order: 1, 2, 3, 4, 5, 8. Drop 6 and 7 if eight feels long, or add them for nine which exceeds the maximum, so pick at most eight.
-
-A better set is available after the release APK exists: recapture 1, 2, 4, 5 and 8 from the signed build on a clean device with live data, and add one Explore capture from the same run. That removes the dev-client caveat and the fixture caveat at once.
+The Scan preview shows the labeled saved sample. The Demo review and Explore use live pricing. The receipt and Jar come from a single test-wallet message signature.
 
 ## 5. Open attribution questions
 

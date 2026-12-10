@@ -28,13 +28,13 @@ T3 merge verification passed 129 Vitest tests and the proxy and eval runner type
 
 ## Resume point
 
-The owner requested a pause on December 10. Pi's T5 release-sample review `ctx_5d1fb80d1719` is complete and passed. Fix `6f1a313` is on `main` through merge `be49b41`. Claude already signed the owner-approved replacement build from `de3a51e`. The verified universal APK and optional arm64-v8a APK are in `release-artifacts/de3a51e/`. Any additional signed build waits for owner approval through Claude. [Build and device evidence](evidence/T12/README.md#replacement-apks-december-10)
+The owner resumed the release batch on December 10 and put all live Scan requests on hold until clearance through Claude. Pi's T5 release-sample review `ctx_5d1fb80d1719` passed. Fix `6f1a313` is on `main` through merge `be49b41`. Claude signed the replacement build from `de3a51e`. The verified universal and arm64-v8a APKs are in `release-artifacts/de3a51e/`. [Build and device evidence](evidence/T12/README.md#replacement-apks-december-10)
 
 Claude backed up both replacement APKs outside the repository in `%USERPROFILE%\moneta-release\de3a51e\`. The backup file hashes match the verified release artifacts.
 
 Cancelled the two stale Orca tasks blocked by the 8 December shutdown. The Jar UI task `task_0d8e3bc30304` was replaced by `task_e333d95101f8` (commit `439ab76`), and the logic review `task_59f35f057a1b` was replaced by `task_98ba069aa93e`. Both replacement tasks completed. T7 merged at `c87bf23`.
 
-- Time a clean install of the universal APK through live bundled-photo recognition, one MWA Demo signature and the first $5 Jar holding. Target about 60 seconds. The saved example has separate timing evidence.
+- After the owner clears live Scan through Claude, time a clean install through live bundled-photo recognition, one MWA Demo signature and the first $5 Jar holding. Target about 60 seconds. Budget at most five live scans on the test day. [Saved-example screenshots](evidence/T12/listing/README.md)
 - Check MWA identity and Demo signing in Phantom or Solflare on Seeker or another compatible Android phone. The optional 54.4 MB arm64-v8a APK is ready for the device check.
 - For video day, the Worker allows 30 live scans per UTC day per installation and IP address, including scans of the bundled sample. Reserve quota for recording, schedule the live take after 00:00 UTC (07:00 WIB), and keep the labeled saved example available if the live scan fails.
 
@@ -42,8 +42,8 @@ Cancelled the two stale Orca tasks blocked by the 8 December shutdown. The Jar U
 
 T5 and Phase 2a are on `main`. T5 connects the camera, gallery and bundled sample to T3 Scan, T8 Explore detail and the $5 T6 Demo review. T9–T12 cover integration, security review, release and submission.
 
-1. Rerun a production photo probe when the test IP's daily quota resets at 00:00 UTC on December 10. The reviewed fallback is live. Preserve the Apple and Tesla edge timings as separate evidence.
-2. Use the verified universal APK to time the live, zero-balance photo-to-Jar path on the separate emulator after the daily quota resets. Use the arm64-v8a APK for the physical Seeker check.
+1. Hold all live production photo probes until the owner clears them through Claude. The daily scan quota resets at 00:00 UTC.
+2. Use the verified universal APK for the resumed live timing check on the separate emulator and the arm64-v8a APK for the physical Seeker check.
 3. Finish the remaining T8 Android data-state checks before the December 13 feature freeze. Keep publication behind G3.
 
 The T8 evidence records an `npm install` in its worktree without recorded owner approval. The coordinator's integration checks reused the existing installed dependencies. Automatic execution review blocked launching Expo with the custom local QA proxy URL and gave no further reason.

@@ -6,7 +6,7 @@ Native Android app for the [Long Tail hackathon](https://superteam.fun/earn/list
 
 ## Judge quickstart
 
-The first signed APK completed emulator testing. The GitHub release link follows the release gate. [Phase F evidence](docs/evidence/T12/README.md)
+The universal and arm64 Android releases are signed. The GitHub release link follows the release gate. [Phase F evidence](docs/evidence/T12/README.md)
 
 You need an Android 7.0 or newer device or emulator, and a Mobile Wallet Adapter wallet such as Fake Wallet, Phantom or Solflare. Demo works with a wallet that holds zero SOL. The labels are the exact strings in the app today.
 
@@ -24,28 +24,28 @@ Demo uses an MWA message signature to add a local simulated holding. The signatu
 
 ### Verification
 
-| Item                                   | Status on 9 December 2026                                                                                                                                                                                                                            |
+| Item                                   | Status on 10 December 2026                                                                                                                                                                                                                           |
 | -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Demo path on the Android dev client    | Verified end to end with a fresh wallet holding zero SOL. One MWA message signature, one simulated Apple holding in the Jar. [Live Android report](docs/evidence/T9/README.md)                                                                       |
 | Timing                                 | A clean reinstall of the signed APK reached Jar in 35.94 seconds via the saved example, including wallet connection. The live first-install target remains open. [Phase F evidence](docs/evidence/T12/README.md)                                     |
-| Signed release APK on a clean emulator | The first build decoded the gallery photo and the live Worker returned the daily limit. The bundled sample hit a local decoder error. [Phase F evidence](docs/evidence/T12/README.md)                                                                |
+| Signed release APK on a clean emulator | The replacement universal APK processed the bundled photo and reached the live Worker. Starting from the saved example, one Demo signature added a $5 holding to Jar. [Phase F evidence](docs/evidence/T12/README.md#replacement-apks-december-10)   |
 | Scan reliability                       | The evaluation of the two-provider path returned HTTP 200 on 21 of 30 photos. P50 was 7.69 seconds and nine requests reached the deadline. **Retry scan** is available after a retryable failure. [30-photo eval](docs/evidence/T3/live-fallback.md) |
 | Wallet compatibility                   | Fake Wallet displayed "Verification successful" for the release HTTPS identity and approved one Demo message. Compatibility on Seeker and production wallets is pending. [Phase F evidence](docs/evidence/T12/README.md)                             |
 | Mainnet buy                            | Implemented and validated in code. The real xStock buy for the video is waiting on owner approval of the exact trade.                                                                                                                                |
 
 ## Screenshots
 
-The Scan, review and receipt captures come from the live zero-SOL run on the Android development client. Explore shows fixture data from an earlier run.
+These screenshots come from the signed Android release. Scan shows the labeled saved Apple example. The Demo review and Explore use CoinGecko market data. [All six release screenshots](docs/evidence/T12/listing/README.md)
 
-| Live scan with ticker tags                                                     | Live $5 Apple demo review                                                                    |
-| ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
-| ![Ticker tags and a live Apple quote](docs/evidence/T9/04-live-apple-scan.png) | ![Apple demo review with a live token price](docs/evidence/T9/05-live-apple-demo-review.png) |
+| Saved Apple scan with ticker tag                                                    | $5 Demo review                                                                      |
+| ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| ![Saved Apple result with an AAPL tag](docs/evidence/T12/listing/01-saved-scan.png) | ![Review of a simulated $5 Apple buy](docs/evidence/T12/listing/02-demo-review.png) |
 
-| Demo receipt after one wallet message                                              | Explore list                                                                      |
-| ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| ![Receipt with the wallet message signature](docs/evidence/T9/07-demo-receipt.png) | ![Explore list with buyable labels](docs/evidence/T8/shots/01-explore-stocks.png) |
+| Demo receipt after one wallet message                                             | First simulated Jar holding                                                |
+| --------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| ![Confirmed Demo purchase receipt](docs/evidence/T12/listing/03-demo-receipt.png) | ![Apple holding with a $5 Jar total](docs/evidence/T12/listing/04-jar.png) |
 
-More Android evidence: [live judge path](docs/evidence/T9/README.md), [judge path](docs/evidence/T5/judge-path.md), [fee-free demo signing](docs/evidence/T6/fee-free-demo.md), [Jar weekly save](docs/evidence/T7/integration/README.md), [Explore and ETF detail](docs/evidence/T8/core-integration.md).
+The [T9 live judge path](docs/evidence/T9/README.md) records the earlier live Android development-client run.
 
 ## What Moneta does
 
