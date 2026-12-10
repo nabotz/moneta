@@ -4,6 +4,7 @@ import {
   generateKeyPair,
   getAddressEncoder,
   getAddressFromPublicKey,
+  getBase58Decoder,
   getBase64Decoder,
   getProgramDerivedAddress,
   signBytes,
@@ -243,13 +244,14 @@ describe('fee-free Demo authorization', () => {
       spentCents: 500,
       jarOccurrenceId: 'week-one',
     })
+    const detachedSignature = (payload: Uint8Array, key = privateKey) => signBytes(key, payload)
     const signedPayload = async (payload: Uint8Array, key = privateKey) => {
       const signed = new Uint8Array(payload.length + 64)
       signed.set(payload)
-      signed.set(await signBytes(key, payload), payload.length)
+      signed.set(await detachedSignature(payload, key), payload.length)
       return signed
     }
-    return { review, signedPayload }
+    return { review, signedPayload, detachedSignature }
   }
 
   it('signs one readable off-chain message and records one compatible receipt across restart', async () => {
@@ -288,6 +290,18 @@ describe('fee-free Demo authorization', () => {
     expect(saveDemoReceipt(EMPTY_LEDGER, { ...receipt, mode: 'mainnet' })).toBe(EMPTY_LEDGER)
   })
 
+  it('accepts a single detached signature and saves the same wallet-message proof', async () => {
+    const { review, detachedSignature } = await demo()
+    const signature = await detachedSignature(new TextEncoder().encode(review.message))
+    const receipt = await signDemoBuy(review, async () => [signature])
+    expect(receipt).toMatchObject({
+      walletAddress: review.walletAddress,
+      signature: getBase58Decoder().decode(signature),
+      proof: { kind: 'wallet-message', message: review.message },
+    })
+    expect(saveDemoReceipt(EMPTY_LEDGER, receipt).receipts).toEqual([receipt])
+  })
+
   it('leaves the Demo ledger unchanged on cancellation and permits retry with a fresh intent', async () => {
     const { review, signedPayload } = await demo()
     const canceled = { code: -3 }
@@ -324,6 +338,13 @@ describe('fee-free Demo authorization', () => {
     await expect(
       attempt(async (payload) => {
         const signed = await signedPayload(payload)
+        signed[0] ^= 1
+        return [signed]
+      }),
+    ).rejects.toThrow(/could not be verified/)
+    await expect(
+      attempt(async (payload) => {
+        const signed = await signedPayload(payload)
         signed[signed.length - 1] ^= 1
         return [signed]
       }),
@@ -333,5 +354,39 @@ describe('fee-free Demo authorization', () => {
       attempt(async (payload) => [await signedPayload(payload), await signedPayload(payload)]),
     ).rejects.toThrow(/could not be verified/)
     expect(ledger).toBe(EMPTY_LEDGER)
+  })
+
+  it('rejects invalid detached signatures and leaves existing receipts unchanged', async () => {
+    const { review, signedPayload, detachedSignature } = await demo()
+    const previous = { ...review, intentId: 'previous', message: review.message.replace('demo-one', 'previous') }
+    const receipt = await signDemoBuy(previous, async (payload) => [await signedPayload(payload)])
+    const original = saveDemoReceipt(EMPTY_LEDGER, receipt)
+    let ledger = original
+    const attempt = async (sign: Parameters<typeof signDemoBuy>[1]) => {
+      ledger = saveDemoReceipt(ledger, await signDemoBuy(review, sign))
+    }
+    const { privateKey: otherWallet } = await generateKeyPair()
+    const message = new TextEncoder().encode(review.message)
+    const signature = await detachedSignature(message)
+
+    await expect(
+      attempt(async (payload) => {
+        payload[0] ^= 1
+        return [await detachedSignature(payload)]
+      }),
+    ).rejects.toThrow(/could not be verified/)
+
+    const invalidResponses = [
+      [],
+      [await detachedSignature(message, otherWallet)],
+      [signature.slice(0, -1)],
+      [signature, signature],
+      [Uint8Array.of(...signature, ...signature)],
+    ]
+    for (const response of invalidResponses) {
+      await expect(attempt(async () => response)).rejects.toThrow(/could not be verified/)
+    }
+    expect(ledger).toBe(original)
+    expect(ledger.receipts).toEqual([receipt])
   })
 })
