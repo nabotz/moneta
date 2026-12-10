@@ -1,0 +1,39 @@
+import groovy.json.JsonSlurper
+import java.security.MessageDigest
+
+def mwa = rootProject.findProject(':solana-mobile_mobile-wallet-adapter-protocol')
+if (mwa == null) {
+    throw new GradleException('Moneta MWA overlay: the autolinked Android project was not found.')
+}
+
+def originalSource = 'com/solanamobile/mobilewalletadapter/reactnative/SolanaMobileWalletAdapterModule.kt'
+def originalFile = mwa.file("src/main/java/${originalSource}")
+def installedPackage = mwa.file('../package.json')
+def expectedSourceHash = 'b5126e56c767ac9bbaec8123fc1fd693ed89754514089bb8c0d066392b9e8fea'
+
+if (!installedPackage.isFile() || new JsonSlurper().parse(installedPackage).version != '3.0.2' ||
+    !originalFile.isFile() || MessageDigest.getInstance('SHA-256')
+        .digest(originalFile.getText('UTF-8').replace('\r\n', '\n').getBytes('UTF-8'))
+        .encodeHex().toString() != expectedSourceHash) {
+    throw new GradleException('Moneta MWA overlay: review the overlay against the installed 3.0.2 Kotlin module.')
+}
+
+mwa.plugins.withId('com.android.library') {
+    mwa.androidComponents.finalizeDsl {
+        def clientlib = mwa.configurations.implementation.dependencies.find {
+            it.group == 'com.solanamobile' && it.name == 'mobile-wallet-adapter-clientlib'
+        }
+        if (clientlib?.version != '2.1.1') {
+            throw new GradleException('Moneta MWA overlay: expected Android clientlib 2.1.1.')
+        }
+    }
+}
+
+def replacement = rootProject.file('../android-mwa/src/SolanaMobileWalletAdapterModule.kt')
+mwa.tasks.configureEach { task ->
+    if (task.name ==~ /compile.*Kotlin/) {
+        // Kotlin also discovers .kt files in Android Java source roots.
+        task.exclude { entry -> entry.file == originalFile }
+        task.source(replacement)
+    }
+}
