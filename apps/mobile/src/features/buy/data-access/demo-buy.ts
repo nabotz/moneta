@@ -3,6 +3,8 @@ import { getBase58Decoder, getPublicKeyFromAddress, signatureBytes, verifySignat
 import { BuyError, demoQuantityUi, formatCents, type CatalogBuy } from '../util/buy-values'
 import type { BuyReceipt } from './buy-ledger'
 
+const ED25519_SIGNATURE_LENGTH = 64
+
 type DemoIntent = {
   intentId: string
   walletAddress: Address
@@ -37,13 +39,16 @@ export async function signDemoBuy(
   const signed = await signMessages(expected.slice())
   try {
     const payload = signed[0]
-    // MWA 2.0 appends one 64-byte signature to the original message for a single address.
+    const isDetached = payload?.length === ED25519_SIGNATURE_LENGTH
+    // MWA appends a signature to the message. The MWA SDK sign-in fallback also accepts detached signatures.
     if (
       signed.length === 1 &&
-      payload?.length === expected.length + 64 &&
-      expected.every((byte, index) => byte === payload[index])
+      payload instanceof Uint8Array &&
+      (isDetached ||
+        (payload.length === expected.length + ED25519_SIGNATURE_LENGTH &&
+          expected.every((byte, index) => byte === payload[index])))
     ) {
-      const bytes = signatureBytes(payload.slice(expected.length))
+      const bytes = signatureBytes(payload.slice(isDetached ? 0 : expected.length))
       const publicKey = await getPublicKeyFromAddress(review.walletAddress)
       if (await verifySignature(publicKey, bytes, expected)) {
         return {
