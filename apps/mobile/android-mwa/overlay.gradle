@@ -31,7 +31,7 @@ mwa.plugins.withId('com.android.library') {
 
 def replacement = rootProject.file('../android-mwa/src/SolanaMobileWalletAdapterModule.kt')
 mwa.tasks.configureEach { task ->
-    if (task.name ==~ /compile.*Kotlin/) {
+    if (task.name in ['compileDebugKotlin', 'compileReleaseKotlin']) {
         // Kotlin also discovers .kt files in Android Java source roots.
         task.exclude { entry -> entry.file == originalFile }
         task.source(replacement)

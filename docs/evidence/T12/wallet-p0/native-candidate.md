@@ -45,6 +45,26 @@ Changed-file Prettier: all matched files use Prettier code style
 
 The Kotlin compiler reports the expected deprecation on the legacy `reauthorize` constant. The compiled module contains the deadline selection and the Android `Activity.finishActivity(int)` call. The installed source hash still matches the guard.
 
+## Native timeout follow-up
+
+In the same baseline trace, `endSession` first appeared after Android Back brought Moneta to the foreground, even though the `authorize` call had been pending for over 90 seconds. The installed adapter registers an empty async headless task, and React Native reports the task finished when its promise resolves. The cause of the delayed `endSession` delivery remains unknown.
+
+The native authorization timeout now posts Activity cleanup to Main before rejecting the existing timeout promise. The posted work checks the original launch by identity and disarms its result callback. Timeout cleanup and normal teardown share the same one-shot finish operation. The session stays available for the JavaScript transaction's `finally`, which closes the transport and releases the mutex through normal teardown. The Gradle overlay targets `compileDebugKotlin` and `compileReleaseKotlin`.
+
+```text
+Offline Gradle dry run: MWA codegen and compile tasks only
+> Task :solana-mobile_mobile-wallet-adapter-protocol:compileReleaseKotlin
+> Task :solana-mobile_mobile-wallet-adapter-protocol:compileDebugKotlin
+> Task :solana-mobile_mobile-wallet-adapter-protocol:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :solana-mobile_mobile-wallet-adapter-protocol:compileDebugJavaWithJavac
+BUILD SUCCESSFUL
+
+Debug and Release bytecode: Main dispatch, launch identity check, disarm and Activity finish
+Node source checks: 7 passed, 0 failed
+Wallet session Vitest: 17 passed
+Mobile typecheck, changed-file ESLint and Prettier: exit 0
+```
+
 ## Remaining device evidence
 
 This was a compile-only candidate. The dispatched scope held device execution, installation, signing, live Scan and physical-phone work. Candidate screenshots and transaction signatures require a separate authorized QA run. Verify decline and retry with the same Phantom process, elapsed time on an unanswered authorization, Android Back before establishment, and the decline and approve paths on the actual signing sheet. Scoped Activity cleanup can end the result-targeted Activity. The baseline isolates Phantom process state as a factor, and the candidate's effect on retry in that process is still unverified.

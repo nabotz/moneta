@@ -42,7 +42,7 @@ class SolanaMobileWalletAdapterModule(reactContext: ReactApplicationContext) :
         val scenario: LocalAssociationScenario,
         val headlessTaskId: Int,
     ) {
-        var launched = false
+        var needsActivityFinish = false
         var establishment: Future<MobileWalletAdapterClient>? = null
         var cancelled = false
     }
@@ -132,7 +132,7 @@ class SolanaMobileWalletAdapterModule(reactContext: ReactApplicationContext) :
                     request = walletLaunch
                     activeLaunch = walletLaunch
                     caller.startActivityForResult(intent, walletLaunch.requestCode)
-                    walletLaunch.launched = true
+                    walletLaunch.needsActivityFinish = true
                     localAssociation.start().also { walletLaunch.establishment = it }
                 }
                 val client = establishment.get(ASSOCIATION_TIMEOUT_MS.toLong(), TimeUnit.MILLISECONDS)
@@ -185,13 +185,11 @@ class SolanaMobileWalletAdapterModule(reactContext: ReactApplicationContext) :
 
     @ReactMethod
     override fun invoke(method: String, params: ReadableMap?, promise: Promise): Unit =
-        sessionState.get()?.let {
-            val timeout = when (method) {
-                METHOD_AUTHORIZE, METHOD_REAUTHORIZE -> AUTHORIZATION_TIMEOUT_MS
-                else -> CLIENT_TIMEOUT_MS
-            }
+        sessionState.get()?.let { session ->
+            val isAuthorization = method == METHOD_AUTHORIZE || method == METHOD_REAUTHORIZE
+            val timeout = if (isAuthorization) AUTHORIZATION_TIMEOUT_MS else CLIENT_TIMEOUT_MS
             try {
-                val result = it.client
+                val result = session.client
                     .methodCall(method, convertMapToJson(params), timeout)
                     .get() as JSONObject
                 promise.resolve(convertJsonToMap(result))
@@ -203,6 +201,15 @@ class SolanaMobileWalletAdapterModule(reactContext: ReactApplicationContext) :
                     promise.reject("JSON_RPC_ERROR", cause, userInfo)
                 } else if (cause is TimeoutException) {
                     Log.w(TAG, "Timed out waiting for response")
+                    if (isAuthorization) {
+                        // The JS transaction may still be in the background. Keep its session for endSession.
+                        launch(Dispatchers.Main) {
+                            if (activeLaunch === session.launch) {
+                                activeLaunch = null
+                                finishActivityRequest(session.launch)
+                            }
+                        }
+                    }
                     promise.reject("Timed out waiting for response", e)
                 } else {
                     throw e
@@ -247,9 +254,7 @@ class SolanaMobileWalletAdapterModule(reactContext: ReactApplicationContext) :
                     withContext(Dispatchers.Main) {
                         if (request != null) {
                             try {
-                                if (request.launched) request.caller.finishActivity(request.requestCode)
-                            } catch (_: RuntimeException) {
-                                Log.w(TAG, "Failed to finish local association activity")
+                                finishActivityRequest(request)
                             } finally {
                                 finishHeadlessTask(request.headlessTaskId)
                             }
@@ -259,6 +264,17 @@ class SolanaMobileWalletAdapterModule(reactContext: ReactApplicationContext) :
                     mutex.unlock()
                 }
             }
+        }
+    }
+
+    // Called on Main after disarming result delivery for this request.
+    private fun finishActivityRequest(request: AssociationLaunch) {
+        if (!request.needsActivityFinish) return
+        request.needsActivityFinish = false
+        try {
+            request.caller.finishActivity(request.requestCode)
+        } catch (_: RuntimeException) {
+            Log.w(TAG, "Failed to finish local association activity")
         }
     }
 
