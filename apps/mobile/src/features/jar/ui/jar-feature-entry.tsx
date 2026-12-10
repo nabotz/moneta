@@ -1,4 +1,3 @@
-import { useMobileWallet } from '@wallet-ui/react-native-kit'
 import { useLocalSearchParams, useRouter } from 'expo-router'
 import { Button } from 'heroui-native/button'
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -11,6 +10,7 @@ import { modeForCluster } from '@/features/buy/util/buy-values'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
 import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
 import { ToolsFeatureSignAndSendTransaction } from '@/features/tools/tools-feature-sign-and-send-transaction'
+import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet'
 import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-button'
 import { WalletFeatureAccount } from '@/features/wallet/wallet-feature-account'
 import { typography } from '@/theme/typography'
@@ -23,9 +23,8 @@ import { JarPlanPanel } from './jar-plan-panel'
 import { holdingsView, nextSaveView, recapView } from './jar-ui-live-model'
 
 export function JarFeatureEntry() {
-  const wallet = useMobileWallet()
   const { client, cluster } = useAppCluster()
-  const { account, connect, disconnect, getTransactionSigner } = wallet
+  const { account, connect, disconnect, getTransactionSigner } = useMonetaWallet()
   const mode = modeForCluster(cluster.id)
   const activeWallet = mode ? account?.address : undefined
   const previousWallet = useRef(activeWallet)
@@ -47,7 +46,7 @@ export function JarFeatureEntry() {
               Choose Mainnet or Demo in Settings to use your Jar.
             </Text>
           )}
-          <WalletFeatureAccount account={account} disconnect={disconnect} />
+          <WalletFeatureAccount account={account} connect={connect} disconnect={disconnect} />
           {cluster.id === 'solana:devnet' ? (
             <ToolsFeatureSignAndSendTransaction
               key={account.address}

@@ -1,78 +1,79 @@
+import { useFocusEffect } from 'expo-router'
 import { Button, type ButtonRootProps } from 'heroui-native/button'
 import { useToast } from 'heroui-native/toast'
-import type { PropsWithChildren } from 'react'
+import { useCallback, useId, useRef, useState, type PropsWithChildren } from 'react'
 
-import { formatError } from '@/features/wallet/util/format-error'
+import { WalletSessionError } from '../data-access/wallet-session'
 
-const WALLET_CONNECT_TOAST_ID = 'wallet-connect-error'
+export const WALLET_DISCONNECT_TOAST_ID = 'wallet-disconnect'
 
-function getErrorCode(error: unknown) {
-  if (error !== null && typeof error === 'object' && 'code' in error) {
-    return String(error.code)
-  }
-
-  return ''
-}
-
-function getErrorMessage(error: unknown) {
-  if (error instanceof Error) {
-    return error.message
-  }
-
-  if (error !== null && typeof error === 'object' && 'message' in error) {
-    return String(error.message)
-  }
-
-  return typeof error === 'string' ? error : ''
-}
-
-function isWalletConnectionCanceled(error: unknown) {
-  const code = getErrorCode(error)
-  const message = getErrorMessage(error)
-
-  return (
-    code === 'ERROR_ASSOCIATION_CANCELLED' ||
-    code === 'Session not established: Local association cancelled by user' ||
-    message.includes('CancellationException') ||
-    message.includes('Local association cancelled by user')
-  )
-}
+type Connect = (fresh?: boolean) => Promise<unknown>
 
 export function WalletUiConnectButton({
-  children = 'Connect Wallet',
+  children = 'Connect wallet',
   connect,
+  reconnect = false,
   size,
-}: PropsWithChildren<{ connect: () => Promise<unknown>; size?: ButtonRootProps['size'] }>) {
+}: PropsWithChildren<{ connect: Connect; reconnect?: boolean; size?: ButtonRootProps['size'] }>) {
   const { toast } = useToast()
+  const id = useId()
+  const [isConnecting, setIsConnecting] = useState(false)
+  const connecting = useRef(false)
+  const focused = useRef<{ connect: Connect } | null>(null)
 
-  async function handleConnect() {
+  useFocusEffect(
+    useCallback(() => {
+      focused.current = { connect }
+      return () => {
+        focused.current = null
+        toast.hide(id)
+      }
+    }, [connect, id, toast]),
+  )
+
+  async function handleConnect(fresh: boolean) {
+    const focus = focused.current
+    if (!focus || connecting.current) return
+
+    connecting.current = true
+    setIsConnecting(true)
+    toast.hide([id, WALLET_DISCONNECT_TOAST_ID])
     try {
-      toast.hide(WALLET_CONNECT_TOAST_ID)
-      await connect()
+      await focus.connect(fresh)
     } catch (error) {
-      const isCanceled = isWalletConnectionCanceled(error)
-
+      if (focused.current !== focus) return
+      const problem = error instanceof WalletSessionError ? error : new WalletSessionError('unavailable')
+      const canceled = problem.kind === 'canceled' || problem.kind === 'declined'
+      const needsReconnect = problem.kind === 'reconnect'
       toast.show({
-        actionLabel: 'Try again',
-        description: isCanceled
-          ? 'The wallet connection request was dismissed before authorization completed.'
-          : formatError(error),
+        actionLabel: needsReconnect ? 'Reconnect wallet' : 'Try again',
+        description: needsReconnect
+          ? 'The wallet could not renew this connection. Reconnect and approve access in your wallet.'
+          : problem.message,
         duration: 'persistent',
-        id: WALLET_CONNECT_TOAST_ID,
-        label: isCanceled ? 'Wallet connection canceled' : 'Could not connect wallet',
-        onActionPress: ({ hide }) => {
-          hide(WALLET_CONNECT_TOAST_ID)
-          void handleConnect()
+        id,
+        label: problem.kind === 'canceled' ? 'Wallet connection canceled' : 'Could not connect wallet',
+        onActionPress: () => {
+          if (focused.current === focus) void handleConnect(fresh || needsReconnect)
         },
         placement: 'bottom',
-        variant: isCanceled ? 'warning' : 'danger',
+        variant: canceled ? 'warning' : 'danger',
       })
+    } finally {
+      connecting.current = false
+      setIsConnecting(false)
     }
   }
 
   return (
-    <Button size={size} onPress={() => void handleConnect()}>
-      {children}
+    <Button
+      className="min-h-12"
+      isDisabled={isConnecting}
+      onPress={() => void handleConnect(reconnect)}
+      size={size}
+      variant={reconnect ? 'outline' : 'primary'}
+    >
+      {isConnecting ? 'Waiting for wallet' : children}
     </Button>
   )
 }
