@@ -32,3 +32,13 @@ Pi passed commit `c0c5d9b` in cross-provider review `ctx_dbf4322f8d05`. It merge
 All 300 tests in 21 files passed on merged `main` with dotenv loading disabled, including 16 new wallet tests. Mobile and proxy typechecks, Expo lint and changed-file formatting passed.
 
 Phantom verification is pending. On both the signed baseline and a build containing the fix, check decline and explicit retry, one off-chain Demo signature, and a cold restore after stopping Moneta with Phantom in front. Exercise disconnect with Phantom available and unavailable on the fixed build. Capture only association lifecycle, process events and error codes from logcat. Release signing and live Scan remain on hold pending owner clearance through Claude.
+
+## Phantom signing retry report
+
+On the signed arm64 baseline `de3a51e`, the owner declined a Demo message in Phantom. Phantom stayed in front until the owner pressed Android Back. On retry, the Phantom sheet appeared and vanished. Moneta subsequently displayed a Java timeout for response ID 1. Claude is confirming whether the retry button was Connect or Sign Demo message. The APK predates `aacf3dd`.
+
+- The installed MWA adapter 3.0.2 waits up to 90 seconds for a JSON-RPC response. The first request on this path is authorization. The reported timeout is consistent with an established association and an unanswered request. The transport normally cancels an outstanding request when it disconnects. A captured timeline is still needed to attribute the vanished sheet. [MWA JSON-RPC client](https://github.com/solana-mobile/mobile-wallet-adapter/blob/main/android/clientlib/src/main/java/com/solana/mobilewalletadapter/clientlib/protocol/JsonRpc20Client.java)
+- In the installed Android TurboModule, `invoke` blocks on the response future. React Native dispatches both `invoke` and `endSession` on its native modules queue. A JavaScript timer can reject its own promise, but the queued teardown still depends on the native call returning. Releasing the Moneta lock early would expose a retry that the adapter cannot yet start.
+- Candidate `eed0c68` maps the native response timeout during authorization to a Moneta notice with Recents recovery instructions. Its regression test covers cache retention, teardown, and a new association on explicit retry. The SDK deadline and signature requests are unaffected.
+
+For dedicated-emulator QA, record whether the second tap was Connect or Sign Demo message, when the Phantom sheet disappeared, whether the MWA activity result reported a cancellation, and whether closing Phantom in Recents changes the next attempt. Play Store sign-in is pending. Phone testing and phone logcat remain on hold.
