@@ -1,6 +1,6 @@
 # P0 wallet authorization baseline
 
-The owner reported two problems on the signed arm64 APK from `de3a51e`. Rejecting Connect left subsequent attempts failing. A wallet later disconnected unexpectedly. Production-wallet details and phone logcat are pending through Claude.
+The owner reported two problems with Phantom on the signed arm64 APK from `de3a51e`. Rejecting Connect left subsequent attempts failing. The wallet later disconnected unexpectedly. The Phantom version and phone logcat are pending through Claude.
 
 ## Separate QA emulator
 
@@ -25,6 +25,10 @@ Fake Wallet reproduced the duplicate prompt and later recovered. The owner's rep
 
 The separate `Moneta_Phantom_QA_API36` emulator booted with the checksum-verified Google Play system image and the signed baseline APK. The Play Store opened the official `app.phantom` listing and requires manual sign-in with a test Google account. Claude has the handoff for the owner.
 
-## Candidate checks
+## Reviewed fix
 
-Commit `c0c5d9b` is under cross-provider review in `ctx_dbf4322f8d05`. The coordinator reran all 300 tests with dotenv loading disabled, including 16 new wallet tests. Mobile and proxy typechecks, Expo lint and changed-file formatting passed. The candidate requires runtime verification in the final signed APK.
+Pi passed commit `c0c5d9b` in cross-provider review `ctx_dbf4322f8d05`. It merged into `main` at `aacf3dd`. Connect and Buy call `authorize` once per association. Jar offers an explicit reconnect, and disconnect attempts wallet-side revocation before clearing the local session. The template devnet memo still uses the SDK authorization helper. Buy directs users to Jar to reconnect if their cached authorization is rejected.
+
+All 300 tests in 21 files passed on merged `main` with dotenv loading disabled, including 16 new wallet tests. Mobile and proxy typechecks, Expo lint and changed-file formatting passed.
+
+Phantom verification is pending. On both the signed baseline and a build containing the fix, check decline and explicit retry, one off-chain Demo signature, and a cold restore after stopping Moneta with Phantom in front. Exercise disconnect with Phantom available and unavailable on the fixed build. Capture only association lifecycle, process events and error codes from logcat. Release signing and live Scan remain on hold pending owner clearance through Claude.
