@@ -1,12 +1,13 @@
 import { getBase58Decoder, signature } from '@solana/kit'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
-import { transact, useAuthorization, useMobileWallet } from '@wallet-ui/react-native-kit'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { randomUUID } from 'react-native-quick-crypto'
 
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { useCatalog } from '@/features/api/data-access/use-moneta-api'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
+import { useMonetaWallet, walletSession } from '@/features/wallet/data-access/use-moneta-wallet'
+import { WalletSessionError } from '@/features/wallet/data-access/wallet-session'
 import {
   BUY_CLUSTERS,
   BuyError,
@@ -43,7 +44,7 @@ type Review = {
 }
 
 function messageFor(error: unknown, fallback: string) {
-  return error instanceof BuyError ? error.message : fallback
+  return error instanceof BuyError || error instanceof WalletSessionError ? error.message : fallback
 }
 
 function currentReceipt(ledger: BuyLedger, jarOccurrenceId?: string) {
@@ -54,8 +55,7 @@ function currentReceipt(ledger: BuyLedger, jarOccurrenceId?: string) {
 
 export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurrenceId?: string) {
   const { client, cluster } = useAppCluster()
-  const wallet = useMobileWallet()
-  const { authorizeSession } = useAuthorization(wallet)
+  const wallet = useMonetaWallet()
   const taker = wallet.account?.address
   const mode = modeForCluster(cluster.id)
   const session = JSON.stringify([cluster.id, cluster.url, wallet.chain, taker])
@@ -175,18 +175,13 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
         throw new BuyError('The catalog changed. Review the updated purchase before signing.', true)
       }
       const { intentId, prepared: transactionReview } = prepared
+      const authorization = { expectedAddress: taker, assertCurrent: () => assertCurrent({ session, cents }) }
       if (transactionReview.mode === 'demo') {
-        const demoReceipt = await signDemoBuy(
-          transactionReview,
-          async (payload) =>
-            await transact(async (adapter) => {
-              assertCurrent({ session, cents })
-              const authorized = await authorizeSession(adapter)
-              if (authorized.address !== taker)
-                throw new BuyError('The wallet authorized a different account. Review the purchase again.', true)
-              assertCurrent({ session, cents })
-              return adapter.signMessages({ addresses: [authorized.addressBase64], payloads: [payload] })
-            }),
+        const demoReceipt = await signDemoBuy(transactionReview, (payload) =>
+          walletSession.authorize(wallet, authorization, (adapter, authorized) => {
+            assertCurrent({ session, cents })
+            return adapter.signMessages({ addresses: [authorized.addressBase64], payloads: [payload] })
+          }),
         )
         assertCurrent({ session, cents })
         store.update((current) => saveDemoReceipt(current, demoReceipt))
@@ -221,11 +216,7 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
         },
       }
       if (store.update((current) => startIntent(current, intent!)).pending !== intent) return
-      const submittedSignature = await transact(async (adapter) => {
-        assertCurrent({ session, cents })
-        const authorized = await authorizeSession(adapter)
-        if (authorized.address !== taker)
-          throw new BuyError('The wallet authorized a different account. Review the purchase again.', true)
+      const submittedSignature = await walletSession.authorize(wallet, authorization, async (adapter) => {
         assertCurrent({ session, cents })
         if (Date.now() >= transactionReview.swap.expiresAt) {
           throw new BuyError('The Jupiter quote expired in the wallet. Request a new quote.', true)
@@ -241,12 +232,19 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
       store.update((current) => recordSignature(current, intentId, submittedSignature))
       setReview(undefined)
     } catch (error) {
-      const canceled = isWalletCancellation(error)
+      const walletError = error instanceof WalletSessionError ? error.kind : undefined
+      const canceled = isWalletCancellation(error) || walletError === 'canceled'
       if (intent && (!requestedWalletSend || canceled)) {
         const id = intent.intentId
         store.update((current) => clearIntent(current, id))
       }
-      if (error instanceof BuyError && error.needsReview) setReview(undefined)
+      if (
+        (error instanceof BuyError && error.needsReview) ||
+        walletError === 'reconnect' ||
+        walletError === 'account-changed'
+      ) {
+        setReview(undefined)
+      }
       setNotice(
         canceled
           ? 'You canceled the wallet request. Review the purchase to try again.'
