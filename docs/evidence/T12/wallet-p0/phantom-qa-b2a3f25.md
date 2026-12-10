@@ -19,6 +19,26 @@ On December 10, 2026, QA installed the owner-approved universal APK from `b2a3f2
 
 The QA build passes automatic return, same-process retry after an explicit decline, the bounded authorization timeout, and Phantom Demo receipt verification. A retry after timeout can still stall inside Phantom. QA recovered by force-stopping Phantom in isolation, then approving Reconnect in Jar. The earlier unexpected Jar disconnect did not reproduce in this pass.
 
+## Declined Demo signature and same-process retry
+
+A follow-up on the same installed APK started from a connected Jar after a cold emulator boot. Both attempts opened the Apple $5.00 Demo review. The QA run checked only allowed control labels, Activity metadata and fixed lifecycle events.
+
+| Check | Result |
+| --- | --- |
+| Close the actual Phantom Sign message sheet | Request 19712 used Phantom's MainActivity within Moneta task 24. Moneta returned to the foreground about 0.50 seconds after Close. The Phantom Activity left that task about 1.22 seconds after Close. No Android Back was needed to return from Phantom. |
+| Moneta notice and session | The review showed “You canceled the wallet request. Review the purchase to try again.” Navigating within Moneta to Jar then showed Disconnect wallet and the prior Apple holding. |
+| Second Sign Demo message | Request 19713 opened Sign message in the same Phantom process, PID 3474. Confirm returned to Moneta, which showed Demo confirmed and View Jar. No Phantom restart or reconnect was needed between attempts. |
+| Jar after approval | View Jar showed Apple and a $9.99 marked-to-market simulated total, reflecting the existing position and the newly approved $5.00 Demo purchase. |
+
+The declined Demo signature did not reproduce the owner's stranded Activity or disconnect on this emulator. The separate timeout test above began with an unanswered Reconnect prompt.
+
+```text
+22:31:45.031  startSession   request 19712, Sign message closed
+22:32:18.366  endSession
+22:32:51.337  startSession   request 19713, Sign message approved
+22:32:59.457  endSession
+```
+
 ## Filtered emulator timeline
 
 Device-side filtering emitted only fixed MWA lifecycle labels and timestamps. QA collected no RPC parameters, authorization tokens, recovery phrase, account details or signed payload.
