@@ -69,6 +69,8 @@ Device-side filtering emitted only fixed MWA lifecycle labels and timestamps. QA
 
 ## Owner phone QA
 
-On December 11, the owner approved manual installation of the same signed universal QA APK on their phone as an update over `de3a51e`. The APK uses the same package and release certificate. The owner will report Connect Close and retry, Demo decline and retry in the same Phantom process, and whether an approved Demo holding persists after restarting Moneta. The optional case checks an unanswered Reconnect and recovery by restarting Phantom. Physical-device results are pending through Claude.
+On December 11, the owner installed the signed `b2a3f25` universal QA APK on their phone as an update over `de3a51e`. With official Phantom in Testnet Mode, the owner ran the wallet checklist and reported “udah lancar” through Claude. This is the owner's physical-device pass for the P0 wallet flow.
+
+The checklist covered automatic return after closing Connect, retry and approval, automatic return after declining a Demo signature, same-process retry, and retention of the wallet connection and simulated Apple holding after a Moneta cold restart. The owner gave an overall result. Individual outcomes, the Phantom version and execution of the optional unanswered Reconnect case were not reported. No phone logcat was collected.
 
 Live Scan, phone logcat, final release signing and publication remain on hold.
