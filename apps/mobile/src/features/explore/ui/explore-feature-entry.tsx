@@ -36,9 +36,10 @@ export function ExploreFeatureEntry() {
   const { data, dataUpdatedAt, error, isError, isPending, isRefetching, refetch } = useExploreCatalog()
   const refresh = useExploreRefresh()
   const items = data?.data
-  const { movers, brands } = useMemo(() => exploreHighlights(items ?? []), [items])
+  const movers = useMemo(() => exploreHighlights(items ?? []), [items])
   const rows = useMemo(() => filterCatalog(items ?? [], { filter: listFilter, query }), [items, listFilter, query])
   const isFiltered = query.trim().length > 0
+  const showMovers = !isFiltered && movers.length > 0
   const failure = isError ? describeError(error) : undefined
   const offline = failure?.message === NETWORK_MESSAGE
   const cachedTone = offline ? foregroundColor : undefined
@@ -46,7 +47,6 @@ export function ExploreFeatureEntry() {
     dataUpdatedAt > 0
       ? new Date(dataUpdatedAt).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })
       : undefined
-  const openScan = useCallback(() => router.navigate('/scan'), [router])
   const openAsset = useCallback(
     (assetId: string) => router.push({ pathname: '/explore/[assetId]', params: { assetId } }),
     [router],
@@ -57,7 +57,7 @@ export function ExploreFeatureEntry() {
   )
 
   const header = (
-    <View className="gap-3 pb-2 pt-3">
+    <View className="pb-2 pt-3">
       <View className="min-h-12 flex-row items-center gap-2 bg-default" style={{ borderRadius: 14, paddingLeft: 12 }}>
         <MaterialIcons accessible={false} color={mutedColor} name="search" size={20} />
         <TextInput
@@ -86,7 +86,7 @@ export function ExploreFeatureEntry() {
 
       {failure ? (
         <View
-          className="flex-row flex-wrap items-center gap-3 rounded-xl bg-default px-3 py-2"
+          className="mt-3 flex-row flex-wrap items-center gap-3 rounded-xl bg-default px-3 py-2"
           accessibilityLiveRegion="polite"
         >
           <View className="min-w-40 flex-1 gap-1">
@@ -112,20 +112,18 @@ export function ExploreFeatureEntry() {
         </View>
       ) : null}
 
-      {!isFiltered ? (
-        <ExploreHomeHighlights
-          movers={movers}
-          brands={brands}
-          cachedTone={cachedTone}
-          onOpenAsset={openAsset}
-          onScan={openScan}
-        />
-      ) : null}
+      {showMovers ? <ExploreHomeHighlights movers={movers} cachedTone={cachedTone} onOpenAsset={openAsset} /> : null}
 
-      <ShellUiSegmentedControl active={filter} onChange={setFilter} options={EXPLORE_FILTERS} />
-      {isPending ? <ShellUiListSkeleton label="Loading catalog" /> : null}
+      <View className={showMovers ? 'mt-7' : 'mt-3'}>
+        <ShellUiSegmentedControl active={filter} onChange={setFilter} options={EXPLORE_FILTERS} />
+      </View>
+      {isPending ? (
+        <View className="mt-3">
+          <ShellUiListSkeleton label="Loading catalog" />
+        </View>
+      ) : null}
       {data ? (
-        <View className="gap-2">
+        <View className="mt-3 gap-2">
           <Attribution />
           {isMockApi ? (
             <Text className="text-muted" style={typography.caption}>

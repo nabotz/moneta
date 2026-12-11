@@ -204,30 +204,22 @@ describe('catalog filtering', () => {
   })
 })
 
-describe('Explore home highlights', () => {
+describe('Explore weekly movers', () => {
   const quote = catalogItems[0].quote!
 
-  it('ranks the five largest absolute moves and excludes leveraged and unavailable assets', () => {
+  it('ranks the three largest absolute moves and excludes leveraged and unavailable assets', () => {
     const assets = [
       ...[2, -5, 3, 4, 8, -7].map((change7d) => row({ id: `move-${change7d}`, quote: { ...quote, change7d } })),
       row({ id: 'leveraged', leveraged: true, quote: { ...quote, change7d: 40 } }),
       row({ id: 'not-buyable', quote: { ...quote, buyable: false, change7d: -50 } }),
       row({ id: 'unquoted', quote: null }),
     ]
-    expect(exploreHighlights(assets).movers.map(({ id }) => id)).toEqual([
-      'move-8',
-      'move--7',
-      'move--5',
-      'move-4',
-      'move-3',
-    ])
-    expect(exploreHighlights(assets.slice(0, 2)).movers).toEqual([])
+    expect(exploreHighlights(assets).map(({ id }) => id)).toEqual(['move-8', 'move--7', 'move--5'])
   })
 
-  it('shows only catalogued brands in the curated order once four are present', () => {
-    const assets = ['nike', 'unknown', 'coca-cola', 'apple', 'tesla'].map((id) => row({ id }))
-    expect(exploreHighlights(assets).brands.map(({ id }) => id)).toEqual(['apple', 'coca-cola', 'tesla', 'nike'])
-    expect(exploreHighlights(assets.slice(0, 4)).brands).toEqual([])
+  it('hides the section when fewer than three quotes qualify', () => {
+    const assets = ['apple', 'nvidia'].map((id) => row({ id, quote }))
+    expect(exploreHighlights([...assets, row({ id: 'unquoted', quote: null })])).toEqual([])
   })
 })
 

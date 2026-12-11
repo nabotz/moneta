@@ -8,12 +8,10 @@ export function ExploreUiCompanyMark({
   logoPath,
   symbol,
   size = 38,
-  raised = false,
 }: {
   logoPath?: string
   symbol: string
   size?: number
-  raised?: boolean
 }) {
   const uri = assetLogoUri(logoPath)
   const [failed, setFailed] = useState<string>()
@@ -21,7 +19,7 @@ export function ExploreUiCompanyMark({
   return (
     <View
       accessible={false}
-      className={`shrink-0 items-center justify-center overflow-hidden ${raised ? 'bg-moneta-raised' : 'bg-default'}`}
+      className="shrink-0 items-center justify-center overflow-hidden bg-default"
       style={{ width: size, height: size, borderRadius: size / 2 }}
     >
       {uri && uri !== failed ? (
