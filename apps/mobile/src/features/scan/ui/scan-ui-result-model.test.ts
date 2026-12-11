@@ -121,7 +121,7 @@ describe('scanResultsView', () => {
     expect(view.rows.map((row) => row.assetId)).toEqual(['apple', 'broadcom', 'micron-technology'])
     expect(view.tags.map((tag) => tag.symbol)).toEqual(['AAPL', 'AVGO', 'MU'])
     expect(view.tags.map((tag) => tag.name)).toEqual(['Apple', 'Broadcom', 'Micron Technology'])
-    expect(view.summary).toBe('3 listed companies, all buyable on Solana.')
+    expect(view.headline).toBe('3 companies behind this photo')
   })
 
   it('only claims "all buyable" when every row is buyable', () => {
@@ -129,12 +129,12 @@ describe('scanResultsView', () => {
       ...scanResult,
       companies: [scanResult.companies[0], { ...scanResult.companies[1], quote: null }],
     }
-    expect(scanResultsView(result).summary).toBe('2 listed companies behind it.')
+    expect(scanResultsView(result).headline).toBe('2 companies behind this photo')
   })
 
   it('words a single result as one company', () => {
     const result: ScanResult = { ...scanResult, companies: [scanResult.companies[0]] }
-    expect(scanResultsView(result).summary).toBe('1 listed company, buyable on Solana.')
+    expect(scanResultsView(result).headline).toBe('1 company behind this photo')
   })
 
   it('never carries more than five tags, which is the contract cap', () => {
@@ -163,7 +163,7 @@ describe('scanResultsView', () => {
     expect(view.tags).toEqual([])
     expect(view.fallbackAssetIds).toEqual(['invesco-qqq-etf', 'apple'])
     expect(view.fallbackReason).toContain('No specific company matched the catalog.')
-    expect(view.summary).toBe('No single company matched this photo.')
+    expect(view.headline).toBe('No company matched this photo')
   })
 
   it('still explains itself when the proxy sends no fallback at all', () => {
@@ -202,7 +202,7 @@ describe('tag ticker motion', () => {
 
   it('collapses every delay to zero under reduced motion', () => {
     expect(tagTickerDelays(3, true)).toEqual([0, 0, 0])
-    expect(tagTickerTotalMs(3, true)).toBe(TAG_TICKER_DURATION_MS)
+    expect(tagTickerTotalMs(3, true)).toBe(0)
   })
 
   it('reports no length for an empty tag set and never returns a negative delay', () => {
@@ -214,5 +214,6 @@ describe('tag ticker motion', () => {
 
   it('finishes the last tag after its own duration', () => {
     expect(tagTickerTotalMs(3, false)).toBe(2 * TAG_TICKER_STEP_MS + TAG_TICKER_DURATION_MS)
+    expect(tagTickerTotalMs(5, false)).toBeLessThanOrEqual(300)
   })
 })

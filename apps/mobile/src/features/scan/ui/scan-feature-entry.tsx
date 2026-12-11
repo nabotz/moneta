@@ -9,6 +9,7 @@ import { getSampleScan, isMockApi } from '@/features/api/data-access/moneta-api'
 import { useCatalog, useScan } from '@/features/api/data-access/use-moneta-api'
 import { modeForCluster } from '@/features/buy/util/buy-values'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
+import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
 import { typography } from '@/theme/typography'
 
@@ -16,13 +17,13 @@ import {
   loadSamplePhoto,
   prepareScanPhoto,
   removeScanCacheFile,
-  sampleImage,
   samplePhotoLicense,
   samplePhotoSource,
 } from '../data-access/scan-photo'
 import type { ScanPhoto } from '../util/scan-image'
 import { scanAssetRoute, scanDemoRoute } from '../util/scan-results'
 import { createScanUpload, type ScanUploadState } from '../util/scan-upload'
+import { ScanUiCamera } from './scan-ui-camera'
 import { ScanUiResults, type ScanUiResultsProps } from './scan-ui-results'
 
 export function ScanFeatureEntry() {
@@ -114,9 +115,11 @@ export function ScanFeatureEntry() {
       ) : null}
       {state.status === 'idle' && canSubmit ? <ScanPrivacy /> : null}
       {canSubmit && (busy || state.status === 'idle' || (state.status === 'error' && state.retryable)) ? (
-        <ScanButton disabled={busy} onPress={() => submit(photo)}>
-          {busy ? 'Scanning photo' : state.status === 'error' ? 'Retry scan' : 'Scan photo'}
-        </ScanButton>
+        <ShellUiAction
+          busy={busy}
+          label={busy ? 'Scanning photo' : state.status === 'error' ? 'Retry scan' : 'Scan photo'}
+          onPress={() => submit(photo)}
+        />
       ) : null}
       {state.status === 'error' && mode === 'demo' && photo.source === 'sample' && !isMockApi ? (
         <ScanButton
@@ -154,14 +157,34 @@ function ScanSourcePicker({ onPhoto }: { onPhoto(photo: ScanPhoto): void }) {
 
   useFocusEffect(
     useCallback(() => {
+      let focused = true
+      function restoreCamera() {
+        void Camera.getCameraPermissionsAsync()
+          .then((permission) => {
+            if (focused && AppState.currentState === 'active' && !active.current && permission.granted) {
+              setNotice(undefined)
+              setSettings(false)
+              setCameraOpen(true)
+            }
+          })
+          .catch(() => undefined)
+      }
+      restoreCamera()
       const appState = AppState.addEventListener('change', (next) => {
-        if (next !== 'active') setCameraOpen(false)
+        if (next === 'active') {
+          restoreCamera()
+        } else {
+          setCameraOpen(false)
+          setCameraReady(false)
+        }
       })
       return () => {
+        focused = false
         appState.remove()
         active.current = undefined
         setBusy(false)
         setCameraOpen(false)
+        setCameraReady(false)
       }
     }, []),
   )
@@ -195,7 +218,7 @@ function ScanSourcePicker({ onPhoto }: { onPhoto(photo: ScanPhoto): void }) {
       if (!current()) return
       if (!permission.granted) {
         setNotice('Camera access is off. Use the gallery, try the sample or allow camera access in Settings.')
-        setSettings(!permission.canAskAgain)
+        setSettings(true)
         return
       }
       setCameraReady(false)
@@ -231,85 +254,37 @@ function ScanSourcePicker({ onPhoto }: { onPhoto(photo: ScanPhoto): void }) {
   }
 
   return (
-    <ShellUiPage contentClassName="gap-3" contentContainerClassName="py-4">
-      {cameraOpen ? (
-        <View className="overflow-hidden rounded-xl bg-surface" style={{ aspectRatio: 3 / 4 }}>
-          <CameraView
-            ref={camera}
-            mode="picture"
-            facing="back"
-            onCameraReady={() => setCameraReady(true)}
-            onMountError={() => {
-              setCameraOpen(false)
-              setNotice('The camera is unavailable. Choose a gallery photo or try the sample.')
-            }}
-            style={{ flex: 1 }}
-          />
-        </View>
-      ) : (
-        <>
-          <ScanPhotoPreview />
-          <SampleCredit />
-          <Text className="text-foreground" style={typography.title}>
-            Point at something you use
-          </Text>
-          <ScanPrivacy />
-          <ScanButton onPress={openSample} disabled={busy}>
-            Try a sample photo
-          </ScanButton>
-        </>
-      )}
-      {notice ? (
-        <Text accessibilityLiveRegion="polite" className="text-foreground" style={typography.body}>
-          {notice}
-        </Text>
-      ) : null}
-      {settings ? (
-        <ScanButton
-          secondary
-          onPress={() =>
-            void Linking.openSettings().catch(() => setNotice('Open Android Settings to allow camera access.'))
-          }
-        >
-          Open Android settings
-        </ScanButton>
-      ) : null}
-      <View className="flex-row flex-wrap justify-between gap-2">
-        {cameraOpen ? (
-          <>
-            <ScanButton onPress={takePhoto} disabled={busy || !cameraReady}>
-              {busy ? 'Taking photo' : 'Take photo'}
-            </ScanButton>
-            <ScanButton secondary onPress={() => setCameraOpen(false)} disabled={busy}>
-              Close camera
-            </ScanButton>
-          </>
-        ) : (
-          <>
-            <ScanButton secondary onPress={openCamera} disabled={busy}>
-              Open camera
-            </ScanButton>
-            <ScanButton secondary onPress={openGallery} disabled={busy}>
-              Choose from gallery
-            </ScanButton>
-          </>
-        )}
-      </View>
-      {busy && !cameraOpen ? (
-        <Text accessibilityLiveRegion="polite" className="text-muted" style={typography.label}>
-          Opening photo…
-        </Text>
-      ) : null}
-    </ShellUiPage>
+    <ScanUiCamera
+      camera={camera}
+      busy={busy}
+      notice={notice}
+      open={cameraOpen}
+      ready={cameraReady}
+      privacy={<ScanPrivacy overCamera={cameraOpen} />}
+      onReady={() => setCameraReady(true)}
+      onFailure={() => {
+        setCameraOpen(false)
+        setCameraReady(false)
+        setNotice('The camera is unavailable. Choose a gallery photo or try the sample.')
+      }}
+      onShutter={cameraOpen ? takePhoto : openCamera}
+      onGallery={openGallery}
+      onSample={openSample}
+      onSettings={
+        settings
+          ? () => void Linking.openSettings().catch(() => setNotice('Open Android Settings to allow camera access.'))
+          : undefined
+      }
+    />
   )
 }
 
-function ScanPrivacy() {
+function ScanPrivacy({ overCamera = false }: { overCamera?: boolean }) {
   return (
-    <Text className="text-muted" style={typography.label}>
+    <Text className={overCamera ? 'text-white' : 'text-muted'} style={typography.caption}>
       {isMockApi
         ? 'This build uses sample results. Photos stay on this device.'
-        : 'Moneta sends scanned photos to Google Gemini. If Gemini is unavailable, Moneta may use Cloudflare Workers AI. Google may use scans to improve its products. Avoid personal photos.'}
+        : 'Photos go to Google Gemini or Cloudflare Workers AI. Google may use them to improve its products. Avoid personal photos.'}
     </Text>
   )
 }
@@ -339,14 +314,14 @@ function SampleCredit() {
   )
 }
 
-function ScanPhotoPreview({ uri }: { uri?: string }) {
+function ScanPhotoPreview({ uri }: { uri: string }) {
   return (
     <View className="overflow-hidden rounded-xl bg-default" style={{ aspectRatio: 4 / 3 }}>
       <Image
-        accessibilityLabel={uri ? 'Selected photo' : 'Three Apple iPhones'}
+        accessibilityLabel="Selected photo"
         accessible
         resizeMode="contain"
-        source={uri ? { uri } : sampleImage}
+        source={{ uri }}
         style={{ width: '100%', height: '100%' }}
       />
     </View>

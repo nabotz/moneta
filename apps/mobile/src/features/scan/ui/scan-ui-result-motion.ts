@@ -7,11 +7,9 @@
  */
 
 /** Gap between two ticker tags when the ticker is allowed to animate. */
-export const TAG_TICKER_STEP_MS = 260
+export const TAG_TICKER_STEP_MS = 18
 /** How long a single tag takes to fade and settle into place. */
-export const TAG_TICKER_DURATION_MS = 320
-/** Offset a tag travels while it appears. Four pixels reads as a settle, not a bounce. */
-export const TAG_TICKER_TRAVEL_PX = 4
+export const TAG_TICKER_DURATION_MS = 220
 
 export function shouldAnimateTags(reduceMotion: boolean) {
   return !reduceMotion
@@ -29,6 +27,6 @@ export function tagTickerDelays(count: number, reduceMotion: boolean): number[] 
 /** Total time from the first tag appearing to the last one settling, for tests and copy. */
 export function tagTickerTotalMs(count: number, reduceMotion: boolean) {
   const total = Number.isFinite(count) ? Math.max(0, Math.floor(count)) : 0
-  if (total === 0) return 0
+  if (total === 0 || reduceMotion) return 0
   return tagTickerDelays(total, reduceMotion)[total - 1] + TAG_TICKER_DURATION_MS
 }

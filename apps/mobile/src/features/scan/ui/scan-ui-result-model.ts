@@ -35,9 +35,7 @@ export type ScanRowView = {
 }
 
 export type ScanResultsView = {
-  /** `Behind this photo` with a counted sentence underneath. */
   headline: string
-  summary: string
   rows: ScanRowView[]
   /** Overlay tag text, at most five, in company order. `name` is only spoken, never drawn. */
   tags: { assetId: string; symbol: string; name: string }[]
@@ -112,19 +110,6 @@ export function formatScanChange(change: number | null | undefined): ScanChangeV
   }
 }
 
-/**
- * `3 listed companies, all buyable on Solana`. The count is what the user scans first, and "all
- * buyable" is only claimed when every row can actually be bought, never as decoration.
- */
-function summaryFor(rows: ScanRowView[]) {
-  const count = rows.length
-  if (count === 1) {
-    return rows[0].isBuyable ? '1 listed company, buyable on Solana.' : '1 listed company behind it.'
-  }
-  const companies = `${count} listed companies`
-  return rows.every((row) => row.isBuyable) ? `${companies}, all buyable on Solana.` : `${companies} behind it.`
-}
-
 export function scanRowFor(company: ScanCompany, options: ScanResultsOptions = {}): ScanRowView {
   const quote = company.quote
   const change = formatScanChange(quote?.change7d)
@@ -159,11 +144,10 @@ export function scanResultsView(result: ScanResult, options: ScanResultsOptions 
   const rows = result.companies.map((company) => scanRowFor(company, options))
   const count = rows.length
   const isFallback = count === 0
-  const summary = isFallback ? 'No single company matched this photo.' : summaryFor(rows)
+  const companies = count === 1 ? 'company' : 'companies'
 
   return {
-    headline: 'Behind this photo',
-    summary,
+    headline: isFallback ? 'No company matched this photo' : `${count} ${companies} behind this photo`,
     rows,
     tags: result.companies.slice(0, 5).map(({ assetId, name, symbol }) => ({ assetId, name, symbol })),
     isFallback,

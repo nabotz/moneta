@@ -12,6 +12,7 @@
       --default-foreground: var(--foreground);
       --field-background: var(--default);
       --moneta-raised: #e9e9ec;
+      --moneta-primary-pressed: #26262b;
       --moneta-gold: #a76d12;
       --moneta-up: #087a3c;
       --moneta-down: #c6251a;
@@ -29,6 +30,7 @@
       --default-foreground: var(--foreground);
       --field-background: var(--default);
       --moneta-raised: #1d1d20;
+      --moneta-primary-pressed: #d4d4d8;
       --moneta-gold: #e9b44c;
       --moneta-up: #3dd68c;
       --moneta-down: #ff6b6b;

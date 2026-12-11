@@ -7,8 +7,7 @@ import type { ScanRowView } from './scan-ui-result-model'
  * One company from the scan, as a plain list row: name and price on the first line, relation and
  * change on the second, then the one sentence that explains why the company is here.
  *
- * The whole row opens the asset; the Demo review is a separate, clearly labelled action so a tap on
- * the row can never start a purchase by accident.
+ * The whole row opens the asset. The accessibility action can open the separate Demo review.
  */
 export function ScanUiResultRow({
   onBuyDemo,
@@ -36,7 +35,7 @@ export function ScanUiResultRow({
         accessibilityHint="Opens this asset"
         accessibilityLabel={accessibilityLabel}
         accessibilityRole="button"
-        className="min-h-11 justify-center gap-1"
+        className="min-h-12 justify-center gap-1 rounded-[14px] active:bg-default"
         onAccessibilityAction={(event) => {
           if (event.nativeEvent.actionName === 'review' && canReview) onBuyDemo?.(row.assetId)
           else if (event.nativeEvent.actionName === 'activate') onOpenAsset(row.assetId)
@@ -62,25 +61,9 @@ export function ScanUiResultRow({
           {row.why}
         </Text>
       </Pressable>
-      <View className="flex-row items-center justify-between gap-3">
-        <Text className="flex-1 text-muted" style={typography.caption}>
-          {row.priceCaption}
-        </Text>
-        {canReview ? (
-          <Pressable
-            accessibilityHint="Opens the review for a simulated $5 buy"
-            accessibilityLabel={`Review demo buy of ${row.name}`}
-            accessibilityRole="button"
-            className="min-h-11 justify-center px-1"
-            onPress={() => onBuyDemo?.(row.assetId)}
-            testID={`scan-demo-${row.assetId}`}
-          >
-            <Text className="text-foreground underline" style={typography.label}>
-              Review $5 demo buy
-            </Text>
-          </Pressable>
-        ) : null}
-      </View>
+      <Text className="text-muted" style={typography.caption}>
+        {row.priceCaption}
+      </Text>
     </View>
   )
 }

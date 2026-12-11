@@ -1,10 +1,10 @@
 import type { ScanResult } from '@moneta/shared'
-import { Button } from 'heroui-native/button'
 import type { ReactNode } from 'react'
 import { ScrollView, Text, View } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 
 import { Attribution } from '@/features/api/ui/attribution'
+import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { typography } from '@/theme/typography'
 
 import { ScanUiResultFallback } from './scan-ui-result-fallback'
@@ -55,6 +55,7 @@ export function ScanUiResults({
   const { bottom } = useSafeAreaInsets()
   const sample = isSampleData ?? false
   const view = scanResultsView(result, { isSampleData: sample })
+  const demoTarget = onBuyDemo && view.rows.find((row) => row.canReviewDemo)
 
   return (
     <View className="flex-1 bg-background" testID="scan-ui-results">
@@ -64,9 +65,6 @@ export function ScanUiResults({
         <View className="gap-1">
           <Text accessibilityRole="header" className="text-foreground" style={typography.title}>
             {view.headline}
-          </Text>
-          <Text accessibilityLiveRegion="polite" className="text-muted" style={typography.body}>
-            {view.summary}
           </Text>
           {sample ? (
             <Text className="text-muted" style={typography.caption}>
@@ -96,18 +94,16 @@ export function ScanUiResults({
           <Text className="text-muted" style={typography.caption}>
             Not financial advice.
           </Text>
+          {demoTarget ? <ShellUiAction label="Scan another photo" onPress={onScanAgain} primary={false} /> : null}
         </View>
       </ScrollView>
 
       <View className="border-t border-border bg-background px-4 py-3" style={{ paddingBottom: bottom + 12 }}>
-        <Button
-          accessibilityHint="Returns to the camera and the sample photo"
-          className="min-h-12 rounded-xl"
-          onPress={onScanAgain}
-          size="lg"
-        >
-          Scan another photo
-        </Button>
+        <ShellUiAction
+          label={demoTarget ? `Review $5 demo buy of ${demoTarget.name}` : 'Scan another photo'}
+          onPress={demoTarget ? () => onBuyDemo?.(demoTarget.assetId) : onScanAgain}
+          testID={demoTarget ? `scan-demo-${demoTarget.assetId}` : undefined}
+        />
       </View>
     </View>
   )

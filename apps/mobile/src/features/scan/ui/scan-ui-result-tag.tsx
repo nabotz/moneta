@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react'
-import { Animated, Easing, Platform, Text, View } from 'react-native'
+import { Animated, Easing, Text, View } from 'react-native'
 
 import { typography } from '@/theme/typography'
-import { TAG_TICKER_DURATION_MS, TAG_TICKER_TRAVEL_PX, shouldAnimateTags } from './scan-ui-result-motion'
+import { TAG_TICKER_DURATION_MS, shouldAnimateTags } from './scan-ui-result-motion'
 
 /**
- * One company tag over the photo: a gold pin and the ticker on ink, per the v2 tag component.
+ * A gold pin and ticker in a fixed slot on the photo.
  *
  * The tag is anchored to a fixed slot in the photo layout, never to a detected point: contract v1
  * returns no coordinates for the objects the model saw. The visible text is the ticker alone, which
@@ -45,7 +45,7 @@ export function ScanUiResultTag({
       duration: TAG_TICKER_DURATION_MS,
       easing: Easing.out(Easing.quad),
       toValue: 1,
-      useNativeDriver: Platform.OS !== 'web',
+      useNativeDriver: true,
     })
     animation.start()
     return () => {
@@ -58,16 +58,16 @@ export function ScanUiResultTag({
       accessible
       accessibilityLabel={label}
       accessibilityRole="text"
-      className="absolute flex-row items-center gap-1.5 rounded-md bg-foreground px-2 py-1"
+      className="absolute"
       style={[
         style,
         {
           opacity: progress,
           transform: [
             {
-              translateY: progress.interpolate({
-                inputRange: [0, 1],
-                outputRange: [TAG_TICKER_TRAVEL_PX, 0],
+              scale: progress.interpolate({
+                inputRange: [0, 0.72, 1],
+                outputRange: [0.9, 1.035, 1],
               }),
             },
           ],
@@ -75,10 +75,22 @@ export function ScanUiResultTag({
       ]}
       testID={`scan-tag-${index}`}
     >
-      <View accessible={false} className="size-1.5 rounded-full bg-moneta-gold" />
-      <Text accessible={false} className="text-background" style={typography.tag}>
-        {ticker}
-      </Text>
+      <View className="flex-row items-center gap-1.5 rounded-full bg-moneta-raised px-3 py-1.5">
+        <View accessible={false} className="size-1.5 items-center justify-center rounded-full bg-moneta-gold">
+          {animate ? (
+            <Animated.View
+              className="absolute size-3 rounded-full border border-moneta-gold"
+              style={{
+                opacity: progress.interpolate({ inputRange: [0, 1], outputRange: [0.8, 0] }),
+                transform: [{ scale: progress.interpolate({ inputRange: [0, 1], outputRange: [0.65, 1.8] }) }],
+              }}
+            />
+          ) : null}
+        </View>
+        <Text accessible={false} className="text-foreground" style={typography.tag}>
+          {ticker}
+        </Text>
+      </View>
     </Animated.View>
   )
 }
