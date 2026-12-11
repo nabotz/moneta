@@ -2,7 +2,7 @@
 
 ## Changes
 
-- `apps/mobile/src/app/` now opens on Scan, with Explore and Jar tabs and Settings in the header.
+- The T1 baseline opened on Scan, with Explore and Jar tabs and Settings in the header. The current app opens on Explore. [Current judge quickstart](../../../README.md#judge-quickstart)
 - `apps/mobile/src/features/api/` validates all seven proxy responses against the workspace contract, supports offline fixtures, and sends the MMKV install UUID with proxy requests.
 - `apps/mobile/src/features/{scan,explore,jar}/ui/` renders the sample scan, catalog, and wallet holdings with CoinGecko attribution. Jar uses the template's wallet connection, account, Seeker checks, and memo transaction code.
 - `apps/mobile/README-dev.md` documents the Windows SDK, JDK, CMake and emulator steps. No npm dependencies were added.

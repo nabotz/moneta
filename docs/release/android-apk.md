@@ -191,7 +191,7 @@ adb -s $monetaQaSerial shell dumpsys package app.moneta.own | Select-String -Pat
    - Scan tap to tagged results,
    - Review tap to signed receipt,
    - View Jar to visible holding.
-4. Confirm no dev-client chrome appears. A release build must open straight into the app with no dev menu banner and no "development server" prompt.
+4. Confirm no dev-client chrome appears. A release build opens on Explore. Check that the app has no dev menu banner, development server prompt or camera permission prompt at launch.
 5. Confirm the app is talking to production, not fixtures. Either scan and check that the Apple price matches the current `/assets/apple` quote, or intentionally run with the network off and observe the error state rather than sample prices.
 6. Re-run the same path with the mainnet settings only if the owner has approved a real trade, and never with movement beyond the approved amount.
 

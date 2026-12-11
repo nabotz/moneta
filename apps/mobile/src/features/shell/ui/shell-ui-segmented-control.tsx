@@ -1,5 +1,4 @@
-import { selectionAsync } from 'expo-haptics'
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { Keyboard, Pressable, StyleSheet, Text, View } from 'react-native'
 import Animated, {
   Easing,
@@ -24,18 +23,34 @@ export function ShellUiSegmentedControl<T extends string>({
   options: readonly { id: T; label: string }[]
 }) {
   const [width, setWidth] = useState(0)
-  const index = Math.max(
+  const activeIndex = Math.max(
     0,
     options.findIndex((option) => option.id === active),
   )
-  const offset = useSharedValue(index)
+  const [selection, setSelection] = useState({ activeIndex, index: activeIndex })
+  const selectedIndex = selection.activeIndex === activeIndex ? selection.index : activeIndex
+  if (selection.activeIndex !== activeIndex) {
+    setSelection({ activeIndex, index: activeIndex })
+  }
+
+  const offset = useSharedValue(activeIndex)
+  const indicatorTarget = useRef(activeIndex)
   const reduceMotion = useReducedMotion()
   const indicatorBackground = useCSSVariable('--moneta-raised') as string
   const segmentWidth = options.length ? Math.max(0, width - 2 * TRACK_PADDING) / options.length : 0
 
+  const moveIndicator = useCallback(
+    (index: number) => {
+      if (indicatorTarget.current === index && !reduceMotion) return
+      indicatorTarget.current = index
+      offset.set(reduceMotion ? index : withTiming(index, { duration: 180, easing: Easing.bezier(0.2, 0.8, 0.2, 1) }))
+    },
+    [offset, reduceMotion],
+  )
+
   useEffect(() => {
-    offset.value = reduceMotion ? index : withTiming(index, { duration: 240, easing: Easing.bezier(0.2, 0.8, 0.2, 1) })
-  }, [index, offset, reduceMotion])
+    moveIndicator(activeIndex)
+  }, [activeIndex, moveIndicator])
 
   const indicator = useAnimatedStyle(() => ({ transform: [{ translateX: offset.value * segmentWidth }] }))
 
@@ -50,8 +65,8 @@ export function ShellUiSegmentedControl<T extends string>({
         pointerEvents="none"
         style={[styles.indicator, { width: segmentWidth, backgroundColor: indicatorBackground }, indicator]}
       />
-      {options.map((option) => {
-        const selected = option.id === active
+      {options.map((option, index) => {
+        const selected = index === selectedIndex
         return (
           <Pressable
             key={option.id}
@@ -61,8 +76,9 @@ export function ShellUiSegmentedControl<T extends string>({
             className="min-h-12 min-w-12 flex-1 items-center justify-center gap-1 px-2 py-1"
             onPress={() => {
               if (!selected) {
+                moveIndicator(index)
+                setSelection({ activeIndex, index })
                 onChange(option.id)
-                void selectionAsync().catch(() => undefined)
               }
               Keyboard.dismiss()
             }}

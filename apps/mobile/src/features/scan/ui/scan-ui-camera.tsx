@@ -1,6 +1,5 @@
 import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import { CameraView } from 'expo-camera'
-import { ImpactFeedbackStyle, impactAsync } from 'expo-haptics'
 import type { RefObject, ReactNode } from 'react'
 import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native'
 import Animated, {
@@ -14,6 +13,7 @@ import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg'
 import { useCSSVariable } from 'uniwind'
 
 import { ShellUiAction, usePressScale } from '@/features/shell/ui/shell-ui-action'
+import { playActionHaptic } from '@/features/shell/util/action-haptics'
 import { typography } from '@/theme/typography'
 
 export function ScanUiCamera({
@@ -118,7 +118,7 @@ export function ScanUiCamera({
                 disabled={shutterDisabled}
                 onPress={() => {
                   if (open) {
-                    void impactAsync(ImpactFeedbackStyle.Medium).catch(() => undefined)
+                    playActionHaptic('shutter')
                     if (!reduceMotion) {
                       flash.set(withSequence(withTiming(0.82, { duration: 50 }), withTiming(0, { duration: 210 })))
                     }

@@ -67,7 +67,7 @@ Daily: reviews (other provider) → coordinator merges to main → `STATUS.md` u
 |---|---|---|
 | 14 Dec | README opens with “Judge quickstart” and covers the CoinGecko endpoint-to-feature mapping, MWA, setup, and 2–4 screenshots. Publish the signed release APK on GitHub Releases and make the repo public after **Gate G3**. Install the APK from the release link on a clean emulator and run the full judge path with Fake Wallet, plus Phantom or Solflare if available. | Pi drafts README, coordinator reviews · Codex builds and tests APK |
 | 14 Dec | Prepare the dApp Store kit with an icon, at least four screenshots, short and long descriptions, a privacy policy page and the signed release APK. | Coordinator with Pi |
-| 14 Dec | Record the English demo video on a real Android phone (3 minutes or less) and upload to YouTube or X. Open with the camera tags, show the real mainnet xStock buy and Jar, include the explorer link, then show the ETF and Seeker features. | Coordinator writes script · owner records and uploads |
+| 14 Dec | Record the English demo video on a real Android phone (3 minutes or less) and upload to YouTube or X. Show Explore on launch, then open Scan for the camera tags. Show the real mainnet xStock buy and Jar, include the explorer link, then show the ETF and Seeker features. | Coordinator writes script · owner records and uploads |
 | 15 Dec | buffer for fixes · **Gate G4** final check · submit on Superteam Earn (form answers drafted by coordinator) | owner submits |
 
 ## Cut list (drop from the top if behind)

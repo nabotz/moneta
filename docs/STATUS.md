@@ -44,6 +44,8 @@ The four fixes from owner QA on `b2a3f25` passed Android checks in the existing 
 
 Explore, Jar and the v3 receipt merged to `main` at `6e582ac` after Claude passed the app, contract and logo follow-up. All 337 tests, mobile and proxy typechecks and Expo lint passed. Android dev-client evidence includes the Explore price and chart alignment, cached offline rows, a saved $5.25 weekly Jar plan and the existing Fake Wallet Demo receipt. The screenshots are with Claude for owner review. The logo Worker is undeployed. The owner's J icon choice, dark splash in both system appearances and dark Android navigation merged after Claude's review at `f2a3e93`. The owner authorized one universal build, signed by Claude from `d968452`. Its original and archived SHA-256 values match. Launcher, splash and Android navigation QA passed on the release emulator. The owner will install the signed APK on their phone. [Signed APK QA](evidence/T12/branding/signed-d968452/README.md) [Explore QA](evidence/T8/v3-explore.md), [Jar QA](evidence/T7/ui/v3-jar.md), [Receipt QA](evidence/T6/v3-receipt.md)
 
+Owner phone feedback on `d968452` moves startup to Explore, starts segmented motion on press and limits touch feedback to the shutter, buy approval and plan save. The Android dev client passed cold startup, category changes and system Back with fixtures. A new APK requires owner approval. [Phone feedback QA](evidence/T8/phone-explore/README.md)
+
 Claude backed up both replacement APKs outside the repository in `%USERPROFILE%\moneta-release\de3a51e\`. The backup file hashes match the verified release artifacts.
 
 Cancelled the two stale Orca tasks blocked by the 8 December shutdown. The Jar UI task `task_0d8e3bc30304` was replaced by `task_e333d95101f8` (commit `439ab76`), and the logic review `task_59f35f057a1b` was replaced by `task_98ba069aa93e`. Both replacement tasks completed. T7 merged at `c87bf23`.
@@ -101,7 +103,7 @@ F2 stays with T5 (`useScan`). F3 remains open for moving install ID initializati
 
 ## D1 theme v2 review
 
-Pi reviewed code at `60683bd` in dispatch `ctx_b2842083d319` and found no merge blocker. The Android evidence at `51e0a5a` shows Explore, Scan and Jar in native tabs with the requested glyph tint. Scan is the default and Android Back returns to it. Settings and Light/Dark were verified, and the theme's System mode was verified in the first D1 pass. Explore and Jar now use static skeletons for their initial loading state. All 115 Vitest tests passed. Mobile typecheck, lint and format passed. No dependencies changed.
+Pi reviewed code at `60683bd` in dispatch `ctx_b2842083d319` and found no merge blocker. The Android evidence at `51e0a5a` shows Explore, Scan and Jar in native tabs with the requested glyph tint. That baseline opened on Scan and Android Back returned to it. Settings and Light/Dark were verified, and the theme's System mode was verified in the first D1 pass. Explore and Jar now use static skeletons for their initial loading state. All 115 Vitest tests passed. Mobile typecheck, lint and format passed. No dependencies changed.
 
 F1 and F5 remain intact, and F6 copy works with the D1 list layouts. Pi noted that the skeleton fill is subtle and the Settings Cluster screen still uses some template colors. The Android three-button bar follows the system theme, and T8 will include the full CoinGecko attribution on asset details. [D1 evidence](evidence/D1/README.md) · [Editable Penpot archive](<design/Moneta — D1 Design System & Key Screens.penpot>)
 

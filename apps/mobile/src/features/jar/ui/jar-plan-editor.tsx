@@ -1,5 +1,4 @@
 import MaterialIcons from '@expo/vector-icons/MaterialIcons'
-import { selectionAsync } from 'expo-haptics'
 import { Button } from 'heroui-native/button'
 import { Input } from 'heroui-native/input'
 import { Select } from 'heroui-native/select'
@@ -424,10 +423,7 @@ function JarAssetChip({
         accessibilityRole="checkbox"
         accessibilityState={{ checked: selected }}
         className={`min-h-12 flex-row items-center gap-1 rounded-full border px-3 ${selected ? 'border-foreground bg-foreground' : 'border-border'}`}
-        onPress={() => {
-          void selectionAsync().catch(() => undefined)
-          onToggle()
-        }}
+        onPress={onToggle}
         onPressIn={motion.pressIn}
         onPressOut={motion.pressOut}
       >

@@ -12,7 +12,7 @@ The universal and arm64 Android releases are signed. The GitHub release link fol
 
 You need an Android 7.0 or newer device or emulator, and a Mobile Wallet Adapter wallet such as Fake Wallet, Phantom or Solflare. Demo works with a wallet that holds zero SOL. The labels are the exact strings in the app today.
 
-1. Open **Moneta**. Tap the gear icon, then **Network**, then the **Demo** row.
+1. Open **Moneta** on **Explore**. Tap the gear icon, then **Network**, then the **Demo** row.
 2. Open **Jar**, tap **Connect wallet** and approve. The Jar reads $0.00.
 3. Open **Scan** and tap **Try a sample photo**.
 4. Under Apple, tap **Review $5 demo buy**, then **Review demo amount**, then **Sign Demo message**, and approve the one message request in your wallet.
@@ -72,7 +72,7 @@ In Book 1 of Ovid's *Metamorphoses*, Juno sets Argus's hundred eyes in the tail 
 | Recognition over recall | Company tickers appear on the photo. Explore shows market logos when available and ticker initials otherwise. |
 | Visibility of system status | The offline banner gives the price load time and a retry action while cached assets stay visible. |
 | Plain language and minimalism | Prices and signed changes sit together. Errors give a recovery action and empty insights stay out of the way. |
-| Familiar controls and feedback | Scan opens on the camera, Android supplies the navigation, and primary buttons and segments respond with press feedback and haptics. |
+| Familiar controls and feedback | Moneta starts on Explore. The Scan tab opens the camera controls. Segments respond as soon as you tap, and haptics accompany the shutter, buy approval and plan saves. |
 | Accessible controls | Signed values and selection marks carry meaning alongside color. Text follows system size and motion respects Reduce Motion. |
 
 ## How CoinGecko API is used

@@ -6,6 +6,8 @@ December 9, 2026. Tested baseline `faa3dd8` from `main` on `nabotz/t9-live-judge
 
 ## Android timing and evidence
 
+These cold launches measured the December 9 baseline, which opened on Scan. The current judge path starts on Explore. [Judge quickstart](../../../README.md#judge-quickstart)
+
 Times are host observations and include Android UI hierarchy polling and screenshots. The initial Metro bundle took 31.0 s. The successful timed pass started from a cold app process with Metro warm, Demo already selected and the fresh test identity connected. The prior connection was measured separately and appears first in the table as a prerequisite.
 
 | Checkpoint | Observed timing | Evidence |

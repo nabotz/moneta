@@ -1,4 +1,3 @@
-import { ImpactFeedbackStyle, impactAsync } from 'expo-haptics'
 import { ActivityIndicator, Pressable, Text } from 'react-native'
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated'
 import { useCSSVariable } from 'uniwind'
@@ -54,10 +53,7 @@ export function ShellUiAction({
         accessibilityState={{ busy, disabled: blocked }}
         className="items-center justify-center rounded-full px-4 py-2"
         disabled={blocked}
-        onPress={() => {
-          if (primary) void impactAsync(ImpactFeedbackStyle.Light).catch(() => undefined)
-          onPress()
-        }}
+        onPress={onPress}
         onPressIn={motion.pressIn}
         onPressOut={motion.pressOut}
         style={({ pressed }) => ({

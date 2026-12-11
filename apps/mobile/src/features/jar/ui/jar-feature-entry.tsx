@@ -9,6 +9,7 @@ import { useBuyLedger } from '@/features/buy/data-access/buy-receipts'
 import { modeForCluster } from '@/features/buy/util/buy-values'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
 import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
+import { playActionHaptic } from '@/features/shell/util/action-haptics'
 import { ToolsFeatureSignAndSendTransaction } from '@/features/tools/tools-feature-sign-and-send-transaction'
 import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet'
 import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-button'
@@ -118,6 +119,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
     const result = jar.commitPlan(next)
     setCommitError(!result.ok)
     if (result.ok) {
+      playActionHaptic('confirm')
       setDraft(null)
       setDismissedProposal(targets)
     }

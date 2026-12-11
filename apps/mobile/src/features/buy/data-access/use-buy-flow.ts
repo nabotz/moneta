@@ -3,6 +3,7 @@ import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { randomUUID } from 'react-native-quick-crypto'
 
+import { playActionHaptic } from '@/features/shell/util/action-haptics'
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { useCatalog } from '@/features/api/data-access/use-moneta-api'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
@@ -185,6 +186,7 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
         )
         assertCurrent({ session, cents })
         store.update((current) => saveDemoReceipt(current, demoReceipt))
+        playActionHaptic('confirm')
         setReview(undefined)
         return
       }
@@ -230,6 +232,7 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
         return signature(getBase58Decoder().decode(bytes))
       })
       store.update((current) => recordSignature(current, intentId, submittedSignature))
+      playActionHaptic('confirm')
       setReview(undefined)
     } catch (error) {
       const walletError = error instanceof WalletSessionError ? error.kind : undefined

@@ -2,6 +2,8 @@
 
 9 December 2026
 
+The current judge path starts on Explore. Open the Scan tab before choosing a photo. [Judge quickstart](../../../README.md#judge-quickstart)
+
 The coordinator combined the native Scan lane at `3505c68` and Pi's tagged results at `daeea2f`. The app uses one results component for the user's photo, contract rows and theme fallback. The 4:3 sample shows the Apple tag, CoinGecko attribution and the Apple Demo action in the first view on the test emulator. The image remains the focal point, tags use one gold accent, action targets are at least 44 dp, and the results respect Android reduced motion. [Tagged results](integrated-tagged-results.png)
 
 | Android checkpoint | Observed result |

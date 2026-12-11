@@ -6,8 +6,9 @@
 
 - Load Geist at weights 400, 500, 600 and 700 with `expo-font` from the licensed Google Fonts files under `apps/mobile/assets/fonts`. Use tabular figures for amounts and respect system font scaling.
 - Keep the approved dark palette. In light mode use `#087A3C` for gains, `#C6251A` for losses and `#A76D12` for pin gold graphics. Show signed percentage text and use a visible selection mark in segmented controls. Use a dark fill and white text for selected light-mode chips. De-emphasize cached images and surfaces while keeping prices and labels readable.
-- Start press feedback within 100 ms. The general 300 ms cap in the v3 motion rules governs the success pin. Run its pop and gold ring together within that duration. Honor Reduce Motion by keeping color feedback and removing scale and travel. Apply haptics to the controls named in v3.
+- Start press feedback within 100 ms. The general 300 ms cap in the v3 motion rules governs the success pin. Run its pop and gold ring together within that duration. Honor Reduce Motion by keeping color feedback and removing scale and travel. Start segmented feedback on press and settle the indicator in 180 ms. Use haptics only for the shutter, verified wallet approval and saving a Jar plan. Android uses system haptic feedback for those actions.
 - Use the Scan camera scrim as the sole v3 gradient. Use a solid pin-gold rule on the purchase confirmation and keep the receipt details and actions.
+- Open the app on Explore and return there with Android Back from another top-level tab. In Scan, camera permission is requested from the shutter action.
 - Use the existing labeled slots for tags on the Scan photo. The Scan contract supplies company matches without object positions. Keep the Demo confirmation explicitly simulated. Preserve unavailable-price and buyability states, sourced insights, CoinGecko attribution and leveraged-ETF warnings.
 - Use monograms when an asset has no image. The coordinator owns the optional catalog logo field and all CoinGecko requests go through the Moneta proxy.
 

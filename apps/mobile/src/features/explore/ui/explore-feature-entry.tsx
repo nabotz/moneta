@@ -1,8 +1,8 @@
 import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import type { CatalogItem } from '@moneta/shared'
 import { useRouter } from 'expo-router'
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { FlatList, Pressable, RefreshControl, Text, TextInput, View } from 'react-native'
+import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
+import { FlatList, type ListRenderItem, Pressable, RefreshControl, Text, TextInput, View } from 'react-native'
 
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
@@ -27,15 +27,25 @@ export function ExploreFeatureEntry() {
   const router = useRouter()
   const { foregroundColor, mutedColor } = useTheme()
   const [filter, setFilter] = useState<ExploreFilter>('stocks')
+  const listFilter = useDeferredValue(filter)
   const [query, setQuery] = useState('')
   const { data, dataUpdatedAt, error, isError, isPending, isRefetching, refetch } = useExploreCatalog()
   const refresh = useExploreRefresh()
   const listRef = useRef<FlatList<CatalogItem>>(null)
 
-  const rows = useMemo(() => filterCatalog(data?.data ?? [], { filter, query }), [data, filter, query])
+  const rows = useMemo(() => filterCatalog(data?.data ?? [], { filter: listFilter, query }), [data, listFilter, query])
   const isFiltered = query.trim().length > 0
   const failure = isError ? describeError(error) : undefined
   const offline = failure?.message === NETWORK_MESSAGE
+  const cachedTone = offline ? foregroundColor : undefined
+  const openAsset = useCallback(
+    (assetId: string) => router.push({ pathname: '/explore/[assetId]', params: { assetId } }),
+    [router],
+  )
+  const renderItem = useCallback<ListRenderItem<CatalogItem>>(
+    ({ item }) => <ExploreRow cachedTone={cachedTone} item={item} onOpen={openAsset} />,
+    [cachedTone, openAsset],
+  )
   const cachedTime =
     dataUpdatedAt > 0
       ? new Date(dataUpdatedAt).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })
@@ -43,7 +53,7 @@ export function ExploreFeatureEntry() {
 
   useEffect(() => {
     listRef.current?.scrollToOffset({ animated: false, offset: 0 })
-  }, [filter])
+  }, [listFilter])
 
   return (
     <View className="flex-1 bg-background">
@@ -167,13 +177,7 @@ export function ExploreFeatureEntry() {
               refreshing={isRefetching}
             />
           }
-          renderItem={({ item }) => (
-            <ExploreRow
-              cachedTone={offline ? foregroundColor : undefined}
-              item={item}
-              onPress={() => router.push({ pathname: '/explore/[assetId]', params: { assetId: item.id } })}
-            />
-          )}
+          renderItem={renderItem}
           windowSize={7}
         />
       ) : null}
@@ -181,7 +185,15 @@ export function ExploreFeatureEntry() {
   )
 }
 
-function ExploreRow({ item, onPress, cachedTone }: { item: CatalogItem; onPress: () => void; cachedTone?: string }) {
+const ExploreRow = memo(function ExploreRow({
+  item,
+  onOpen,
+  cachedTone,
+}: {
+  item: CatalogItem
+  onOpen: (assetId: string) => void
+  cachedTone?: string
+}) {
   const { quote } = item
   const state = buyableState(item)
   const availability = buyabilityLabelForState(state)
@@ -206,7 +218,7 @@ function ExploreRow({ item, onPress, cachedTone }: { item: CatalogItem; onPress:
       accessibilityRole="button"
       className="min-h-12 flex-row items-center gap-3 p-2 active:bg-default"
       style={{ borderRadius: 14, opacity: cachedTone ? 0.6 : 1 }}
-      onPress={onPress}
+      onPress={() => onOpen(item.id)}
     >
       <ExploreUiCompanyMark logoPath={item.logoPath} symbol={item.symbol} />
       <View className="flex-1 border-b border-border pb-2">
@@ -246,4 +258,4 @@ function ExploreRow({ item, onPress, cachedTone }: { item: CatalogItem; onPress:
       </View>
     </Pressable>
   )
-}
+})

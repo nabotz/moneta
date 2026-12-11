@@ -6,13 +6,13 @@ The goal is first place in the Seeker track. Prioritize what judges see, install
 
 | Criterion | What judges do | Our move |
 |---|---|---|
-| **Execution** | They install the APK and run connect + sign themselves | Build a **judge path** that works in about 60 seconds on a fresh phone with no funds. Enter Demo, scan a sample photo, approve the simulated $5 purchase via MWA message signing, and see it in Jar. The signature authorizes only the local simulation and incurs no network fee. Ship a **signed release APK** on GitHub Releases. Test it on a clean emulator from the release link with Fake Wallet, and with Phantom or Solflare if possible. Put a "Judge quickstart" at the very top of the README. |
-| **Only makes sense on a phone** (track lens) | They judge whether the app needs a phone | The camera scan with tags appearing on the photo is the hero. It opens the video and the README. Add a gallery pick and a bundled sample photo so judges can scan without having objects nearby. |
+| **Execution** | They install the APK and run connect + sign themselves | Build a **judge path** that works in about 60 seconds on a fresh phone with no funds. Start on Explore, enter Demo, open Scan for a sample photo, approve the simulated $5 purchase via MWA message signing, and see it in Jar. The signature authorizes only the local simulation and incurs no network fee. Ship a **signed release APK** on GitHub Releases. Test it on a clean emulator from the release link with Fake Wallet, and with Phantom or Solflare if possible. Put a "Judge quickstart" at the very top of the README. |
+| **Only makes sense on a phone** (track lens) | They judge whether the app needs a phone | Show Explore on launch, then open Scan so the camera and tags show why the app needs a phone. Add a gallery pick and a bundled sample photo so judges can scan without having objects nearby. |
 | **Coingecko data at work** | They check that the data drives the product | Every screen is driven by Coingecko data: the RWA catalog powers scan matching and buyability, onchain prices and liquidity decide what is buyable, holders and issuer controls fill "About this token", `/insights` powers "Why it moved", ETF holdings fill Explore, and wallet balances (with the multiplier fix) fill the Jar. The README lists each endpoint next to the feature it powers. Attribution appears on every data screen. |
 | **Solana integration** | They look for meaningful use through MWA | Show a **real mainnet Jupiter buy of an xStock** (about $1–5) in the video, with the explorer link. Also cover the Token-2022 multiplier handling and the fee-free Demo wallet signature. In the README, the "How Solana Mobile is used" section must name MWA explicitly. |
 | **Bonus: SKR, Genesis Token, dApp Store-ready** | Bonus points | Keep `.skr` and the Genesis badge on Jar and receipts. The Genesis perk is native sharing of confirmed receipts for a verified wallet. Scan, Buy and Jar work with any compatible wallet. Prepare the **dApp Store kit** with an icon, 4+ screenshots, short and long descriptions, a privacy policy page and a signed APK. |
 | **Usefulness** | They ask whether someone would use it next week | The user is a retail saver who wants to own the brands they already use, with $5 weekly saves. The video and README tell that story in one sentence. |
-| **Design & demo** | They watch a 3-minute story | **The video is a deliverable as important as the code.** Record it on a real Android phone. Script: hook (point at a phone, a Coke and Nike shoes, and the tags appear) → tap Apple → "Why it moved" → buy $5 → Confirmed → Jar weekly save → Explore an ETF, then close on the Seeker bonus features. |
+| **Design & demo** | They watch a 3-minute story | **The video is a deliverable as important as the code.** Record it on a real Android phone. Script: open on Explore, then switch to Scan and point at a phone, a Coke and Nike shoes → tap Apple → "Why it moved" → buy $5 → Confirmed → Jar weekly save → Explore an ETF, then close on the Seeker bonus features. |
 
 ## V3 demo narration
 
@@ -20,7 +20,7 @@ Use these lines with the corresponding screen captures.
 
 | On screen | Narration |
 | --- | --- |
-| Camera and photo result | "Moneta starts with the camera. The tags help me recognize the companies behind the photo." |
+| Camera and photo result | "From Explore, I open Scan and point the camera at something I use. The tags help me recognize the companies behind the photo." |
 | Explore categories and asset detail | "I can tap Stocks or ETFs with one thumb. The token price and its signed change sit together, and sourced insights appear when available." |
 | Cached Explore recovery | "The banner tells me when these prices loaded. I can keep browsing the saved list and retry when the connection returns." |
 | Jar setup | "I choose my mix first, then set the weekly amount and day. I review each save before approving it." |
