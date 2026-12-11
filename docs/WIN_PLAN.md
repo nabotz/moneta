@@ -20,17 +20,17 @@ Use these lines with the corresponding screen captures.
 
 | On screen | Narration |
 | --- | --- |
-| Camera and photo result | ?Moneta starts with the camera. The tags help me recognize the companies behind the photo.? |
-| Explore categories and asset detail | ?I can tap Stocks or ETFs with one thumb. The token price and its signed change sit together, and sourced insights appear when available.? |
-| Cached Explore recovery | ?The banner tells me when these prices loaded. I can keep browsing the saved list and retry when the connection returns.? |
-| Jar setup | ?I choose my mix first, then set the weekly amount and day. I review each save before approving it.? |
-| Demo receipt | ?The gold tag marks confirmation. This is a simulated buy, and my receipt shows the amount and wallet proof.? |
+| Camera and photo result | "Moneta starts with the camera. The tags help me recognize the companies behind the photo." |
+| Explore categories and asset detail | "I can tap Stocks or ETFs with one thumb. The token price and its signed change sit together, and sourced insights appear when available." |
+| Cached Explore recovery | "The banner tells me when these prices loaded. I can keep browsing the saved list and retry when the connection returns." |
+| Jar setup | "I choose my mix first, then set the weekly amount and day. I review each save before approving it." |
+| Demo receipt | "The gold tag marks confirmation. This is a simulated buy, and my receipt shows the amount and wallet proof." |
 
 Label the bundled Scan result as a saved example when using it. Capture a live result or a Mainnet purchase only after owner approval.
 
 ## Pitch close
 
-?Our icon is the eye from Juno's peacock, with a gold ring that recalls the coins made near her temple. Moneta brings those two ideas together. Own what you see.?
+"Our icon is the eye from Juno's peacock, with a gold ring that recalls the coins made near her temple. Moneta brings those two ideas together. Own what you see."
 
 [Ovid, Book 1](https://ovid.lib.virginia.edu/book1.html), [British Museum](https://artsandculture.google.com/asset/silver-denarius-showing-juno-moneta/hgHWq91k6IPIug)
 

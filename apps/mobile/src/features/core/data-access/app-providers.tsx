@@ -18,6 +18,7 @@ const clusterConfig = createClusterProps()
 getInstallId()
 
 export function AppProviders({ children }: { children: ReactNode }) {
+  const { bottom } = useSafeAreaInsets()
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
       <HeroUINativeProvider config={{ devInfo: { stylingPrinciples: false } }}>
@@ -27,33 +28,32 @@ export function AppProviders({ children }: { children: ReactNode }) {
           </ClusterProvider>
         </QueryClientProvider>
       </HeroUINativeProvider>
+      {Platform.OS === 'android' && bottom > 0 ? (
+        <View
+          accessible={false}
+          pointerEvents="none"
+          style={{
+            position: 'absolute',
+            bottom: 0,
+            left: 0,
+            right: 0,
+            height: bottom,
+            backgroundColor: '#0a0a0b',
+          }}
+        />
+      ) : null}
     </GestureHandlerRootView>
   )
 }
 
 function AppWalletProviders({ children }: PropsWithChildren) {
   const { cluster } = useAppCluster()
-  const { bottom } = useSafeAreaInsets()
 
   return (
     <MobileWalletProvider cluster={cluster} identity={identity}>
       <View className="flex-1 bg-background">
         {children}
         <ShellUiThemeStatusBar />
-        {Platform.OS === 'android' && bottom > 0 ? (
-          <View
-            accessible={false}
-            pointerEvents="none"
-            style={{
-              position: 'absolute',
-              bottom: 0,
-              left: 0,
-              right: 0,
-              height: bottom,
-              backgroundColor: '#0a0a0b',
-            }}
-          />
-        ) : null}
       </View>
     </MobileWalletProvider>
   )
