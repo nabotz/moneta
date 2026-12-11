@@ -1,6 +1,6 @@
 # Status board (coordinator-owned)
 
-Updated December 10, 2026 during the release review. Orca run `run_1aa35249ef7e`. Worktrees are under `C:/Users/nabotz/orca/workspaces/Longtail/`. Deadline December 15 at 23:59 UTC.
+Updated December 11, 2026 after owner phone QA. Orca run `run_1aa35249ef7e`. Worktrees are under `C:/Users/nabotz/orca/workspaces/Longtail/`. Feature freeze is December 13. Deadline December 15 at 23:59 UTC.
 
 The [Seeker win plan](WIN_PLAN.md) now sets delivery priorities. Phase 4 includes the signed GitHub Releases APK, a clean-device run of the zero-funds Demo path, the video and the dApp Store kit. If time runs short, drop the T8 custom basket and then the Jar recap.
 
@@ -39,6 +39,8 @@ T3 merge verification passed 129 Vitest tests and the proxy and eval runner type
 The owner resumed the release batch on December 10 and put all live Scan requests on hold until clearance through Claude. Pi's T5 release-sample review `ctx_5d1fb80d1719` passed. Fix `6f1a313` is on `main` through merge `be49b41`. Claude signed the replacement build from `de3a51e`. The verified universal and arm64-v8a APKs are in `release-artifacts/de3a51e/`. [Build and device evidence](evidence/T12/README.md#replacement-apks-december-10)
 
 **Final release signing is on hold pending owner clearance through Claude.** The owner installed the existing signed `b2a3f25` universal QA APK over `de3a51e` and reported that the Phantom wallet flow worked smoothly on their phone. P0 wallet QA is verified by the owner on a physical device. Live Scan, phone logcat and publication remain on hold. [Owner phone QA](evidence/T12/wallet-p0/phantom-qa-b2a3f25.md#owner-phone-qa)
+
+The owner approved four bug fixes from follow-up QA on `b2a3f25`. Pi is working on the Jar company picker scroll in `nabotz/t7-phone-qa-picker` and the Explore category taps, empty insights section and raw offline exception in `nabotz/t8-phone-qa-explore`. Both branches need cross-provider review and Android verification. The design direction awaits the owner's approval through Claude. Mainnet trades remain on hold.
 
 Claude backed up both replacement APKs outside the repository in `%USERPROFILE%\moneta-release\de3a51e\`. The backup file hashes match the verified release artifacts.
 
