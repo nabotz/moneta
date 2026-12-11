@@ -1,7 +1,7 @@
 import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import { Button } from 'heroui-native/button'
 import type { PropsWithChildren, ReactNode } from 'react'
-import { Keyboard, Pressable, Text, View } from 'react-native'
+import { Text, View } from 'react-native'
 
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { typography } from '@/theme/typography'
@@ -53,47 +53,6 @@ export function ExploreUiWeightBar({ fraction, label }: { fraction: number; labe
       className="h-1 overflow-hidden rounded-xs bg-default"
     >
       <View className="h-1 rounded-xs bg-moneta-gold" style={{ width: `${width}%` }} />
-    </View>
-  )
-}
-
-export function ExploreUiUnderlineTabs<T extends string>({
-  active,
-  onChange,
-  options,
-}: {
-  active: T
-  onChange: (value: T) => void
-  options: readonly { id: T; label: string }[]
-}) {
-  return (
-    <View accessibilityRole="tablist" className="flex-row border-b border-border">
-      {options.map((option) => {
-        const isActive = option.id === active
-        return (
-          <Pressable
-            key={option.id}
-            accessibilityLabel={option.label}
-            accessibilityRole="tab"
-            accessibilityState={{ selected: isActive }}
-            className="min-h-12 min-w-12 flex-1 items-center justify-center px-3"
-            onPress={() => {
-              if (!isActive) onChange(option.id)
-              Keyboard.dismiss()
-            }}
-          >
-            <View>
-              <Text
-                className={isActive ? 'text-center text-foreground' : 'text-center text-muted'}
-                style={typography.label}
-              >
-                {option.label}
-              </Text>
-              <View className={isActive ? 'mt-1 h-0.5 rounded-xs bg-foreground' : 'mt-1 h-0.5'} />
-            </View>
-          </Pressable>
-        )
-      })}
     </View>
   )
 }

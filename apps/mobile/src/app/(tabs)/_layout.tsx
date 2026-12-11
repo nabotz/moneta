@@ -20,6 +20,7 @@ export default function TabsLayout() {
         selected: { ...typography.caption, color: tintColor },
       }}
       labelVisibilityMode="labeled"
+      rippleColor="transparent"
       tabBarRespectsIMEInsets
     >
       <NativeTabs.Trigger name="explore">

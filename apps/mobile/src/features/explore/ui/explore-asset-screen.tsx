@@ -36,10 +36,10 @@ import {
   ExploreUiChange,
   ExploreUiFact,
   ExploreUiNotice,
-  ExploreUiUnderlineTabs,
   ExploreUiWeightBar,
 } from '@/features/explore/ui/explore-ui-atoms'
 import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
+import { ShellUiSegmentedControl } from '@/features/shell/ui/shell-ui-segmented-control'
 import { ellipsify } from '@/features/wallet/util/ellipsify'
 import { typography } from '@/theme/typography'
 
@@ -166,7 +166,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
         </View>
 
         <View className="gap-3">
-          <ExploreUiUnderlineTabs active={range} onChange={setRange} options={RANGES} />
+          <ShellUiSegmentedControl active={range} onChange={setRange} options={RANGES} />
           {detail.isPending ? <ShellUiListSkeleton label="Loading chart" /> : null}
           {detail.isError ? (
             <View className="gap-2">

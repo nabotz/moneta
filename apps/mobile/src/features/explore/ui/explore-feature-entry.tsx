@@ -7,7 +7,7 @@ import { FlatList, Pressable, RefreshControl, Text, View } from 'react-native'
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
 import { responseIsStale, useExploreCatalog, useExploreRefresh } from '@/features/explore/data-access/use-explore'
-import { ExploreUiChange, ExploreUiNotice, ExploreUiUnderlineTabs } from '@/features/explore/ui/explore-ui-atoms'
+import { ExploreUiChange, ExploreUiNotice } from '@/features/explore/ui/explore-ui-atoms'
 import {
   buyabilityLabel,
   buyableState,
@@ -17,6 +17,7 @@ import {
 } from '@/features/explore/util/catalog-filter'
 import { describeError, formatMoney } from '@/features/explore/util/format'
 import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
+import { ShellUiSegmentedControl } from '@/features/shell/ui/shell-ui-segmented-control'
 import { typography } from '@/theme/typography'
 
 export function ExploreFeatureEntry() {
@@ -44,7 +45,7 @@ export function ExploreFeatureEntry() {
             <SearchField.ClearButton />
           </SearchField.Group>
         </SearchField>
-        <ExploreUiUnderlineTabs active={filter} onChange={setFilter} options={EXPLORE_FILTERS} />
+        <ShellUiSegmentedControl active={filter} onChange={setFilter} options={EXPLORE_FILTERS} />
       </View>
 
       {isPending ? (
