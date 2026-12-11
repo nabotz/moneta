@@ -69,9 +69,8 @@ export function matchesQuery(item: CatalogItem, query: string) {
 }
 
 function compareRows(a: CatalogItem, b: CatalogItem) {
-  const buyableDelta = Number(buyableState(b) === 'buyable') - Number(buyableState(a) === 'buyable')
-  if (buyableDelta !== 0) return buyableDelta
-  return a.name.localeCompare(b.name, 'en') || a.id.localeCompare(b.id, 'en')
+  const liquidityDelta = (b.quote?.liquidityUsd ?? -1) - (a.quote?.liquidityUsd ?? -1)
+  return liquidityDelta || a.name.localeCompare(b.name, 'en') || a.id.localeCompare(b.id, 'en')
 }
 
 export function filterCatalog(

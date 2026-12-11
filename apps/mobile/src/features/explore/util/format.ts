@@ -47,6 +47,13 @@ export function formatPercentChange(change: number, maxDigits = 2) {
   return `${trimFixed(Math.abs(change), maxDigits)}%`
 }
 
+export function formatSignedWeekChange(change: number) {
+  if (!Number.isFinite(change)) return 'Not available'
+  const rounded = Number(change.toFixed(1))
+  const direction = rounded > 0 ? '+' : rounded < 0 ? '−' : ''
+  return `${direction}${Math.abs(rounded).toFixed(1)}%`
+}
+
 /** `formatMoney(653.29)` → `$653.29`. Token prices use two decimals; liquidity uses none. */
 export function formatMoney(value: number, currency = 'usd', maximumFractionDigits = 2) {
   if (!Number.isFinite(value)) return 'Not available'

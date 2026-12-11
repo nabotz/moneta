@@ -6,13 +6,13 @@ import {
   buyableState,
   catalogById,
   filterCatalog,
-  isBasketCandidate,
   isValidCatalogEntry,
   matchesQuery,
 } from './catalog-filter'
 import { catalogDisplay } from '../../api/util/catalog-display'
 import { chartChange, chartGeometry, chartWithQuote } from './chart'
 import { fundFacts, isLeveraged, sortedHoldings, sortedSectors } from './etf'
+import { exploreHighlights } from './explore-highlights'
 import {
   formatBpsPercent,
   formatFractionPercent,
@@ -130,15 +130,26 @@ describe('catalog filtering', () => {
     expect(matchesQuery(catalogItems[0], '   ')).toBe(true)
   })
 
-  it('keeps the Stocks tab to stocks and sorts buyable rows first', () => {
+  it('sorts Stocks by quoted liquidity with missing quotes last', () => {
     const stocks = filterCatalog(catalog, { filter: 'stocks', query: '' })
     expect(stocks.every((item) => item.type === 'stock')).toBe(true)
-    const firstUnbuyable = stocks.findIndex((item) => !isBasketCandidate(item))
-    const lastBuyable = stocks.reduce((last, item, index) => (isBasketCandidate(item) ? index : last), -1)
-    expect(firstUnbuyable).toBe(stocks.length - 1)
-    expect(lastBuyable).toBe(stocks.length - 2)
-    // Walmart is in the fixture without a Solana listing, so it sorts after every buyable stock.
-    expect(stocks[stocks.length - 1].id).toBe('walmart')
+    expect(stocks.map((item) => item.id)).toEqual(['nvidia', 'micron-technology', 'apple', 'broadcom', 'walmart'])
+  })
+
+  it('breaks liquidity ties by name and keeps zero-liquidity quotes before missing quotes', () => {
+    const quote = catalogItems[0].quote!
+    const rows = [
+      row({ id: 'unquoted', name: 'Aaron', quote: null }),
+      row({ id: 'z', name: 'Zeta', quote: { ...quote, liquidityUsd: 50 } }),
+      row({ id: 'a', name: 'Alpha', quote: { ...quote, liquidityUsd: 50 } }),
+      row({ id: 'zero', name: 'Zero', quote: { ...quote, liquidityUsd: 0, buyable: false } }),
+    ]
+    expect(filterCatalog(rows, { filter: 'stocks', query: '' }).map(({ id }) => id)).toEqual([
+      'a',
+      'z',
+      'zero',
+      'unquoted',
+    ])
   })
 
   it('filters ETFs and Gold tabs', () => {
@@ -190,6 +201,33 @@ describe('catalog filtering', () => {
   it('indexes the catalog by id', () => {
     expect(catalogById(catalog).get('nvidia')?.symbol).toBe('NVDA')
     expect(catalogById(catalog).get('nope')).toBeUndefined()
+  })
+})
+
+describe('Explore home highlights', () => {
+  const quote = catalogItems[0].quote!
+
+  it('ranks the five largest absolute moves and excludes leveraged and unavailable assets', () => {
+    const assets = [
+      ...[2, -5, 3, 4, 8, -7].map((change7d) => row({ id: `move-${change7d}`, quote: { ...quote, change7d } })),
+      row({ id: 'leveraged', leveraged: true, quote: { ...quote, change7d: 40 } }),
+      row({ id: 'not-buyable', quote: { ...quote, buyable: false, change7d: -50 } }),
+      row({ id: 'unquoted', quote: null }),
+    ]
+    expect(exploreHighlights(assets).movers.map(({ id }) => id)).toEqual([
+      'move-8',
+      'move--7',
+      'move--5',
+      'move-4',
+      'move-3',
+    ])
+    expect(exploreHighlights(assets.slice(0, 2)).movers).toEqual([])
+  })
+
+  it('shows only catalogued brands in the curated order once four are present', () => {
+    const assets = ['nike', 'unknown', 'coca-cola', 'apple', 'tesla'].map((id) => row({ id }))
+    expect(exploreHighlights(assets).brands.map(({ id }) => id)).toEqual(['apple', 'coca-cola', 'tesla', 'nike'])
+    expect(exploreHighlights(assets.slice(0, 4)).brands).toEqual([])
   })
 })
 
