@@ -46,7 +46,9 @@ Explore, Jar and the v3 receipt merged to `main` at `6e582ac` after Claude passe
 
 Owner phone feedback on `d968452` moves startup to Explore, starts segmented motion on press and limits touch feedback to the shutter, buy approval and plan save. The Android dev client passed cold startup, category changes and system Back with fixtures. A new APK requires owner approval. [Phone feedback QA](evidence/T8/phone-explore/README.md)
 
-The owner found the initial Explore home at `1619f91` too busy and approved a slimmer proposal. It merged at `92c157f` after Claude passed the technical review. Android dev-client QA covered startup, Search, cached offline data and Retry, text at 200 percent, and ETFs. All 340 tests, mobile typecheck, Expo lint and source formatting passed. The five screenshots are with Claude for owner review. The logo Worker is undeployed. APK approval and physical Android haptic verification are pending. [Explore home QA](evidence/T8/explore-home/README.md)
+The owner found the initial Explore home at `1619f91` too busy and approved a slimmer proposal. It merged at `92c157f` after Claude passed the technical review. Android dev-client QA covered startup, Search, cached offline data and Retry, text at 200 percent, and ETFs. All 340 tests, mobile typecheck, Expo lint and source formatting passed. The five screenshots are with Claude for owner review. The logo Worker is undeployed. [Explore home QA](evidence/T8/explore-home/README.md)
+
+The owner approved one signed universal APK from `6607274`. Claude built it using Option B after an unchanged retry, and the coordinator independently verified the APK archive, signer, package, alignment and Explore bundle. The owner has the phone checklist. Physical haptics and the final version name remain pending. Further signing requires a new approval. [Signed APK evidence](evidence/T12/signed-6607274/README.md)
 
 Claude backed up both replacement APKs outside the repository in `%USERPROFILE%\moneta-release\de3a51e\`. The backup file hashes match the verified release artifacts.
 
