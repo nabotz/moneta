@@ -1,5 +1,7 @@
 # Anti-slop checklist (Moneta)
 
+For v3, use the owner-approved Geist, camera scrim, control-specific haptics and brief Scan and purchase feedback described in [DESIGN.md](DESIGN.md#applying-v3). Apply the rest of this checklist to each screen.
+
 Every screen, mockup and UI PR is checked against this list before it's shown. Sources: Anthropic `frontend-design` skill, draftbit `mobile-taste` + its 42 mobile tells, `avoid-ai-design` (funboy322), Mowgli "15 tells", Fountain Institute "7 signs", Luca Di Domenico "6 signs" (researched 8 Dec 2026).
 
 Root cause everywhere: **with no rules, a model picks the statistical default.** The fix is decisions grounded in the product's subject (photos of real objects → the companies behind them; Moneta = the Roman mint), written down here and in `docs/DESIGN.md`.

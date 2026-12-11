@@ -1,4 +1,15 @@
-# Moneta design — v2 "Tags on the world" (approved direction, 8 Dec)
+# Moneta design
+
+[Design v3](design/moneta-v3-spec.md) is the owner-approved direction for the next UI pass. The v2 baseline below describes the current app and its original references. Review each change against [ANTI_SLOP.md](ANTI_SLOP.md).
+
+## Applying v3
+
+- Keep the approved dark palette. In light mode use `#087A3C` for gains, `#C6251A` for losses and `#A76D12` for pin gold graphics. Show signed percentage text and use a visible selection mark in segmented controls. Use a dark fill and white text for selected light-mode chips. De-emphasize cached images and surfaces while keeping prices and labels readable.
+- Start press feedback within 100 ms. Release fades and the success pin finish within 300 ms. Honor Reduce Motion by keeping color feedback and removing scale and travel. Apply haptics to the controls named in v3. The v3 camera scrim is the sole gradient after the receipt redesign.
+- Use the existing labeled slots for tags on the Scan photo. The Scan contract supplies company matches without object positions. Keep the Demo confirmation explicitly simulated. Preserve unavailable-price and buyability states, sourced insights, CoinGecko attribution and leveraged-ETF warnings.
+- Use monograms when an asset has no image. The coordinator owns the optional catalog logo field and all CoinGecko requests go through the Moneta proxy.
+
+## v2 baseline (8 Dec)
 
 Figma: https://www.figma.com/design/hAlmL1zZ1Ap1lbz4BjSCn8 — page **"v2 Design"** (v2 components top row, v2 screens below). v1 stays on the other pages for comparison only; **do not implement v1**.
 The editable Penpot copy is **Moneta — D1 Design System & Key Screens** in the **Moneta** project. The first page contains the six v2 boards.
