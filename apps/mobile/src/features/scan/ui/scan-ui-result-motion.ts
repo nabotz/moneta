@@ -1,5 +1,5 @@
 /**
- * The tag ticker is the only orchestrated motion in Moneta, so its timing lives in one place.
+ * The Scan result tags appear in company order.
  *
  * Everything here is pure: given the platform's reduce-motion setting and the number of tags it
  * returns the delays to use and whether anything animates at all. Nothing in this file touches

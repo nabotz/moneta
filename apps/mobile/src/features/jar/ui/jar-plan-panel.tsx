@@ -2,10 +2,11 @@ import { Button } from 'heroui-native/button'
 import { Text, View } from 'react-native'
 
 import { Attribution } from '@/features/api/ui/attribution'
+import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { typography } from '@/theme/typography'
 
 import { JarPlanEditor } from './jar-plan-editor'
-import { formatCents } from './jar-ui-format'
+import { formatCents, formatPercentChange } from './jar-ui-format'
 import { deriveMixRows } from './jar-ui-model'
 import { JarUiHoldingsList, JarUiMixBars } from './jar-ui-mix'
 import { JarUiNextSaveBlock } from './jar-ui-next-save'
@@ -58,6 +59,7 @@ export function JarPlanPanel({
   const mixRows = deriveMixRows(plan.targets, catalog, mixHoldings)
   const hasPlan = plan.targets.length > 0
   const heldCount = holdings.items.length
+  const weekChange = recap.state === 'ready' ? recap.weekChangePct : null
 
   return (
     <View className="gap-6">
@@ -68,10 +70,18 @@ export function JarPlanPanel({
         {holdings.state === 'loading' ? (
           <View className="h-12 w-40 rounded-sm bg-default" accessible accessibilityLabel="Loading your Jar total" />
         ) : (
-          <Text className="text-foreground" style={[typography.hero, typography.amount]}>
+          <Text className="text-foreground" maxFontSizeMultiplier={1.6} style={[typography.hero, typography.amount]}>
             {holdings.totalCents !== null ? formatCents(holdings.totalCents) : '---'}
           </Text>
         )}
+        {weekChange !== null ? (
+          <Text className="text-muted" style={[typography.label, typography.amount]}>
+            <Text className={weekChange < 0 ? 'text-moneta-down' : weekChange > 0 ? 'text-moneta-up' : 'text-muted'}>
+              {formatPercentChange(weekChange)}
+            </Text>
+            {' over the last 7 days'}
+          </Text>
+        ) : null}
         {isSimulated || holdings.items.some((item) => item.simulated) ? (
           <Text className="text-muted" style={typography.caption}>
             Simulated holdings from Demo purchases.
@@ -87,11 +97,7 @@ export function JarPlanPanel({
           <Text className="text-muted" style={typography.body}>
             Choose the companies you want to own and how much to set aside each week. You approve every save.
           </Text>
-          <View>
-            <Button className="min-h-12 rounded-xl" onPress={onEdit}>
-              Set up my Jar
-            </Button>
-          </View>
+          <ShellUiAction label="Set up my Jar" onPress={onEdit} />
         </View>
       ) : null}
 
@@ -103,11 +109,7 @@ export function JarPlanPanel({
           <Text className="text-muted" style={typography.body}>
             Keep going with a weekly plan and a target mix. Buying again later follows the same mix.
           </Text>
-          <View>
-            <Button className="min-h-12 rounded-xl" onPress={onEdit}>
-              Add a weekly plan
-            </Button>
-          </View>
+          <ShellUiAction label="Add a weekly plan" onPress={onEdit} />
         </View>
       ) : null}
 
@@ -151,7 +153,7 @@ export function JarPlanPanel({
             </View>
           </View>
 
-          <JarUiRecap recap={recap} />
+          <JarUiRecap recap={recap} showAggregate={weekChange === null} />
         </>
       ) : null}
 

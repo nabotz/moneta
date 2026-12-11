@@ -10,7 +10,8 @@ import {
   isValidCatalogEntry,
   matchesQuery,
 } from './catalog-filter'
-import { chartChange, chartGeometry } from './chart'
+import { catalogDisplay } from '../../api/util/catalog-display'
+import { chartChange, chartGeometry, chartWithQuote } from './chart'
 import { fundFacts, isLeveraged, sortedHoldings, sortedSectors } from './etf'
 import {
   formatBpsPercent,
@@ -192,6 +193,17 @@ describe('catalog filtering', () => {
   })
 })
 
+describe('catalog display', () => {
+  it('uses one display convention while retaining the listing identity', () => {
+    const alibaba = { id: 'alibaba', name: 'Alibaba - ADR', symbol: 'baba Stock', quote: null }
+    expect(catalogDisplay(alibaba)).toEqual({ ...alibaba, symbol: 'BABA' })
+    expect(catalogDisplay({ id: 'strategy-pp-variable', name: 'Strategy PP Variable', symbol: 'STRC' }).name).toBe(
+      'Strategy Stretch Preferred',
+    )
+    expect(catalogDisplay({ id: 'groupon', name: 'Groupon Inc Common Stock', symbol: 'GRPN' }).name).toBe('Groupon Inc')
+  })
+})
+
 describe('chart geometry', () => {
   it('maps points into the viewBox and reports the range', () => {
     const geometry = chartGeometry(
@@ -203,9 +215,29 @@ describe('chart geometry', () => {
       50,
     )
     expect(geometry?.points).toHaveLength(2)
-    expect(geometry?.points[0]).toEqual({ x: 0, y: 48 })
-    expect(geometry?.points[1]).toEqual({ x: 100, y: 2 })
+    expect(geometry?.points[0]).toEqual({ x: 3, y: 47 })
+    expect(geometry?.points[1]).toEqual({ x: 97, y: 3 })
     expect(geometry?.label).toBe('10.00 to 20.00')
+  })
+
+  it('includes the displayed quote at the right edge and in the price range', () => {
+    const history = [
+      { p: 354.28, t: 1000 },
+      { p: 341.29, t: 2000 },
+    ]
+    const points = chartWithQuote(history, { price: 340.63, updatedAt: '1970-01-01T00:00:01.000Z' })
+    expect(points.at(-1)).toEqual({ p: 340.63, t: 2000 })
+    expect(history).toHaveLength(2)
+    const geometry = chartGeometry(points, 100, 50)
+    expect(geometry?.points.at(-1)).toEqual({ x: 97, y: 47 })
+    expect(geometry?.label).toBe('340.63 to 354.28')
+  })
+
+  it('keeps incomplete history incomplete and ignores unavailable quotes', () => {
+    const history = [{ p: 10, t: 1000 }]
+    expect(chartWithQuote(history, { price: 12, updatedAt: '1970-01-01T00:00:02.000Z' })).toBe(history)
+    const fullHistory = [...history, { p: 11, t: 2000 }]
+    expect(chartWithQuote(fullHistory, { price: 0, updatedAt: '1970-01-01T00:00:02.000Z' })).toBe(fullHistory)
   })
 
   it('centres a flat series instead of dividing by zero', () => {

@@ -86,8 +86,8 @@ export function JarUiMixBars({
         const current = row.currentBps
         const label =
           current === null
-            ? `Aiming for ${formatWeightPercent(row.targetBps)}`
-            : `At ${formatWeightPercent(current)}, aiming for ${formatWeightPercent(row.targetBps)}`
+            ? `${formatWeightPercent(row.targetBps)} target`
+            : `${formatWeightPercent(current)} of ${formatWeightPercent(row.targetBps)} target`
         return (
           <View key={row.assetId} className="gap-2 border-b border-border py-3">
             <View className="flex-row items-baseline justify-between gap-3">

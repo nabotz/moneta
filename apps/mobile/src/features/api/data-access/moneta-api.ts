@@ -15,6 +15,7 @@ import {
 } from '@moneta/shared'
 import { responses } from '@moneta/shared/fixtures'
 
+import { catalogDisplay } from '../util/catalog-display'
 import { MonetaApiError } from '../util/moneta-api-error'
 import { getInstallId } from './install-id'
 
@@ -101,7 +102,7 @@ export const monetaApi = {
         data: responses.catalog.data.filter((item) => !type || item.type === type),
       }),
       { params: { type, currency }, signal },
-    ),
+    ).then((catalog) => ({ ...catalog, data: catalog.data.map(catalogDisplay) })),
 
   scan: (input: ScanInput) => request('/scan', ScanResponse, () => responses.scan, { body: ScanRequest.parse(input) }),
 
@@ -111,7 +112,7 @@ export const monetaApi = {
       AssetDetailResponse,
       () => (id === responses.assetNvidia.data.id ? responses.assetNvidia : missingFixture()),
       { params: { range, currency }, signal },
-    ),
+    ).then((asset) => ({ ...asset, data: catalogDisplay(asset.data) })),
 
   etf: (id: string, signal?: AbortSignal) =>
     request(

@@ -1,6 +1,7 @@
 import { Button } from 'heroui-native/button'
 import { Text, View } from 'react-native'
 
+import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { typography } from '@/theme/typography'
 
 import { formatCents, formatDateLabel, formatWeekday } from './jar-ui-format'
@@ -33,18 +34,17 @@ export function JarUiNextSaveBlock({
   if (nextSave.state === 'ready') {
     const date = nextSave.nextDateIso ? formatDateLabel(nextSave.nextDateIso) : `this ${day}`
     return (
-      <View className="gap-4">
-        <Text className="text-foreground" style={typography.title}>
-          {`Next save: ${formatCents(nextSave.amountCents)} of ${nextSave.name}`}
+      <View className="gap-3 rounded-2xl bg-default p-4">
+        <Text className="text-muted" style={typography.label}>
+          Next save
+        </Text>
+        <Text className="text-foreground" style={[typography.title, typography.amount]}>
+          {`${formatCents(nextSave.amountCents)} of ${nextSave.name}`}
         </Text>
         <Text className="text-muted" style={typography.caption}>
-          {`${nextSave.name} is furthest below its target. Planned for ${date}.`}
+          {`Planned for ${date}. ${nextSave.name} is furthest below its target.`}
         </Text>
-        <View>
-          <Button className="min-h-12 rounded-xl" onPress={() => onReviewBuy(nextSave)}>
-            {`Save ${formatCents(nextSave.amountCents)} now`}
-          </Button>
-        </View>
+        <ShellUiAction label={`Save ${formatCents(nextSave.amountCents)} now`} onPress={() => onReviewBuy(nextSave)} />
         <ReminderNote reminder={reminder} plan={plan} onRequestReminderPermission={onRequestReminderPermission} />
       </View>
     )
@@ -61,11 +61,10 @@ export function JarUiNextSaveBlock({
         <Text className="text-muted" style={typography.caption}>
           This save was not finished. Continue to approve it, and this week keeps the same budget.
         </Text>
-        <View>
-          <Button className="min-h-12 rounded-xl" onPress={() => onReviewBuy(nextSave)}>
-            {`Continue ${formatCents(nextSave.amountCents)} save`}
-          </Button>
-        </View>
+        <ShellUiAction
+          label={`Continue ${formatCents(nextSave.amountCents)} save`}
+          onPress={() => onReviewBuy(nextSave)}
+        />
         <ReminderNote reminder={reminder} plan={plan} onRequestReminderPermission={onRequestReminderPermission} />
       </View>
     )

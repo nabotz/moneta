@@ -14,6 +14,20 @@ The goal is first place in the Seeker track. Prioritize what judges see, install
 | **Usefulness** | They ask whether someone would use it next week | The user is a retail saver who wants to own the brands they already use, with $5 weekly saves. The video and README tell that story in one sentence. |
 | **Design & demo** | They watch a 3-minute story | **The video is a deliverable as important as the code.** Record it on a real Android phone. Script: hook (point at a phone, a Coke and Nike shoes, and the tags appear) → tap Apple → "Why it moved" → buy $5 → Confirmed → Jar weekly save → Explore an ETF, then close on the Seeker bonus features. |
 
+## V3 demo narration
+
+Use these lines with the corresponding screen captures.
+
+| On screen | Narration |
+| --- | --- |
+| Camera and photo result | ?Moneta starts with the camera. The tags help me recognize the companies behind the photo.? |
+| Explore categories and asset detail | ?I can tap Stocks or ETFs with one thumb. The token price and its signed change sit together, and sourced insights appear when available.? |
+| Cached Explore recovery | ?The banner tells me when these prices loaded. I can keep browsing the saved list and retry when the connection returns.? |
+| Jar setup | ?I choose my mix first, then set the weekly amount and day. I review each save before approving it.? |
+| Demo receipt | ?The gold tag marks confirmation. This is a simulated buy, and my receipt shows the amount and wallet proof.? |
+
+Label the bundled Scan result as a saved example when using it. Capture a live result or a Mainnet purchase only after owner approval.
+
 ## Scope rules from now on
 - **Must work flawlessly:** the judge path, MWA connect + sign, scan with the sample photo, buy (Demo mode and a real mainnet buy), the Jar, attribution, and the README quickstart.
 - **Cut first if behind:** the custom basket in T8, the recap, settings extras, and every second variant of a screen.

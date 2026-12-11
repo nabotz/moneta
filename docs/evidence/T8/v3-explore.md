@@ -12,4 +12,11 @@ The optional `logoPath` is compatible with existing v1 responses. The proxy deri
 - Stocks, ETFs and Gold stayed visible at Android font scale 2.0. The QA emulator was restored to its original font scale. [Large text](v3-explore-font-scale-200.png)
 - The proxy tests verify the logo field from the existing market batch and that the image comes through the proxy with a safe content type. All 334 tests in 25 files passed, plus mobile and proxy typechecks and Expo lint.
 
-The asset name and token price lead each list row. The pressed surface and logo support recognition while the signed percentage carries direction in text. Cached rows dim the company marks and keep prices and labels readable. CoinGecko attribution remains visible over the first set of rows and in asset detail.
+The asset name and token price lead each list row. The pressed surface and logo support recognition while the signed percentage carries direction in text. Cached rows use 60 percent opacity with a contrast-preserving text color. CoinGecko attribution remains visible over the first set of rows and in asset detail.
+
+## Data consistency follow-up
+
+- Apple showed one seven-day move in the hero. The 1M chart still showed its own 30-day change. The endpoint uses the same price as the hero, including quotes outside the historical range. [Apple detail](v3-apple-aligned.png)
+- BABA and GOOGL display their tickers without a repeated type label. Searching STRC shows Strategy Stretch Preferred. The known listing IDs stay intact. [STRC search](v3-strc-display.png), [issuer naming](https://www.strategy.com/strc/learn)
+- The cached list stayed readable after a failed refresh with Wi-Fi and mobile data off. Its Retry banner retained the price load time. [Offline rows](v3-offline-cached-rows.png)
+- Logo requests use the edge cache and skip the shared API quota. The tests cover the production route without a quota binding, chart bounds and endpoint, and display label normalization. The emulator used the deployed catalog, so logos continued to show their monograms.

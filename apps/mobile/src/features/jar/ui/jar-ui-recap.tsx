@@ -9,7 +9,7 @@ import type { JarUiRecap as JarUiRecapModel } from './jar-ui-types'
  * "This week" is factual and sourced. When the source cannot cover every held
  * target, the aggregate change is withheld rather than understated.
  */
-export function JarUiRecap({ recap }: { recap: JarUiRecapModel }) {
+export function JarUiRecap({ recap, showAggregate = true }: { recap: JarUiRecapModel; showAggregate?: boolean }) {
   if (recap.state === 'loading') {
     return (
       <View className="gap-2">
@@ -44,7 +44,7 @@ export function JarUiRecap({ recap }: { recap: JarUiRecapModel }) {
         <Text className="text-muted" style={typography.label}>
           This week
         </Text>
-        {recap.weekChangePct !== null ? (
+        {showAggregate && recap.weekChangePct !== null ? (
           <Text
             className={recap.weekChangePct >= 0 ? 'text-moneta-up' : 'text-moneta-down'}
             style={[typography.strong, typography.amount]}

@@ -3,6 +3,7 @@ import { Stack, useRouter } from 'expo-router'
 import { Button } from 'heroui-native/button'
 import { useMemo, useState } from 'react'
 import { Pressable, RefreshControl, ScrollView, Text, View } from 'react-native'
+import { useReducedMotion } from 'react-native-reanimated'
 
 import { Attribution } from '@/features/api/ui/attribution'
 import { isMockApi } from '@/features/api/data-access/moneta-api'
@@ -14,7 +15,7 @@ import {
   responseIsStale,
 } from '@/features/explore/data-access/use-explore'
 import { buyableState } from '@/features/explore/util/catalog-filter'
-import { chartChange } from '@/features/explore/util/chart'
+import { chartChange, chartWithQuote } from '@/features/explore/util/chart'
 import {
   LEVERAGED_ETF_WARNING,
   fundFacts,
@@ -38,6 +39,7 @@ import {
   ExploreUiNotice,
   ExploreUiWeightBar,
 } from '@/features/explore/ui/explore-ui-atoms'
+import { ShellUiPinTag } from '@/features/shell/ui/shell-ui-pin-tag'
 import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { ShellUiSegmentedControl } from '@/features/shell/ui/shell-ui-segmented-control'
@@ -56,6 +58,7 @@ const RANGES: readonly { id: ChartRange; label: string }[] = [
  */
 export function ExploreAssetScreen({ assetId }: { assetId: string }) {
   const router = useRouter()
+  const reduceMotion = useReducedMotion()
   const [range, setRange] = useState<ChartRange>('7d')
   const catalog = useExploreCatalog()
   const { detail, entry, isUnknownAsset } = useExploreAsset(assetId, range, catalog.index)
@@ -112,7 +115,8 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
   const state = header ? buyableState({ ...header, quote }) : 'no-listing'
   const canBuy = state === 'buyable'
   const chart = detail.data?.data.chart
-  const rangeChange = chart && (!quote || chart.range !== '7d') ? chartChange(chart.points) : undefined
+  const chartPoints = chart ? chartWithQuote(chart.points, quote) : []
+  const rangeChange = chart && (!quote || chart.range !== '7d') ? chartChange(chartPoints) : undefined
 
   return (
     <View className="flex-1 bg-background">
@@ -134,12 +138,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
               <Text className="text-foreground" style={typography.screenTitle}>
                 {title}
               </Text>
-              <View className="flex-row items-center gap-1.5 rounded-full bg-moneta-raised px-2.5 py-1">
-                <View className="size-1.5 rounded-full bg-moneta-gold" />
-                <Text className="text-foreground" style={typography.tag}>
-                  {symbol}
-                </Text>
-              </View>
+              <ShellUiPinTag animate={!reduceMotion} text={symbol} />
             </View>
           </View>
           {quote ? (
@@ -196,7 +195,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
             <>
               <ExploreUiChart
                 label={RANGES.find((option) => option.id === detail.data.data.chart.range)?.label ?? 'Chart'}
-                points={detail.data.data.chart.points}
+                points={chartPoints}
               />
               {rangeChange === undefined ? null : (
                 <ExploreUiChange caption={`over the last ${detail.data.data.chart.range}`} change={rangeChange} />

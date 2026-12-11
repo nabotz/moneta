@@ -3,11 +3,14 @@ import { Link, Stack, useRouter } from 'expo-router'
 import { type PropsWithChildren, useState } from 'react'
 import { Linking, ScrollView, Share, Text, TextInput, View } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg'
+import { useCSSVariable } from 'uniwind'
+import { useReducedMotion } from 'react-native-reanimated'
 
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
 import { useTheme } from '@/features/shell/data-access/use-theme'
+import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
+import { ShellUiPinTag } from '@/features/shell/ui/shell-ui-pin-tag'
 import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
 import { useGetPrimarySkrDomain } from '@/features/wallet/data-access/use-get-primary-skr-domain'
 import { useHasSeekerGenesisToken } from '@/features/wallet/data-access/use-has-seeker-genesis-token'
@@ -59,25 +62,27 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
           key={receipt.intentId}
           receipt={receipt}
           assetName={receiptAsset?.name ?? receipt.assetId}
+          assetSymbol={receiptAsset?.symbol}
           attributed={Boolean(receiptAsset)}
           linkError={linkError}
+          onDone={done}
         >
-          <BuyButton onPress={done}>Done</BuyButton>
           {receipt.mode === 'demo' ? (
-            <BuyButton
-              secondary
+            <ShellUiAction
+              label="View Jar"
               onPress={() => {
                 flow.markReceiptSeen()
                 router.replace('/jar')
               }}
-            >
-              View Jar
-            </BuyButton>
+              primary={false}
+            />
           ) : null}
           {!messageProof ? (
-            <BuyButton secondary onPress={() => openSignature(receipt.signature, receipt.mode === 'demo')}>
-              View on Solana Explorer
-            </BuyButton>
+            <ShellUiAction
+              label="View on Solana Explorer"
+              onPress={() => openSignature(receipt.signature, receipt.mode === 'demo')}
+              primary={false}
+            />
           ) : null}
         </Receipt>
       </View>
@@ -300,16 +305,23 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
 function Receipt({
   receipt,
   assetName,
+  assetSymbol,
   attributed,
   linkError,
+  onDone,
   children,
 }: PropsWithChildren<{
   receipt: BuyReceipt
   assetName: string
+  assetSymbol?: string
   attributed: boolean
   linkError?: string
+  onDone(): void
 }>) {
   const demo = receipt.mode === 'demo'
+  const reduceMotion = useReducedMotion()
+  const pinGold = useCSSVariable('--moneta-gold') as string
+  const quantity = formatQuantity(receipt.quantityUi)
   const messageProof = receipt.proof?.kind === 'wallet-message'
   const owner = address(receipt.walletAddress)
   const { data: skrDomain } = useGetPrimarySkrDomain(owner)
@@ -329,21 +341,24 @@ function Receipt({
 
   return (
     <>
-      <ScrollView contentContainerClassName="gap-5 px-4 pb-7 pt-3">
+      <ScrollView className="flex-1" contentContainerClassName="gap-5 px-4 pb-7 pt-3">
         <View className="gap-2">
-          <Text className="text-muted" style={typography.label}>
-            {demo ? 'Simulated holding' : assetName}
+          <ShellUiPinTag
+            animate={!reduceMotion}
+            style={{ alignSelf: 'flex-start' }}
+            text={assetSymbol ?? (demo ? 'Demo' : assetName)}
+          />
+          <Text accessibilityRole="header" className="text-foreground" style={typography.title}>
+            {demo ? 'Simulated buy' : 'You now own'}
           </Text>
-          <Text className="text-foreground" style={[typography.hero, typography.amount]}>
-            {formatQuantity(receipt.quantityUi)}
+          <Text className="text-foreground" maxFontSizeMultiplier={1.6} style={[typography.hero, typography.amount]}>
+            {quantity}
           </Text>
           <Text className="text-foreground" style={typography.title}>
-            {demo ? `${assetName} added in Demo` : `${assetName} tokens received`}
+            {`${assetName} tokens`}
           </Text>
           <Text className="text-muted" style={[typography.body, typography.amount]}>
-            {demo
-              ? `Simulated $${formatCents(receipt.spentCents)} USDC.`
-              : `Spent ${formatCents(receipt.spentCents)} USDC.`}
+            {`${demo ? 'Simulated' : 'Spent'} ${formatUsd(receipt.spentCents / 100)} USDC`}
           </Text>
           {seekerVerified ? (
             <Text className="self-start rounded-md bg-default px-2 py-1 text-foreground" style={typography.label}>
@@ -351,15 +366,7 @@ function Receipt({
             </Text>
           ) : null}
         </View>
-        <Svg accessible={false} width="100%" height={2}>
-          <Defs>
-            <LinearGradient id="solana-receipt" x1="0%" y1="0%" x2="100%" y2="0%">
-              <Stop offset="0%" stopColor="#9945FF" />
-              <Stop offset="100%" stopColor="#14F195" />
-            </LinearGradient>
-          </Defs>
-          <Rect width="100%" height={2} fill="url(#solana-receipt)" />
-        </Svg>
+        <View accessible={false} style={{ backgroundColor: pinGold, height: 2 }} />
         <View>
           {!demo ? (
             <BuyRow
@@ -395,9 +402,7 @@ function Receipt({
         {children}
         {seekerVerified ? (
           <>
-            <BuyButton secondary onPress={() => void shareReceipt()}>
-              Share receipt
-            </BuyButton>
+            <ShellUiAction label="Share receipt" onPress={() => void shareReceipt()} primary={false} />
             {shareError ? (
               <Text accessibilityLiveRegion="polite" className="text-foreground" style={typography.body}>
                 {shareError}
@@ -405,6 +410,7 @@ function Receipt({
             ) : null}
           </>
         ) : null}
+        <ShellUiAction label="Done" onPress={onDone} />
       </View>
     </>
   )

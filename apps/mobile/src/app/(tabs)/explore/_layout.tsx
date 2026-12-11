@@ -1,9 +1,8 @@
 import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import { Link, Stack } from 'expo-router'
-import { Pressable, Text, View } from 'react-native'
+import { Pressable } from 'react-native'
 
 import { useTheme } from '@/features/shell/data-access/use-theme'
-import { typography } from '@/theme/typography'
 
 /**
  * The Explore stack: the list plus one detail route. The native header keeps the platform back
@@ -36,13 +35,6 @@ export default function ExploreLayout() {
         name="[assetId]"
         options={{
           headerBackTitle: 'Explore',
-          headerTitle: () => (
-            <View className="flex-row items-center gap-2">
-              <Text className="text-foreground" style={typography.title}>
-                Asset
-              </Text>
-            </View>
-          ),
           title: 'Asset',
         }}
       />

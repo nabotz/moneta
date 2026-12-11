@@ -5,6 +5,20 @@
 /** The contract's chart point: unix ms and a price. Kept structural for tests. */
 type Point = { t: number; p: number }
 
+export function chartWithQuote(
+  points: readonly Point[],
+  quote: { price: number; updatedAt: string } | null,
+): readonly Point[] {
+  if (!quote || !Number.isFinite(quote.price) || quote.price <= 0 || points.length < 2) return points
+
+  const sorted = [...points].sort((a, b) => a.t - b.t)
+  const latest = sorted[sorted.length - 1]
+  const quotedAt = Date.parse(quote.updatedAt)
+  // A cached quote can predate the last chart sample. Put the displayed price at the right edge.
+  const t = Number.isFinite(quotedAt) ? Math.max(latest.t, quotedAt) : latest.t
+  return [...sorted, { t, p: quote.price }]
+}
+
 export interface ChartGeometry {
   points: { x: number; y: number }[]
   label: string
@@ -26,14 +40,15 @@ export function chartGeometry(points: readonly Point[], width: number, height: n
   const maxP = Math.max(...prices)
   const spanT = lastT - firstT
   const spanP = maxP - minP
-  // Inset by 2 px so the 2 px stroke and the gold end dot never clip against the viewBox edge.
-  const pad = 2
-  const innerHeight = Math.max(1, height - pad * 2)
+  // Leave space for the end dot at both price extremes and the right edge.
+  const pad = Math.min(3, width / 2, height / 2)
+  const innerHeight = height - pad * 2
+  const innerWidth = width - pad * 2
 
   return {
     label: `${formatPrice(minP)} to ${formatPrice(maxP)}`,
     points: usable.map((point) => ({
-      x: spanT === 0 ? width / 2 : ((point.t - firstT) / spanT) * width,
+      x: spanT === 0 ? width / 2 : pad + ((point.t - firstT) / spanT) * innerWidth,
       y: spanP === 0 ? height / 2 : pad + (1 - (point.p - minP) / spanP) * innerHeight,
     })),
   }

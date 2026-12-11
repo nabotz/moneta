@@ -12,3 +12,5 @@ The result keeps tags in the fixed photo slots defined by contract v1. The tag p
 - Vitest passed 24 files and 330 tests. Mobile typecheck, Expo lint and changed-file formatting passed.
 
 The preview and the sample photo are the focal points. The scrim keeps controls readable over the camera, and the result uses gold for the scan tags. The measured shutter target was 72 dp. The final receipt still needs its v3 treatment to remove the legacy receipt gradient. Native haptics need an approved Android build and a device check.
+
+The Jar and receipt pass moved the pin animation into the shared shell component. The saved-photo fallback still exposes the Apple pin, photo credit and Demo review on the T1 dev client. [Shared pin](v3-shared-pin.png)

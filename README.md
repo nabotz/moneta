@@ -52,12 +52,24 @@ The [T9 live judge path](docs/evidence/T9/README.md) records the earlier live An
 ## What Moneta does
 
 - **Scan.** The camera, the photo picker or a bundled sample photo becomes a list of listed companies. Each company gets a tag on the photo, a plain sentence about the visible evidence, and a live token price. When nothing in the catalog matches, the screen says so and shows a themed fallback instead of inventing a company.
-- **Explore.** 1,092 tokenized stocks, ETFs and commodities with a Stocks, ETFs and Gold tab, search by name or ticker, and a buyability label on every row. Asset detail has a 1W, 1M and 1Y chart, "Why it moved" sourced from CoinGecko insights, "About this token" with issuer, token program, decimals, mint, DEX liquidity, holder count and freeze or pause authority, and a fund overview for ETFs.
+- **Explore.** 1,092 tokenized stocks, ETFs and commodities with a Stocks, ETFs and Gold tab, search by name or ticker, and clear labels for unavailable purchases. Asset detail has a 1W, 1M and 1Y chart, "Why it moved" when CoinGecko insights are available, "About this token" with issuer, token program, decimals, mint, DEX liquidity, holder count and freeze or pause authority, and a fund overview for ETFs.
 - **Buy.** A $5 default review with the token price, the amount, and a high price impact warning. Demo signs a wallet message. Mainnet builds a Jupiter swap, checks it locally, and signs once through Mobile Wallet Adapter.
 - **Jar.** One weekly amount from $1, a mix of companies, a most-underweight next save, one optional local reminder, a weekly recap of how each holding moved, and holdings that reconcile against confirmed receipts.
 - **Seeker specifics.** See your `.skr` name and the Seeker verified badge on the Jar, receipt and wallet card. A verified Genesis wallet can share a confirmed receipt using Android's share sheet.
 
 Not financial advice. Tokenized stocks are permissioned assets: the issuer can usually freeze transfers or change supply, and Moneta says so on the asset screen.
+
+## Interaction design
+
+| Principle | How Moneta applies it |
+| --- | --- |
+| Fitts's law | Explore segments are at least 48 dp tall. Scan review and purchase confirmation place the primary action near the bottom. |
+| Hick's law | Jar setup asks for the company mix before the weekly amount and day. |
+| Recognition over recall | Company tickers appear on the photo. Explore shows market logos when available and ticker initials otherwise. |
+| Visibility of system status | The offline banner gives the price load time and a retry action while cached assets stay visible. |
+| Plain language and minimalism | Prices and signed changes sit together. Errors give a recovery action and empty insights stay out of the way. |
+| Familiar controls and feedback | Scan opens on the camera, Android supplies the navigation, and primary buttons and segments respond with press feedback and haptics. |
+| Accessible controls | Signed values and selection marks carry meaning alongside color. Text follows system size and motion respects Reduce Motion. |
 
 ## How CoinGecko API is used
 
