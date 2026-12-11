@@ -31,11 +31,12 @@ describe('asset logo delivery', () => {
     expect(logoPathFor('https://coin-images.coingecko.com/coins/images/123/large/apple.svg')).toBeUndefined();
 
     const fetchImpl = vi.fn(async () => new Response('image', { headers: { 'content-type': 'image/png' } }));
-    const app = createApp({ rateLimit: false, fetchImpl });
+    const app = createApp({ fetchImpl, env: { ENVIRONMENT: 'production' } });
     const result = await app.request(logoPath);
     expect(result.status).toBe(200);
     expect(result.headers.get('content-type')).toBe('image/png');
     expect(result.headers.get('cache-control')).toContain('max-age');
     expect(fetchImpl).toHaveBeenCalledWith(cdnImage, expect.objectContaining({ redirect: 'error' }));
+    expect((await app.request('/catalog')).status).toBe(503);
   });
 });

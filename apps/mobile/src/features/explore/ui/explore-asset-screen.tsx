@@ -1,5 +1,5 @@
 import type { AssetDetail, CatalogItem, ChartRange, EtfProfile } from '@moneta/shared'
-import { useRouter } from 'expo-router'
+import { Stack, useRouter } from 'expo-router'
 import { Button } from 'heroui-native/button'
 import { useMemo, useState } from 'react'
 import { Pressable, RefreshControl, ScrollView, Text, View } from 'react-native'
@@ -111,10 +111,12 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
   const symbol = detail.data?.data.symbol ?? header?.symbol ?? assetId
   const state = header ? buyableState({ ...header, quote }) : 'no-listing'
   const canBuy = state === 'buyable'
-  const rangeChange = detail.data ? chartChange(detail.data.data.chart.points) : undefined
+  const chart = detail.data?.data.chart
+  const rangeChange = chart && (!quote || chart.range !== '7d') ? chartChange(chart.points) : undefined
 
   return (
     <View className="flex-1 bg-background">
+      <Stack.Screen options={{ title: symbol }} />
       <ScrollView
         contentContainerClassName="gap-6 px-4 pb-10 pt-3"
         refreshControl={

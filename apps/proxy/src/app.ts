@@ -42,6 +42,7 @@ export function createApp(options: AppOptions = {}) {
   const app = new Hono<{ Bindings: Env; Variables: Variables }>();
 
   app.use('*', cors({ origin: '*', allowHeaders: ['content-type', INSTALL_ID_HEADER], maxAge: 86400 }));
+  app.get('/logos/:imageId/:size/:file', (c) => logoRoute(c, options.fetchImpl ?? fetch));
 
   app.get('/.well-known/assetlinks.json', (c) => {
     const fingerprint = (c.env?.ANDROID_RELEASE_CERT_SHA256 ?? options.env?.ANDROID_RELEASE_CERT_SHA256)?.trim();
@@ -129,7 +130,6 @@ export function createApp(options: AppOptions = {}) {
 
   app.get('/catalog', (c) => catalogRoute(c, c.var.services));
   app.get('/assets/:id', (c) => assetRoute(c, c.var.services));
-  app.get('/logos/:imageId/:size/:file', (c) => logoRoute(c, options.fetchImpl ?? fetch));
   app.get('/etf/:id', (c) => etfRoute(c, c.var.services));
   app.get('/wallet/:address', (c) => walletRoute(c, c.var.services));
   app.get('/recap/:address', (c) => recapRoute(c, c.var.services));

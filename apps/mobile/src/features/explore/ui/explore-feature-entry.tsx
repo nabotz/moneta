@@ -17,7 +17,7 @@ import {
   filterCatalog,
   type ExploreFilter,
 } from '@/features/explore/util/catalog-filter'
-import { describeError, formatMoney, formatPercentChange } from '@/features/explore/util/format'
+import { describeError, formatMoney } from '@/features/explore/util/format'
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
 import { ShellUiSegmentedControl } from '@/features/shell/ui/shell-ui-segmented-control'
@@ -25,7 +25,7 @@ import { typography } from '@/theme/typography'
 
 export function ExploreFeatureEntry() {
   const router = useRouter()
-  const { mutedColor } = useTheme()
+  const { foregroundColor, mutedColor } = useTheme()
   const [filter, setFilter] = useState<ExploreFilter>('stocks')
   const [query, setQuery] = useState('')
   const { data, dataUpdatedAt, error, isError, isPending, isRefetching, refetch } = useExploreCatalog()
@@ -169,7 +169,7 @@ export function ExploreFeatureEntry() {
           }
           renderItem={({ item }) => (
             <ExploreRow
-              dimmed={offline}
+              cachedTone={offline ? foregroundColor : undefined}
               item={item}
               onPress={() => router.push({ pathname: '/explore/[assetId]', params: { assetId: item.id } })}
             />
@@ -181,15 +181,15 @@ export function ExploreFeatureEntry() {
   )
 }
 
-function ExploreRow({ item, onPress, dimmed }: { item: CatalogItem; onPress: () => void; dimmed: boolean }) {
+function ExploreRow({ item, onPress, cachedTone }: { item: CatalogItem; onPress: () => void; cachedTone?: string }) {
   const { quote } = item
   const state = buyableState(item)
   const availability = buyabilityLabelForState(state)
   const price = quote && quote.price > 0 ? formatMoney(quote.price, quote.currency) : 'Price unavailable'
   const change = Number((quote?.change7d ?? 0).toFixed(1))
-  const changeLabel = !quote
-    ? undefined
-    : `${change > 0 ? '+' : change < 0 ? '−' : ''}${formatPercentChange(change, 1)}`
+  const changeLabel = !quote ? undefined : `${change > 0 ? '+' : change < 0 ? '−' : ''}${Math.abs(change).toFixed(1)}%`
+
+  const cachedText = cachedTone ? { color: cachedTone } : undefined
 
   return (
     <Pressable
@@ -205,28 +205,28 @@ function ExploreRow({ item, onPress, dimmed }: { item: CatalogItem; onPress: () 
         .join(', ')}
       accessibilityRole="button"
       className="min-h-12 flex-row items-center gap-3 p-2 active:bg-default"
-      style={{ borderRadius: 14 }}
+      style={{ borderRadius: 14, opacity: cachedTone ? 0.6 : 1 }}
       onPress={onPress}
     >
-      <ExploreUiCompanyMark dimmed={dimmed} logoPath={item.logoPath} symbol={item.symbol} />
+      <ExploreUiCompanyMark logoPath={item.logoPath} symbol={item.symbol} />
       <View className="flex-1 border-b border-border pb-2">
         <View className="flex-row flex-wrap items-baseline justify-between gap-x-3">
           <View className="min-w-24 flex-1 gap-0.5">
-            <Text className="text-foreground" style={typography.strong}>
+            <Text className="text-foreground" style={[typography.strong, cachedText]}>
               {item.name}
             </Text>
-            <Text className="text-muted" style={typography.caption}>
+            <Text className="text-muted" style={[typography.caption, cachedText]}>
               {item.symbol}
             </Text>
           </View>
           <View className="shrink gap-0.5" style={{ alignItems: 'flex-end' }}>
-            <Text className="text-right text-foreground" style={[typography.strong, typography.amount]}>
+            <Text className="text-right text-foreground" style={[typography.strong, typography.amount, cachedText]}>
               {price}
             </Text>
             {changeLabel ? (
               <Text
                 className={change > 0 ? 'text-moneta-up' : change < 0 ? 'text-moneta-down' : 'text-muted'}
-                style={[typography.caption, typography.amount]}
+                style={[typography.caption, typography.amount, cachedText]}
               >
                 {changeLabel}
               </Text>
@@ -234,12 +234,12 @@ function ExploreRow({ item, onPress, dimmed }: { item: CatalogItem; onPress: () 
           </View>
         </View>
         {state !== 'buyable' ? (
-          <Text className="pt-1 text-muted" style={typography.caption}>
+          <Text className="pt-1 text-muted" style={[typography.caption, cachedText]}>
             {availability}
           </Text>
         ) : null}
         {item.leveraged ? (
-          <Text className="pt-1 text-muted" style={typography.caption}>
+          <Text className="pt-1 text-muted" style={[typography.caption, cachedText]}>
             Leveraged fund
           </Text>
         ) : null}

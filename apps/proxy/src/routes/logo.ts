@@ -21,6 +21,11 @@ export async function logoRoute(c: Context, fetchLogo: typeof fetch): Promise<Re
   if (!AssetLogoPath.safeParse(path).success) {
     throw new HttpError(404, 'not_found', 'This asset logo is unavailable.');
   }
+  const edgeCache = typeof caches === 'undefined' ? undefined : caches.default;
+  const key = new Request(new URL(path, c.req.url));
+  const cached = await edgeCache?.match(key).catch(() => undefined);
+  if (cached) return cached;
+
   const upstream = await fetchLogo(CDN_ORIGIN + CDN_PREFIX + path.slice(LOCAL_PREFIX.length), {
     redirect: 'error',
     signal: AbortSignal.timeout(3500),
@@ -33,11 +38,13 @@ export async function logoRoute(c: Context, fetchLogo: typeof fetch): Promise<Re
   if (image.byteLength === 0 || image.byteLength > MAX_LOGO_BYTES) {
     throw new HttpError(404, 'not_found', 'This asset logo is unavailable.');
   }
-  return new Response(image, {
+  const response = new Response(image, {
     headers: {
       'cache-control': 'public, max-age=604800',
       'content-type': type,
       'x-content-type-options': 'nosniff',
     },
   });
+  if (edgeCache) await edgeCache.put(key, response.clone()).catch(() => undefined);
+  return response;
 }

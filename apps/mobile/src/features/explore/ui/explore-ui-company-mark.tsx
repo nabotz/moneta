@@ -8,12 +8,10 @@ export function ExploreUiCompanyMark({
   logoPath,
   symbol,
   size = 38,
-  dimmed = false,
 }: {
   logoPath?: string
   symbol: string
   size?: number
-  dimmed?: boolean
 }) {
   const uri = assetLogoUri(logoPath)
   const [failed, setFailed] = useState<string>()
@@ -22,7 +20,7 @@ export function ExploreUiCompanyMark({
     <View
       accessible={false}
       className="shrink-0 items-center justify-center overflow-hidden bg-default"
-      style={{ width: size, height: size, borderRadius: size / 2, opacity: dimmed ? 0.6 : 1 }}
+      style={{ width: size, height: size, borderRadius: size / 2 }}
     >
       {uri && uri !== failed ? (
         <Image
@@ -33,8 +31,14 @@ export function ExploreUiCompanyMark({
           style={StyleSheet.absoluteFill}
         />
       ) : (
-        <Text className="text-foreground" maxFontSizeMultiplier={1.6} style={typography.label}>
-          {symbol.slice(0, 2).toUpperCase()}
+        <Text
+          adjustsFontSizeToFit
+          className="text-foreground"
+          minimumFontScale={0.65}
+          numberOfLines={1}
+          style={typography.label}
+        >
+          {symbol.slice(0, 3).toUpperCase()}
         </Text>
       )}
     </View>
