@@ -33,4 +33,6 @@ Pulling down to refresh triggered a simulated catalog transport error. Automatic
 
 This change adds no dependencies and requires no contract change. APK build, signing, live Scan and logo Worker deployment remain gated.
 
-The earlier [startup capture](home-dark.png) records the layout at `1619f91` before the owner requested a slimmer screen.
+## Earlier layout at `1619f91`
+
+These captures show the layout before the owner requested a slimmer screen. [Startup](home-dark.png), [scrolled list](home-list.png), [search](home-search.png), [offline](home-offline.png), [200% text](home-200-percent.png), [200% list](home-200-percent-list.png).
