@@ -28,6 +28,12 @@ Use these lines with the corresponding screen captures.
 
 Label the bundled Scan result as a saved example when using it. Capture a live result or a Mainnet purchase only after owner approval.
 
+## Pitch close
+
+?Our icon is the eye from Juno's peacock, with a gold ring that recalls the coins made near her temple. Moneta brings those two ideas together. Own what you see.?
+
+[Ovid, Book 1](https://ovid.lib.virginia.edu/book1.html), [British Museum](https://artsandculture.google.com/asset/silver-denarius-showing-juno-moneta/hgHWq91k6IPIug)
+
 ## Scope rules from now on
 - **Must work flawlessly:** the judge path, MWA connect + sign, scan with the sample photo, buy (Demo mode and a real mainnet buy), the Jar, attribution, and the README quickstart.
 - **Cut first if behind:** the custom basket in T8, the recap, settings extras, and every second variant of a screen.

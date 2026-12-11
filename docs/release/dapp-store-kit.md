@@ -60,8 +60,8 @@ The Long Tail Seeker track adds rules the store review does not cover, in [the t
 | App name                     | **Moneta**, 6 characters, under the 25 limit                                                                                                          | `app.json` `expo.name`                                                      |
 | Package name                 | `app.moneta.own`                                                                                                                                      | `app.json` `expo.android.package`                                           |
 | Version                      | `versionName "0.0.0"`, `versionCode 1` in the generated project; `package.json` version `0.0.0`                                                       | This should be raised before the first store release                        |
-| Icon source                  | 1024 x 1024 RGBA PNG, but with a small alpha range (237 to 255) rather than full opacity, which is not the "flat background color" the store asks for | `apps/mobile/assets/images/icon.png`                                        |
-| Adaptive icon set            | Background 512 x 512, foreground 512 x 512, monochrome 432 x 432                                                                                      | `apps/mobile/assets/images/android-icon-*.png`                              |
+| Store listing icon | Argus eye, 512 x 512 RGB PNG on opaque peacock blue | [Moneta icon](assets/moneta-icon-512.png) |
+| Android launcher icons | 1024 x 1024 opaque legacy icon, 1024 x 1024 transparent foreground and monochrome layers, and a solid peacock-blue adaptive background | [Android assets](../../apps/mobile/assets/images) |
 | Short description candidates | "Own what you see." 17 chars, "Point, see the company, save weekly." 36 chars, "Scan things. Own the companies behind them." 43 chars, all under 50   | below                                                                       |
 | Long description draft       | Yes                                                                                                                                                   | below                                                                       |
 | Privacy policy text          | Drafted and updated for the live two-provider scan, needs hosting and a contact email. The page itself is unpublished                                 | [privacy-policy.md](privacy-policy.md)                                      |
@@ -74,7 +74,7 @@ The Long Tail Seeker track adds rules the store review does not cover, in [the t
 
 ### Realistic gaps, stated plainly
 
-1. **The icon does not meet the requirement as it stands.** The 1024 px source has partial alpha (min 237), and the requirement is a 512 x 512 icon with a flat background color and no transparency. The adaptive background and foreground images exist, but a store listing icon is a single flat PNG. Fix by exporting a 512 x 512 icon flattened onto the brand background color `#E6F4FE` (the adaptive icon background in `app.json`) or the splash blue `#208AEF`. This is a design-owned change, not a code change.
+1. **The Argus icon is ready for the listing.** The 512 px PNG is opaque. Launcher masking, Android themed icons and both splash variants are on the signed APK verification list. [Branding evidence](../evidence/T12/branding/README.md)
 2. **Release screenshots are ready.** Six 9:16 captures cover the saved scan, Demo review, receipt, Jar, Explore and QQQ. Add live-scan or Genesis captures after those device checks if they improve the listing.
 3. **No terms of service page.** The portal checks two separate HTTPS URLs. A short terms page is needed even with no accounts.
 4. **No publisher website.** The most common rejection reason is an unreachable or irrelevant website, so this is not optional.
@@ -171,7 +171,7 @@ Ordered the way the portal asks for it.
 - [ ] Terms of service page live on its own HTTPS URL
 - [ ] Privacy policy page live on its own HTTPS URL, contact email filled in, and it names both scan providers
 - [ ] In-app scan notice matches the hosted policy wording
-- [ ] Icon exported at 512 x 512 with a flat background, no transparency
+- [x] Icon exported at 512 x 512 with a flat background and full opacity
 - [ ] Banner exported at 1200 x 600
 - [ ] Four to eight screenshots, all the same aspect ratio, first one 9:16 or 16:9
 - [ ] Signed release APK, `arm64-v8a` present, under 2 GB, verifies with `apksigner`

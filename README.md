@@ -59,6 +59,10 @@ The [T9 live judge path](docs/evidence/T9/README.md) records the earlier live An
 
 Not financial advice. Tokenized stocks are permissioned assets: the issuer can usually freeze transfers or change supply, and Moneta says so on the asset screen.
 
+## The Argus eye
+
+In Book 1 of Ovid's *Metamorphoses*, Juno sets Argus's hundred eyes in the tail of her peacock. One of those eyes became Moneta's icon, with a gold ring that evokes a coin. Rome's mint stood by the temple of Juno Moneta. The English words ?money? and ?mint? trace back to her name. [Ovid, Book 1](https://ovid.lib.virginia.edu/book1.html), [British Museum](https://artsandculture.google.com/asset/silver-denarius-showing-juno-moneta/hgHWq91k6IPIug)
+
 ## Interaction design
 
 | Principle | How Moneta applies it |

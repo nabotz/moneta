@@ -2,8 +2,9 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import type { AppIdentity } from '@wallet-ui/react-native-kit'
 import { MobileWalletProvider } from '@wallet-ui/react-native-kit'
 import { HeroUINativeProvider } from 'heroui-native/provider'
-import { View } from 'react-native'
+import { Platform, View } from 'react-native'
 import { GestureHandlerRootView } from 'react-native-gesture-handler'
+import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import type { PropsWithChildren, ReactNode } from 'react'
 
 import { getInstallId } from '@/features/api/data-access/install-id'
@@ -32,12 +33,27 @@ export function AppProviders({ children }: { children: ReactNode }) {
 
 function AppWalletProviders({ children }: PropsWithChildren) {
   const { cluster } = useAppCluster()
+  const { bottom } = useSafeAreaInsets()
 
   return (
     <MobileWalletProvider cluster={cluster} identity={identity}>
       <View className="flex-1 bg-background">
         {children}
         <ShellUiThemeStatusBar />
+        {Platform.OS === 'android' && bottom > 0 ? (
+          <View
+            accessible={false}
+            pointerEvents="none"
+            style={{
+              position: 'absolute',
+              bottom: 0,
+              left: 0,
+              right: 0,
+              height: bottom,
+              backgroundColor: '#0a0a0b',
+            }}
+          />
+        ) : null}
       </View>
     </MobileWalletProvider>
   )
