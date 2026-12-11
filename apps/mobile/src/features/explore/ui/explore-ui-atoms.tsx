@@ -1,7 +1,7 @@
 import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import { Button } from 'heroui-native/button'
 import type { PropsWithChildren, ReactNode } from 'react'
-import { Pressable, Text, View } from 'react-native'
+import { Keyboard, Pressable, Text, View } from 'react-native'
 
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { typography } from '@/theme/typography'
@@ -57,7 +57,9 @@ export function ExploreUiWeightBar({ fraction, label }: { fraction: number; labe
   )
 }
 
-/** Underline tabs in the v2 style: 2 px ink rule under the active item, no pill backgrounds. */
+// Match the inner padding so the first label stays aligned with the section.
+const TAB_TARGET_PADDING = 12
+
 export function ExploreUiUnderlineTabs<T extends string>({
   active,
   onChange,
@@ -68,27 +70,30 @@ export function ExploreUiUnderlineTabs<T extends string>({
   options: readonly { id: T; label: string }[]
 }) {
   return (
-    <View accessibilityRole="tablist" className="flex-row gap-6 border-b border-border">
-      {options.map((option) => {
-        const isActive = option.id === active
-        return (
-          <Pressable
-            key={option.id}
-            accessibilityRole="tab"
-            accessibilityState={{ selected: isActive }}
-            className="min-h-11 justify-center"
-            onPress={() => onChange(option.id)}
-          >
-            <Text
-              className={isActive ? 'text-foreground' : 'text-muted'}
-              style={isActive ? typography.label : typography.body}
+    <View className="border-b border-border">
+      <View accessibilityRole="tablist" className="flex-row" style={{ marginLeft: -TAB_TARGET_PADDING }}>
+        {options.map((option) => {
+          const isActive = option.id === active
+          return (
+            <Pressable
+              key={option.id}
+              accessibilityLabel={option.label}
+              accessibilityRole="tab"
+              accessibilityState={{ selected: isActive }}
+              className="min-h-12 justify-center px-3"
+              onPress={() => {
+                if (!isActive) onChange(option.id)
+                Keyboard.dismiss()
+              }}
             >
-              {option.label}
-            </Text>
-            <View className={isActive ? 'mt-1 h-0.5 rounded-xs bg-foreground' : 'mt-1 h-0.5'} />
-          </Pressable>
-        )
-      })}
+              <Text className={isActive ? 'text-foreground' : 'text-muted'} style={typography.label}>
+                {option.label}
+              </Text>
+              <View className={isActive ? 'mt-1 h-0.5 rounded-xs bg-foreground' : 'mt-1 h-0.5'} />
+            </Pressable>
+          )
+        })}
+      </View>
     </View>
   )
 }

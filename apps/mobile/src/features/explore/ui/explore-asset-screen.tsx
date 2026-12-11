@@ -30,6 +30,7 @@ import {
   formatPercentChange,
   formatSourceAge,
 } from '@/features/explore/util/format'
+import { sourcedInsights } from '@/features/explore/util/insights'
 import { ExploreUiChart } from '@/features/explore/ui/explore-ui-chart'
 import {
   ExploreUiChange,
@@ -75,6 +76,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
   const holdings = useMemo(() => (profile ? sortedHoldings(profile, catalog.index) : []), [catalog.index, profile])
   const sectors = useMemo(() => (profile ? sortedSectors(profile) : []), [profile])
   const facts = useMemo(() => (profile ? fundFacts(profile) : undefined), [profile])
+  const insights = useMemo(() => sourcedInsights(detail.data?.data.whyItMoved), [detail.data])
 
   if (catalog.isPending) {
     return (
@@ -195,35 +197,28 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
           ) : null}
         </View>
 
-        {detail.data?.data.whyItMoved.length ? (
+        {insights.length ? (
           <View className="gap-3 border-t border-border pt-4">
             <Text className="text-foreground" style={typography.title}>
               Why it moved
             </Text>
-            {detail.data.data.whyItMoved.map((insight) => (
+            {insights.map((insight) => (
               <View key={`${insight.title}-${insight.postedAt}`} className="gap-1">
                 <Text className="text-foreground" style={typography.strong}>
                   {insight.title}
                 </Text>
-                <Text className="text-muted" style={typography.body}>
-                  {insight.summary}
-                </Text>
+                {insight.summary ? (
+                  <Text className="text-muted" style={typography.body}>
+                    {insight.summary}
+                  </Text>
+                ) : null}
                 <Text className="text-muted" style={typography.caption}>
                   {formatSourceAge(insight.postedAt)}
                 </Text>
               </View>
             ))}
           </View>
-        ) : (
-          <View className="gap-2 border-t border-border pt-4">
-            <Text className="text-foreground" style={typography.title}>
-              Why it moved
-            </Text>
-            <Text className="text-muted" style={typography.body}>
-              No sourced explanation is available for this asset right now.
-            </Text>
-          </View>
-        )}
+        ) : null}
 
         {isEtf ? (
           <EtfSection

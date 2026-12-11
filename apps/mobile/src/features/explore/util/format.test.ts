@@ -106,8 +106,15 @@ describe('percent and money formatting', () => {
     expect(describeError(new TypeError('Network request failed')).message).toBe(
       'Moneta cannot reach the network. Check your connection and try again.',
     )
-    expect(describeError(new Error('Upstream timeout')).message).toBe('Upstream timeout')
+    // A timeout is a connection problem with its own advice, not raw upstream text.
+    expect(describeError(new Error('Upstream timeout')).message).toBe(
+      'Moneta waited too long for an answer. Check your connection and try again.',
+    )
+    expect(describeError(new Error('This asset is not in the catalog.')).message).toBe(
+      'Moneta could not load this data. Try again.',
+    )
     expect(describeError('a string').canRetry).toBe(true)
+    expect(describeError(undefined).message).toBe('Moneta could not load this data. Try again.')
   })
 })
 

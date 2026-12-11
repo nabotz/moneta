@@ -1,7 +1,7 @@
 import type { CatalogItem } from '@moneta/shared'
 import { useRouter } from 'expo-router'
 import { SearchField } from 'heroui-native/search-field'
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { FlatList, Pressable, RefreshControl, Text, View } from 'react-native'
 
 import { isMockApi } from '@/features/api/data-access/moneta-api'
@@ -25,9 +25,14 @@ export function ExploreFeatureEntry() {
   const [query, setQuery] = useState('')
   const { data, error, isError, isPending, isRefetching, refetch } = useExploreCatalog()
   const refresh = useExploreRefresh()
+  const listRef = useRef<FlatList<CatalogItem>>(null)
 
   const rows = useMemo(() => filterCatalog(data?.data ?? [], { filter, query }), [data, filter, query])
   const isFiltered = query.trim().length > 0
+
+  useEffect(() => {
+    listRef.current?.scrollToOffset({ animated: false, offset: 0 })
+  }, [filter])
 
   return (
     <View className="flex-1 bg-background">
@@ -61,6 +66,7 @@ export function ExploreFeatureEntry() {
 
       {data ? (
         <FlatList
+          ref={listRef}
           ListEmptyComponent={
             isFiltered ? (
               <View className="py-2">
@@ -93,6 +99,7 @@ export function ExploreFeatureEntry() {
           }
           contentContainerClassName="px-4 pb-8"
           data={rows}
+          className="flex-1"
           initialNumToRender={12}
           keyExtractor={(item) => item.id}
           keyboardShouldPersistTaps="handled"

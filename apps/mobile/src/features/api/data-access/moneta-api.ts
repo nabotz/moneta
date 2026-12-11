@@ -15,21 +15,13 @@ import {
 } from '@moneta/shared'
 import { responses } from '@moneta/shared/fixtures'
 
+import { MonetaApiError } from '../util/moneta-api-error'
 import { getInstallId } from './install-id'
+
+export { MonetaApiError } from '../util/moneta-api-error'
 
 const baseUrl = process.env.EXPO_PUBLIC_PROXY_URL?.trim().replace(/\/+$/, '')
 export const isMockApi = !baseUrl
-
-export class MonetaApiError extends Error {
-  constructor(
-    message: string,
-    readonly retryable: boolean,
-    readonly status?: number,
-  ) {
-    super(message)
-    this.name = 'MonetaApiError'
-  }
-}
 
 type ResponseSchema<T> = { safeParse(value: unknown): { success: true; data: T } | { success: false } }
 type Params = Record<string, string | undefined>

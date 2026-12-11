@@ -6,10 +6,13 @@ import { Card } from 'heroui-native/card'
 import { Input } from 'heroui-native/input'
 import { Text, View } from 'react-native'
 
+import { presentError } from '@/features/api/util/present-error'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
 import { AppClusterSwitcher } from '@/features/core/ui/app-cluster-switcher'
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
+
+const CLUSTER_URL_REQUIRED = 'At least one cluster must have an RPC URL.'
 
 export function SettingsFeatureCluster() {
   const { cluster, clusters, resetClusters, updateClusterUrl } = useAppCluster()
@@ -76,7 +79,11 @@ export function SettingsFeatureCluster() {
                   })
                   setStatus(`${selectedCluster.label} URL updated.`)
                 } catch (error) {
-                  setStatus(error instanceof Error ? error.message : 'Unable to update cluster URL.')
+                  setStatus(
+                    error instanceof Error && error.message === CLUSTER_URL_REQUIRED
+                      ? CLUSTER_URL_REQUIRED
+                      : presentError(error, 'Moneta could not save this URL. Try again.').message,
+                  )
                 }
               }}
             >

@@ -4,6 +4,7 @@
  * Funds and quotes express weights as fractions (0.0018 = 0.18%). Users read percentages, so every
  * conversion happens here with one rounding rule instead of being re-invented per screen.
  */
+import { presentError } from '../../api/util/present-error'
 
 const moneyFormatters = new Map<string, Intl.NumberFormat>()
 
@@ -85,21 +86,12 @@ export function formatSourceAge(iso: string, now: number = Date.now()) {
 }
 
 /**
- * Plain-English error text. The proxy hooks throw `MonetaApiError` for contract and HTTP failures
- * and the platform fetch error for a dead connection, so both are recognised without importing them.
+ * Plain-English error text for every Explore surface. The classification lives in
+ * `features/api/util/present-error` so Explore, the wallet tools and Settings agree; only the
+ * fallback sentence is Explore's own.
  */
 export function describeError(error: unknown): { message: string; canRetry: boolean } {
-  if (error instanceof TypeError || (error instanceof Error && /network request failed/i.test(error.message))) {
-    return { canRetry: true, message: 'Moneta cannot reach the network. Check your connection and try again.' }
-  }
-  if (error instanceof Error) {
-    const retryable = (error as Error & { retryable?: unknown }).retryable
-    return {
-      canRetry: typeof retryable === 'boolean' ? retryable : true,
-      message: error.message.trim() || 'Moneta could not load this data. Try again.',
-    }
-  }
-  return { canRetry: true, message: 'Moneta could not load this data. Try again.' }
+  return presentError(error, 'Moneta could not load this data. Try again.')
 }
 
 /** `"35.5"` → `3550` bps. Manual basket edits keep basis points as integers for the T7 handoff. */
