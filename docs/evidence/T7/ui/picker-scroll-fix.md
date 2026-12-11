@@ -1,6 +1,6 @@
 # T7 Jar company picker scroll fix
 
-Branch `nabotz/t7-jar-ui`, based on `62915a9`. Owner-reported pre-freeze bug 1: the company picker does not scroll on Android and hides later eligible assets.
+The source fix at `660ddab` on `nabotz/t7-phone-qa-picker` addresses the owner's report that the Android company picker hid later eligible assets.
 
 ## What the user sees
 
@@ -64,18 +64,10 @@ Vitest coverage added: full option set (no cap, last asset reachable), selection
 4. **Contrast and tap targets.** No colour or type change, so no contrast change. Rows keep their existing `Select.Item` padding; the trigger keeps `min-h` from the library and the 12 dp row padding puts each row above 44 dp.
 5. **Squint test.** The dropdown silhouette is unchanged at rest; it now stops above the bottom of the screen instead of running off it.
 
-## Decision for `docs/DECISIONS.md`
+## Android verification
 
-The coordinator owns that file, so this row is proposed here rather than appended on this branch:
+Pi used the existing T1 dev client on Android API 36 with the live Moneta catalog and reached DJT, the last of 52 eligible assets, in both 1080 × 2400 and 1080 × 1500 windows. The amount keyboard still consumed the first trigger tap in that candidate.
 
-| 11 Dec | The Jar company picker lists every buyable catalog asset and scrolls inside a window-bounded height instead of rendering a capped, unbounded list. The bug came from `slice(0, 40)` plus an unbounded popover list: 12 of the 52 buyable assets were unreachable and the rest overflowed the screen. [Fix evidence](evidence/T7/ui/picker-scroll-fix.md) | T7 picker worker |
+The integration follow-up lets the Jar scroll page pass the tap to the trigger. Opening the picker then dismisses the keyboard. The coordinator verified one tap from the open amount keyboard and selected DJT after scrolling to the bottom. Cancel restored the prior Jar state. [Picker after one tap](jar-picker-one-tap.png) · [Last rows](jar-picker-catalog-tail.png) · [DJT in the draft](jar-djt-draft.png)
 
-## Not done
-
-- **No Android screenshot or recording.** The coordinator's Pi QA worker owns the existing emulator, and this task forbids driving it concurrently, so there is no on-device baseline reproduction or after-fix capture from this branch. Acceptance of the fix needs one dev-client pass: open the editor, tap `Add a company`, scroll to the last row, add TSLA, confirm the mix keeps 100 percent semantics.
-- **No physical device or logcat.** Out of scope for this task.
-- **The `Add a company` trigger is not hidden when the mix is full.** Unchanged behaviour, and outside this bug.
-
-## Reproduction step for the owner-facing check
-
-The twelve assets that were unreachable are the last twelve in catalog order among the 52 buyable. Before the fix, none of them could appear in the picker; after it, all twelve appear and are reachable by scrolling the bounded list.
+The combined candidate passed 330 tests, mobile typecheck, Expo lint and changed-file formatting. A signed build and a repeat on the owner's phone remain pending.

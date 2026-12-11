@@ -35,7 +35,7 @@ export function JarFeatureEntry() {
   }, [activeWallet])
 
   return (
-    <ShellUiPage contentContainerClassName="py-4">
+    <ShellUiPage contentContainerClassName="py-4" keyboardShouldPersistTaps="handled">
       {account ? (
         <>
           <JarUiAccountHeading address={account.address} />

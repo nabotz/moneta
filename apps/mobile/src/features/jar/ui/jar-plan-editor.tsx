@@ -2,7 +2,7 @@ import { Button } from 'heroui-native/button'
 import { Input } from 'heroui-native/input'
 import { Select } from 'heroui-native/select'
 import { Switch } from 'heroui-native/switch'
-import { Pressable, ScrollView, Text, useWindowDimensions, View } from 'react-native'
+import { Keyboard, Pressable, ScrollView, Text, useWindowDimensions, View } from 'react-native'
 
 import { typography } from '@/theme/typography'
 
@@ -218,7 +218,7 @@ export function JarPlanEditor({
             }}
             value={undefined}
           >
-            <Select.Trigger className="w-full">
+            <Select.Trigger className="w-full" onPress={Keyboard.dismiss}>
               <Select.Value placeholder="Add a company" />
             </Select.Trigger>
             <Select.Portal>

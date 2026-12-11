@@ -57,9 +57,6 @@ export function ExploreUiWeightBar({ fraction, label }: { fraction: number; labe
   )
 }
 
-// Match the inner padding so the first label stays aligned with the section.
-const TAB_TARGET_PADDING = 12
-
 export function ExploreUiUnderlineTabs<T extends string>({
   active,
   onChange,
@@ -70,30 +67,33 @@ export function ExploreUiUnderlineTabs<T extends string>({
   options: readonly { id: T; label: string }[]
 }) {
   return (
-    <View className="border-b border-border">
-      <View accessibilityRole="tablist" className="flex-row" style={{ marginLeft: -TAB_TARGET_PADDING }}>
-        {options.map((option) => {
-          const isActive = option.id === active
-          return (
-            <Pressable
-              key={option.id}
-              accessibilityLabel={option.label}
-              accessibilityRole="tab"
-              accessibilityState={{ selected: isActive }}
-              className="min-h-12 justify-center px-3"
-              onPress={() => {
-                if (!isActive) onChange(option.id)
-                Keyboard.dismiss()
-              }}
-            >
-              <Text className={isActive ? 'text-foreground' : 'text-muted'} style={typography.label}>
+    <View accessibilityRole="tablist" className="flex-row border-b border-border">
+      {options.map((option) => {
+        const isActive = option.id === active
+        return (
+          <Pressable
+            key={option.id}
+            accessibilityLabel={option.label}
+            accessibilityRole="tab"
+            accessibilityState={{ selected: isActive }}
+            className="min-h-12 min-w-12 flex-1 items-center justify-center px-3"
+            onPress={() => {
+              if (!isActive) onChange(option.id)
+              Keyboard.dismiss()
+            }}
+          >
+            <View>
+              <Text
+                className={isActive ? 'text-center text-foreground' : 'text-center text-muted'}
+                style={typography.label}
+              >
                 {option.label}
               </Text>
               <View className={isActive ? 'mt-1 h-0.5 rounded-xs bg-foreground' : 'mt-1 h-0.5'} />
-            </Pressable>
-          )
-        })}
-      </View>
+            </View>
+          </Pressable>
+        )
+      })}
     </View>
   )
 }
