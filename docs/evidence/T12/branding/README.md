@@ -8,7 +8,7 @@ The owner selected concept J on 11 December. The launch mark uses the eye from J
 
 These are pre-build composites made from the production PNG layers with a circular mask. Android controls the actual mask and the themed icon colors. The checked-in generator uses Pillow. The [store icon](../../../release/assets/moneta-icon-512.png) is an opaque 512 x 512 PNG.
 
-The splash uses the transparent motif on `#0A0A0B` in both system appearances to match the app's first screen. Expo keeps its automatic appearance setting. Android uses a dark backdrop and light navigation controls, with navigation-bar contrast enforcement disabled on Android 10 and later. Check the launcher, cold splash and three-button and gesture navigation on the authorized APK.
+The splash uses the transparent motif on `#0A0A0B` in both system appearances to match the app's first screen. Expo keeps its automatic appearance setting. Android uses a dark backdrop and light navigation controls, with navigation-bar contrast enforcement disabled on Android 10 and later. The [signed APK verification](signed-d968452/README.md) covers the launcher mask, cold splash and Android navigation.
 
 For the Anti-slop pre-flight, the eye is the only focal element on the native splash. The mark has no text or gradients. The adaptive layer fits the 66 dp safe zone and the preview shows the layered mark at launcher size. The mobile and store icons have separate opacity requirements, and the SVG knockouts remain transparent in the adaptive layers.
 

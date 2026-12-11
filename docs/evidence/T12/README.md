@@ -61,3 +61,7 @@ Both identify as `app.moneta.own` version `0.0.0` (1). Their Hermes bundles shar
 On the separate QA emulator, a clean install of the replacement universal APK reached [Fake Wallet's successful identity check](replacement/universal-mwa-verified.png) in 13.70 seconds from the harness start. The bundled sample reached the production Worker and displayed the [daily scan limit](replacement/universal-sample-rate-limit.png) at 23.39 seconds. The [saved result](replacement/universal-sample-photo-results.png) displayed the bundled photo behind the AAPL tag. Live recognition and timed live photo-to-Jar verification remain open after quota reset at 07:00 WIB. The arm64-v8a APK passed packaging checks and awaits a physical-device run.
 
 Expo prebuild removed the first APK from the generated Android directory. The hashes and screenshots above retain its QA evidence. The replacement files are archived outside that directory.
+
+## Signed v3 universal APK, December 11
+
+Claude signed the owner-approved one-build candidate at `d968452`. The installed APK matched the archived SHA-256 and passed the separate API 36 release emulator's launcher mask, cold splash, three-button navigation and gesture checks. [Artifact and device evidence](branding/signed-d968452/README.md)
