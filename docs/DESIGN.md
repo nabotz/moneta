@@ -4,8 +4,10 @@
 
 ## Applying v3
 
+- Load Geist at weights 400, 500, 600 and 700 with `expo-font` from the licensed Google Fonts files under `apps/mobile/assets/fonts`. Use tabular figures for amounts and respect system font scaling.
 - Keep the approved dark palette. In light mode use `#087A3C` for gains, `#C6251A` for losses and `#A76D12` for pin gold graphics. Show signed percentage text and use a visible selection mark in segmented controls. Use a dark fill and white text for selected light-mode chips. De-emphasize cached images and surfaces while keeping prices and labels readable.
-- Start press feedback within 100 ms. Release fades and the success pin finish within 300 ms. Honor Reduce Motion by keeping color feedback and removing scale and travel. Apply haptics to the controls named in v3. The v3 camera scrim is the sole gradient after the receipt redesign.
+- Start press feedback within 100 ms. The general 300 ms cap in the v3 motion rules governs the success pin. Run its pop and gold ring together within that duration. Honor Reduce Motion by keeping color feedback and removing scale and travel. Apply haptics to the controls named in v3.
+- Use the Scan camera scrim as the sole v3 gradient. Use a solid pin-gold rule on the purchase confirmation and keep the receipt details and actions.
 - Use the existing labeled slots for tags on the Scan photo. The Scan contract supplies company matches without object positions. Keep the Demo confirmation explicitly simulated. Preserve unavailable-price and buyability states, sourced insights, CoinGecko attribution and leveraged-ETF warnings.
 - Use monograms when an asset has no image. The coordinator owns the optional catalog logo field and all CoinGecko requests go through the Moneta proxy.
 
@@ -15,10 +17,10 @@ Figma: https://www.figma.com/design/hAlmL1zZ1Ap1lbz4BjSCn8 — page **"v2 Design
 The editable Penpot copy is **Moneta — D1 Design System & Key Screens** in the **Moneta** project. The first page contains the six v2 boards.
 Every UI change is checked against `docs/ANTI_SLOP.md` before it's reported.
 
-## The one bold move
+### The one bold move
 The user's own photo is the interface. Results pin each listed company onto the object it belongs to (gold pin + ink ticker tag), then a plain list explains them. The only orchestrated motion in the app: tags appear one by one after the shot. Everything else stays quiet and native.
 
-## Color (light · dark)
+### Color (light · dark)
 | Token | Light | Dark | Use |
 |---|---|---|---|
 | bg/base | `#FFFFFF` | `#0C0F14` | screens |
@@ -31,7 +33,7 @@ The user's own photo is the interface. Results pin each listed company onto the 
 | status/up / down | `#0F8242` / `#D23B40` | `#3CCB7F` / `#FF6B6F` | price changes on the base background (AA-safe) |
 | Solana gradient | `#9945FF → #14F195` | same | **exactly once**: the 2 px rule on the "Confirmed" receipt |
 
-## Type
+### Type
 Android system font **Roboto** (React Native default; no custom font loading). Personality comes from scale jumps, not typefaces.
 | Style | Spec | Use |
 |---|---|---|
@@ -44,13 +46,13 @@ Android system font **Roboto** (React Native default; no custom font loading). P
 | Tag | Medium 12/16, +0.3 | ticker on photo tags |
 Use `fontVariant: ['tabular-nums']` on every amount.
 
-## Shape & spacing
+### Shape & spacing
 Screen padding 16. Lists: rows 12–14 px vertical padding, 1 px hairline bottom. Radius: 12 (buttons, search, photo), 6 (tags), 2 (bars). No cards on any v2 screen; no shadows except none. Buttons: Filled (ink, full width in a footer with a hairline top) and Text (no background).
 
-## Components (Figma `v2/*`)
+### Components (Figma `v2/*`)
 Tag (pin + ticker) · Button (Filled · Text) · CompanyRow (name, reason sentence, price, change) · MixRow (name, "31%, aiming for 40%", 4 px gold bar) · TabBar (native style: Scan · Explore · Jar, icon + label, no FAB) · Attribution · Icons: Material Icons (back, search, explore, crop-free as Scan, photo library, warning, open-in-new) + a custom jar.
 
-## Screens (v2)
+### Screens (v2)
 01 Scan — full-bleed camera, small "moneta" wordmark with gold coin, translucent control band ("Point at something you use", gallery, shutter), native tab bar.
 02 Behind this photo — photo with AAPL / KO / NKE tags, "3 listed companies, all buyable on Solana", plain rows, footer button "Add 3 companies to your Jar", attribution.
 03 Asset (Apple) — hero price, "Up $7.15 (2.1%) this week", frameless chart with gold end dot, 1W/1M/1Y underline tabs, "Why it moved" as sourced lines, "About this token" facts (token, holders on Solana, issuer controls), footer "Buy $5 of Apple" + "Add to Jar".
@@ -58,10 +60,10 @@ Tag (pin + ticker) · Button (Filled · Text) · CompanyRow (name, reason senten
 05 Explore — search, Stocks/ETFs/Gold underline tabs, QQQ: price, one-line description, largest holdings bars, fee + yield, leverage note with warning icon.
 06 Confirmed — the user's photo with the bought tag, "You now own 0.0144 Apple", "Saved $5 at $347.51 a share.", the single Solana gradient rule, receipt rows, Done / View on Solana explorer.
 
-## Copy rules (from ANTI_SLOP)
+### Copy rules (from ANTI_SLOP)
 Sentence case, plain verbs, no em dashes, no middle-dot meta strings, no ALL CAPS labels, CTA = verb + object, insights shown as "Coingecko, 2 days ago".
 
-## Known Figma issues (not design decisions)
+### Known Figma issues (not design decisions)
 - v2 TabBar icons render as filled squares in the mockups (icon frame got tinted); in code, tint only the glyph. The Figma Starter plan's MCP call limit was reached on 8 Dec before the fix — fix by hand in Figma or ignore.
   The Penpot copy clears the wrapper fills in all three TabBar variants and renders the original glyph paths.
 - Figma Starter: one variable mode (dark values are in descriptions and above) and 3 pages max.

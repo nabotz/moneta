@@ -10,7 +10,7 @@ Root cause everywhere: **with no rules, a model picks the statistical default.**
 - ✗ Purple/indigo → blue gradients (`#6366F1`, `#7C3AED`, `#8B5CF6`), gradient text, gradient CTAs or balance cards.
 - ✗ The "tasteful" defaults: cream + serif + terracotta/warm accent; near-black + one acid/neon accent; emerald fallback; one-note single-hue palettes; slate / espresso / beige-sand.
 - ✗ Several saturated colors competing; multicolored side bars; meaningless status dots.
-- ✓ One dominant neutral, **one** accent, one text color. Green/red only on numbers. **Max one gradient in the whole app**, with a reason (ours: the Solana confirmation moment).
+- ✓ One dominant neutral, **one** accent, one text color. Green/red only on numbers. **Max one gradient in the whole app.** V3 uses the Scan camera scrim.
 - ✓ Secondary text passes WCAG AA (4.5:1). Dark mode = tinted dark neutrals, not pure black by accident.
 
 ## Type
