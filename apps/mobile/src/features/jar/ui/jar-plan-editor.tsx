@@ -2,7 +2,7 @@ import { Button } from 'heroui-native/button'
 import { Input } from 'heroui-native/input'
 import { Select } from 'heroui-native/select'
 import { Switch } from 'heroui-native/switch'
-import { Pressable, Text, View } from 'react-native'
+import { Pressable, ScrollView, Text, useWindowDimensions, View } from 'react-native'
 
 import { typography } from '@/theme/typography'
 
@@ -16,6 +16,7 @@ import {
   WEEKDAY_LABELS,
   WEEKDAY_SHORT_LABELS,
 } from './jar-ui-format'
+import { availablePickerOptions, pickerListMaxHeight } from './jar-ui-picker'
 import type { JarUiAssetOption, JarUiDataState, JarUiPlan, JarUiReminder } from './jar-ui-types'
 import {
   canCommitJarDraft,
@@ -59,9 +60,9 @@ export function JarPlanEditor({
   )
   const canCommit = canCommitJarDraft(draft) && catalogState === 'ready'
   const remaining = remainingWeightBps(draft.targets)
-  const selectedIds = new Set(draft.targets.map((target) => target.assetId))
-  const available = catalog.filter((item) => item.buyable && !selectedIds.has(item.assetId))
+  const available = availablePickerOptions(catalog, draft.targets)
   const byId = new Map(catalog.map((item) => [item.assetId, item]))
+  const { height: windowHeight } = useWindowDimensions()
 
   function setWeight(assetId: string, weightBps: number | null) {
     onChange({
@@ -224,17 +225,33 @@ export function JarPlanEditor({
               <Select.Overlay />
               <Select.Content align="start" placement="bottom" presentation="popover" width="trigger">
                 <Select.ListLabel>Buyable on Solana</Select.ListLabel>
-                {available.slice(0, 40).map((item) => (
-                  <Select.Item key={item.assetId} label={item.name} value={item.assetId}>
-                    <View className="flex-1 gap-1">
-                      <Select.ItemLabel />
-                      <Select.ItemDescription>
-                        {item.symbol}
-                        {item.leveraged ? ' (leveraged)' : ''}
-                      </Select.ItemDescription>
-                    </View>
-                  </Select.Item>
-                ))}
+                {/**
+                 * The dropdown is positioned by its measured height, so an
+                 * unbounded list runs past the window and its later rows cannot
+                 * be reached. Bound the list and let it scroll inside that bound.
+                 * `flexGrow: 0` keeps the ScrollView at its content height under
+                 * that bound; the default `flexGrow: 1` has no free space to
+                 * claim inside an auto-height popover. `keyboardShouldPersistTaps`
+                 * keeps the first row tap from being spent on dismissing the
+                 * amount keyboard.
+                 */}
+                <ScrollView
+                  accessibilityLabel="Companies you can add"
+                  keyboardShouldPersistTaps="handled"
+                  style={{ flexGrow: 0, maxHeight: pickerListMaxHeight(windowHeight) }}
+                >
+                  {available.map((item) => (
+                    <Select.Item key={item.assetId} label={item.name} value={item.assetId}>
+                      <View className="flex-1 gap-1">
+                        <Select.ItemLabel />
+                        <Select.ItemDescription>
+                          {item.symbol}
+                          {item.leveraged ? ' (leveraged)' : ''}
+                        </Select.ItemDescription>
+                      </View>
+                    </Select.Item>
+                  ))}
+                </ScrollView>
               </Select.Content>
             </Select.Portal>
           </Select>
