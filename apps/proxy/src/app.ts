@@ -20,6 +20,7 @@ import { VERSION } from './version';
 import { assetRoute } from './routes/asset';
 import { catalogRoute } from './routes/catalog';
 import { etfRoute } from './routes/etf';
+import { logoRoute } from './routes/logo';
 import { recapRoute } from './routes/recap';
 import { walletRoute } from './routes/wallet';
 import { handleScan, scanErrorResponse } from './scan';
@@ -128,6 +129,7 @@ export function createApp(options: AppOptions = {}) {
 
   app.get('/catalog', (c) => catalogRoute(c, c.var.services));
   app.get('/assets/:id', (c) => assetRoute(c, c.var.services));
+  app.get('/logos/:imageId/:size/:file', (c) => logoRoute(c, options.fetchImpl ?? fetch));
   app.get('/etf/:id', (c) => etfRoute(c, c.var.services));
   app.get('/wallet/:address', (c) => walletRoute(c, c.var.services));
   app.get('/recap/:address', (c) => recapRoute(c, c.var.services));

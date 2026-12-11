@@ -3,7 +3,7 @@ import { launchImageLibraryAsync } from 'expo-image-picker'
 import { useFocusEffect, useRouter } from 'expo-router'
 import { Button } from 'heroui-native/button'
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
-import { AppState, Image, Linking, Text, View } from 'react-native'
+import { AppState, Image, Linking, Pressable, Text, View } from 'react-native'
 
 import { getSampleScan, isMockApi } from '@/features/api/data-access/moneta-api'
 import { useCatalog, useScan } from '@/features/api/data-access/use-moneta-api'
@@ -297,13 +297,21 @@ function SampleCredit() {
 
   return (
     <View>
-      <View className="flex-row flex-wrap items-center gap-x-1">
-        <ScanButton secondary onPress={() => open(samplePhotoSource)}>
-          Photo by Pang Kakit
-        </ScanButton>
-        <ScanButton secondary onPress={() => open(samplePhotoLicense)}>
-          CC BY-SA 4.0
-        </ScanButton>
+      <View className="flex-row flex-wrap items-center gap-x-4">
+        <Pressable accessibilityRole="link" className="min-h-12 justify-center" onPress={() => open(samplePhotoSource)}>
+          <Text className="text-muted underline" style={typography.caption}>
+            Photo by Pang Kakit
+          </Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="link"
+          className="min-h-12 justify-center"
+          onPress={() => open(samplePhotoLicense)}
+        >
+          <Text className="text-muted underline" style={typography.caption}>
+            CC BY-SA 4.0
+          </Text>
+        </Pressable>
       </View>
       {failed ? (
         <Text accessibilityLiveRegion="polite" className="text-muted" style={typography.caption}>

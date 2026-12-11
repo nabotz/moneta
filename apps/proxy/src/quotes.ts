@@ -13,6 +13,7 @@ import type { AssetQuote, CatalogEntry, Currency } from '@moneta/shared';
 import { TTL, cacheKey, swr, type CacheStore, type StaleTracker } from './cache';
 import type { CoingeckoClient, MarketRow, OnchainTokenRow } from './coingecko';
 import type { Converter } from './currency';
+import { logoPathFor } from './routes/logo';
 import { chunk, nowIso, round } from './util';
 
 /**
@@ -33,6 +34,8 @@ interface KeyedRows<T> {
   ids: string[];
   rows: T[];
 }
+
+type MarketDetail = Pick<CatalogEntry, 'logoPath'> & { quote: AssetQuote | null };
 
 /** True when a cached entry was stored for exactly this id set (see `hashIds`). */
 function sameIds(stored: string[], wanted: string[]): boolean {
@@ -119,8 +122,8 @@ export class QuoteService {
     return prices;
   }
 
-  /** Quotes for the given entries, keyed by catalog id. Missing prices map to `null`. */
-  async quotesFor(entries: CatalogEntry[], currency: Currency): Promise<Map<string, AssetQuote | null>> {
+  /** Quotes and logos from the same market batch, keyed by catalog id. */
+  async marketDetailsFor(entries: CatalogEntry[], currency: Currency): Promise<Map<string, MarketDetail>> {
     const markets = await this.markets([...new Set(entries.map((entry) => entry.id))]);
 
     const needOnchain = entries
@@ -129,17 +132,18 @@ export class QuoteService {
     const onchain = needOnchain.length > 0 ? await this.onchainPrices([...new Set(needOnchain)]) : new Map<string, number>();
 
     const rate = await this.converter.rateFor(currency);
-    const quotes = new Map<string, AssetQuote | null>();
+    const details = new Map<string, MarketDetail>();
 
     for (const entry of entries) {
       const row = markets.get(entry.id);
+      const logoPath = logoPathFor(row?.imageUrl);
       const priceUsd = row?.price ?? (entry.solana ? onchain.get(entry.solana.mint) : undefined);
       if (priceUsd === undefined) {
-        quotes.set(entry.id, null);
+        details.set(entry.id, { quote: null, logoPath });
         continue;
       }
       const liquidityUsd = entry.solana?.liquidityUsd ?? 0;
-      quotes.set(entry.id, {
+      const quote: AssetQuote = {
         price: round(priceUsd * rate),
         currency,
         // Coingecko occasionally omits a change figure; 0 is the honest "we do not know" for a
@@ -149,13 +153,19 @@ export class QuoteService {
         buyable: entry.solana?.buyable ?? false,
         liquidityUsd: round(liquidityUsd, 2),
         updatedAt: row?.updatedAt ?? nowIso(),
-      });
+      };
+      details.set(entry.id, { quote, logoPath });
     }
-    return quotes;
+    return details;
+  }
+
+  async quotesFor(entries: CatalogEntry[], currency: Currency): Promise<Map<string, AssetQuote | null>> {
+    const details = await this.marketDetailsFor(entries, currency);
+    return new Map(Array.from(details, ([id, { quote }]) => [id, quote]));
   }
 
   async quoteFor(entry: CatalogEntry, currency: Currency): Promise<AssetQuote | null> {
-    const quotes = await this.quotesFor([entry], currency);
-    return quotes.get(entry.id) ?? null;
+    const details = await this.marketDetailsFor([entry], currency);
+    return details.get(entry.id)?.quote ?? null;
   }
 }

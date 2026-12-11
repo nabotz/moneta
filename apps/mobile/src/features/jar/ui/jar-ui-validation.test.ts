@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import type { JarUiPlan } from './jar-ui-types'
 import {
+  addAssetToMix,
   canCommitJarDraft,
   normalizeWeights,
   remainingWeightBps,
@@ -25,6 +26,30 @@ function plan(overrides: Partial<JarUiPlan> = {}): JarUiPlan {
 function fields(draft: JarUiPlan, catalogIds?: ReadonlySet<string>) {
   return validateJarDraft(draft, catalogIds).map((issue) => issue.field)
 }
+
+describe('addAssetToMix', () => {
+  it('adds the first asset and leaves an existing draft intact', () => {
+    expect(addAssetToMix([], 'apple')).toEqual([{ assetId: 'apple', weightBps: 10000 }])
+    const targets = plan().targets
+    expect(addAssetToMix(targets, 'tesla')).toEqual([
+      { assetId: 'apple', weightBps: 5000 },
+      { assetId: 'nvidia', weightBps: 4000 },
+      { assetId: 'tesla', weightBps: 1000 },
+    ])
+    expect(targets[0].weightBps).toBe(6000)
+  })
+
+  it('prevents a duplicate and keeps the smallest existing target positive', () => {
+    expect(addAssetToMix(plan().targets, 'apple')).toBeUndefined()
+    const targets = [
+      { assetId: 'first', weightBps: 9999 },
+      { assetId: 'tiny', weightBps: 1 },
+    ]
+    const proposed = addAssetToMix(targets, 'new')!
+    expect(totalWeightBps(proposed)).toBe(10000)
+    expect(proposed[1].weightBps).toBe(1)
+  })
+})
 
 describe('validateJarDraft', () => {
   it('accepts a complete draft', () => {

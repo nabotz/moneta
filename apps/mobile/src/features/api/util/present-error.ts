@@ -2,7 +2,7 @@ import { MonetaApiError } from './moneta-api-error'
 
 export type PresentedError = { canRetry: boolean; message: string }
 
-const NETWORK_MESSAGE = 'Moneta cannot reach the network. Check your connection and try again.'
+export const NETWORK_MESSAGE = 'Moneta cannot reach the network. Check your connection and try again.'
 const TIMEOUT_MESSAGE = 'Moneta waited too long for an answer. Check your connection and try again.'
 const ABORT_MESSAGE = 'Moneta stopped that request before it finished. Try again.'
 const GENERIC_MESSAGE = 'Moneta could not finish that. Try again in a moment.'

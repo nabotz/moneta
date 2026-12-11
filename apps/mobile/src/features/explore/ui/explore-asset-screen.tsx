@@ -1,6 +1,5 @@
 import type { AssetDetail, CatalogItem, ChartRange, EtfProfile } from '@moneta/shared'
 import { useRouter } from 'expo-router'
-import type { Href } from 'expo-router'
 import { Button } from 'heroui-native/button'
 import { useMemo, useState } from 'react'
 import { Pressable, RefreshControl, ScrollView, Text, View } from 'react-native'
@@ -32,6 +31,7 @@ import {
 } from '@/features/explore/util/format'
 import { sourcedInsights } from '@/features/explore/util/insights'
 import { ExploreUiChart } from '@/features/explore/ui/explore-ui-chart'
+import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
 import {
   ExploreUiChange,
   ExploreUiFact,
@@ -39,6 +39,7 @@ import {
   ExploreUiWeightBar,
 } from '@/features/explore/ui/explore-ui-atoms'
 import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
+import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { ShellUiSegmentedControl } from '@/features/shell/ui/shell-ui-segmented-control'
 import { ellipsify } from '@/features/wallet/util/ellipsify'
 import { typography } from '@/theme/typography'
@@ -48,12 +49,6 @@ const RANGES: readonly { id: ChartRange; label: string }[] = [
   { id: '30d', label: '1M' },
   { id: '1y', label: '1Y' },
 ]
-
-/**
- * T6 owns `/buy`, so the typed-route table does not know it yet in this worktree. The same `Href` cast
- * the template uses for a route owned by another module keeps the link honest without editing T6.
- */
-const BUY_HREF = '/buy' as Href
 
 /**
  * `/explore/[assetId]`. Reusable from Scan (T5) because it takes the catalog id as the only input and
@@ -86,7 +81,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
     )
   }
 
-  if (catalog.isError) {
+  if (catalog.isError && !catalog.data && !detail.data) {
     return (
       <ScrollView className="flex-1 bg-background" contentContainerClassName="gap-4 px-4 py-4">
         <ExploreUiNotice title="The catalog did not load">{describeError(catalog.error).message}</ExploreUiNotice>
@@ -110,10 +105,11 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
     )
   }
 
-  const header = entry
-  const quote = detail.data?.data.quote ?? header?.quote ?? null
-  const title = header?.name ?? assetId
-  const state = header ? buyableState(header) : 'no-listing'
+  const header = entry ?? detail.data?.data
+  const quote = detail.data ? detail.data.data.quote : (header?.quote ?? null)
+  const title = detail.data?.data.name ?? header?.name ?? assetId
+  const symbol = detail.data?.data.symbol ?? header?.symbol ?? assetId
+  const state = header ? buyableState({ ...header, quote }) : 'no-listing'
   const canBuy = state === 'buyable'
   const rangeChange = detail.data ? chartChange(detail.data.data.chart.points) : undefined
 
@@ -129,18 +125,28 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
           />
         }
       >
-        <View className="gap-1">
-          <View className="flex-row flex-wrap items-baseline justify-between gap-x-4">
-            <Text className="flex-shrink text-foreground" style={typography.title}>
-              {title}
-            </Text>
-            <Text className="text-muted" style={typography.caption}>
-              {header?.symbol ?? assetId}
-            </Text>
+        <View className="gap-2">
+          <View className="flex-row items-center gap-3">
+            <ExploreUiCompanyMark logoPath={detail.data?.data.logoPath ?? header?.logoPath} size={48} symbol={symbol} />
+            <View className="flex-1 items-start gap-1">
+              <Text className="text-foreground" style={typography.screenTitle}>
+                {title}
+              </Text>
+              <View className="flex-row items-center gap-1.5 rounded-full bg-moneta-raised px-2.5 py-1">
+                <View className="size-1.5 rounded-full bg-moneta-gold" />
+                <Text className="text-foreground" style={typography.tag}>
+                  {symbol}
+                </Text>
+              </View>
+            </View>
           </View>
           {quote ? (
             <>
-              <Text className="text-foreground" style={[typography.hero, typography.amount]}>
+              <Text
+                className="text-foreground"
+                maxFontSizeMultiplier={1.6}
+                style={[typography.hero, typography.amount]}
+              >
                 {formatMoney(quote.price, quote.currency)}
               </Text>
               <ExploreUiChange caption="over the last 7 days" change={quote.change7d} />
@@ -241,15 +247,19 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
         <Attribution />
       </ScrollView>
 
-      <View className="border-t border-border bg-background px-4 py-3">
-        <Button
-          className="min-h-12 rounded-xl"
-          isDisabled={!canBuy}
-          onPress={() => router.push(`${BUY_HREF}?assetId=${encodeURIComponent(assetId)}` as Href)}
-          size="lg"
-        >
-          {canBuy ? `Buy ${header?.symbol ?? 'this asset'}` : 'Buying is not open for this asset'}
-        </Button>
+      <View className="gap-1 border-t border-border bg-background px-4 py-3">
+        <ShellUiAction
+          disabled={!canBuy}
+          label={canBuy ? `Buy $5 of ${title}` : 'Buying is not open for this asset'}
+          onPress={() => router.push({ pathname: '/buy', params: { assetId, amountCents: '500' } })}
+        />
+        {canBuy ? (
+          <ShellUiAction
+            label="Add to Jar"
+            onPress={() => router.navigate({ pathname: '/jar', params: { addAsset: assetId } })}
+            primary={false}
+          />
+        ) : null}
         {!canBuy ? (
           <Text className="pt-2 text-muted" style={typography.caption}>
             Buying opens only when the Solana listing has a live price and enough liquidity.

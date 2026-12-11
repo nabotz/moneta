@@ -32,7 +32,7 @@ export async function assetRoute(c: Context, services: ProxyServices): Promise<R
   const entry = findEntry(id);
   if (!entry) throw new HttpError(404, 'not_found', `No asset with id "${id}" in the catalog.`);
 
-  const quote = await services.quotes.quoteFor(entry, currency);
+  const market = (await services.quotes.marketDetailsFor([entry], currency)).get(id);
 
   const [chart, whyItMoved, holdersOnchain, risk] = await Promise.all([
     loadChart(services, entry.id, range, 'usd'),
@@ -49,7 +49,8 @@ export async function assetRoute(c: Context, services: ProxyServices): Promise<R
 
   const data: AssetDetail = {
     ...entry,
-    quote,
+    quote: market?.quote ?? null,
+    logoPath: market?.logoPath,
     chart: { range, points: chartPoints },
     whyItMoved,
     ...(holdersOnchain !== undefined ? { holdersOnchain } : {}),

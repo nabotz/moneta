@@ -23,6 +23,10 @@ export { MonetaApiError } from '../util/moneta-api-error'
 const baseUrl = process.env.EXPO_PUBLIC_PROXY_URL?.trim().replace(/\/+$/, '')
 export const isMockApi = !baseUrl
 
+export function assetLogoUri(path?: string) {
+  return baseUrl && path ? `${baseUrl}${path}` : undefined
+}
+
 type ResponseSchema<T> = { safeParse(value: unknown): { success: true; data: T } | { success: false } }
 type Params = Record<string, string | undefined>
 

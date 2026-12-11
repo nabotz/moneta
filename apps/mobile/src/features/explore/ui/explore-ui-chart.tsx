@@ -1,5 +1,6 @@
 import { Text, View } from 'react-native'
 import Svg, { Circle, Polyline } from 'react-native-svg'
+import { useCSSVariable } from 'uniwind'
 
 import { chartGeometry } from '@/features/explore/util/chart'
 import { useTheme } from '@/features/shell/data-access/use-theme'
@@ -15,7 +16,8 @@ const CHART_HEIGHT = 120
  * of a single dot that looks like data.
  */
 export function ExploreUiChart({ points, label }: { points: readonly { t: number; p: number }[]; label: string }) {
-  const { foregroundColor, theme } = useTheme()
+  const { foregroundColor } = useTheme()
+  const pinGold = useCSSVariable('--moneta-gold') as string
   const geometry = chartGeometry(points, 320, CHART_HEIGHT)
 
   if (!geometry) {
@@ -50,7 +52,7 @@ export function ExploreUiChart({ points, label }: { points: readonly { t: number
           strokeLinejoin="round"
           strokeWidth={2}
         />
-        <Circle cx={last.x} cy={last.y} fill={theme === 'light' ? '#C8A24A' : '#D4B25E'} r={3} />
+        <Circle cx={last.x} cy={last.y} fill={pinGold} r={3} />
       </Svg>
       <View className="flex-row justify-between">
         <Text className="text-muted" style={typography.caption}>

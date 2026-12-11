@@ -21,6 +21,7 @@ import type { JarMode, JarPlan } from '../util/jar-plan'
 import { JarUiAccountHeading } from './jar-ui-account'
 import { JarPlanPanel } from './jar-plan-panel'
 import { holdingsView, nextSaveView, recapView } from './jar-ui-live-model'
+import { addAssetToMix } from './jar-ui-validation'
 
 export function JarFeatureEntry() {
   const { client, cluster } = useAppCluster()
@@ -77,7 +78,7 @@ export function JarFeatureEntry() {
 
 function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: string }) {
   const router = useRouter()
-  const { targets } = useLocalSearchParams<{ targets?: string | string[] }>()
+  const { targets, addAsset } = useLocalSearchParams<{ targets?: string | string[]; addAsset?: string | string[] }>()
   const ledger = useBuyLedger(walletAddress, mode)
   const jar = useJar({
     mode,
@@ -89,6 +90,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
   const [draft, setDraft] = useState<{ plan: JarPlan; source: 'editor' | 'basket' } | null>(null)
   const [commitError, setCommitError] = useState(false)
   const [dismissedProposal, setDismissedProposal] = useState<string | string[] | undefined>()
+  const [dismissedAsset, setDismissedAsset] = useState<string>()
   const catalog = useMemo(
     () =>
       jar.catalog.map((item) => ({
@@ -105,6 +107,12 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
   const mixHoldings = holdingsView(jar.valuation)
   const holdings = jar.demoPortfolio ? holdingsView(jar.demoPortfolio) : mixHoldings
   const proposal = dismissedProposal === targets ? null : jar.basketProposal
+  const selectedAsset =
+    typeof addAsset === 'string' && addAsset !== dismissedAsset && catalogState === 'ready'
+      ? catalog.find((item) => item.assetId === addAsset && item.buyable)
+      : undefined
+  const proposedMix = selectedAsset ? addAssetToMix(jar.plan.targets, selectedAsset.assetId) : undefined
+  const alreadyAdded = selectedAsset && jar.plan.targets.some((target) => target.assetId === selectedAsset.assetId)
 
   function commit(next: JarPlan) {
     const result = jar.commitPlan(next)
@@ -117,6 +125,23 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
 
   return (
     <>
+      {selectedAsset && proposedMix && !draft ? (
+        <Button
+          className="min-h-12 rounded-full"
+          onPress={() => {
+            setDraft({ plan: { ...jar.plan, targets: proposedMix }, source: 'editor' })
+            setDismissedAsset(selectedAsset.assetId)
+          }}
+          variant="outline"
+        >
+          Review adding {selectedAsset.name}
+        </Button>
+      ) : null}
+      {alreadyAdded && !draft && (
+        <Text className="text-muted" style={typography.body}>
+          {selectedAsset.name} is already in your mix.
+        </Text>
+      )}
       {proposal?.ok && !draft ? (
         <Button
           className="min-h-12 rounded-xl"

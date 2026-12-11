@@ -25,7 +25,7 @@ export interface UseThemeResult {
     headerStyle: { backgroundColor: string }
     headerTitleAlign: 'left'
     headerTintColor: string
-    headerTitleStyle: { color: string; fontFamily: string }
+    headerTitleStyle: { color: string; fontFamily: string; fontWeight: '600' }
   }
   theme: 'dark' | 'light'
   themes: ThemeOption[]
@@ -62,7 +62,7 @@ export function useTheme(): UseThemeResult {
       headerStyle: { backgroundColor },
       headerTitleAlign: 'left',
       headerTintColor: foregroundColor,
-      headerTitleStyle: { color: foregroundColor, fontFamily: appFontFamily },
+      headerTitleStyle: { color: foregroundColor, fontFamily: appFontFamily, fontWeight: '600' },
     },
     theme,
     themes,

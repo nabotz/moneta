@@ -24,6 +24,10 @@ export const SolanaListing = z.object({
 export type SolanaListing = z.infer<typeof SolanaListing>;
 export const BUYABLE_MIN_LIQUIDITY_USD = 100_000;
 
+export const AssetLogoPath = z.string().regex(
+  /^\/logos\/\d{1,12}\/(?:large|small|thumb)\/[a-z0-9][a-z0-9_.-]{0,95}\.(?:png|jpe?g|webp|gif)(?:\?\d{1,16})?$/i,
+);
+
 export const CatalogEntry = z.object({
   id: z.string(), // Coingecko RWA id, e.g. "apple"
   symbol: z.string(), // "AAPL"
@@ -32,6 +36,7 @@ export const CatalogEntry = z.object({
   aliases: z.array(z.string()),
   sector: z.string().optional(),
   leveraged: z.boolean().optional(), // ETFs only
+  logoPath: AssetLogoPath.optional(), // relative to the Moneta proxy
   solana: SolanaListing.nullable(), // null = not tradable on Solana yet
 });
 export type CatalogEntry = z.infer<typeof CatalogEntry>;

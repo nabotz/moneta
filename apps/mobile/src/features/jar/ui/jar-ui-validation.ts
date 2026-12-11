@@ -105,3 +105,17 @@ export function normalizeWeights(targets: readonly JarUiTarget[]): JarUiTarget[]
   }
   return floored
 }
+
+export function addAssetToMix(targets: JarUiTarget[], assetId: string): JarUiTarget[] | undefined {
+  if (targets.some((target) => target.assetId === assetId)) return
+  if (targets.length === 0) return [{ assetId, weightBps: BASIS_POINTS }]
+
+  const largest = targets.reduce((left, right) => (left.weightBps >= right.weightBps ? left : right))
+  const weightBps = Math.min(1000, largest.weightBps - 1)
+  if (weightBps <= 0) return
+
+  return [
+    ...targets.map((target) => (target === largest ? { ...target, weightBps: target.weightBps - weightBps } : target)),
+    { assetId, weightBps },
+  ]
+}

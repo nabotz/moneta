@@ -86,7 +86,10 @@ export function ScanUiCamera({
             <View style={[styles.corner, styles.bottomLeft, { borderColor: gold }]} />
             <View style={[styles.corner, styles.bottomRight, { borderColor: gold }]} />
           </View>
-          <Text className={open ? 'text-center text-white' : 'text-center text-foreground'} style={typography.strong}>
+          <Text
+            className={open ? 'text-center text-white' : 'text-center text-foreground'}
+            style={[typography.strong, open && styles.previewHint]}
+          >
             Point at something you use
           </Text>
         </View>
@@ -149,6 +152,7 @@ export function ScanUiCamera({
 }
 
 const styles = StyleSheet.create({
+  previewHint: { backgroundColor: 'rgba(10,10,11,0.78)', borderRadius: 14, paddingHorizontal: 12, paddingVertical: 6 },
   controls: { flexGrow: 1 },
   guides: { width: '80%', maxWidth: 300, minHeight: 128, maxHeight: 256, flexGrow: 1 },
   compactGuides: { maxHeight: 160 },

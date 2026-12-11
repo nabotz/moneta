@@ -26,6 +26,7 @@ export interface MarketRow {
   symbol: string;
   name: string;
   assetType: string;
+  imageUrl?: string;
   price?: number;
   change24h?: number;
   change7d?: number;
@@ -156,6 +157,7 @@ interface RawRwaMarket {
   symbol?: string;
   name?: string;
   asset_type?: string;
+  image?: string;
   last_updated?: string;
   tokenized_market_data?: {
     current_price?: number;
@@ -466,6 +468,7 @@ function normaliseMarketRow(raw: RawRwaMarket | undefined): MarketRow | undefine
     symbol: (raw.symbol ?? '').toUpperCase(),
     name: raw.name ?? '',
     assetType: raw.asset_type ?? 'stock',
+    ...(typeof raw.image === 'string' ? { imageUrl: raw.image } : {}),
     price: num(market?.current_price),
     // Prefer the currency-scoped field when Coingecko sends one; both mean the same thing in USD.
     change24h: num(market?.price_change_percentage_24h_in_currency) ?? num(market?.price_change_percentage_24h),

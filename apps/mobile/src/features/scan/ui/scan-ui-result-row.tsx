@@ -53,11 +53,11 @@ export function ScanUiResultRow({
         </View>
         <View className="flex-row flex-wrap items-baseline justify-between gap-x-4">
           <Text className="text-muted" style={typography.label}>
-            {row.symbol} {row.relationLabel}
+            {row.symbol}
           </Text>
           <ScanUiResultChange row={row} />
         </View>
-        <Text className="text-muted" style={typography.body}>
+        <Text className="text-muted" style={typography.label}>
           {row.why}
         </Text>
       </Pressable>

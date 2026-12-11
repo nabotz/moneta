@@ -18,10 +18,7 @@ export async function catalogRoute(c: Context, services: ProxyServices): Promise
 
   const entries = loadCatalog().filter((entry) => (type ? entry.type === type : true));
   const buyable = entries.filter((entry) => entry.solana?.buyable);
-  const quotes = buyable.length
-    ? await services.quotes.quotesFor(buyable, currency)
-    : new Map<string, CatalogItem['quote']>();
-
-  const data: CatalogItem[] = entries.map((entry) => ({ ...entry, quote: quotes.get(entry.id) ?? null }));
+  const details = buyable.length ? await services.quotes.marketDetailsFor(buyable, currency) : undefined;
+  const data: CatalogItem[] = entries.map((entry) => ({ ...entry, ...(details?.get(entry.id) ?? { quote: null }) }));
   return sendContract(c, CatalogResponse, { data, meta: meta(services.stale.isStale) });
 }
