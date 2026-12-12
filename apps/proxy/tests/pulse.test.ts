@@ -26,13 +26,11 @@ describe('/pulse', () => {
     expect(fetchImpl).not.toHaveBeenCalled();
   });
 
-  it('coalesces distinct sets over one cache entry and leaves the KV limiter out of pulse', async () => {
+  it('reuses the cached market snapshot for distinct sets and leaves the KV limiter out of pulse', async () => {
     const fetchImpl = vi.fn(async () => Response.json([market('apple', -6.5), market('nvidia'), market('broadcom', 8)]));
     const app = createApp({ env, cache: new MemoryCache(), fetchImpl });
-    const [a, b] = await Promise.all([
-      app.request('/pulse?ids=broadcom,nvidia,apple,apple'),
-      app.request('/pulse?ids=apple'),
-    ]);
+    const a = await app.request('/pulse?ids=broadcom,nvidia,apple,apple');
+    const b = await app.request('/pulse?ids=apple');
     expect(PulseResponse.parse(await a.json()).data).toEqual([
       { assetId: 'apple', change7d: -6.5, price: 200, currency: 'usd', updatedAt },
       { assetId: 'broadcom', change7d: 8, price: 200, currency: 'usd', updatedAt },
@@ -46,9 +44,12 @@ describe('/pulse', () => {
   it('flags a stale market snapshot on upstream failure and keeps its timestamp', async () => {
     const cache = new MemoryCache();
     await cache.write('pulse:v1:usd', [{ assetId: 'apple', change7d: 2, price: 200, currency: 'usd', updatedAt }], 0);
-    const app = createApp({ env, cache, fetchImpl: async () => new Response(null, { status: 503 }) });
+    const fetchImpl = vi.fn(async () => new Response(null, { status: 503 }));
+    const app = createApp({ env, cache, fetchImpl });
     const { data, meta } = PulseResponse.parse(await (await app.request('/pulse?ids=apple')).json());
     expect(meta.stale).toBe(true);
     expect(data[0]?.updatedAt).toBe(updatedAt);
+    expect(PulseResponse.parse(await (await app.request('/pulse?ids=apple')).json()).meta.stale).toBe(true);
+    expect(fetchImpl).toHaveBeenCalledTimes(1);
   });
 });

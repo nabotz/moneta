@@ -7,32 +7,33 @@ import { meta, sendContract } from '../http';
 import { parseCurrency } from './params';
 
 const PULSE_TTL_SECONDS = 5 * 60;
+const STALE_RETRY_SECONDS = 60;
 type Snapshot = { quotes: PulseQuote[]; stale: boolean };
 
 /** A fixed market snapshot per currency bounds cache keys and upstream traffic across all ID sets. */
 export function createPulseRoute() {
-  const inflight = new Map<Currency, Promise<Snapshot>>();
   const getSnapshot = async (currency: Currency, services: ProxyServices): Promise<Snapshot> => {
     const key = `pulse:v1:${currency}`;
     const cached = await services.cache.read<PulseQuote[]>(key);
     if (cached?.fresh) return { quotes: cached.value, stale: false };
-    const pending = inflight.get(currency);
-    if (pending) return pending;
-    const refresh = async (): Promise<Snapshot> => {
-      try {
-        const entries = loadCatalog().filter((entry) => entry.solana?.buyable);
-        const quotes = await services.quotes.pulseQuotesFor(entries, currency);
-        const stale = services.stale.isStale;
-        if (!stale) await services.cache.write(key, quotes, PULSE_TTL_SECONDS);
-        return { quotes: stale && !quotes.length && cached ? cached.value : quotes, stale };
-      } catch (error) {
-        if (cached && !isPermanentUpstreamError(error)) return { quotes: cached.value, stale: true };
-        throw error;
+    const backoffKey = `pulse-stale:v1:${currency}`;
+    const backoff = await services.cache.read<PulseQuote[]>(backoffKey);
+    if (backoff?.fresh) return { quotes: backoff.value, stale: true };
+    try {
+      const entries = loadCatalog().filter((entry) => entry.solana?.buyable);
+      const quotes = await services.quotes.pulseQuotesFor(entries, currency);
+      if (!services.stale.isStale) {
+        await services.cache.write(key, quotes, PULSE_TTL_SECONDS);
+        return { quotes, stale: false };
       }
-    };
-    const flight = refresh().finally(() => inflight.delete(currency));
-    inflight.set(currency, flight);
-    return flight;
+      const fallback = quotes.length ? quotes : cached?.value ?? [];
+      await services.cache.write(backoffKey, fallback, STALE_RETRY_SECONDS);
+      return { quotes: fallback, stale: true };
+    } catch (error) {
+      if (!cached || isPermanentUpstreamError(error)) throw error;
+      await services.cache.write(backoffKey, cached.value, STALE_RETRY_SECONDS);
+      return { quotes: cached.value, stale: true };
+    }
   };
 
   return async (c: Context, services: ProxyServices) => {
