@@ -55,24 +55,31 @@ export function evaluatePriceAlerts({
   const left = MAX_ALERTS_PER_DAY - (state.day?.key === day ? state.day.count : 0)
   const quiet = now.getHours() >= 21 || now.getHours() < 8
   const observations = { ...state.observations }
-  const candidates = new Map<string, PriceAlert>()
+  const candidates: PriceAlert[] = []
+  const seen = new Set<string>()
+  const threshold = settings.threshold
   for (const quote of [...quotes].sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt))) {
     const { assetId, change7d, updatedAt } = quote
-    if (!isFreshPulseQuote(quote, now) || !Number.isFinite(change7d)) continue
+    if (seen.has(assetId) || !isFreshPulseQuote(quote, now) || !Number.isFinite(change7d)) continue
+    seen.add(assetId)
     const previous = observations[assetId]
     if (previous && Date.parse(previous.updatedAt) >= Date.parse(updatedAt)) continue
-    observations[assetId] = { change7d, updatedAt }
-    if (!previous || quiet || left <= 0 || time - (state.lastDeliveredAt[assetId] ?? -Infinity) < DAY_MS) continue
-    const threshold = settings.threshold
-    if (
-      (previous.change7d < threshold && change7d >= threshold) ||
-      (previous.change7d > -threshold && change7d <= -threshold)
-    ) {
-      candidates.set(assetId, priceAlert(quote))
+    const crossed =
+      previous &&
+      ((previous.change7d < threshold && change7d >= threshold) ||
+        (previous.change7d > -threshold && change7d <= -threshold))
+    if (!crossed) {
+      observations[assetId] = { change7d, updatedAt }
+    } else if (!quiet && left > 0 && time - (state.lastDeliveredAt[assetId] ?? -Infinity) >= DAY_MS) {
+      candidates.push(priceAlert(quote))
     }
   }
 
-  return { state: { ...state, observations }, alerts: [...candidates.values()].sort(rankMoves).slice(0, left) }
+  const alerts = candidates.sort(rankMoves).slice(0, left)
+  for (const { assetId, change7d, updatedAt } of alerts) {
+    observations[assetId] = { change7d, updatedAt }
+  }
+  return { state: { ...state, observations }, alerts }
 }
 
 export function recordPriceAlertDelivery(state: PriceAlertState, assetId: string, now: Date): PriceAlertState {
@@ -88,7 +95,10 @@ export function recordPriceAlertDelivery(state: PriceAlertState, assetId: string
 
 export function largestPriceTestAlert(quotes: readonly WatchedQuote[], now: Date): PriceAlert | undefined {
   const quote = quotes
-    .filter((item) => Number.isFinite(item.change7d) && item.change7d !== 0 && isFreshPulseQuote(item, now))
+    .filter(
+      (item) =>
+        Number.isFinite(item.change7d) && Number(item.change7d.toFixed(1)) !== 0 && isFreshPulseQuote(item, now),
+    )
     .sort(rankMoves)[0]
   return quote ? priceAlert(quote) : undefined
 }

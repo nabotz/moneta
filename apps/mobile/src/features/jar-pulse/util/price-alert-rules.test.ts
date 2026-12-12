@@ -36,9 +36,21 @@ describe('Jar price alerts', () => {
       ['c', 'up'],
       ['b', 'down'],
     ])
-    expect(evaluatePriceAlerts({ settings, state: crossed.state, quotes, now: second, stale: false }).alerts).toEqual(
-      [],
+    const delivered = crossed.alerts.reduce(
+      (memory, alert) => recordPriceAlertDelivery(memory, alert.assetId, second),
+      crossed.state,
     )
+    expect(evaluatePriceAlerts({ settings, state: delivered, quotes, now: second, stale: false }).alerts).toEqual([])
+    const nextDay = at(8, 0, 13)
+    expect(
+      evaluatePriceAlerts({
+        settings,
+        state: delivered,
+        quotes: [quote('a', 5, nextDay)],
+        now: nextDay,
+        stale: false,
+      }).alerts.map(({ assetId }) => assetId),
+    ).toEqual(['a'])
   })
 
   it('rejects stale, disabled and out-of-order prices and observes quiet hours from 21:00 to 08:00', () => {
@@ -64,10 +76,37 @@ describe('Jar price alerts', () => {
     expect(recordPriceAlertDelivery(state, 'nike', yesterday)).toBe(state)
     const now = at(9, 0, 13)
     state.observations.apple = { change7d: 1, updatedAt: yesterday.toISOString() }
+    const cooling = evaluatePriceAlerts({ settings, state, quotes: [quote('apple', 6, now)], now, stale: false })
+    expect(cooling.alerts).toEqual([])
+    const after = at(20, 0, 13)
     expect(
-      evaluatePriceAlerts({ settings, state, quotes: [quote('apple', 6, now)], now, stale: false }).alerts,
-    ).toEqual([])
-    expect(recordPriceAlertDelivery(state, 'apple', at(20, 0, 13)).day?.count).toBe(1)
+      evaluatePriceAlerts({
+        settings,
+        state: cooling.state,
+        quotes: [quote('apple', 6, after)],
+        now: after,
+        stale: false,
+      }).alerts,
+    ).toHaveLength(1)
+    expect(recordPriceAlertDelivery(state, 'apple', after).day?.count).toBe(1)
+  })
+
+  it('rechecks a night crossing in the morning and drops moves that reversed', () => {
+    const state = emptyPriceAlertState()
+    state.observations.apple = { change7d: 1, updatedAt: at(20).toISOString() }
+    const night = at(23)
+    const later = evaluatePriceAlerts({
+      settings,
+      state,
+      quotes: [quote('apple', -6, night)],
+      now: night,
+      stale: false,
+    })
+    expect(later.alerts).toEqual([])
+    const morning = at(8, 0, 13)
+    const input = { settings, state: later.state, now: morning, stale: false }
+    expect(evaluatePriceAlerts({ ...input, quotes: [quote('apple', -6, morning)] }).alerts).toHaveLength(1)
+    expect(evaluatePriceAlerts({ ...input, quotes: [quote('apple', -2, morning)] }).alerts).toEqual([])
   })
 
   it('selects a fresh test alert even below the ordinary alert threshold', () => {
@@ -75,6 +114,7 @@ describe('Jar price alerts', () => {
     expect(
       largestPriceTestAlert([quote('apple', 2.1, now), quote('tesla', -2.2, now), quote('nike', 12, at(6))], now),
     ).toMatchObject({ assetId: 'tesla', direction: 'down' })
+    expect(largestPriceTestAlert([quote('apple', 0.04, now)], now)).toBeUndefined()
   })
 
   it('uses the approved body and direction for both variants', () => {

@@ -43,3 +43,39 @@ it('displays the scheduled Jar save and preserves target order by size', () => {
   })
   expect(widget.columns.map(({ assetId }) => assetId)).toEqual(['apple', 'nvidia'])
 })
+
+it('distinguishes a confirmed save and leaves fresh columns fresh when another target has no quote', () => {
+  const widget = buildWidgetPayload({
+    items,
+    now,
+    stale: false,
+    plan: {
+      mode: 'demo',
+      targets: [
+        { assetId: 'apple', weightBps: 9000 },
+        { assetId: 'missing', weightBps: 1000 },
+      ],
+      nextSave: {
+        status: 'confirmed',
+        availableCents: 0,
+        week: '2026-12-13',
+        nextDate: now,
+        receipt: {
+          kind: 'confirmed',
+          assetId: 'apple',
+          amountCents: 525,
+          carryCents: 0,
+          intentId: 'demo',
+          signature: 'demo',
+          confirmedAt: updatedAt,
+        },
+      },
+    },
+  })
+  expect(WidgetPayload.parse(widget)).toMatchObject({
+    kind: 'jar',
+    stale: false,
+    nextSave: { status: 'done', canReview: false },
+  })
+  expect(widget.columns).toHaveLength(1)
+})

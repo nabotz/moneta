@@ -39,6 +39,7 @@ export const WidgetPayload = z.discriminatedUnion('kind', [
     kind: z.literal('jar'),
     mode: JarPulseMode,
     nextSave: z.object({
+      status: z.enum(['ready', 'done', 'unavailable']),
       day: z.string().min(1),
       name: z.string().min(1).nullable(),
       amountCents: z.number().int().positive().nullable(),

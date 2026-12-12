@@ -72,7 +72,7 @@ export function buildWidgetPayload({
   const data = {
     columns,
     updatedAt,
-    stale: stale || columns.length < ids.length || columns.some((item) => !isFreshPulseQuote(item, now)),
+    stale: stale || columns.some((item) => !isFreshPulseQuote(item, now)),
   }
   if (!isJar || !plan) return { kind: 'movers', ...data }
 
@@ -84,6 +84,7 @@ export function buildWidgetPayload({
     kind: 'jar',
     mode: plan.mode,
     nextSave: {
+      status: ready && name ? 'ready' : save.status === 'confirmed' ? 'done' : 'unavailable',
       day,
       name,
       amountCents: ready ? save.amountCents : null,
