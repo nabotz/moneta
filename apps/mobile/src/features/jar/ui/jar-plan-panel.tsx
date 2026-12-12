@@ -19,6 +19,7 @@ import type { JarPlanPanelProps } from './jar-ui-types'
  * with fixture props, so it renders without a wallet, a proxy or a plan.
  */
 export function JarPlanPanel({
+  mode,
   plan,
   draft,
   draftSource,
@@ -42,6 +43,7 @@ export function JarPlanPanel({
   if (draft) {
     return (
       <JarPlanEditor
+        mode={mode}
         catalog={catalog}
         catalogMessage={catalogMessage}
         catalogState={catalogState}

@@ -79,7 +79,11 @@ export function JarFeatureEntry() {
 
 function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: string }) {
   const router = useRouter()
-  const { targets, addAsset } = useLocalSearchParams<{ targets?: string | string[]; addAsset?: string | string[] }>()
+  const { targets, addAsset, reviewSave } = useLocalSearchParams<{
+    targets?: string | string[]
+    addAsset?: string | string[]
+    reviewSave?: string | string[]
+  }>()
   const ledger = useBuyLedger(walletAddress, mode)
   const jar = useJar({
     mode,
@@ -92,6 +96,19 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
   const [commitError, setCommitError] = useState(false)
   const [dismissedProposal, setDismissedProposal] = useState<string | string[] | undefined>()
   const [dismissedAsset, setDismissedAsset] = useState<string>()
+  const consumedReview = useRef(false)
+  useEffect(() => {
+    if (!reviewSave) {
+      consumedReview.current = false
+      return
+    }
+    if (reviewSave !== mode || consumedReview.current || jar.catalogStatus === 'loading') return
+    if (jar.nextSave?.status === 'loading') return
+    consumedReview.current = true
+    const route = jar.reviewBuy()
+    router.setParams({ reviewSave: undefined })
+    if (route) router.push(route)
+  }, [jar, mode, reviewSave, router])
   const catalog = useMemo(
     () =>
       jar.catalog.map((item) => ({
@@ -164,6 +181,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
         </Text>
       ) : null}
       <JarPlanPanel
+        mode={mode}
         catalog={catalog}
         catalogState={catalogState}
         draft={draft?.plan ?? null}

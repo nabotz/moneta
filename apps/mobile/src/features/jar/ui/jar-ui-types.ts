@@ -21,6 +21,7 @@ export type JarUiPlan = {
   /** JavaScript weekday, 0 = Sunday through 6 = Saturday. */
   weekday: number
   reminderEnabled: boolean
+  priceAlerts?: import('@moneta/shared').PriceAlertSettings
 }
 
 export type JarUiAssetOption = {
@@ -125,6 +126,7 @@ export type JarUiReminder = {
 }
 
 export type JarPlanPanelProps = {
+  mode?: import('@moneta/shared').JarPulseMode
   plan: JarUiPlan
   /** Non-null while the target editor is open with uncommitted changes. */
   draft: JarUiPlan | null

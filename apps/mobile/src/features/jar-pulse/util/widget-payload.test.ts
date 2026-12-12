@@ -1,7 +1,7 @@
 import { WidgetPayload } from '@moneta/shared'
 import { catalogItems } from '@moneta/shared/fixtures'
 import { expect, it } from 'vitest'
-import { buildWidgetPayload } from './widget-payload'
+import { buildWidgetPayload, expireWidgetSave } from './widget-payload'
 
 const now = new Date('2026-12-12T09:02:00Z')
 const updatedAt = new Date('2026-12-12T09:00:00Z').toISOString()
@@ -78,4 +78,19 @@ it('distinguishes a confirmed save and leaves fresh columns fresh when another t
     nextSave: { status: 'done', canReview: false },
   })
   expect(widget.columns).toHaveLength(1)
+  const saturday = new Date(2026, 11, 19, 23, 59)
+  const sunday = new Date(2026, 11, 20)
+  expect(expireWidgetSave(widget, '2026-12-13', saturday)).toBe(widget)
+  const expired = expireWidgetSave(widget, '2026-12-13', sunday)
+  expect(expired).toEqual({
+    ...widget,
+    nextSave: {
+      status: 'unavailable',
+      day: widget.kind === 'jar' ? widget.nextSave?.day : undefined,
+      name: null,
+      amountCents: null,
+      canReview: false,
+    },
+  })
+  expect(expireWidgetSave(widget, undefined, saturday)).toEqual(expired)
 })

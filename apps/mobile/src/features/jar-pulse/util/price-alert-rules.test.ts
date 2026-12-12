@@ -1,5 +1,6 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import {
+  deliverPriceAlerts,
   emptyPriceAlertState,
   evaluatePriceAlerts,
   largestPriceTestAlert,
@@ -37,7 +38,7 @@ describe('Jar price alerts', () => {
       ['b', 'down'],
     ])
     const delivered = crossed.alerts.reduce(
-      (memory, alert) => recordPriceAlertDelivery(memory, alert.assetId, second),
+      (memory, alert) => recordPriceAlertDelivery(memory, alert, second),
       crossed.state,
     )
     expect(evaluatePriceAlerts({ settings, state: delivered, quotes, now: second, stale: false }).alerts).toEqual([])
@@ -71,9 +72,10 @@ describe('Jar price alerts', () => {
 
   it('keeps the daily cap and an elapsed cooldown past local midnight', () => {
     const yesterday = at(20)
-    const first = recordPriceAlertDelivery(emptyPriceAlertState(), 'apple', yesterday)
-    const state = recordPriceAlertDelivery(first, 'tesla', yesterday)
-    expect(recordPriceAlertDelivery(state, 'nike', yesterday)).toBe(state)
+    const up = (id: string, date: Date) => ({ ...quote(id, 6, date), direction: 'up' as const })
+    const first = recordPriceAlertDelivery(emptyPriceAlertState(), up('apple', yesterday), yesterday)
+    const state = recordPriceAlertDelivery(first, up('tesla', yesterday), yesterday)
+    expect(recordPriceAlertDelivery(state, up('nike', yesterday), yesterday)).toBe(state)
     const now = at(9, 0, 13)
     state.observations.apple = { change7d: 1, updatedAt: yesterday.toISOString() }
     const cooling = evaluatePriceAlerts({ settings, state, quotes: [quote('apple', 6, now)], now, stale: false })
@@ -88,7 +90,37 @@ describe('Jar price alerts', () => {
         stale: false,
       }).alerts,
     ).toHaveLength(1)
-    expect(recordPriceAlertDelivery(state, 'apple', after).day?.count).toBe(1)
+    expect(recordPriceAlertDelivery(state, up('apple', after), after).day?.count).toBe(1)
+  })
+
+  it('charges the cap and advances a crossing only after Android accepts that notification', async () => {
+    const previous = at(9)
+    const now = at(10)
+    let state = evaluatePriceAlerts({
+      settings,
+      state: emptyPriceAlertState(),
+      quotes: [quote('apple', 1, previous), quote('tesla', 2, previous)],
+      now: previous,
+      stale: false,
+    }).state
+    const quotes = [quote('apple', 12, now), quote('tesla', -8, now)]
+    const input = { settings, quotes, now, stale: false }
+    const send = vi.fn().mockRejectedValueOnce(new Error('Android schedule rejected')).mockResolvedValue('ok')
+    await deliverPriceAlerts(
+      evaluatePriceAlerts({ ...input, state }),
+      now,
+      send,
+      (next) => {
+        state = next
+      },
+      () => true,
+    )
+    expect(send).toHaveBeenCalledTimes(2)
+    expect(state.observations.apple).toMatchObject({ change7d: 1 })
+    expect(state.observations.tesla).toMatchObject({ change7d: -8 })
+    expect(Object.keys(state.lastDeliveredAt)).toEqual(['tesla'])
+    expect(state.day?.count).toBe(1)
+    expect(evaluatePriceAlerts({ ...input, state }).alerts.map(({ assetId }) => assetId)).toEqual(['apple'])
   })
 
   it('rechecks a night crossing in the morning and drops moves that reversed', () => {

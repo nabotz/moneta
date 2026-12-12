@@ -1,6 +1,6 @@
 # T13 Jar widget and price alerts
 
-The owner approved an Android 4×2 widget, local Jar price notifications, a /pulse endpoint and one periodic background task. On-device visuals, notification copy and editor settings wait for the approved mockup. Signed builds, live Scan and mainnet trades each require separate approval. Deploy /pulse and the existing logo route after Claude passes the read-only Worker review.
+The owner approved an Android 4×2 widget, local Jar price notifications, a /pulse endpoint and one periodic background task. The approved dark widget, notification actions and Jar step 2 settings are recorded in DECISIONS. Signed builds, live Scan and mainnet trades each require separate approval. Deploy /pulse and the existing logo route after Claude passes the read-only Worker review.
 
 ## Shared contract
 
@@ -11,9 +11,16 @@ The owner approved an Android 4×2 widget, local Jar price notifications, a /pul
 
 ## Parallel scope
 
-1. Alert rules own apps/mobile/src/features/jar-pulse/util/price-alert-rules.ts and its unit tests. Inputs are settings, the active plan's watched quotes with names and eligibility, the previous alert state and an injected clock. Detect crossings in either direction, rank by magnitude and update observations only with newer valid data. Apply local quiet hours, stale rejection, per-asset elapsed cooldown and the device-wide local-day cap. Output a direction and the proposed delivery state. Final title, body and action wording is pending.
+1. Alert rules own apps/mobile/src/features/jar-pulse/util/price-alert-rules.ts and its unit tests. Inputs are settings, the active plan's watched quotes, the previous alert state and an injected clock. Detect crossings in either direction and rank by magnitude. Preserve suppressed crossings until the next allowed run and discard reversals. Apply local quiet hours, stale rejection, per-asset elapsed cooldown and the device-wide local-day cap.
 2. Widget builder owns apps/mobile/src/features/jar-pulse/util/widget-payload.ts and its unit tests. Use shared types, Explore's top-three selector and JarNextSave. Handle no plan, pending or unavailable next save and stale snapshots. Select up to three columns without inventing prices. Native code renders this payload.
 3. Proxy lane owns apps/proxy/src/routes/pulse.ts, registration and focused proxy tests. Use the existing quote path and canonical ids and currency. Protect the cold path without daily KV writes on periodic price polls. Avoid caching stale responses as fresh. The implementation lane does no deploy.
 4. Coordinator owns the contract, dependencies, Android background and native module spike, and integration. Only expo-background-task and expo-task-manager may be installed. Define the task at module scope and register a 60 minute minimum interval. Android schedules it inexactly. One task covers widget refresh and alerts.
+
+## Lifecycle checks
+
+- Expire the serialized Jar save when the local Sunday week key changes. Keep market columns and prompt users to open Jar for a current recommendation until the app recomputes it.
+- Keep a neutral recurring weekly reminder. When the next occurrence has a fresh quote at its scheduled time, use a one-time priced notification and skip that occurrence of the neutral reminder. Later weeks keep the neutral copy until another fresh quote is available. The widget footer and the priced reminder use the shared CoinGecko attribution.
+- Commit a crossing and count the delivery only after Android accepts the notification. Keep rejected crossings eligible for retry and continue processing the batch.
+- Price-alert buy links require the active mode, one valid asset id, exactly 500 cents and no Jar occurrence id. Duplicate parameters cannot fall through to the ordinary Buy path.
 
 The freeze is December 14 at 12:00 WIB. Verify the pure rules, Worker cache, native widget and registered background task before integration review.

@@ -10,6 +10,7 @@ export type JarReminderAdapter = {
   list(): Promise<JarReminderSchedule[]>
   cancel(identifier: string): Promise<void>
   schedule(trigger: Omit<JarReminderSchedule, 'identifier'>): Promise<void>
+  reconcilePrice?(weekday: number): Promise<void>
 }
 export type JarReminderStatus = 'off' | 'scheduled' | 'permission-required' | 'denied' | 'error'
 
@@ -42,6 +43,7 @@ export function createJarReminderManager(adapter: JarReminderAdapter) {
             if (identifier !== match?.identifier) await adapter.cancel(identifier)
           }
           if (!match) await adapter.schedule({ weekday, hour: REMINDER_HOUR, minute: 0 })
+          await adapter.reconcilePrice?.(weekday)
           return 'scheduled'
         })
         .catch(() => 'error' as const)

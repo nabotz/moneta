@@ -7,11 +7,20 @@ import {
 } from '@moneta/shared'
 
 import { exploreHighlights } from '../../explore/util/explore-highlights'
+import { localWeekKey } from '../../jar/util/jar-calendar'
 import type { JarTarget } from '../../jar/util/jar-plan'
 import type { JarNextSave } from '../../jar/util/jar-save'
 import { isFreshPulseQuote } from './price-alert-rules'
 
 type WidgetPlan = { mode: JarPulseMode; nextSave: JarNextSave; targets: readonly JarTarget[] }
+
+export function expireWidgetSave(widget: WidgetPayload, week: string | undefined, now: Date): WidgetPayload {
+  if (widget.kind !== 'jar' || !widget.nextSave || week === localWeekKey(now)) return widget
+  return {
+    ...widget,
+    nextSave: { ...widget.nextSave, status: 'unavailable', name: null, amountCents: null, canReview: false },
+  }
+}
 
 function column(item: CatalogItem | undefined, pulseQuote?: PulseQuote): WidgetColumn | undefined {
   if (!item) return undefined

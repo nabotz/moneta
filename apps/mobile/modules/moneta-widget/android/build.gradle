@@ -1,0 +1,21 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'app.moneta.widget'
+version = '1.0.0'
+
+android {
+  namespace 'app.moneta.widget'
+}
+
+dependencies {
+  def notificationsProject = rootProject.findProject(':expo-notifications')
+  if (notificationsProject != null) {
+    compileOnly notificationsProject
+  } else {
+    def manifest = new groovy.json.JsonSlurper().parse(rootProject.file('../../../node_modules/expo-notifications/package.json'))
+    compileOnly("host.exp.exponent:expo.modules.notifications:${manifest.version}") { transitive = false }
+  }
+}

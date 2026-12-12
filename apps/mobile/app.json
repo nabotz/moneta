@@ -43,7 +43,8 @@
       ],
       "expo-status-bar",
       "expo-font",
-      "expo-notifications"
+      ["expo-notifications", { "icon": "./assets/images/android-icon-monochrome.png" }],
+      "expo-background-task"
     ],
     "scheme": "moneta",
     "slug": "moneta",

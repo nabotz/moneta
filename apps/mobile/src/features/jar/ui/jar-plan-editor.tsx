@@ -1,4 +1,5 @@
 import MaterialIcons from '@expo/vector-icons/MaterialIcons'
+import type { JarPulseMode } from '@moneta/shared'
 import { Button } from 'heroui-native/button'
 import { Input } from 'heroui-native/input'
 import { Select } from 'heroui-native/select'
@@ -9,6 +10,7 @@ import Animated from 'react-native-reanimated'
 import { useCSSVariable } from 'uniwind'
 
 import { ShellUiAction, usePressScale } from '@/features/shell/ui/shell-ui-action'
+import { PriceMovesSettings } from '@/features/jar-pulse/ui/price-moves-settings'
 import { typography } from '@/theme/typography'
 
 import {
@@ -36,6 +38,7 @@ const WEEKDAY_ORDER = [1, 2, 3, 4, 5, 6, 0] as const
 const SUGGESTED_SYMBOLS = ['AAPL', 'NVDA', 'KO', 'TSLA', 'QQQ', 'XAU']
 
 type JarPlanEditorProps = {
+  mode?: JarPulseMode
   draft: JarUiPlan
   catalog: JarUiAssetOption[]
   catalogState?: JarUiDataState
@@ -49,6 +52,7 @@ type JarPlanEditorProps = {
 }
 
 export function JarPlanEditor({
+  mode,
   draft,
   catalog,
   catalogState = 'ready',
@@ -368,6 +372,14 @@ export function JarPlanEditor({
                 Allow reminders
               </Button>
             </View>
+          ) : null}
+          {mode ? (
+            <PriceMovesSettings
+              mode={mode}
+              settings={draft.priceAlerts}
+              targets={draft.targets.map(({ assetId }) => ({ assetId, name: byId.get(assetId)?.name ?? assetId }))}
+              onChange={(priceAlerts) => onChange({ ...draft, priceAlerts })}
+            />
           ) : null}
         </>
       ) : null}

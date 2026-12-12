@@ -33,6 +33,7 @@ export type UseJarOptions = {
   proposedTargets?: string | string[]
   pendingOccurrenceId?: string
   reminders?: typeof jarReminderManager
+  observeOnly?: boolean
 }
 
 export function useJar({
@@ -42,6 +43,7 @@ export function useJar({
   proposedTargets,
   pendingOccurrenceId,
   reminders = jarReminderManager,
+  observeOnly = false,
 }: UseJarOptions) {
   const scope = useMemo(() => ({ walletAddress, mode }), [walletAddress, mode])
   const key = walletAddress ? jarStorageKey(scope) : 'disconnected'
@@ -90,18 +92,18 @@ export function useJar({
   }, [])
 
   useEffect(() => {
-    if (!walletAddress) return
+    if (!walletAddress || observeOnly) return
     const latest = readJarState(storage, scope)
     let updated = reconcileJarReceipts(latest, scope, confirmedReceipts)
     if (planIsUsable && nextSave?.status === 'below-minimum') updated = carryJarBudget(updated, new Date())
     if (updated !== latest) writeJarState(storage, scope, updated)
-  }, [confirmedReceipts, nextSave?.status, now, planIsUsable, scope, walletAddress])
+  }, [confirmedReceipts, nextSave?.status, now, observeOnly, planIsUsable, scope, walletAddress])
 
   const weekday = state.plan.reminderEnabled ? state.plan.weekday : null
   const [reminderStatus, setReminderStatus] = useState<JarReminderStatus>('off')
   const reminderSession = useRef<{ active: boolean } | null>(null)
   useEffect(() => {
-    if (!walletAddress) return
+    if (!walletAddress || observeOnly) return
     const session = { active: true }
     reminderSession.current = session
     const subscription = AppState.addEventListener('change', (status) => {
@@ -115,7 +117,7 @@ export function useJar({
       session.active = false
       subscription.remove()
     }
-  }, [reminders, scope, walletAddress, weekday])
+  }, [observeOnly, reminders, scope, walletAddress, weekday])
 
   function requestReminderPermission() {
     if (!walletAddress || weekday === null) return

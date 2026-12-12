@@ -6,7 +6,11 @@ import { Stack } from 'expo-router/stack'
 import { useCallback } from 'react'
 
 import { AppProviders } from '@/features/core/data-access/app-providers'
-import { useJarReminderNavigation } from '@/features/jar/data-access/expo-jar-reminders'
+import {
+  useJarReminderNavigation,
+  type JarNotificationDestination,
+} from '@/features/jar/data-access/expo-jar-reminders'
+import { JarPulseController } from '@/features/jar-pulse/ui/jar-pulse-controller'
 import { setTheme } from '@/features/shell/data-access/use-theme'
 import { appFontFamily } from '@/theme/typography'
 
@@ -14,7 +18,7 @@ setTheme('dark')
 
 function JarReminderNavigation() {
   const router = useRouter()
-  const open = useCallback((path: '/jar') => router.navigate(path), [router])
+  const open = useCallback((path: JarNotificationDestination) => router.navigate(path), [router])
 
   useJarReminderNavigation(open)
   return null
@@ -30,6 +34,7 @@ export default function Layout() {
 
   return (
     <AppProviders>
+      <JarPulseController />
       {navigationState?.key && <JarReminderNavigation />}
       <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name="(tabs)" />

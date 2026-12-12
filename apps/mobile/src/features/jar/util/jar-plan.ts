@@ -1,7 +1,15 @@
+import { PriceAlertSettings } from '@moneta/shared'
+
 export type JarMode = 'mainnet' | 'demo'
 export type JarScope = { walletAddress: string; mode: JarMode }
 export type JarTarget = { assetId: string; weightBps: number }
-export type JarPlan = { targets: JarTarget[]; weeklyCents: number; weekday: number; reminderEnabled: boolean }
+export type JarPlan = {
+  targets: JarTarget[]
+  weeklyCents: number
+  weekday: number
+  reminderEnabled: boolean
+  priceAlerts?: PriceAlertSettings
+}
 
 export const BASIS_POINTS = 10_000
 export const MINIMUM_CENTS = 100
@@ -38,6 +46,7 @@ export type JarValidationError =
   | 'invalid-weekly-amount'
   | 'invalid-weekday'
   | 'invalid-reminder'
+  | 'invalid-price-alerts'
 
 export type JarValidation<T> = { ok: true; value: T } | { ok: false; error: JarValidationError }
 
@@ -67,13 +76,24 @@ export function validateJarTargets(value: unknown, catalogIds?: ReadonlySet<stri
 
 export function validateJarPlan(value: unknown, catalogIds?: ReadonlySet<string>): JarValidation<JarPlan> {
   if (!isRecord(value)) return { ok: false, error: 'invalid-targets' }
-  const { weeklyCents, weekday, reminderEnabled } = value
+  const { weeklyCents, weekday, reminderEnabled, priceAlerts } = value
   if (!isJarCents(weeklyCents)) return { ok: false, error: 'invalid-weekly-amount' }
   if (!isWeekday(weekday)) return { ok: false, error: 'invalid-weekday' }
   if (typeof reminderEnabled !== 'boolean') return { ok: false, error: 'invalid-reminder' }
+  const alerts = PriceAlertSettings.optional().safeParse(priceAlerts)
+  if (!alerts.success) return { ok: false, error: 'invalid-price-alerts' }
   const targets = validateJarTargets(value.targets, catalogIds)
   if (!targets.ok) return targets
-  return { ok: true, value: { targets: targets.value, weeklyCents, weekday, reminderEnabled } }
+  return {
+    ok: true,
+    value: {
+      targets: targets.value,
+      weeklyCents,
+      weekday,
+      reminderEnabled,
+      ...(alerts.data ? { priceAlerts: alerts.data } : {}),
+    },
+  }
 }
 
 export function parseJarBasket(value: string | string[], catalogIds: ReadonlySet<string>): JarValidation<JarTarget[]> {

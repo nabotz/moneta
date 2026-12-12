@@ -75,14 +75,11 @@ export function evaluatePriceAlerts({
     }
   }
 
-  const alerts = candidates.sort(rankMoves).slice(0, left)
-  for (const { assetId, change7d, updatedAt } of alerts) {
-    observations[assetId] = { change7d, updatedAt }
-  }
-  return { state: { ...state, observations }, alerts }
+  return { state: { ...state, observations }, alerts: candidates.sort(rankMoves).slice(0, left) }
 }
 
-export function recordPriceAlertDelivery(state: PriceAlertState, assetId: string, now: Date): PriceAlertState {
+export function recordPriceAlertDelivery(state: PriceAlertState, alert: PriceAlert, now: Date): PriceAlertState {
+  const { assetId, change7d, updatedAt } = alert
   const time = now.getTime()
   const key = localDay(now)
   const count = state.day?.key === key ? state.day.count : 0
@@ -90,7 +87,33 @@ export function recordPriceAlertDelivery(state: PriceAlertState, assetId: string
     Object.entries(state.lastDeliveredAt).filter(([, value]) => time - value < DAY_MS),
   )
   if (count >= MAX_ALERTS_PER_DAY || Object.prototype.hasOwnProperty.call(lastDeliveredAt, assetId)) return state
-  return { ...state, lastDeliveredAt: { ...lastDeliveredAt, [assetId]: time }, day: { key, count: count + 1 } }
+  return {
+    observations: { ...state.observations, [assetId]: { change7d, updatedAt } },
+    lastDeliveredAt: { ...lastDeliveredAt, [assetId]: time },
+    day: { key, count: count + 1 },
+  }
+}
+
+export async function deliverPriceAlerts(
+  evaluation: ReturnType<typeof evaluatePriceAlerts>,
+  now: Date,
+  send: (alert: PriceAlert) => Promise<unknown>,
+  persist: (state: PriceAlertState) => void,
+  isCurrent: () => boolean,
+) {
+  let { state } = evaluation
+  if (!isCurrent()) return
+  persist(state)
+  for (const alert of evaluation.alerts) {
+    if (!isCurrent()) return
+    try {
+      await send(alert)
+    } catch {
+      continue
+    }
+    state = recordPriceAlertDelivery(state, alert, now)
+    persist(state)
+  }
 }
 
 export function largestPriceTestAlert(quotes: readonly WatchedQuote[], now: Date): PriceAlert | undefined {

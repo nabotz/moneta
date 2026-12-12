@@ -5,6 +5,7 @@ import {
   EtfResponse,
   HealthResponse,
   INSTALL_ID_HEADER,
+  PulseResponse,
   RecapResponse,
   ScanRequest,
   ScanResponse,
@@ -92,6 +93,18 @@ export function getSampleScan() {
 
 export const monetaApi = {
   health: (signal?: AbortSignal) => request('/health', HealthResponse, () => responses.health, { signal }),
+  pulse: (ids: readonly string[], signal?: AbortSignal) =>
+    request(
+      '/pulse',
+      PulseResponse,
+      () => ({
+        ...responses.catalog,
+        data: responses.catalog.data.flatMap(({ id, quote }) =>
+          ids.includes(id) && quote ? [{ ...quote, assetId: id, updatedAt: new Date().toISOString() }] : [],
+        ),
+      }),
+      { params: { ids: ids.join(','), currency: 'usd' }, signal },
+    ),
 
   catalog: ({ type, currency }: CatalogParams = {}, signal?: AbortSignal) =>
     request(
