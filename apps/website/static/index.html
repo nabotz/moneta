@@ -47,24 +47,35 @@
           <h2 id="workflow-title">From photo to portfolio.</h2>
           <p>See what a company has to do with your photo, check its market data, then decide what belongs in your Jar.</p>
         </div>
-        <div class="workflow">
+        <div class="workflow" id="workflow">
           <div class="workflow-steps" aria-label="App walkthrough">
-            <section class="workflow-step">
-              <h3><button type="button" aria-pressed="true" data-screen="scan" aria-controls="product-preview">Scan an everyday object</button></h3>
+            <section class="workflow-step" id="step-scan" data-step="scan" data-current>
+              <h3>Scan an everyday object</h3>
               <p>Take a photo or use the saved example. Moneta suggests listed companies and explains why they match.</p>
             </section>
-            <section class="workflow-step">
-              <h3><button type="button" aria-pressed="false" data-screen="explore" aria-controls="product-preview">Explore the market</button></h3>
+            <section class="workflow-step" id="step-explore" data-step="explore">
+              <h3>Explore the market</h3>
               <p>Check token prices and liquidity. Open company details for sourced context when it’s available.</p>
             </section>
-            <section class="workflow-step">
-              <h3><button type="button" aria-pressed="false" data-screen="jar" aria-controls="product-preview">Build a weekly Jar</button></h3>
+            <section class="workflow-step" id="step-jar" data-step="jar">
+              <h3>Build a weekly Jar</h3>
               <p>Choose your mix, set a reminder, and review each purchase before approving it with your wallet.</p>
             </section>
           </div>
-          <figure class="workflow-preview" id="product-preview">
-            <div class="phone preview-phone"><img id="preview-image" src="assets/scan.webp" width="672" height="1194" alt="Saved scan results with Apple as a match" loading="lazy"></div>
-            <figcaption><span id="preview-caption" aria-live="polite">Scan preview</span><a href="https://www.coingecko.com/en/api">Data by CoinGecko API</a></figcaption>
+          <figure class="workflow-preview" aria-label="Moneta app preview">
+            <div class="chapter-controls" role="group" aria-label="Choose a preview" hidden>
+              <button type="button" data-screen="scan" aria-pressed="true" aria-controls="preview-screens step-scan">Scan</button>
+              <button type="button" data-screen="explore" aria-pressed="false" aria-controls="preview-screens step-explore">Explore</button>
+              <button type="button" data-screen="jar" aria-pressed="false" aria-controls="preview-screens step-jar">Jar</button>
+            </div>
+            <div class="phone preview-phone">
+              <div class="preview-screens" id="preview-screens">
+                <img data-preview="scan" data-current src="assets/scan.webp" width="672" height="1194" alt="Saved scan results with Apple as a match" loading="lazy">
+                <img data-preview="explore" aria-hidden="true" src="assets/explore.webp" width="672" height="1194" alt="Explore with tokenized stock quotes and company listings" loading="lazy">
+                <img data-preview="jar" aria-hidden="true" src="assets/jar.webp" width="672" height="1194" alt="Jar with a simulated Apple holding and weekly saving plan" loading="lazy">
+              </div>
+            </div>
+            <figcaption><a href="https://www.coingecko.com/en/api">Data by CoinGecko API</a></figcaption>
           </figure>
         </div>
       </section>

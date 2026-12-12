@@ -1,24 +1,63 @@
-const previews = {
-  scan: ['Saved scan results with Apple as a match', 'Scan preview'],
-  explore: ['Explore with tokenized stock quotes and company listings', 'Explore preview'],
-  jar: ['A Jar with a simulated Apple holding and weekly saving plan', 'Jar preview'],
-};
+const workflow = document.querySelector('#workflow');
+const chapterControls = workflow.querySelector('.chapter-controls');
+const controls = [...chapterControls.querySelectorAll('[data-screen]')];
+const steps = [...workflow.querySelectorAll('[data-step]')];
+const screens = [...workflow.querySelectorAll('[data-preview]')];
+const storyLayout = matchMedia('(min-width: 860px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)');
+let activeChapter = 'scan';
+let observer;
 
-const controls = document.querySelectorAll('[data-screen]');
-const image = document.querySelector('#preview-image');
-const caption = document.querySelector('#preview-caption');
+function selectChapter(chapter) {
+  if (chapter === activeChapter) return;
+  activeChapter = chapter;
+
+  for (const control of controls) {
+    control.setAttribute('aria-pressed', String(control.dataset.screen === chapter));
+  }
+  for (const step of steps) {
+    step.toggleAttribute('data-current', step.dataset.step === chapter);
+  }
+  for (const screen of screens) {
+    const current = screen.dataset.preview === chapter;
+    screen.toggleAttribute('data-current', current);
+    screen.setAttribute('aria-hidden', String(!current));
+  }
+}
+
+function observeChapters() {
+  observer?.disconnect();
+  const enabled = storyLayout.matches && 'IntersectionObserver' in window;
+  workflow.toggleAttribute('data-scroll-story', enabled);
+  if (!enabled) return;
+
+  // Update when a chapter crosses the center line in either direction.
+  const center = Math.floor(window.innerHeight / 2);
+  observer = new IntersectionObserver(() => {
+    if (!storyLayout.matches) return;
+
+    const chapter = steps.find((step) => {
+      const bounds = step.getBoundingClientRect();
+      return bounds.top <= center && bounds.bottom > center;
+    });
+    if (chapter) selectChapter(chapter.dataset.step);
+  }, { rootMargin: `-${center}px 0px -${window.innerHeight - center - 1}px 0px` });
+
+  for (const step of steps) observer.observe(step);
+}
 
 for (const control of controls) {
   control.addEventListener('click', () => {
-    const screen = control.dataset.screen;
-    const [description, label] = previews[screen];
+    const chapter = control.dataset.screen;
+    selectChapter(chapter);
 
-    image.src = `assets/${screen}.webp`;
-    image.alt = description;
-    caption.textContent = label;
-
-    for (const option of controls) {
-      option.setAttribute('aria-pressed', String(option === control));
+    if (workflow.hasAttribute('data-scroll-story')) {
+      document.getElementById(`step-${chapter}`).scrollIntoView({ block: 'center' });
     }
   });
 }
+
+chapterControls.hidden = false;
+workflow.setAttribute('data-interactive', '');
+storyLayout.addEventListener('change', observeChapters);
+window.addEventListener('resize', observeChapters);
+observeChapters();
