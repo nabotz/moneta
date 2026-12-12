@@ -50,6 +50,8 @@ The owner found the initial Explore home at `1619f91` too busy and approved a sl
 
 The owner approved one signed universal APK from `6607274`. Claude built it using Option B after an unchanged retry, and the coordinator independently verified the APK archive, signer, package, alignment and Explore bundle. The owner has the phone checklist. Physical haptics and the final version name remain pending. Further signing requires a new approval. [Signed APK evidence](evidence/T12/signed-6607274/README.md)
 
+The three Jar clarity fixes merged at `fe8ef70` after Claude's review. Android dev-client QA confirmed the current and target mix labels, visible percentage units at 200 percent text, and the higher-contrast reminder track. The next approved APK can include these changes. [Jar clarity evidence](evidence/T7/ui/clarity/README.md)
+
 Claude backed up both replacement APKs outside the repository in `%USERPROFILE%\moneta-release\de3a51e\`. The backup file hashes match the verified release artifacts.
 
 Cancelled the two stale Orca tasks blocked by the 8 December shutdown. The Jar UI task `task_0d8e3bc30304` was replaced by `task_e333d95101f8` (commit `439ab76`), and the logic review `task_59f35f057a1b` was replaced by `task_98ba069aa93e`. Both replacement tasks completed. T7 merged at `c87bf23`.
