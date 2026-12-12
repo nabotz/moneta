@@ -77,6 +77,8 @@ export function JarFeatureEntry() {
   )
 }
 
+type JarDraft = { plan: JarPlan } & ({ source: 'editor' } | { source: 'basket'; targets: string })
+
 function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: string }) {
   const router = useRouter()
   const { targets, addAsset, reviewSave } = useLocalSearchParams<{
@@ -92,9 +94,8 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
     pendingOccurrenceId: ledger.pending?.jarOccurrenceId,
     proposedTargets: targets,
   })
-  const [draft, setDraft] = useState<{ plan: JarPlan; source: 'editor' | 'basket' } | null>(null)
+  const [draft, setDraft] = useState<JarDraft | null>(null)
   const [commitError, setCommitError] = useState(false)
-  const [dismissedProposal, setDismissedProposal] = useState<string | string[] | undefined>()
   const [dismissedAsset, setDismissedAsset] = useState<string>()
   const consumedReview = useRef(false)
   useEffect(() => {
@@ -124,7 +125,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
     jar.catalogStatus === 'stale-catalog' ? 'stale' : jar.catalogStatus === 'sample-data' ? 'ready' : jar.catalogStatus
   const mixHoldings = holdingsView(jar.valuation)
   const holdings = jar.demoPortfolio ? holdingsView(jar.demoPortfolio) : mixHoldings
-  const proposal = dismissedProposal === targets ? null : jar.basketProposal
+  const proposal = jar.basketProposal
   const selectedAsset =
     typeof addAsset === 'string' && addAsset !== dismissedAsset && catalogState === 'ready'
       ? catalog.find((item) => item.assetId === addAsset && item.buyable)
@@ -132,13 +133,17 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
   const proposedMix = selectedAsset ? addAssetToMix(jar.plan.targets, selectedAsset.assetId) : undefined
   const alreadyAdded = selectedAsset && jar.plan.targets.some((target) => target.assetId === selectedAsset.assetId)
 
+  function clearConsumedTargets() {
+    if (draft?.source === 'basket' && targets === draft.targets) router.setParams({ targets: undefined })
+  }
+
   function commit(next: JarPlan) {
     const result = jar.commitPlan(next)
     setCommitError(!result.ok)
     if (result.ok) {
       playActionHaptic('confirm')
       setDraft(null)
-      setDismissedProposal(targets)
+      clearConsumedTargets()
     }
   }
 
@@ -161,10 +166,10 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
           {selectedAsset.name} is already in your mix.
         </Text>
       )}
-      {proposal?.ok && !draft ? (
+      {proposal?.ok && typeof targets === 'string' && !draft ? (
         <Button
           className="min-h-12 rounded-xl"
-          onPress={() => setDraft({ plan: { ...jar.plan, targets: proposal.value }, source: 'basket' })}
+          onPress={() => setDraft({ plan: { ...jar.plan, targets: proposal.value }, source: 'basket', targets })}
           variant="outline"
         >
           Review suggested mix
@@ -180,6 +185,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
           This plan could not be saved. Check the settings or refresh the catalog.
         </Text>
       ) : null}
+      {draft?.source === 'basket' ? <Attribution /> : null}
       <JarPlanPanel
         mode={mode}
         catalog={catalog}
@@ -191,7 +197,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
         mixHoldings={mixHoldings}
         nextSave={nextSaveView(jar.nextSave, catalog)}
         onCancelEdit={() => {
-          if (draft?.source === 'basket') setDismissedProposal(targets)
+          clearConsumedTargets()
           setDraft(null)
           setCommitError(false)
         }}

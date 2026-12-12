@@ -21,7 +21,7 @@ import {
   samplePhotoSource,
 } from '../data-access/scan-photo'
 import type { ScanPhoto } from '../util/scan-image'
-import { scanAssetRoute, scanDemoRoute } from '../util/scan-results'
+import { scanAssetRoute, scanDemoRoute, scanJarRoute } from '../util/scan-results'
 import { createScanUpload, type ScanUploadState } from '../util/scan-upload'
 import { ScanUiCamera } from './scan-ui-camera'
 import { ScanUiResults, type ScanUiResultsProps } from './scan-ui-results'
@@ -88,11 +88,7 @@ export function ScanFeatureEntry() {
       onScanAgain: startOver,
     }
 
-    return !result.companies.length && result.fallback?.assetIds.length ? (
-      <ScanFallbackResults {...props} />
-    ) : (
-      <ScanUiResults {...props} />
-    )
+    return <ScanResults {...props} canOpenJar={mode !== undefined} />
   }
 
   const canSubmit = !isMockApi || photo.source === 'sample'
@@ -140,10 +136,24 @@ export function ScanFeatureEntry() {
   )
 }
 
-function ScanFallbackResults(props: ScanUiResultsProps) {
+function ScanResults({ canOpenJar, ...props }: ScanUiResultsProps & { canOpenJar: boolean }) {
+  const router = useRouter()
   const catalog = useCatalog({ currency: 'usd' })
-  const catalogNames = Object.fromEntries((catalog.data?.data ?? []).map(({ id, name }) => [id, name]))
-  return <ScanUiResults {...props} catalogNames={catalogNames} />
+  const jarRoute =
+    canOpenJar && catalog.isSuccess && catalog.fetchStatus !== 'paused' && !catalog.data.meta.stale
+      ? scanJarRoute(props.result, catalog.data.data)
+      : undefined
+  const catalogNames = props.result.fallback
+    ? Object.fromEntries((catalog.data?.data ?? []).map(({ id, name }) => [id, name]))
+    : undefined
+
+  return (
+    <ScanUiResults
+      {...props}
+      catalogNames={catalogNames}
+      onOpenJarDraft={jarRoute ? () => router.push(jarRoute) : undefined}
+    />
+  )
 }
 
 function ScanSourcePicker({ onPhoto }: { onPhoto(photo: ScanPhoto): void }) {

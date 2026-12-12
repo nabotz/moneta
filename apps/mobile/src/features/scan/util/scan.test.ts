@@ -1,11 +1,12 @@
 import { MAX_IMAGE_BYTES } from '@moneta/shared'
-import { responses, scanResult } from '@moneta/shared/fixtures'
+import { catalogItems, responses, scanResult } from '@moneta/shared/fixtures'
 import { describe, expect, it, vi } from 'vitest'
 
 import { MonetaApiError } from '../../api/data-access/moneta-api'
 import { parseBuyRoute } from '../../buy/util/buy-values'
 import { jpegByteLength, scanImageInputUri, scanRequest, type ScanPhoto } from './scan-image'
-import { scanAssetRoute, scanDemoRoute } from './scan-results'
+import { parseJarBasket } from '../../jar/util/jar-plan'
+import { scanAssetRoute, scanDemoRoute, scanJarRoute } from './scan-results'
 import { createScanUpload } from './scan-upload'
 
 vi.mock('../../api/data-access/install-id', () => ({ getInstallId: () => 'mock-install' }))
@@ -144,6 +145,50 @@ describe('scan result routes', () => {
     const noMatch = { ...scanResult, companies: [], fallback: { reason: 'Technology', assetIds: ['invesco-qqq-etf'] } }
     expect(scanAssetRoute(noMatch, 'invesco-qqq-etf')?.params.assetId).toBe('invesco-qqq-etf')
     expect(scanDemoRoute(noMatch, 'demo', 'invesco-qqq-etf')).toBeUndefined()
+  })
+
+  it('passes only unique eligible matches to the existing Jar draft route', () => {
+    const [apple, broadcom, micron] = scanResult.companies
+    const result = {
+      ...scanResult,
+      companies: [{ ...apple, confidence: 0.65 }, micron, broadcom, apple],
+    }
+    const route = scanJarRoute(result, catalogItems)
+    expect(route?.pathname).toBe('/jar')
+    expect(parseJarBasket(route!.params.targets, new Set(catalogItems.map(({ id }) => id)))).toEqual({
+      ok: true,
+      value: [
+        { assetId: 'apple', weightBps: 3334 },
+        { assetId: 'broadcom', weightBps: 3333 },
+        { assetId: 'micron-technology', weightBps: 3333 },
+      ],
+    })
+  })
+
+  it('omits weak matches and assets without a buyable scan quote or catalog listing', () => {
+    const [apple, broadcom, micron] = scanResult.companies
+    const result = {
+      ...scanResult,
+      companies: [
+        { ...apple, confidence: 0.5 },
+        { ...broadcom, confidence: 0.49 },
+        { ...micron, quote: null },
+        { ...micron, quote: { ...micron.quote!, buyable: false, liquidityUsd: 1 } },
+        { ...apple, assetId: 'walmart' },
+      ],
+    }
+    expect(scanJarRoute(result, catalogItems)).toEqual({
+      pathname: '/jar',
+      params: { targets: JSON.stringify([{ assetId: 'apple', weightBps: 10000 }]) },
+    })
+    expect(scanJarRoute(result, [])).toBeUndefined()
+    expect(scanJarRoute({ ...result, companies: result.companies.slice(1) }, catalogItems)).toBeUndefined()
+    expect(
+      scanJarRoute(
+        { ...result, companies: [], fallback: { reason: 'Technology', assetIds: ['invesco-qqq-etf'] } },
+        catalogItems,
+      ),
+    ).toBeUndefined()
   })
 
   it('opens T6 with 500 cents for eligible Demo matches only', () => {

@@ -28,6 +28,8 @@ export type ScanUiResultsProps = {
   onOpenAsset: (assetId: string) => void
   /** Opens the $5 Demo buy review (T6 `/buy` with `assetId` and `amountCents: '500'`). */
   onBuyDemo?: (assetId: string) => void
+  /** Opens the suggested mix for review in Jar when there are eligible matches. */
+  onOpenJarDraft?: () => void
   /** Returns to the camera, gallery and sample choices. */
   onScanAgain: () => void
   /** Catalog names for the ids in a theme fallback, when the integration already has the catalog. */
@@ -46,6 +48,7 @@ export function ScanUiResults({
   isSampleData,
   onBuyDemo,
   onOpenAsset,
+  onOpenJarDraft,
   onScanAgain,
   photoCredit,
   photoUri,
@@ -94,15 +97,26 @@ export function ScanUiResults({
           <Text className="text-muted" style={typography.caption}>
             Not financial advice.
           </Text>
-          {demoTarget ? <ShellUiAction label="Scan another photo" onPress={onScanAgain} primary={false} /> : null}
+          {demoTarget || onOpenJarDraft ? (
+            <ShellUiAction label="Scan another photo" onPress={onScanAgain} primary={false} />
+          ) : null}
         </View>
       </ScrollView>
 
-      <View className="border-t border-border bg-background px-4 py-3" style={{ paddingBottom: bottom + 12 }}>
+      <View className="gap-1 border-t border-border bg-background px-4 py-3" style={{ paddingBottom: bottom + 12 }}>
+        {demoTarget && onOpenJarDraft ? (
+          <ShellUiAction label="Open a Jar draft" onPress={onOpenJarDraft} primary={false} testID="scan-jar-draft" />
+        ) : null}
         <ShellUiAction
-          label={demoTarget ? `Review $5 demo buy of ${demoTarget.name}` : 'Scan another photo'}
-          onPress={demoTarget ? () => onBuyDemo?.(demoTarget.assetId) : onScanAgain}
-          testID={demoTarget ? `scan-demo-${demoTarget.assetId}` : undefined}
+          label={
+            demoTarget
+              ? `Review $5 demo buy of ${demoTarget.name}`
+              : onOpenJarDraft
+                ? 'Open a Jar draft'
+                : 'Scan another photo'
+          }
+          onPress={demoTarget ? () => onBuyDemo?.(demoTarget.assetId) : (onOpenJarDraft ?? onScanAgain)}
+          testID={demoTarget ? `scan-demo-${demoTarget.assetId}` : onOpenJarDraft ? 'scan-jar-draft' : undefined}
         />
       </View>
     </View>
