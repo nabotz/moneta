@@ -8,6 +8,10 @@ version = '1.0.0'
 
 android {
   namespace 'app.moneta.widget'
+
+  defaultConfig {
+    consumerProguardFiles 'consumer-rules.pro'
+  }
 }
 
 dependencies {
