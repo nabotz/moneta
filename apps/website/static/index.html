@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Scan the things you use, discover the companies behind them, and build a weekly investing habit with Moneta for Android.">
+    <meta name="theme-color" content="#f6f7f4">
+    <meta property="og:title" content="Moneta | Own what you see">
+    <meta property="og:description" content="Discover the companies behind the things you use. Explore tokenized stocks and build a weekly Jar on Solana.">
+    <title>Moneta | Own what you see</title>
+    <link rel="icon" href="assets/moneta-icon.png">
+    <link rel="preload" href="assets/geist.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script src="preview.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header shell">
+      <a class="wordmark" href="./" aria-label="Moneta home"><img src="assets/moneta-icon.png" width="36" height="36" alt="">Moneta</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-detail" href="#how-it-works">How it works</a>
+        <a class="nav-detail" href="#questions">Questions</a>
+        <a class="button button-outline" href="#android">{{androidLinkLabel}}</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="hero-label"><span></span> Built for Solana Seeker</p>
+          <h1 id="hero-title">Own what<br>you see.</h1>
+          <p class="hero-description">Point your camera at something you use. Discover the company behind it and explore its tokenized stock on Solana.</p>
+          <a class="button button-light" href="#how-it-works">See how it works</a>
+        </div>
+        <figure class="hero-visual">
+          <img class="hero-photo" src="assets/studio-phone.webp" alt="" fetchpriority="high">
+          <div class="focus-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="phone hero-phone">
+            <img src="assets/scan.webp" width="672" height="1194" alt="Moneta Scan results for a saved Apple photo, with an Apple ticker tag and company match">
+          </div>
+          <figcaption>Moneta on Android <span>Saved scan example</span></figcaption>
+        </figure>
+      </section>
+
+      <section id="how-it-works" class="section shell" aria-labelledby="workflow-title">
+        <div class="section-heading">
+          <h2 id="workflow-title">From photo to portfolio.</h2>
+          <p>See what a company has to do with your photo, check its market data, then decide what belongs in your Jar.</p>
+        </div>
+        <div class="workflow">
+          <div class="workflow-steps" aria-label="App walkthrough">
+            <section class="workflow-step">
+              <h3><button type="button" aria-pressed="true" data-screen="scan" aria-controls="product-preview">Scan an everyday object</button></h3>
+              <p>Take a photo or use the saved example. Moneta suggests listed companies and explains why they match.</p>
+            </section>
+            <section class="workflow-step">
+              <h3><button type="button" aria-pressed="false" data-screen="explore" aria-controls="product-preview">Explore the market</button></h3>
+              <p>Check token prices and liquidity. Open company details for sourced context when it’s available.</p>
+            </section>
+            <section class="workflow-step">
+              <h3><button type="button" aria-pressed="false" data-screen="jar" aria-controls="product-preview">Build a weekly Jar</button></h3>
+              <p>Choose your mix, set a reminder, and review each purchase before approving it with your wallet.</p>
+            </section>
+          </div>
+          <figure class="workflow-preview" id="product-preview">
+            <div class="phone preview-phone"><img id="preview-image" src="assets/scan.webp" width="672" height="1194" alt="Saved scan results with Apple as a match" loading="lazy"></div>
+            <figcaption><span id="preview-caption" aria-live="polite">Scan preview</span><a href="https://www.coingecko.com/en/api">Data by CoinGecko API</a></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="android" class="install shell" aria-labelledby="android-title">
+        <div>
+          <h2 id="android-title">Try Moneta on Android.</h2>
+          <p>Open Demo mode, scan the saved example, and approve a simulated purchase with a compatible wallet. Demo needs no funds and sends no onchain transaction.</p>
+        </div>
+        <div class="install-action">{{download}}</div>
+      </section>
+
+      <section id="questions" class="questions section shell" aria-labelledby="questions-title">
+        <h2 id="questions-title">Good to know.</h2>
+        <div class="question-list">
+          <details><summary>Do I need a Seeker?</summary><p>Moneta is built for Seeker and runs on compatible Android devices. To connect and approve actions, you need a compatible Solana wallet.</p></details>
+          <details><summary>What happens to my photos?</summary><p>Moneta prepares your photo on your phone and uploads it for recognition after you tap Scan photo. The <a href="privacy/">Privacy Policy</a> explains which services receive it and what stays on your device.</p></details>
+          <details><summary>What am I buying on Mainnet?</summary><p>You buy a token issued by a third party that tracks a reference asset. Token prices can diverge from that asset, and issuer rules and liquidity can affect what you can do with it. Read the <a href="terms/#market-risk">market risks</a> before trading.</p></details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <div class="footer-main">
+        <a class="wordmark" href="./" aria-label="Moneta home"><img src="assets/moneta-icon.png" width="30" height="30" alt="">Moneta</a>
+        <nav aria-label="Legal"><a href="terms/">Terms of Service</a><a href="privacy/">Privacy Policy</a>{{supportLink}}</nav>
+      </div>
+      <div class="footer-note"><p>Tokenized assets involve risk. Moneta does not provide financial advice.</p><a href="https://www.coingecko.com/en/api">Data by CoinGecko API</a></div>
+    </footer>
+  </body>
+</html>

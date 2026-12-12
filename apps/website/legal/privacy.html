@@ -1,0 +1,45 @@
+<p class="lead">This policy explains what {{publisher}} collects and shares when you use the Moneta website or Android app, what stays on your device, and the choices you have.</p>
+
+<section aria-labelledby="website">
+  <h2 id="website">Website visits</h2>
+  <p>The Moneta website does not set cookies or include advertising, tracking or analytics scripts. Its hosting provider may process basic request information, such as your IP address, browser and requested page, to deliver and protect the website. If you email us, we receive your address and anything you choose to include.</p>
+</section>
+
+<section aria-labelledby="photos">
+  <h2 id="photos">Photos you scan</h2>
+  <p>When you tap <strong>Scan photo</strong>, the app resizes the image on your device to a maximum edge of 1,024 pixels, converts it to JPEG to remove the original EXIF metadata, and compresses larger files. The app uploads the prepared image to the Moneta server over HTTPS.</p>
+  <p>The server sends the image to Google's Gemini API for recognition. If both Gemini attempts time out or return HTTP 503, the server may send the same image to Google Gemma on Cloudflare Workers AI. Cloudflare lists this model as using zero data retention. On the Gemini free tier, Google may use submitted content to improve its products under the applicable service terms. Avoid uploading faces, identification, private screens or other personal, sensitive or confidential material. <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> and <a href="https://developers.cloudflare.com/workers-ai/models/gemma-4-26b-a4b-it/">Cloudflare model documentation</a>.</p>
+  <p>Moneta does not keep a server-side photo library. The app removes its temporary photo file after the scan screen closes. You can decline camera and photo permissions and still use Explore, Jar and the saved scan example.</p>
+  <p>The bundled sample photo is <a href="https://commons.wikimedia.org/wiki/File:Iphone_back.jpg">“Iphone back.jpg” by Pang Kakit</a>, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+</section>
+
+<section aria-labelledby="wallet">
+  <h2 id="wallet">Wallet and transactions</h2>
+  <p>The app reads the public Solana address your wallet authorizes. When you open Jar or review a Mainnet purchase, Moneta can pass the address through its server to CoinGecko for balances and cost basis. Seeker Genesis Token and <code>.skr</code> lookups use a public Solana RPC. Jupiter receives your public address, USDC amount and token mint addresses to build a Mainnet swap. Your wallet holds the keys and handles approval.</p>
+  <p>Mainnet activity is recorded on the public Solana blockchain. Demo mode verifies a wallet message on your device and stores the simulated receipt locally. When you choose to share a receipt, Android passes the selected receipt details to the destination you choose.</p>
+</section>
+
+<section aria-labelledby="server">
+  <h2 id="server">Server requests and retention</h2>
+  <p>The Moneta API runs on Cloudflare Workers. It receives request paths and queries, which may contain an asset ID or public wallet address, and a random install identifier and IP address for rate limiting and abuse protection. It receives the prepared photo only for a live scan.</p>
+  <p>Workers Logs are enabled. A failed scan records details such as provider, failure category and HTTP status. That error record does not contain your photo, prompt or wallet address. Cloudflare may retain request metadata under its own observability policies.</p>
+  <p>We cache market data and wallet results. Wallet data remains fresh for 30 seconds and the weekly recap for one hour. Stale cache entries may be available for up to seven days during upstream errors. Rate-limit counters expire after their configured windows.</p>
+</section>
+
+<section aria-labelledby="device">
+  <h2 id="device">Data on your device</h2>
+  <p>The app stores your random install identifier, wallet connection authorization, Jar plan and local reminder settings, receipts and signatures, and your network and appearance preferences. Moneta does not ask for a seed phrase or offer an email sign-in.</p>
+  <p>Android delivers reminders locally. On builds that support price alerts or the Jar widget, a background task can request market quotes from the Moneta API. Alert preferences and notification scheduling stay on your device.</p>
+</section>
+
+<section aria-labelledby="choices">
+  <h2 id="choices">Your choices and children</h2>
+  <p>You can revoke app permissions in Android settings, turn off reminders or alerts, disconnect your wallet, or use Demo mode. Clearing the app's data or uninstalling it removes local data. This does not remove public blockchain records. If you have a privacy request, use the contact below.</p>
+  <p>Moneta is intended for adults and does not knowingly collect personal information from children.</p>
+</section>
+
+<section aria-labelledby="contact">
+  <h2 id="contact">Changes and contact</h2>
+  <p>We update this page when Moneta's data practices change. The date above identifies the current version.</p>
+  <p>{{contact}}</p>
+</section>

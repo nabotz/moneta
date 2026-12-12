@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{description}}">
+    <meta name="theme-color" content="#f6f7f4">
+    <title>{{title}} | Moneta</title>
+    <link rel="icon" href="../assets/moneta-icon.png">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header shell">
+      <a class="wordmark" href="../" aria-label="Moneta home"><img src="../assets/moneta-icon.png" width="36" height="36" alt="">Moneta</a>
+      <nav class="main-nav legal-nav" aria-label="Main navigation">{{navigation}}</nav>
+    </header>
+    <main id="main" class="legal shell">
+      <header class="legal-header">
+        <h1 id="document-title">{{title}}</h1>
+        <p>Last updated <time datetime="2026-12-12">12 December 2026</time></p>
+      </header>
+      <div class="legal-layout">
+        <nav class="legal-toc" aria-labelledby="toc-title">
+          <p id="toc-title">On this page</p>
+          <ul>{{contents}}</ul>
+        </nav>
+        <article class="legal-content" aria-labelledby="document-title">
+          {{body}}
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer shell">
+      <div class="footer-main">
+        <a class="wordmark" href="../" aria-label="Moneta home"><img src="../assets/moneta-icon.png" width="30" height="30" alt="">Moneta</a>
+        <nav aria-label="Legal">{{navigation}}{{supportLink}}</nav>
+      </div>
+    </footer>
+  </body>
+</html>
