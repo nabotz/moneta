@@ -27,7 +27,8 @@ export async function logoRoute(c: Context, fetchLogo: typeof fetch): Promise<Re
   if (cached) return cached;
 
   const upstream = await fetchLogo(CDN_ORIGIN + CDN_PREFIX + path.slice(LOCAL_PREFIX.length), {
-    redirect: 'error',
+    // Workerd supports manual redirects without a compatibility flag. Non-2xx is rejected below.
+    redirect: 'manual',
     signal: AbortSignal.timeout(3500),
   }).catch(() => undefined);
   const type = upstream?.headers.get('content-type')?.split(';')[0].trim();

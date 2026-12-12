@@ -36,7 +36,14 @@ describe('asset logo delivery', () => {
     expect(result.status).toBe(200);
     expect(result.headers.get('content-type')).toBe('image/png');
     expect(result.headers.get('cache-control')).toContain('max-age');
-    expect(fetchImpl).toHaveBeenCalledWith(cdnImage, expect.objectContaining({ redirect: 'error' }));
+    expect(fetchImpl).toHaveBeenCalledWith(cdnImage, expect.objectContaining({ redirect: 'manual' }));
     expect((await app.request('/catalog')).status).toBe(503);
+  });
+
+  it('rejects a CDN redirect without fetching the destination', async () => {
+    const fetchImpl = vi.fn(async () => Response.redirect('https://example.com/logo.png'));
+    const app = createApp({ fetchImpl });
+    expect((await app.request(logoPath)).status).toBe(404);
+    expect(fetchImpl).toHaveBeenCalledTimes(1);
   });
 });
