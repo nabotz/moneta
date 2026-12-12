@@ -52,6 +52,8 @@ The owner approved one signed universal APK from `6607274`. Claude built it usin
 
 The three Jar clarity fixes merged at `fe8ef70` after Claude's review. Android dev-client QA confirmed the current and target mix labels, visible percentage units at 200 percent text, and the higher-contrast reminder track. The next approved APK can include these changes. [Jar clarity evidence](evidence/T7/ui/clarity/README.md)
 
+The owner approved the Android widget and local price alerts, and moved feature freeze to 14 Dec 12:00 WIB. The reviewed /pulse and logo Worker is live from `400033a`. Health, the quote subset and the Apple image edge-cache hit were verified in production. [T13 Worker evidence](evidence/T13/worker.md)
+
 Claude backed up both replacement APKs outside the repository in `%USERPROFILE%\moneta-release\de3a51e\`. The backup file hashes match the verified release artifacts.
 
 Cancelled the two stale Orca tasks blocked by the 8 December shutdown. The Jar UI task `task_0d8e3bc30304` was replaced by `task_e333d95101f8` (commit `439ab76`), and the logic review `task_59f35f057a1b` was replaced by `task_98ba069aa93e`. Both replacement tasks completed. T7 merged at `c87bf23`.
