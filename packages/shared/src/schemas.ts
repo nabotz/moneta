@@ -112,6 +112,19 @@ export const CatalogItem = CatalogEntry.extend({ quote: AssetQuote.nullable() })
 export const CatalogResponse = envelope(z.array(CatalogItem));
 export type CatalogItem = z.infer<typeof CatalogItem>;
 
+// ---------- GET /pulse?ids=apple,nvidia&currency=usd ----------
+export const MAX_PULSE_IDS = 10;
+export const PulseAssetId = z.string().regex(/^[a-z0-9][a-z0-9_-]{0,127}$/);
+export const PulseQuote = AssetQuote.pick({ price: true, change7d: true, currency: true }).extend({
+  assetId: PulseAssetId,
+  price: z.number().positive(),
+  updatedAt: z.iso.datetime({ offset: true }),
+});
+export type PulseQuote = z.infer<typeof PulseQuote>;
+// Unavailable or unknown ids have no row. Stale upstream snapshots set meta.stale.
+export const PulseResponse = envelope(z.array(PulseQuote).max(MAX_PULSE_IDS));
+export type PulseResponse = z.infer<typeof PulseResponse>;
+
 // ---------- POST /scan ----------
 export const MAX_IMAGE_BYTES = 1_000_000;
 export const ScanRequest = z.object({
