@@ -80,7 +80,8 @@ export function JarPlanEditor({
     (symbol) => catalog.find((item) => item.symbol === symbol && item.buyable) ?? [],
   )
   const byId = new Map(catalog.map((item) => [item.assetId, item]))
-  const { height: windowHeight } = useWindowDimensions()
+  const { fontScale, height: windowHeight } = useWindowDimensions()
+  const [muted, foreground] = useCSSVariable(['--muted', '--foreground']) as [string, string]
 
   function toggleAsset(assetId: string) {
     setWeightInputs({})
@@ -213,8 +214,8 @@ export function JarPlanEditor({
             const item = byId.get(target.assetId)
             return (
               <View className="flex-row items-center gap-3 border-b border-border py-2" key={target.assetId}>
-                <View className="flex-1 gap-0.5">
-                  <Text className="text-foreground" style={typography.strong} numberOfLines={1}>
+                <View className="min-w-0 flex-1 gap-0.5">
+                  <Text className="text-foreground" style={typography.strong}>
                     {item?.name ?? target.assetId}
                   </Text>
                   <Text className="text-muted" style={typography.caption}>
@@ -222,16 +223,26 @@ export function JarPlanEditor({
                     {item && !item.buyable ? ' (not tradable on Solana)' : ''}
                   </Text>
                 </View>
-                <Input
-                  accessibilityLabel={`Share for ${item?.name ?? target.assetId} in percent`}
-                  className="min-h-12 w-20 font-sans text-right text-foreground"
-                  inputMode="decimal"
-                  keyboardType="decimal-pad"
-                  onChangeText={(text) => setWeight(target.assetId, text)}
-                  value={
-                    weightInputs[target.assetId] ?? (target.weightBps > 0 ? weightInputText(target.weightBps) : '')
-                  }
-                />
+                <View className="shrink-0 flex-row items-center gap-1">
+                  <Input
+                    accessibilityLabel={`Share for ${item?.name ?? target.assetId} in percent`}
+                    className={`min-h-12 font-sans text-right text-foreground ${fontScale >= 1.5 ? 'w-24 px-2' : 'w-20'}`}
+                    inputMode="decimal"
+                    keyboardType="decimal-pad"
+                    onChangeText={(text) => setWeight(target.assetId, text)}
+                    value={
+                      weightInputs[target.assetId] ?? (target.weightBps > 0 ? weightInputText(target.weightBps) : '')
+                    }
+                  />
+                  <Text
+                    accessible={false}
+                    importantForAccessibility="no"
+                    className="text-muted"
+                    style={typography.body}
+                  >
+                    %
+                  </Text>
+                </View>
                 <Pressable
                   accessibilityLabel={`Remove ${item?.name ?? target.assetId}`}
                   accessibilityRole="button"
@@ -345,6 +356,7 @@ export function JarPlanEditor({
             </View>
             <Switch
               accessibilityLabel="Weekly reminder"
+              animation={{ backgroundColor: { value: [muted, foreground] } }}
               hitSlop={12}
               isSelected={draft.reminderEnabled}
               onSelectedChange={(enabled) => onChange({ ...draft, reminderEnabled: enabled })}
