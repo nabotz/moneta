@@ -1,0 +1,94 @@
+import {
+  type CatalogItem,
+  type JarPulseMode,
+  type PulseQuote,
+  type WidgetColumn,
+  type WidgetPayload,
+} from '@moneta/shared'
+
+import { exploreHighlights } from '../../explore/util/explore-highlights'
+import type { JarTarget } from '../../jar/util/jar-plan'
+import type { JarNextSave } from '../../jar/util/jar-save'
+import { isFreshPulseQuote } from './price-alert-rules'
+
+type WidgetPlan = { mode: JarPulseMode; nextSave: JarNextSave; targets: readonly JarTarget[] }
+
+function column(item: CatalogItem | undefined, pulseQuote?: PulseQuote): WidgetColumn | undefined {
+  if (!item) return undefined
+  const quote = pulseQuote ?? item.quote
+  if (!quote || !Number.isFinite(quote.price) || quote.price <= 0 || !Number.isFinite(quote.change7d)) return undefined
+  const updatedAt = Date.parse(quote.updatedAt)
+  if (!Number.isFinite(updatedAt)) return undefined
+  return {
+    assetId: item.id,
+    name: item.name,
+    symbol: item.symbol,
+    price: quote.price,
+    change7d: quote.change7d,
+    currency: quote.currency,
+    updatedAt: new Date(updatedAt).toISOString(),
+  }
+}
+
+export function buildWidgetPayload({
+  items,
+  plan,
+  pulse,
+  previous,
+  stale,
+  now,
+}: {
+  items: readonly CatalogItem[]
+  plan?: WidgetPlan
+  pulse?: readonly PulseQuote[]
+  previous?: WidgetPayload
+  stale: boolean
+  now: Date
+}): WidgetPayload {
+  const byId = new Map(items.map((item) => [item.id, item]))
+  const quotes = new Map(pulse?.map((quote) => [quote.assetId, quote]))
+  const isJar = Boolean(plan?.targets.length)
+  const sameKind = previous?.kind === (isJar ? 'jar' : 'movers')
+  const canUsePrevious = sameKind && (previous?.kind !== 'jar' || previous.mode === plan?.mode)
+  const previousColumns = new Map(canUsePrevious ? previous?.columns.map((item) => [item.assetId, item]) : undefined)
+  const ids =
+    isJar && plan
+      ? [...plan.targets]
+          .sort((a, b) => b.weightBps - a.weightBps || a.assetId.localeCompare(b.assetId))
+          .slice(0, 3)
+          .map(({ assetId }) => assetId)
+      : pulse && canUsePrevious
+        ? [...previousColumns.keys()]
+        : exploreHighlights(items).map(({ id }) => id)
+  const columns = ids.flatMap((id) => {
+    const last = previousColumns.get(id)
+    const live = !pulse || quotes.has(id) ? column(byId.get(id), quotes.get(id)) : undefined
+    return (stale ? (last ?? live) : (live ?? last)) ?? []
+  })
+  const updatedAt = columns.reduce<string | null>(
+    (oldest, item) => (!oldest || item.updatedAt < oldest ? item.updatedAt : oldest),
+    null,
+  )
+  const data = {
+    columns,
+    updatedAt,
+    stale: stale || columns.length < ids.length || columns.some((item) => !isFreshPulseQuote(item, now)),
+  }
+  if (!isJar || !plan) return { kind: 'movers', ...data }
+
+  const save = plan.nextSave
+  const day = save.nextDate.toLocaleDateString('en-US', { weekday: 'long' })
+  const ready = save.status === 'ready' || save.status === 'review'
+  const name = ready ? (byId.get(save.assetId)?.name ?? null) : null
+  return {
+    kind: 'jar',
+    mode: plan.mode,
+    nextSave: {
+      day,
+      name,
+      amountCents: ready ? save.amountCents : null,
+      canReview: ready && Boolean(name),
+    },
+    ...data,
+  }
+}

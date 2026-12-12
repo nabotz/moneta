@@ -1,0 +1,45 @@
+import { WidgetPayload } from '@moneta/shared'
+import { catalogItems } from '@moneta/shared/fixtures'
+import { expect, it } from 'vitest'
+import { buildWidgetPayload } from './widget-payload'
+
+const now = new Date('2026-12-12T09:02:00Z')
+const updatedAt = new Date('2026-12-12T09:00:00Z').toISOString()
+const items = catalogItems.map((item) => ({ ...item, quote: item.quote ? { ...item.quote, updatedAt } : null }))
+
+it('uses the Explore movers and keeps their previous values when a refresh fails', () => {
+  const widget = buildWidgetPayload({ items, now, stale: false })
+  expect(WidgetPayload.parse(widget).kind).toBe('movers')
+  expect(widget.columns).toHaveLength(3)
+  const failed = buildWidgetPayload({ items, previous: widget, pulse: [], stale: true, now })
+  expect(failed).toEqual({ ...widget, stale: true })
+})
+
+it('displays the scheduled Jar save and preserves target order by size', () => {
+  const widget = buildWidgetPayload({
+    items,
+    now,
+    stale: false,
+    plan: {
+      mode: 'demo',
+      targets: [
+        { assetId: 'nvidia', weightBps: 1000 },
+        { assetId: 'apple', weightBps: 9000 },
+      ],
+      nextSave: {
+        status: 'ready',
+        assetId: 'apple',
+        amountCents: 525,
+        availableCents: 525,
+        week: '2026-12-13',
+        nextDate: now,
+      },
+    },
+  })
+  expect(WidgetPayload.parse(widget)).toMatchObject({
+    kind: 'jar',
+    mode: 'demo',
+    nextSave: { amountCents: 525, name: 'Apple', canReview: true },
+  })
+  expect(widget.columns.map(({ assetId }) => assetId)).toEqual(['apple', 'nvidia'])
+})
