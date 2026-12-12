@@ -25,3 +25,9 @@ The clean-install test uses the dedicated release AVD in a temporary disk overla
 The APK installed on the dedicated API 36 emulator. Two launch attempts and launcher widget placement reproduced a crash in AndroidX Startup. WorkManager could not reflectively construct its Room database. This candidate is blocked for submission. The launcher could place the widget, while the widget could not load data or open a save. Wallet and Scan checks could not start. [Device QA evidence](qa/README.md)
 
 App R8 kept WorkDatabase_Impl as a class and stripped its public no-argument constructor. The targeted consumer keep rule is in f8f3054 on fix/t13-workmanager-startup. [Expo SDK 58 upstream report](https://github.com/expo/expo/issues/52173) · [Android R8 constructor rules](https://developer.android.com/topic/performance/app-optimization/full-mode)
+
+## Fix verification
+
+The app minify task passed without packaging or signing at f8f3054. Its effective R8 configuration contains the explicit constructor rule. R8 seeds lists WorkDatabase_Impl(), and direct inspection of the resulting classes.dex confirmed a public, executable no-argument WorkDatabase_Impl constructor. The replacement still needs an authorized APK install and cold launch to verify runtime behavior.
+
+The debug APK under the generated Android directory was recreated for x86_64 after prebuild cleared the old output. The development emulator was left running only if already open. The QA emulator uses its separate temporary overlay.
