@@ -11,7 +11,9 @@
     <link rel="icon" href="assets/moneta-icon.png">
     <link rel="preload" href="assets/geist.ttf" as="font" type="font/ttf" crossorigin>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="cinema.css">
     <script src="preview.js" defer></script>
+    <script src="cinema.js" type="module"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -25,22 +27,66 @@
     </header>
 
     <main id="main">
-      <section class="hero shell" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="hero-label"><span></span> Built for Solana Seeker</p>
-          <h1 id="hero-title">Own what<br>you see.</h1>
-          <p class="hero-description">Point your camera at something you use. Discover the company behind it and explore its tokenized stock on Solana.</p>
-          <a class="button button-light" href="#how-it-works">See how it works</a>
-        </div>
-        <figure class="hero-visual">
-          <img class="hero-photo" src="assets/studio-phone.webp" alt="" fetchpriority="high">
-          <div class="focus-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-          <div class="phone hero-phone">
-            <img src="assets/scan.webp" width="672" height="1194" alt="Moneta Scan results for a saved Apple photo, with an Apple ticker tag and company match">
+      <div class="experience shell" id="experience">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="hero-label"><span></span> Built for Solana Seeker</p>
+            <h1 id="hero-title"><span class="title-line"><span>Own what</span></span> <span class="title-line"><span>you see.</span></span></h1>
+            <p class="hero-description">Point your camera at something you use. Discover the company behind it and explore its tokenized stock on Solana.</p>
+            <a class="button button-light" href="#how-it-works" data-start-tour>See how it works</a>
           </div>
-          <figcaption>Moneta on Android <span>Saved scan example</span></figcaption>
-        </figure>
-      </section>
+          <div class="scene-copy cinema-only">
+            <div class="scene-chapter" data-copy="scan" aria-hidden="true">
+              <p class="scene-label">Scan</p><h2>Find the company behind it.</h2>
+              <p>The saved example identifies Apple. Moneta explains why it matched your photo.</p>
+            </div>
+            <div class="scene-chapter" data-copy="explore" aria-hidden="true">
+              <p class="scene-label">Explore</p><h2>Look beyond the ticker.</h2>
+              <p>Check the token’s price and liquidity before deciding whether to buy.</p>
+            </div>
+            <div class="scene-chapter" data-copy="jar" aria-hidden="true">
+              <p class="scene-label">Jar</p><h2>Make it a weekly habit.</h2>
+              <p>Choose a mix and set a reminder. You review and approve each purchase.</p>
+            </div>
+          </div>
+          <figure class="hero-visual">
+            <div class="shot-matte">
+              <img class="hero-photo" src="assets/studio-phone.webp" alt="" fetchpriority="high">
+            </div>
+            <div class="scene-panel cinema-only" aria-hidden="true"></div>
+            <div class="focus-frame" aria-hidden="true"><i></i><i></i><i></i><i></i><span class="scan-sweep cinema-only"></span></div>
+            <div class="scan-match cinema-only" aria-hidden="true"><span class="match-pin"></span><span>Apple <strong>AAPL</strong></span></div>
+            <div class="phone hero-phone" id="cinema-screens">
+              <div class="hero-screens">
+                <img data-hero-screen="overview" class="cinema-only" src="assets/scan-entry.webp" width="672" height="1493" alt="Moneta's Scan screen with the saved photo ready to try" aria-hidden="true">
+                <img data-hero-screen="scan" src="assets/scan.webp" width="672" height="1194" alt="Moneta Scan results for a saved Apple photo, with an Apple ticker tag and company match">
+                <img data-hero-screen="explore" class="cinema-only" src="assets/explore.webp" width="672" height="1194" alt="Explore with market quotes for tokenized stocks" aria-hidden="true" loading="lazy">
+                <img data-hero-screen="jar" class="cinema-only" src="assets/jar.webp" width="672" height="1194" alt="Jar with its first simulated Apple holding" aria-hidden="true" loading="lazy">
+              </div>
+            </div>
+            <div class="scene-detail market-detail cinema-only" aria-hidden="true">
+              <p>Market snapshot</p><div class="detail-crop"><img src="assets/market-detail.webp" width="540" height="276" alt="" loading="lazy"></div>
+            </div>
+            <div class="scene-detail receipt-detail cinema-only" aria-hidden="true">
+              <p>Demo receipt</p><div class="detail-crop"><img src="assets/receipt.webp" width="540" height="280" alt="" loading="lazy"></div>
+            </div>
+            <figcaption>Moneta on Android <span>Saved scan example</span></figcaption>
+          </figure>
+          <div class="scene-navigation cinema-only">
+            <div class="scene-progress" aria-hidden="true"><span></span></div>
+            <div class="scene-navigation-row">
+              <div class="scene-buttons" role="group" aria-label="Choose a scene">
+                <button type="button" data-seek="overview" aria-pressed="true" aria-controls="cinema-screens">Overview</button>
+                <button type="button" data-seek="scan" aria-pressed="false" aria-controls="cinema-screens">Scan</button>
+                <button type="button" data-seek="explore" aria-pressed="false" aria-controls="cinema-screens">Explore</button>
+                <button type="button" data-seek="jar" aria-pressed="false" aria-controls="cinema-screens">Jar</button>
+              </div>
+              <a class="scene-credit" href="https://www.coingecko.com/en/api">Data by CoinGecko API</a>
+              <a class="scene-skip" href="#android">Try on Android <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+        </section>
+      </div>
 
       <section id="how-it-works" class="section shell" aria-labelledby="workflow-title">
         <div class="section-heading">

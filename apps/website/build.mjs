@@ -50,7 +50,9 @@ await mkdir(`${output}/assets`, { recursive: true });
 await cp(new URL('static/assets/', source), `${output}/assets`, { recursive: true });
 await Promise.all([
   copyFile(new URL('static/styles.css', source), `${output}/styles.css`),
+  copyFile(new URL('static/cinema.css', source), `${output}/cinema.css`),
   copyFile(new URL('static/preview.js', source), `${output}/preview.js`),
+  copyFile(new URL('static/cinema.js', source), `${output}/cinema.js`),
   copyFile(new URL('../mobile/assets/fonts/Geist-Variable.ttf', source), `${output}/assets/geist.ttf`),
   copyFile(new URL('../mobile/assets/fonts/OFL-Geist.txt', source), `${output}/assets/OFL-Geist.txt`),
   copyFile(new URL('../../docs/release/assets/moneta-icon-512.png', source), `${output}/assets/moneta-icon.png`),
