@@ -9,7 +9,7 @@
  * If Coingecko has no RWA market row for an id (new listing, delisted), we fall back to the onchain
  * token price for the mint. Still no price → `quote: null`, which the contract allows.
  */
-import type { AssetQuote, CatalogEntry, Currency } from '@moneta/shared';
+import { PulseQuote, type AssetQuote, type CatalogEntry, type Currency } from '@moneta/shared';
 import { TTL, cacheKey, swr, type CacheStore, type StaleTracker } from './cache';
 import type { CoingeckoClient, MarketRow, OnchainTokenRow } from './coingecko';
 import type { Converter } from './currency';
@@ -167,5 +167,27 @@ export class QuoteService {
   async quoteFor(entry: CatalogEntry, currency: Currency): Promise<AssetQuote | null> {
     const details = await this.marketDetailsFor([entry], currency);
     return details.get(entry.id)?.quote ?? null;
+  }
+
+  /** Pulse requires a real weekly change and source time. Onchain fallback supplies neither. */
+  async pulseQuotesFor(entries: CatalogEntry[], currency: Currency): Promise<PulseQuote[]> {
+    const rate = await this.converter.rateFor(currency);
+    const quotes: PulseQuote[] = [];
+    for (const ids of chunk(entries.map(({ id }) => id).sort(), 250)) {
+      const markets = await this.markets(ids);
+      for (const assetId of ids) {
+        const row = markets.get(assetId);
+        if (row?.price === undefined || row.change7d === undefined) continue;
+        const quote = PulseQuote.safeParse({
+          assetId,
+          price: round(row.price * rate),
+          change7d: round(row.change7d, 4),
+          currency,
+          updatedAt: row.updatedAt,
+        });
+        if (quote.success) quotes.push(quote.data);
+      }
+    }
+    return quotes;
   }
 }

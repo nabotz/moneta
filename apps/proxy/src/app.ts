@@ -21,6 +21,7 @@ import { assetRoute } from './routes/asset';
 import { catalogRoute } from './routes/catalog';
 import { etfRoute } from './routes/etf';
 import { logoRoute } from './routes/logo';
+import { createPulseRoute } from './routes/pulse';
 import { recapRoute } from './routes/recap';
 import { walletRoute } from './routes/wallet';
 import { handleScan, scanErrorResponse } from './scan';
@@ -40,6 +41,7 @@ export interface AppOptions extends ServiceOptions {
 
 export function createApp(options: AppOptions = {}) {
   const app = new Hono<{ Bindings: Env; Variables: Variables }>();
+  const pulseRoute = createPulseRoute();
 
   app.use('*', cors({ origin: '*', allowHeaders: ['content-type', INSTALL_ID_HEADER], maxAge: 86400 }));
   app.get('/logos/:imageId/:size/:file', (c) => logoRoute(c, options.fetchImpl ?? fetch));
@@ -90,6 +92,8 @@ export function createApp(options: AppOptions = {}) {
     c.set('services', new ProxyServices(env, options));
     await next();
   });
+
+  app.get('/pulse', (c) => pulseRoute(c, c.var.services));
 
   app.use('*', async (c, next) => {
     const declared = Number(c.req.header('content-length') ?? '0');
