@@ -1,0 +1,5 @@
+ADB target emulator-5580 (Moneta_Release_QA_API36). Verified before any Scan interaction.
+Airplane mode: 1
+Wi-Fi: Wifi is disabled
+Mobile data: 0
+Active default network: none
