@@ -23,6 +23,7 @@ import { BUY_SLIPPAGE_BPS, HIGH_PRICE_IMPACT } from '../data-access/jupiter-buil
 import { useBuyFlow } from '../data-access/use-buy-flow'
 import { dollarsToCents, formatCents, formatSkrPrice, type parseBuyRoute } from '../util/buy-values'
 import { formatSkrTime } from '../util/demo-skr-payment'
+import { ApprovalReturn } from './approval-return'
 import { BuyDemoPayment } from './buy-demo-payment'
 import { BuyQuoteRetry } from './buy-quote-retry'
 import { BuyButton, BuyRow, BuyWarning, buyExplorerLink, formatQuantity, formatUsd } from './buy-ui'
@@ -98,6 +99,27 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
           ) : null}
         </Receipt>
       </View>
+    )
+  }
+
+  if (!pending?.signature && (flow.declined || (busy === 'submit' && prepared))) {
+    const payment = buy?.mode === 'demo' ? buy.skrQuote?.payment : undefined
+    const cost = payment ? payment.amount + ' SKR' : prepared ? formatUsd(prepared.cents / 100) : ''
+    const request = demo ? 'Sign the Demo message for' : 'Review the Mainnet purchase of'
+    return (
+      <ApprovalReturn
+        key={flow.declined ? 'declined' : 'signing'}
+        declined={flow.declined}
+        onReview={flow.dismissDecline}
+        description={
+          request +
+          ' ' +
+          cost +
+          ' of ' +
+          (prepared?.catalog.asset.name ?? route.assetId) +
+          '. Return here to see the result.'
+        }
+      />
     )
   }
 
@@ -300,6 +322,11 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
             </View>
           </>
         )}
+        {flow.signingFailed ? (
+          <Text accessibilityRole="header" className="text-foreground" style={typography.section}>
+            Wallet could not sign
+          </Text>
+        ) : null}
         {status ? (
           <Text accessibilityLiveRegion="polite" className="text-foreground" style={typography.body}>
             {status}
