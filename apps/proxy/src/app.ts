@@ -142,6 +142,7 @@ export function createApp(options: AppOptions = {}) {
     handleScan(c.req.raw, c.var.services.envForScan, {
       services: c.var.services,
       deadline: c.var.scanDeadline,
+      waitUntil: (promise) => c.executionCtx.waitUntil(promise),
     }),
   );
 

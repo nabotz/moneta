@@ -10,10 +10,10 @@ import { createMatcher } from '../../apps/proxy/src/scan/matcher';
 import {
   GEMINI_BASE_URL,
   GEMINI_MODEL,
+  GEMMA_HEDGE_DELAY_MS,
   WORKERS_AI_MODEL,
-  VisionError,
-  analyzePhoto,
 } from '../../apps/proxy/src/scan/vision';
+import { SCAN_TIMEOUT_MS } from '../../apps/proxy/src/scan/deadline';
 import { loadDataset } from './dataset';
 import { openLiveBinding } from './live-binding';
 
@@ -45,6 +45,7 @@ interface Row {
   workersAiInput?: number;
   workersAiOutput?: number;
   failureProvider?: string;
+  selectedProvider?: 'gemini' | 'workers_ai';
   meteredRequests: number;
   input: number;
   output: number;
@@ -101,7 +102,10 @@ function summarize(rows: Row[], catalog: ReadonlyMap<string, CatalogEntry['type'
     maxMs: allLatency.at(-1) ?? null,
     requests: rows.reduce((total, row) => total + row.requests, 0),
     workersAiRequests: rows.reduce((total, row) => total + (row.workersAiRequests ?? 0), 0),
-    workersAiSuccesses: rows.filter((row) => row.status === 200 && row.workersAiRequests).length,
+    workersAiWins: rows.filter((row) => row.status === 200 && row.selectedProvider === 'workers_ai').length,
+    workersAiMetered: rows.filter(({ workersAiInput }) => workersAiInput !== undefined).length,
+    workersAiInput: rows.reduce((total, row) => total + (row.workersAiInput ?? 0), 0),
+    workersAiOutput: rows.reduce((total, row) => total + (row.workersAiOutput ?? 0), 0),
     meanPaidEquivalentUsd: average(costs),
     scansWithMeasuredCost: costs.length,
   };
@@ -119,6 +123,7 @@ async function main() {
       'check-thresholds': { type: 'boolean' },
       'live-reliability': { type: 'boolean' },
       'forced-only': { type: 'boolean' },
+      'whole-path-only': { type: 'boolean' },
       examples: { type: 'string' },
       output: { type: 'string' },
     },
@@ -131,7 +136,8 @@ async function main() {
   }
   if (!values.review)
     throw new EvalError('Live evaluation requires --review to bind each inspected scene to its JPEG hash.');
-  const live = values['live-reliability'] === true || values['forced-only'] === true;
+  if (values['forced-only'] && values['whole-path-only']) throw new EvalError('Select only one live pass.');
+  const live = values['live-reliability'] || values['forced-only'] || values['whole-path-only'];
   if (live && (dataset.manifestSha256 !== frozenManifest || dataset.photos.length !== 30 || values.exclude)) {
     throw new EvalError(
       'Reliability evaluation requires all 30 frozen, reviewed files and its built-in label exclusion.',
@@ -152,10 +158,7 @@ async function main() {
   const photos = dataset.photos.filter((photo) => {
     if (selected && !selected.includes(photo.id)) return false;
     if (live && photo.id === excludedScene) {
-      exclusions.push({
-        id: photo.id,
-        reason: 'excluded from match scoring in scene review',
-      });
+      exclusions.push({ id: photo.id, reason: 'excluded from match scoring in scene review' });
       return true;
     }
     if (excluded.has(photo.id)) {
@@ -164,10 +167,7 @@ async function main() {
     }
     const missingIds = photo.expectedAssetIds.filter((id) => !catalog.has(id));
     if (missingIds.length)
-      exclusions.push({
-        id: photo.id,
-        reason: `expected ids absent from catalog: ${missingIds.join(', ')}`,
-      });
+      exclusions.push({ id: photo.id, reason: `expected ids absent from catalog: ${missingIds.join(', ')}` });
     return missingIds.length === 0;
   });
   if (!photos.length || (live && !selected && photos.length !== 30))
@@ -240,10 +240,7 @@ async function main() {
         const response = await handleScan(
           new Request('https://local.invalid/scan', {
             method: 'POST',
-            body: JSON.stringify({
-              imageBase64: photo.bytes.toString('base64'),
-              mimeType: 'image/jpeg',
-            }),
+            body: JSON.stringify({ imageBase64: photo.bytes.toString('base64'), mimeType: 'image/jpeg' }),
           }),
           {
             VISION_API_KEY: force ? 'forced-503-eval' : apiKey,
@@ -257,28 +254,26 @@ async function main() {
             },
           },
           {
-            analyze: async (image, env, options) => {
-              try {
-                const vision = await analyzePhoto(image, env, {
-                  ...options,
-                  fetchImpl: force
-                    ? async () => {
-                        row.forced503s = (row.forced503s ?? 0) + 1;
-                        return new Response(null, { status: 503 });
-                      }
-                    : recordedFetch,
-                  onUsage: ({ input, output }, reportedModel) => {
-                    if (row.workersAiRequests) {
-                      row.workersAiInput = input;
-                      row.workersAiOutput = output;
-                      return;
-                    }
-                    row.meteredRequests += 1;
-                    row.input += input;
-                    row.output += output;
-                    if (reportedModel && /^gemini-[a-z0-9.-]+$/.test(reportedModel)) row.returnedModel = reportedModel;
-                  },
-                });
+            vision: {
+              fetchImpl: force
+                ? async () => {
+                    row.forced503s = (row.forced503s ?? 0) + 1;
+                    return new Response(null, { status: 503 });
+                  }
+                : recordedFetch,
+              onUsage: ({ input, output }, provider, reportedModel) => {
+                if (provider === 'workers_ai') {
+                  row.workersAiInput = input;
+                  row.workersAiOutput = output;
+                  return;
+                }
+                row.meteredRequests += 1;
+                row.input += input;
+                row.output += output;
+                if (reportedModel && /^gemini-[a-z0-9.-]+$/.test(reportedModel)) row.returnedModel = reportedModel;
+              },
+              onSelected: (vision, provider) => {
+                row.selectedProvider = provider;
                 if (thresholdMatchers.length) {
                   row.thresholdMatches = Object.fromEntries(
                     thresholdMatchers.map(({ threshold, matcher }) => [
@@ -287,15 +282,12 @@ async function main() {
                     ]),
                   );
                 }
-                return vision;
-              } catch (error) {
-                if (error instanceof VisionError) {
-                  row.failure = error.kind;
-                  row.failureProvider = error.provider;
-                  row.upstreamStatus = error.upstreamStatus;
-                }
-                throw error;
-              }
+              },
+              onFailure: (error) => {
+                row.failure = error.kind;
+                row.failureProvider = error.provider;
+                row.upstreamStatus = error.upstreamStatus;
+              },
             },
           },
         );
@@ -320,7 +312,7 @@ async function main() {
   try {
     if (live) {
       // Score the fallback even if a Gemini incident or quota slows the whole-path pass.
-      await run([GEMINI_MODEL], true);
+      if (!values['whole-path-only']) await run([GEMINI_MODEL], true);
       if (!values['forced-only']) await run([GEMINI_MODEL]);
     } else {
       await run(models);
@@ -341,7 +333,14 @@ async function main() {
       exclusions,
       advertised,
       requestCount: requestTimes.length,
-      ...(live ? { primary: GEMINI_MODEL, workersAi: WORKERS_AI_MODEL } : {}),
+      ...(live
+        ? {
+            primary: GEMINI_MODEL,
+            workersAi: WORKERS_AI_MODEL,
+            hedgeDelayMs: GEMMA_HEDGE_DELAY_MS,
+            scanTimeoutMs: SCAN_TIMEOUT_MS,
+          }
+        : {}),
       peakRequestsIn60s: Math.max(
         0,
         ...requestTimes.map((start, index) => requestTimes.slice(index).filter((time) => time - start < 60_000).length),
@@ -349,10 +348,7 @@ async function main() {
       results: Object.fromEntries(
         [...results].map(([model, rows]) => [
           model,
-          {
-            ...summarize(rows, catalog, model === 'whole-path' ? GEMINI_MODEL : model),
-            rows,
-          },
+          { ...summarize(rows, catalog, model === 'whole-path' ? GEMINI_MODEL : model), rows },
         ]),
       ),
     },

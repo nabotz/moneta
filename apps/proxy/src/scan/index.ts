@@ -1,5 +1,7 @@
-import { MAX_IMAGE_BYTES, ScanRequest, ScanResponse, type AssetQuote } from '@moneta/shared';
-import { loadCatalog } from '../catalog';
+import { Buffer } from 'node:buffer';
+import { MAX_IMAGE_BYTES, ScanCompany, ScanRequest, ScanResponse, ScanResult, type AssetQuote } from '@moneta/shared';
+import { EdgeCache, cacheKey } from '../cache';
+import { findEntry, loadCatalog } from '../catalog';
 import { aliasesJson, themesJson } from '../data.generated';
 import { ProxyServices } from '../deps';
 import type { Env } from '../env';
@@ -8,20 +10,27 @@ import { meta } from '../http';
 import { MAX_BODY_BYTES } from '../limits';
 import { DeadlineExceeded, SCAN_TIMEOUT_MS, beforeDeadline } from './deadline';
 import { createMatcher } from './matcher';
-import { VisionError, analyzePhoto } from './vision';
+import { VisionError, analyzePhoto, type VisionOptions, type VisionResult } from './vision';
 
 export interface ScanContext {
   services?: ProxyServices;
   maxBodyBytes?: number;
-  analyze?: typeof analyzePhoto;
+  vision?: Omit<VisionOptions, 'deadline' | 'signal'>;
   deadline?: number;
+  waitUntil?: (promise: Promise<void>) => void;
 }
 
+const SCAN_CACHE_TTL_SECONDS = 24 * 60 * 60;
+const CACHE_LOOKUP_MS = 150;
 const QUOTE_TIMEOUT_MS = 700;
 const MIN_QUOTE_WINDOW_MS = 200;
 const RESPONSE_RESERVE_MS = 100;
 const noStore = { 'cache-control': 'no-store' };
 let matcher: ReturnType<typeof createMatcher> | undefined;
+const recognitionSchema = ScanResult.omit({ scanId: true }).extend({
+  companies: ScanCompany.pick({ assetId: true, relation: true, why: true, confidence: true }).array().max(5),
+});
+type Recognition = ReturnType<typeof recognitionSchema.parse>;
 
 export async function handleScan(request: Request, env: Env, context: ScanContext = {}): Promise<Response> {
   const deadline = context.deadline ?? Date.now() + SCAN_TIMEOUT_MS;
@@ -40,23 +49,49 @@ async function scan(request: Request, env: Env, context: ScanContext, deadline: 
 
   const { imageBase64, currency } = parsed.data;
   validateImage(imageBase64);
-  const result = await (context.analyze ?? analyzePhoto)(imageBase64, env, {
-    deadline,
-  });
-  signal.throwIfAborted();
-  matcher ??= createMatcher(loadCatalog(), aliasesJson, themesJson);
-  const matches = matcher.matchCompanies(result.companies);
-  const fallback = matches.length === 0 ? matcher.fallbackFor(result.seen) : undefined;
   const services = context.services ?? (env.COINGECKO_API_KEY ? new ProxyServices(env) : undefined);
+  const cache = services?.cache instanceof EdgeCache ? services.cache : undefined;
+  const key = cache ? await photoCacheKey(imageBase64) : undefined;
+  signal.throwIfAborted();
+  let cached: Recognition | undefined;
+  if (cache && key) {
+    try {
+      const hit = await beforeDeadline(Math.min(Date.now() + CACHE_LOOKUP_MS, deadline), () => cache.read(key), signal);
+      const recognition = recognitionSchema.safeParse(hit?.fresh ? hit.value : undefined);
+      if (
+        recognition.success &&
+        recognition.data.companies.length &&
+        !recognition.data.fallback &&
+        recognition.data.companies.every(({ assetId }) => findEntry(assetId))
+      ) {
+        cached = recognition.data;
+      }
+    } catch {
+      // Edge availability does not gate recognition.
+    }
+  }
+  const result =
+    cached ??
+    (await analyzePhoto(imageBase64, env, evaluate, {
+      ...context.vision,
+      deadline: deadline - RESPONSE_RESERVE_MS,
+      signal,
+    }));
+  signal.throwIfAborted();
+
+  const matches = result.companies.map((company) => ({ company, entry: findEntry(company.assetId)! }));
   const quoteDeadline = Math.min(Date.now() + QUOTE_TIMEOUT_MS, deadline - RESPONSE_RESERVE_MS);
   let quotes = new Map<string, AssetQuote | null>();
   if (matches.length && services && quoteDeadline - Date.now() >= MIN_QUOTE_WINDOW_MS) {
     try {
-      quotes = await beforeDeadline(quoteDeadline, () =>
-        services.quotes.quotesFor(
-          matches.map(({ entry }) => entry),
-          currency,
-        ),
+      quotes = await beforeDeadline(
+        quoteDeadline,
+        () =>
+          services.quotes.quotesFor(
+            matches.map(({ entry }) => entry),
+            currency,
+          ),
+        signal,
       );
     } catch {
       // QuoteService can continue its cache work. The scan returns its matches with null quotes.
@@ -68,19 +103,39 @@ async function scan(request: Request, env: Env, context: ScanContext, deadline: 
       scanId: crypto.randomUUID(),
       seen: result.seen,
       companies: matches.map(({ entry, company }) => ({
-        assetId: entry.id,
+        ...company,
         name: entry.name,
         symbol: entry.symbol,
-        relation: company.relation,
-        why: company.why,
-        confidence: company.confidence,
         quote: quotes.get(entry.id) ?? null,
       })),
-      ...(fallback ? { fallback } : {}),
+      ...(result.fallback ? { fallback: result.fallback } : {}),
     },
     meta: meta(quotes.size > 0 && services?.stale.isStale),
   });
+  signal.throwIfAborted();
+  if (!cached && cache && key && result.companies.length && context.waitUntil) {
+    context.waitUntil(cache.write(key, result, SCAN_CACHE_TTL_SECONDS, SCAN_CACHE_TTL_SECONDS));
+  }
   return Response.json(output, { headers: noStore });
+}
+
+function evaluate({ seen, companies }: VisionResult) {
+  matcher ??= createMatcher(loadCatalog(), aliasesJson, themesJson);
+  const matches = matcher.matchCompanies(companies).map(({ entry, company }) => ({
+    assetId: entry.id,
+    relation: company.relation,
+    why: company.why,
+    confidence: company.confidence,
+  }));
+  const { fallback, score } = matches.length ? { fallback: undefined, score: 0 } : matcher.fallbackFor(seen);
+  const result = recognitionSchema.parse({ seen, companies: matches, ...(fallback ? { fallback } : {}) });
+  return { result, matched: matches.length > 0, fallbackScore: score };
+}
+
+async function photoCacheKey(imageBase64: string) {
+  const bytes = Buffer.from(imageBase64, 'base64');
+  const hash = await crypto.subtle.digest('SHA-256', bytes);
+  return cacheKey('scan', 'recognition-v1', Buffer.from(hash).toString('hex'));
 }
 
 export function scanErrorResponse(error: unknown, env?: Env): Response {
@@ -106,10 +161,7 @@ export function scanErrorResponse(error: unknown, env?: Env): Response {
       : 'The photo scan is temporarily unavailable. Please try again later.';
     const retryable =
       error.kind !== 'config' && error.kind !== 'redirect' && ![400, 401, 403, 404].includes(error.upstreamStatus ?? 0);
-    return Response.json(errorBody('vision_failed', message, retryable), {
-      status,
-      headers: noStore,
-    });
+    return Response.json(errorBody('vision_failed', message, retryable), { status, headers: noStore });
   }
   if (error instanceof HttpError) {
     return Response.json(errorBody(error.code, error.message, error.retryable), {

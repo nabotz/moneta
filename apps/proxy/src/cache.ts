@@ -103,12 +103,12 @@ export class EdgeCache implements CacheStore {
     }
   }
 
-  async write<T>(key: string, value: T, ttlSeconds: number): Promise<void> {
+  async write<T>(key: string, value: T, ttlSeconds: number, retentionSeconds = STALE_MAX_SECONDS): Promise<void> {
     const entry: CacheEntry<T> = { storedAt: Date.now(), ttlSeconds, value };
     const response = new Response(JSON.stringify(entry), {
       headers: {
         'content-type': 'application/json',
-        'cache-control': `public, max-age=${STALE_MAX_SECONDS}`,
+        'cache-control': `public, max-age=${retentionSeconds}`,
       },
     });
     try {
