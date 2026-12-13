@@ -12,6 +12,7 @@ import android.net.Uri
 import android.os.Build
 import android.text.SpannableStringBuilder
 import android.text.Spanned
+import android.text.SpannableString
 import android.text.format.DateFormat
 import android.text.style.ForegroundColorSpan
 import android.text.style.StyleSpan
@@ -106,7 +107,7 @@ class MonetaWidgetProvider : AppWidgetProvider() {
       // "save" is the only state that shows an amount and a company; the rest is one line of status.
       val saving = state == "save" && title.isNotBlank() && company.isNotBlank()
       return Content(
-        caption = if (saving) caption else "",
+        caption = if (saving) caption else "Weekly save",
         amount = if (saving) title else "",
         company = if (saving) company else "",
         status = if (saving) "" else title.ifBlank { context.getString(R.string.moneta_widget_empty) },
@@ -116,31 +117,48 @@ class MonetaWidgetProvider : AppWidgetProvider() {
     }
 
     private fun renderLayout(context: Context, layout: Layout, data: JSONObject?): RemoteViews {
-      val view = RemoteViews(context.packageName, layout.resource)
+      val resource = if (layout == Layout.WIDE && data?.optString("state") == "empty") R.layout.moneta_widget_setup else layout.resource
+      val view = RemoteViews(context.packageName, resource)
       val wide = layout == Layout.WIDE
       val content = content(context, data)
       // The 4x1 row is one line: amount and company, or the single status line. No caption there.
+      val state = data?.optString("state")
+      val setup = state == "empty" && wide && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+      val closed = state == "done" || state == "stale" || state == "unavailable"
       val caption = if (layout == Layout.SHORT) "" else content.caption
       setText(view, R.id.moneta_caption, caption)
-      setText(view, R.id.moneta_amount, content.amount)
+      val amount = SpannableString(content.amount)
+      val decimal = content.amount.indexOf('.')
+      if (decimal >= 0) {
+        val muted = context.getColor(R.color.moneta_widget_secondary)
+        amount.setSpan(ForegroundColorSpan(muted), decimal, amount.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+      }
+      setText(view, R.id.moneta_amount, amount)
       setText(view, R.id.moneta_subtitle, content.company)
-      setText(view, R.id.moneta_title, content.status)
+      val status = if (setup) "Start a Jar" else content.status
+      setText(view, R.id.moneta_title, status)
+      if (setup) {
+        setText(view, R.id.moneta_setup, "Choose companies and set a weekly amount.")
+        view.setInt(R.id.moneta_action, "setBackgroundResource", android.R.color.transparent)
+        view.setTextColor(R.id.moneta_action, context.getColor(R.color.moneta_widget_text))
+      }
+      view.setViewVisibility(R.id.moneta_action, if (closed) View.GONE else View.VISIBLE)
 
       // The spoken text is exactly the visible text, in reading order.
-      val spoken = listOf(caption, content.amount, content.company, content.status, content.actionLabel)
+      val spoken = listOf(caption, content.amount, content.company, status, if (setup) "Choose companies and set a weekly amount." else "", content.actionLabel)
         .filter(String::isNotBlank)
         .joinToString(". ")
       view.setContentDescription(R.id.moneta_header, spoken)
       view.setOnClickPendingIntent(R.id.moneta_header, open(context, JAR))
-      view.setTextViewText(R.id.moneta_action, content.actionLabel)
-      view.setContentDescription(R.id.moneta_action, content.actionLabel)
+      view.setTextViewText(R.id.moneta_action, if (setup) "Set up my Jar" else content.actionLabel)
+      view.setContentDescription(R.id.moneta_action, if (setup) "Set up my Jar" else content.actionLabel)
       view.setOnClickPendingIntent(R.id.moneta_action, open(context, content.actionUrl))
 
-      if (wide) renderMarket(context, view, data)
+      if (wide) renderMarket(context, view, if (setup) null else data)
       return view
     }
 
-    private fun setText(view: RemoteViews, id: Int, text: String) {
+    private fun setText(view: RemoteViews, id: Int, text: CharSequence) {
       view.setViewVisibility(id, if (text.isBlank()) View.GONE else View.VISIBLE)
       view.setTextViewText(id, text)
     }
@@ -160,16 +178,16 @@ class MonetaWidgetProvider : AppWidgetProvider() {
       val stale = data?.optBoolean("stale") == true ||
         updatedAt > 0 && System.currentTimeMillis() - updatedAt > MAX_AGE_MS
       val staleMessage = context.getString(R.string.moneta_widget_stale)
-      view.setTextViewText(R.id.moneta_attribution, credit)
+      view.setTextViewText(R.id.moneta_attribution, if (stale) "$credit. $staleMessage" else credit)
       view.setContentDescription(R.id.moneta_attribution, if (stale) "$credit. $staleMessage" else credit)
-      for (quote in quotes) {
+      for ((index, quote) in quotes.withIndex()) {
         val changeColor = when (quote.optInt("direction")) {
           1 -> Color.rgb(61, 214, 140)
           -1 -> Color.rgb(255, 107, 107)
           else -> context.getColor(R.color.moneta_widget_text)
         }
         val flags = Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
-        val priceColor = ForegroundColorSpan(context.getColor(R.color.moneta_widget_secondary))
+        val priceColor = ForegroundColorSpan(context.getColor(R.color.moneta_widget_text))
         val text = SpannableStringBuilder()
           .append(quote.optString("symbol"), StyleSpan(Typeface.BOLD), flags)
           .append(" ")
@@ -177,6 +195,9 @@ class MonetaWidgetProvider : AppWidgetProvider() {
           .append(" ")
           .append(quote.optString("change"), ForegroundColorSpan(changeColor), flags)
         val cell = RemoteViews(context.packageName, R.layout.moneta_widget_column)
+        if (index > 0 && index == quotes.lastIndex) {
+          cell.setInt(R.id.moneta_column, "setGravity", android.view.Gravity.END or android.view.Gravity.CENTER_VERTICAL)
+        }
         cell.setTextViewText(R.id.moneta_column, text)
         cell.setContentDescription(R.id.moneta_column, quote.optString("description"))
         cell.setOnClickPendingIntent(R.id.moneta_column, open(context, quote.optString("url")))

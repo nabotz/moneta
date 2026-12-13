@@ -12,6 +12,7 @@
       android:layout_width="0dp"
       android:layout_height="match_parent"
       android:layout_weight="1"
+      android:gravity="center_vertical"
       android:importantForAccessibility="yes"
       android:orientation="vertical">
       <TextView
@@ -22,8 +23,8 @@
       <TextView
         android:id="@+id/moneta_amount"
         style="@style/WidgetText.Amount"
-        android:layout_height="0dp"
-        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="3dp"
         android:importantForAccessibility="no"
         android:visibility="gone" />
       <TextView
@@ -40,7 +41,8 @@
     <Button
       android:id="@+id/moneta_action"
       style="@style/WidgetText.Action"
-      android:layout_width="wrap_content"
+      android:layout_width="100dp"
+      android:layout_gravity="center_vertical"
       android:layout_marginStart="12dp" />
   </LinearLayout>
   <LinearLayout

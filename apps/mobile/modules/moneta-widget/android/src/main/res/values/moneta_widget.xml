@@ -8,10 +8,10 @@
   <string name="moneta_widget_preview_amount">$5.25</string>
   <string name="moneta_widget_preview_company">into Apple stock</string>
   <string name="moneta_widget_preview_action">Save now</string>
-  <dimen name="moneta_widget_radius">22dp</dimen>
+  <dimen name="moneta_widget_radius">26dp</dimen>
   <color name="moneta_widget_surface">#10282C</color>
   <color name="moneta_widget_text">#F4F5F5</color>
-  <color name="moneta_widget_secondary">#B0C1BF</color>
+  <color name="moneta_widget_secondary">#ADC2C2</color>
   <color name="moneta_widget_action_fill">#E9B44C</color>
   <color name="moneta_widget_action_text">#0A0A0B</color>
 
@@ -35,31 +35,33 @@
     <item name="android:textColor">@color/moneta_widget_text</item>
   </style>
   <style name="WidgetText.Caption">
-    <item name="android:autoSizeMaxTextSize">12sp</item>
-    <item name="android:textSize">12sp</item>
+    <item name="android:autoSizeMaxTextSize">13sp</item>
+    <item name="android:textSize">13sp</item>
     <item name="android:textColor">@color/moneta_widget_secondary</item>
   </style>
   <style name="WidgetText.Amount">
-    <item name="android:autoSizeMaxTextSize">44sp</item>
-    <item name="android:textSize">44sp</item>
+    <item name="android:letterSpacing">-0.045</item>
+    <item name="android:autoSizeMaxTextSize">42sp</item>
+    <item name="android:textSize">42sp</item>
     <item name="android:fontFamily">sans-serif-medium</item>
     <item name="android:fontFeatureSettings">tnum</item>
     <item name="android:maxLines">1</item>
   </style>
   <style name="WidgetText.Company">
+    <item name="android:fontFamily">sans-serif-medium</item>
     <item name="android:autoSizeMaxTextSize">14sp</item>
     <item name="android:textSize">14sp</item>
   </style>
   <style name="WidgetText.Status">
-    <item name="android:autoSizeMaxTextSize">20sp</item>
-    <item name="android:textSize">20sp</item>
+    <item name="android:autoSizeMaxTextSize">21sp</item>
+    <item name="android:textSize">21sp</item>
     <item name="android:fontFamily">sans-serif-medium</item>
     <item name="android:maxLines">3</item>
   </style>
   <style name="WidgetText.Credit">
     <item name="android:layout_height">24dp</item>
-    <item name="android:autoSizeMaxTextSize">10sp</item>
-    <item name="android:textSize">10sp</item>
+    <item name="android:autoSizeMaxTextSize">12sp</item>
+    <item name="android:textSize">12sp</item>
     <item name="android:fontFeatureSettings">tnum</item>
     <item name="android:maxLines">1</item>
     <item name="android:textColor">@color/moneta_widget_secondary</item>
@@ -68,7 +70,7 @@
     <item name="android:layout_width">match_parent</item>
     <item name="android:layout_height">48dp</item>
     <item name="android:minHeight">48dp</item>
-    <item name="android:minWidth">48dp</item>
+    <item name="android:minWidth">94dp</item>
     <item name="android:background">@drawable/moneta_widget_pill</item>
     <item name="android:backgroundTint">@null</item>
     <item name="android:stateListAnimator">@null</item>

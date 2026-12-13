@@ -1,0 +1,69 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:id="@android:id/background"
+  style="@style/WidgetSurface"
+  android:orientation="vertical">
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:orientation="vertical">
+    <LinearLayout
+      android:id="@+id/moneta_header"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_weight="1"
+      android:gravity="center_vertical"
+      android:importantForAccessibility="yes"
+      android:orientation="vertical">
+      <TextView
+        android:id="@+id/moneta_caption"
+        style="@style/WidgetText.Caption"
+        android:importantForAccessibility="no"
+        android:visibility="gone" />
+      <TextView
+        android:id="@+id/moneta_amount"
+        style="@style/WidgetText.Amount"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="3dp"
+        android:importantForAccessibility="no"
+        android:visibility="gone" />
+      <TextView
+        android:id="@+id/moneta_subtitle"
+        style="@style/WidgetText.Company"
+        android:importantForAccessibility="no"
+        android:visibility="gone" />
+      <TextView
+        android:id="@+id/moneta_title"
+        style="@style/WidgetText.Status"
+        android:importantForAccessibility="no"
+        android:visibility="gone" />
+      <TextView
+        android:id="@+id/moneta_setup"
+        style="@style/WidgetText.Company"
+        android:importantForAccessibility="no"
+        android:visibility="gone" />
+    </LinearLayout>
+    <Button
+      android:id="@+id/moneta_action"
+      style="@style/WidgetText.Action"
+      android:layout_width="100dp"
+      android:layout_gravity="center_vertical"
+      android:layout_marginStart="0dp" />
+  </LinearLayout>
+  <LinearLayout
+    android:id="@+id/moneta_market"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:orientation="vertical"
+    android:visibility="gone">
+    <LinearLayout
+      android:id="@+id/moneta_columns"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal" />
+    <TextView
+      android:id="@+id/moneta_attribution"
+      style="@style/WidgetText.Credit" />
+  </LinearLayout>
+</LinearLayout>
