@@ -295,10 +295,37 @@ function balanceScreen(phone, id, selection, saved) {
       { nav: 'explore', cls: 'portfolio' },
     )
   const nav = phone.querySelector('.tabs')
-  if (nav)
-    nav.innerHTML = ['Explore', 'Scan', 'Jar']
-      .map((n, i) => go(n.toLowerCase(), icon(['home', 'scan', 'pie'][i], 21) + n, nav.children[i].className))
-      .join('')
+  if (nav) floatingTabs(nav)
+}
+
+// Keep the same three destinations, including their screen-reader names.
+const dockIcons = [
+  '<path fill-rule="evenodd" d="M2.5 10.4c0-1 .45-1.88 1.24-2.5l6.3-4.9a3.2 3.2 0 0 1 3.92 0l6.3 4.9a3.17 3.17 0 0 1 1.24 2.5V19a2.5 2.5 0 0 1-2.5 2.5H5A2.5 2.5 0 0 1 2.5 19ZM9.5 17.5a.85.85 0 0 0 0 1.7h5a.85.85 0 0 0 0-1.7Z"/>',
+  '<path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3m-8 0H5a2 2 0 0 1-2-2v-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="4.6"/>',
+  '<path d="M10.6 2.4a9.75 9.75 0 1 0 11 11h-11zM12.8 1.6v9.6h9.6a10.4 10.4 0 0 0-9.6-9.6Z"/>',
+]
+function floatingTabs(nav) {
+  const active = [...nav.children].findIndex((el) => el.classList.contains('here'))
+  nav.setAttribute('aria-label', 'Main navigation')
+  nav.dataset.active = active
+  nav.style.setProperty('--selected', active)
+  nav.innerHTML =
+    ['Explore', 'Scan', 'Jar']
+      .map(
+        (name, i) =>
+          `<button data-go="${name.toLowerCase()}" aria-label="${name}" title="${name}" ${i === active ? 'class="here" aria-current="page"' : ''}><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${dockIcons[i]}</svg></button>`,
+      )
+      .join('') + '<i class="tabSpot" aria-hidden="true"></i>'
+}
+
+function moveTabSpot(nav, previous) {
+  if (!nav || previous == null || nav.dataset.active === previous) return
+  const spot = nav.querySelector('.tabSpot')
+  const start = nav.children[+previous].offsetLeft - nav.querySelector('.here').offsetLeft
+  spot.animate([{ transform: 'translateX(' + start + 'px)' }, { transform: 'translateX(0)' }], {
+    duration: 180,
+    easing,
+  })
 }
 function overlayMenu(kind) {
   const phone = document.querySelector('.phone')

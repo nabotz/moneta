@@ -33,7 +33,11 @@ These estimates assume existing data and navigation. Do not add a new wallet rea
 | 7 | 3 | [Motion](prototype.html) and gesture polish across routes | Use existing Reanimated shared values and native navigation. Respect system motion settings. Cancel interrupted work. Count only an approved save if the owner chooses that exception. |
 | 8 | 2 | State and accessibility pass across all routes | Verify font scale, Screen Reader, large amounts, missing images, offline recovery, attribution and disabled states on Android. |
 
-**Total** 25 hours. These are estimates for implementation, separate from this design review.
+**Total** 26.5 hours including the floating bar. These are estimates for implementation, separate from this design review.
+
+## Floating navigation
+
+The owner requested the [floating bar](floating-tabs.png) on 13 December. Balance keeps the Explore, Scan and Jar routes and native Back behaviour. The 208 × 58 dp peacock bar clears the system inset by 8 dp. Keep the labelled native bar in the current build until the custom presentation has passed Android checks. Budget 1.5 additional hours after submission for the bar, accessible names and selection state, 180 ms selection motion and reduced-motion support. Test gesture and three-button system navigation with the shutter, attribution and large text.
 
 ## Data and transitions
 

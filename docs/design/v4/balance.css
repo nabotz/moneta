@@ -116,27 +116,74 @@
 .balance .foot .credit {
   font-size: 12px;
 }
-.balance .tabs,
+.balance .tabs {
+  position: relative;
+  isolation: isolate;
+  width: 208px;
+  height: 58px;
+  padding: 4px;
+  margin: 4px auto 8px;
+  border-radius: 29px;
+  background: var(--brand);
+  box-shadow: 0 5px 16px #0004;
+}
+.balance .tabs button {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  flex: 0 0 50px;
+  color: #fff;
+  border-radius: 50%;
+}
+.balance .tabs button::after {
+  content: '';
+  position: absolute;
+  inset: 0 -12px;
+}
+.balance .tabs button:first-child::after {
+  left: 0;
+}
+.balance .tabs button:last-of-type::after {
+  right: 0;
+}
+.balance .tabs button.here {
+  color: var(--brand);
+}
+.balance .tabs .tabSpot {
+  position: absolute;
+  top: 4px;
+  left: calc(4px + var(--selected) * 75px);
+  width: 50px;
+  height: 50px;
+  background: white;
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+.balance .tabs button:active:not(:disabled) {
+  background: transparent;
+  transform: scale(0.94);
+}
+.balance .tabs button:focus-visible {
+  outline-color: white;
+  outline-offset: 2px;
+}
 .balance .tabs + .gesture {
   background: var(--bg);
 }
-.balance .tabs {
-  height: 62px;
-  padding-inline: 4px;
+.balance .portfolio .stockRow {
+  min-height: 55px;
 }
-.balance .tabs button {
-  font-size: 12px;
-  gap: 5px;
-  font-weight: 490;
+.balance .leaving {
+  bottom: 94px;
 }
-.balance .tabs svg {
-  stroke-width: 1.5;
+@media (prefers-reduced-motion: reduce) {
+  .balance .tabs button:active:not(:disabled) {
+    transform: none;
+  }
 }
-.balance .tabs .here svg {
-  stroke-width: 2;
-}
-.balance .tabs .here {
-  font-weight: 660;
+.reduced .balance .tabs button:active:not(:disabled) {
+  transform: none;
 }
 .balance .seg,
 .balance .seg button,
@@ -876,9 +923,7 @@
 .balance .portfolio .movers + .section {
   margin-top: 4px;
 }
-.balance .portfolio .stockRow {
-  min-height: 57px;
-}
+
 .balance .portfolio .credit {
   margin-top: 0;
 }
@@ -898,9 +943,7 @@
 .balance .balanceTotal .hiddenAmount {
   letter-spacing: 4px;
 }
-.balance .tabs .here {
-  font-weight: 540;
-}
+
 .balance .jarView .section {
   margin-top: 6px;
 }

@@ -409,10 +409,17 @@ function compare([id, title, file, why, near]) {
 function paint(id, animate = false) {
   const phone = review.querySelector('.phone')
   const prev = phone.querySelector('.scroll')?.scrollTop || 0
+  const oldTab = phone.querySelector('.tabs')?.dataset.active ?? review.dataset.lastTab
   current = id
   phone.innerHTML = renderScreen(id === 'focused' ? 'jar' : id, focus, saved)
   phone.classList.toggle('balance', balance)
-  if (balance) balanceScreen(phone, id, focus, saved)
+  if (balance) {
+    balanceScreen(phone, id, focus, saved)
+    const dock = phone.querySelector('.tabs')
+    if (!reduced()) moveTabSpot(dock, oldTab)
+    review.dataset.lastTab = dock?.dataset.active ?? ''
+    if (!dock) delete review.dataset.lastTab
+  } else delete review.dataset.lastTab
   if (!animate) phone.querySelector('.scroll').scrollTop = prev
   const rail = phone.querySelector('.movers')
   if (rail && phone.querySelector('.more'))
@@ -521,6 +528,9 @@ function direction() {
   <p>In slices 1 and 7, the balance sits on the page. I used the same open space for the Jar total, with a privacy toggle and a shortcut to the plan. Search moves to the top right. The market selector sits beside the list. Each mover has a small issuer name, a separate logo tile, muted cents and a chart that runs to the edges.</p>
   <p>Slices 3–5 set the Satoshi hierarchy and four-column grid. Slice 6 shows the spacing inside a single price tile. The orbital marks on entry in slice 7 now frame the Argus icon from Moneta. In Jar, that circle becomes the allocation chart. It gets two columns, and the two adjacent columns carry the interactive legend.</p>
   <p>From slices 8 and 9 I used a range switch above the plot, a floating scrub value, a grouped price summary, and a centred order review. The API supplies no volume bars. Demo and Mainnet keep their existing payment and approval rules.</p>
+  <h2>Floating navigation</h2>
+  <a href="prototype.html"><img class="balancePreview" src="floating-tabs.png" alt="Explore, Scan and Jar each selected on the floating bar"></a>
+  <p>Try all three destinations in the <a href="prototype.html">motion study</a>. The active icon sits inside a white disc. Its accessible name stays available to TalkBack.</p>
   <h2>Earlier options</h2>
   <div class="examples">${[false, true]
     .map(
@@ -546,7 +556,7 @@ function direction() {
   <div><span>Price chart</span>${chart('RBLX', true)}<span class="filledSample">${chart('RBLX', true)}</span><p>Balance uses a thin neutral line over a soft fade, as in slice 6. Focus keeps the flat wash. Red and green encode changes only.</p></div>
   <div><span>Approval</span><b class="box">Review</b><b class="round">Review</b><p>Balance rounds the ends like slice 9. Both options keep the button in the footer below the disclosure.</p></div>
   </div>
-  <p>Other departures are deliberate. Keep the Android tab bar and system chooser, skip the trading shortcuts and use the Argus icon in place of an avatar or decorative imagery. The two motion choices are ${anchor('jar', 'a still balance')} and a <a href="prototype.html">single confirmed-save count</a>. Default to the still balance through freeze. The latter is an explicit exception to the motion checklist.</p>
+  <p>Other departures are deliberate. Balance uses the owner’s floating peacock bar. Home opens Explore, the viewfinder opens Scan, and the mix icon opens Jar. Focus and Compact retain the labelled bar. Keep Android’s system chooser. The two motion choices are ${anchor('jar', 'a still balance')} and a <a href="prototype.html">single confirmed-save count</a>. Default to the still balance through freeze. The latter is an explicit exception to the motion checklist.</p>
   <h2>How to review</h2><p>Switch between Balance, Focus and Compact above any screen. Use the left rail or arrow keys to visit all ${entries.length} comparisons. Controls link key frames. Inputs, date ranges and system dialogs illustrate layout only. No camera, wallet or market service is called. Balance loads Satoshi through Fontshare and falls back to Geist offline. The two PNGs above preserve Satoshi offline. A related capture is marked where the exact state was never recorded.</p>
   <h2>Evidence and assets</h2><p>Quotes and marks come from <a href="../../evidence/T8/mover-sparklines/README.md">T8</a>, <a href="../../evidence/T7/jar-ring/README.md">T7</a> and <a href="../../evidence/T14/ui-polish/README.md">T14</a>. The movers and SOXL trace recorded chart pixels. Only <a href="../../samples/rwas_market_chart_nvidia_7d.json">Nvidia’s hourly data</a> supports scrubbing. Other frames use <a href="../../../packages/shared/src/fixtures.ts">fixture values</a>, the T13 widget and T15 SKR examples. These independent snapshots differ by date. Ticker fallbacks indicate missing local marks. The sample photo is Pang Kakit’s <a href="https://commons.wikimedia.org/wiki/File:Iphone_back.jpg">Iphone back</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The camera view in the second preview crops it. ${credit}</p></article>`
 }
@@ -570,7 +580,7 @@ function tokens() {
   review.innerHTML = `<article class="paper"><h1>Tokens</h1><p class="lead">Balance at 390 × 844. Four 75.5 dp columns, 16 dp gutters and 20 dp outside margins. Prices use tabular figures. Android type scales in sp.</p>
   <section class="balanceSpec"><h2>Satoshi variable</h2>
   <p>Use 36/43 at weight 570 for the open balance, 42/47 at 570 for review, 35/39 at 700 for detail and 21/24 at 570 for movers. Dim cents at 470. Rows use 15/21 at 610, section labels use 14/20 at 460, and secondary labels use 12/17 at 440.</p>
-  <p>Set mover tiles to 167 × 164 dp with a 15 dp radius. Financial buttons are 52 dp high with 26 dp ends. Use circular 36 dp surfaces inside 44 dp touch targets. The welcome orbit, faint tile shading and chart fade extend the older single-scrim treatment.</p>
+  <p>Set mover tiles to 167 × 164 dp with a 15 dp radius. Financial buttons are 52 dp high with 26 dp ends. Use circular 36 dp surfaces inside 44 dp touch targets. Float the 208 × 58 dp peacock bar 8 dp above the Android bottom inset. The active tab has a 50 dp white circle with 4 dp breathing room. Each icon keeps its accessible name. Reserve space below the content so the shutter, rows and credit remain reachable. The welcome orbit, faint tile shading and chart fade extend the older single-scrim treatment.</p>
   <p>The Jar ring now fits one 167 dp half of the grid. At that size the radius is 70 dp and the stroke is 10.8 dp. A 5° break clears about 6 dp. Use the existing hue resolver. Touch the arc or the adjacent company to reveal its value inside. The overall balance never shifts. At 200%, stack the legend and rows below the ring, keep the balance outside it and let action text wrap.</p></section>
     <h2>Surface and ink</h2><div class="palette">${swatches.map(([n, c]) => `<div><b style="background:${c}"></b>${n}<small>${c}</small></div>`).join('')}</div>
     <p>Use ink #0a0a0b on all money buttons. Disable with neutral fill. Reserve peacock for the launcher and brand. Color the seven-day number, including its sign. The gold pin and target tick remain graphics.</p>
@@ -610,7 +620,7 @@ function motion() {
   <h2>Reanimated timings</h2>
   <p>Use <code>withTiming</code> with <code>Easing.bezier(.2, 0, 0, 1)</code> unless specified. Bind shared values to animated props on the UI thread.</p>
   <ul>
-    <li>Stack push in 220 ms from 16 dp right. Pop in 180 ms. Preserve Android predictive Back. Tabs crossfade in 160 ms with a fixed bar. Segment selection settles in 180 ms.</li>
+    <li>Stack push in 220 ms from 16 dp right. Pop in 180 ms. Preserve Android predictive Back. Tab content crossfades in 160 ms. The bar stays anchored while the white selection circle moves to the new icon over 180 ms. Segment selection settles in 180 ms.</li>
     <li>On first ready Jar reveal, draw arcs clockwise together in 280 ms via strokeDashoffset. Keep the final total visible. Focus changes opacity in 160 ms without rotating the ring.</li>
     <li>After a verified save and refreshed holdings, interpolate integer cents and segment shares over 260 ms. Announce only the final amount. Never count on price refresh, loading, re-entry or cancellation.</li>
     <li>Press to 98% and pressed color in 80 ms. Release in 110 ms. Lift a sheet from its lower edge in 240 ms. Dismiss in 180 ms. Fade its scrim alongside.</li>
