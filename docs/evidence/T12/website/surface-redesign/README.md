@@ -14,19 +14,23 @@ The social previews are local renders from the built landing page metadata. Home
 
 ## Capture sources
 
-| Landing image | Pre-final source |
-| --- | --- |
-| 4 × 2 Moneta Jar widget with Save now | [T13 signed QA capture](../../../T13/signed-f8f3054/qa/18-widget-ready-save-now.png) |
-| Jar ring with Apple and Tesla | [T7 Dark Jar](../../../T7/jar-ring/01-jar-dark.png) |
-| Current mix and After this save | [T14 Dark weekly review opened from the widget](../../../T14/04-widget-dark-100.png) |
-| Social image | [Owner-selected Camera to company banner](../../../../release/assets/banner-proposals/01-camera-to-company.png) |
+| Landing image | Pre-final source | Visible credit and actions |
+| --- | --- | --- |
+| Scan entry | [Signed Scan entry](../../01-release-scan-entry.png) | Photo license and a neutral sample action. |
+| Saved Apple Scan result | [T7 Dark saved scan](../../../T7/jar-ring/08-scan-demo-buy.png) | Powered by CoinGecko API and gold Review $5 demo buy of Apple. |
+| Explore and market snapshot | [T13 Explore after the widget fix](../../../T13/widget-fixes/13-final-explore-100.png) | Powered by CoinGecko API above the company quotes. |
+| Jar walkthrough and ring | [T7 Dark Jar](../../../T7/jar-ring/01-jar-dark.png) | Gold Save $5.25 now. The page links the credit next to the walkthrough and phone story. |
+| Receipt summary | [T13 signed QA receipt](../../../T13/signed-f8f3054/qa/10-apple-demo-confirmed.png) | Simulated amount and the gold receipt rule. |
+| 4 × 2 Moneta Jar widget | [T13 fixed Dark widget](../../../T13/widget-fixes/18-after-dark-100.png) | Powered by CoinGecko API and the native light Save now control. The image follows the actual rounded tile with transparent corners. |
+| Current mix and After this save | [T14 Dark weekly review opened from the widget](../../../T14/04-widget-dark-100.png) | Powered by CoinGecko API and gold Review demo amount. |
+| Social image | [Owner-selected Camera to company banner](../../../../release/assets/banner-proposals/01-camera-to-company.png) | Powered by CoinGecko API and the gold demo buy action in the phone. |
 
-The captures show different QA states. The widget has the earlier credit and ready-save styling. The example review shows a $5.25 reservation because the app uses the reserved amount in its heading. After the freeze, replace all on-page app captures and the image inside the banner with final signed APK captures.
+The example review shows a $5.25 reservation because the app uses the reserved amount in its heading. Every visible CoinGecko credit uses the current wording. In-app buy and save actions use gold. After the freeze, replace all on-page app captures and the image inside the banner with final signed APK captures.
 
 ## Anti-slop pre-flight
 
 1. The hero pairs a real phone photo with the Moneta Android Scan screen. The phone story shows the actual launcher widget, Jar ring, and paired weekly mix. The social preview uses the same camera-to-company composition.
-2. One accent, Moneta gold. One active photo scrim in the cinematic hero. Zero content card wrappers, bordered tints, or outlined pills across Home, Terms, and Privacy. The phone story uses two rows with a hairline rule and places the real app captures directly on the page.
+2. One accent, Moneta gold. One active photo scrim in the cinematic hero. Zero content card wrappers, bordered tints, or outlined pills across Home, Terms, and Privacy. The phone story uses two rows with a hairline rule. The weekly images share a top edge and height at desktop width and stack at mobile width.
 3. Checked visible copy for em dashes, middle dots, emojis, and all-caps labels. Uppercase remains for acronyms and the Apple ticker. Android navigation is a text link. Each section has at most one filled action.
 4. Twelve axe scans reported zero WCAG A/AA violations across the three routes at desktop and mobile sizes in both motion settings. Standalone nav links, actions, selectors, and FAQ controls measured at least 44 CSS px. The gold fill against the pale page tests at 1.76:1, so the gold action sits on the dark hero.
 5. At 25% scale the phone photo, app screen, and gold action still define the landing silhouette. The widget, split ring, and paired rails are distinguishable, and the banner retains the headline, photo and Android screen.
@@ -42,7 +46,7 @@ Button boundaries were sampled from rendered pixels with the action hidden. The 
 
 - Built both pending and configured site output. Checked Home, Terms, and Privacy from 320 to 1440 CSS px with no horizontal overflow or broken same-page links.
 - Exercised the cinematic tour, Android anchor, FAQ, and Privacy contents links. Checked keyboard skip navigation and rendered text contrast in all four cinematic scenes at 360, 390, and 1440 CSS px. With Reduced Motion enabled, the static hero shows only the saved Scan result, and the preview controls switch screenshots without a transition.
-- The phone story passed desktop and mobile section-level axe scans. The Chrome checks decoded all three capture assets and verified their alt text. Copy was checked against the Android widget size and deep link, the on-device price alert scheduling and limits, and the Jar and Buy review code.
+- The phone story passed desktop and mobile section-level axe scans. Chrome decoded every landing capture and matched its intrinsic dimensions to the markup. The weekly captures measured equal height with the same top edge on desktop and the same left edge when stacked on mobile. A pixel check verified that the widget has four transparent corners and an opaque tile face. Copy was checked against the Android widget size and deep link, the on-device price alert scheduling and limits, and the Jar and Buy review code.
 - All three pages emitted the expected absolute `og:image`, 1200 × 600 dimensions, alt text, and X card tags. The local asset response was `image/png` and byte-identical to the approved banner.
 - JavaScript syntax checks and `git diff --check` passed. `npx vitest run packages/shared` passed all 24 tests across 3 files.
 - No new dependencies. The owner reviews these screenshots before Claude redeploys.

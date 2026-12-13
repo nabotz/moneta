@@ -101,7 +101,7 @@ h2 { font-size: clamp(36px, 4.6vw, 68px); font-weight: 625; line-height: 1.02; l
 .phone-story-copy p { max-width: 47ch; margin-top: 12px; color: var(--muted); }
 .phone-story-row img { width: 100%; height: auto; }
 .phone-story-row .widget-capture { max-width: 360px; }
-.weekly-captures { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: center; gap: clamp(12px, 2vw, 24px); max-width: 680px; }
+.weekly-captures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: clamp(12px, 2vw, 24px); max-width: 680px; }
 .phone-story-credit { display: inline-flex; min-height: 44px; align-items: center; color: var(--muted); font-size: 13px; }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -185,7 +185,6 @@ h2 { font-size: clamp(36px, 4.6vw, 68px); font-weight: 625; line-height: 1.02; l
 
 @media (max-width: 500px) {
   .weekly-captures { grid-template-columns: 1fr; }
-  .weekly-captures .ring-capture { width: 148px; }
 }
 
 @media (max-width: 370px) {
