@@ -34,7 +34,7 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] [Superteam answers](release/superteam-submission.md) finalized for the current build (Codex)
 - [x] [Demo video script](release/demo-video.md), shot list and recording setup finalized (Codex)
 - [x] README CoinGecko and Solana Mobile sections checked, [dApp Store readiness](../README.md#solana-dapp-store-readiness) section added (Codex)
-- [~] Cloudflare Pages deploy prepared for the website, not published (Codex)
+- [x] [Cloudflare Pages deployment instructions](../apps/website/README.md#cloudflare-pages-release) prepared and website build verified locally (Codex)
 
 ### After the freeze, 14 Dec
 

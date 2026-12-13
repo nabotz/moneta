@@ -21,6 +21,31 @@ node apps/website/build.mjs --publisher "Publisher name" --support-email support
 
 Without those values the site identifies the Moneta team and shows the pending contact and download states. The dApp Store listing requires public HTTPS policy links and working contact details. [Submission guide](https://docs.solanamobile.com/dapp-store/submit-new-app)
 
+## Cloudflare Pages release
+
+Use Cloudflare Pages Direct Upload with project **`moneta-long-tail`**, production branch **`main`** and expected production URL `https://moneta-long-tail.pages.dev`. Confirm the hostname Cloudflare actually assigns. Direct Upload uses the locally built files and can be used before a Git repository is connected. [Cloudflare Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/)
+
+After the owner approves publication, run from the repository root on the approved release source. Replace the bracketed public values with the verified publisher name, support email and HTTPS APK or GitHub Release URL. The generated site publishes all three values in its HTML.
+
+```sh
+node apps/website/build.mjs --publisher "[PUBLISHER_NAME]" --support-email "[SUPPORT_EMAIL]" --apk-url "[RELEASE_URL]"
+```
+
+On the owner account, sign in to Wrangler and create the Pages project once. If the account already has the intended Direct Upload project, confirm its name and branch and skip the create command.
+
+```sh
+npx wrangler login
+npx wrangler pages project create moneta-long-tail --production-branch main
+```
+
+Upload the built directory to the named Pages project after approval. This same command publishes later updates.
+
+```sh
+npx wrangler pages deploy apps/website/dist --project-name moneta-long-tail --branch main
+```
+
+Check the assigned `.pages.dev` origin, `/terms/` and `/privacy/` in a signed-out browser. Confirm the policy titles, publisher name, mailto link and APK link, then use those HTTPS URLs in the [listing kit](../../docs/release/dapp-store-kit.md) and [Superteam submission](../../docs/release/superteam-submission.md). [Wrangler Pages command reference](https://developers.cloudflare.com/workers/wrangler/commands/pages/) [Pages URL serving](https://developers.cloudflare.com/pages/configuration/serving-pages/)
+
 ## Design references and assets
 
 - [Google Lens](https://search.google/ways-to-search/lens/) uses the camera action to explain the product. [Cash App Stocks](https://cash.app/stocks) shows the product UI next to plain-language investing steps. [xStocks](https://xstocks.com/) provides a reference for distinguishing tokens from their underlying assets.
