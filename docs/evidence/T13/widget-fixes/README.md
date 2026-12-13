@@ -60,7 +60,7 @@ The next contribution, Save now, both quote columns, the complete credit and the
 | Expo prebuild                       | Passed. MainActivity uses the baseline configuration flags |
 | Android x86_64 debug build          | Passed in 3m 34s                                           |
 | Android debug widget                | Four launcher cases passed                                 |
-| Android debug navigation transition | Reproduced before the navigation repair                  |
+| Android debug navigation transition | Reproduced before the navigation repair                    |
 
 The final local debug APK is `apps/mobile/android/app/build/outputs/apk/debug/app-debug.apk`. SHA-256 is `fde12c037014417b87199bd48113919801278ad7e864464064652f5290228a1f`.
 
@@ -73,3 +73,25 @@ The decision log keeps its existing table format, which Prettier also flags at t
 3. English strings use the existing wording, including **Powered by CoinGecko API**.
 4. Muted text remains the existing AA-contrast token on the charcoal background. The Save now container is at least 48 dp tall.
 5. At 25% screenshot scale the next contribution and quote cells remain distinguishable, with the credit grouped above the timestamp.
+
+## Peacock launcher layout
+
+13 December 2026 WIB. The weekly contribution occupies the full width below the schedule and gold **Save now** action. A hairline separates the contribution from the market row. The native provider inflates one evenly sized column per available quote, up to three. The footer gives the CoinGecko credit its own wrapping line above the timestamp.
+
+| Launcher capture             | Android API 36 debug result                                                |
+| ---------------------------- | -------------------------------------------------------------------------- |
+| [Before at 100%][widget-old] | Two quote cards occupy the left part of the widget                         |
+| [After at 100%][widget-new]  | Two quote columns fill the row, and the weekly amount occupies one line    |
+| [After at 200%][widget-big]  | Schedule wraps to two lines. The amount, action, quotes and footer all fit |
+| [Three quotes][widget-three] | AAPL, TSLA and NVDA share the row with signed weekly changes               |
+
+[widget-old]: 18-after-dark-100.png
+[widget-new]: 22-peacock-launcher-100.png
+[widget-big]: 23-peacock-launcher-200.png
+[widget-three]: 24-peacock-launcher-three-quotes.png
+
+The screenshots use Demo fixture data. A one-quote fixture occupied the full 718 px content width. The saved-this-week fixture hid **Save now** and kept both quotes. At 200%, tapping **Save now** dispatched `moneta://buy` and opened Jar because the existing Demo plan had already saved for the week. The action and quote tap targets measured at least 126 px tall at 420 dpi, equivalent to 48 dp.
+
+The amount has the largest type. At 25% scale it remains distinct from the prices, with the gold action visible beside the schedule. The layout has one surface, one gold action accent and zero gradients. All English labels remain visible in the 200% capture. The lowest measured text contrast is 5.56:1 for negative changes. Secondary text measures 8.24:1 and the action label measures 10.46:1.
+
+Android `:app:assembleDebug`, mobile `tsc --noEmit` and `expo lint` passed. Vitest reports `37 passed (37)` files and `431 passed (431)` tests. Android resource XML parsing and Git whitespace checks passed. Added dependencies total zero.

@@ -1,4 +1,4 @@
 <shape xmlns:android="http://schemas.android.com/apk/res/android">
-  <solid android:color="#141416" />
+  <solid android:color="@color/moneta_widget_surface" />
   <corners android:radius="@dimen/moneta_widget_radius" />
 </shape>

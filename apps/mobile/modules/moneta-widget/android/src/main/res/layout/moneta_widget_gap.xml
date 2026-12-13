@@ -1,3 +1,9 @@
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-  android:layout_width="10dp"
-  android:layout_height="1dp" />
+  android:layout_width="17dp"
+  android:layout_height="match_parent">
+  <LinearLayout
+    android:layout_width="1dp"
+    android:layout_height="match_parent"
+    android:layout_gravity="center_horizontal"
+    android:background="@color/moneta_widget_rule" />
+</FrameLayout>

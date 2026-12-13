@@ -43,7 +43,7 @@ class MonetaWidgetProvider : AppWidgetProvider() {
       // Launcher can reapply the new RemoteViews to its existing inflated layout.
       view.setViewVisibility(R.id.moneta_caption, View.GONE)
       view.setViewVisibility(R.id.moneta_action, View.GONE)
-      view.setViewVisibility(R.id.moneta_columns, View.GONE)
+      view.setViewVisibility(R.id.moneta_market, View.GONE)
       view.setViewVisibility(R.id.moneta_footer, View.GONE)
       view.removeAllViews(R.id.moneta_columns)
       view.setTextViewText(R.id.moneta_title, context.getString(R.string.moneta_widget_open))
@@ -63,27 +63,22 @@ class MonetaWidgetProvider : AppWidgetProvider() {
       }
 
       val columns = data.optJSONArray("columns")
-      val count = minOf(columns?.length() ?: 0, 3)
-      if (count > 0) {
-        view.setViewVisibility(R.id.moneta_columns, View.VISIBLE)
-        repeat(3) { index ->
+      val quotes = (0 until minOf(columns?.length() ?: 0, 3)).mapNotNull { columns?.optJSONObject(it) }
+      if (quotes.isNotEmpty()) {
+        view.setViewVisibility(R.id.moneta_market, View.VISIBLE)
+        quotes.forEachIndexed { index, quote ->
           if (index > 0) view.addView(R.id.moneta_columns, RemoteViews(context.packageName, R.layout.moneta_widget_gap))
           val cell = RemoteViews(context.packageName, R.layout.moneta_widget_column)
-          val quote = columns?.optJSONObject(index)
-          if (quote == null) {
-            cell.setViewVisibility(R.id.moneta_column, View.INVISIBLE)
-          } else {
-            cell.setTextViewText(R.id.moneta_symbol, quote.optString("symbol"))
-            cell.setTextViewText(R.id.moneta_change, quote.optString("change"))
-            cell.setTextViewText(R.id.moneta_price, quote.optString("price"))
-            cell.setTextColor(R.id.moneta_change, when (quote.optInt("direction")) {
-              1 -> Color.rgb(61, 214, 140)
-              -1 -> Color.rgb(255, 107, 107)
-              else -> Color.rgb(244, 244, 245)
-            })
-            cell.setContentDescription(R.id.moneta_column, quote.optString("description"))
-            cell.setOnClickPendingIntent(R.id.moneta_column, open(context, quote.optString("url")))
-          }
+          cell.setTextViewText(R.id.moneta_symbol, quote.optString("symbol"))
+          cell.setTextViewText(R.id.moneta_change, quote.optString("change"))
+          cell.setTextViewText(R.id.moneta_price, quote.optString("price"))
+          cell.setTextColor(R.id.moneta_change, when (quote.optInt("direction")) {
+            1 -> Color.rgb(61, 214, 140)
+            -1 -> Color.rgb(255, 107, 107)
+            else -> context.getColor(R.color.moneta_widget_text)
+          })
+          cell.setContentDescription(R.id.moneta_column, quote.optString("description"))
+          cell.setOnClickPendingIntent(R.id.moneta_column, open(context, quote.optString("url")))
           view.addView(R.id.moneta_columns, cell)
         }
       }
