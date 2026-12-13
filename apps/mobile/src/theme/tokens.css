@@ -19,6 +19,7 @@
       --moneta-action: #e9b44c;
       --moneta-action-pressed: #d6a03f;
       --moneta-on-action: #0a0a0b;
+      --moneta-ring-lightness: 0.6;
     }
 
     @variant dark {
@@ -40,6 +41,7 @@
       --moneta-action: #e9b44c;
       --moneta-action-pressed: #d6a03f;
       --moneta-on-action: #0a0a0b;
+      --moneta-ring-lightness: 0.74;
     }
   }
 }

@@ -35,6 +35,10 @@ export function formatWeightPercent(weightBps: number): string {
   return `${trimTrailingZeros((weightBps / 100).toFixed(2))}%`
 }
 
+export function formatSharePercent(shareBps: number): string {
+  return `${Math.round(shareBps / 100)}%`
+}
+
 export function formatQuantity(quantityUi: number): string {
   return new Intl.NumberFormat('en-US', { maximumFractionDigits: 6 }).format(quantityUi)
 }

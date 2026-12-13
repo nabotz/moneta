@@ -7,42 +7,54 @@ import type { JarUiAssetOption, JarUiHoldings, JarUiPlan, JarUiTarget } from './
 
 const BASIS_POINTS = 10_000
 
-export type JarUiMixRow = {
+export type JarUiListRow = {
   assetId: string
   symbol: string
   name: string
-  targetBps: number
-  currentBps: number | null
+  logoPath?: string
+  /** Share of the Jar today, or of the plan before the first save. */
+  shareBps: number | null
   valueCents: number | null
-  simulated: boolean
 }
 
 /**
- * Current weights come from the Jar's own holdings only. An asset the user
- * holds outside the plan never shows up in the mix.
+ * One list for the Jar: every holding by value, then planned companies not bought yet. Before the first save
+ * the shares are the plan's targets, which the ring previews.
  */
-export function deriveMixRows(
+export function deriveJarRows(
   targets: readonly JarUiTarget[],
   catalog: readonly JarUiAssetOption[],
   holdings: JarUiHoldings,
-): JarUiMixRow[] {
+): JarUiListRow[] {
   const assets = new Map(catalog.map((item) => [item.assetId, item]))
-  const values = new Map(holdings.items.map((item) => [item.assetId, item]))
   const total = holdings.totalCents
-  return targets.map((target) => {
-    const asset = assets.get(target.assetId)
-    const held = values.get(target.assetId)
-    const valueCents = held?.valueCents ?? 0
+  const held = [...holdings.items].sort((a, b) => b.valueCents - a.valueCents)
+  const preview = held.length === 0
+  const rows: JarUiListRow[] = held.map((item) => {
+    const asset = assets.get(item.assetId)
     return {
-      assetId: target.assetId,
-      symbol: asset?.symbol ?? held?.symbol ?? target.assetId,
-      name: asset?.name ?? held?.name ?? target.assetId,
-      targetBps: target.weightBps,
-      currentBps: total && total > 0 ? Math.round((valueCents / total) * BASIS_POINTS) : null,
-      valueCents: held ? valueCents : null,
-      simulated: Boolean(held?.simulated),
+      assetId: item.assetId,
+      symbol: asset?.symbol ?? item.symbol,
+      name: asset?.name ?? item.name,
+      logoPath: asset?.logoPath,
+      shareBps: total && total > 0 ? Math.round((item.valueCents / total) * BASIS_POINTS) : null,
+      valueCents: item.valueCents,
     }
   })
+  const heldIds = new Set(held.map((item) => item.assetId))
+  for (const target of [...targets].sort((a, b) => b.weightBps - a.weightBps)) {
+    if (heldIds.has(target.assetId)) continue
+    const asset = assets.get(target.assetId)
+    rows.push({
+      assetId: target.assetId,
+      symbol: asset?.symbol ?? target.assetId,
+      name: asset?.name ?? target.assetId,
+      logoPath: asset?.logoPath,
+      shareBps: preview ? target.weightBps : total && total > 0 ? 0 : null,
+      valueCents: null,
+    })
+  }
+  return rows
 }
 
 /** True when at least one held asset reports a simulated value. */

@@ -31,6 +31,8 @@ export type JarUiAssetOption = {
   /** Catalog listing is tradable and above the liquidity floor. */
   buyable: boolean
   leveraged: boolean
+  /** Logo path on the Moneta proxy, when CoinGecko has one. */
+  logoPath?: string
 }
 
 export type JarUiHolding = {

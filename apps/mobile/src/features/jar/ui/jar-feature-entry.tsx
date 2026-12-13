@@ -118,6 +118,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
         name: item.name,
         buyable: Boolean(item.solana?.buyable),
         leveraged: Boolean(item.leveraged),
+        logoPath: item.logoPath,
       })),
     [jar.catalog],
   )
