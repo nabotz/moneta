@@ -99,10 +99,8 @@ h2 { font-size: clamp(36px, 4.6vw, 68px); font-weight: 625; line-height: 1.02; l
 .phone-story-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: start; gap: clamp(24px, 5vw, 72px); padding-block: var(--story-rule-space); border-top: 1px solid var(--line); }
 .phone-story-copy h3 { font-size: clamp(24px, 2.8vw, 40px); font-weight: 630; letter-spacing: -0.052em; line-height: 1.13; }
 .phone-story-copy p { max-width: 47ch; margin-top: 12px; color: var(--muted); }
-.phone-story-media { container-type: inline-size; }
-/* Match the 64 px launcher corner at the displayed width of the 796 px tile. */
+.phone-story-media { container-type: inline-size; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: clamp(12px, 2vw, 24px); }
 .phone-story-media img { width: 100%; height: auto; border-radius: 8.04cqi; }
-.weekly-captures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: clamp(12px, 2vw, 24px); }
 .phone-story-credit { display: inline-flex; min-height: 44px; align-items: center; color: var(--muted); font-size: 13px; }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -185,7 +183,7 @@ h2 { font-size: clamp(36px, 4.6vw, 68px); font-weight: 625; line-height: 1.02; l
 }
 
 @media (max-width: 500px) {
-  .weekly-captures { grid-template-columns: 1fr; }
+  .phone-story-media { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 370px) {
