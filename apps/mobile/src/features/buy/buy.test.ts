@@ -36,7 +36,13 @@ import {
   tokenQuantityUi,
   USDC_MINT,
 } from './util/buy-values'
-import { quoteDemoSkr, requireFreshSkrQuote, skrPriceDeadline, type DemoSkrQuote } from './util/demo-skr-payment'
+import {
+  quoteDemoSkr,
+  readSkrClock,
+  requireFreshSkrQuote,
+  skrPriceTiming,
+  type DemoSkrQuote,
+} from './util/demo-skr-payment'
 
 const apple = responses.catalog.data.find(({ id }) => id === 'apple')!
 const now = Date.parse('2026-12-08T18:00:00Z')
@@ -256,7 +262,7 @@ describe('fee-free Demo authorization', () => {
 
   it('signs and restores the exact SKR amount, price and source time while retaining the Jar USD cost', async () => {
     const price = { priceUsd: 0.00831234, updatedAt: '2026-12-13T03:00:00.000Z' }
-    const skrQuote = quoteDemoSkr(500, { price, expiresAt: performance.now() + 60_000 })!
+    const skrQuote = quoteDemoSkr(500, { price, timing: { startedAt: readSkrClock(), validForMs: 60_000 } })!
     const { review, signedPayload } = await demo(skrQuote)
     const receipt = await signDemoBuy(review, async (payload) => {
       const message = new TextDecoder().decode(payload)
@@ -274,12 +280,25 @@ describe('fee-free Demo authorization', () => {
     expect(saveDemoReceipt(restored, receipt)).toBe(restored)
   })
 
-  it('keeps the wallet closed when the SKR quote expires before signing', async () => {
+  it.each([
+    ['ordinary expiry', 60_000, 60_000],
+    ['Android suspension with a frozen monotonic clock', 0, 600_000],
+    ['a wall clock rollback', 1, -1],
+    ['monotonic expiry with a slow wall clock', 60_000, 50_000],
+  ])('keeps the wallet closed after %s', async (_scenario, monotonicElapsed, wallElapsed) => {
     const price = { priceUsd: 0.00831234, updatedAt: '2026-12-13T03:00:00.000Z' }
-    const { review } = await demo(quoteDemoSkr(500, { price, expiresAt: performance.now() - 1 }))
+    const startedAt = readSkrClock()
+    const { review } = await demo(quoteDemoSkr(500, { price, timing: { startedAt, validForMs: 60_000 } }))
     const sign = vi.fn()
-    await expect(signDemoBuy(review, sign)).rejects.toThrow('The SKR price expired.')
-    expect(sign).not.toHaveBeenCalled()
+    const monotonic = vi.spyOn(performance, 'now').mockReturnValue(startedAt.monotonicMs + monotonicElapsed)
+    const wall = vi.spyOn(Date, 'now').mockReturnValue(startedAt.wallMs + wallElapsed)
+    try {
+      await expect(signDemoBuy(review, sign)).rejects.toThrow('The SKR price expired.')
+      expect(sign).not.toHaveBeenCalled()
+    } finally {
+      wall.mockRestore()
+      monotonic.mockRestore()
+    }
   })
 
   it('signs one readable off-chain message and records one compatible receipt across restart', async () => {
@@ -423,28 +442,37 @@ describe('Demo SKR source freshness', () => {
   const updatedAt = '2026-12-13T03:00:00.000Z'
   const serverDate = 'Sun, 13 Dec 2026 03:00:07 GMT'
 
-  it.each([-10, 10])('uses server time and monotonic elapsed time with the phone clock %+d minutes off', (minutes) => {
+  it.each([-10, 10])('uses server time and elapsed time with the phone clock %i minutes off', (minutes) => {
     const clock = vi.spyOn(Date, 'now').mockReturnValue(Date.parse(serverDate) + minutes * 60_000)
     try {
-      const expiresAt = skrPriceDeadline(updatedAt, serverDate, 500)!
-      expect(expiresAt).toBe(112_501)
-      const quote = quoteDemoSkr(500, { price: { updatedAt, priceUsd: 0.008 }, expiresAt })
-      expect(requireFreshSkrQuote(quote, 112_500)).toBe(quote)
-      expect(() => requireFreshSkrQuote(quote, 112_501)).toThrow('The SKR price expired.')
+      const startedAt = { monotonicMs: 500, wallMs: Date.now() }
+      const timing = skrPriceTiming(updatedAt, serverDate, startedAt)!
+      expect(timing.validForMs).toBe(112_001)
+      const quote = quoteDemoSkr(500, { price: { updatedAt, priceUsd: 0.008 }, timing })
+      const clockAfter = (elapsed: number) => ({
+        monotonicMs: startedAt.monotonicMs + elapsed,
+        wallMs: startedAt.wallMs + elapsed,
+      })
+      expect(requireFreshSkrQuote(quote, clockAfter(112_000))).toBe(quote)
+      expect(() => requireFreshSkrQuote(quote, clockAfter(112_001))).toThrow('The SKR price expired.')
     } finally {
       clock.mockRestore()
     }
   })
 
   it('withholds a quote without trustworthy server and source times', () => {
-    expect(skrPriceDeadline(updatedAt, null, 0)).toBeUndefined()
-    expect(skrPriceDeadline(updatedAt, 'invalid date', 0)).toBeUndefined()
-    expect(skrPriceDeadline(updatedAt, 'Sun, 13 Dec 2026 02:59:59 GMT', 0)).toBeUndefined()
-    expect(skrPriceDeadline(updatedAt, 'Sun, 13 Dec 2026 03:02:01 GMT', 0)).toBeUndefined()
+    const startedAt = { monotonicMs: 0, wallMs: 0 }
+    expect(skrPriceTiming(updatedAt, null, startedAt)).toBeUndefined()
+    expect(skrPriceTiming(updatedAt, 'invalid date', startedAt)).toBeUndefined()
+    expect(skrPriceTiming(updatedAt, 'Sun, 13 Dec 2026 02:59:59 GMT', startedAt)).toBeUndefined()
+    expect(skrPriceTiming(updatedAt, 'Sun, 13 Dec 2026 03:02:01 GMT', startedAt)).toBeUndefined()
   })
 
   it('rounds once to SKR mint precision and omits a quantity below half a base unit', () => {
-    const expiry = { expiresAt: 1, price: { updatedAt, priceUsd: 20_000 } }
+    const expiry = {
+      timing: { startedAt: { monotonicMs: 0, wallMs: 0 }, validForMs: 1 },
+      price: { updatedAt, priceUsd: 20_000 },
+    }
     expect(quoteDemoSkr(1, expiry)?.payment.amount).toBe('0.000001')
     expect(quoteDemoSkr(1, { ...expiry, price: { updatedAt, priceUsd: 20_001 } })).toBeUndefined()
   })

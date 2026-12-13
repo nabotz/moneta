@@ -33,7 +33,14 @@ import { checkSettlement } from './buy-settlement'
 import { buyMessageBase64, prepareMainnetBuy, validateSubmission, type PreparedMainnetBuy } from './buy-transactions'
 import { prepareDemoBuy, signDemoBuy, type PreparedDemoBuy } from './demo-buy'
 import { DEMO_SKR_PRICE_KEY, useDemoSkrPrice } from './use-demo-skr-price'
-import { quoteDemoSkr, requireFreshSkrQuote, type DemoSkrQuote, type TimedSkrPrice } from '../util/demo-skr-payment'
+import {
+  quoteDemoSkr,
+  readSkrClock,
+  requireFreshSkrQuote,
+  skrPriceRemainingMs,
+  type DemoSkrQuote,
+  type TimedSkrPrice,
+} from '../util/demo-skr-payment'
 
 const catalogParams = { currency: 'usd' } as const
 const activeDemoSigns = new Set<string>()
@@ -82,7 +89,7 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
   const activeReview =
     review?.session === session && review.cents === cents && review.catalog.asset.id === assetId ? review : undefined
   const reviewedSkr = activeReview?.prepared.mode === 'demo' ? activeReview.prepared.skrQuote : undefined
-  const skr = useDemoSkrPrice(mode === 'demo' && !receipt, reviewedSkr?.expiresAt)
+  const skr = useDemoSkrPrice(mode === 'demo' && !receipt, reviewedSkr?.timing)
   const availableSkr = skr.price && cents ? quoteDemoSkr(cents, skr.price) : undefined
   const hasSkrPrice = Boolean(skr.price)
   const canQuoteSkr = Boolean(availableSkr)
@@ -155,10 +162,15 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
 
   function assertCurrentSkrPrice(quote: DemoSkrQuote | undefined) {
     const latestPrice = queryClient.getQueryState<TimedSkrPrice | null>(DEMO_SKR_PRICE_KEY)
-    if (!latestPrice?.data || latestPrice.status !== 'success' || performance.now() >= latestPrice.data.expiresAt) {
+    const now = readSkrClock()
+    if (
+      !latestPrice?.data ||
+      latestPrice.status !== 'success' ||
+      !(skrPriceRemainingMs(latestPrice.data.timing, now) > 0)
+    ) {
       throw new BuyError('A current SKR price is unavailable. Review the purchase again.', true)
     }
-    return requireFreshSkrQuote(quote)
+    return requireFreshSkrQuote(quote, now)
   }
 
   function assertCurrent(expected: { session: string; cents: number }) {

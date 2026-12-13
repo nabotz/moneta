@@ -103,7 +103,6 @@ export function getSampleScan() {
 export const monetaApi = {
   health: (signal?: AbortSignal) => request('/health', HealthResponse, () => responses.health, { signal }),
   skrPrice: async (signal?: AbortSignal) => {
-    const requestStartedAt = performance.now()
     let serverDate: string | null = null
     const price = await request('/prices/skr', SkrPriceResponse, missingFixture, {
       signal,
@@ -111,7 +110,7 @@ export const monetaApi = {
         serverDate = response.headers.get('date')
       },
     })
-    return { ...price, serverDate, requestStartedAt }
+    return { ...price, serverDate }
   },
   pulse: (ids: readonly string[], signal?: AbortSignal) =>
     request(

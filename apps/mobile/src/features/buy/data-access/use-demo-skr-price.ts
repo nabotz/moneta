@@ -3,51 +3,67 @@ import { useEffect, useState } from 'react'
 import { AppState } from 'react-native'
 
 import { isMockApi, monetaApi } from '@/features/api/data-access/moneta-api'
-import { skrPriceDeadline, type TimedSkrPrice } from '../util/demo-skr-payment'
+import {
+  readSkrClock,
+  skrPriceRemainingMs,
+  skrPriceTiming,
+  type SkrPriceTiming,
+  type TimedSkrPrice,
+} from '../util/demo-skr-payment'
 
 export const DEMO_SKR_PRICE_KEY = ['moneta', 'prices', 'skr'] as const
 
-export function useDemoSkrPrice(enabled: boolean, reviewedDeadline?: number) {
+type ReceivedSkrPrice = TimedSkrPrice & { receivedAt: ReturnType<typeof readSkrClock> }
+
+export function useDemoSkrPrice(enabled: boolean, reviewedTiming?: SkrPriceTiming) {
   const query = useQuery({
     queryKey: DEMO_SKR_PRICE_KEY,
-    queryFn: async ({ signal }): Promise<TimedSkrPrice | null> => {
+    queryFn: async ({ signal }): Promise<ReceivedSkrPrice | null> => {
+      const startedAt = readSkrClock()
       const quote = await monetaApi.skrPrice(signal)
-      const expiresAt = skrPriceDeadline(quote.data.updatedAt, quote.serverDate, quote.requestStartedAt)
-      return quote.meta.stale || expiresAt === undefined || expiresAt <= performance.now()
+      const receivedAt = readSkrClock()
+      const timing = skrPriceTiming(quote.data.updatedAt, quote.serverDate, startedAt)
+      return quote.meta.stale || !timing || skrPriceRemainingMs(timing, receivedAt) <= 0
         ? null
-        : { price: quote.data, expiresAt }
+        : { price: quote.data, timing, receivedAt }
     },
     enabled: enabled && !isMockApi,
     refetchInterval: 45_000,
     staleTime: 30_000,
     retry: false,
   })
-  const [now, setNow] = useState(() => performance.now())
-  const expiry = query.data?.expiresAt ?? 0
-  const nextDeadline = Math.min(
-    expiry > now ? expiry : Infinity,
-    reviewedDeadline !== undefined && reviewedDeadline > now ? reviewedDeadline : Infinity,
-  )
+  const [clock, setClock] = useState(readSkrClock)
+  const receivedAt = query.data?.receivedAt
+  const now = receivedAt && receivedAt.monotonicMs > clock.monotonicMs ? receivedAt : clock
+  const priceTiming = query.data && skrPriceRemainingMs(query.data.timing, now) > 0 ? query.data.timing : undefined
+  const reviewExpired = reviewedTiming !== undefined && skrPriceRemainingMs(reviewedTiming, now) <= 0
+  const activeReviewTiming = reviewExpired ? undefined : reviewedTiming
 
   useEffect(() => {
     if (!enabled) return
-    const refreshClock = () => setNow(performance.now())
-    const subscription = AppState.addEventListener('change', (state) => {
+    const refreshClock = () => setClock(readSkrClock())
+    const appState = AppState.addEventListener('change', (state) => {
       if (state === 'active') refreshClock()
     })
-    const timer = Number.isFinite(nextDeadline)
-      ? setTimeout(refreshClock, Math.max(1, Math.ceil(nextDeadline - performance.now())))
+    const focus = AppState.addEventListener('focus', refreshClock)
+    const current = readSkrClock()
+    const remainingMs = Math.min(
+      priceTiming ? skrPriceRemainingMs(priceTiming, current) : Infinity,
+      activeReviewTiming ? skrPriceRemainingMs(activeReviewTiming, current) : Infinity,
+    )
+    const timer = Number.isFinite(remainingMs)
+      ? setTimeout(refreshClock, Math.max(1, Math.ceil(remainingMs)))
       : undefined
     return () => {
-      subscription.remove()
+      appState.remove()
+      focus.remove()
       clearTimeout(timer)
     }
-  }, [enabled, nextDeadline])
+  }, [activeReviewTiming, clock, enabled, priceTiming])
 
-  const price = enabled && !query.isError && expiry > now ? (query.data ?? undefined) : undefined
-  const reviewExpired = reviewedDeadline !== undefined && now >= reviewedDeadline
+  const price = enabled && !query.isError && priceTiming ? (query.data ?? undefined) : undefined
   const reason =
-    query.data && expiry <= now
+    query.data && !priceTiming
       ? 'The SKR price expired.'
       : !isMockApi && query.isPending
         ? 'Checking the SKR price.'
