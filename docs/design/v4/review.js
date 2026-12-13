@@ -1,0 +1,766 @@
+// Each comparison keeps the original Android capture intact.
+const groups = {
+  Discover: [
+    [
+      'explore',
+      'Explore',
+      'T8/mover-sparklines/default',
+      'Focus gives two movers room for a larger chart. Swipe or tap 7 days for the third. Compact fits all three at once. Tap Nvidia to scrub its chart.',
+    ],
+    [
+      'search',
+      'Search',
+      'T8/explore-home/slim/search',
+      'Typing clears the mover row so results start directly below the filter.',
+    ],
+    [
+      'company',
+      'Company',
+      'T8/explore-nvidia-insights',
+      'Drag across the plot or use the arrow keys for hourly Nvidia token prices. The sticky buy action stays clear of the plot.',
+    ],
+    [
+      'etfs',
+      'ETF list',
+      'T8/explore-home/slim/etfs',
+      'Keep the same price column across categories. Funds without marks use their ticker.',
+    ],
+    [
+      'etf',
+      'Leveraged ETF',
+      'T8/06-soxl-leverage',
+      'SOXL has a real captured chart but no visible current quote in this evidence. Label the low explicitly. Keep the warning before the unavailable control.',
+    ],
+    [
+      'fund',
+      'Fund holdings',
+      'T12/listing/06-etf',
+      'QQQ has profile data and no sample time series. Show the holdings chart with its own scale.',
+    ],
+    [
+      'gold',
+      'Gold',
+      'T8/phone-explore/explore-gold',
+      'The metal uses the same token quote grammar as stocks. Gold remains reserved for financial actions and existing pin graphics.',
+    ],
+  ],
+  'First use': [
+    [
+      'intro',
+      'Onboarding',
+      'T1/jar-disconnected',
+      'A single optional introduction ties the Argus mark to camera discovery. Keep Explore as the launch route.',
+      true,
+    ],
+    [
+      'wallet',
+      'Connect wallet',
+      'T1/jar-disconnected',
+      'Name the network before the handoff. The native wallet owns authorization. This mock cannot connect.',
+      true,
+    ],
+  ],
+  Camera: [
+    [
+      'scan',
+      'Scan',
+      'T5/v3-scan-camera',
+      'The sample photo stands in for a live feed. Keep the shutter in reach and request camera access only on press.',
+    ],
+    [
+      'results',
+      'Scan results',
+      'T5/scan-jar-draft-results',
+      'Fixed slots identify matches. The v1 response supplies no object coordinates. The order matches the list.',
+    ],
+    [
+      'apple',
+      'Sample company',
+      'T7/jar-ring/07-asset-detail-buy',
+      'An explicit gap in sample history keeps an unsupported chart out of the page.',
+    ],
+  ],
+  Buy: [
+    [
+      'buy',
+      'Weekly review',
+      'T14/ui-polish/after-buy-dark-100',
+      'Read one row horizontally to compare before and after. The vertical marks are the 90% and 10% targets.',
+    ],
+    [
+      'skr',
+      'Pay with SKR',
+      'T15/07-skr-review-dark-100',
+      'SKR is a Demo choice. Keep cost in USD and show units, conversion and source time before signing.',
+    ],
+    [
+      'direct',
+      'One-time buy',
+      'T7/jar-ring/09-review-demo-amount',
+      'Show the mix explanation only for a valid weekly reservation. USDC is the default.',
+    ],
+    [
+      'sign',
+      'Sign message',
+      'T7/jar-ring/10-sign-demo-message',
+      'The quote and estimated token amount appear before a separate signing action.',
+    ],
+    [
+      'signing',
+      'Wallet handoff',
+      'T15/02-fake-wallet-skr-message',
+      'Waiting is a Moneta surface. Only the external wallet can sign. Choose the next frame to review the verified result.',
+      true,
+    ],
+    [
+      'success',
+      'Success',
+      'T6/v3-demo-receipt',
+      'Replace waiting with a single brand mark and the verified quantity. State that Demo moved no funds.',
+      true,
+    ],
+    [
+      'receipt',
+      'Receipt',
+      'T15/03-skr-demo-receipt-200',
+      'The $5.25 QA receipt is a separate saved example. Keep full precision and the signed price time. The mock omits the signature.',
+    ],
+    [
+      'share',
+      'Genesis share',
+      'T12/listing/03-demo-receipt',
+      'Only verified Genesis holders see Share receipt. Preview the exact three lines before the Android chooser. No amount, wallet ID or signature.',
+      true,
+    ],
+    [
+      'mainnet',
+      'Mainnet buy',
+      'T15/10-mainnet-usdc-review',
+      'Keep real USDC and SOL costs explicit. No SKR switch in Mainnet.',
+    ],
+  ],
+  'Weekly Jar': [
+    [
+      'jar',
+      'Jar',
+      'T14/ui-polish/after-jar-dark-100',
+      'Try a logo, segment or row. A second tap or the centre restores the total. Compact leaves the marks in the list.',
+    ],
+    [
+      'focused',
+      'Company focus',
+      'T14/ui-polish/after-jar-dark-100-mix',
+      'Apple stays in place. The centre switches to its dollar value and share. A text underline echoes selection in the list.',
+      true,
+    ],
+    [
+      'after',
+      'After saving',
+      'T7/integration/04-confirmed-weekly-save',
+      'A $5 Apple save moves the illustrative balance from $14.97 to $19.97 at constant prices. Suppress another save while this week is complete.',
+      true,
+    ],
+    [
+      'recap',
+      'This week',
+      'T14/ui-polish/after-jar-dark-100-mix',
+      'Separate the two purchase amounts from market changes. The last payment leads back to its receipt.',
+    ],
+    [
+      'plan',
+      'Plan weights',
+      'T7/ui/clarity/weight-editor',
+      'Keep percentage inputs beside the company names. Validate the total before continuing.',
+    ],
+    [
+      'picker',
+      'Company picker',
+      'T7/ui/jar-picker-one-tap',
+      'Search and the eligible catalog share one scroll.',
+    ],
+    [
+      'schedule',
+      'Schedule',
+      'T7/ui/v3-schedule',
+      'Choose a day and an amount, then explicitly save the plan. This changes a reminder and buys nothing.',
+    ],
+    [
+      'preview',
+      'First save',
+      'T7/jar-ring/06-jar-planned-mix',
+      'Muted arcs preview targets only after a successful empty holdings read. The total remains zero.',
+    ],
+  ],
+  Android: [
+    [
+      'settings',
+      'Settings',
+      'D1/settings-dark',
+      'Keep appearance and connection together. Jar settings deep-link to existing controls.',
+    ],
+    [
+      'network',
+      'Network',
+      'T6/fee-free-network-settings',
+      'State the consequence of switching to real funds before the choice.',
+    ],
+    [
+      'alerts',
+      'Price alerts',
+      'T13/settings-on',
+      'A detail view off plan step two keeps the threshold, limits and test action together.',
+    ],
+    [
+      'notification',
+      'Notification',
+      'T13/alert-down-dark-full',
+      'Use native Android presentation. The review action opens a $5 review only. The notification cannot place an order.',
+    ],
+    [
+      'widget',
+      'Launcher widget',
+      'T13/widget-fixes/31-weekly-save-full-width-100',
+      'Use the full 4 × 2 surface. Preserve the approved amount-first wording, source, time and single quote row. Save now opens review.',
+    ],
+    [
+      'widgetDone',
+      'Widget saved',
+      'T13/widget-done',
+      'Once saved, remove the payment action. The widget opens Jar.',
+    ],
+    [
+      'widgetWait',
+      'Widget unavailable',
+      'T13/widget-unavailable',
+      'Never carry a reserved payment across a week boundary. If the next save is unknown, send the user to Jar.',
+    ],
+    [
+      'widgetEmpty',
+      'Widget setup',
+      'T13/widget-no-jar',
+      'With no plan, offer setup without suggesting a payment.',
+    ],
+  ],
+  Recovery: [
+    [
+      'empty',
+      'Empty Jar',
+      'T7/jar-ring/05-jar-empty',
+      'An unfilled track means there is no plan. Setup stays neutral.',
+    ],
+    [
+      'loading',
+      'Loading Jar',
+      'T7/jar-ring/05-jar-empty',
+      'No figure until holdings resolve. Never animate from a fabricated zero.',
+      true,
+    ],
+    [
+      'failed',
+      'Jar error',
+      'T7/jar-ring/05-jar-empty',
+      'Keep a neutral track and offer refresh. Do not suggest plan weights are balances.',
+      true,
+    ],
+    [
+      'fetch',
+      'Loading Explore',
+      'T8/explore-home/slim/startup',
+      'Static shapes reserve the final row heights. No shimmer.',
+    ],
+    [
+      'offline',
+      'Cached prices',
+      'T8/explore-home/slim/offline',
+      'Dim graphics only. The saved prices and recovery stay readable.',
+    ],
+    [
+      'nohits',
+      'No matches',
+      'T8/shots/03-search-no-match',
+      'Preserve the query. Offer a recoverable search.',
+    ],
+    [
+      'detecting',
+      'Reading photo',
+      'T3/hedged-scan-wait',
+      'Keep the exact photo steady during identification.',
+    ],
+    [
+      'miss',
+      'No match',
+      'T5/mock-no-match',
+      'Offer a closer shot or a text search. The photo here stands in for an unrecognized product.',
+    ],
+    [
+      'permission',
+      'Camera denied',
+      'T5/v3-scan-permission-denied',
+      'Offer the sample without prompting again.',
+    ],
+    [
+      'profile',
+      'No fund profile',
+      'T8/42-copx-missing-profile',
+      'Preserve known token facts when the fund profile is missing.',
+    ],
+    [
+      'walletError',
+      'Wallet error',
+      'T6/fee-free-demo-wallet-error',
+      'Keep the reviewed amount visible for a retry.',
+    ],
+    [
+      'expired',
+      'Expired quote',
+      'T15/08-expired-after-android-sleep',
+      'Remove stale estimates and block signing. Refresh SKR or return to USDC.',
+    ],
+    [
+      'cancelled',
+      'Declined signing',
+      'T6/fee-free-demo-cancellation',
+      'Review again without implying the purchase succeeded.',
+    ],
+    [
+      'blocked',
+      'Alerts denied',
+      'T13/settings-denied',
+      'A direct route to Android Settings replaces a redundant permission prompt.',
+    ],
+  ],
+}
+const extras = [
+  ...['COPX', 'NVDA', 'QQQ', 'CYPH', 'RBLX', 'OPENAI'].map((k) => [
+    'amount' + k,
+    k + ' review',
+    'T7/jar-ring/09-review-demo-amount',
+    'One-time review layout. Follow the Apple example for the rest of the signing flow.',
+    true,
+  ]),
+  [
+    'directSkr',
+    'One-time SKR review',
+    'T15/07-skr-review-dark-100',
+    'SKR outside of a weekly save has no mix preview.',
+  ],
+  ...movers.map(([k]) => [
+    'mover' + k,
+    k + ' chart',
+    'T8/mover-sparklines/default',
+    'The shape comes from the matching seven-day tile. No intermediate prices are inferred.',
+    true,
+  ]),
+  [
+    'signskr',
+    'Sign with SKR',
+    'T15/02-fake-wallet-skr-message',
+    'Confirm simulated units before the wallet handoff.',
+    true,
+  ],
+  ['purchaseReceipt', 'USDC receipt', 'T6/v3-demo-receipt', 'The public design omits the wallet signature.'],
+  ['alertBuy', 'Tesla review', 'T13/alert-down-action', 'A notification opens review and cannot sign.'],
+  [
+    'widgetBuy',
+    'Widget review',
+    'T14/04-widget-dark-100',
+    'Recheck the reservation before offering the weekly save.',
+  ],
+  ['cluster', 'Cluster', 'D1/settings-dark', 'Native cluster configuration stays under Settings.', true],
+]
+const entries = Object.values(groups).flat(),
+  all = [...entries, ...extras]
+const mast = document.querySelector('#mast'),
+  review = document.querySelector('#review'),
+  catalog = document.querySelector('#catalog')
+const proto = !catalog
+let compact = false,
+  focus = -1,
+  current = '',
+  saved = false,
+  reduce = false,
+  countEnabled = true
+const reduced = () => reduce || matchMedia('(prefers-reduced-motion: reduce)').matches
+const easing = 'cubic-bezier(.2,0,0,1)'
+const ref = (id) => '../../evidence/' + id + '.png'
+const anchor = (id, name) => `<a href="index.html#${id}">${name}</a>`
+mast.innerHTML = `<a href="index.html" class="logo">${brand}<b>moneta</b><span>Design v4</span></a><nav>${anchor('explore', 'Screens')}${anchor('direction', 'Choices')}${anchor('tokens', 'Tokens')}<a href="prototype.html">Motion</a><a href="plan.md">Plan ${icon('launch', 15)}</a></nav>`
+if (catalog)
+  catalog.innerHTML = Object.entries(groups)
+    .map(([k, v]) => `<h4>${k}</h4>` + v.map(([id, title]) => anchor(id, title)).join(''))
+    .join('')
+function compare([id, title, file, why, near]) {
+  const n = entries.findIndex((e) => e[0] === id)
+  const prev = entries[(Math.max(0, n) - 1 + entries.length) % entries.length][0],
+    next = entries[(n + 1) % entries.length][0]
+  review.innerHTML = `<div class="toolbar"><div><h1>${title}</h1><span>${n < 0 ? 'Detail' : n + 1 + ' / ' + entries.length}</span></div>
+    <div class="versions">${go('focusStyle', 'Focus', compact ? '' : 'active')}${go('compactStyle', 'Compact', compact ? 'active' : '')}</div>
+    <div>${tool('prev', prev, 'Previous screen')}${tool('next', next, 'Next screen')}</div></div>
+    <div class="pair"><figure><figcaption>Proposed <span>390 × 844</span></figcaption><div class="holder"><div class="phone" aria-label="Moneta design"></div></div></figure>
+    <figure><figcaption>${near ? 'Related capture' : 'Current capture'} <a href="${ref(file)}" target="_blank" rel="noopener">${file.split('/')[0]} ${icon('launch', 14)}</a></figcaption>
+    <div class="holder"><div class="capture"><img src="${ref(file)}" alt="${title} Android evidence"></div></div></figure>
+    <section class="notes"><h3>${compact ? 'Compact' : 'Focus'}</h3><p>${why}</p>${near ? '<p>This state has no exact capture. The nearest available step is shown.</p>' : ''}
+    <p>${anchor('direction', 'Design choices')} &nbsp; <a href="prototype.html">Play motion</a></p>
+    <small>Scroll inside the phone. Use the arrow keys to compare pages. Each page uses a recorded example. No money moves.</small></section></div>`
+  focus = id === 'focused' ? 0 : -1
+  paint(id)
+}
+function paint(id, animate = false) {
+  const phone = review.querySelector('.phone')
+  const prev = phone.querySelector('.scroll')?.scrollTop || 0
+  current = id
+  phone.innerHTML = renderScreen(id === 'focused' ? 'jar' : id, focus, saved)
+  if (!animate) phone.querySelector('.scroll').scrollTop = prev
+  const rail = phone.querySelector('.movers')
+  if (rail)
+    rail.onscroll = () => phone.querySelector('.more')?.classList.toggle('reverse', rail.scrollLeft > 5)
+  if (!reduced()) {
+    if (animate)
+      phone.querySelector('.scroll').animate([{ opacity: 0.28 }, { opacity: 1 }], { duration: 160, easing })
+    if (id === 'share')
+      phone
+        .querySelector('.sheet')
+        .animate([{ transform: 'translateY(100%)' }, { transform: 'none' }], { duration: 240, easing })
+    if (id === 'success')
+      phone.querySelector('.success').animate(
+        [
+          { transform: 'scale(.91)', opacity: 0.2 },
+          { transform: 'none', opacity: 1 },
+        ],
+        { duration: 240, easing },
+      )
+    if (id === 'results')
+      phone
+        .querySelectorAll('.pin')
+        .forEach((el, i) =>
+          el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 120, delay: 65 * i, fill: 'backwards' }),
+        )
+  }
+  scrub(phone)
+}
+function scrub(phone) {
+  const svg = phone.querySelector('[data-scrub]')
+  if (!svg) return
+  const cursor = svg.querySelector('.cursor'),
+    p = series.NVDA,
+    date = phone.querySelector('#date'),
+    hero = phone.querySelector('.hero'),
+    deltaEl = phone.querySelector('.interval .delta')
+  const endHTML = hero.innerHTML
+  let i = p.length - 1
+  function select(index) {
+    i = Math.max(0, Math.min(p.length - 1, index))
+    const x = 7 + (336 * i) / (p.length - 1),
+      y = 151 - (144 * (p[i] - Math.min(...p))) / (Math.max(...p) - Math.min(...p))
+    cursor.setAttribute('visibility', 'visible')
+    cursor.setAttribute('transform', 'translate(' + x + ' 0)')
+    cursor.querySelector('circle').setAttribute('cy', y)
+    hero.innerHTML = money(p[i])
+    deltaEl.hidden = true
+    date.textContent =
+      new Date(Date.UTC(2026, 11, 1, 9 + i)).toLocaleString('en-GB', {
+        timeZone: 'UTC',
+        day: 'numeric',
+        month: 'short',
+        hour: '2-digit',
+        minute: '2-digit',
+      }) + ' UTC'
+    svg.setAttribute('aria-valuenow', i)
+    svg.setAttribute('aria-valuetext', date.textContent + ' $' + p[i])
+  }
+  function reset() {
+    cursor.setAttribute('visibility', 'hidden')
+    hero.innerHTML = endHTML
+    deltaEl.hidden = false
+    date.textContent = 'Past 7 days'
+    i = p.length - 1
+    svg.setAttribute('aria-valuenow', i)
+    svg.removeAttribute('aria-valuetext')
+  }
+  function move(e) {
+    const box = svg.getBoundingClientRect()
+    select(Math.round(((((e.clientX - box.left) / box.width) * 350 - 7) / 336) * (p.length - 1)))
+  }
+  svg.onpointerdown = (e) => {
+    svg.setPointerCapture(e.pointerId)
+    move(e)
+  }
+  svg.onpointermove = (e) => {
+    if (svg.hasPointerCapture(e.pointerId)) move(e)
+  }
+  svg.onpointerup = svg.onpointercancel = svg.onblur = reset
+  svg.onkeydown = (e) => {
+    if (['ArrowLeft', 'ArrowRight'].includes(e.key)) {
+      e.preventDefault()
+      e.stopPropagation()
+      select(i + (e.key === 'ArrowLeft' ? -1 : 1))
+    }
+    if (e.key === 'Escape') reset()
+  }
+}
+
+function direction() {
+  review.innerHTML = `<article class="paper"><h1>What should lead?</h1>
+  <p class="lead">I’d ship Focus. The price leads on Explore, the next save sits directly below the Jar balance, and only a money action gets a gold button. Try Compact for more rows and a quieter ring.</p>
+  <div class="examples">${[false, true]
+    .map(
+      (
+        c,
+      ) => `<section class="${c ? 'compact' : ''}"><h2>${c ? 'Compact' : 'Focus'}</h2><div class="sample ${c ? 'tight' : 'wide'}"><div class="movers">${movers
+        .slice(0, c ? 3 : 2)
+        .map(
+          ([k, p, v]) =>
+            `<div class="mover"><div>${mark(k, 26)}${k}</div><b>$${p}</b>${delta(v)}${chart(k, true)}</div>`,
+        )
+        .join('')}</div>${ring()}</div>
+  ${go(c ? 'tryCompact' : 'tryFocus', 'View ' + (c ? 'Compact' : 'Focus') + ' on Explore', 'docbtn')}</section>`,
+    )
+    .join('')}</div>
+  <h2>What I took from Finvest</h2>
+  <p>The nine slices move from a balance and watchlist to brand, type, grid, entry, analytics and trade review. I kept the large whole dollars, quiet cents, paired marks and quotes, low-contrast layers and four columns. Geist has tabular numerals and is already bundled. The reference’s Satoshi would add a font change without improving the quote column.</p>
+  <p>Finvest’s account entry becomes a wallet handoff. Its broad grid stays at 20 dp margins and 16 dp gutters. Focus shows two movers with the third a swipe away. Compact retains three equal tiles without a swipe. The four-column structure returns in the half-width price comparison, button groups and widget quotes.</p>
+  <h2>Where the reference pulls away</h2>
+  <div class="decisions">
+  <div><span>Signed text</span>${delta(29.4)}<span class="badge">${delta(29.4)}</span><p>Use plain changes. A pill looks tappable beside the filter.</p></div>
+  <div><span>Surface</span><b class="flat">AAPL</b><b class="outline">AAPL</b><p>Use a tonal step. A repeated outline competes with tiny charts.</p></div>
+  <div><span>Price chart</span>${chart('RBLX', true)}<span class="filledSample">${chart('RBLX', true)}</span><p>Use a neutral line with a 4.8% wash. Reserve the only gradient for Scan. Red and green encode signed prices only.</p></div>
+  <div><span>Approval</span><b class="box">Review</b><b class="round">Review</b><p>Dock the 18 dp action in the footer. A floating capsule can cover the disclosure.</p></div>
+  </div>
+  <p>Other departures are deliberate. Keep the Android tab bar and system chooser, skip the trading shortcuts and use the Argus icon in place of an avatar or decorative imagery. The two motion choices are ${anchor('jar', 'a still balance')} and a <a href="prototype.html">single confirmed-save count</a>. Default to the still balance through freeze. The latter is an explicit exception to the motion checklist.</p>
+  <h2>How to review</h2><p>Switch Focus and Compact above any screen. Use the left rail or arrow keys to visit all ${entries.length} comparisons. Controls link key frames. Inputs, date ranges and system dialogs illustrate layout only. No camera, wallet or network service is called. A related capture is marked where the exact state was never recorded.</p>
+  <h2>Evidence and assets</h2><p>Quotes and marks come from <a href="../../evidence/T8/mover-sparklines/README.md">T8</a>, <a href="../../evidence/T7/jar-ring/README.md">T7</a> and <a href="../../evidence/T14/ui-polish/README.md">T14</a>. The movers and SOXL trace recorded chart pixels. Only <a href="../../samples/rwas_market_chart_nvidia_7d.json">Nvidia’s hourly data</a> supports scrubbing. Other frames use <a href="../../../packages/shared/src/fixtures.ts">fixture values</a>, the T13 widget and T15 SKR examples. These independent snapshots differ by date. Ticker fallbacks indicate missing local marks. The sample photo is Pang Kakit’s <a href="https://commons.wikimedia.org/wiki/File:Iphone_back.jpg">Iphone back</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The camera view crops it. ${credit}</p></article>`
+}
+function tokens() {
+  const swatches = [
+    ['Base', '#0a0a0b'],
+    ['Field / tabs', '#141416'],
+    ['Sheet', '#1d1d20'],
+    ['Selection', '#2b2b30'],
+    ['Brand', '#10282c'],
+    ['Text', '#f4f4f5'],
+    ['Secondary', '#a5a5af'],
+    ['Cents', '#9999a3'],
+    ['Action', '#e9b44c'],
+    ['Pressed', '#d6a03f'],
+    ['Light action', '#b47d14'],
+    ['Light pressed', '#a87512'],
+    ['Up', '#3dd68c'],
+    ['Down', '#ff6b6b'],
+  ]
+  review.innerHTML = `<article class="paper"><h1>Tokens</h1><p class="lead">Focus at 390 × 844. Use dp for layout and scalable sp for type. Keep the approved dark base, Geist and tabular figures.</p>
+    <h2>Surface and ink</h2><div class="palette">${swatches.map(([n, c]) => `<div><b style="background:${c}"></b>${n}<small>${c}</small></div>`).join('')}</div>
+    <p>Use ink #0a0a0b on all money buttons. Disable with neutral fill. Reserve peacock for the launcher and brand. Color the seven-day number, including its sign. The gold pin and target tick remain graphics.</p>
+    <h2>Geist variable</h2>${[
+      ['Price', '50 / 56', '560', '−2.5', money(133.48)],
+      ['Jar', '44 / 49', '560', '−2.15', money(14.97)],
+      ['Title', '34 / 40', '570', '−1.45', 'Explore'],
+      ['Heading', '23 / 30', '570', '−0.75', 'Behind this photo'],
+      ['Section', '19 / 26', '570', '−0.5', 'Your mix'],
+      ['Row', '16 / 22', '540', '−0.4', 'Nvidia'],
+      ['Action', '16 / 22', '610', '−0.25', 'Save $5.00 now'],
+      ['Body', '15 / 22', '400', '−0.25', 'You approve each save.'],
+      ['Label', '14 / 20', '520', '−0.25', 'Next save'],
+      ['Meta', '13 / 18', '450', '−0.25', 'Wednesday, 16 Dec'],
+      ['Credit', '12 / 17', '400', '0', 'Powered by CoinGecko API'],
+    ]
+      .map(
+        ([n, s, w, k, t]) =>
+          `<div class="spec"><div>${n}<small>${s} • ${w} • ${k} sp</small></div><div style="font-size:${parseInt(s)}px;font-weight:${w};letter-spacing:${k.replace('−', '-')}px">${t}</div></div>`,
+      )
+      .join('')}
+    <p>Dim cents at the same size and weight 450 only on hero amounts. Keep two USD decimals in review. Preserve signed SKR precision and UI token quantities. Use a true minus, a visible plus and right-aligned list prices. Shorten nothing on the real receipt.</p>
+    <h2>Grid and rhythm</h2><div class="gridSample">${'<i></i>'.repeat(4)}</div>
+    <p>20 dp sides + 4 × 75.5 dp + 3 × 16 dp = 390. Focus uses two 167 dp tiles, a 16 dp gutter and a swipe to the third tile. Compact subdivides 350 dp into three 111.3 dp tiles with 8 dp gaps. Use 4, 8, 12, 16, 20, 24 and 32 dp steps. Rows start at 65 dp. Buttons are 54 dp high. Minimum target 44 dp. Respect Android insets.</p>
+    <p>Radii in dp are 9 for tags, 12 for segment selection, 17 for search, 18 for actions, 19 for movers, 22 for photos, 26 for the widget and 30 for sheets. Circles are reserved for company marks and round controls.</p>
+    <h2>Jar geometry</h2><div class="geometry">${ring()}<p>248 dp box, 104 dp radius, 17 dp stroke. Start at noon, clockwise in list order. Centre a 5° gap on each boundary and cap it at a quarter of the smaller neighboring angle. No gap for a single holding. Use the existing logo hue resolver, including its cyan fallback for Apple. Color never carries the meaning alone.</p></div>
+    <p>Centre each logo over its segment. Drop both colliding marks when centres come within 48 dp. Use the list for tiny slices. Extend the hit area to 44 dp. A tap keeps angles fixed and changes the centre to that holding. Repeat or tap the total to reset. Announce value, percentage and selection to TalkBack. Keep the list as the legend.</p>
+    <p>At large type, stack mover cards, payment controls and comparison values. Move the total below the ring when the text exceeds its 176 dp opening. Reflow the day selector and keep footer actions reachable by scrolling. Compact uses 56 dp rows, a 9 dp stroke, list-only logos and a 42 sp hero.</p></article>`
+}
+function motion() {
+  review.innerHTML = `<div class="motion"><div class="holder"><div class="phone"></div></div>
+  <article class="paper"><h1>Motion study</h1><p class="lead">Open the Jar, replay a confirmed $5 save, or switch tabs. The save is a visual replay only.</p>
+  <div class="controls">${go('draw', icon('replay', 17) + 'Draw ring', 'docbtn')}${go('save', 'Replay $5 save', 'docbtn')}${go('cycle', 'Switch tab', 'docbtn')}</div>
+  <label><input type="checkbox" id="count" checked> Count once after verification</label>
+  <label><input type="checkbox" id="reduce"> Reduce motion</label>
+  <p id="motionStatus" aria-live="polite"></p>
+  <h2>Reanimated timings</h2>
+  <p>Use <code>withTiming</code> with <code>Easing.bezier(.2, 0, 0, 1)</code> unless specified. Bind shared values to animated props on the UI thread.</p>
+  <ul>
+    <li>Stack push in 220 ms from 16 dp right. Pop in 180 ms. Preserve Android predictive Back. Tabs crossfade in 160 ms with a fixed bar. Segment selection settles in 180 ms.</li>
+    <li>On first ready Jar reveal, draw arcs clockwise together in 280 ms via strokeDashoffset. Keep the final total visible. Focus changes opacity in 160 ms without rotating the ring.</li>
+    <li>After a verified save and refreshed holdings, interpolate integer cents and segment shares over 260 ms. Announce only the final amount. Never count on price refresh, loading, re-entry or cancellation.</li>
+    <li>Press to 98% and pressed color in 80 ms. Release in 110 ms. Lift a sheet from its lower edge in 240 ms. Dismiss in 180 ms. Fade its scrim alongside.</li>
+    <li>Place photo tags 65 ms apart with 120 ms opacity reveals. After verification replace waiting with the company mark at 91% scale, settling at 100% over 240 ms. No bounce.</li>
+    <li>Scrub <a href="index.html#company">Nvidia</a> at touch speed. Snap to the nearest sample without tweening and restore the latest value on release. No per-point haptics.</li>
+  </ul><p>System Reduce Motion wins. Show the final frame immediately for all transitions and counts. Keep color feedback, selection and direct cursor tracking. Only the shutter, verified approval and saved plan use platform haptics.</p></article></div>`
+  document.querySelector('#reduce').checked = reduced()
+  document.querySelector('#reduce').onchange = (e) => {
+    reduce = e.target.checked
+    document.body.classList.toggle('reduced', reduce)
+    draw()
+  }
+  document.querySelector('#count').onchange = (e) => (countEnabled = e.target.checked)
+  draw()
+}
+
+let frame
+function show(id) {
+  cancelAnimationFrame(frame)
+  focus = -1
+  const phone = document.querySelector('.phone')
+  const old = phone.querySelector('.scroll')?.cloneNode(true)
+  paint(id, true)
+  if (old && !reduced()) {
+    old.classList.add('leaving')
+    phone.appendChild(old)
+    old.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160, easing }).onfinish = () => old.remove()
+  }
+  document.querySelector('#motionStatus').textContent = 'Showing ' + id + '.'
+}
+function draw() {
+  saved = false
+  show('jar')
+  if (!reduced()) {
+    review
+      .querySelectorAll('.arc')
+      .forEach((el) =>
+        el.animate([{ strokeDashoffset: 100 }, { strokeDashoffset: 0 }], { duration: 280, easing }),
+      )
+    review
+      .querySelectorAll('.orbit')
+      .forEach((el) =>
+        el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 110, delay: 170, fill: 'backwards' }),
+      )
+  }
+  document.querySelector('#motionStatus').textContent = reduced()
+    ? 'Reduced motion. All changes are instant.'
+    : '$14.97 before the save.'
+}
+function save() {
+  cancelAnimationFrame(frame)
+  focus = -1
+  saved = false
+  paint('jar')
+  const start = performance.now()
+  function tick(now) {
+    const t = reduced() ? 1 : Math.min(1, (now - start) / 260)
+    if (t === 1) {
+      saved = true
+      paint('jar')
+      document.querySelector('#motionStatus').textContent = 'Verified save replayed. $19.97 in the Jar.'
+      return
+    }
+    let lo = 0,
+      hi = 1
+    for (let i = 0; i < 12; i++) {
+      const u = (lo + hi) / 2
+      if (0.6 * (1 - u) * (1 - u) * u + u * u * u < t) lo = u
+      else hi = u
+    }
+    const w = hi * hi * (3 - 2 * hi)
+    review.querySelector('.center .amount').outerHTML = money(
+      (1497 + Math.round(500 * (countEnabled ? w : 1))) / 100,
+    )
+    const angle = (0.66 + 0.09 * w) * 360
+    const pt = (a) => [104 * Math.sin((a * Math.PI) / 180), -104 * Math.cos((a * Math.PI) / 180)]
+    ;[0, 1].forEach((i) => {
+      const s = i ? angle : 0,
+        e = i ? 360 : angle
+      const d = 'M' + pt(s + 2.5) + ' A104 104 0 ' + (i ? 0 : 1) + ' 1 ' + pt(e - 2.5)
+      const arc = review.querySelectorAll('.arc')[i]
+      arc.setAttribute('d', d)
+      arc.nextElementSibling.setAttribute('d', d)
+      const [x, y] = pt((s + e) / 2),
+        el = review.querySelectorAll('.orbit')[i]
+      el.style.left = 124 + x + 'px'
+      el.style.top = 124 + y + 'px'
+    })
+    frame = requestAnimationFrame(tick)
+  }
+  tick(start)
+}
+function route() {
+  const id = location.hash.slice(1) || 'explore'
+  if (proto) {
+    motion()
+    return
+  }
+  const entry = all.find((x) => x[0] === id) || entries[0]
+  document.body.classList.toggle('compact', compact && id !== 'direction' && id !== 'tokens')
+  if (id === 'direction') direction()
+  else if (id === 'tokens') tokens()
+  else compare(entry)
+  for (const a of catalog.querySelectorAll('a')) {
+    a.classList.toggle('current', a.hash === '#' + id)
+    if (a.classList.contains('current') && window.innerWidth <= 900) catalog.scrollLeft = a.offsetLeft - 60
+    else if (
+      a.classList.contains('current') &&
+      (a.offsetTop < catalog.scrollTop || a.offsetTop + 42 > catalog.scrollTop + catalog.clientHeight)
+    )
+      catalog.scrollTop = a.offsetTop - 120
+  }
+  const item = ['direction', 'tokens'].includes(id) ? id : 'explore'
+  mast.querySelectorAll('nav a').forEach((a) => a.classList.toggle('current', a.hash === '#' + item))
+  window.scrollTo(0, 0)
+}
+document.addEventListener('click', (e) => {
+  const hit = e.target.closest('[data-focus],[data-go]')
+  if (!hit) return
+  const { go: to, focus: index } = hit.dataset
+  if (to === 'moreMovers') {
+    const rail = review.querySelector('.movers')
+    rail.scrollTo({
+      left: rail.scrollLeft > 5 ? 0 : rail.scrollWidth,
+      behavior: reduced() ? 'instant' : 'smooth',
+    })
+    return
+  }
+  if (index != null || to === 'resetFocus') {
+    if (!hit.closest('.phone')) {
+      location.href = 'index.html#focused'
+      return
+    }
+    if (!['jar', 'focused', 'after', 'preview'].includes(current)) return
+    cancelAnimationFrame(frame)
+    focus = index == null || +index === focus ? -1 : +index
+    const phone = hit.closest('.phone'),
+      top = phone.querySelector('.scroll').scrollTop
+    if (proto) {
+      paint(current)
+      return
+    }
+    const next = document.createElement('div')
+    next.innerHTML = jar(current === 'preview' ? 'preview' : 'balance', focus, saved || current === 'after')
+    phone.querySelectorAll('.arc,.orbit,.mix,.center').forEach((el, i) => {
+      const other = next.querySelectorAll('.arc,.orbit,.mix,.center')[i]
+      el.setAttribute('class', other.getAttribute('class'))
+      if (other.hasAttribute('aria-pressed'))
+        el.setAttribute('aria-pressed', other.getAttribute('aria-pressed'))
+      if (el.matches('.center')) el.innerHTML = other.innerHTML
+    })
+    phone.querySelector('.scroll').scrollTop = top
+    return
+  }
+  if (['tryCompact', 'tryFocus', 'compactStyle', 'focusStyle'].includes(to)) {
+    compact = ['tryCompact', 'compactStyle'].includes(to)
+    document.body.classList.toggle('compact', compact)
+    if (to.startsWith('try')) location.hash = 'explore'
+    else route()
+    return
+  }
+  if (proto) {
+    if (to === 'draw') draw()
+    else if (to === 'save' || to === 'buy') save()
+    else if (to === 'cycle') show({ jar: 'explore', explore: 'scan', scan: 'jar' }[current] || 'jar')
+    else if (['jar', 'explore', 'scan'].includes(to)) show(to)
+    else location.href = 'index.html#' + to
+  } else if (all.some((x) => x[0] === to)) location.hash = to
+})
+document.addEventListener('keydown', (e) => {
+  if (proto || e.target.matches('input') || e.altKey || e.ctrlKey) return
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowRight')
+    document.querySelector('.toolbar .tool:' + (e.key === 'ArrowLeft' ? 'first' : 'last') + '-child')?.click()
+})
+window.addEventListener('hashchange', route)
+if (proto) mast.querySelector('a[href="prototype.html"]').classList.add('current')
+route()
