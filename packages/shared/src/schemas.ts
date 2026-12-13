@@ -125,6 +125,20 @@ export type PulseQuote = z.infer<typeof PulseQuote>;
 export const PulseResponse = envelope(z.array(PulseQuote).max(MAX_PULSE_IDS));
 export type PulseResponse = z.infer<typeof PulseResponse>;
 
+// ---------- GET /prices/skr ----------
+export const SKR_PRICE_MAX_AGE_MS = 120_000;
+export const SkrPrice = z.object({
+  priceUsd: z.number().positive(),
+  updatedAt: z.iso.datetime(), // CoinGecko source time, ISO 8601 UTC
+});
+export type SkrPrice = z.infer<typeof SkrPrice>;
+export const SkrPriceResponse = envelope(SkrPrice);
+
+export function isSkrPriceFresh(updatedAt: string, now = Date.now()): boolean {
+  const age = now - Date.parse(updatedAt);
+  return age >= 0 && age <= SKR_PRICE_MAX_AGE_MS;
+}
+
 // ---------- POST /scan ----------
 export const MAX_IMAGE_BYTES = 1_000_000;
 export const ScanRequest = z.object({

@@ -23,6 +23,7 @@ import { etfRoute } from './routes/etf';
 import { logoRoute } from './routes/logo';
 import { createPulseRoute } from './routes/pulse';
 import { recapRoute } from './routes/recap';
+import { skrPriceRoute } from './routes/skr-price';
 import { walletRoute } from './routes/wallet';
 import { handleScan, scanErrorResponse } from './scan';
 import { DeadlineExceeded, SCAN_TIMEOUT_MS, beforeDeadline } from './scan/deadline';
@@ -133,6 +134,7 @@ export function createApp(options: AppOptions = {}) {
   );
 
   app.get('/catalog', (c) => catalogRoute(c, c.var.services));
+  app.get('/prices/skr', (c) => skrPriceRoute(c, c.var.services));
   app.get('/assets/:id', (c) => assetRoute(c, c.var.services));
   app.get('/etf/:id', (c) => etfRoute(c, c.var.services));
   app.get('/wallet/:address', (c) => walletRoute(c, c.var.services));

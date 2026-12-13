@@ -8,7 +8,7 @@
  * Only the endpoints the product actually uses are wrapped (T2 spec step 3). T3's scan handler and
  * T4's builders reuse this client.
  */
-import { Currency, type ChartRange } from '@moneta/shared';
+import { Currency, SkrPrice, type ChartRange } from '@moneta/shared';
 import { ConfigError, UpstreamError } from './errors';
 import { num } from './util';
 
@@ -222,6 +222,19 @@ export class CoingeckoClient {
     } finally {
       clearTimeout(timer);
     }
+  }
+
+  async skrPrice(): Promise<SkrPrice | undefined> {
+    const raw = await this.get<{ seeker?: { usd?: unknown; last_updated_at?: unknown } } | null>(
+      '/simple/price',
+      { ids: 'seeker', vs_currencies: 'usd', include_last_updated_at: 'true' },
+    );
+    const timestamp = raw?.seeker?.last_updated_at;
+    if (typeof timestamp !== 'number' || !Number.isSafeInteger(timestamp) || timestamp <= 0) return undefined;
+    const date = new Date(timestamp * 1_000);
+    if (!Number.isFinite(date.getTime())) return undefined;
+    const price = SkrPrice.safeParse({ priceUsd: raw?.seeker?.usd, updatedAt: date.toISOString() });
+    return price.success ? price.data : undefined;
   }
 
   /** `GET /rwas/markets` — prices, 24h/7d change for a set of RWA ids. */
