@@ -12,6 +12,19 @@ Compare local Chrome builds with `Moneta Team`, `support@monetaown.xyz`, and the
 
 The social previews are local renders from the built landing page metadata. Home, Terms, and Privacy all use the same banner and declare `summary_large_image`.
 
+## Phone story alignment
+
+These captures compare the deployed phone-story layout, reproduced from `9c59e63`, with the follow-up. They show the full section at 1440 and 390 CSS px using local builds with `Moneta Team` and `support@monetaown.xyz`.
+
+| Width | Before | After |
+| --- | --- | --- |
+| 1440 px | [Desktop before](before-desktop-phone-story-alignment.jpg) | [Desktop after](after-desktop-phone-story-alignment.jpg) |
+| 390 px | [Mobile before](before-mobile-phone-story-alignment.jpg) | [Mobile after](after-mobile-phone-story-alignment.jpg) |
+
+Chrome checked widths from 320 to 1440 CSS px. At 1440 px, the title-to-media offset is 0 px for both rows. The shared media edges also match at 390 px, where the copy and images stack. Rule padding measures 44 px per side on desktop and 24 px per side on mobile. The three media items share one radius at each width. The section passed axe A/AA checks at both review widths.
+
+The launcher crop matches the native tile bounds, including the complete footer, and has transparent corners. Each phone crop starts at its screen header and preserves the app's horizontal padding. The website build with `--publisher "Moneta Team" --support-email support@monetaown.xyz` passed.
+
 ## Capture sources
 
 | Asset | Used in | Source and visible details |
@@ -23,9 +36,9 @@ The social previews are local renders from the built landing page metadata. Home
 | `market-detail.webp` | Home hero Explore callout | Crop of company quotes and Powered by CoinGecko API from the same Explore screen. [T13 Explore](../../../T13/widget-fixes/13-final-explore-100.png) |
 | `jar.webp` | Home hero Jar and static preview | Dark Jar with both holdings, the mix ring and gold Save $5.25 now. [T7 Dark Jar](../../../T7/jar-ring/01-jar-dark.png) |
 | `receipt.webp` | Home hero Jar callout | Dark Demo confirmation summary with the simulated amount and gold receipt rule. [T13 signed QA receipt](../../../T13/signed-f8f3054/qa/10-apple-demo-confirmed.png) |
-| `widget-next-save.webp` | Home phone story | Dark launcher tile with Powered by CoinGecko API, the native light Save now control and transparent corners. [T13 fixed widget](../../../T13/widget-fixes/18-after-dark-100.png) |
-| `jar-ring.webp` | Home phone story | Crop of the mix ring, Your mix and gold Save $5.25 now from the same Jar. [T7 Dark Jar](../../../T7/jar-ring/01-jar-dark.png) |
-| `weekly-save-mix.webp` | Home phone story | Current mix and After this save with Powered by CoinGecko API and gold Review demo amount. [T14 Dark weekly review](../../../T14/04-widget-dark-100.png) |
+| `widget-next-save.webp` | Home phone story | Peacock launcher tile at 100% text with gold Save now, two price columns and the complete CoinGecko footer. Source `f8db3cd:docs/evidence/T13/widget-fixes/22-peacock-launcher-100.png`. |
+| `jar-ring.webp` | Home phone story | Dark Jar at 100% text with its screen heading, ring, gold Save $5.00 now and Your mix. Source `ab3a705:docs/evidence/T14/ui-polish/after-jar-dark-100.png`. |
+| `weekly-save-mix.webp` | Home phone story | Dark weekly review at 100% text with the Review demo buy heading, Current mix and After this save rails with gold target ticks, and gold Review demo amount. Source `ab3a705:docs/evidence/T14/ui-polish/after-buy-dark-100.png`. |
 | `moneta-icon.png` | Header, footer and favicon on Home, Terms and Privacy | The approved Argus brand mark. [Source icon](../../../../release/assets/moneta-icon-512.png) |
 | `camera-to-company.png` | Social preview on Home, Terms and Privacy | Native 1200 × 600 banner with Powered by CoinGecko API and the gold demo buy action in the phone. [Selected banner](../../../../release/assets/banner-proposals/01-camera-to-company.png) |
 
@@ -34,7 +47,7 @@ The Scan entry was captured from the current app source on an isolated Android A
 ## Anti-slop pre-flight
 
 1. The hero pairs a real phone photo with the Moneta Android Scan screen. The phone story shows the actual launcher widget, Jar ring, and paired weekly mix. The social preview uses the same camera-to-company composition.
-2. One accent, Moneta gold. One active photo scrim in the cinematic hero. Zero content card wrappers, bordered tints, or outlined pills across Home, Terms, and Privacy. The phone story uses two rows with a hairline rule. The weekly images share a top edge and height at desktop width and stack at mobile width.
+2. One accent, Moneta gold. One active photo scrim in the cinematic hero. Zero content card wrappers, bordered tints, or outlined pills across Home, Terms, and Privacy. The phone story uses two rows with a hairline rule. On desktop, each heading aligns to the top of its media. The top tile and the weekly group use the same outer edges at both widths, and the weekly images stack on mobile.
 3. Checked visible copy for em dashes, middle dots, emojis, and all-caps labels. Uppercase remains for acronyms and the Apple ticker. Android navigation is a text link. Each section has at most one filled action.
 4. Twelve axe scans reported zero WCAG A/AA violations across the three routes at desktop and mobile sizes in both motion settings. Standalone nav links, actions, selectors, and FAQ controls measured at least 44 CSS px. The gold fill against the pale page tests at 1.76:1, so the gold action sits on the dark hero.
 5. At 25% scale the phone photo, gold Scan viewfinder, and gold tour action define the landing silhouette. The hero headline has wider word breaks at its existing type size. The widget, split ring, and paired rails remain distinguishable, and the banner retains the headline, photo and Android screen.
@@ -58,7 +71,7 @@ Button boundaries were sampled from rendered pixels with the action hidden. The 
 
 ## Production deployment
 
-The owner approved the combined website from `42eaf82` on 13 December 2026. That source is included in `main` at `47b571d`. The build uses Moneta Team and `support@monetaown.xyz`. The Android download is pending a public APK, and the site shows the approved pre-final app captures above.
+The owner approved the combined website from `42eaf82` on 13 December 2026. That source is included in `main` at `47b571d`. The build uses Moneta Team and `support@monetaown.xyz` with the Android download pending. The first rollout used the app captures in the original review set.
 
 The initial rollout `14b2e2d5-435e-48f1-a6e1-61b36ec2e83b` served a Cloudflare Web Analytics script on the custom domains. The Privacy Policy says the website has no analytics scripts. The build now includes the static `_headers` file and serves Home, Terms and Privacy with `Cache-Control: public, max-age=0, must-revalidate, no-transform`. The three pages and eighteen assets are byte-identical to the approved build. [Cloudflare Web Analytics setup](https://developers.cloudflare.com/web-analytics/get-started/) [Workers static asset headers](https://developers.cloudflare.com/workers/static-assets/headers/)
 
