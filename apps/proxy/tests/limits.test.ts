@@ -1,5 +1,6 @@
 /**
- * Rate limits: 30 scans/day, 300 other calls/hour, by install id or by IP for anonymous requests.
+ * Rate limits: 30 scans/day per install id and IP, and 300 other calls/hour per install id
+ * or IP for anonymous requests.
  *
  * The limiter is tested with a fake KV for window math and writes, and through the app for the
  * contract's 429 body and `retry-after` header.
@@ -40,18 +41,18 @@ describe('RateLimiter', () => {
     expect(decisions.at(-1)).toMatchObject({ allowed: false, remaining: 0, limitedBy: 'install-id' });
   });
 
-  it('uses one write per allowed scan and keeps the install quota across IP changes', async () => {
+  it('counts both keys for an allowed scan and keeps the install quota across IP changes', async () => {
     const kv = new FakeKv();
     const limiter = new RateLimiter(kv);
     for (let i = 0; i < LIMITS.scan.limit; i += 1) {
       expect((await limiter.check('scan', { installId: 'install-b', ip: `203.0.113.${i}` })).allowed).toBe(true);
-      expect(kv.writes).toBe(i + 1);
+      expect(kv.writes).toBe(2 * (i + 1));
     }
     expect(await limiter.check('scan', { installId: 'install-b', ip: '198.51.100.10' })).toMatchObject({
       allowed: false,
       limitedBy: 'install-id',
     });
-    expect(kv.writes).toBe(LIMITS.scan.limit);
+    expect(kv.writes).toBe(2 * LIMITS.scan.limit);
     // A scan does not consume the general hourly budget, and vice versa.
     expect(await limiter.check('standard', { installId: 'install-b' })).toMatchObject({ allowed: true });
   });
@@ -161,6 +162,37 @@ describe('rate limit through the app', () => {
     );
     expect(response.status).toBe(429);
     expect(((await response.json()) as { error: { code: string } }).error.code).toBe('rate_limited');
+  });
+
+  it('rejects scans from one IP after 30 requests even when the install ID rotates', async () => {
+    const kv = new FakeKv();
+    const app = createApp({
+      env: { RATE_LIMIT: kv },
+      fetchImpl: createMockFetch().fetch,
+      now: () => Date.parse('2026-12-13T10:00:00Z'),
+    });
+    const scan = (install: number) =>
+      app.request('/scan', {
+        method: 'POST',
+        headers: {
+          [INSTALL_ID_HEADER]: `rotating-install-${install}`,
+          'CF-Connecting-IP': '198.51.100.10',
+          'content-type': 'application/json',
+        },
+        // A bad body stops the route before inference once the limiter admits the request.
+        body: '{}',
+      });
+    for (let i = 0; i < LIMITS.scan.limit; i += 1) {
+      const response = await scan(i);
+      expect(response.status).toBe(400);
+      expect(response.headers.get('x-ratelimit-remaining')).toBe(String(LIMITS.scan.limit - i - 1));
+    }
+    expect(kv.writes).toBe(2 * LIMITS.scan.limit);
+
+    const response = await scan(LIMITS.scan.limit);
+    expect(response.status).toBe(429);
+    expect(await response.json()).toMatchObject({ error: { code: 'rate_limited' } });
+    expect(kv.writes).toBe(2 * LIMITS.scan.limit);
   });
 
   it('rejects an oversized body with 413 before the route runs', async () => {
