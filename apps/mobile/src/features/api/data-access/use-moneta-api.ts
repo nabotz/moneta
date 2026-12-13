@@ -1,5 +1,5 @@
 import type { Currency } from '@moneta/shared'
-import { useMutation, useQuery } from '@tanstack/react-query'
+import { queryOptions, useMutation, useQuery } from '@tanstack/react-query'
 
 import { monetaApi, MonetaApiError, type AssetDetailParams, type CatalogParams } from './moneta-api'
 
@@ -11,12 +11,19 @@ export function useHealth() {
   return useQuery({ queryKey: ['moneta', 'health'], queryFn: ({ signal }) => monetaApi.health(signal), retry })
 }
 
-export function useCatalog(params: CatalogParams = {}) {
-  return useQuery({
+// A market read gets one deadline. The user can retry immediately after a failure.
+const marketOptions = { retry: false, networkMode: 'always' } as const
+
+export function catalogQueryOptions(params: CatalogParams = {}) {
+  return queryOptions({
     queryKey: ['moneta', 'catalog', params],
     queryFn: ({ signal }) => monetaApi.catalog(params, signal),
-    retry,
+    ...marketOptions,
   })
+}
+
+export function useCatalog(params: CatalogParams = {}) {
+  return useQuery(catalogQueryOptions(params))
 }
 
 export function useScan() {
@@ -28,7 +35,7 @@ export function useAssetDetail(id: string, params: AssetDetailParams = {}) {
     queryKey: ['moneta', 'asset', id, params],
     queryFn: ({ signal }) => monetaApi.asset(id, params, signal),
     enabled: Boolean(id),
-    retry,
+    ...marketOptions,
   })
 }
 
@@ -37,7 +44,7 @@ export function useEtf(id: string) {
     queryKey: ['moneta', 'etf', id],
     queryFn: ({ signal }) => monetaApi.etf(id, signal),
     enabled: Boolean(id),
-    retry,
+    ...marketOptions,
   })
 }
 

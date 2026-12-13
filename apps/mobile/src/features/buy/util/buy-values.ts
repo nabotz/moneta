@@ -74,11 +74,11 @@ export function requireCatalogBuy(
   }
   const quote = asset.quote
   if (!quote?.buyable || quote.currency !== 'usd' || !Number.isFinite(quote.price) || quote.price <= 0) {
-    throw new BuyError('The CoinGecko token price is unavailable. Refresh the catalog to try again.')
+    throw new BuyError('The token price is unavailable.', true)
   }
   const age = now - Date.parse(quote.updatedAt)
   if (stale || (!sample && (!Number.isFinite(age) || age > CATALOG_QUOTE_MAX_AGE_MS || age < -60_000))) {
-    throw new BuyError('The CoinGecko token price is stale. Refresh the catalog before continuing.')
+    throw new BuyError('The token price is stale. Retry for a current quote.', true)
   }
   return { asset, listing: asset.solana, quote, sample }
 }

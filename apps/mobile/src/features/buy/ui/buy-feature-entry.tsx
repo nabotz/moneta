@@ -21,16 +21,10 @@ import { typography } from '@/theme/typography'
 import type { BuyReceipt } from '../data-access/buy-receipts'
 import { BUY_SLIPPAGE_BPS, HIGH_PRICE_IMPACT } from '../data-access/jupiter-build'
 import { useBuyFlow } from '../data-access/use-buy-flow'
-import {
-  BuyError,
-  dollarsToCents,
-  formatCents,
-  formatSkrPrice,
-  requireCatalogBuy,
-  type parseBuyRoute,
-} from '../util/buy-values'
+import { dollarsToCents, formatCents, formatSkrPrice, type parseBuyRoute } from '../util/buy-values'
 import { formatSkrTime } from '../util/demo-skr-payment'
 import { BuyDemoPayment } from './buy-demo-payment'
+import { BuyQuoteRetry } from './buy-quote-retry'
 import { BuyButton, BuyRow, BuyWarning, buyExplorerLink, formatQuantity, formatUsd } from './buy-ui'
 
 type Route = NonNullable<ReturnType<typeof parseBuyRoute>>
@@ -108,20 +102,13 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
   }
 
   const loading = catalog.isPending || busy === 'review'
-  let eligibilityError: string | undefined
-  if (catalog.data && !catalog.isError) {
-    try {
-      requireCatalogBuy(asset, { stale: catalog.data.meta.stale, sample: isMockApi })
-    } catch (error) {
-      eligibilityError = error instanceof BuyError ? error.message : 'The listing is unavailable. Refresh the catalog.'
-    }
-  }
+  const eligibilityError = flow.quoteError
 
   const invalidNetwork =
     !mode ||
     (mode === 'demo' && flow.wallet.chain !== 'solana:devnet') ||
     (mode === 'mainnet' && flow.wallet.chain !== 'solana:mainnet')
-  const reviewAllowed = !invalidNetwork && !eligibilityError && Boolean(cents) && !catalog.isError
+  const reviewAllowed = !invalidNetwork && Boolean(cents) && flow.quoteReady
   const sampleMainnet = mode === 'mainnet' && isMockApi
   const status = flow.settlementError ?? notice ?? linkError
 
@@ -227,15 +214,12 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                 ))}
               </View>
             ) : null}
-            {catalog.isError || eligibilityError ? (
-              <View className="gap-2">
-                <Text className="text-foreground" style={typography.body}>
-                  {eligibilityError ?? 'The catalog is unavailable. Check your connection and try again.'}
-                </Text>
-                <BuyButton secondary onPress={() => void catalog.refetch()} disabled={catalog.isFetching}>
-                  Refresh catalog
-                </BuyButton>
-              </View>
+            {eligibilityError ? (
+              <BuyQuoteRetry
+                message={eligibilityError}
+                disabled={catalog.isFetching || Boolean(busy)}
+                onRetry={flow.retryQuote}
+              />
             ) : null}
             {route.jarOccurrenceId &&
             taker &&
@@ -322,7 +306,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
           </Text>
         ) : null}
       </ScrollView>
-      {!invalidNetwork && (pending || !eligibilityError) ? (
+      {!invalidNetwork ? (
         <View className={pending ? 'border-t border-border px-4 py-3' : 'px-4 py-3'}>
           {pending ? (
             <BuyButton disabled={busy === 'submit'} onPress={() => void flow.recheck()}>
