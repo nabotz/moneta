@@ -12,6 +12,12 @@
       --default-foreground: var(--foreground);
       --field-background: var(--default);
       --moneta-raised: #e9e9ec;
+      --moneta-panel: #f4f4f5;
+      --moneta-elevated: #e9e9ec;
+      --moneta-secondary: #55555f;
+      --moneta-decimal: #60616a;
+      --moneta-chart: #45505a;
+      --moneta-dock: #e9e9ec;
       --moneta-primary-pressed: #26262b;
       --moneta-gold: #a76d12;
       --moneta-up: #087a3c;
@@ -34,6 +40,12 @@
       --default-foreground: var(--foreground);
       --field-background: var(--default);
       --moneta-raised: #1d1d20;
+      --moneta-panel: #191a1c;
+      --moneta-elevated: #202123;
+      --moneta-secondary: #a0a6ad;
+      --moneta-decimal: #999fa6;
+      --moneta-chart: #c7c9cf;
+      --moneta-dock: #2b2b30;
       --moneta-primary-pressed: #d4d4d8;
       --moneta-gold: #e9b44c;
       --moneta-up: #3dd68c;
@@ -48,6 +60,12 @@
 
 @theme inline {
   --color-moneta-raised: var(--moneta-raised);
+  --color-moneta-panel: var(--moneta-panel);
+  --color-moneta-elevated: var(--moneta-elevated);
+  --color-moneta-secondary: var(--moneta-secondary);
+  --color-moneta-decimal: var(--moneta-decimal);
+  --color-moneta-chart: var(--moneta-chart);
+  --color-moneta-dock: var(--moneta-dock);
   --color-moneta-gold: var(--moneta-gold);
   --color-moneta-up: var(--moneta-up);
   --color-moneta-down: var(--moneta-down);
