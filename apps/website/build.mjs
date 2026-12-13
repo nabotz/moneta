@@ -2,6 +2,8 @@ import { cp, copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 
+const canonicalOrigin = 'https://monetaown.xyz';
+
 const { values } = parseArgs({
   options: {
     'apk-url': { type: 'string' },
@@ -40,7 +42,7 @@ function render(template, fields) {
 const emailLink = supportEmail
   ? `<a href="mailto:${escapeHtml(supportEmail)}">${escapeHtml(supportEmail)}</a>` : '';
 const common = {
-  publisher: escapeHtml(values.publisher?.trim() || 'the Moneta team'),
+  publisher: escapeHtml(values.publisher?.trim() || 'Moneta Team'),
   supportLink: supportEmail ? `<a href="mailto:${escapeHtml(supportEmail)}">Support</a>` : '',
   contact: emailLink ? `For questions or requests, email ${emailLink}.`
     : 'Contact details will be listed here before the app is publicly distributed.',
@@ -60,6 +62,7 @@ await Promise.all([
 
 const landing = render(await read('static/index.html'), {
   ...common,
+  canonicalUrl: new URL('/', canonicalOrigin).href,
   androidLinkLabel: apkUrl ? 'Get Moneta' : 'Android app',
   download: apkUrl ? `<a class="button button-dark" href="${escapeHtml(apkUrl.href)}">Get Android release</a>`
     : '<p>The download link will appear here when the Android release is public.</p>',
@@ -92,7 +95,7 @@ for (const [route, page] of Object.entries(policies)) {
   }).join('');
   await mkdir(`${output}/${route}`, { recursive: true });
   await writeFile(`${output}/${route}/index.html`, render(legalTemplate, {
-    ...common, ...page, body, contents, navigation,
+    ...common, ...page, canonicalUrl: new URL(`/${route}/`, canonicalOrigin).href, body, contents, navigation,
   }));
 }
 

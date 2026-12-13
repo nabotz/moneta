@@ -1,19 +1,21 @@
 # Superteam submission
 
-Long Tail, Seeker Mobile Apps. Copy the answers into the form after the owner replaces the public fields and verifies them in a signed-out browser. [Track listing](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data)
+Long Tail, Seeker Mobile Apps. Copy these answers once the release links are available and the owner has checked them in a signed-out browser. [Track listing](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data)
 
 | Form field | Answer |
 | --- | --- |
-| Public GitHub repository | `[REPO_URL]` |
-| Installable APK | `[RELEASE_URL]` |
-| Demo video | `[VIDEO_URL]` (viewable by anyone with the link, at most three minutes, shows the wallet flow) |
+| Public GitHub repository | Pending public repository publication. |
+| Installable APK | Pending final signed release asset. |
+| Demo video | Pending upload. The video must show the wallet flow, run at most three minutes and play for anyone with the link. |
 | Project name | Moneta |
 | One-line pitch | Scan what you use, find the listed companies behind it, and build a weekly Jar of tokenized stocks on Solana. |
 | What role does CoinGecko API play in your project? | Copy the CoinGecko answer below. |
 | How does your app use Solana? | Copy the Solana Mobile answer below. |
-| Team members' X handles | `[TEAM_X_HANDLES]` |
+| Team members' X handles | Owner to confirm. |
 | CoinGecko API feedback (optional) | Copy the feedback below. |
-| Project website (supplemental, where the form permits) | `[WEBSITE_URL]` |
+| Project website (supplemental, where the form permits) | [https://monetaown.xyz](https://monetaown.xyz) |
+
+The publisher is **Moneta Team**. The public support address is [support@monetaown.xyz](mailto:support@monetaown.xyz), with Cloudflare Email Routing setup pending. The Publisher Portal uses the standalone [Terms of Service](https://monetaown.xyz/terms/) and [Privacy Policy](https://monetaown.xyz/privacy/) URLs. Verify all three website URLs and support delivery before submission.
 
 ## What role does CoinGecko API play in your project?
 
