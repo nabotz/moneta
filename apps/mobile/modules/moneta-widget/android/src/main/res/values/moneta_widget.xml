@@ -6,7 +6,6 @@
   <color name="moneta_widget_surface">#10282C</color>
   <color name="moneta_widget_text">#F4F5F5</color>
   <color name="moneta_widget_secondary">#B0C1BF</color>
-  <color name="moneta_widget_rule">#365052</color>
   <color name="moneta_widget_action_fill">#E9B44C</color>
   <color name="moneta_widget_action_text">#0A0A0B</color>
 </resources>

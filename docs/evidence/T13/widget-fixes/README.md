@@ -95,3 +95,21 @@ The screenshots use Demo fixture data. A one-quote fixture occupied the full 718
 The amount has the largest type. At 25% scale it remains distinct from the prices, with the gold action visible beside the schedule. The layout has one surface, one gold action accent and zero gradients. All English labels remain visible in the 200% capture. The lowest measured text contrast is 5.56:1 for negative changes. Secondary text measures 8.24:1 and the action label measures 10.46:1.
 
 Android `:app:assembleDebug`, mobile `tsc --noEmit` and `expo lint` passed. Vitest reports `37 passed (37)` files and `431 passed (431)` tests. Android resource XML parsing and Git whitespace checks passed. Added dependencies total zero.
+
+## Amount-first launcher layout
+
+13 December 2026 WIB. The owner-approved layout shows the save amount above the company and day, with a gold **Save now** action on the right. Each quote shows the ticker, price and signed seven-day change on one row. Spacing separates the rows. The quote row and its **Source: CoinGecko, 5:07 PM** credit appeared together in the Demo fixture. A fixture with zero quotes hid both even when the snapshot included a source time.
+
+The Android API 36 emulator uses a five-column home grid. The default 4×2 widget occupied 796 × 718 px. Enabling horizontal resize let Launcher3 expand it to 1,003 × 718 px across all five columns under the search bar, including the launcher's regular widget insets.
+
+| Launcher placement                    | 100% Android text                             | 200% Android text                               |
+| ------------------------------------- | --------------------------------------------- | ----------------------------------------------- |
+| Default 4×2 with two quotes           | [Capture](25-amount-first-4x2-100.png)        | [Capture](30-amount-first-4x2-200.png)          |
+| Full launcher width with two quotes   | [Capture](26-amount-first-full-width-100.png) | [Capture](27-amount-first-full-width-200.png)   |
+| Full launcher width with three quotes | [Capture](28-amount-first-three-quotes.png)   | [Capture](29-amount-first-three-quotes-200.png) |
+
+At 200%, **Apple on Wednesday** wrapped to two lines. The full **Save now** label, credit and inline quote values stayed visible in each capture. The action measured 335 × 126 px at 420 dpi, meeting the 48 dp minimum. The source includes a timestamp in the device's time format. Cached quotes that are out of date use a spoken stale-data label.
+
+The save amount remains the first element at 25% image scale. The widget uses one peacock surface, one gold action accent, zero gradients and zero divider lines. Secondary text measures 8.24:1. The down and up colors measure 5.56:1 and 8.22:1, and the action label measures 10.46:1.
+
+`npm test -- apps/mobile` passed 249 tests across 25 files. The full suite passed 433 tests across 38 files. Mobile typecheck, Expo lint, Android x86_64 debug assembly, Android resource XML parsing and Git whitespace checks passed. Added dependencies total zero.

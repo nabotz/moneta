@@ -7,8 +7,14 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.graphics.Color
+import android.graphics.Typeface
 import android.net.Uri
+import android.text.SpannableStringBuilder
+import android.text.Spanned
 import android.text.format.DateFormat
+import android.text.style.ForegroundColorSpan
+import android.text.style.StyleSpan
+import android.util.TypedValue
 import android.view.View
 import android.widget.RemoteViews
 import org.json.JSONObject
@@ -23,7 +29,10 @@ class MonetaWidgetProvider : AppWidgetProvider() {
     private const val STORE = "moneta_widget"
     private const val SNAPSHOT = "snapshot"
     private const val JAR = "moneta://jar"
+    private const val WIDGET_ATTRIBUTION_LABEL = "Source: CoinGecko"
     private const val MAX_AGE_MS = 7_200_000L
+    private const val STATUS_SIZE_SP = 23f
+    private const val AMOUNT_SIZE_SP = 38f
 
     fun widgetIds(context: Context): IntArray =
       AppWidgetManager.getInstance(context).getAppWidgetIds(ComponentName(context, MonetaWidgetProvider::class.java))
@@ -42,11 +51,12 @@ class MonetaWidgetProvider : AppWidgetProvider() {
       val data = encoded?.let { runCatching { JSONObject(it) }.getOrNull() }
       // Launcher can reapply the new RemoteViews to its existing inflated layout.
       view.setViewVisibility(R.id.moneta_caption, View.GONE)
+      view.setViewVisibility(R.id.moneta_subtitle, View.GONE)
       view.setViewVisibility(R.id.moneta_action, View.GONE)
       view.setViewVisibility(R.id.moneta_market, View.GONE)
-      view.setViewVisibility(R.id.moneta_footer, View.GONE)
       view.removeAllViews(R.id.moneta_columns)
       view.setTextViewText(R.id.moneta_title, context.getString(R.string.moneta_widget_open))
+      view.setTextViewTextSize(R.id.moneta_title, TypedValue.COMPLEX_UNIT_SP, STATUS_SIZE_SP)
       view.setOnClickPendingIntent(R.id.moneta_header, open(context, JAR))
       view.setContentDescription(R.id.moneta_header, "Open Moneta to load prices. Open Jar")
       if (data == null) return view
@@ -55,6 +65,12 @@ class MonetaWidgetProvider : AppWidgetProvider() {
       view.setTextViewText(R.id.moneta_title, data.optString("title"))
       view.setViewVisibility(R.id.moneta_caption, View.VISIBLE)
       view.setContentDescription(R.id.moneta_header, data.optString("description"))
+      val subtitle = data.optString("subtitle")
+      if (subtitle.isNotBlank()) {
+        view.setViewVisibility(R.id.moneta_subtitle, View.VISIBLE)
+        view.setTextViewText(R.id.moneta_subtitle, subtitle)
+        view.setTextViewTextSize(R.id.moneta_title, TypedValue.COMPLEX_UNIT_SP, AMOUNT_SIZE_SP)
+      }
       data.optJSONObject("action")?.let { action ->
         view.setViewVisibility(R.id.moneta_action, View.VISIBLE)
         view.setTextViewText(R.id.moneta_action_label, action.optString("label"))
@@ -64,33 +80,40 @@ class MonetaWidgetProvider : AppWidgetProvider() {
 
       val columns = data.optJSONArray("columns")
       val quotes = (0 until minOf(columns?.length() ?: 0, 3)).mapNotNull { columns?.optJSONObject(it) }
-      if (quotes.isNotEmpty()) {
-        view.setViewVisibility(R.id.moneta_market, View.VISIBLE)
-        quotes.forEachIndexed { index, quote ->
-          if (index > 0) view.addView(R.id.moneta_columns, RemoteViews(context.packageName, R.layout.moneta_widget_gap))
-          val cell = RemoteViews(context.packageName, R.layout.moneta_widget_column)
-          cell.setTextViewText(R.id.moneta_symbol, quote.optString("symbol"))
-          cell.setTextViewText(R.id.moneta_change, quote.optString("change"))
-          cell.setTextViewText(R.id.moneta_price, quote.optString("price"))
-          cell.setTextColor(R.id.moneta_change, when (quote.optInt("direction")) {
-            1 -> Color.rgb(61, 214, 140)
-            -1 -> Color.rgb(255, 107, 107)
-            else -> context.getColor(R.color.moneta_widget_text)
-          })
-          cell.setContentDescription(R.id.moneta_column, quote.optString("description"))
-          cell.setOnClickPendingIntent(R.id.moneta_column, open(context, quote.optString("url")))
-          view.addView(R.id.moneta_columns, cell)
+      if (quotes.isEmpty()) return view
+
+      view.setViewVisibility(R.id.moneta_market, View.VISIBLE)
+      for (quote in quotes) {
+        val changeColor = when (quote.optInt("direction")) {
+          1 -> Color.rgb(61, 214, 140)
+          -1 -> Color.rgb(255, 107, 107)
+          else -> context.getColor(R.color.moneta_widget_text)
         }
+        val flags = Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+        val priceColor = ForegroundColorSpan(context.getColor(R.color.moneta_widget_secondary))
+        val text = SpannableStringBuilder()
+          .append(quote.optString("symbol"), StyleSpan(Typeface.BOLD), flags)
+          .append(" ")
+          .append(quote.optString("price"), priceColor, flags)
+          .append(" ")
+          .append(quote.optString("change"), ForegroundColorSpan(changeColor), flags)
+        val cell = RemoteViews(context.packageName, R.layout.moneta_widget_column)
+        cell.setTextViewText(R.id.moneta_column, text)
+        cell.setContentDescription(R.id.moneta_column, quote.optString("description"))
+        cell.setOnClickPendingIntent(R.id.moneta_column, open(context, quote.optString("url")))
+        view.addView(R.id.moneta_columns, cell)
       }
 
       val updatedAt = data.optLong("updatedAt", 0)
-      if (updatedAt > 0) {
-        val time = DateFormat.getTimeFormat(context).format(Date(updatedAt))
-        val stale = data.optBoolean("stale") || System.currentTimeMillis() - updatedAt > MAX_AGE_MS
-        view.setViewVisibility(R.id.moneta_footer, View.VISIBLE)
-        view.setTextViewText(R.id.moneta_attribution, data.optString("attribution", "Powered by CoinGecko API"))
-        view.setTextViewText(R.id.moneta_updated, if (stale) "Prices from $time" else time)
+      val label = data.optString("attributionLabel", WIDGET_ATTRIBUTION_LABEL)
+      val credit = if (updatedAt > 0) {
+        "$label, ${DateFormat.getTimeFormat(context).format(Date(updatedAt))}"
+      } else {
+        label
       }
+      val stale = data.optBoolean("stale") || updatedAt > 0 && System.currentTimeMillis() - updatedAt > MAX_AGE_MS
+      view.setTextViewText(R.id.moneta_attribution, credit)
+      view.setContentDescription(R.id.moneta_attribution, if (stale) "$credit. Prices may be out of date" else credit)
       return view
     }
 
