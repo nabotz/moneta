@@ -44,7 +44,11 @@ export function JarUiNextSaveBlock({
         <Text className="text-muted" style={typography.caption}>
           {`Planned for ${date}. ${nextSave.name} is furthest below its target.`}
         </Text>
-        <ShellUiAction label={`Save ${formatCents(nextSave.amountCents)} now`} onPress={() => onReviewBuy(nextSave)} />
+        <ShellUiAction
+          gold
+          label={`Save ${formatCents(nextSave.amountCents)} now`}
+          onPress={() => onReviewBuy(nextSave)}
+        />
         <ReminderNote reminder={reminder} plan={plan} onRequestReminderPermission={onRequestReminderPermission} />
       </View>
     )
@@ -62,6 +66,7 @@ export function JarUiNextSaveBlock({
           This save was not finished. Continue to approve it, and this week keeps the same budget.
         </Text>
         <ShellUiAction
+          gold
           label={`Continue ${formatCents(nextSave.amountCents)} save`}
           onPress={() => onReviewBuy(nextSave)}
         />

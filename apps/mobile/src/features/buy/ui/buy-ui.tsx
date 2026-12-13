@@ -10,10 +10,13 @@ export function BuyButton({
   onPress,
   disabled,
   secondary,
+  gold,
 }: PropsWithChildren<{
   onPress: () => void
   disabled?: boolean
   secondary?: boolean
+  /** Gold marks the step that buys or signs. */
+  gold?: boolean
 }>) {
   return (
     <Pressable
@@ -22,13 +25,16 @@ export function BuyButton({
       className={
         secondary
           ? 'min-h-12 items-center justify-center px-3 py-2 active:bg-default'
-          : 'min-h-12 items-center justify-center rounded-xl bg-foreground px-3 py-2 active:opacity-80'
+          : `min-h-12 items-center justify-center rounded-xl px-3 py-2 active:opacity-80 ${gold ? 'bg-moneta-action' : 'bg-foreground'}`
       }
       disabled={disabled}
       onPress={onPress}
       style={disabled ? { opacity: 0.5 } : undefined}
     >
-      <Text className={secondary ? 'text-foreground' : 'text-background'} style={typography.strong}>
+      <Text
+        className={secondary ? 'text-foreground' : gold ? 'text-moneta-on-action' : 'text-background'}
+        style={typography.strong}
+      >
         {children}
       </Text>
     </Pressable>

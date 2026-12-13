@@ -283,6 +283,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
           ) : buy ? (
             <BuyButton
               disabled={Boolean(busy) || sampleMainnet || !reviewAllowed}
+              gold
               onPress={() => void flow.run('submit')}
             >
               {busy === 'submit'
@@ -292,7 +293,11 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                   : `Buy ${asset?.symbol ?? 'token'}`}
             </BuyButton>
           ) : (
-            <BuyButton disabled={loading || !reviewAllowed || Boolean(busy)} onPress={() => void flow.run('review')}>
+            <BuyButton
+              disabled={loading || !reviewAllowed || Boolean(busy)}
+              gold
+              onPress={() => void flow.run('review')}
+            >
               {busy === 'review' ? 'Preparing review' : demo ? 'Review demo amount' : 'Get swap quote'}
             </BuyButton>
           )}

@@ -115,6 +115,7 @@ export function ScanUiResults({
                 ? 'Open a Jar draft'
                 : 'Scan another photo'
           }
+          gold={Boolean(demoTarget)}
           onPress={demoTarget ? () => onBuyDemo?.(demoTarget.assetId) : (onOpenJarDraft ?? onScanAgain)}
           testID={demoTarget ? `scan-demo-${demoTarget.assetId}` : onOpenJarDraft ? 'scan-jar-draft' : undefined}
         />

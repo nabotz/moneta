@@ -251,6 +251,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
       <View className="gap-1 border-t border-border bg-background px-4 py-3">
         <ShellUiAction
           disabled={!canBuy}
+          gold={canBuy}
           label={canBuy ? `Buy $5 of ${title}` : 'Buying is not open for this asset'}
           onPress={() => router.push({ pathname: '/buy', params: { assetId, amountCents: '500' } })}
         />

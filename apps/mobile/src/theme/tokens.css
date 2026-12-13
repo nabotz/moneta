@@ -16,6 +16,9 @@
       --moneta-gold: #a76d12;
       --moneta-up: #087a3c;
       --moneta-down: #c6251a;
+      --moneta-action: #e9b44c;
+      --moneta-action-pressed: #d6a03f;
+      --moneta-on-action: #0a0a0b;
     }
 
     @variant dark {
@@ -34,6 +37,9 @@
       --moneta-gold: #e9b44c;
       --moneta-up: #3dd68c;
       --moneta-down: #ff6b6b;
+      --moneta-action: #e9b44c;
+      --moneta-action-pressed: #d6a03f;
+      --moneta-on-action: #0a0a0b;
     }
   }
 }
@@ -43,4 +49,6 @@
   --color-moneta-gold: var(--moneta-gold);
   --color-moneta-up: var(--moneta-up);
   --color-moneta-down: var(--moneta-down);
+  --color-moneta-action: var(--moneta-action);
+  --color-moneta-on-action: var(--moneta-on-action);
 }
