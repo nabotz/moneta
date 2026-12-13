@@ -1,6 +1,7 @@
 import { Button } from 'heroui-native/button'
 import { Text, View } from 'react-native'
 
+import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { typography } from '@/theme/typography'
 
@@ -8,6 +9,7 @@ import { formatCents, formatDateLabel, formatWeekday } from './jar-ui-format'
 import type { JarUiNextSave, JarUiPlan, JarUiReminder } from './jar-ui-types'
 
 type NextSaveProps = {
+  logoPath?: string
   nextSave: JarUiNextSave
   plan: JarUiPlan
   reminder: JarUiReminder
@@ -22,6 +24,7 @@ type NextSaveProps = {
  * what the user can do about it.
  */
 export function JarUiNextSaveBlock({
+  logoPath,
   nextSave,
   plan,
   reminder,
@@ -34,21 +37,30 @@ export function JarUiNextSaveBlock({
   if (nextSave.state === 'ready') {
     const date = nextSave.nextDateIso ? formatDateLabel(nextSave.nextDateIso) : `this ${day}`
     return (
-      <View className="gap-3">
-        <Text className="text-muted" style={typography.label}>
-          Next save
+      <View className="gap-2">
+        <View className="flex-row flex-wrap items-center justify-between gap-3 rounded-3xl bg-moneta-panel p-3">
+          <View className="min-w-36 flex-1 flex-row items-center gap-2">
+            <ExploreUiCompanyMark symbol={nextSave.symbol} logoPath={logoPath} size={32} />
+            <View className="flex-1">
+              <Text className="text-foreground" style={typography.strong}>
+                Next save in {nextSave.name}
+              </Text>
+              <Text className="text-moneta-secondary" style={typography.caption}>
+                {date}
+              </Text>
+            </View>
+          </View>
+          <View className="max-w-full">
+            <ShellUiAction
+              gold
+              label={`Save ${formatCents(nextSave.amountCents)} now`}
+              onPress={() => onReviewBuy(nextSave)}
+            />
+          </View>
+        </View>
+        <Text className="text-moneta-secondary" style={typography.caption}>
+          {nextSave.name} is furthest below its target.
         </Text>
-        <Text className="text-foreground" style={[typography.title, typography.amount]}>
-          {`${formatCents(nextSave.amountCents)} of ${nextSave.name}`}
-        </Text>
-        <Text className="text-muted" style={typography.caption}>
-          {`Planned for ${date}. ${nextSave.name} is furthest below its target.`}
-        </Text>
-        <ShellUiAction
-          gold
-          label={`Save ${formatCents(nextSave.amountCents)} now`}
-          onPress={() => onReviewBuy(nextSave)}
-        />
         <ReminderNote reminder={reminder} plan={plan} onRequestReminderPermission={onRequestReminderPermission} />
       </View>
     )

@@ -1,87 +1,127 @@
-import { Text, View } from 'react-native'
-import Svg, { Circle, G } from 'react-native-svg'
+import { Pressable, Text, useWindowDimensions, View } from 'react-native'
+import Svg, { Circle, Defs, G, RadialGradient, Stop } from 'react-native-svg'
 import { useCSSVariable } from 'uniwind'
 
+import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
+import { ShellUiMoney } from '@/features/shell/ui/shell-ui-money'
 import { typography } from '@/theme/typography'
 
-import { ringArcs, type RingSlice } from '../util/jar-ring'
+import { RING_CIRCUMFERENCE, RING_RADIUS, ringHit, type RingArc } from '../util/jar-ring'
+import { formatCents, formatSharePercent } from './jar-ui-format'
+import type { JarUiListRow } from './jar-ui-model'
 
-const SIZE = 184
-const STROKE = 11
-const RADIUS = 80
-const CIRCUMFERENCE = 2 * Math.PI * RADIUS
-const GAP = 3
+const SIZE = 260
+const CENTRE = SIZE / 2
 
-/**
- * The Jar total inside a ring of its companies. Each arc takes the company's logo hue. Before the first save
- * the ring previews the plan at low opacity.
- */
 export function JarUiRing({
   total,
   caption,
-  slices,
-  preview = false,
-  loading = false,
+  arcs,
+  rounded,
+  selected,
+  onSelect,
+  preview,
+  loading,
   accessibilityLabel,
 }: {
   total: string
   caption?: string
-  slices: readonly RingSlice[]
-  preview?: boolean
-  loading?: boolean
+  arcs: readonly RingArc[]
+  rounded: boolean
+  selected?: JarUiListRow
+  onSelect(id?: string): void
+  preview: boolean
+  loading: boolean
   accessibilityLabel: string
 }) {
-  const [track, lightnessToken] = useCSSVariable(['--border', '--moneta-ring-lightness']) as [string, string | number]
-  const lightness = Number.parseFloat(String(lightnessToken)) || 0.74
-  const arcs = loading ? [] : ringArcs(slices, CIRCUMFERENCE, GAP, lightness)
-
+  const track = useCSSVariable('--moneta-elevated') as string
+  const { fontScale, width } = useWindowDimensions()
+  const size = Math.min(SIZE, width - 40)
+  const share = selected?.shareBps == null ? undefined : formatSharePercent(selected.shareBps)
+  const value = selected ? (selected.valueCents === null ? share : formatCents(selected.valueCents)) : total
+  const outside = fontScale > 1.25 || (value?.length ?? 0) * 24 * fontScale > size * 0.66
+  const label = selected ? selected.symbol : preview && arcs.length ? 'Planned mix' : 'Jar balance'
+  const sub = selected && selected.valueCents !== null ? [share, caption].filter(Boolean).join(', ') : caption
+  const amount = loading ? (
+    <View className="h-10 w-28 rounded-xl bg-moneta-panel" />
+  ) : (
+    <View className="items-center gap-1">
+      <Text className="text-center text-moneta-secondary" style={typography.label}>
+        {label}
+      </Text>
+      {value ? (
+        <ShellUiMoney value={value} style={[outside ? typography.quote : typography.hero, { textAlign: 'center' }]} />
+      ) : null}
+      {sub ? (
+        <Text className="text-center text-moneta-secondary" style={typography.caption}>
+          {sub}
+        </Text>
+      ) : null}
+    </View>
+  )
   return (
-    <View
-      accessible
-      accessibilityLabel={loading ? 'Loading your Jar total' : accessibilityLabel}
-      accessibilityRole="image"
-      className="items-center"
-    >
-      <View style={{ width: SIZE, height: SIZE }}>
-        <Svg height={SIZE} width={SIZE} viewBox={`0 0 ${SIZE} ${SIZE}`}>
-          <G fill="none" rotation={-90} origin={`${SIZE / 2}, ${SIZE / 2}`} strokeWidth={STROKE}>
-            {arcs.length === 0 ? <Circle cx={SIZE / 2} cy={SIZE / 2} r={RADIUS} stroke={track} /> : null}
-            {arcs.map((arc) => (
-              <Circle
-                key={arc.assetId}
-                cx={SIZE / 2}
-                cy={SIZE / 2}
-                r={RADIUS}
-                stroke={arc.color}
-                strokeDasharray={`${arc.length} ${CIRCUMFERENCE}`}
-                strokeDashoffset={arc.offset}
-                strokeOpacity={preview ? 0.35 : 1}
-              />
-            ))}
-          </G>
-        </Svg>
-        <View className="absolute inset-0 items-center justify-center px-7">
-          {loading ? (
-            <View className="h-10 w-28 rounded-sm bg-default" />
-          ) : (
-            <Text
-              adjustsFontSizeToFit
-              className="text-foreground"
-              maxFontSizeMultiplier={1.3}
-              minimumFontScale={0.5}
-              numberOfLines={1}
-              style={[typography.hero, typography.amount]}
-            >
-              {total}
-            </Text>
-          )}
-          {caption && !loading ? (
-            <Text className="text-muted" maxFontSizeMultiplier={1.4} style={typography.caption}>
-              {caption}
-            </Text>
-          ) : null}
+    <View className="items-center gap-2">
+      {outside ? amount : null}
+      <Pressable
+        accessibilityRole={selected ? 'button' : 'image'}
+        accessibilityLabel={
+          loading
+            ? 'Loading your Jar total'
+            : selected
+              ? [selected.name, value, sub, 'Show Jar total'].filter(Boolean).join(', ')
+              : accessibilityLabel
+        }
+        style={{ width: size, height: size }}
+        onPress={({ nativeEvent: { locationX, locationY } }) => {
+          const x = (locationX * SIZE) / size - CENTRE
+          const y = (locationY * SIZE) / size - CENTRE
+          if (Math.hypot(x, y) < RING_RADIUS - 23 || !Number.isFinite(x + y)) onSelect()
+          else {
+            const hit = ringHit(arcs, x, y)
+            if (hit) onSelect(hit)
+          }
+        }}
+      >
+        <View pointerEvents="none" className="absolute inset-0 items-center justify-center">
+          <Svg height={size} width={size} viewBox="0 0 260 260">
+            <Defs>
+              {arcs.map(({ assetId, color }, index) => (
+                <RadialGradient key={assetId} id={`rim${index}`} cx="50%" cy="50%" r="50%">
+                  <Stop offset="87%" stopColor={color} stopOpacity={0.66} />
+                  <Stop offset="94%" stopColor={color} stopOpacity={0.93} />
+                  <Stop offset="100%" stopColor={color} />
+                </RadialGradient>
+              ))}
+            </Defs>
+            <G fill="none" rotation={-90} origin="130, 130">
+              {!arcs.length ? <Circle cx={CENTRE} cy={CENTRE} r={RING_RADIUS} stroke={track} strokeWidth={18} /> : null}
+              {arcs.map((arc, index) => {
+                const focused = selected?.assetId === arc.assetId
+                return (
+                  <Circle
+                    key={arc.assetId}
+                    cx={CENTRE}
+                    cy={CENTRE}
+                    r={RING_RADIUS}
+                    stroke={`url(#rim${index})`}
+                    strokeWidth={focused ? 25 : 21}
+                    strokeLinecap={rounded ? 'round' : 'butt'}
+                    strokeDasharray={arcs.length === 1 ? undefined : [arc.length, RING_CIRCUMFERENCE]}
+                    strokeDashoffset={arc.offset}
+                    opacity={focused ? 1 : selected ? 0.26 : preview ? 0.45 : 1}
+                  />
+                )
+              })}
+            </G>
+          </Svg>
+          <View className="absolute items-center justify-center gap-1" style={{ width: size * 0.65 }}>
+            {selected ? (
+              <ExploreUiCompanyMark size={outside ? 58 : 32} symbol={selected.symbol} logoPath={selected.logoPath} />
+            ) : null}
+            {!outside ? amount : null}
+          </View>
         </View>
-      </View>
+      </Pressable>
     </View>
   )
 }

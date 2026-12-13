@@ -1,9 +1,12 @@
+import { useState } from 'react'
 import { Text, View } from 'react-native'
+import { useCSSVariable } from 'uniwind'
 
 import { Attribution } from '@/features/api/ui/attribution'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { typography } from '@/theme/typography'
 
+import { allocationRing } from '../util/jar-ring'
 import { JarPlanEditor } from './jar-plan-editor'
 import { formatCents, formatSharePercent } from './jar-ui-format'
 import { deriveJarRingMix, deriveJarRows } from './jar-ui-model'
@@ -40,6 +43,8 @@ export function JarPlanPanel({
   onRetry,
   onRequestReminderPermission,
 }: JarPlanPanelProps) {
+  const [selectedId, setSelectedId] = useState<string>()
+  const lightness = useCSSVariable('--moneta-ring-lightness')
   if (draft) {
     return (
       <JarPlanEditor
@@ -62,6 +67,13 @@ export function JarPlanPanel({
   const hasPlan = plan.targets.length > 0
   const heldCount = holdings.items.length
   const { preview, slices } = deriveJarRingMix(plan.targets, holdings)
+  const { arcs, rounded } = allocationRing(slices, Number(lightness) || 0.74)
+  const selected = arcs.some((arc) => arc.assetId === selectedId)
+    ? rows.find((row) => row.assetId === selectedId)
+    : undefined
+  function select(id?: string) {
+    setSelectedId(id === selected?.assetId ? undefined : id)
+  }
   const simulated = isSimulated || holdings.items.some((item) => item.simulated)
   const total = holdings.totalCents !== null ? formatCents(holdings.totalCents) : '---'
   const shares = slices.length
@@ -71,7 +83,7 @@ export function JarPlanPanel({
     : ''
 
   return (
-    <View className="gap-6">
+    <View className="gap-4">
       <JarUiRing
         accessibilityLabel={`Jar total ${total}${simulated ? ', simulated' : ''}.${
           shares ? ` ${preview ? 'Planned mix' : 'Mix'}: ${shares}.` : ''
@@ -79,8 +91,22 @@ export function JarPlanPanel({
         caption={simulated ? 'Simulated' : undefined}
         loading={holdings.state === 'loading'}
         preview={preview}
-        slices={slices}
+        arcs={arcs}
+        rounded={rounded}
+        selected={selected}
+        onSelect={select}
         total={total}
+      />
+      <JarUiMixList
+        arcs={arcs}
+        selectedId={selected?.assetId}
+        onSelect={select}
+        detail={hasPlan ? `${formatCents(plan.weeklyCents)} a week` : undefined}
+        heading={hasPlan ? (preview ? 'Planned mix' : 'Your mix') : 'In your Jar'}
+        message={holdings.message}
+        onEdit={hasPlan ? onEdit : undefined}
+        rows={rows}
+        state={holdings.state}
       />
       {mode === 'demo' && latestSkrBuy ? (
         <View className="gap-1">
@@ -119,6 +145,11 @@ export function JarPlanPanel({
 
       {hasPlan ? (
         <JarUiNextSaveBlock
+          logoPath={
+            nextSave.state === 'ready'
+              ? catalog.find((asset) => asset.assetId === nextSave.assetId)?.logoPath
+              : undefined
+          }
           nextSave={nextSave}
           onRequestReminderPermission={onRequestReminderPermission}
           onRetry={onRetry}
@@ -127,15 +158,6 @@ export function JarPlanPanel({
           reminder={reminder}
         />
       ) : null}
-
-      <JarUiMixList
-        detail={hasPlan ? `${formatCents(plan.weeklyCents)} a week` : undefined}
-        heading={hasPlan ? 'Your mix' : 'In your Jar'}
-        message={holdings.message}
-        onEdit={hasPlan ? onEdit : undefined}
-        rows={rows}
-        state={holdings.state}
-      />
 
       {hasPlan ? <JarUiRecap recap={recap} /> : null}
 

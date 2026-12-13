@@ -73,6 +73,33 @@ const CHROMA = 0.13
 export type RingSlice = { assetId: string; weight: number }
 export type RingArc = { assetId: string; color: string; length: number; offset: number }
 
+export const RING_RADIUS = 109
+export const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS
+const BREAK = (RING_CIRCUMFERENCE * 14) / 360
+
+/** Centre each break on its boundary. Round caps would overwhelm a very small holding. */
+export function allocationRing(slices: readonly RingSlice[], lightness: number) {
+  const spans = ringArcs(slices, RING_CIRCUMFERENCE, 0, lightness)
+  const smallest = Math.min(...spans.map(({ length }) => length))
+  const rounded = spans.length > 1 && smallest >= BREAK * 1.5
+  const gap = spans.length < 2 ? 0 : rounded ? BREAK : Math.min(4, smallest / 4)
+  const arcs = spans.map((span) => ({
+    ...span,
+    offset: span.offset - gap / 2,
+    length: span.length - gap,
+  }))
+  return { arcs, rounded }
+}
+
+/** Points are relative to the centre. Split the small gap evenly between neighbouring touch targets. */
+export function ringHit(arcs: readonly RingArc[], x: number, y: number) {
+  if (Math.abs(Math.hypot(x, y) - RING_RADIUS) > 23) return undefined
+  const angle = (Math.atan2(x, -y) + 2 * Math.PI) % (2 * Math.PI)
+  const distance = angle * RING_RADIUS
+  const halfGap = -(arcs[0]?.offset ?? 0)
+  return arcs.find((arc) => distance < arc.length - arc.offset + halfGap)?.assetId
+}
+
 export function hueDistance(a: number, b: number) {
   const d = Math.abs(a - b) % 360
   return d > 180 ? 360 - d : d

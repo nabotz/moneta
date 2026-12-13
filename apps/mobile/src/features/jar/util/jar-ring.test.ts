@@ -1,8 +1,43 @@
 import { describe, expect, it } from 'vitest'
 
-import { hueDistance, oklchToHex, ringArcs, ringHues } from './jar-ring'
+import { allocationRing, hueDistance, oklchToHex, RING_CIRCUMFERENCE, ringArcs, ringHit, ringHues } from './jar-ring'
 
 describe('jar ring', () => {
+  it('leaves no gap for a single holding or data on an empty track', () => {
+    expect(allocationRing([], 0.74).arcs).toEqual([])
+    const { arcs } = allocationRing([{ assetId: 'apple', weight: 1 }], 0.74)
+    expect(arcs[0].length).toBe(RING_CIRCUMFERENCE)
+    expect(ringHit(arcs, 0, -109)).toBe('apple')
+  })
+
+  it('picks the same asset as the clockwise legend, leaving the centre for reset', () => {
+    const { arcs, rounded } = allocationRing(
+      [
+        { assetId: 'apple', weight: 66 },
+        { assetId: 'tesla', weight: 34 },
+      ],
+      0.74,
+    )
+    expect(rounded).toBe(true)
+    expect(ringHit(arcs, 109, 0)).toBe('apple')
+    expect(ringHit(arcs, 0, 109)).toBe('apple')
+    expect(ringHit(arcs, -109, 0)).toBe('tesla')
+    expect(ringHit(arcs, 0, 0)).toBeUndefined()
+    expect(ringHit(arcs, 110, 110)).toBeUndefined()
+  })
+
+  it('narrows gaps for tiny holdings and keeps their logo hues', () => {
+    const slices = [
+      { assetId: 'apple', weight: 9999 },
+      { assetId: 'tesla', weight: 1 },
+    ]
+    const { arcs, rounded } = allocationRing(slices, 0.6)
+    expect(rounded).toBe(false)
+    expect(arcs[1].length).toBeGreaterThan(0)
+    expect(arcs[1].length).toBeLessThan(RING_CIRCUMFERENCE / 10000)
+    expect(arcs[1].color).toBe(ringArcs(slices, 500, 0, 0.6)[1].color)
+  })
+
   it('converts OKLCH to sRGB hex', () => {
     expect(oklchToHex(0.74, 0.13, 129)).toBe('#91bb5e')
     expect(oklchToHex(0.74, 0.13, 319)).toBe('#ce8fdf')
