@@ -9,10 +9,10 @@ export function Attribution() {
     <Pressable
       accessibilityHint="Opens the CoinGecko API website"
       accessibilityRole="link"
-      className="min-h-12 justify-center self-start"
+      className="min-h-11 items-center justify-center self-center"
       onPress={() => void Linking.openURL(ATTRIBUTION_URL).catch(() => undefined)}
     >
-      <Text className="text-muted underline" style={typography.caption}>
+      <Text className="text-center text-moneta-secondary underline" style={typography.caption}>
         {ATTRIBUTION_LABEL}
       </Text>
     </Pressable>

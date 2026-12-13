@@ -15,6 +15,7 @@ import {
 import { pendingWidgetSave, takeWidgetSave } from '@/features/jar-pulse/data-access/widget-save-link'
 import { JarPulseController } from '@/features/jar-pulse/ui/jar-pulse-controller'
 import { setTheme } from '@/features/shell/data-access/use-theme'
+import { ShellUiScreen } from '@/features/shell/ui/shell-ui-motion'
 import { appFontFamily } from '@/theme/typography'
 
 setTheme('dark')
@@ -87,7 +88,10 @@ export default function Layout() {
             <WidgetSaveNavigation />
           </>
         )}
-        <Stack screenOptions={{ headerShown: false }}>
+        <Stack
+          screenLayout={({ children }) => <ShellUiScreen>{children}</ShellUiScreen>}
+          screenOptions={{ headerShown: false, animation: 'none' }}
+        >
           <Stack.Screen name="(tabs)" />
           <Stack.Screen name="settings" />
         </Stack>

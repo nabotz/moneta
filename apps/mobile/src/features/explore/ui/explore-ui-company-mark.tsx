@@ -4,31 +4,47 @@ import { Image, StyleSheet, Text, View } from 'react-native'
 import { assetLogoUri } from '@/features/api/data-access/moneta-api'
 import { typography } from '@/theme/typography'
 
+// Local copies of the approved Balance marks for offline and sample catalogs.
+const marks: Record<string, number> = {
+  AAPL: require('@/assets/marks/AAPL.png'),
+  CRCL: require('@/assets/marks/CRCL.png'),
+  CYPH: require('@/assets/marks/CYPH.png'),
+  MU: require('@/assets/marks/MU.png'),
+  NVDA: require('@/assets/marks/NVDA.png'),
+  OPENAI: require('@/assets/marks/OPENAI.png'),
+  RBLX: require('@/assets/marks/RBLX.png'),
+  SPCX: require('@/assets/marks/SPCX.png'),
+  TSLA: require('@/assets/marks/TSLA.png'),
+}
+
 export function ExploreUiCompanyMark({
   logoPath,
   symbol,
   size = 38,
+  tile,
 }: {
   logoPath?: string
   symbol: string
   size?: number
+  tile?: number
 }) {
   const uri = assetLogoUri(logoPath)
   const [failed, setFailed] = useState<string>()
 
-  return (
+  const source = uri && uri !== failed ? { uri } : Object.hasOwn(marks, symbol) ? marks[symbol] : undefined
+  const mark = (
     <View
       accessible={false}
       className="shrink-0 items-center justify-center overflow-hidden bg-default"
       style={{ width: size, height: size, borderRadius: size / 2 }}
     >
-      {uri && uri !== failed ? (
+      {source ? (
         <Image
           accessible={false}
           onError={() => setFailed(uri)}
           resizeMode="contain"
-          source={{ uri }}
-          style={StyleSheet.absoluteFill}
+          source={source}
+          style={[StyleSheet.absoluteFill, { width: size, height: size }]}
         />
       ) : (
         <Text
@@ -43,5 +59,15 @@ export function ExploreUiCompanyMark({
         </Text>
       )}
     </View>
+  )
+  return tile ? (
+    <View
+      className="shrink-0 items-center justify-center bg-moneta-logo"
+      style={{ width: tile, height: tile, borderRadius: tile === 36 ? 12 : 10 }}
+    >
+      {mark}
+    </View>
+  ) : (
+    mark
   )
 }

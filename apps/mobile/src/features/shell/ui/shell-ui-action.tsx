@@ -2,6 +2,7 @@ import { ActivityIndicator, Pressable, Text } from 'react-native'
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated'
 import { useCSSVariable } from 'uniwind'
 
+import { balanceEase } from './shell-ui-motion'
 import { typography } from '@/theme/typography'
 
 export function usePressScale(pressedScale: number) {
@@ -10,16 +11,17 @@ export function usePressScale(pressedScale: number) {
   return {
     style: useAnimatedStyle(() => ({ transform: [{ scale: scale.value }] })),
     pressIn: () => {
-      if (!reduceMotion) scale.set(withTiming(pressedScale, { duration: 90 }))
+      if (!reduceMotion) scale.set(withTiming(pressedScale, { duration: 75, easing: balanceEase }))
     },
     pressOut: () => {
-      scale.set(reduceMotion ? 1 : withTiming(1, { duration: 160 }))
+      scale.set(reduceMotion ? 1 : withTiming(1, { duration: 110, easing: balanceEase }))
     },
   }
 }
 
 export function ShellUiAction({
   label,
+  compact = false,
   busy = false,
   disabled = false,
   primary = true,
@@ -28,6 +30,7 @@ export function ShellUiAction({
   onPress,
   testID,
 }: {
+  compact?: boolean
   label: string
   busy?: boolean
   disabled?: boolean
@@ -50,7 +53,7 @@ export function ShellUiAction({
   const blocked = disabled || busy
   const useGold = primary && gold && !blocked
   const filled = useGold ? { rest: action, pressed: pressedAction } : { rest: foreground, pressed: pressedPrimary }
-  const motion = usePressScale(primary ? 0.97 : 0.98)
+  const motion = usePressScale(0.98)
   const color = primary ? (useGold ? onAction : background) : onDarkSurface ? '#f4f4f5' : foreground
 
   return (
@@ -65,7 +68,7 @@ export function ShellUiAction({
         onPressIn={motion.pressIn}
         onPressOut={motion.pressOut}
         style={({ pressed }) => ({
-          minHeight: primary ? 52 : 48,
+          minHeight: compact ? 44 : primary ? 52 : 48,
           backgroundColor: primary
             ? pressed
               ? filled.pressed
@@ -82,7 +85,14 @@ export function ShellUiAction({
         {busy ? (
           <ActivityIndicator color={color} />
         ) : (
-          <Text style={[typography.strong, { color, textAlign: 'center' }]}>{label}</Text>
+          <Text
+            style={[
+              compact ? typography.compact : primary ? typography.button : typography.strong,
+              { color, textAlign: 'center' },
+            ]}
+          >
+            {label}
+          </Text>
         )}
       </Pressable>
     </Animated.View>

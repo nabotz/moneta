@@ -16,6 +16,9 @@
       --moneta-elevated: #e9e9ec;
       --moneta-secondary: #55555f;
       --moneta-decimal: #60616a;
+      --moneta-link: #55555f;
+      --moneta-logo: #f1f1f3;
+      --moneta-spark: #395d60;
       --moneta-chart: #45505a;
       --moneta-dock: #e9e9ec;
       --moneta-primary-pressed: #26262b;
@@ -43,7 +46,10 @@
       --moneta-panel: #191a1c;
       --moneta-elevated: #202123;
       --moneta-secondary: #a0a6ad;
-      --moneta-decimal: #999fa6;
+      --moneta-decimal: #909299;
+      --moneta-link: #b6b8bf;
+      --moneta-logo: #101011;
+      --moneta-spark: #b4d1d3;
       --moneta-chart: #c7c9cf;
       --moneta-dock: #2b2b30;
       --moneta-primary-pressed: #d4d4d8;
@@ -60,6 +66,7 @@
 
 @theme inline {
   --color-moneta-raised: var(--moneta-raised);
+  --color-moneta-logo: var(--moneta-logo);
   --color-moneta-panel: var(--moneta-panel);
   --color-moneta-elevated: var(--moneta-elevated);
   --color-moneta-secondary: var(--moneta-secondary);

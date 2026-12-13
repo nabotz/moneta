@@ -1,15 +1,12 @@
 import { BottomTabBarHeightCallbackContext, type BottomTabBarProps } from 'expo-router/js-tabs'
-import { useContext, useEffect, useState } from 'react'
-import { AccessibilityInfo, Pressable, StyleSheet, View } from 'react-native'
-import Animated, {
-  Easing,
-  useAnimatedStyle,
-  useReducedMotion,
-  useSharedValue,
-  withTiming,
-} from 'react-native-reanimated'
+import { useContext, useEffect } from 'react'
+import { Pressable, StyleSheet, View } from 'react-native'
+import Animated, { Easing, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated'
 import Svg, { Circle, Path } from 'react-native-svg'
 import { ScopedTheme } from 'uniwind'
+
+import { ShellUiLighting } from './shell-ui-lighting'
+import { useSystemReduceMotion } from './shell-ui-motion'
 
 const DISC = 52
 const RIM = 5
@@ -18,15 +15,9 @@ const GAP = STEP - DISC
 
 export function ShellUiFloatingTabs({ state, descriptors, emitter, navigateToTab, insets }: BottomTabBarProps) {
   const reportHeight = useContext(BottomTabBarHeightCallbackContext)
-  const [reduceMotion, setReduceMotion] = useState(useReducedMotion())
+  const reduceMotion = useSystemReduceMotion()
   const target = state.index * STEP
   const offset = useSharedValue(target)
-
-  // Reanimated's hook reads the startup preference. Android can change it while tabs are mounted.
-  useEffect(() => {
-    const subscription = AccessibilityInfo.addEventListener('reduceMotionChanged', setReduceMotion)
-    return () => subscription.remove()
-  }, [])
 
   useEffect(() => {
     offset.set(
@@ -47,6 +38,9 @@ export function ShellUiFloatingTabs({ state, descriptors, emitter, navigateToTab
     >
       <ScopedTheme theme="dark">
         <View accessibilityRole="tablist" className="bg-moneta-dock" style={[styles.row, styles.dock]}>
+          <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 32, overflow: 'hidden' }]}>
+            <ShellUiLighting variant="dock" />
+          </View>
           {state.routes.map((route, index) => {
             const selected = index === state.index
             return (
@@ -61,7 +55,7 @@ export function ShellUiFloatingTabs({ state, descriptors, emitter, navigateToTab
                   if (!selected && !event.defaultPrevented) navigateToTab(route.key)
                 }}
                 onLongPress={() => emitter.emit({ type: 'tabLongPress', target: route.key })}
-                style={styles.tab}
+                style={({ pressed }) => [styles.tab, pressed && !reduceMotion && { transform: [{ scale: 0.94 }] }]}
               >
                 <TabIcon name={route.name} />
               </Pressable>
@@ -72,6 +66,7 @@ export function ShellUiFloatingTabs({ state, descriptors, emitter, navigateToTab
             pointerEvents="none"
             style={[styles.disc, slide]}
           >
+            <ShellUiLighting variant="disc" />
             <Animated.View style={[styles.row, counterSlide]}>
               {state.routes.map((route) => (
                 <View key={route.key} style={styles.tab}>
