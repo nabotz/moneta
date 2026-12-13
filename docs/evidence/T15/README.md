@@ -24,7 +24,7 @@ These checks were rerun after rebasing onto `20f5eb4` and fixing expiry across A
 
 ## Android debug QA pending
 
-The branch includes the weekly-save Buy review from main at `20f5eb4`. The coordinator reserved the T1 emulator for a widget debug rebuild, so the device checks remain open until that emulator is released.
+The branch includes the weekly-save Buy review from main at `20f5eb4`. The rebuilt debug client was handed over on `emulator-5582`, but ADB stopped responding before Moneta could load the candidate bundle. After the coordinator restarted ADB, the first port-forward command timed out at 18 seconds. The timed-out client was terminated and device testing stopped. The mocked and live Android passes remain open.
 
 | Check               | Required evidence                                                                                                                                                                                                   |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -38,4 +38,4 @@ The branch includes the weekly-save Buy review from main at `20f5eb4`. The coord
 
 The $5 amount is the review's focal point. The new choice uses the existing segmented control, including its selection mark and 48 dp targets. The source review found no additional gradients, card wrappers, decorative icons or accent colors. Check wrapping, contrast and the 25% silhouette on the Android captures before accepting the feature.
 
-Production verification is pending deployment by the coordinator. The deploy smoke checks cover health, catalog, Pulse, a logo, the Android association file and the SKR price route.
+The coordinator reported deployment `fd07def0` and a successful SKR route check. An independent GET returned HTTP 200 on December 13 at 08:19:29 UTC, with a CoinGecko source time of 08:19:11 UTC and a price of $0.00850015 per SKR. This check confirms the live response and its Date header. The app's live review, Fake Wallet approval, receipt and Jar still require device evidence.
