@@ -7,7 +7,7 @@ import { createWalletSession, WalletSessionError } from './wallet-session'
 export const walletSession = createWalletSession(transact)
 
 export function useMonetaWallet() {
-  const wallet = useMobileWallet()
+  const { getTransactionSigner, ...wallet } = useMobileWallet()
   const { chain, identity, store } = wallet
   const latest = useRef<{ chain: typeof chain; store: typeof store } | null>(null)
 

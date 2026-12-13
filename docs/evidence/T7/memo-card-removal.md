@@ -21,8 +21,9 @@ The Jar render, its memo-only signer wiring, and the template tools directory we
 
 ## Checks
 
-- `npm test` returned `Test Files 33 passed (33)` and `Tests 374 passed (374)`.
+- `npm test` returned `Test Files 34 passed (34)` and `Tests 375 passed (375)`.
 - `npm exec --workspace @moneta/mobile -- tsc --noEmit` and `npm run lint:check --workspace @moneta/mobile` exited 0.
+- The public wallet hook type excludes the raw SDK transaction signer. The new type assertion failed on the original return shape and passed after the hook omitted the signer.
 - Prettier passed for the changed mobile sources, the roadmap and this evidence file. `README.md` and `docs/DECISIONS.md` had the same formatting warnings on the base commit `2bea231`. Their changes are one removed bullet and one appended decision, respectively.
 - `git diff --check` exited 0.
 - `rg -n 'Sign and Send Transaction|Moneta T1 test' apps/mobile/src` returned no matches (exit 1). A separate search found no remaining imports of the deleted tools or memo helpers.
