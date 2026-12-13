@@ -318,14 +318,21 @@ function floatingTabs(nav) {
       .join('') + '<i class="tabSpot" aria-hidden="true"></i>'
 }
 
-function moveTabSpot(nav, previous) {
+function moveTabSpot(nav, previous, previousX) {
   if (!nav || previous == null || nav.dataset.active === previous) return
   const spot = nav.querySelector('.tabSpot')
-  const start = nav.children[+previous].offsetLeft - nav.querySelector('.here').offsetLeft
-  spot.animate([{ transform: 'translateX(' + start + 'px)' }, { transform: 'translateX(0)' }], {
+  const start =
+    previousX == null
+      ? nav.children[+previous].offsetLeft - nav.querySelector('.here').offsetLeft
+      : previousX - localBox(nav.closest('.phone'), spot).x
+  const glyph = nav.querySelector('.here svg')
+  move(glyph, [{ transform: 'scale(.87)' }, { transform: 'scale(1)' }], 180)
+  nav.classList.add('inTransit')
+  const glide = spot.animate([{ transform: 'translateX(' + start + 'px)' }, { transform: 'translateX(0)' }], {
     duration: 180,
     easing,
   })
+  glide.onfinish = () => nav.classList.remove('inTransit')
 }
 function overlayMenu(kind) {
   const phone = document.querySelector('.phone')
@@ -345,8 +352,5 @@ function overlayMenu(kind) {
     'beforeend',
     sheet(kind === 'filter' ? 'Choose a market' : 'Weekly movers', 'closeMenu', content),
   )
-  if (!reduced())
-    phone
-      .querySelector('.sheet')
-      .animate([{ transform: 'translateY(100%)' }, { transform: 'none' }], { duration: 240, easing })
+  showSheet(phone.querySelector('.veil'))
 }

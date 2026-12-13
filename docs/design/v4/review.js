@@ -391,6 +391,7 @@ if (catalog)
     .map(([k, v]) => `<h4>${k}</h4>` + v.map(([id, title]) => anchor(id, title)).join(''))
     .join('')
 function compare([id, title, file, why, near]) {
+  const prior = rememberFrame()
   const n = entries.findIndex((e) => e[0] === id)
   const prev = entries[(Math.max(0, n) - 1 + entries.length) % entries.length][0],
     next = entries[(n + 1) % entries.length][0]
@@ -404,9 +405,9 @@ function compare([id, title, file, why, near]) {
     <p>${anchor('direction', 'Design choices')} &nbsp; <a href="prototype.html">Play motion</a></p>${balance ? '<p><a href="balance-preview.png" target="_blank">View three screens in Satoshi</a></p>' : ''}
     <small>Scroll inside the phone. Use the arrow keys to compare pages. Each page uses a recorded example. No money moves.</small></section></div>`
   focus = id === 'focused' ? 0 : -1
-  paint(id)
+  paint(id, false, prior)
 }
-function paint(id, animate = false) {
+function paint(id, animate = false, prior = null) {
   const phone = review.querySelector('.phone')
   const prev = phone.querySelector('.scroll')?.scrollTop || 0
   const oldTab = phone.querySelector('.tabs')?.dataset.active ?? review.dataset.lastTab
@@ -416,7 +417,11 @@ function paint(id, animate = false) {
   if (balance) {
     balanceScreen(phone, id, focus, saved)
     const dock = phone.querySelector('.tabs')
-    if (!reduced()) moveTabSpot(dock, oldTab)
+    if (!reduced()) moveTabSpot(dock, oldTab, prior?.tabX)
+    if (journey.private) privacy(phone, true)
+    if (proto) prepareDemo(phone, id)
+    stageFrame(phone, prior)
+    if (id === 'jar' && prior?.id !== 'jar' && prior && !journey.counting) revealRing(phone)
     review.dataset.lastTab = dock?.dataset.active ?? ''
     if (!dock) delete review.dataset.lastTab
   } else delete review.dataset.lastTab
@@ -424,13 +429,11 @@ function paint(id, animate = false) {
   const rail = phone.querySelector('.movers')
   if (rail && phone.querySelector('.more'))
     rail.onscroll = () => phone.querySelector('.more')?.classList.toggle('reverse', rail.scrollLeft > 5)
+  if (id === 'share') showSheet(phone.querySelector('.veil'))
   if (!reduced()) {
-    if (animate)
-      phone.querySelector('.scroll').animate([{ opacity: 0.28 }, { opacity: 1 }], { duration: 160, easing })
-    if (id === 'share')
-      phone
-        .querySelector('.sheet')
-        .animate([{ transform: 'translateY(100%)' }, { transform: 'none' }], { duration: 240, easing })
+    if (id === 'detecting' && prior?.id === 'scan') {
+      move(phone.querySelector('.photo'), [{ filter: 'brightness(1.42)' }, { filter: 'brightness(1)' }], 155)
+    }
     if (id === 'success')
       phone.querySelector('.success').animate(
         [
@@ -612,26 +615,38 @@ function tokens() {
 }
 function motion() {
   review.innerHTML = `<div class="motion"><div class="holder"><div class="phone"></div></div>
-  <article class="paper"><h1>Motion study</h1><p class="lead">Open the Jar, replay a confirmed $5 save, or switch tabs. The save is a visual replay only.</p>
-  <div class="controls">${go('draw', icon('replay', 17) + 'Draw ring', 'docbtn')}${go('save', 'Replay $5 save', 'docbtn')}${go('cycle', 'Switch tab', 'docbtn')}</div>
-  <label><input type="checkbox" id="count" checked> Count once after verification</label>
-  <label><input type="checkbox" id="reduce"> Reduce motion</label>
+  <article class="paper"><h1>Try Moneta</h1>
+  <p class="lead">Explore the market, scan a product or walk through a $5 save. This demo uses saved data. No wallet, funds or camera access needed.</p>
+  <div class="scenes">${[
+    ['explore', 'Explore', 'home'],
+    ['scan', 'Scan', 'scan'],
+    ['jar', 'Jar', 'pie'],
+    ['buy', 'Buy review', 'wallet'],
+  ]
+    .map(([id, title, glyph]) => go(id, icon(glyph, 19) + title, 'scene'))
+    .join('')}</div>
   <p id="motionStatus" aria-live="polite"></p>
+  <div class="controls">${go('draw', icon('replay', 17) + 'Draw ring', 'docbtn')}${go('save', 'Replay $5 save', 'docbtn')}${go('cycle', 'Switch tab', 'docbtn')}</div>
+  <div class="preferences">
+  <label><input type="checkbox" id="count" checked> Animate the balance</label>
+  <label><input type="checkbox" id="reduce"> Reduce motion</label></div>
+  <details class="timings"><summary>Motion and accessibility notes</summary>
   <h2>Reanimated timings</h2>
   <p>Use <code>withTiming</code> with <code>Easing.bezier(.2, 0, 0, 1)</code> unless specified. Bind shared values to animated props on the UI thread.</p>
   <ul>
-    <li>Stack push in 220 ms from 16 dp right. Pop in 180 ms. Preserve Android predictive Back. Tab content crossfades in 160 ms. The bar stays anchored while the white selection circle moves to the new icon over 180 ms. Segment selection settles in 180 ms.</li>
-    <li>On first ready Jar reveal, draw arcs clockwise together in 280 ms via strokeDashoffset. Keep the final total visible. Focus changes opacity in 160 ms without rotating the ring.</li>
+    <li>Stack push in 220 ms from 16 dp right. Pop in 180 ms. Preserve Android predictive Back. Tab content travels 12 dp as it fades in over 190 ms. The previous tab fades out over 145 ms. A selected stock mark moves into its detail header in 250 ms. The bar stays anchored while the white selection circle moves to the new icon over 180 ms. Segment selection settles in 180 ms.</li>
+    <li>On first ready Jar reveal, draw arcs clockwise together in 280 ms via strokeDashoffset. Keep the final total visible. Selecting a company thickens its arc and changes the centre value in 160 ms. The angle and total stay fixed.</li>
     <li>After a verified save and refreshed holdings, interpolate integer cents and segment shares over 260 ms. Announce only the final amount. Never count on price refresh, loading, re-entry or cancellation.</li>
-    <li>Press to 98% and pressed color in 80 ms. Release in 110 ms. Lift a sheet from its lower edge in 240 ms. Dismiss in 180 ms. Fade its scrim alongside.</li>
-    <li>Place photo tags 65 ms apart with 120 ms opacity reveals. After verification replace waiting with the company mark at 91% scale, settling at 100% over 240 ms. No bounce.</li>
+    <li>Press to 98% and pressed color in 75 ms. Release in 110 ms. Lift a sheet from its lower edge in 240 ms. Dismiss in 180 ms. Fade its scrim alongside.</li>
+    <li>Give the sample photo 155 ms of exposure feedback. Place photo tags 65 ms apart with 120 ms opacity reveals. After verification replace waiting with the company mark at 91% scale, settling at 100% over 240 ms. No bounce.</li>
     <li>Scrub <a href="index.html#company">Nvidia</a> at touch speed. Snap to the nearest sample without tweening and restore the latest value on release. No per-point haptics.</li>
-  </ul><p>System Reduce Motion wins. Show the final frame immediately for all transitions and counts. Keep color feedback, selection and direct cursor tracking. Only the shutter, verified approval and saved plan use platform haptics.</p></article></div>`
+  </ul><p>System Reduce Motion wins. Show the final frame immediately for all transitions and counts. Keep color feedback, selection and direct cursor tracking. Only the shutter, verified approval and saved plan use platform haptics in the Android design. This browser demo has no haptics. Only key interactions are wired. Date ranges and system actions are examples.</p></details></article></div>`
   document.querySelector('#reduce').checked = reduced()
   document.querySelector('#reduce').onchange = (e) => {
     reduce = e.target.checked
     document.body.classList.toggle('reduced', reduce)
-    draw()
+    settleMotion()
+    if (systemMotion.matches) e.target.checked = true
   }
   document.querySelector('#count').onchange = (e) => (countEnabled = e.target.checked)
   draw()
@@ -639,49 +654,41 @@ function motion() {
 
 let frame
 function show(id) {
-  cancelAnimationFrame(frame)
+  interruptReplay()
+  const prior = rememberFrame()
   focus = -1
-  const phone = document.querySelector('.phone')
-  const old = phone.querySelector('.scroll')?.cloneNode(true)
-  paint(id, true)
-  if (old && !reduced()) {
-    old.classList.add('leaving')
-    phone.appendChild(old)
-    old.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160, easing }).onfinish = () => old.remove()
-  }
-  document.querySelector('#motionStatus').textContent = 'Showing ' + id + '.'
+  paint(id, true, prior)
 }
 function draw() {
+  interruptReplay()
+  journey.pending = false
   saved = false
+  const first = !current || current === 'jar'
   show('jar')
-  if (!reduced()) {
-    review
-      .querySelectorAll('.arc')
-      .forEach((el) =>
-        el.animate([{ strokeDashoffset: 100 }, { strokeDashoffset: 0 }], { duration: 280, easing }),
-      )
-    review
-      .querySelectorAll('.orbit')
-      .forEach((el) =>
-        el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 110, delay: 170, fill: 'backwards' }),
-      )
-  }
-  document.querySelector('#motionStatus').textContent = reduced()
-    ? 'Reduced motion. All changes are instant.'
-    : '$14.97 before the save.'
+  if (first) revealRing(phoneView())
 }
 function save() {
-  cancelAnimationFrame(frame)
+  interruptReplay()
+  const prior = rememberFrame()
+  journey.counting = true
+  journey.pending = false
   focus = -1
   saved = false
-  paint('jar')
+  paint('jar', true, prior)
+  announce('Updating the simulated balance and mix.')
   const start = performance.now()
   function tick(now) {
     const t = reduced() ? 1 : Math.min(1, (now - start) / 260)
     if (t === 1) {
+      journey.counting = false
       saved = true
       paint('jar')
-      document.querySelector('#motionStatus').textContent = 'Verified save replayed. $19.97 in the Jar.'
+      move(phoneView().querySelector('.saveLine'), [{ opacity: 0.55 }, { opacity: 1 }], 150)
+      announce(
+        journey.private
+          ? 'Simulated purchase complete. Your balance stays hidden.'
+          : 'Simulated purchase complete. Your Jar now holds $19.97.',
+      )
       return
     }
     let lo = 0,
@@ -692,10 +699,15 @@ function save() {
       else hi = u
     }
     const w = hi * hi * (3 - 2 * hi)
-    review.querySelector(balance ? '.totalLink .amount' : '.center .amount').outerHTML = money(
-      (1497 + Math.round(500 * (countEnabled ? w : 1))) / 100,
-    )
+    if (!journey.private)
+      review.querySelector('.totalLink .amount').outerHTML = money(
+        (1497 + Math.round(500 * (countEnabled ? w : 1))) / 100,
+      )
     const angle = (0.66 + 0.09 * w) * 360
+    const percent = Math.round(angle / 3.6)
+    review
+      .querySelectorAll('.legendItem b')
+      .forEach((label, i) => (label.textContent = (i ? 100 - percent : percent) + '%'))
     const pt = (a) => [104 * Math.sin((a * Math.PI) / 180), -104 * Math.cos((a * Math.PI) / 180)]
     ;[0, 1].forEach((i) => {
       const s = i ? angle : 0,
@@ -704,11 +716,6 @@ function save() {
       const arc = review.querySelectorAll('.arc')[i]
       arc.setAttribute('d', d)
       arc.nextElementSibling.setAttribute('d', d)
-      const [x, y] = pt((s + e) / 2),
-        el = review.querySelectorAll('.orbit')[i]
-      if (!el) return
-      el.style.left = 124 + x + 'px'
-      el.style.top = 124 + y + 'px'
     })
     frame = requestAnimationFrame(tick)
   }
@@ -743,20 +750,18 @@ document.addEventListener('click', (e) => {
   if (!hit) return
   const { go: to, focus: index } = hit.dataset
   if (to === 'balancePrivacy') {
-    const amount = review.querySelector('.totalLink')
-    if (!amount.dataset.value) amount.dataset.value = amount.innerHTML
-    const hide = amount.classList.toggle('hiddenAmount')
-    amount.innerHTML = hide ? '••••••' : amount.dataset.value
-    hit.setAttribute('aria-label', hide ? 'Show balance' : 'Hide balance')
-    hit.innerHTML = icon(hide ? 'conceal' : 'view', 18)
+    const phone = phoneView()
+    privacy(phone, !journey.private)
+    move(phone.querySelector('.totalLink'), [{ opacity: 0.2 }, { opacity: 1 }], 130)
     return
   }
   if (to === 'filter' || to === 'allMovers') {
+    journey.sheetOpener = hit
     overlayMenu(to)
     return
   }
-  if (to === 'closeMenu' || (hit.closest('.veil') && to === current)) {
-    hit.closest('.veil').remove()
+  if (to === 'closeMenu' || (hit.closest('.veil') && (to === current || current === 'share'))) {
+    closeSheet(hit.closest('.veil'))
     return
   }
 
@@ -768,18 +773,26 @@ document.addEventListener('click', (e) => {
     })
     return
   }
+  if (to === 'jar' && hit.matches('.totalLink') && focus >= 0 && current === 'jar') {
+    focus = -1
+    focusHolding(phoneView(), focus)
+    return
+  }
   if (index != null || to === 'resetFocus') {
     if (!hit.closest('.phone')) {
       location.href = 'index.html#focused'
       return
     }
     if (!['jar', 'focused', 'after', 'preview'].includes(current)) return
-    cancelAnimationFrame(frame)
+    if (journey.counting) {
+      interruptReplay()
+      paint('jar')
+    }
     focus = index == null || +index === focus ? -1 : +index
     const phone = hit.closest('.phone'),
       top = phone.querySelector('.scroll').scrollTop
-    if (proto || balance) {
-      paint(current)
+    if (balance) {
+      focusHolding(phone, focus)
       return
     }
     const next = document.createElement('div')
@@ -803,11 +816,7 @@ document.addEventListener('click', (e) => {
     return
   }
   if (proto) {
-    if (to === 'draw') draw()
-    else if (to === 'save' || to === 'buy') save()
-    else if (to === 'cycle') show({ jar: 'explore', explore: 'scan', scan: 'jar' }[current] || 'jar')
-    else if (['jar', 'explore', 'scan'].includes(to)) show(to)
-    else location.href = 'index.html#' + to
+    prototypeAction(to, hit)
   } else if (all.some((x) => x[0] === to)) {
     if (to === current) route()
     else location.hash = to

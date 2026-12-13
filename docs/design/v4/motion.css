@@ -1,0 +1,324 @@
+/* Press feedback uses existing neutral and financial action colors. */
+.balance button {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition:
+    background-color 100ms var(--ease),
+    transform 110ms var(--ease),
+    filter 110ms var(--ease);
+}
+.balance button:active:not(:disabled) {
+  transition-duration: 75ms;
+  transform: scale(0.98);
+}
+.balance .row,
+.balance .legendItem,
+.balance .owner {
+  border-radius: 14px;
+}
+.balance .row .logoTile,
+.balance .legendItem i,
+.balance .snap,
+.balance .tool:before {
+  transition:
+    transform 150ms var(--ease),
+    background 100ms;
+}
+.balance .row:active .logoTile,
+.balance .tool:active:before {
+  transform: scale(0.92);
+}
+.balance .quoteTile:active:not(:disabled) {
+  filter: brightness(1.28);
+  transform: scale(0.97);
+}
+.balance .allocation .arc.focusedArc {
+  stroke-width: 22;
+}
+.balance .legendItem.chosen i {
+  transform: scale(1.24);
+  border-radius: 50%;
+}
+.balance .legendItem.chosen strong,
+.balance .legendItem.chosen b {
+  text-decoration: none;
+}
+.balance .legendItem.chosen .grow strong {
+  font-weight: 730;
+}
+.balance .legendItem.chosen .grow small {
+  color: var(--ink);
+}
+.balance .gesture,
+.balance .tabs {
+  z-index: 1;
+}
+.balance .veil {
+  z-index: 4;
+}
+.balance .sheet .handle {
+  position: relative;
+  touch-action: none;
+  cursor: grab;
+}
+.balance .sheet .handle:before {
+  content: '';
+  position: absolute;
+  inset: -12px -64px -28px;
+}
+.balance .sheet .handle:active {
+  cursor: grabbing;
+}
+.balance .movingMark {
+  position: absolute;
+  pointer-events: none;
+  z-index: 3;
+}
+.balance .pay .seg:has(.slidingChoice) {
+  isolation: isolate;
+}
+.balance .pay .seg:has(.slidingChoice) button {
+  background: transparent;
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  mix-blend-mode: difference;
+}
+.slidingChoice {
+  position: absolute;
+  inset-block: 4px;
+  border-radius: 28px;
+  pointer-events: none;
+  background: var(--ink);
+}
+.balance .pay .seg button:active:not(:disabled) {
+  background-color: #303033;
+  color: white;
+}
+.balance .success {
+  position: relative;
+}
+.approvalArc {
+  position: absolute;
+  inset: -4px;
+  width: calc(100% + 8px);
+  height: calc(100% + 8px);
+  transform: rotate(-90deg);
+  color: var(--ink);
+}
+.balance .snap:active:not(:disabled) {
+  transform: scale(0.91);
+  background-color: #c4c4ca;
+}
+.balance .shutter button:not(.snap) {
+  border-radius: 15px;
+}
+.balance .quoteTip {
+  box-shadow: 0 4px 10px #0003;
+}
+.balance .tabs button {
+  transition:
+    transform 110ms var(--ease),
+    color 100ms var(--ease);
+}
+.balance .tabs .here {
+  background-color: transparent;
+}
+.balance .tabs button:active .here {
+  color: var(--bg);
+}
+.balance .portfolio .movers {
+  touch-action: pan-x pan-y;
+  overscroll-behavior-x: contain;
+}
+.motion .paper {
+  padding-top: 18px;
+  max-width: 495px;
+}
+.motion .paper h1 {
+  font-size: 40px;
+  letter-spacing: -1.7px;
+  line-height: 1.25;
+}
+.motion .paper .lead {
+  font-size: 17px;
+  line-height: 1.5;
+}
+.scenes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  background: var(--bg);
+  padding: 5px;
+  border-radius: 18px;
+  margin-top: 28px;
+}
+.scene {
+  font-size: 14px;
+  min-height: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  font-weight: 520;
+  border-radius: 14px;
+  color: #b6b6bd;
+}
+.scene[aria-pressed='true'] {
+  background: var(--high);
+  color: var(--ink);
+}
+.scene:hover,
+.scene:focus-visible {
+  color: var(--ink);
+}
+.motion .paper #motionStatus {
+  font-size: 15px;
+  color: var(--ink);
+  min-height: 3.3em;
+  margin: 18px 0;
+}
+.motion .controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.motion .docbtn {
+  font-size: 14px;
+  min-height: 46px;
+}
+.preferences {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+.motion .preferences label {
+  min-height: 44px;
+  margin: 0;
+  color: var(--sub);
+  cursor: pointer;
+  font-size: 14px;
+}
+.motion .preferences input {
+  appearance: none;
+  position: relative;
+  height: 22px;
+  width: 36px;
+  border-radius: 14px;
+  padding: 0;
+  background: #45454b;
+  cursor: pointer;
+}
+.motion .preferences input:before {
+  content: '';
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--ink);
+  transition: transform 0.16s var(--ease);
+}
+.motion .preferences input:checked {
+  background: var(--ink);
+}
+.motion .preferences input:checked:before {
+  transform: translateX(14px);
+  background: var(--bg);
+}
+.timings {
+  margin: 22px 0;
+}
+.timings summary {
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--sub);
+  padding: 12px 0;
+}
+.timings summary:hover {
+  color: var(--ink);
+}
+.timings li {
+  font-size: 14px;
+}
+@media (max-width: 900px) {
+  .motion {
+    padding-top: 12px;
+    gap: 8px;
+  }
+  .motion .holder {
+    zoom: min(0.91, calc((100vw - 34px) / 390px), calc((100svh - 135px) / 844px));
+  }
+  .motion .paper {
+    padding-top: 6px;
+  }
+  .motion .paper h1 {
+    font-size: 28px;
+  }
+  .motion .scenes {
+    margin-top: 12px;
+  }
+  .motion .docbtn {
+    padding: 0 10px;
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .balance button:active:not(:disabled),
+  .balance .row:active .logoTile,
+  .balance .tool:active:before,
+  .balance .quoteTile:active:not(:disabled),
+  .balance .snap:active:not(:disabled) {
+    transform: none;
+  }
+}
+.reduced .balance button:active:not(:disabled),
+.reduced .balance .row:active .logoTile,
+.reduced .balance .tool:active:before,
+.reduced .balance .quoteTile:active:not(:disabled),
+.reduced .balance .snap:active:not(:disabled) {
+  transform: none;
+}
+
+.balance .movers {
+  user-select: none;
+}
+.balance .movers.dragging {
+  scroll-snap-type: none;
+}
+.balance .movers.dragging * {
+  cursor: grabbing;
+}
+.balance .switch {
+  transition: background-color 150ms var(--ease);
+}
+.balance .switch:before {
+  transition:
+    transform 160ms var(--ease),
+    background-color 120ms;
+}
+.balance .switch.on:before {
+  margin: 0;
+  transform: translateX(18px);
+}
+.balance .tabs.inTransit button {
+  color: white;
+  mix-blend-mode: difference;
+}
+.balance .tabs.inTransit .tabSpot {
+  background: #fff;
+}
+.balance .tabs.inTransit svg {
+  transition: none;
+}
+.balance .allocation .legendItem.chosen b {
+  font-weight: 680;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.balance .phoneHint {
+  color: var(--sub);
+}
