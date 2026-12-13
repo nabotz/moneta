@@ -31,7 +31,7 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] Repo privacy policy synced with the [website policy source](../apps/website/legal/privacy.html) (Codex, submission session)
 - [~] dApp Store banner, 1200 × 600, proposed for owner approval (Codex)
 - [~] dApp Store listing copy finalized: short and long description, What's New, category (Codex)
-- [~] Superteam answers finalized for the current build (Codex)
+- [x] [Superteam answers](release/superteam-submission.md) finalized for the current build (Codex)
 - [~] Demo video script, shot list and recording setup finalized (Codex)
 - [~] README CoinGecko and Solana Mobile sections checked, dApp Store readiness section added (Codex)
 - [~] Cloudflare Pages deploy prepared for the website, not published (Codex)
