@@ -133,3 +133,4 @@
 | 14 Dec | Keep the floating bar neutral in [Balance](design/v4/floating-tabs.png). Use charcoal #2b2b30 and a white active disc with an ink icon. Keep peacock for the widget and brand surfaces. | Owner flagged the isolated green bar. Codex chose the existing neutral selection color. |
 | 14 Dec | Implement the approved [v4 Balance](design/v4/index.html) in Explore, Jar and Buy review with bundled Geist. Keep the native tabs in this lane. The floating bar has a separate implementation lane. | Owner approval relayed by Claude, coordinator. |
 | 14 Dec | Give mobile market requests a 15-second deadline. Offer Retry when Buy cannot load a current quote and require a fresh quote before signing. Keep Scan at 20 seconds and retain the SKR freshness rules. | owner approved, relayed by Claude |
+| 13 Dec | Default the launcher widget to a 2×2 square and show prices when it is stretched wide. | decided by owner, relayed by Claude |

@@ -1,11 +1,84 @@
 <resources>
   <string name="moneta_widget_label">Moneta Jar</string>
-  <string name="moneta_widget_description">Your weekly save and this week’s moves</string>
-  <string name="moneta_widget_open">Open Jar to plan your weekly save</string>
+  <string name="moneta_widget_description">Your weekly save. Stretch it wide to see prices.</string>
+  <string name="moneta_widget_open_action">Open Jar</string>
+  <string name="moneta_widget_empty">Plan your weekly save</string>
+  <string name="moneta_widget_stale">Prices may be out of date</string>
+  <string name="moneta_widget_preview_day">Weekly save on Wednesday</string>
+  <string name="moneta_widget_preview_amount">$5.25</string>
+  <string name="moneta_widget_preview_company">into Apple stock</string>
+  <string name="moneta_widget_preview_action">Save now</string>
   <dimen name="moneta_widget_radius">22dp</dimen>
   <color name="moneta_widget_surface">#10282C</color>
   <color name="moneta_widget_text">#F4F5F5</color>
   <color name="moneta_widget_secondary">#B0C1BF</color>
   <color name="moneta_widget_action_fill">#E9B44C</color>
   <color name="moneta_widget_action_text">#0A0A0B</color>
+
+  <style name="WidgetSurface">
+    <item name="android:layout_width">match_parent</item>
+    <item name="android:layout_height">match_parent</item>
+    <item name="android:background">@drawable/moneta_widget_background</item>
+    <item name="android:clipToOutline">true</item>
+    <item name="android:padding">16dp</item>
+  </style>
+  <style name="WidgetText">
+    <item name="android:layout_width">match_parent</item>
+    <item name="android:layout_height">wrap_content</item>
+    <item name="android:gravity">start|center_vertical</item>
+    <item name="android:includeFontPadding">false</item>
+    <item name="android:ellipsize">end</item>
+    <item name="android:maxLines">2</item>
+    <item name="android:autoSizeTextType">uniform</item>
+    <item name="android:autoSizeMinTextSize">8dp</item>
+    <item name="android:autoSizeStepGranularity">0.5dp</item>
+    <item name="android:textColor">@color/moneta_widget_text</item>
+  </style>
+  <style name="WidgetText.Caption">
+    <item name="android:autoSizeMaxTextSize">12sp</item>
+    <item name="android:textSize">12sp</item>
+    <item name="android:textColor">@color/moneta_widget_secondary</item>
+  </style>
+  <style name="WidgetText.Amount">
+    <item name="android:autoSizeMaxTextSize">44sp</item>
+    <item name="android:textSize">44sp</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+    <item name="android:fontFeatureSettings">tnum</item>
+    <item name="android:maxLines">1</item>
+  </style>
+  <style name="WidgetText.Company">
+    <item name="android:autoSizeMaxTextSize">14sp</item>
+    <item name="android:textSize">14sp</item>
+  </style>
+  <style name="WidgetText.Status">
+    <item name="android:autoSizeMaxTextSize">20sp</item>
+    <item name="android:textSize">20sp</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+    <item name="android:maxLines">3</item>
+  </style>
+  <style name="WidgetText.Credit">
+    <item name="android:layout_height">24dp</item>
+    <item name="android:autoSizeMaxTextSize">10sp</item>
+    <item name="android:textSize">10sp</item>
+    <item name="android:fontFeatureSettings">tnum</item>
+    <item name="android:maxLines">1</item>
+    <item name="android:textColor">@color/moneta_widget_secondary</item>
+  </style>
+  <style name="WidgetText.Action">
+    <item name="android:layout_width">match_parent</item>
+    <item name="android:layout_height">48dp</item>
+    <item name="android:minHeight">48dp</item>
+    <item name="android:minWidth">48dp</item>
+    <item name="android:background">@drawable/moneta_widget_pill</item>
+    <item name="android:backgroundTint">@null</item>
+    <item name="android:stateListAnimator">@null</item>
+    <item name="android:gravity">center</item>
+    <item name="android:padding">6dp</item>
+    <item name="android:fontFamily">sans-serif-medium</item>
+    <item name="android:letterSpacing">0</item>
+    <item name="android:textAllCaps">false</item>
+    <item name="android:autoSizeMaxTextSize">14sp</item>
+    <item name="android:textSize">14sp</item>
+    <item name="android:textColor">@color/moneta_widget_action_text</item>
+  </style>
 </resources>

@@ -8,6 +8,12 @@ import { widgetSaveLink } from './widget-save-link'
 const WIDGET_ATTRIBUTION_LABEL = 'Source: CoinGecko'
 const OPEN_JAR_COPY = 'Open Jar to plan your weekly save'
 
+/**
+ * Native layouts read `state` to pick one compact shape. `save` is the only state with an amount,
+ * a company and a Save now action; every other state is one line of status and one action.
+ */
+export type WidgetState = 'save' | 'done' | 'empty' | 'not-connected' | 'stale' | 'unavailable'
+
 const module = requireOptionalNativeModule<{
   hasWidget(): boolean
   setSnapshot(encoded: string | null): Promise<void>
@@ -24,7 +30,7 @@ function weeklySaveLabel(day: string, today: number, inReview: boolean) {
   return `Weekly save on ${day}`
 }
 
-export async function renderMonetaWidget(payload?: LauncherWidgetPayload, now = new Date()) {
+export async function renderMonetaWidget(payload?: LauncherWidgetPayload, now = new Date(), connected = true) {
   if (!module) return
   if (!payload || (!payload.columns.length && !payload.updatedAt && payload.kind === 'movers')) {
     await module.setSnapshot(null)
@@ -32,42 +38,54 @@ export async function renderMonetaWidget(payload?: LauncherWidgetPayload, now = 
   }
   const next = payload.kind === 'jar' ? payload.nextSave : null
   const amount = next?.status === 'ready' && next.amountCents && next.name ? formatCents(next.amountCents) : null
+  const company =
+    amount && next?.name ? `into ${next.name}${payload.saveDetails?.assetType === 'stock' ? ' stock' : ''}` : null
   const caption =
     payload.kind === 'movers'
-      ? 'No Jar yet'
+      ? ''
       : next
         ? amount
           ? weeklySaveLabel(next.day, now.getDay(), payload.saveDetails?.inReview === true)
           : `Weekly save on ${next.day}`
         : 'Your Jar'
+  const state: WidgetState = !connected
+    ? 'not-connected'
+    : amount && company
+      ? 'save'
+      : payload.kind === 'movers'
+        ? 'empty'
+        : next?.status === 'done'
+          ? 'done'
+          : payload.stale
+            ? 'stale'
+            : 'unavailable'
   const title =
-    payload.kind === 'movers'
-      ? 'Moving this week'
-      : next?.status === 'done'
+    state === 'save'
+      ? amount!
+      : state === 'done'
         ? 'Saved this week'
-        : (amount ?? OPEN_JAR_COPY)
-  const subtitle =
-    amount && next?.name ? `into ${next.name}${payload.saveDetails?.assetType === 'stock' ? ' stock' : ''}` : undefined
+        : state === 'empty'
+          ? 'Moving this week'
+          : state === 'not-connected'
+            ? 'Open Moneta to connect a wallet'
+            : state === 'stale'
+              ? 'Prices may be out of date'
+              : OPEN_JAR_COPY
   const action =
-    payload.kind === 'movers'
-      ? { label: 'Start a Jar', description: 'Start a Jar', url: MONETA_JAR_LINK }
-      : next?.canReview && amount && subtitle
-        ? {
-            label: 'Save now',
-            description: `Save ${amount} ${subtitle} now`,
-            url: widgetSaveLink(payload.mode),
-          }
-        : null
+    state === 'save'
+      ? { label: 'Save now', url: widgetSaveLink(payload.kind === 'jar' ? payload.mode : 'demo') }
+      : state === 'empty'
+        ? { label: 'Start a Jar', url: MONETA_JAR_LINK }
+        : state === 'not-connected'
+          ? { label: 'Connect wallet', url: MONETA_JAR_LINK }
+          : { label: 'Open Jar', url: MONETA_JAR_LINK }
   await module.setSnapshot(
     JSON.stringify({
+      state,
       caption,
       title,
-      subtitle,
+      subtitle: state === 'save' ? company : null,
       action,
-      description:
-        title === OPEN_JAR_COPY
-          ? `${caption}. ${title}.`
-          : `${caption}. ${[title, subtitle].filter(Boolean).join(' ')}. Open Jar.`,
       updatedAt: payload.updatedAt ? Date.parse(payload.updatedAt) : null,
       attributionLabel: WIDGET_ATTRIBUTION_LABEL,
       stale: payload.stale,

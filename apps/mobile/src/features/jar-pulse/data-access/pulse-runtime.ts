@@ -29,6 +29,7 @@ const storage = createMMKV({ id: 'moneta-pulse' })
 
 export type PulseContext = {
   scopeKey: string
+  connected?: boolean
   mode?: JarPulseMode
   settings?: PriceAlertSettings
   watched: { assetId: string; name: string }[]
@@ -98,7 +99,7 @@ export function publishPulseContext(input: PulseContext) {
       }
     }
     storage.set('context', JSON.stringify(input))
-    await renderMonetaWidget(input.widget)
+    await renderMonetaWidget(input.widget, new Date(), input.connected !== false)
     await updateWeeklyReminder(
       input,
       input.widget.columns.find(({ assetId }) => assetId === input.weekly?.assetId),
@@ -189,7 +190,7 @@ export function refreshJarPulse() {
         refreshed = expireWidgetSave(refreshed, context.saveWeek, new Date())
         const updatedContext: PulseContext = { ...context, widget: refreshed }
         storage.set('context', JSON.stringify(updatedContext))
-        await renderMonetaWidget(refreshed)
+        await renderMonetaWidget(refreshed, new Date(), context.connected !== false)
         await updateWeeklyReminder(updatedContext, reminderQuote)
       }
     }

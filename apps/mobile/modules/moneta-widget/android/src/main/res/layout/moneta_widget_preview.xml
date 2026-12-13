@@ -1,23 +1,32 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-  android:layout_width="match_parent"
-  android:layout_height="match_parent"
-  android:background="@drawable/moneta_widget_background"
-  android:orientation="vertical"
-  android:gravity="center_vertical"
-  android:paddingHorizontal="15dp"
-  android:paddingVertical="12dp">
-  <TextView
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:fontFamily="sans-serif-medium"
-    android:text="@string/moneta_widget_label"
-    android:textColor="@color/moneta_widget_text"
-    android:textSize="25sp" />
-  <TextView
+  android:id="@android:id/background"
+  style="@style/WidgetSurface"
+  android:orientation="vertical">
+  <LinearLayout
+    android:id="@+id/moneta_header"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:layout_marginTop="10dp"
-    android:text="@string/moneta_widget_description"
-    android:textColor="@color/moneta_widget_secondary"
-    android:textSize="12sp" />
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:importantForAccessibility="noHideDescendants"
+    android:orientation="vertical">
+    <TextView
+      style="@style/WidgetText.Caption"
+      android:importantForAccessibility="no"
+      android:text="@string/moneta_widget_preview_day" />
+    <TextView
+      style="@style/WidgetText.Amount"
+      android:layout_height="0dp"
+      android:layout_weight="1"
+      android:importantForAccessibility="no"
+      android:text="@string/moneta_widget_preview_amount" />
+    <TextView
+      style="@style/WidgetText.Company"
+      android:importantForAccessibility="no"
+      android:text="@string/moneta_widget_preview_company" />
+  </LinearLayout>
+  <Button
+    android:id="@+id/moneta_action"
+    style="@style/WidgetText.Action"
+    android:layout_marginTop="8dp"
+    android:text="@string/moneta_widget_preview_action" />
 </LinearLayout>
