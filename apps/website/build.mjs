@@ -67,8 +67,18 @@ const landing = render(await read('static/index.html'), {
 await writeFile(`${output}/index.html`, landing);
 
 const policies = {
-  terms: { title: 'Terms of Service', description: 'Terms for using Moneta and trading tokenized assets on Solana.' },
-  privacy: { title: 'Privacy Policy', description: 'How Moneta handles photos, wallet addresses and the data you share.' },
+  terms: {
+    title: 'Terms of Service',
+    description: 'Terms for using Moneta and trading tokenized assets on Solana.',
+    updatedDate: '2026-12-12',
+    updatedLabel: '12 December 2026',
+  },
+  privacy: {
+    title: 'Privacy Policy',
+    description: 'How Moneta handles photos, wallet addresses and the data you share.',
+    updatedDate: '2026-12-13',
+    updatedLabel: '13 December 2026',
+  },
 };
 const legalTemplate = await read('legal/page.html');
 

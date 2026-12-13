@@ -21,7 +21,8 @@
 
 <section aria-labelledby="server">
   <h2 id="server">Server requests and retention</h2>
-  <p>The Moneta API runs on Cloudflare Workers. It receives request paths and queries, which may contain an asset ID or public wallet address, and a random install identifier and IP address for rate limiting and abuse protection. It receives the prepared photo only for a live scan.</p>
+  <p>The Moneta API runs on Cloudflare Workers. It receives request paths and queries, which may contain an asset ID or public wallet address, and a random install identifier and IP address for rate limiting and abuse protection. It receives the prepared photo for a live scan, including a live request for the bundled photo. Opening a saved result does not send another photo.</p>
+  <p>The app loads available company logos through the Moneta API. The server caches and retrieves image files from CoinGecko's image service. Logo requests do not send photos or wallet addresses to CoinGecko.</p>
   <p>Workers Logs are enabled. A failed scan records details such as provider, failure category and HTTP status. That error record does not contain your photo, prompt or wallet address. Cloudflare may retain request metadata under its own observability policies.</p>
   <p>We cache market data and wallet results. Wallet data remains fresh for 30 seconds and the weekly recap for one hour. Stale cache entries may be available for up to seven days during upstream errors. Rate-limit counters expire after their configured windows.</p>
 </section>
@@ -29,7 +30,8 @@
 <section aria-labelledby="device">
   <h2 id="device">Data on your device</h2>
   <p>The app stores your random install identifier, wallet connection authorization, Jar plan and local reminder settings, receipts and signatures, and your network and appearance preferences. Moneta does not ask for a seed phrase or offer an email sign-in.</p>
-  <p>Android delivers reminders locally. On builds that support price alerts or the Jar widget, a background task can request market quotes from the Moneta API. Alert preferences and notification scheduling stay on your device.</p>
+  <p>Android delivers weekly reminders and Price moves alerts locally, without a push service. The app stores alert preferences, recent price observations and delivery history on your device. If you add the Jar widget, Android displays a local snapshot with information about your Jar and its assets.</p>
+  <p>To refresh the widget, price alerts or priced weekly reminders, a background task can request market quotes from the Moneta API. Those requests send asset IDs and the selected currency with the app's usual install identifier. They do not send your wallet address or alert settings. Android decides when the background task runs.</p>
 </section>
 
 <section aria-labelledby="choices">
