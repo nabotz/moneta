@@ -9,7 +9,7 @@
  *
  * TTLs come straight from the T2 spec (see `TTL` below).
  */
-import { isPermanentUpstreamError } from './errors';
+import { isPermanentUpstreamError, isUpstreamAuthError } from './errors';
 
 export const TTL = {
   /** Prices / quotes. */
@@ -89,9 +89,21 @@ export class EdgeCache implements CacheStore {
     return `${this.origin}/${encodeURIComponent(key)}`;
   }
 
+  async matchResponse(key: string): Promise<Response | undefined> {
+    return this.cache.match(this.url(key)).catch(() => undefined);
+  }
+
+  async putResponse(key: string, response: Response): Promise<void> {
+    try {
+      await this.cache.put(this.url(key), response);
+    } catch {
+      console.warn('The edge cache could not store an entry.');
+    }
+  }
+
   async read<T>(key: string): Promise<CacheRead<T> | undefined> {
     try {
-      const hit = await this.cache.match(this.url(key));
+      const hit = await this.matchResponse(key);
       if (!hit) return undefined;
       const entry = (await hit.json()) as CacheEntry<T>;
       if (typeof entry?.storedAt !== 'number' || typeof entry?.ttlSeconds !== 'number') return undefined;
@@ -111,11 +123,7 @@ export class EdgeCache implements CacheStore {
         'cache-control': `public, max-age=${retentionSeconds}`,
       },
     });
-    try {
-      await this.cache.put(this.url(key), response);
-    } catch {
-      console.warn('The edge cache could not store an entry.');
-    }
+    await this.putResponse(key, response);
   }
 }
 
@@ -151,15 +159,19 @@ export async function swr<T>(
 ): Promise<SwrResult<T>> {
   const cached = await store.read<T>(key);
   if (cached?.fresh) return { value: cached.value, stale: false, ageSeconds: cached.ageSeconds };
+  const readAt = Date.now();
 
   try {
     const value = await fetcher();
     if (shouldCache()) await store.write(key, value, ttlSeconds);
     return { value, stale: false, ageSeconds: 0 };
   } catch (error) {
-    if (cached && !isPermanentUpstreamError(error)) {
-      tracker?.mark();
-      return { value: cached.value, stale: true, ageSeconds: cached.ageSeconds };
+    if (cached && (!isPermanentUpstreamError(error) || (tracker?.allowAuthFallback && isUpstreamAuthError(error)))) {
+      const ageSeconds = cached.ageSeconds + (Date.now() - readAt) / 1000;
+      if (ageSeconds <= STALE_MAX_SECONDS) {
+        tracker?.mark(ageSeconds);
+        return { value: cached.value, stale: true, ageSeconds };
+      }
     }
     throw error;
   }
@@ -177,13 +189,20 @@ export function cacheKey(...parts: Array<string | number>): string {
  * `swr()` cannot know which response it feeds, so it cannot set this itself; callers do.
  */
 export class StaleTracker {
-  private stale = false;
+  /** Display routes can opt in to serving old market data on provider 401/403. */
+  allowAuthFallback = false;
+  private oldestStoredAt?: number;
 
-  mark(): void {
-    this.stale = true;
+  mark(ageSeconds: number): void {
+    const storedAt = Date.now() - ageSeconds * 1000;
+    this.oldestStoredAt = Math.min(this.oldestStoredAt ?? storedAt, storedAt);
   }
 
   get isStale(): boolean {
-    return this.stale;
+    return this.oldestStoredAt !== undefined;
+  }
+
+  get oldestStaleAgeSeconds(): number {
+    return this.oldestStoredAt === undefined ? 0 : (Date.now() - this.oldestStoredAt) / 1000;
   }
 }

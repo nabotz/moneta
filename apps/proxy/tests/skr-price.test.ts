@@ -48,9 +48,9 @@ describe('GET /prices/skr', () => {
     expect(calls).toHaveLength(2);
   });
 
-  it('rechecks source age during the cache window and does not serve the expired quote on failure', async () => {
+  it.each([401, 403, 429])('rechecks source age and fails closed on upstream HTTP %i', async (status) => {
     const { request, calls } = setup(() =>
-      Date.now() === START ? quoteAt(START - 119_000) : new Response(null, { status: 429 }),
+      Date.now() === START ? quoteAt(START - 119_000) : new Response(null, { status }),
     );
     expect((await request()).status).toBe(200);
     vi.mocked(Date.now).mockReturnValue(START + 1_001);

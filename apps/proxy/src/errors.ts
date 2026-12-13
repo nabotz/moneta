@@ -44,6 +44,10 @@ export function isPermanentUpstreamError(error: unknown): boolean {
   return error.status >= 400 && error.status < 500 && error.status !== 429;
 }
 
+export function isUpstreamAuthError(error: unknown): boolean {
+  return error instanceof UpstreamError && (error.status === 401 || error.status === 403);
+}
+
 export function errorBody(code: ApiErrorCode, message: string, retryable: boolean): ApiError {
   return { error: { code, message, retryable } };
 }
