@@ -113,3 +113,17 @@ At 200%, **Apple on Wednesday** wrapped to two lines. The full **Save now** labe
 The save amount remains the first element at 25% image scale. The widget uses one peacock surface, one gold action accent, zero gradients and zero divider lines. Secondary text measures 8.24:1. The down and up colors measure 5.56:1 and 8.22:1, and the action label measures 10.46:1.
 
 `npm test -- apps/mobile` passed 249 tests across 25 files. The full suite passed 433 tests across 38 files. Mobile typecheck, Expo lint, Android x86_64 debug assembly, Android resource XML parsing and Git whitespace checks passed. Added dependencies total zero.
+
+## Weekly save wording
+
+13 December 2026 WIB. The Demo fixture shows **Weekly save on Wednesday**, **$5.25**, and **into Apple stock**. The accessibility tree identifies the summary as “Weekly save on Wednesday. $5.25 into Apple stock. Open Jar.” and the action as “Save $5.25 into Apple stock now.” With no snapshot, the Android fallback title and accessibility label both read **Open Jar to plan your weekly save**.
+
+| Full-width launcher fixture | Android text | Evidence                                       |
+| --------------------------- | ------------ | ---------------------------------------------- |
+| Two quotes                  | 100%         | [Capture](31-weekly-save-full-width-100.png)   |
+| Two quotes                  | 200%         | [Capture](32-weekly-save-full-width-200.png)   |
+| Three quotes                | 200%         | [Capture](33-weekly-save-three-quotes-200.png) |
+
+The Android API 36 emulator showed the full schedule, amount, investment, action, quote row and credit. At 200%, the schedule used two lines and the amount remained the largest element. The action retained its 126 px height at 420 dpi. The 25% preview kept the amount and gold action visually distinct. The widget uses one surface and zero gradients or divider lines.
+
+Unit coverage includes the scheduled weekday, **Weekly save today** on the plan day, **Weekly save is ready** from the following day or during an existing review, and the investment name for ETFs and baskets. Mobile tests passed 257 cases across 25 files, and the full suite passed 441 cases across 38 files. Mobile typecheck, Expo lint and Android x86_64 debug assembly passed. Added dependencies total zero.

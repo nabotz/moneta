@@ -49,22 +49,23 @@ class MonetaWidgetProvider : AppWidgetProvider() {
       val view = RemoteViews(context.packageName, R.layout.moneta_widget)
       val encoded = context.getSharedPreferences(STORE, Context.MODE_PRIVATE).getString(SNAPSHOT, null)
       val data = encoded?.let { runCatching { JSONObject(it) }.getOrNull() }
+      val openJar = context.getString(R.string.moneta_widget_open)
       // Launcher can reapply the new RemoteViews to its existing inflated layout.
       view.setViewVisibility(R.id.moneta_caption, View.GONE)
       view.setViewVisibility(R.id.moneta_subtitle, View.GONE)
       view.setViewVisibility(R.id.moneta_action, View.GONE)
       view.setViewVisibility(R.id.moneta_market, View.GONE)
       view.removeAllViews(R.id.moneta_columns)
-      view.setTextViewText(R.id.moneta_title, context.getString(R.string.moneta_widget_open))
+      view.setTextViewText(R.id.moneta_title, openJar)
       view.setTextViewTextSize(R.id.moneta_title, TypedValue.COMPLEX_UNIT_SP, STATUS_SIZE_SP)
       view.setOnClickPendingIntent(R.id.moneta_header, open(context, JAR))
-      view.setContentDescription(R.id.moneta_header, "Open Moneta to load prices. Open Jar")
+      view.setContentDescription(R.id.moneta_header, openJar)
       if (data == null) return view
 
       view.setTextViewText(R.id.moneta_caption, data.optString("caption"))
-      view.setTextViewText(R.id.moneta_title, data.optString("title"))
+      view.setTextViewText(R.id.moneta_title, data.optString("title").ifBlank { openJar })
       view.setViewVisibility(R.id.moneta_caption, View.VISIBLE)
-      view.setContentDescription(R.id.moneta_header, data.optString("description"))
+      view.setContentDescription(R.id.moneta_header, data.optString("description").ifBlank { openJar })
       val subtitle = data.optString("subtitle")
       if (subtitle.isNotBlank()) {
         view.setViewVisibility(R.id.moneta_subtitle, View.VISIBLE)

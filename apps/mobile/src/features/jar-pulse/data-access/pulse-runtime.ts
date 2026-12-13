@@ -19,7 +19,7 @@ import {
   isFreshPulseQuote,
 } from '../util/price-alert-rules'
 import { weeklyPriceCopy } from '../util/weekly-price'
-import { expireWidgetSave } from '../util/widget-payload'
+import { expireWidgetSave, type LauncherWidgetPayload } from '../util/widget-payload'
 import { priceMovesPermission, registerPriceNotificationActions, sendPriceMove } from './price-notifications'
 import { withPulseTimeout } from './pulse-timeout'
 import { hasMonetaWidget, renderMonetaWidget } from './widget-native'
@@ -32,7 +32,7 @@ export type PulseContext = {
   mode?: JarPulseMode
   settings?: PriceAlertSettings
   watched: { assetId: string; name: string }[]
-  widget: WidgetPayload
+  widget: LauncherWidgetPayload
   saveWeek?: string
   weekly?: { weekday: number; assetId?: string }
 }
@@ -118,9 +118,13 @@ export function refreshJarPulse() {
     if (!hasMonetaWidget() && !context.settings?.enabled && !context.weekly) return
     const checked = WidgetPayload.safeParse(context.widget)
     if (!checked.success) return
-    const widget = expireWidgetSave(checked.data, context.saveWeek, new Date())
+    const widget = expireWidgetSave(
+      { ...checked.data, saveDetails: context.widget.saveDetails },
+      context.saveWeek,
+      new Date(),
+    )
     const ids = [...new Set([...widget.columns, ...context.watched].map(({ assetId }) => assetId))].sort()
-    let refreshed: WidgetPayload = { ...widget, stale: true }
+    let refreshed: LauncherWidgetPayload = { ...widget, stale: true }
     let reminderQuote: PulseQuote | undefined
     try {
       if (!ids.length) return

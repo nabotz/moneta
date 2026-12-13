@@ -42,6 +42,32 @@ it('displays the scheduled Jar save and preserves target order by size', () => {
     nextSave: { amountCents: 525, name: 'Apple', canReview: true },
   })
   expect(widget.columns.map(({ assetId }) => assetId)).toEqual(['apple', 'nvidia'])
+  expect(widget.saveDetails).toEqual({ assetType: 'stock', inReview: false })
+})
+
+it('takes the investment type and review state from the planned save', () => {
+  const assetId = 'invesco-qqq-etf'
+  const widget = buildWidgetPayload({
+    items,
+    now,
+    stale: false,
+    plan: {
+      mode: 'demo',
+      targets: [{ assetId, weightBps: 10000 }],
+      nextSave: {
+        status: 'review',
+        assetId,
+        amountCents: 525,
+        availableCents: 525,
+        week: '2026-12-13',
+        nextDate: now,
+      },
+    },
+  })
+  expect(widget).toMatchObject({
+    nextSave: { name: 'Invesco QQQ ETF', canReview: true },
+    saveDetails: { assetType: 'etf', inReview: true },
+  })
 })
 
 it('distinguishes a confirmed save and leaves fresh columns fresh when another target has no quote', () => {

@@ -1,7 +1,7 @@
 <resources>
   <string name="moneta_widget_label">Moneta Jar</string>
-  <string name="moneta_widget_description">Your next save and this week’s moves</string>
-  <string name="moneta_widget_open">Open Moneta to load prices</string>
+  <string name="moneta_widget_description">Your weekly save and this week’s moves</string>
+  <string name="moneta_widget_open">Open Jar to plan your weekly save</string>
   <dimen name="moneta_widget_radius">22dp</dimen>
   <color name="moneta_widget_surface">#10282C</color>
   <color name="moneta_widget_text">#F4F5F5</color>

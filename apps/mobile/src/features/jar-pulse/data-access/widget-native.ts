@@ -1,10 +1,12 @@
-import { MONETA_JAR_LINK, type WidgetPayload } from '@moneta/shared'
+import { MONETA_JAR_LINK } from '@moneta/shared'
 import { requireOptionalNativeModule } from 'expo'
 import { formatMoney, formatSignedWeekChange } from '../../explore/util/format'
-import { formatCents } from '../../jar/ui/jar-ui-format'
+import { formatCents, WEEKDAY_LABELS } from '../../jar/ui/jar-ui-format'
+import type { LauncherWidgetPayload } from '../util/widget-payload'
 import { widgetSaveLink } from './widget-save-link'
 
 const WIDGET_ATTRIBUTION_LABEL = 'Source: CoinGecko'
+const OPEN_JAR_COPY = 'Open Jar to plan your weekly save'
 
 const module = requireOptionalNativeModule<{
   hasWidget(): boolean
@@ -15,7 +17,14 @@ const module = requireOptionalNativeModule<{
 export const hasMonetaWidget = () => module?.hasWidget() ?? false
 export const deferWeeklyFallback = module?.deferWeeklyFallback?.bind(module)
 
-export async function renderMonetaWidget(payload?: WidgetPayload) {
+function weeklySaveLabel(day: string, today: number, inReview: boolean) {
+  const weekday = WEEKDAY_LABELS.findIndex((label) => label === day)
+  if (inReview || (weekday >= 0 && weekday < today)) return 'Weekly save is ready'
+  if (weekday === today) return 'Weekly save today'
+  return `Weekly save on ${day}`
+}
+
+export async function renderMonetaWidget(payload?: LauncherWidgetPayload, now = new Date()) {
   if (!module) return
   if (!payload || (!payload.columns.length && !payload.updatedAt && payload.kind === 'movers')) {
     await module.setSnapshot(null)
@@ -26,25 +35,26 @@ export async function renderMonetaWidget(payload?: WidgetPayload) {
   const caption =
     payload.kind === 'movers'
       ? 'No Jar yet'
-      : amount
-        ? 'Next save'
-        : next?.day
-          ? `Next save on ${next.day}`
-          : 'Your Jar'
+      : next
+        ? amount
+          ? weeklySaveLabel(next.day, now.getDay(), payload.saveDetails?.inReview === true)
+          : `Weekly save on ${next.day}`
+        : 'Your Jar'
   const title =
     payload.kind === 'movers'
       ? 'Moving this week'
       : next?.status === 'done'
         ? 'Saved this week'
-        : (amount ?? 'Open Jar to plan your save')
-  const subtitle = amount && next?.name ? `${next.name} on ${next.day}` : undefined
+        : (amount ?? OPEN_JAR_COPY)
+  const subtitle =
+    amount && next?.name ? `into ${next.name}${payload.saveDetails?.assetType === 'stock' ? ' stock' : ''}` : undefined
   const action =
     payload.kind === 'movers'
       ? { label: 'Start a Jar', description: 'Start a Jar', url: MONETA_JAR_LINK }
-      : next?.canReview && amount
+      : next?.canReview && amount && subtitle
         ? {
             label: 'Save now',
-            description: `Save ${amount} of ${next.name} now`,
+            description: `Save ${amount} ${subtitle} now`,
             url: widgetSaveLink(payload.mode),
           }
         : null
@@ -54,7 +64,10 @@ export async function renderMonetaWidget(payload?: WidgetPayload) {
       title,
       subtitle,
       action,
-      description: `${[caption, title, subtitle].filter(Boolean).join(', ')}. Open Jar`,
+      description:
+        title === OPEN_JAR_COPY
+          ? `${caption}. ${title}.`
+          : `${caption}. ${[title, subtitle].filter(Boolean).join(' ')}. Open Jar.`,
       updatedAt: payload.updatedAt ? Date.parse(payload.updatedAt) : null,
       attributionLabel: WIDGET_ATTRIBUTION_LABEL,
       stale: payload.stale,

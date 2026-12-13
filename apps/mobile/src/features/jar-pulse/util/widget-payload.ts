@@ -1,4 +1,5 @@
 import {
+  type AssetType,
   type CatalogItem,
   type JarPulseMode,
   type PulseQuote,
@@ -14,7 +15,15 @@ import { isFreshPulseQuote } from './price-alert-rules'
 
 type WidgetPlan = { mode: JarPulseMode; nextSave: JarNextSave; targets: readonly JarTarget[] }
 
-export function expireWidgetSave(widget: WidgetPayload, week: string | undefined, now: Date): WidgetPayload {
+export type LauncherWidgetPayload = WidgetPayload & {
+  saveDetails?: { assetType: AssetType; inReview: boolean }
+}
+
+export function expireWidgetSave(
+  widget: LauncherWidgetPayload,
+  week: string | undefined,
+  now: Date,
+): LauncherWidgetPayload {
   if (widget.kind !== 'jar' || !widget.nextSave || week === localWeekKey(now)) return widget
   return {
     ...widget,
@@ -53,7 +62,7 @@ export function buildWidgetPayload({
   previous?: WidgetPayload
   stale: boolean
   now: Date
-}): WidgetPayload {
+}): LauncherWidgetPayload {
   const byId = new Map(items.map((item) => [item.id, item]))
   const quotes = new Map(pulse?.map((quote) => [quote.assetId, quote]))
   const isJar = Boolean(plan?.targets.length)
@@ -88,7 +97,8 @@ export function buildWidgetPayload({
   const save = plan.nextSave
   const day = save.nextDate.toLocaleDateString('en-US', { weekday: 'long' })
   const ready = save.status === 'ready' || save.status === 'review'
-  const name = ready ? (byId.get(save.assetId)?.name ?? null) : null
+  const asset = ready ? byId.get(save.assetId) : undefined
+  const name = asset?.name ?? null
   return {
     kind: 'jar',
     mode: plan.mode,
@@ -99,6 +109,7 @@ export function buildWidgetPayload({
       amountCents: ready ? save.amountCents : null,
       canReview: ready && Boolean(name),
     },
+    saveDetails: asset ? { assetType: asset.type, inReview: save.status === 'review' } : undefined,
     ...data,
   }
 }
