@@ -59,6 +59,20 @@ The tests cover fast Gemini, retry after a stalled body, a Gemma win before the 
 
 Changes are in the Worker Scan flow and cache wiring, the Android Scan request and screen, the privacy policy, and the eval harness. The change uses existing dependencies. Production Worker timing, live CoinGecko enrichment and the provider's billing after native cancellation remain unmeasured. Claude owns the production deploy with the SKR route from its separate branch.
 
+## Fallback selection follow-up
+
+The first verification used the generated catalog and themes. On the clean checkout of `892a44e`, the fallback test received `invesco-qqq-etf` instead of `gold`. The checked-in generated module uses `themesJson = null` until the Worker build embeds the data. With that stub, both outputs had a broad fallback and the higher-confidence box label won. The test now loads the versioned theme JSON explicitly.
+
+After an initial no-match, the Worker awaits both deadline-bounded outcomes and compares Gemini and Gemma in provider order. A valid match still takes precedence. The tests force Gemini first, Gemma first and both on the same timer tick. Each order covers a specific fallback on either provider, a higher specific score and equal scores for both specific and broad fallbacks. The existing stalled-provider case also verifies that a valid no-match survives to the deadline.
+
+```text
+Isolated Scan file, checked-in stub: 20/20 runs passed, 46 tests per run
+Full repository, checked-in stub:     3/3 runs passed, 35 files and 411 tests per run
+Proxy suite, embedded data:           10 files and 143 tests passed
+Proxy and eval TypeScript:            exit 0
+Wrangler 4.171.1 deploy --dry-run:     exit 0, 1255.69 KiB / 229.60 KiB gzip
+```
+
 ## Reproduce
 
 Use the explicitly designated Gemini file path with Node's `--env-file`, and the existing Wrangler login for the remote AI binding.
