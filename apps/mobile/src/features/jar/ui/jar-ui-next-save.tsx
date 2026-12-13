@@ -34,7 +34,7 @@ export function JarUiNextSaveBlock({
   if (nextSave.state === 'ready') {
     const date = nextSave.nextDateIso ? formatDateLabel(nextSave.nextDateIso) : `this ${day}`
     return (
-      <View className="gap-3 rounded-2xl bg-default p-4">
+      <View className="gap-3">
         <Text className="text-muted" style={typography.label}>
           Next save
         </Text>

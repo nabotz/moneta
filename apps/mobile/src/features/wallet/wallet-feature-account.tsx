@@ -1,15 +1,15 @@
 import Ionicons from '@expo/vector-icons/Ionicons'
 import type { Account } from '@wallet-ui/react-native-kit'
-import { Card } from 'heroui-native/card'
 import { Chip } from 'heroui-native/chip'
 import { useToast } from 'heroui-native/toast'
 import { useRef, useState } from 'react'
-import { Pressable, View } from 'react-native'
+import { Pressable, Text, View } from 'react-native'
 
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { useGetPrimarySkrDomain } from '@/features/wallet/data-access/use-get-primary-skr-domain'
 import { useHasSeekerGenesisToken } from '@/features/wallet/data-access/use-has-seeker-genesis-token'
 import { ellipsify } from '@/features/wallet/util/ellipsify'
+import { typography } from '@/theme/typography'
 import { WalletSessionError } from './data-access/wallet-session'
 import { WALLET_DISCONNECT_TOAST_ID, WalletUiConnectButton } from './ui/wallet-ui-connect-button'
 
@@ -61,10 +61,12 @@ export function WalletFeatureAccount({
   }
 
   return (
-    <Card className="gap-2 p-5">
+    <View className="gap-2">
       <View className="flex-row items-center gap-2">
         <Ionicons color={tintColor} name="wallet-outline" size={22} />
-        <Card.Title className="flex-1 text-xl font-bold">{label}</Card.Title>
+        <Text className="flex-1 text-foreground" style={typography.title}>
+          {label}
+        </Text>
         <Pressable
           accessibilityLabel={isDisconnecting ? 'Disconnecting wallet' : 'Disconnect wallet'}
           accessibilityRole="button"
@@ -76,11 +78,11 @@ export function WalletFeatureAccount({
           <Ionicons color={tintColor} name="power" size={18} />
         </Pressable>
       </View>
-      <Card.Description className="leading-relaxed">
+      <Text className="text-muted" style={typography.body}>
         {skrDomain
           ? `${skrDomain} is the primary name for this wallet. The address is ${ellipsify(account.address)}.`
           : ellipsify(account.address)}
-      </Card.Description>
+      </Text>
       {isSeekerVerified ? (
         <Chip className="self-start" color="success" size="sm" variant="soft">
           Seeker verified
@@ -89,6 +91,6 @@ export function WalletFeatureAccount({
       <WalletUiConnectButton connect={connect} reconnect>
         Reconnect wallet
       </WalletUiConnectButton>
-    </Card>
+    </View>
   )
 }

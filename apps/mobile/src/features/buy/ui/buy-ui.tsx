@@ -44,9 +44,21 @@ export function BuyButton({
   )
 }
 
-export function BuyRow({ label, value, amount = true }: { label: string; value: string; amount?: boolean }) {
+export function BuyRow({
+  label,
+  value,
+  amount = true,
+  divider = false,
+}: {
+  label: string
+  value: string
+  amount?: boolean
+  divider?: boolean
+}) {
   return (
-    <View className="flex-row flex-wrap justify-between gap-x-4 gap-y-1 border-b border-border py-3">
+    <View
+      className={`flex-row flex-wrap justify-between gap-x-4 gap-y-1${divider ? ' border-b border-border py-3' : ''}`}
+    >
       <Text className="text-muted" style={typography.body}>
         {label}
       </Text>

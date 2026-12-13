@@ -9,6 +9,7 @@ import { typography } from '@/theme/typography'
 
 import { useJar } from '../data-access/use-jar'
 import type { JarScope } from '../util/jar-plan'
+import { formatWeightPercent } from './jar-ui-format'
 import { estimateWeeklySaveMix, type WeeklySaveReview } from './weekly-save-mix-model'
 
 const CURRENT_LABEL = 'Current mix'
@@ -54,7 +55,7 @@ export function WeeklySaveMix({ mode, walletAddress, ...review }: JarScope & Wee
         : 'Demo estimate at current prices.'
 
   return (
-    <View className="gap-3 border-t border-border pt-4">
+    <View className="gap-4">
       <View className="gap-1">
         <Text accessibilityRole="header" className="text-foreground" style={[typography.title, typography.amount]}>
           {`Why this ${amount}?`}
@@ -64,7 +65,7 @@ export function WeeklySaveMix({ mode, walletAddress, ...review }: JarScope & Wee
         </Text>
       </View>
       {mix.rows.map(({ company, targetBps, current, after }) => (
-        <View key={company.id} className="gap-2 border-t border-border pt-3">
+        <View key={company.id} className="gap-2">
           <View className="flex-row items-center gap-3">
             <ExploreUiCompanyMark logoPath={company.logoPath} symbol={company.symbol} size={30} />
             <Text className="flex-1 text-foreground" style={typography.strong}>
@@ -107,17 +108,24 @@ function MixShare({
   estimated?: boolean
 }) {
   return (
-    <View className="flex-1 gap-1" accessible accessibilityLabel={`${label}, ${percent}%`}>
+    <View
+      className="flex-1 gap-1"
+      accessible
+      accessibilityLabel={`${label}, ${percent}%, target ${formatWeightPercent(targetBps)}`}
+    >
       <Text className="text-foreground" style={[typography.strong, typography.amount]}>
         {`${percent}%`}
       </Text>
-      <View importantForAccessibility="no-hide-descendants" className="h-3">
-        <View className="h-1 bg-default">
-          <View className={estimated ? 'h-1 bg-foreground' : 'h-1 bg-muted'} style={{ width: `${fraction * 100}%` }} />
+      <View importantForAccessibility="no-hide-descendants" className="h-4 justify-center">
+        <View className="h-1.5 bg-default">
+          <View
+            className={estimated ? 'h-full bg-foreground' : 'h-full bg-muted'}
+            style={{ width: `${fraction * 100}%` }}
+          />
         </View>
         <View
-          className="absolute bottom-0 h-1 w-0.5 bg-moneta-gold"
-          style={{ left: `${targetBps / 100}%`, marginLeft: -1 }}
+          className="absolute top-0 h-4 w-[3px] bg-moneta-action"
+          style={{ left: `${targetBps / 100}%`, marginLeft: -1.5 }}
         />
       </View>
     </View>

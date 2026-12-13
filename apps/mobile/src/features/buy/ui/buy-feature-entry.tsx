@@ -1,6 +1,6 @@
 import { address } from '@solana/kit'
 import { Link, Stack, useRouter } from 'expo-router'
-import { type PropsWithChildren, useState } from 'react'
+import { type ComponentProps, type PropsWithChildren, useState } from 'react'
 import { Linking, ScrollView, Share, Text, TextInput, View } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useCSSVariable } from 'uniwind'
@@ -12,7 +12,6 @@ import { WeeklySaveMix } from '@/features/jar/ui/weekly-save-mix'
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { ShellUiPinTag } from '@/features/shell/ui/shell-ui-pin-tag'
-import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
 import { useGetPrimarySkrDomain } from '@/features/wallet/data-access/use-get-primary-skr-domain'
 import { useHasSeekerGenesisToken } from '@/features/wallet/data-access/use-has-seeker-genesis-token'
 import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-button'
@@ -129,7 +128,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
             <Text className="text-muted" style={typography.body}>
               Purchase on mainnet
             </Text>
-            {pending.signature ? <BuyRow label="Signature" value={pending.signature} amount={false} /> : null}
+            {pending.signature ? <BuyRow label="Signature" value={pending.signature} amount={false} divider /> : null}
             {pending.signature ? (
               <BuyButton secondary onPress={() => pending.signature && openSignature(pending.signature, false)}>
                 View on Solana Explorer
@@ -154,7 +153,9 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                 <Text className="text-muted" style={typography.label}>
                   {demo ? 'Simulated amount in USD' : 'Pay in USDC'}
                 </Text>
-                <View className="flex-row items-center gap-1 border-b border-border pb-2">
+                <View
+                  className={`flex-row items-center gap-1${route.jarOccurrenceId ? '' : ' border-b border-border pb-2'}`}
+                >
                   <Text className="text-foreground" style={[typography.hero, typography.amount]}>
                     $
                   </Text>
@@ -203,7 +204,20 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               </Text>
             )}
             {loading ? (
-              <ShellUiListSkeleton label={catalog.isPending ? 'Loading catalog' : 'Preparing buy review'} />
+              <View
+                accessible
+                accessibilityLabel={catalog.isPending ? 'Loading catalog' : 'Preparing buy review'}
+                accessibilityLiveRegion="polite"
+                accessibilityRole="progressbar"
+                className="gap-4 py-2"
+              >
+                {[0, 1, 2].map((row) => (
+                  <View key={row} className="flex-row justify-between gap-4">
+                    <View className="h-4 w-32 rounded-sm bg-default" />
+                    <View className="h-4 w-16 rounded-sm bg-default" />
+                  </View>
+                ))}
+              </View>
             ) : null}
             {catalog.isError || eligibilityError ? (
               <View className="gap-2">
@@ -231,7 +245,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               />
             ) : null}
             {prepared && buy ? (
-              <View>
+              <View className="gap-3">
                 <BuyRow
                   label={demo ? 'Simulated holding' : 'Estimated output'}
                   value={`${formatQuantity(buy.quantityUi)} ${asset?.symbol ?? ''}`}
@@ -301,7 +315,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
         ) : null}
       </ScrollView>
       {!invalidNetwork && (pending || !eligibilityError) ? (
-        <View className="border-t border-border px-4 py-3">
+        <View className={pending ? 'border-t border-border px-4 py-3' : 'px-4 py-3'}>
           {pending ? (
             <BuyButton disabled={busy === 'submit'} onPress={() => void flow.recheck()}>
               {busy === 'submit' ? 'Waiting for wallet' : 'Check confirmation'}
@@ -333,6 +347,10 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
       ) : null}
     </View>
   )
+}
+
+function ReceiptRow(props: ComponentProps<typeof BuyRow>) {
+  return <BuyRow {...props} divider />
 }
 
 function Receipt({
@@ -406,29 +424,29 @@ function Receipt({
         <View>
           {skrPayment ? (
             <>
-              <BuyRow label="USD equivalent" value={formatUsd(receipt.spentCents / 100)} />
-              <BuyRow label="CoinGecko price" value={formatSkrPrice(skrPayment.priceUsd)} />
-              <BuyRow label="Price time" value={formatSkrTime(skrPayment.updatedAt)} amount={false} />
+              <ReceiptRow label="USD equivalent" value={formatUsd(receipt.spentCents / 100)} />
+              <ReceiptRow label="CoinGecko price" value={formatSkrPrice(skrPayment.priceUsd)} />
+              <ReceiptRow label="Price time" value={formatSkrTime(skrPayment.updatedAt)} amount={false} />
             </>
           ) : null}
           {!demo ? (
-            <BuyRow
+            <ReceiptRow
               label="Price paid per token"
               value={formatUsd(receipt.spentCents / 100 / Number(receipt.quantityUi))}
             />
           ) : null}
-          <BuyRow label="Wallet" value={skrDomain || receipt.walletAddress} amount={false} />
-          <BuyRow
+          <ReceiptRow label="Wallet" value={skrDomain || receipt.walletAddress} amount={false} />
+          <ReceiptRow
             label={messageProof ? 'Mode' : 'Network'}
             value={messageProof ? 'Demo' : demo ? 'Demo on devnet' : 'Solana mainnet'}
             amount={false}
           />
-          <BuyRow
+          <ReceiptRow
             label={messageProof ? 'Signed' : 'Finalized'}
             value={new Date(receipt.confirmedAt).toLocaleString('en-US')}
             amount={false}
           />
-          <BuyRow
+          <ReceiptRow
             label={messageProof ? 'Wallet message signature' : 'Signature'}
             value={receipt.signature}
             amount={false}
