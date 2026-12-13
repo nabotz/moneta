@@ -25,10 +25,12 @@
       [
         "expo-dev-client",
         {
+          "addGeneratedScheme": false,
           "showMenuAtLaunch": false,
           "skipOnboarding": true
         }
       ],
+      "./with-debug-dev-client-scheme.js",
       "expo-router",
       [
         "expo-splash-screen",
