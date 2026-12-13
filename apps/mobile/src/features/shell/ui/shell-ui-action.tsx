@@ -47,11 +47,11 @@ export function ShellUiAction({
     '--moneta-action-pressed',
     '--moneta-on-action',
   ]) as string[]
-  const filled =
-    primary && gold ? { rest: action, pressed: pressedAction } : { rest: foreground, pressed: pressedPrimary }
-  const motion = usePressScale(primary ? 0.97 : 0.98)
-  const color = primary ? (gold ? onAction : background) : onDarkSurface ? '#f4f4f5' : foreground
   const blocked = disabled || busy
+  const useGold = primary && gold && !blocked
+  const filled = useGold ? { rest: action, pressed: pressedAction } : { rest: foreground, pressed: pressedPrimary }
+  const motion = usePressScale(primary ? 0.97 : 0.98)
+  const color = primary ? (useGold ? onAction : background) : onDarkSurface ? '#f4f4f5' : foreground
 
   return (
     <Animated.View style={motion.style}>

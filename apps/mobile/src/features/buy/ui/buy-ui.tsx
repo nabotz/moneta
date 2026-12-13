@@ -18,6 +18,9 @@ export function BuyButton({
   /** Gold marks the step that buys or signs. */
   gold?: boolean
 }>) {
+  const useGold = gold && !disabled
+  const primaryColors = useGold ? 'bg-moneta-action active:bg-moneta-action-pressed' : 'bg-foreground active:opacity-80'
+
   return (
     <Pressable
       accessibilityRole="button"
@@ -25,14 +28,14 @@ export function BuyButton({
       className={
         secondary
           ? 'min-h-12 items-center justify-center px-3 py-2 active:bg-default'
-          : `min-h-12 items-center justify-center rounded-xl px-3 py-2 active:opacity-80 ${gold ? 'bg-moneta-action' : 'bg-foreground'}`
+          : `min-h-12 items-center justify-center rounded-xl px-3 py-2 ${primaryColors}`
       }
       disabled={disabled}
       onPress={onPress}
       style={disabled ? { opacity: 0.5 } : undefined}
     >
       <Text
-        className={secondary ? 'text-foreground' : gold ? 'text-moneta-on-action' : 'text-background'}
+        className={secondary ? 'text-foreground' : useGold ? 'text-moneta-on-action' : 'text-background'}
         style={typography.strong}
       >
         {children}
