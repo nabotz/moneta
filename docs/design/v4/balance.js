@@ -2,8 +2,8 @@
 const balanceNotes = {
   explore:
     'The wallet and Jar value lead. Tap the eye to hide the amount, the plus to edit the plan or the search icon to find a company. Swipe the two price cards for the third mover.',
-  jar: 'The ring shares a row with its legend. Tap either a segment or its company to see that holding. The balance and the next save stay visible.',
-  focused: 'Apple is selected. Its value moves into the ring while the total stays visible above it.',
+  jar: 'The total sits inside the ring. Tap an arc or a company below it to see the holding, then tap the centre for the total.',
+  focused: 'Apple is selected. Its logo, value and share replace the total until you tap again.',
   buy: 'The centred Apple mark, amount and grouped order facts follow the review screen in slice 9. A separate step still precedes the wallet.',
   skr: 'The payment unit, exact conversion and price time stay together. A stale quote removes the signing path.',
   company:
@@ -44,7 +44,7 @@ function moverTiles() {
       const name = ['Cypherpunk', 'Roblox', 'OpenAI'][i]
       return go(
         'mover' + ticker,
-        `<div class="tileHeader">${titles(ticker, name)}${squareMark(ticker, 23)}</div>${money(+p)}${priceMove(c)}${chart(ticker, true)}`,
+        `<div class="tileHeader">${titles(ticker, name)}${squareMark(ticker, 29)}</div>${money(+p)}${priceMove(c)}${chart(ticker, true)}`,
         'quoteTile',
       )
     })
@@ -90,67 +90,108 @@ function balanceHome(id, saved) {
     { nav: 'explore', cls: 'portfolio' + (offline ? ' cached' : '') },
   )
 }
+// The break includes the two rounded caps and a small strip of visible background.
+const ringGap = 14
+function dialTicks() {
+  return (
+    '<g class="dial" aria-hidden="true">' +
+    Array.from(
+      { length: 60 },
+      (_, i) => `<path transform="rotate(${i * 6})" d="M0 -85v${i % 5 ? 3 : 6}" />`,
+    ).join('') +
+    '</g>'
+  )
+}
+
 function balanceJar(id, selected, saved) {
-  const preview = id === 'preview',
-    empty = id === 'empty',
-    missing = ['failed', 'loading'].includes(id)
-  const mode = preview || empty || missing ? id : 'balance'
-  const names = ['Apple', 'Tesla'],
-    values = saved ? [14.95, 5.02] : [9.95, 5.02]
-  const percentages = preview ? [90, 10] : saved ? [75, 25] : [66, 34]
-  const legend = holdings
-    .map(
-      ([k, n, color], i) =>
-        `<button class="legendItem${i === selected ? ' chosen' : ''}" data-focus="${i}" aria-pressed="${i === selected}"><i style="background:${color}"></i>${titles(k, n)}<b>${percentages[i]}%</b></button>`,
-    )
-    .join('')
-  const centre =
-    selected < 0
-      ? '<strong>2</strong><small>Companies</small>'
-      : '<small>' +
-        names[selected] +
-        '</small>' +
-        (preview ? '<strong>' + percentages[selected] + '%</strong>' : money(values[selected]))
-  const glyph = ring(mode, selected, saved)
-    .replace(/<button data-focus=.*?<\/button>/gs, '')
-    .replace(/<button class="center".*?<\/button>/s, go('resetFocus', centre, 'center'))
-  let body =
-    `<div class="jarHeader"><h2>My Jar</h2>${tool('wallet', 'wallet', 'Wallet')}${tool('settings', 'settings', 'Settings')}</div>` +
-    totalBlock(saved, preview || empty, missing)
-  if (empty || missing) {
+  const preview = id === 'preview'
+  const pending = ['empty', 'loading', 'failed'].includes(id)
+  const header = `<div class="jarHeader"><h2>My Jar</h2>${pending ? '' : go('balancePrivacy', icon('view', 18), 'tool reveal', 'Hide balance')}${tool('wallet', 'wallet', 'Wallet')}${tool('settings', 'settings', 'Settings')}</div>`
+  if (pending) {
     const fallback = document.createElement('div')
     fallback.innerHTML = jar(id)
     const scroll = fallback.querySelector('.scroll')
     scroll.querySelector('.head').remove()
-    scroll.querySelector('.center').innerHTML = empty
-      ? icon('jar', 42)
-      : '<small>' + (id === 'loading' ? 'Loading' : 'Unavailable') + '</small>'
-    body += scroll.innerHTML
-  } else {
-    body +=
-      `<div class="saveLine"><div>${squareMark('AAPL', 31)}${titles(saved ? 'Saved in Apple' : 'Next save in Apple', saved ? 'Simulated purchase' : 'Wed, 16 Dec')}</div>${saved ? link('purchaseReceipt', 'Receipt') : action('buy', 'Save $5 now', true)}</div>` +
-      section(preview ? 'Planned mix' : 'Your mix', link('schedule', 'Edit plan ' + icon('next', 14))) +
-      `<div class="allocation">${glyph}<div>${legend}</div></div>`
-    if (!preview) {
-      body +=
-        section('This week', link('recap', 'Recap ' + icon('next', 14))) +
-        (saved
-          ? go(
-              'purchaseReceipt',
-              squareMark('AAPL', 28) + titles('AAPL', 'Demo purchase') + '<b>$5.00</b>',
-              'row stockRow',
-            )
-          : '') +
-        go(
-          'receipt',
-          squareMark('AAPL', 28) + titles('AAPL', 'Demo purchase in SKR') + '<b>$5.25</b>',
-          'row stockRow',
-        ) +
-        go('recap', squareMark('TSLA', 28) + titles('TSLA', 'Demo purchase') + '<b>$5.00</b>', 'row stockRow')
-    } else body += note('The ring shows your targets. Approve a save to start filling your Jar.')
-    body += credit
+    const centre = scroll.querySelector('.center')
+    const state = document.createElement('div')
+    state.className = 'center'
+    state.innerHTML =
+      id === 'loading'
+        ? '<b class="placeholder"></b><small>Loading holdings</small>'
+        : id === 'empty'
+          ? '<div class="emptyMarks">' +
+            mark('AAPL', 42) +
+            mark('NVDA', 48) +
+            mark('TSLA', 42) +
+            '</div>' +
+            money(0)
+          : icon('jar', 40) + '<small>Unavailable</small>'
+    centre.replaceWith(state)
+    scroll.querySelector('.ring svg').insertAdjacentHTML('beforeend', dialTicks())
+    return page(header + '<div class="jarState ' + id + '">' + scroll.innerHTML + '</div>', {
+      nav: 'jar',
+      cls: 'jarView',
+    })
   }
-  return page(body, { nav: 'jar', cls: 'jarView' })
+  const values = saved ? [14.95, 5.02] : [9.95, 5.02]
+  const percentages = preview ? [90, 10] : saved ? [75, 25] : [66, 34]
+  const legend = holdings
+    .map(
+      ([k, n, color], i) =>
+        `<button class="legendItem${i === selected ? ' chosen' : ''}" data-focus="${i}" aria-pressed="${i === selected}">
+    ${mark(k, 32)}<span class="legendName"><strong>${n}</strong><small><i style="background:${color}"></i>${k}</small></span><b>${percentages[i]}%</b></button>`,
+    )
+    .join('')
+  const centre =
+    selected < 0
+      ? '<small>' +
+        (preview ? 'Planned mix' : 'Jar balance') +
+        '</small><span class="totalLink">' +
+        money(preview ? 0 : saved ? 19.97 : 14.97) +
+        '</span><small>' +
+        (preview ? '2 targets' : '2 companies') +
+        '</small>'
+      : mark(holdings[selected][0], 32) +
+        '<span class="totalLink">' +
+        (preview ? '<strong>' + percentages[selected] + '%</strong>' : money(values[selected])) +
+        '</span><small>' +
+        holdings[selected][1] +
+        ', ' +
+        percentages[selected] +
+        '%</small>'
+  const glyph = ring(preview ? 'preview' : 'balance', selected, saved, ringGap)
+    .replace('class="arc "', selected < 0 ? 'class="arc"' : 'class="arc focusedArc"')
+    .replace(/<button data-focus=.*?<\/button>/gs, '')
+    .replace('</svg>', dialTicks() + '</svg>')
+    .replace(/<button class="center".*?<\/button>/s, go('resetFocus', centre, 'center'))
+  const schedule = `<div class="saveLine"><div>${squareMark('AAPL', 32)}${titles(saved ? 'Saved in Apple' : 'Next save in Apple', saved ? 'Simulated purchase' : 'Wed, 16 Dec')}</div>${saved ? link('purchaseReceipt', 'Receipt') : action('buy', 'Save $5 now', true)}</div>`
+  let body =
+    header +
+    '<div class="allocation">' +
+    glyph +
+    section(preview ? 'Planned mix' : 'Your mix', link('schedule', 'Edit plan ' + icon('next', 14))) +
+    '<div class="mixLegend">' +
+    legend +
+    '</div></div>' +
+    schedule
+  if (!preview) {
+    body +=
+      section('This week', link('recap', 'Recap ' + icon('next', 14))) +
+      (saved
+        ? go(
+            'purchaseReceipt',
+            squareMark('AAPL', 28) + titles('AAPL', 'Demo purchase') + '<b>$5.00</b>',
+            'row stockRow',
+          )
+        : '') +
+      go(
+        'receipt',
+        squareMark('AAPL', 28) + titles('AAPL', 'Demo purchase in SKR') + '<b>$5.25</b>',
+        'row stockRow',
+      ) +
+      go('recap', squareMark('TSLA', 28) + titles('TSLA', 'Demo purchase') + '<b>$5.00</b>', 'row stockRow')
+  } else body += note('The ring shows your targets. Approve a save to start filling your Jar.')
+  return page(body + credit, { nav: 'jar', cls: 'jarView' })
 }
 function adaptDetail(phone, id) {
   const scroll = phone.querySelector('.scroll'),
@@ -229,6 +270,24 @@ function adaptOrder(phone) {
       block.append(...facts)
     }
   }
+  const labels = scroll.querySelector('.compare.labels')
+  if (labels) {
+    labels.previousElementSibling.textContent =
+      'Apple is furthest below its target. This $5 brings it from 66% to 75% of your Jar.'
+    const rows = [...scroll.querySelectorAll('.compare:not(.labels)')]
+    labels.remove()
+    rows.forEach((row, i) => {
+      const [before, after, target] = i ? [34, 25, 10] : [66, 75, 90]
+      const [ticker, name, color] = holdings[i]
+      row.className = 'allocationChange'
+      row.innerHTML =
+        mark(ticker, 34) +
+        `<div><div class="changeRow"><strong>${name}</strong><span>${before}%</span>${icon('next', 14)}<b>${after}%</b></div>
+      <div class="changeRail" style="--share:${after}%;--hue:${color};--target:${target}%"><i></i></div></div>`
+    })
+    rows.at(-1).nextElementSibling.textContent =
+      'Targets are 90% Apple and 10% Tesla. Estimates use current prices.'
+  }
   const end = scroll.lastElementChild
   if (end?.textContent === 'Not financial advice.') {
     const disclaimer = end.previousElementSibling
@@ -294,6 +353,27 @@ function balanceScreen(phone, id, selection, saved) {
         skeleton(4),
       { nav: 'explore', cls: 'portfolio' },
     )
+  if (id === 'plan') previewTargets(phone)
+  if (id === 'alerts') {
+    const choices = phone.querySelectorAll('.prefs .seg button')
+    choices.forEach((button) => {
+      button.setAttribute('aria-pressed', button.classList.contains('selected'))
+      button.onclick = () =>
+        choices.forEach((option) => {
+          option.classList.toggle('selected', option === button)
+          option.setAttribute('aria-pressed', option === button)
+        })
+    })
+  }
+  if (id === 'success') {
+    const stamp = phone.querySelector('.success')
+    const echo = document.createElement('div')
+    echo.innerHTML = ring('balance', -1, true, 18)
+    const svg = echo.querySelector('svg')
+    svg.setAttribute('aria-hidden', 'true')
+    svg.querySelectorAll('[data-focus]').forEach((el) => el.removeAttribute('data-focus'))
+    stamp.append(svg)
+  }
   const nav = phone.querySelector('.tabs')
   if (nav) floatingTabs(nav)
 }
@@ -328,10 +408,17 @@ function moveTabSpot(nav, previous, previousX) {
   const glyph = nav.querySelector('.here svg')
   move(glyph, [{ transform: 'scale(.87)' }, { transform: 'scale(1)' }], 180)
   nav.classList.add('inTransit')
-  const glide = spot.animate([{ transform: 'translateX(' + start + 'px)' }, { transform: 'translateX(0)' }], {
-    duration: 180,
-    easing,
-  })
+  const glide = spot.animate(
+    [
+      { transform: 'translateX(' + start + 'px)' },
+      { transform: 'translateX(' + -Math.sign(start) * 2 + 'px)', offset: 0.78 },
+      { transform: 'translateX(0)' },
+    ],
+    {
+      duration: 260,
+      easing: 'cubic-bezier(.23,.7,.32,1)',
+    },
+  )
   glide.onfinish = () => nav.classList.remove('inTransit')
 }
 function overlayMenu(kind) {
@@ -353,4 +440,47 @@ function overlayMenu(kind) {
     sheet(kind === 'filter' ? 'Choose a market' : 'Weekly movers', 'closeMenu', content),
   )
   showSheet(phone.querySelector('.veil'))
+}
+
+// The design study keeps target edits local to the editor. No account state is changed.
+function previewTargets(phone) {
+  const total = phone.querySelector('.prefs .line')
+  const fields = [...phone.querySelectorAll('.weight input')]
+  const next = phone.querySelector('.foot .action')
+  total.insertAdjacentHTML(
+    'beforebegin',
+    '<div class="targetRail" aria-hidden="true">' +
+      holdings.map(([, , color]) => '<i style="background:' + color + '"></i>').join('') +
+      '</div>',
+  )
+  total.setAttribute('aria-live', 'polite')
+  const segments = phone.querySelectorAll('.targetRail i')
+  function refresh() {
+    let sum = 0
+    let valid = true
+    fields.forEach((field, i) => {
+      const value = field.value.trim()
+      const ok = field.disabled || (/^\d{1,3}$/.test(value) && +value > 0 && +value <= 100)
+      field.setAttribute('aria-invalid', !ok)
+      valid &&= ok
+      const weight = !ok || field.disabled ? 0 : Number(value)
+      segments[i].style.width = weight + '%'
+      segments[i].hidden = !weight
+      sum += weight
+    })
+    next.disabled = !valid || sum !== 100
+    total.lastElementChild.textContent = !valid ? 'Enter 1 to 100%' : sum === 100 ? '100%' : sum + '% of 100%'
+    total.classList.toggle('incomplete', next.disabled)
+  }
+  fields.forEach((field) => {
+    field.oninput = refresh
+    const row = field.closest('.row')
+    const remove = row.querySelector('button')
+    remove.onclick = () => {
+      row.hidden = true
+      field.disabled = true
+      refresh()
+    }
+  })
+  refresh()
 }

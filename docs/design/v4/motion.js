@@ -57,11 +57,9 @@ function prepareDemo(phone, id) {
   }
   if (id === 'success') {
     const stamp = phone.querySelector('.success')
-    stamp.insertAdjacentHTML(
-      'beforeend',
-      '<svg class="approvalArc" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" stroke="currentColor" fill="none" stroke-width="2" pathLength="1" stroke-dasharray="1"/></svg>',
-    )
-    move(stamp.querySelector('circle'), [{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], 280)
+    stamp
+      .querySelectorAll('.arc')
+      .forEach((arc) => move(arc, [{ strokeDashoffset: 100 }, { strokeDashoffset: 0 }], 380))
   }
   if (id === 'share') phone.querySelector('.sheet .action').textContent = 'Close share preview'
   if (id === 'jar' && saved && journey.payment === 'SKR') {
@@ -207,7 +205,14 @@ function rememberFrame() {
     tab: phone.querySelector('.tabs .here')?.dataset.go,
     tabX: localBox(phone, phone.querySelector('.tabSpot'))?.x,
     back: picked?.getAttribute('aria-label') === 'Back',
-    mark: localBox(phone, picked?.querySelector('.mark')),
+    mark: localBox(
+      phone,
+      picked?.querySelector('.mark') ||
+        phone.querySelector(
+          '.assetView .companyTile .mark, .saveLine .mark, .orderView .identity .mark, .success .mark',
+        ),
+    ),
+    approval: localBox(phone, phone.querySelector('.success svg')),
     payX: localBox(phone, phone.querySelector('.pay .selected'))?.x,
     payHeight: phone.querySelector('.orderFacts')?.offsetHeight,
     scroll: scroll.scrollTop,
@@ -221,11 +226,45 @@ function stageFrame(phone, prior) {
   if (rail) {
     rail.scrollLeft = journey.rail
     wireMovers(rail)
+    const owner = scroll.querySelector('.account .owner')
+    if (owner) {
+      const collapse = () => {
+        const t = reduced()
+          ? 0
+          : Math.min(
+              1,
+              scroll.scrollTop / Math.min(56, Math.max(1, scroll.scrollHeight - scroll.clientHeight)),
+            )
+        owner.style.transform = 'scale(' + (1 - 0.12 * t) + ')'
+        owner.parentNode.style.transform = 'translateY(' + -6 * t + 'px)'
+      }
+      scroll.addEventListener('scroll', collapse, { passive: true })
+      collapse()
+    }
   }
   if (current === 'schedule') wireSchedule(phone)
   const switched = prior?.payX != null && phone.querySelector('.pay .selected')
   if (switched) scroll.scrollTop = prior.scroll
   if (!prior || reduced() || prior.id === current) return
+  if (prior.approval && current === 'jar' && journey.counting) {
+    const ring = phone.querySelector('.allocation .ring')
+    const box = localBox(phone, ring)
+    const old = prior.approval
+    const y = old.y - box.y + (old.h - box.h) / 2
+    move(
+      ring,
+      [{ transform: 'translateY(' + y + 'px) scale(' + old.w / box.w + ')' }, { transform: 'none' }],
+      320,
+    )
+    move(ring.querySelector('.center'), [{ opacity: 0 }, { opacity: 1 }], 190, {
+      delay: 75,
+      fill: 'backwards',
+    })
+    phone
+      .querySelectorAll('.jarHeader, .allocation > :not(.ring), .jarView > :not(.allocation,.jarHeader)')
+      .forEach((el) => move(el, [{ opacity: 0 }, { opacity: 1 }], 190))
+    return
+  }
   if (switched) {
     const offset = prior.payX - localBox(phone, switched).x
     if (offset) {
@@ -281,7 +320,19 @@ function stageFrame(phone, prior) {
     return
   }
   if (current === 'share' || prior.id === 'share') return
-  const target = phone.querySelector('.assetView .companyTile .mark')
+  const target = phone.querySelector('.assetView .companyTile .mark, .orderView .identity .mark')
+  if (phone.querySelector('.orderView') && !prior.payHeight) {
+    phone
+      .querySelectorAll('.changeRail i')
+      .forEach((bar, i) =>
+        move(
+          bar,
+          [{ transform: 'scaleX(' + (i ? 34 / 25 : 66 / 75) + ')' }, { transform: 'scaleX(1)' }],
+          330,
+          { delay: 90, fill: 'backwards' },
+        ),
+      )
+  }
   if (target && prior.mark) {
     const end = localBox(phone, target)
     const dx = prior.mark.x - end.x + (prior.mark.w - end.w) / 2,
@@ -324,6 +375,7 @@ function focusHolding(phone, index) {
   const next = document.createElement('div')
   next.innerHTML = balanceJar(current, index, saved || current === 'after')
   center.innerHTML = next.querySelector('.center').innerHTML
+  if (journey.private) privacy(phone, true)
   center.setAttribute('aria-live', 'polite')
   phone.querySelectorAll('.allocation .arc').forEach((arc, i) => {
     arc.classList.toggle('mute', index !== -1 && index !== i)
@@ -343,11 +395,11 @@ function focusHolding(phone, index) {
   )
 }
 function privacy(phone, hide) {
-  const amount = phone.querySelector('.totalLink'),
-    hit = phone.querySelector('.reveal')
+  const amount = phone.querySelector('.scroll:not(.leaving) .totalLink'),
+    hit = phone.querySelector('.scroll:not(.leaving) .reveal')
   if (!amount || !hit) return
   if (!amount.dataset.value) amount.dataset.value = amount.innerHTML
-  amount.style.minWidth = amount.offsetWidth + 'px'
+  if (!amount.closest('.center')) amount.style.minWidth = amount.offsetWidth + 'px'
   amount.classList.toggle('hiddenAmount', hide)
   amount.innerHTML = hide ? '••••••' : amount.dataset.value
   hit.setAttribute('aria-label', hide ? 'Show balance' : 'Hide balance')
@@ -367,18 +419,20 @@ function showSheet(veil) {
   move(sheet, [{ transform: 'translateY(100%)' }, { transform: 'none' }], 240)
   const handle = sheet.querySelector('.handle')
   let startY = null
+  let scale = 1
   handle.onpointerdown = (e) => {
+    scale = veil.getBoundingClientRect().width / veil.offsetWidth
     startY = e.clientY
     handle.setPointerCapture(e.pointerId)
   }
   handle.onpointermove = (e) => {
     if (startY == null || reduced()) return
-    const offset = Math.max(0, e.clientY - startY)
+    const offset = Math.max(0, (e.clientY - startY) / scale)
     sheet.style.transform = 'translateY(' + offset + 'px)'
   }
   handle.onpointerup = handle.onpointercancel = (e) => {
     if (startY == null) return
-    const dismiss = e.type === 'pointerup' && e.clientY - startY > 44
+    const dismiss = e.type === 'pointerup' && (e.clientY - startY) / scale > 44
     startY = null
     if (dismiss) closeSheet(veil)
     else {

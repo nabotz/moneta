@@ -527,9 +527,11 @@ function direction() {
   <a href="balance-preview.png" target="_blank"><img class="balancePreview" src="balance-preview.png" alt="Balance direction on Explore, Jar and Buy review"></a>
   <a href="balance-discovery.png" target="_blank"><img class="balancePreview" src="balance-discovery.png" alt="Balance onboarding, camera and Nvidia market detail"></a>
   ${go('tryBalance', 'Open Balance on Explore', 'docbtn')}
+  <p>The large balance leads on Explore. A glimpse of the third chart invites a swipe. Jar brings the amount into the ring, with each company directly below. Buy carries the same hues into two rows so you can see what changes before signing. Thin white ticks mark the targets.</p>
+  <a href="balance-states.png" target="_blank"><img class="balancePreview" src="balance-states.png" alt="Selected Apple holding, empty Jar and a successful simulated buy"></a>
   <h2>From reference to screen</h2>
   <p>In slices 1 and 7, the balance sits on the page. I used the same open space for the Jar total, with a privacy toggle and a shortcut to the plan. Search moves to the top right. The market selector sits beside the list. Each mover has a small issuer name, a separate logo tile, muted cents and a chart that runs to the edges.</p>
-  <p>Slices 3–5 set the Satoshi hierarchy and four-column grid. Slice 6 shows the spacing inside a single price tile. The orbital marks on entry in slice 7 now frame the Argus icon from Moneta. In Jar, that circle becomes the allocation chart. It gets two columns, and the two adjacent columns carry the interactive legend.</p>
+  <p>Slices 3–5 set the Satoshi hierarchy and four-column grid. Slice 6 shows the spacing inside a single price tile. The orbital marks on entry in slice 7 now frame the Argus icon from Moneta. In Jar, that circle becomes the allocation chart. Its two-column legend pairs the company names with their marks and exact percentages. Tap either the name or its arc to inspect the holding.</p>
   <p>From slices 8 and 9 I used a range switch above the plot, a floating scrub value, a grouped price summary, and a centred order review. The API supplies no volume bars. Demo and Mainnet keep their existing payment and approval rules.</p>
   <h2>Floating navigation</h2>
   <a href="prototype.html"><img class="balancePreview" src="floating-tabs.png" alt="Explore, Scan and Jar each selected on the floating bar"></a>
@@ -550,7 +552,7 @@ function direction() {
     )
     .join('')}</div>
   <h2>What I took from Finvest</h2>
-  <p>The nine slices move from a balance and watchlist to brand, type, grid, entry, analytics and trade review. I kept the large whole dollars, quiet cents, paired marks and quotes, low-contrast layers and four columns. Geist has tabular numerals and is already bundled. Compare <a href="fonts.html">Geist and Satoshi at 100% and 200%</a>. Satoshi sets some labels more tightly, but its equal-width digits take more space.</p>
+  <p>The nine slices move from a balance and watchlist to brand, type, grid, entry, analytics and trade review. I kept the large whole dollars, quiet cents, paired marks and quotes, low-contrast layers and four columns. Geist has tabular numerals and is already bundled. Compare <a href="fonts.html">Geist and Satoshi at 100% and 200%</a> on the earlier layout. Satoshi sets some labels more tightly, but its equal-width digits take more space.</p>
   <p>Finvest’s account entry becomes a wallet handoff. Its broad grid stays at 20 dp margins and 16 dp gutters. Focus shows two movers with the third a swipe away. Compact retains three equal tiles without a swipe. The four-column structure returns in the half-width price comparison, button groups and widget quotes.</p>
   <h2>Where the reference pulls away</h2>
   <div class="decisions">
@@ -582,9 +584,9 @@ function tokens() {
   ]
   review.innerHTML = `<article class="paper"><h1>Tokens</h1><p class="lead">Balance at 390 × 844. Four 75.5 dp columns, 16 dp gutters and 20 dp outside margins. Prices use tabular figures. Android type scales in sp.</p>
   <section class="balanceSpec"><h2>Satoshi variable</h2>
-  <p>Use 36/43 at weight 570 for the open balance, 42/47 at 570 for review, 35/39 at 700 for detail and 21/24 at 570 for movers. Dim cents at 470. Rows use 15/21 at 610, section labels use 14/20 at 460, and secondary labels use 12/17 at 440.</p>
-  <p>Set mover tiles to 167 × 164 dp with a 15 dp radius. Financial buttons are 52 dp high with 26 dp ends. Use circular 36 dp surfaces inside 44 dp touch targets. Float the 208 × 58 dp charcoal bar (#2b2b30) 8 dp above the Android bottom inset. The active tab has a 50 dp white circle with 4 dp breathing room. Each icon keeps its accessible name. Reserve space below the content so the shutter, rows and credit remain reachable. The welcome orbit, faint tile shading and chart fade extend the older single-scrim treatment.</p>
-  <p>The Jar ring now fits one 167 dp half of the grid. At that size the radius is 70 dp and the stroke is 10.8 dp. A 5° break clears about 6 dp. Use the existing hue resolver. Touch the arc or the adjacent company to reveal its value inside. The overall balance never shifts. At 200%, stack the legend and rows below the ring, keep the balance outside it and let action text wrap.</p></section>
+  <p>Use 48/54 at weight 620 for Explore, 40/46 at 620 inside Jar, 56/63 at 620 for review, 35/39 at 700 for detail and 23/26 at 570 for movers. Dim hero cents at 480. Explore rows use 16/22 at 610, section labels use 17/24 at 600 and secondary labels use 12/17 at 440.</p>
+  <p>Set mover tiles to 159 × 170 dp with a 21 dp radius and 12 dp between quotes. The strip extends past the right margin. Use a charcoal field (#191a1c) and a slightly brighter raised surface (#202123). Financial buttons are 52 dp high with 26 dp ends. Use circular 36 dp surfaces inside 44 dp touch targets. Float the 208 × 58 dp charcoal bar (#2b2b30) 8 dp above the Android bottom inset. The active tab has a 50 dp white circle with 4 dp breathing room. Each icon keeps its accessible name. Reserve space below the content so the shutter, rows and credit remain reachable. The welcome orbit, faint tile shading and chart fade extend the older single-scrim treatment.</p>
+  <p>The 260 dp Jar dial uses a 109 dp radius. A 19 dp round stroke grows to 23 dp on focus. Each 14° break leaves around 8 dp between caps. Give each arc a 46 dp hit area. Use the company hue resolver. For tiny allocations, narrow the gaps and switch to flat caps to preserve relative weights. Keep small segments selectable in the list. At 200%, move the total above the ring, stack the legend and let action text wrap.</p></section>
     <h2>Surface and ink</h2><div class="palette">${swatches.map(([n, c]) => `<div><b style="background:${c}"></b>${n}<small>${c}</small></div>`).join('')}</div>
     <p>Use ink #0a0a0b on all money buttons. Disable with neutral fill. Reserve peacock for the launcher and brand. Color the seven-day number, including its sign. The gold pin and target tick remain graphics.</p>
     <h2>Earlier Focus and Compact tokens</h2><p>Geist variable. The earlier alternatives keep the total inside the ring.</p>${[
@@ -634,10 +636,10 @@ function motion() {
   <h2>Reanimated timings</h2>
   <p>Use <code>withTiming</code> with <code>Easing.bezier(.2, 0, 0, 1)</code> unless specified. Bind shared values to animated props on the UI thread.</p>
   <ul>
-    <li>Stack push in 220 ms from 16 dp right. Pop in 180 ms. Preserve Android predictive Back. Tab content travels 12 dp as it fades in over 190 ms. The previous tab fades out over 145 ms. A selected stock mark moves into its detail header in 250 ms. The bar stays anchored while the white selection circle moves to the new icon over 180 ms. Segment selection settles in 180 ms.</li>
-    <li>On first ready Jar reveal, draw arcs clockwise together in 280 ms via strokeDashoffset. Keep the final total visible. Selecting a company thickens its arc and changes the centre value in 160 ms. The angle and total stay fixed.</li>
-    <li>After a verified save and refreshed holdings, interpolate integer cents and segment shares over 260 ms. Announce only the final amount. Never count on price refresh, loading, re-entry or cancellation.</li>
-    <li>Press to 98% and pressed color in 75 ms. Release in 110 ms. Lift a sheet from its lower edge in 240 ms. Dismiss in 180 ms. Fade its scrim alongside.</li>
+    <li>Stack push in 220 ms from 16 dp right. Pop in 180 ms. Preserve Android predictive Back. Tab content travels 12 dp as it fades in over 190 ms. The previous tab fades out over 145 ms. The stock mark travels into detail and order review in 250 ms. On scroll, shrink the Explore wallet label and mark to 88% over the first 56 dp or the available range. The tab circle glides 2 dp beyond its target and settles within 260 ms. Use a damped spring or two timing segments. Segment selection settles in 180 ms.</li>
+    <li>On first ready Jar reveal, draw arcs clockwise together in 280 ms via strokeDashoffset. Keep the final total visible. Selecting a company thickens its arc and changes the centre value in 160 ms. The angles stay fixed. Tap again for the total. Hidden balances stay masked.</li>
+    <li>After a verified save and refreshed holdings, draw the confirmation ring in 380 ms. When opening Jar, expand that ring into the dial over 320 ms. Interpolate integer cents and segment shares over 480 ms, with an 88 ms roll on the changing dollar digit. Announce only the final amount. Never count on price refresh, loading, re-entry or cancellation.</li>
+    <li>Press to 98% and pressed color in 75 ms. Release in 110 ms. Lift a sheet from its lower edge in 240 ms. Dismiss in 180 ms. Fade its scrim alongside. Follow a downward drag directly, dismiss after 44 dp and settle a shorter drag in 150 ms. In Buy, animate each allocation from current to estimated over 330 ms.</li>
     <li>Give the sample photo 155 ms of exposure feedback. Place photo tags 65 ms apart with 120 ms opacity reveals. After verification replace waiting with the company mark at 91% scale, settling at 100% over 240 ms. No bounce.</li>
     <li>Scrub <a href="index.html#company">Nvidia</a> at touch speed. Snap to the nearest sample without tweening and restore the latest value on release. No per-point haptics.</li>
   </ul><p>System Reduce Motion wins. Show the final frame immediately for all transitions and counts. Keep color feedback, selection and direct cursor tracking. Only the shutter, verified approval and saved plan use platform haptics in the Android design. This browser demo has no haptics. Only key interactions are wired. Date ranges and system actions are examples.</p></details></article></div>`
@@ -667,6 +669,27 @@ function draw() {
   show('jar')
   if (first) revealRing(phoneView())
 }
+// Animate only the changing dollar digit. Cents remain tabular and update on the same frame as the arcs.
+function rollBalance(value) {
+  const total = phoneView().querySelector('.allocation .totalLink')
+  if (!total || total.classList.contains('hiddenAmount')) return
+  let digit = total.querySelector('.rollDigit')
+  const [whole, cents] = value.toFixed(2).split('.')
+  if (!digit) {
+    total.innerHTML =
+      '<span class="amount">$1<span class="digitWindow"><b class="rollDigit"></b></span><span class="fraction"></span></span>'
+    digit = total.querySelector('.rollDigit')
+  }
+  if (digit.textContent !== whole.at(-1)) {
+    const old = digit.textContent
+    digit.textContent = whole.at(-1)
+    if (old && countEnabled) {
+      digit.dataset.old = old
+      move(digit, [{ transform: 'translateY(100%)' }, { transform: 'none' }], 88)
+    }
+  }
+  total.querySelector('.fraction').textContent = '.' + cents
+}
 function save() {
   interruptReplay()
   const prior = rememberFrame()
@@ -678,7 +701,7 @@ function save() {
   announce('Updating the simulated balance and mix.')
   const start = performance.now()
   function tick(now) {
-    const t = reduced() ? 1 : Math.min(1, (now - start) / 260)
+    const t = reduced() ? 1 : Math.min(1, Math.max(0, now - start) / 480)
     if (t === 1) {
       journey.counting = false
       saved = true
@@ -699,10 +722,7 @@ function save() {
       else hi = u
     }
     const w = hi * hi * (3 - 2 * hi)
-    if (!journey.private)
-      review.querySelector('.totalLink .amount').outerHTML = money(
-        (1497 + Math.round(500 * (countEnabled ? w : 1))) / 100,
-      )
+    if (!journey.private) rollBalance((1497 + Math.round(500 * (countEnabled ? w : 1))) / 100)
     const angle = (0.66 + 0.09 * w) * 360
     const percent = Math.round(angle / 3.6)
     review
@@ -712,7 +732,7 @@ function save() {
     ;[0, 1].forEach((i) => {
       const s = i ? angle : 0,
         e = i ? 360 : angle
-      const d = 'M' + pt(s + 2.5) + ' A104 104 0 ' + (i ? 0 : 1) + ' 1 ' + pt(e - 2.5)
+      const d = 'M' + pt(s + ringGap / 2) + ' A104 104 0 ' + (i ? 0 : 1) + ' 1 ' + pt(e - ringGap / 2)
       const arc = review.querySelectorAll('.arc')[i]
       arc.setAttribute('d', d)
       arc.nextElementSibling.setAttribute('d', d)

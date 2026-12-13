@@ -252,15 +252,14 @@ const holdings = [
   ['AAPL', 'Apple', '#00c3cb'],
   ['TSLA', 'Tesla', '#f28881'],
 ]
-function ring(mode = 'balance', focus = -1, saved = false) {
+function ring(mode = 'balance', focus = -1, saved = false, gap = 5) {
   const plan = mode === 'preview',
     missing = ['loading', 'failed'].includes(mode),
     plain = missing || mode === 'empty'
   const weights = plan ? [90, 10] : saved ? [75, 25] : [66, 34],
     values = saved ? [14.95, 5.02] : [9.95, 5.02]
   const total = plain || plan ? 0 : saved ? 19.97 : 14.97
-  const radius = 104,
-    gap = 5
+  const radius = 104
   let angle = 0,
     marks = '',
     paths = ''
