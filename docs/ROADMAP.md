@@ -32,7 +32,7 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] Two 1200 × 600 px [dApp Store banner proposals](release/assets/banner-proposals/README.md) ready for owner selection (Codex)
 - [x] [dApp Store listing copy](release/dapp-store-kit.md#3-listing-copy) finalized: short and long description, What's New, category (Codex)
 - [x] [Superteam answers](release/superteam-submission.md) finalized for the current build (Codex)
-- [~] Demo video script, shot list and recording setup finalized (Codex)
+- [x] [Demo video script](release/demo-video.md), shot list and recording setup finalized (Codex)
 - [~] README CoinGecko and Solana Mobile sections checked, dApp Store readiness section added (Codex)
 - [~] Cloudflare Pages deploy prepared for the website, not published (Codex)
 
