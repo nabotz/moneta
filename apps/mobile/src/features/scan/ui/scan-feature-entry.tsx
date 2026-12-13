@@ -286,7 +286,7 @@ function ScanSourcePicker({ onPhoto }: { onPhoto(photo: ScanPhoto): void }) {
       notice={notice}
       open={cameraOpen}
       ready={cameraReady}
-      privacy={<ScanPrivacy overCamera={cameraOpen} />}
+      privacy={<ScanPrivacy overCamera />}
       onReady={() => setCameraReady(true)}
       onFailure={() => {
         setCameraOpen(false)
@@ -307,7 +307,10 @@ function ScanSourcePicker({ onPhoto }: { onPhoto(photo: ScanPhoto): void }) {
 
 function ScanPrivacy({ overCamera = false }: { overCamera?: boolean }) {
   return (
-    <Text className={overCamera ? 'text-white' : 'text-muted'} style={typography.caption}>
+    <Text
+      className={overCamera ? 'text-white' : 'text-muted'}
+      style={[typography.caption, overCamera && { fontSize: 13, lineHeight: 19 }]}
+    >
       {isMockApi
         ? 'This build uses sample results. Photos stay on this device.'
         : 'Photos may go to Google Gemini and Cloudflare Workers AI. Google may use them to improve its products. Avoid personal photos.'}
