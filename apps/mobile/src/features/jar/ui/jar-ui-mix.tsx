@@ -36,8 +36,8 @@ export function JarUiMixList({
   if (rows.length === 0) return null
 
   return (
-    <View>
-      <View className="flex-row items-baseline justify-between gap-3 pb-1">
+    <View className="gap-4">
+      <View className="flex-row items-baseline justify-between gap-3">
         <Text className="text-muted" style={typography.label}>
           {heading}
         </Text>
@@ -48,7 +48,7 @@ export function JarUiMixList({
         ) : null}
       </View>
       {rows.map((row) => (
-        <View key={row.assetId} className="flex-row items-center gap-3 border-t border-border py-3">
+        <View key={row.assetId} className="flex-row items-center gap-3">
           <ExploreUiCompanyMark logoPath={row.logoPath} symbol={row.symbol} size={30} />
           <View className="flex-1 gap-0.5">
             <Text className="text-foreground" numberOfLines={1} style={typography.strong}>
@@ -68,12 +68,12 @@ export function JarUiMixList({
         </View>
       ))}
       {state === 'stale' || state === 'unavailable' || state === 'error' ? (
-        <Text className="pt-2 text-muted" style={typography.caption}>
+        <Text className="text-muted" style={typography.caption}>
           {message ?? 'These values are from an earlier check.'}
         </Text>
       ) : null}
       {onEdit ? (
-        <View className="flex-row justify-end pt-2">
+        <View className="flex-row justify-end">
           <Button className="min-h-11 rounded-xl" onPress={onEdit} size="sm" variant="ghost">
             Edit plan
           </Button>

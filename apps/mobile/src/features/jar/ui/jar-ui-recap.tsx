@@ -39,7 +39,7 @@ export function JarUiRecap({ recap, showAggregate = true }: { recap: JarUiRecapM
   if (recap.items.length === 0) return null
 
   return (
-    <View className="gap-3">
+    <View className="gap-4">
       <View className="flex-row items-baseline justify-between gap-3">
         <Text className="text-muted" style={typography.label}>
           This week
@@ -54,7 +54,7 @@ export function JarUiRecap({ recap, showAggregate = true }: { recap: JarUiRecapM
         ) : null}
       </View>
       {recap.items.map((item) => (
-        <View className="gap-1 border-b border-border py-3" key={item.assetId}>
+        <View className="gap-1" key={item.assetId}>
           <View className="flex-row items-baseline justify-between gap-3">
             <Text className="flex-1 text-foreground" style={typography.strong} numberOfLines={1}>
               {item.name}
