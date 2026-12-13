@@ -1,6 +1,6 @@
 # Moneta roadmap and checklist
 
-Living checklist kept by Claude as orchestrator. Tick an item in the same change that finishes it. Last updated 13 Dec 2026, 10:45 WIB. The 9 Dec schedule this file replaced is in git history.
+Living checklist kept by Claude as orchestrator. Tick an item in the same change that finishes it. Last updated 13 Dec 2026, 14:20 WIB. The 9 Dec schedule this file replaced is in git history.
 
 - Feature freeze: **14 Dec, 12:00 WIB**.
 - Submission deadline: **15 Dec, 23:59 UTC**, which is **16 Dec, 06:59 WIB**. Aim to submit on the evening of 15 Dec WIB.
@@ -26,7 +26,9 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 
 ### Before the freeze, 14 Dec 12:00 WIB
 
-- [ ] **Owner** chooses the publisher name and the support email
+- [x] **Owner** chose the publisher name Moneta Team and bought `monetaown.xyz`
+- [x] `support@monetaown.xyz` forwards through Cloudflare Email Routing; MX, SPF and DKIM verified, owner confirmed delivery
+- [~] Website without bordered tinted boxes, per owner feedback; redeploy after owner approves the screenshots (Codex)
 - [x] **Owner** approved removing the template devnet memo card from the Jar
 - [x] Repo privacy policy synced with the [website policy source](../apps/website/legal/privacy.html) (Codex, submission session)
 - [x] Two 1200 × 600 px [dApp Store banner proposals](release/assets/banner-proposals/README.md) ready for owner selection (Codex)
@@ -93,7 +95,9 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] Weekly reminder fallback explained: a stale catalog at 08:33 cleared the priced copy, so the neutral reminder fired by design
 - [x] W: "Why this $5?" in the Jar save review (Codex, Android QA in Dark and Light at 100% and 200%)
 - [~] Widget fixes: CoinGecko credit clipped at 200% text, and a widget tap after a font-size change landing on Explore (Codex)
-- [~] K: Pay with SKR in Demo (Codex). Worker route `/prices/skr` reviewed and owner-approved; deploy pending
+- [~] K: Pay with SKR in Demo (Codex, Android QA). Worker route `/prices/skr` live in Worker `fd07def0`
+- [x] S: hedged Scan with a 14 s deadline and a recognition cache, live in Worker `fd07def0`: 30/30 scans, p50 2.85 s, company hit rate 96% ([evaluation](evidence/T3/hedged-scan.md))
+- [x] Pre-freeze security audit of all history ([report](evidence/T11/pre-freeze.md))
 - [x] Removed the template memo card from the Jar ([Android QA](evidence/T7/memo-card-removal.md))
 - [ ] Freeze: all reviews passed, `main` tagged as the release source
 
