@@ -114,7 +114,7 @@ Read-only checks of the deployed Worker on 9 December 2026 returned 1,092 catalo
 
 ### Attribution
 
-Every screen that shows CoinGecko data carries **Powered by CoinGecko API**, linked to the CoinGecko API site: Scan results, Explore, asset detail, ETF detail, the buy review, the receipt and the Jar. The home-screen widget and the priced weekly reminder show the same credit as text. The [CoinGecko attribution guide](https://brand.coingecko.com/resources/attribution-guide) accepts this form for both market data and onchain data, so one credit covers prices, liquidity, holders, token security and wallet balances.
+Every screen that shows CoinGecko data carries **Powered by CoinGecko API**, linked to the CoinGecko API site: Scan results, Explore, asset detail, ETF detail, the buy review, the receipt and the Jar. The home-screen widget, price alerts and the priced weekly reminder show the same credit as text. The [CoinGecko attribution guide](https://brand.coingecko.com/resources/attribution-guide) accepts this form for both market data and onchain data, so one credit covers prices, liquidity, holders, token security and wallet balances.
 
 Every proxy response still carries `meta.attribution` from `ATTRIBUTION` in `packages/shared/src/schemas.ts`, so a screen cannot render data that arrived without it. The visible label lives in `apps/mobile/src/features/api/util/attribution-copy.ts`.
 

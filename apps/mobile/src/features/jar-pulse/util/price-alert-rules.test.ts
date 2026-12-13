@@ -160,7 +160,7 @@ describe('Jar price alerts', () => {
     expect(priceMoveMessage({ ...nike, direction: 'down' })).toMatchObject({
       title: 'Nike is down 6.2% this week',
       body: 'Your $5 buys more today.',
-      subtitle: 'Prices by CoinGecko',
+      subtitle: 'Powered by CoinGecko API',
     })
   })
 })

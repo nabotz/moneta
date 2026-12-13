@@ -1,4 +1,5 @@
 import { MAX_PULSE_QUOTE_AGE_MS, type PriceAlertSettings, type PriceAlertState, type PulseQuote } from '@moneta/shared'
+import { ATTRIBUTION_LABEL } from '../../api/util/attribution-copy'
 
 const DAY_MS = 24 * 60 * 60 * 1000
 const MAX_ALERTS_PER_DAY = 2
@@ -31,7 +32,7 @@ export function priceMoveMessage(alert: PriceAlert) {
   return {
     title: `${alert.name} is ${alert.direction} ${Math.abs(alert.change7d).toFixed(1)}% this week`,
     body: down ? 'Your $5 buys more today.' : 'See what moved it.',
-    subtitle: 'Prices by CoinGecko',
+    subtitle: ATTRIBUTION_LABEL,
   }
 }
 

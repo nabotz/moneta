@@ -155,7 +155,7 @@ The Scan preview shows the labeled saved sample. The Demo review and Explore use
 
 ## 5. Attribution
 
-Resolved on 13 Dec 2026 by the owner. Moneta shows **Powered by CoinGecko API**, linked to `https://www.coingecko.com/en/api/`, near the data on every data screen. The [CoinGecko attribution guide](https://brand.coingecko.com/resources/attribution-guide) lists it among the accepted forms for market data and for onchain data, so one credit covers prices, DEX liquidity, holders, token security and wallet balances. The widget and the priced weekly reminder show the same credit as plain text. The proxy envelope keeps its v1 `meta.attribution` value, so the deployed Worker did not change.
+Resolved on 13 Dec 2026 by the owner. Moneta shows **Powered by CoinGecko API**, linked to `https://www.coingecko.com/en/api/`, near the data on every data screen. The [CoinGecko attribution guide](https://brand.coingecko.com/resources/attribution-guide) lists it among the accepted forms for market data and for onchain data, so one credit covers prices, DEX liquidity, holders, token security and wallet balances. The widget, price alerts and the priced weekly reminder show the same credit as plain text. The proxy envelope keeps its v1 `meta.attribution` value, so the deployed Worker did not change.
 
 ## 6. Submission checklist
 
