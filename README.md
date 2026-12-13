@@ -2,11 +2,19 @@
 
 Own what you see. Point the camera at something you use, see the listed companies behind it, and buy a slice of them as tokenized stocks on Solana with a $5 weekly save.
 
+## Judge quickstart
+
+Install the [arm64-v8a APK](GITHUB_RELEASE_ARM64_V8A_APK) on a Seeker or a modern Android phone, or the [universal APK](GITHUB_RELEASE_UNIVERSAL_APK) on an emulator. Both links are placeholders until the GitHub release is published.
+
+Demo mode needs no SOL and no funds. Connect any Mobile Wallet Adapter wallet, sign one message, and holdings are simulated and labelled Demo.
+
+Two minutes: tap Try a sample photo, open a company, tap Add to Jar, set a weekly save, check Why this $5, pin the 4x2 widget.
+
+Prices are live and carry the Powered by CoinGecko API credit. Scan runs through Gemini with a Workers AI fallback.
+
 Native Android app for the [Long Tail hackathon](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data), Seeker Mobile Apps track. Built from the official `expo-kit-wallet` template with Expo SDK 58, React Native, `@solana/kit` and Mobile Wallet Adapter. Market data by the CoinGecko API, reached through our own Cloudflare Worker so no key ever ships in the APK.
 
 [Live proxy health](https://moneta-proxy.kelavosy.workers.dev/health)
-
-## Judge quickstart
 
 The universal and arm64 Android releases are signed. The GitHub release link follows the release gate. [Phase F evidence](docs/evidence/T12/README.md)
 
