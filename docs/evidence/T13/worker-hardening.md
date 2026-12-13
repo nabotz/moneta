@@ -40,3 +40,18 @@ git diff --check                           exit 0
 ```
 
 The proxy has no lint script, so ESLint used the repo's existing flat configuration. The same lint check found 36 warnings on the baseline. All 33 remaining warnings predate this change. The dry run used an explicit empty environment file and exited before deployment. All market and vision verification used unit tests or recorded fixtures. The change adds no dependencies.
+
+## Deployment
+
+Claude deployed `e7ea0d1` from a clean checkout on 13 Dec at 19:35 WIB with owner approval. The active Worker version is `f8c33880-b7fa-4723-8bd0-194868b2c70b`, and the rollback target is `fd07def0-beb8-4dc0-b4d0-41eb3a93ea44`. The 159 proxy tests and typecheck passed before the deploy.
+
+Post-deploy checks:
+
+- `/health` returned HTTP 200.
+- `/catalog` returned 1,092 assets with `cache-control: public, max-age=60`.
+- `/pulse?ids=apple,nvidia` returned both quotes.
+- A catalog logo returned `image/png`.
+- `/.well-known/assetlinks.json` returned HTTP 200.
+- `/prices/skr` returned a current CoinGecko price.
+
+No live `/scan` call was made.
