@@ -1,4 +1,3 @@
-import { Button } from 'heroui-native/button'
 import { Text, View } from 'react-native'
 
 import { Attribution } from '@/features/api/ui/attribution'
@@ -6,11 +5,12 @@ import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { typography } from '@/theme/typography'
 
 import { JarPlanEditor } from './jar-plan-editor'
-import { formatCents, formatPercentChange } from './jar-ui-format'
-import { deriveMixRows } from './jar-ui-model'
-import { JarUiHoldingsList, JarUiMixBars } from './jar-ui-mix'
+import { formatCents, formatSharePercent } from './jar-ui-format'
+import { deriveJarRingMix, deriveJarRows } from './jar-ui-model'
+import { JarUiMixList } from './jar-ui-mix'
 import { JarUiNextSaveBlock } from './jar-ui-next-save'
 import { JarUiRecap } from './jar-ui-recap'
+import { JarUiRing } from './jar-ui-ring'
 import type { JarPlanPanelProps } from './jar-ui-types'
 
 /**
@@ -27,7 +27,6 @@ export function JarPlanPanel({
   catalogState,
   catalogMessage,
   holdings,
-  mixHoldings = holdings,
   recap,
   nextSave,
   reminder,
@@ -58,38 +57,30 @@ export function JarPlanPanel({
     )
   }
 
-  const mixRows = deriveMixRows(plan.targets, catalog, mixHoldings)
+  const rows = deriveJarRows(plan.targets, catalog, holdings)
   const hasPlan = plan.targets.length > 0
   const heldCount = holdings.items.length
-  const weekChange = recap.state === 'ready' ? recap.weekChangePct : null
+  const { preview, slices } = deriveJarRingMix(plan.targets, holdings)
+  const simulated = isSimulated || holdings.items.some((item) => item.simulated)
+  const total = holdings.totalCents !== null ? formatCents(holdings.totalCents) : '---'
+  const shares = slices.length
+    ? rows
+        .flatMap(({ name, shareBps }) => (shareBps === null ? [] : [`${name} ${formatSharePercent(shareBps)}`]))
+        .join(', ')
+    : ''
 
   return (
     <View className="gap-6">
-      <View className="gap-1">
-        <Text className="text-muted" style={typography.label}>
-          Jar total
-        </Text>
-        {holdings.state === 'loading' ? (
-          <View className="h-12 w-40 rounded-sm bg-default" accessible accessibilityLabel="Loading your Jar total" />
-        ) : (
-          <Text className="text-foreground" maxFontSizeMultiplier={1.6} style={[typography.hero, typography.amount]}>
-            {holdings.totalCents !== null ? formatCents(holdings.totalCents) : '---'}
-          </Text>
-        )}
-        {weekChange !== null ? (
-          <Text className="text-muted" style={[typography.label, typography.amount]}>
-            <Text className={weekChange < 0 ? 'text-moneta-down' : weekChange > 0 ? 'text-moneta-up' : 'text-muted'}>
-              {formatPercentChange(weekChange)}
-            </Text>
-            {' over the last 7 days'}
-          </Text>
-        ) : null}
-        {isSimulated || holdings.items.some((item) => item.simulated) ? (
-          <Text className="text-muted" style={typography.caption}>
-            Simulated holdings from Demo purchases.
-          </Text>
-        ) : null}
-      </View>
+      <JarUiRing
+        accessibilityLabel={`Jar total ${total}${simulated ? ', simulated' : ''}.${
+          shares ? ` ${preview ? 'Planned mix' : 'Mix'}: ${shares}.` : ''
+        }`}
+        caption={simulated ? 'Simulated' : undefined}
+        loading={holdings.state === 'loading'}
+        preview={preview}
+        slices={slices}
+        total={total}
+      />
 
       {!hasPlan && heldCount === 0 ? (
         <View className="gap-4">
@@ -115,49 +106,27 @@ export function JarPlanPanel({
         </View>
       ) : null}
 
-      <JarUiHoldingsList
-        items={holdings.items}
+      {hasPlan ? (
+        <JarUiNextSaveBlock
+          nextSave={nextSave}
+          onRequestReminderPermission={onRequestReminderPermission}
+          onRetry={onRetry}
+          onReviewBuy={onReviewBuy}
+          plan={plan}
+          reminder={reminder}
+        />
+      ) : null}
+
+      <JarUiMixList
+        detail={hasPlan ? `${formatCents(plan.weeklyCents)} a week` : undefined}
+        heading={hasPlan ? 'Your mix' : 'In your Jar'}
         message={holdings.message}
+        onEdit={hasPlan ? onEdit : undefined}
+        rows={rows}
         state={holdings.state}
-        totalCents={holdings.totalCents}
       />
 
-      {hasPlan ? (
-        <>
-          <JarUiNextSaveBlock
-            nextSave={nextSave}
-            onRequestReminderPermission={onRequestReminderPermission}
-            onRetry={onRetry}
-            onReviewBuy={onReviewBuy}
-            plan={plan}
-            reminder={reminder}
-          />
-
-          <View className="gap-3">
-            <View className="flex-row items-baseline justify-between gap-3">
-              <Text className="text-muted" style={typography.label}>
-                Your mix
-              </Text>
-              <Text className="text-muted" style={[typography.label, typography.amount]}>
-                {`${formatCents(plan.weeklyCents)} a week`}
-              </Text>
-            </View>
-            <JarUiMixBars rows={mixRows} showValue={heldCount > 0} />
-            <View className="flex-row flex-wrap items-center justify-between gap-3">
-              <Text className="text-muted flex-1" style={typography.caption}>
-                The bar shows where each holding sits today. The thin mark is your target.
-              </Text>
-              <View>
-                <Button className="min-h-11 rounded-xl" onPress={onEdit} size="sm" variant="ghost">
-                  Edit plan
-                </Button>
-              </View>
-            </View>
-          </View>
-
-          <JarUiRecap recap={recap} showAggregate={weekChange === null} />
-        </>
-      ) : null}
+      {hasPlan ? <JarUiRecap recap={recap} /> : null}
 
       {heldCount === 0 && hasPlan ? (
         <Text className="text-muted" style={typography.caption}>

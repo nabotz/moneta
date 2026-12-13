@@ -23,6 +23,7 @@ export function ShellUiAction({
   busy = false,
   disabled = false,
   primary = true,
+  gold = false,
   onDarkSurface = false,
   onPress,
   testID,
@@ -31,19 +32,26 @@ export function ShellUiAction({
   busy?: boolean
   disabled?: boolean
   primary?: boolean
+  /** Gold marks the one action on a screen that moves the user toward owning something: buy, sign or save. */
+  gold?: boolean
   onDarkSurface?: boolean
   onPress(): void
   testID?: string
 }) {
-  const [foreground, background, surface, pressedPrimary] = useCSSVariable([
+  const [foreground, background, surface, pressedPrimary, action, pressedAction, onAction] = useCSSVariable([
     '--foreground',
     '--background',
     '--moneta-raised',
     '--moneta-primary-pressed',
+    '--moneta-action',
+    '--moneta-action-pressed',
+    '--moneta-on-action',
   ]) as string[]
-  const motion = usePressScale(primary ? 0.97 : 0.98)
-  const color = primary ? background : onDarkSurface ? '#f4f4f5' : foreground
   const blocked = disabled || busy
+  const useGold = primary && gold && !blocked
+  const filled = useGold ? { rest: action, pressed: pressedAction } : { rest: foreground, pressed: pressedPrimary }
+  const motion = usePressScale(primary ? 0.97 : 0.98)
+  const color = primary ? (useGold ? onAction : background) : onDarkSurface ? '#f4f4f5' : foreground
 
   return (
     <Animated.View style={motion.style}>
@@ -60,8 +68,8 @@ export function ShellUiAction({
           minHeight: primary ? 52 : 48,
           backgroundColor: primary
             ? pressed
-              ? pressedPrimary
-              : foreground
+              ? filled.pressed
+              : filled.rest
             : pressed
               ? onDarkSurface
                 ? '#1d1d20'

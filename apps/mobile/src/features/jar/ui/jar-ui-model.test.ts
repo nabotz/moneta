@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { deriveMixRows, describeTargets, hasSimulatedValue, isEmptyPlan } from './jar-ui-model'
+import { deriveJarRingMix, deriveJarRows, describeTargets, hasSimulatedValue, isEmptyPlan } from './jar-ui-model'
 import type { JarUiAssetOption, JarUiHoldings, JarUiPlan } from './jar-ui-types'
 
 const catalog: JarUiAssetOption[] = [
@@ -35,42 +35,74 @@ function holdings(overrides: Partial<JarUiHoldings> = {}): JarUiHoldings {
   }
 }
 
-describe('deriveMixRows', () => {
-  it('measures current weight against the Jar total only', () => {
-    const rows = deriveMixRows(plan().targets, catalog, holdings())
-    expect(rows.map((row) => row.currentBps)).toEqual([5699, 4301])
-    expect(rows.map((row) => row.targetBps)).toEqual([6000, 4000])
+describe('deriveJarRingMix', () => {
+  it.each(['ready', 'stale'] as const)('previews the planned mix after an empty %s read', (state) => {
+    expect(deriveJarRingMix(plan().targets, holdings({ state, totalCents: 0, items: [] }))).toEqual({
+      preview: true,
+      slices: [
+        { assetId: 'apple', weight: 6000 },
+        { assetId: 'nvidia', weight: 4000 },
+      ],
+    })
   })
 
-  it('leaves current weight unknown while there is nothing to weigh', () => {
-    const rows = deriveMixRows(plan().targets, catalog, { state: 'ready', totalCents: 0, items: [] })
-    expect(rows.every((row) => row.currentBps === null)).toBe(true)
-    expect(rows.every((row) => row.valueCents === null)).toBe(true)
+  it.each(['loading', 'unavailable', 'error'] as const)('uses a plain track when holdings are %s', (state) => {
+    expect(deriveJarRingMix(plan().targets, holdings({ state, totalCents: null, items: [] }))).toEqual({
+      preview: false,
+      slices: [],
+    })
   })
 
-  it('never counts a holding outside the plan', () => {
-    const rows = deriveMixRows(
-      plan().targets,
+  it('uses holding values for a known mix', () => {
+    expect(deriveJarRingMix(plan().targets, holdings())).toEqual({
+      preview: false,
+      slices: [
+        { assetId: 'apple', weight: 5300 },
+        { assetId: 'nvidia', weight: 4000 },
+      ],
+    })
+  })
+})
+
+describe('deriveJarRows', () => {
+  it('lists holdings by value with their share of the Jar total', () => {
+    const rows = deriveJarRows(plan().targets, catalog, holdings())
+    expect(rows.map((row) => [row.assetId, row.shareBps, row.valueCents])).toEqual([
+      ['apple', 5699, 5300],
+      ['nvidia', 4301, 4000],
+    ])
+  })
+
+  it('previews the planned shares before the first save', () => {
+    const rows = deriveJarRows(plan().targets, catalog, { state: 'ready', totalCents: 0, items: [] })
+    expect(rows.map((row) => [row.assetId, row.shareBps, row.valueCents])).toEqual([
+      ['apple', 6000, null],
+      ['nvidia', 4000, null],
+    ])
+  })
+
+  it('keeps a holding outside the plan and adds planned companies not bought yet', () => {
+    const rows = deriveJarRows(
+      [{ assetId: 'nvidia', weightBps: 10_000 }],
       catalog,
       holdings({
         totalCents: 5300,
         items: [{ assetId: 'apple', symbol: 'AAPL', name: 'Apple', valueCents: 5300 }],
       }),
     )
-    expect(rows.find((row) => row.assetId === 'nvidia')?.currentBps).toBe(0)
-    expect(rows).toHaveLength(2)
+    expect(rows.map((row) => [row.assetId, row.shareBps, row.valueCents])).toEqual([
+      ['apple', 10_000, 5300],
+      ['nvidia', 0, null],
+    ])
   })
 
-  it('carries the simulated flag from the holding', () => {
-    const rows = deriveMixRows(
+  it('carries catalog names and logo paths', () => {
+    const rows = deriveJarRows(
       plan().targets,
-      catalog,
-      holdings({
-        totalCents: 500,
-        items: [{ assetId: 'apple', symbol: 'AAPL', name: 'Apple', valueCents: 500, simulated: true }],
-      }),
+      [{ ...catalog[0], name: 'Apple Inc.', logoPath: '/logos/1/large/apple.png' }, ...catalog.slice(1)],
+      holdings(),
     )
-    expect(rows.find((row) => row.assetId === 'apple')?.simulated).toBe(true)
+    expect(rows[0]).toMatchObject({ name: 'Apple Inc.', logoPath: '/logos/1/large/apple.png' })
   })
 })
 

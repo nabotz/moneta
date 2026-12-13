@@ -118,13 +118,13 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
         name: item.name,
         buyable: Boolean(item.solana?.buyable),
         leveraged: Boolean(item.leveraged),
+        logoPath: item.logoPath,
       })),
     [jar.catalog],
   )
   const catalogState =
     jar.catalogStatus === 'stale-catalog' ? 'stale' : jar.catalogStatus === 'sample-data' ? 'ready' : jar.catalogStatus
-  const mixHoldings = holdingsView(jar.valuation)
-  const holdings = jar.demoPortfolio ? holdingsView(jar.demoPortfolio) : mixHoldings
+  const holdings = holdingsView(jar.demoPortfolio ?? jar.valuation)
   const proposal = jar.basketProposal
   const selectedAsset =
     typeof addAsset === 'string' && addAsset !== dismissedAsset && catalogState === 'ready'
@@ -194,7 +194,6 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
         draftSource={draft?.source}
         holdings={holdings}
         isSimulated={mode === 'demo'}
-        mixHoldings={mixHoldings}
         nextSave={nextSaveView(jar.nextSave, catalog)}
         onCancelEdit={() => {
           clearConsumedTargets()

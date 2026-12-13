@@ -1,24 +1,30 @@
+import { Button } from 'heroui-native/button'
 import { Text, View } from 'react-native'
 
+import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
 import { typography } from '@/theme/typography'
 
-import { formatCents, formatQuantity, formatWeightPercent } from './jar-ui-format'
-import type { JarUiHolding } from './jar-ui-types'
+import { formatCents, formatSharePercent } from './jar-ui-format'
+import type { JarUiListRow } from './jar-ui-model'
+import type { JarUiDataState } from './jar-ui-types'
 
 /**
- * Holdings are the money already in the Jar. The saved target mix is drawn
- * separately so a first purchase is never mistaken for a plan.
+ * The companies in the Jar, each with its logo, share and value. The logos double as the ring's legend.
  */
-export function JarUiHoldingsList({
-  items,
-  totalCents,
+export function JarUiMixList({
+  rows,
+  heading,
+  detail,
   state,
   message,
+  onEdit,
 }: {
-  items: JarUiHolding[]
-  totalCents: number | null
-  state: 'loading' | 'ready' | 'stale' | 'unavailable' | 'error'
+  rows: JarUiListRow[]
+  heading: string
+  detail?: string
+  state: JarUiDataState
   message?: string
+  onEdit?: () => void
 }) {
   if (state === 'loading') {
     return (
@@ -27,34 +33,38 @@ export function JarUiHoldingsList({
       </Text>
     )
   }
-  if (items.length === 0) return null
+  if (rows.length === 0) return null
 
   return (
     <View>
       <View className="flex-row items-baseline justify-between gap-3 pb-1">
         <Text className="text-muted" style={typography.label}>
-          In your Jar
+          {heading}
         </Text>
-        {totalCents !== null ? (
+        {detail ? (
           <Text className="text-muted" style={[typography.label, typography.amount]}>
-            {formatCents(totalCents)}
+            {detail}
           </Text>
         ) : null}
       </View>
-      {items.map((item) => (
-        <View key={item.assetId} className="flex-row items-baseline justify-between gap-3 border-b border-border py-3">
+      {rows.map((row) => (
+        <View key={row.assetId} className="flex-row items-center gap-3 border-t border-border py-3">
+          <ExploreUiCompanyMark logoPath={row.logoPath} symbol={row.symbol} size={30} />
           <View className="flex-1 gap-0.5">
-            <Text className="text-foreground" style={typography.strong}>
-              {item.name}
+            <Text className="text-foreground" numberOfLines={1} style={typography.strong}>
+              {row.name}
             </Text>
-            <Text className="text-muted" style={typography.caption}>
-              {item.simulated ? 'Simulated ' : ''}
-              {item.quantityUi !== undefined ? `${formatQuantity(item.quantityUi)} ${item.symbol}` : item.symbol}
-            </Text>
+            {row.shareBps !== null ? (
+              <Text className="text-muted" style={[typography.caption, typography.amount]}>
+                {formatSharePercent(row.shareBps)}
+              </Text>
+            ) : null}
           </View>
-          <Text className="text-foreground" style={[typography.strong, typography.amount]}>
-            {formatCents(item.valueCents)}
-          </Text>
+          {row.valueCents !== null ? (
+            <Text className="text-foreground" style={[typography.strong, typography.amount]}>
+              {formatCents(row.valueCents)}
+            </Text>
+          ) : null}
         </View>
       ))}
       {state === 'stale' || state === 'unavailable' || state === 'error' ? (
@@ -62,60 +72,13 @@ export function JarUiHoldingsList({
           {message ?? 'These values are from an earlier check.'}
         </Text>
       ) : null}
-    </View>
-  )
-}
-
-export function JarUiMixBars({
-  rows,
-  showValue,
-}: {
-  rows: {
-    assetId: string
-    symbol: string
-    name: string
-    targetBps: number
-    currentBps: number | null
-    valueCents: number | null
-  }[]
-  showValue: boolean
-}) {
-  return (
-    <View>
-      {rows.map((row) => {
-        const current = row.currentBps
-        const label =
-          current === null
-            ? `${formatWeightPercent(row.targetBps)} target`
-            : `Now ${formatWeightPercent(current)}, target ${formatWeightPercent(row.targetBps)}`
-        return (
-          <View key={row.assetId} className="gap-2 border-b border-border py-3">
-            <View className="flex-row items-baseline justify-between gap-3">
-              <Text className="flex-1 text-foreground" style={typography.strong} numberOfLines={1}>
-                {row.name}
-              </Text>
-              {showValue && row.valueCents !== null ? (
-                <Text className="text-foreground" style={[typography.body, typography.amount]}>
-                  {formatCents(row.valueCents)}
-                </Text>
-              ) : null}
-            </View>
-            <View className="h-1 justify-center bg-default">
-              <View
-                className="absolute h-1 bg-moneta-gold"
-                style={{ left: 0, width: `${Math.min(100, (current ?? 0) / 100)}%` }}
-              />
-              <View
-                className="absolute w-0.5 bg-foreground"
-                style={{ left: `${Math.min(100, row.targetBps / 100)}%`, top: -3, height: 10 }}
-              />
-            </View>
-            <Text className="text-muted" style={typography.caption}>
-              {label}
-            </Text>
-          </View>
-        )
-      })}
+      {onEdit ? (
+        <View className="flex-row justify-end pt-2">
+          <Button className="min-h-11 rounded-xl" onPress={onEdit} size="sm" variant="ghost">
+            Edit plan
+          </Button>
+        </View>
+      ) : null}
     </View>
   )
 }

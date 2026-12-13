@@ -6,6 +6,7 @@ import {
   formatDateLabel,
   formatPercentChange,
   formatQuantity,
+  formatSharePercent,
   formatWeekday,
   formatWeightPercent,
   parseAmountInput,
@@ -42,6 +43,12 @@ describe('formatWeightPercent', () => {
     expect(formatWeightPercent(6000)).toBe('60%')
     expect(formatWeightPercent(3333)).toBe('33.33%')
     expect(formatWeightPercent(1)).toBe('0.01%')
+  })
+})
+
+describe('formatSharePercent', () => {
+  it('rounds Jar shares to whole percentages', () => {
+    expect([5097, 4903, 0, 10_000].map(formatSharePercent)).toEqual(['51%', '49%', '0%', '100%'])
   })
 })
 
