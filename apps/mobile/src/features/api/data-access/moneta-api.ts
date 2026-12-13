@@ -23,6 +23,8 @@ import { getInstallId } from './install-id'
 export { MonetaApiError } from '../util/moneta-api-error'
 
 const baseUrl = process.env.EXPO_PUBLIC_PROXY_URL?.trim().replace(/\/+$/, '')
+// The Worker gets 14 seconds. Leave time for the upload and response to travel.
+const SCAN_TIMEOUT_MS = 20_000
 export const isMockApi = !baseUrl
 
 export function assetLogoUri(path?: string) {
@@ -117,7 +119,19 @@ export const monetaApi = {
       { params: { type, currency }, signal },
     ).then((catalog) => ({ ...catalog, data: catalog.data.map(catalogDisplay) })),
 
-  scan: (input: ScanInput) => request('/scan', ScanResponse, () => responses.scan, { body: ScanRequest.parse(input) }),
+  async scan(input: ScanInput) {
+    const body = ScanRequest.parse(input)
+    const controller = new AbortController()
+    const timer = setTimeout(() => controller.abort(), SCAN_TIMEOUT_MS)
+    try {
+      return await request('/scan', ScanResponse, () => responses.scan, { body, signal: controller.signal })
+    } catch (error) {
+      if (controller.signal.aborted) throw new MonetaApiError('The scan connection timed out. Please try again.', true)
+      throw error
+    } finally {
+      clearTimeout(timer)
+    }
+  },
 
   asset: (id: string, { range, currency }: AssetDetailParams = {}, signal?: AbortSignal) =>
     request(

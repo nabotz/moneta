@@ -109,6 +109,7 @@ export function ScanFeatureEntry() {
           {message}
         </Text>
       ) : null}
+      {state.status === 'uploading' && !isMockApi ? <ScanWaitMessage /> : null}
       {state.status === 'idle' && canSubmit ? <ScanPrivacy /> : null}
       {canSubmit && (busy || state.status === 'idle' || (state.status === 'error' && state.retryable)) ? (
         <ShellUiAction
@@ -133,6 +134,21 @@ export function ScanFeatureEntry() {
         Choose another photo
       </ScanButton>
     </ShellUiPage>
+  )
+}
+
+function ScanWaitMessage() {
+  const [visible, setVisible] = useState(false)
+  useEffect(() => {
+    const timer = setTimeout(() => setVisible(true), 5_000)
+    return () => clearTimeout(timer)
+  }, [])
+
+  if (!visible) return null
+  return (
+    <Text accessibilityLiveRegion="polite" className="text-foreground" style={typography.body}>
+      Still scanning. Hard photos can take about 15 seconds.
+    </Text>
   )
 }
 
@@ -294,7 +310,7 @@ function ScanPrivacy({ overCamera = false }: { overCamera?: boolean }) {
     <Text className={overCamera ? 'text-white' : 'text-muted'} style={typography.caption}>
       {isMockApi
         ? 'This build uses sample results. Photos stay on this device.'
-        : 'Photos go to Google Gemini or Cloudflare Workers AI. Google may use them to improve its products. Avoid personal photos.'}
+        : 'Photos may go to Google Gemini and Cloudflare Workers AI. Google may use them to improve its products. Avoid personal photos.'}
     </Text>
   )
 }

@@ -8,7 +8,7 @@ export const GEMINI_MODEL = 'gemini-3.1-flash-lite';
 export const WORKERS_AI_MODEL = '@cf/google/gemma-4-26b-a4b-it';
 const FIRST_ATTEMPT_MS = 3200;
 const RETRY_MS = 2000;
-const FALLBACK_RESERVE_MS = 4500;
+export const GEMMA_HEDGE_DELAY_MS = 2800;
 
 const company = ScanResult.shape.companies.element.pick({ relation: true, why: true, confidence: true }).extend({
   name: z.string().trim().min(1).max(120),
@@ -16,13 +16,7 @@ const company = ScanResult.shape.companies.element.pick({ relation: true, why: t
   why: z.string().trim().min(1).max(300),
 });
 const outputSchema = z.object({
-  seen: z
-    .array(
-      ScanResult.shape.seen.element.extend({
-        label: z.string().trim().min(1).max(120),
-      }),
-    )
-    .max(8),
+  seen: z.array(ScanResult.shape.seen.element.extend({ label: z.string().trim().min(1).max(120) })).max(8),
   companies: z.array(company).max(5),
 });
 export type VisionResult = z.infer<typeof outputSchema>;
@@ -84,12 +78,7 @@ const completionSchema = z.object({
       }),
     )
     .optional(),
-  usage: z
-    .object({
-      prompt_tokens: z.number().nonnegative(),
-      completion_tokens: z.number().nonnegative(),
-    })
-    .optional(),
+  usage: z.object({ prompt_tokens: z.number().nonnegative(), completion_tokens: z.number().nonnegative() }).optional(),
 });
 
 export class VisionError extends Error {
@@ -97,70 +86,155 @@ export class VisionError extends Error {
     readonly kind:
       'config' | 'timeout' | 'upstream' | 'redirect' | 'invalid_output' | 'schema_unsupported' | 'fallback_unavailable',
     readonly upstreamStatus?: number,
-    readonly provider: 'gemini' | 'workers_ai' = 'gemini',
+    readonly provider: VisionProvider = 'gemini',
   ) {
     super(`Vision ${kind}`);
   }
 }
 
-interface VisionOptions {
+type VisionProvider = 'gemini' | 'workers_ai';
+
+export interface VisionOptions {
   fetchImpl?: typeof fetch;
-  onUsage?: (usage: { input: number; output: number }, model?: string) => void;
+  onUsage?: (usage: { input: number; output: number }, provider: VisionProvider, model?: string) => void;
+  onSelected?: (vision: VisionResult, provider: VisionProvider) => void;
+  onFailure?: (error: VisionError) => void;
   deadline?: number;
+  signal?: AbortSignal;
 }
 
-export async function analyzePhoto(imageBase64: string, env: Env, options: VisionOptions = {}): Promise<VisionResult> {
+type Candidate<T> = { result: T; matched: boolean; fallbackScore: number };
+
+export async function analyzePhoto<T>(
+  imageBase64: string,
+  env: Env,
+  evaluate: (vision: VisionResult) => Candidate<T>,
+  options: VisionOptions = {},
+): Promise<T> {
+  const controller = new AbortController();
+  const cancel = () => controller.abort(options.signal?.reason);
+  options.signal?.throwIfAborted();
+  options.signal?.addEventListener('abort', cancel, { once: true });
+  const signal = controller.signal;
   const deadline = options.deadline ?? Date.now() + SCAN_TIMEOUT_MS;
+  const messages = visionMessages(imageBase64);
+  let timer: ReturnType<typeof setTimeout> | undefined;
+
+  async function outcome(provider: VisionProvider, run: () => Promise<VisionResult>) {
+    try {
+      const vision = await run();
+      signal.throwIfAborted();
+      return { provider, vision, candidate: evaluate(vision) } as const;
+    } catch (error) {
+      return { provider, error } as const;
+    }
+  }
+
+  try {
+    const gemini = outcome('gemini', () => runGemini(messages, env, deadline, signal, options));
+    const ai = env.AI;
+    if (!ai) {
+      const only = await gemini;
+      if ('error' in only) throw only.error;
+      options.onSelected?.(only.vision, only.provider);
+      return only.candidate.result;
+    }
+
+    let startGemma!: () => void;
+    const start = new Promise<void>((resolve) => {
+      startGemma = resolve;
+      timer = setTimeout(resolve, GEMMA_HEDGE_DELAY_MS);
+    });
+    const gemma = start.then(() => outcome('workers_ai', () => runGemma(ai, messages, deadline, signal, options)));
+    const first = await Promise.race([gemini, gemma]);
+    let winner = first;
+    if (!first.candidate?.matched) {
+      if (first.provider === 'gemini') startGemma();
+      const second = await (first.provider === 'gemini' ? gemma : gemini);
+      if (
+        second.candidate &&
+        (second.candidate.matched ||
+          !first.candidate ||
+          second.candidate.fallbackScore > first.candidate.fallbackScore ||
+          (second.candidate.fallbackScore === first.candidate.fallbackScore && second.provider === 'gemini'))
+      ) {
+        winner = second;
+      } else if (!first.candidate && !second.candidate) {
+        // Keep the harder timeout or the Gemma error after an unsuccessful race.
+        winner =
+          first.error instanceof VisionError && first.error.kind === 'timeout'
+            ? first
+            : second.error instanceof VisionError && second.error.kind === 'timeout'
+              ? second
+              : first.provider === 'workers_ai'
+                ? first
+                : second;
+      }
+    }
+    if ('error' in winner) throw winner.error;
+    options.onSelected?.(winner.vision, winner.provider);
+    return winner.candidate.result;
+  } catch (error) {
+    if (error instanceof VisionError) options.onFailure?.(error);
+    throw error;
+  } finally {
+    clearTimeout(timer);
+    controller.abort();
+    options.signal?.removeEventListener('abort', cancel);
+  }
+}
+
+async function runGemini(
+  messages: ReturnType<typeof visionMessages>,
+  env: Env,
+  deadline: number,
+  raceSignal: AbortSignal,
+  options: VisionOptions,
+) {
   const apiKey = env.VISION_API_KEY?.trim();
   const baseUrl = (env.VISION_BASE_URL ?? GEMINI_BASE_URL).replace(/\/$/, '');
   const model = env.VISION_MODEL?.trim();
   if (!apiKey || !model || baseUrl !== GEMINI_BASE_URL) throw new VisionError('config');
 
   const fetchImpl = options.fetchImpl ?? fetch;
-  const messages = visionMessages(imageBase64);
-  const payload = {
-    model,
-    reasoning_effort: 'minimal',
-    max_tokens: 1024,
-    messages,
-  };
-  const retryDeadline = deadline - FALLBACK_RESERVE_MS;
-  // Preserve room for the retry even if body parsing or quota checks took time.
-  const firstDeadline = Math.min(Date.now() + FIRST_ATTEMPT_MS, retryDeadline - RETRY_MS);
+  const payload = { model, reasoning_effort: 'minimal', max_tokens: 1024, messages };
+  const firstDeadline = Math.min(Date.now() + FIRST_ATTEMPT_MS, deadline);
 
   async function gemini(attemptDeadline: number, structured: boolean) {
     let upstreamStatus: number | undefined;
     try {
-      return await beforeDeadline(attemptDeadline, async (signal) => {
-        const response = await fetchImpl(`${baseUrl}/chat/completions`, {
-          method: 'POST',
-          headers: {
-            authorization: `Bearer ${apiKey}`,
-            'content-type': 'application/json',
-          },
-          // Workers support manual redirects. Never resend the key and photo to another URL.
-          redirect: 'manual',
-          signal,
-          body: JSON.stringify(structured ? { ...payload, response_format: responseFormat } : payload),
-        });
-        signal.throwIfAborted();
-        if (response.redirected || response.status === 0 || (response.status >= 300 && response.status < 400)) {
-          void response.body?.cancel().catch(() => undefined);
-          throw new VisionError('redirect', response.status);
-        }
-        if (!response.ok) {
-          upstreamStatus = response.status;
-          if (structured && response.status === 400 && (await rejectsSchema(response))) {
-            throw new VisionError('schema_unsupported', 400);
+      return await beforeDeadline(
+        attemptDeadline,
+        async (signal) => {
+          const response = await fetchImpl(`${baseUrl}/chat/completions`, {
+            method: 'POST',
+            headers: { authorization: `Bearer ${apiKey}`, 'content-type': 'application/json' },
+            // Workers support manual redirects. Never resend the key and photo to another URL.
+            redirect: 'manual',
+            signal,
+            body: JSON.stringify(structured ? { ...payload, response_format: responseFormat } : payload),
+          });
+          signal.throwIfAborted();
+          if (response.redirected || response.status === 0 || (response.status >= 300 && response.status < 400)) {
+            void response.body?.cancel().catch(() => undefined);
+            throw new VisionError('redirect', response.status);
           }
-          void response.body?.cancel().catch(() => undefined);
-          throw new VisionError('upstream', response.status);
-        }
-        const result: unknown = await response.json();
-        signal.throwIfAborted();
-        return readCompletion(result, 'gemini', options.onUsage);
-      });
+          if (!response.ok) {
+            upstreamStatus = response.status;
+            if (structured && response.status === 400 && (await rejectsSchema(response))) {
+              throw new VisionError('schema_unsupported', 400);
+            }
+            void response.body?.cancel().catch(() => undefined);
+            throw new VisionError('upstream', response.status);
+          }
+          const result: unknown = await response.json();
+          signal.throwIfAborted();
+          return readCompletion(result, 'gemini', options.onUsage);
+        },
+        raceSignal,
+      );
     } catch (error) {
+      raceSignal.throwIfAborted();
       if (error instanceof VisionError) throw error;
       if (upstreamStatus === 400) throw new VisionError('upstream', 400);
       if (error instanceof DeadlineExceeded) throw new VisionError('timeout');
@@ -169,51 +243,57 @@ export async function analyzePhoto(imageBase64: string, env: Env, options: Visio
     }
   }
 
-  // A request that already used its Gemini window must fail without dispatching a photo.
-  if (Date.now() >= firstDeadline) throw new VisionError('timeout');
-  let allowFallback: boolean;
+  let transient: boolean;
   let structured: boolean;
   try {
     return await gemini(firstDeadline, true);
   } catch (error) {
     if (!(error instanceof VisionError)) throw error;
-    allowFallback = canFailOver(error);
-    if (!allowFallback && error.kind !== 'invalid_output' && error.kind !== 'schema_unsupported') throw error;
+    transient = isTransient(error);
+    if (!transient && error.kind !== 'invalid_output' && error.kind !== 'schema_unsupported') throw error;
     structured = error.kind !== 'schema_unsupported';
   }
-  const secondDeadline = Math.min(Date.now() + RETRY_MS, retryDeadline);
-  if (Date.now() >= secondDeadline) throw new VisionError('timeout');
+  const secondDeadline = Math.min(Date.now() + RETRY_MS, deadline);
   try {
     return await gemini(secondDeadline, structured);
   } catch (error) {
-    if (!allowFallback || !canFailOver(error)) throw error;
+    if (!env.AI && transient && isTransient(error)) {
+      throw new VisionError('fallback_unavailable', undefined, 'workers_ai');
+    }
+    throw error;
   }
+}
 
-  const ai = env.AI;
-  if (!ai) throw new VisionError('fallback_unavailable', undefined, 'workers_ai');
+async function runGemma(
+  ai: NonNullable<Env['AI']>,
+  messages: ReturnType<typeof visionMessages>,
+  deadline: number,
+  raceSignal: AbortSignal,
+  options: VisionOptions,
+) {
   try {
-    return await beforeDeadline(deadline, async (signal) => {
-      const result = await ai.run(
-        WORKERS_AI_MODEL,
-        {
-          messages,
-          max_completion_tokens: 1024,
-          temperature: 0,
-          chat_template_kwargs: { enable_thinking: false },
-        },
-        { signal },
-      );
-      signal.throwIfAborted();
-      return readCompletion(result, 'workers_ai', options.onUsage);
-    });
+    return await beforeDeadline(
+      deadline,
+      async (signal) => {
+        const result = await ai.run(
+          WORKERS_AI_MODEL,
+          { messages, max_completion_tokens: 1024, temperature: 0, chat_template_kwargs: { enable_thinking: false } },
+          { signal },
+        );
+        signal.throwIfAborted();
+        return readCompletion(result, 'workers_ai', options.onUsage);
+      },
+      raceSignal,
+    );
   } catch (error) {
+    raceSignal.throwIfAborted();
     if (error instanceof DeadlineExceeded) throw new VisionError('timeout', undefined, 'workers_ai');
     if (error instanceof VisionError) throw error;
     throw new VisionError('upstream', undefined, 'workers_ai');
   }
 }
 
-function canFailOver(error: unknown) {
+function isTransient(error: unknown) {
   return (
     error instanceof VisionError &&
     (error.kind === 'timeout' || (error.kind === 'upstream' && error.upstreamStatus === 503))
@@ -223,15 +303,7 @@ function canFailOver(error: unknown) {
 function visionMessages(imageBase64: string): AiModels[typeof WORKERS_AI_MODEL]['inputs']['messages'] {
   return [
     { role: 'system', content: prompt },
-    {
-      role: 'user',
-      content: [
-        {
-          type: 'image_url',
-          image_url: { url: `data:image/jpeg;base64,${imageBase64}` },
-        },
-      ],
-    },
+    { role: 'user', content: [{ type: 'image_url', image_url: { url: `data:image/jpeg;base64,${imageBase64}` } }] },
   ];
 }
 
@@ -249,7 +321,7 @@ function readCompletion(value: unknown, provider: VisionError['provider'], onUsa
   const completion = completionSchema.safeParse(value);
   if (completion.success) {
     const { choices, usage, model } = completion.data;
-    if (usage) onUsage?.({ input: usage.prompt_tokens, output: usage.completion_tokens }, model);
+    if (usage) onUsage?.({ input: usage.prompt_tokens, output: usage.completion_tokens }, provider, model);
     const choice = choices?.[0];
     const content = choice?.message?.content;
     if (content && (!choice.finish_reason || choice.finish_reason === 'stop')) {

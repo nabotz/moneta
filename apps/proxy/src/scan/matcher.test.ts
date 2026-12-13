@@ -87,17 +87,19 @@ describe('scan matcher', () => {
   });
 
   it('chooses a specific theme with catalog-valid IDs or a broad fallback', () => {
-    expect(matcher.fallbackFor([{ label: 'Ceramic mugs', confidence: 0.95 }])?.assetIds).toEqual(['starbucks']);
-    expect(matcher.fallbackFor([{ label: 'Steaming spring', confidence: 0.99 }])?.assetIds).toEqual([
+    expect(matcher.fallbackFor([{ label: 'Ceramic mugs', confidence: 0.95 }]).fallback?.assetIds).toEqual([
+      'starbucks',
+    ]);
+    expect(matcher.fallbackFor([{ label: 'Steaming spring', confidence: 0.99 }]).fallback?.assetIds).toEqual([
       'invesco-qqq-etf',
     ]);
     expect(
       matcher.fallbackFor([
         { label: 'Gold bars', confidence: 0.85 },
         { label: 'tea', confidence: 0.95 },
-      ])?.assetIds,
+      ]).fallback?.assetIds,
     ).toEqual(['gold']);
-    expect(createMatcher(catalog, null, null).fallbackFor([])?.assetIds).toEqual(['invesco-qqq-etf']);
-    expect(createMatcher([], null, themes).fallbackFor([])).toBeUndefined();
+    expect(createMatcher(catalog, null, null).fallbackFor([]).fallback?.assetIds).toEqual(['invesco-qqq-etf']);
+    expect(createMatcher([], null, themes).fallbackFor([]).fallback).toBeUndefined();
   });
 });

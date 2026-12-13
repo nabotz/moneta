@@ -119,7 +119,7 @@ export function createMatcher(
     return [...matches.values()].sort((left, right) => rank(right) - rank(left)).slice(0, 5);
   }
 
-  function fallbackFor(seen: VisionResult['seen']): ScanResult['fallback'] {
+  function fallbackFor(seen: VisionResult['seen']): { fallback: ScanResult['fallback']; score: number } {
     const labels = seen.map(({ label, confidence }) => ({ label: ` ${words(label)} `, confidence }));
     let matchedTheme: (typeof themes)[number] | undefined;
     let bestScore = 0;
@@ -139,13 +139,19 @@ export function createMatcher(
     }
     if (matchedTheme) {
       return {
-        reason: 'No specific company matched the catalog. Explore assets related to what the photo shows.',
-        assetIds: matchedTheme.assetIds,
+        fallback: {
+          reason: 'No specific company matched the catalog. Explore assets related to what the photo shows.',
+          assetIds: matchedTheme.assetIds,
+        },
+        score: 1 + bestScore,
       };
     }
-    return defaultIds.length
-      ? { reason: 'No specific company matched the catalog. Explore broad-market funds.', assetIds: defaultIds }
-      : undefined;
+    return {
+      fallback: defaultIds.length
+        ? { reason: 'No specific company matched the catalog. Explore broad-market funds.', assetIds: defaultIds }
+        : undefined,
+      score: Math.max(0, ...seen.map(({ confidence }) => confidence)),
+    };
   }
 
   return { matchCompanies, fallbackFor };

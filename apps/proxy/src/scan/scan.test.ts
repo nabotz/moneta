@@ -1,9 +1,16 @@
 import { ApiError, ScanResponse } from '@moneta/shared';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createApp } from '../app';
-import type { ScanAiBinding } from '../env';
+import { EdgeCache } from '../cache';
+import type { Env, ScanAiBinding } from '../env';
 import { handleScan } from './index';
-import { GEMINI_BASE_URL, GEMINI_MODEL, WORKERS_AI_MODEL, analyzePhoto } from './vision';
+import {
+  GEMINI_BASE_URL,
+  GEMINI_MODEL,
+  WORKERS_AI_MODEL,
+  analyzePhoto as hedgePhoto,
+  type VisionOptions,
+} from './vision';
 
 const env = { VISION_API_KEY: 'test-key', VISION_MODEL: GEMINI_MODEL };
 const imageBase64 = '/9j/2Q=='; // Signature bytes used only with mocked vision.
@@ -19,14 +26,21 @@ const vision = {
     },
   ],
 };
-const modelOutput = (result: unknown) => ({
-  choices: [{ message: { content: JSON.stringify(result) } }],
-});
+const modelOutput = (result: unknown) => ({ choices: [{ message: { content: JSON.stringify(result) } }] });
 const completion = (result: unknown) => Response.json(modelOutput(result));
 const busy = () => new Response('sensitive provider details', { status: 503 });
 const aiRun = () => vi.fn<ScanAiBinding['run']>().mockResolvedValue(modelOutput(vision));
 const body = (image = imageBase64) => JSON.stringify({ imageBase64: image, mimeType: 'image/jpeg' });
 const request = (requestBody = body()) => new Request('https://proxy.test/scan', { method: 'POST', body: requestBody });
+
+function analyzePhoto(image: string, env: Env, options: VisionOptions) {
+  return hedgePhoto(
+    image,
+    env,
+    (result) => ({ result, matched: result.companies.length > 0, fallbackScore: 0 }),
+    options,
+  );
+}
 
 afterEach(() => {
   vi.useRealTimers();
@@ -52,15 +66,12 @@ describe('Gemini scan client', () => {
 
   it('rejects a Gemini redirect without resending the photo or key', async () => {
     const fetchImpl = vi.fn<typeof fetch>().mockResolvedValue(Response.redirect('https://example.invalid/', 302));
-    const run = aiRun();
-
-    await expect(analyzePhoto(imageBase64, { ...env, AI: { run } }, { fetchImpl })).rejects.toMatchObject({
+    await expect(analyzePhoto(imageBase64, env, { fetchImpl })).rejects.toMatchObject({
       kind: 'redirect',
       upstreamStatus: 302,
     });
     expect(fetchImpl).toHaveBeenCalledTimes(1);
     expect(fetchImpl.mock.calls[0][1]?.redirect).toBe('manual');
-    expect(run).not.toHaveBeenCalled();
   });
 
   it('retries with prompt-only JSON if Gemini rejects the response format', async () => {
@@ -102,7 +113,7 @@ describe('Gemini scan client', () => {
 
   it('aborts a first attempt with a stalled body and retries with a fresh signal', async () => {
     vi.useFakeTimers();
-    const run = aiRun();
+    const run = aiRun().mockImplementation(() => new Promise(() => {}));
     const fetchImpl = vi
       .fn<typeof fetch>()
       .mockImplementationOnce(
@@ -123,19 +134,19 @@ describe('Gemini scan client', () => {
     await expect(scan).resolves.toEqual(vision);
     expect(fetchImpl.mock.calls[0][1]?.signal?.aborted).toBe(true);
     expect(fetchImpl.mock.calls[1][1]?.signal?.aborted).toBe(false);
-    expect(run).not.toHaveBeenCalled();
+    expect(run.mock.calls[0][2].signal.aborted).toBe(true);
   });
 
-  it('starts exactly one Workers AI vision call after two Gemini timeouts', async () => {
+  it('starts exactly one Gemma call at 2.8 seconds and cancels Gemini before its retry', async () => {
     vi.useFakeTimers();
     const run = aiRun();
     const fetchImpl = vi.fn<typeof fetch>(() => new Promise(() => {}));
     const scan = analyzePhoto(imageBase64, { ...env, AI: { run } }, { fetchImpl });
-    await vi.advanceTimersByTimeAsync(5199);
+    await vi.advanceTimersByTimeAsync(2799);
     expect(run).not.toHaveBeenCalled();
     await vi.advanceTimersByTimeAsync(1);
     await expect(scan).resolves.toEqual(vision);
-    expect(fetchImpl.mock.calls.map(([, init]) => init?.signal?.aborted)).toEqual([true, true]);
+    expect(fetchImpl.mock.calls.map(([, init]) => init?.signal?.aborted)).toEqual([true]);
     expect(run).toHaveBeenCalledTimes(1);
     expect(run).toHaveBeenCalledWith(
       WORKERS_AI_MODEL,
@@ -143,12 +154,7 @@ describe('Gemini scan client', () => {
         messages: expect.arrayContaining([
           {
             role: 'user',
-            content: [
-              {
-                type: 'image_url',
-                image_url: { url: `data:image/jpeg;base64,${imageBase64}` },
-              },
-            ],
+            content: [{ type: 'image_url', image_url: { url: `data:image/jpeg;base64,${imageBase64}` } }],
           },
         ]),
         chat_template_kwargs: { enable_thinking: false },
@@ -158,67 +164,106 @@ describe('Gemini scan client', () => {
     );
   });
 
-  it.each([400, 401, 403, 404, 429, 500, 502, 504])('fails closed on Gemini HTTP %s', async (status) => {
-    const run = aiRun();
+  it.each([400, 401, 403, 404, 429, 500, 502, 504])('limits Gemini HTTP %s to one attempt', async (status) => {
     const fetchImpl = vi
       .fn<typeof fetch>()
       .mockResolvedValue(Response.json({ error: { message: 'request rejected' } }, { status }));
-    await expect(analyzePhoto(imageBase64, { ...env, AI: { run } }, { fetchImpl })).rejects.toMatchObject({
+    await expect(analyzePhoto(imageBase64, env, { fetchImpl })).rejects.toMatchObject({
       kind: 'upstream',
       upstreamStatus: status,
     });
     expect(fetchImpl).toHaveBeenCalledTimes(1);
-    expect(run).not.toHaveBeenCalled();
   });
 
-  it('does not switch providers after a schema-only retry or a failed config check', async () => {
-    const run = aiRun();
+  it('preserves retry and configuration errors when Gemini is the only configured provider', async () => {
     const fetchImpl = vi
       .fn<typeof fetch>()
       .mockResolvedValueOnce(Response.json({ error: { message: 'Unsupported response_format' } }, { status: 400 }))
       .mockResolvedValueOnce(busy());
-    const bindings = { ...env, AI: { run } };
-    await expect(analyzePhoto(imageBase64, bindings, { fetchImpl })).rejects.toMatchObject({ upstreamStatus: 503 });
-    await expect(
-      analyzePhoto(imageBase64, { ...bindings, VISION_API_KEY: undefined }, { fetchImpl }),
-    ).rejects.toMatchObject({ kind: 'config' });
+    await expect(analyzePhoto(imageBase64, env, { fetchImpl })).rejects.toMatchObject({ upstreamStatus: 503 });
+    await expect(analyzePhoto(imageBase64, { ...env, VISION_API_KEY: undefined }, { fetchImpl })).rejects.toMatchObject(
+      { kind: 'config' },
+    );
     expect(fetchImpl).toHaveBeenCalledTimes(2);
-    expect(run).not.toHaveBeenCalled();
   });
 
-  it('does not switch providers when the retry returns invalid JSON', async () => {
+  it('uses Gemma without waiting for the hedge timer when Gemini exhausts its retry', async () => {
+    vi.useFakeTimers();
     const run = aiRun();
     const fetchImpl = vi
       .fn<typeof fetch>()
       .mockResolvedValueOnce(busy())
       .mockResolvedValueOnce(new Response('invalid body'));
-    await expect(analyzePhoto(imageBase64, { ...env, AI: { run } }, { fetchImpl })).rejects.toMatchObject({
-      kind: 'invalid_output',
-    });
+    await expect(analyzePhoto(imageBase64, { ...env, AI: { run } }, { fetchImpl })).resolves.toEqual(vision);
     expect(fetchImpl).toHaveBeenCalledTimes(2);
-    expect(run).not.toHaveBeenCalled();
+    expect(run).toHaveBeenCalledTimes(1);
   });
 });
 
 describe('registered POST /scan', () => {
-  it('returns a catalog-validated envelope and batches matched quotes', async () => {
-    const market = vi.fn<typeof fetch>().mockResolvedValue(
-      Response.json([
-        {
-          id: 'apple',
-          tokenized_market_data: {
-            current_price: 120,
-            price_change_percentage_24h: 2,
-          },
-        },
-      ]),
+  it('waits for a catalog match after a valid response containing only an unknown company', async () => {
+    vi.useFakeTimers();
+    const unknownCompany = { ...vision.companies[0], name: 'Unlisted workshop', ticker: 'UNKNOWN' };
+    const fetchImpl = vi.fn<typeof fetch>().mockResolvedValue(completion({ ...vision, companies: [unknownCompany] }));
+    const run = aiRun().mockImplementation(
+      () => new Promise((resolve) => setTimeout(() => resolve(modelOutput(vision)), 500)),
     );
-    vi.stubGlobal('fetch', vi.fn<typeof fetch>().mockResolvedValue(completion(vision)));
-    const app = createApp({
-      env: { ...env, COINGECKO_API_KEY: 'test-cg' },
-      rateLimit: false,
-      fetchImpl: market,
+    const pending = handleScan(request(), { ...env, AI: { run } }, { vision: { fetchImpl } });
+    await vi.advanceTimersByTimeAsync(499);
+    expect(run).toHaveBeenCalledTimes(1);
+    await vi.advanceTimersByTimeAsync(1);
+    expect(ScanResponse.parse(await (await pending).json()).data.companies).toMatchObject([{ assetId: 'apple' }]);
+  });
+
+  it('uses a scene-specific fallback when neither response contains a match', async () => {
+    const fetchImpl = vi
+      .fn<typeof fetch>()
+      .mockResolvedValue(completion({ seen: [{ label: 'empty box', confidence: 1 }], companies: [] }));
+    const run = aiRun().mockResolvedValue(
+      modelOutput({ seen: [{ label: 'gold bar', confidence: 0.75 }], companies: [] }),
+    );
+    const response = await handleScan(request(), { ...env, AI: { run } }, { vision: { fetchImpl } });
+    const result = ScanResponse.parse(await response.json());
+    expect(result.data.companies).toEqual([]);
+    expect(result.data.fallback?.assetIds).toContain('gold');
+  });
+
+  it('waits for Gemini when Gemma returns first without a match', async () => {
+    vi.useFakeTimers();
+    const fetchImpl = vi.fn<typeof fetch>(
+      () => new Promise((resolve) => setTimeout(() => resolve(completion(vision)), 3000)),
+    );
+    const run = aiRun().mockResolvedValue(modelOutput({ seen: [], companies: [] }));
+    const pending = handleScan(request(), { ...env, AI: { run } }, { vision: { fetchImpl } });
+    await vi.advanceTimersByTimeAsync(3000);
+    expect(run).toHaveBeenCalledTimes(1);
+    expect(ScanResponse.parse(await (await pending).json()).data.companies).toMatchObject([{ assetId: 'apple' }]);
+  });
+
+  it('returns a valid no-match just before deadline when the other provider ignores cancellation', async () => {
+    vi.useFakeTimers();
+    const fetchImpl = vi.fn<typeof fetch>().mockResolvedValue(completion({ seen: [], companies: [] }));
+    const run = aiRun().mockImplementation(() => new Promise(() => {}));
+    let finished = false;
+    const pending = handleScan(request(), { ...env, AI: { run } }, { vision: { fetchImpl } }).then((response) => {
+      finished = true;
+      return response;
     });
+    await vi.advanceTimersByTimeAsync(13_899);
+    expect(finished).toBe(false);
+    await vi.advanceTimersByTimeAsync(1);
+    expect(ScanResponse.parse(await (await pending).json()).data.companies).toEqual([]);
+    expect(run.mock.calls[0][2].signal.aborted).toBe(true);
+  });
+
+  it('returns a catalog-validated envelope and batches matched quotes', async () => {
+    const market = vi
+      .fn<typeof fetch>()
+      .mockResolvedValue(
+        Response.json([{ id: 'apple', tokenized_market_data: { current_price: 120, price_change_percentage_24h: 2 } }]),
+      );
+    vi.stubGlobal('fetch', vi.fn<typeof fetch>().mockResolvedValue(completion(vision)));
+    const app = createApp({ env: { ...env, COINGECKO_API_KEY: 'test-cg' }, rateLimit: false, fetchImpl: market });
     const response = await app.fetch(request());
     expect(response.status).toBe(200);
     expect(response.headers.get('cache-control')).toBe('no-store');
@@ -228,18 +273,80 @@ describe('registered POST /scan', () => {
     expect(market).toHaveBeenCalledTimes(1);
   });
 
+  it('uses a 24-hour EdgeCache entry for identical JPEG bytes and gets a fresh quote on a hit', async () => {
+    const entries = new Map<string, Response>();
+    const cache = new EdgeCache({
+      match: async (key: string) => entries.get(key)?.clone(),
+      put: async (key: string, value: Response) => void entries.set(key, value.clone()),
+    } as unknown as Cache);
+    let price = 120;
+    const market = vi
+      .fn<typeof fetch>()
+      .mockImplementation(async () =>
+        Response.json([{ id: 'apple', tokenized_market_data: { current_price: price } }]),
+      );
+    const fetchImpl = vi.fn<typeof fetch>().mockImplementation(async () => completion(vision));
+    vi.stubGlobal('fetch', fetchImpl);
+    const app = createApp({
+      env: { ...env, COINGECKO_API_KEY: 'test-cg' },
+      rateLimit: false,
+      fetchImpl: market,
+      cache,
+    });
+    const writes: Promise<unknown>[] = [];
+    const ctx = {
+      waitUntil(write: Promise<unknown>) {
+        writes.push(write);
+      },
+      passThroughOnException() {},
+      props: {},
+    };
+    const first = ScanResponse.parse(await (await app.fetch(request(), undefined, ctx)).json());
+    await Promise.all(writes);
+    const [key, stored] = [...entries].find(([key]) => key.includes('recognition-v1'))!;
+    const hash = await crypto.subtle.digest('SHA-256', Uint8Array.of(255, 216, 255, 217));
+    expect(key).toContain(Buffer.from(hash).toString('hex'));
+    expect(stored.headers.get('cache-control')).toBe('public, max-age=86400');
+    const record = await stored.clone().json<{ storedAt: number }>();
+    expect(record).toEqual({
+      storedAt: expect.any(Number),
+      ttlSeconds: 86_400,
+      value: {
+        seen: vision.seen,
+        companies: [{ assetId: 'apple', relation: 'makes', why: vision.companies[0].why, confidence: 1 }],
+      },
+    });
+
+    price = 125;
+    vi.spyOn(Date, 'now').mockReturnValue(record.storedAt + 61_000);
+    // Removing legal base64 padding leaves the decoded JPEG bytes identical.
+    const hit = ScanResponse.parse(await (await app.fetch(request(body('/9j/2Q')), undefined, ctx)).json());
+    expect(first.data.companies[0].quote?.price).toBe(120);
+    expect(hit.data.companies[0].quote?.price).toBe(125);
+    expect(hit.data.scanId).not.toBe(first.data.scanId);
+    expect(fetchImpl).toHaveBeenCalledTimes(1);
+    expect(market).toHaveBeenCalledTimes(2);
+
+    vi.spyOn(Date, 'now').mockReturnValue(record.storedAt + 86_400_000);
+    expect((await app.fetch(request(), undefined, ctx)).status).toBe(200);
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    await Promise.all(writes);
+
+    fetchImpl.mockImplementation(async () => completion({ seen: [], companies: [] }));
+    const different = request(body('/9j/2A=='));
+    const unmatched = ScanResponse.parse(await (await app.fetch(different, undefined, ctx)).json());
+    expect(unmatched.data.companies).toEqual([]);
+    expect(fetchImpl).toHaveBeenCalledTimes(3);
+    expect([...entries.keys()].filter((key) => key.includes('recognition-v1'))).toHaveLength(1);
+  });
+
   it('returns null quotes when market data fails and keeps fallback catalog-valid', async () => {
     vi.stubGlobal(
       'fetch',
       vi
         .fn<typeof fetch>()
         .mockResolvedValueOnce(completion(vision))
-        .mockResolvedValueOnce(
-          completion({
-            seen: [{ label: 'empty box', confidence: 1 }],
-            companies: [],
-          }),
-        ),
+        .mockResolvedValueOnce(completion({ seen: [{ label: 'empty box', confidence: 1 }], companies: [] })),
     );
     const failingMarket = vi.fn<typeof fetch>().mockResolvedValue(Response.json({}, { status: 403 }));
     const app = createApp({
@@ -256,14 +363,14 @@ describe('registered POST /scan', () => {
   });
 
   it('rejects invalid JPEG payloads and oversized decoded images before calling vision', async () => {
-    const analyze = vi.fn<typeof analyzePhoto>();
+    const fetchImpl = vi.fn<typeof fetch>();
     const oversized = '/9j/' + 'A'.repeat(1_333_332);
-    const options = { analyze };
+    const options = { vision: { fetchImpl } };
     expect((await handleScan(request(body(oversized)), env, options)).status).toBe(413);
     expect((await handleScan(request(body()), env, { ...options, maxBodyBytes: 12 })).status).toBe(413);
     expect((await handleScan(request(body('aGVsbG8=')), env, options)).status).toBe(400);
     expect((await handleScan(request(body('/9j/A\n')), env, options)).status).toBe(400);
-    expect(analyze).not.toHaveBeenCalled();
+    expect(fetchImpl).not.toHaveBeenCalled();
   });
 
   it('maps sanitized upstream and missing configuration errors to the contract', async () => {
@@ -275,17 +382,11 @@ describe('registered POST /scan', () => {
     const result = ApiError.parse(await response.json());
     expect(response.status).toBe(502);
     expect(response.headers.get('cache-control')).toBe('no-store');
-    expect(result.error).toMatchObject({
-      code: 'vision_failed',
-      retryable: true,
-    });
+    expect(result.error).toMatchObject({ code: 'vision_failed', retryable: true });
     expect(result.error.message).not.toContain('sensitive');
     const missing = await handleScan(request(), {});
     expect(missing.status).toBe(503);
-    expect(ApiError.parse(await missing.json()).error).toMatchObject({
-      code: 'vision_failed',
-      retryable: false,
-    });
+    expect(ApiError.parse(await missing.json()).error).toMatchObject({ code: 'vision_failed', retryable: false });
     expect(fetchImpl).toHaveBeenCalledTimes(1);
   });
 
@@ -293,15 +394,10 @@ describe('registered POST /scan', () => {
     const warning = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
     const run = aiRun()
       .mockResolvedValueOnce(modelOutput(vision))
-      .mockResolvedValueOnce({
-        choices: [{ message: { content: 'sensitive unstructured output' } }],
-      });
+      .mockResolvedValueOnce({ choices: [{ message: { content: 'sensitive unstructured output' } }] });
     const fetchImpl = vi.fn<typeof fetch>().mockImplementation(async () => busy());
     vi.stubGlobal('fetch', fetchImpl);
-    const app = createApp({
-      env: { ...env, AI: { run }, ENVIRONMENT: 'production' },
-      rateLimit: false,
-    });
+    const app = createApp({ env: { ...env, AI: { run }, ENVIRONMENT: 'production' }, rateLimit: false });
     const healthy = await app.fetch(request());
     expect(ScanResponse.parse(await healthy.json()).data.companies).toMatchObject([{ assetId: 'apple', quote: null }]);
     const invalid = await app.fetch(request());
@@ -309,14 +405,7 @@ describe('registered POST /scan', () => {
     expect(invalid.headers.get('cache-control')).toBe('no-store');
     expect(await invalid.text()).not.toContain('sensitive');
     expect(warning.mock.calls).toEqual([
-      [
-        'vision_scan_failure',
-        {
-          provider: 'workers_ai',
-          kind: 'invalid_output',
-          upstreamStatus: null,
-        },
-      ],
+      ['vision_scan_failure', { provider: 'workers_ai', kind: 'invalid_output', upstreamStatus: null }],
     ]);
     expect(fetchImpl).toHaveBeenCalledTimes(4);
     expect(run).toHaveBeenCalledTimes(2);
@@ -328,14 +417,11 @@ describe('registered POST /scan', () => {
     const response = await handleScan(request(), env);
     expect(response.status).toBe(503);
     expect(response.headers.get('cache-control')).toBe('no-store');
-    expect(ApiError.parse(await response.json()).error).toMatchObject({
-      code: 'vision_failed',
-      retryable: true,
-    });
+    expect(ApiError.parse(await response.json()).error).toMatchObject({ code: 'vision_failed', retryable: true });
     expect(fetchImpl).toHaveBeenCalledTimes(2);
   });
 
-  it('enforces the 10-second response deadline even if Workers AI ignores abort', async () => {
+  it('bounds both slow providers within 14 seconds even when they ignore abort', async () => {
     vi.useFakeTimers();
     const run = aiRun().mockImplementation(() => new Promise(() => {}));
     vi.stubGlobal(
@@ -348,7 +434,7 @@ describe('registered POST /scan', () => {
       finished = true;
       return response;
     });
-    await vi.advanceTimersByTimeAsync(9999);
+    await vi.advanceTimersByTimeAsync(13_899);
     expect(finished).toBe(false);
     await vi.advanceTimersByTimeAsync(1);
     const response = await scan;
@@ -366,13 +452,13 @@ describe('registered POST /scan', () => {
       env: {
         ...env,
         RATE_LIMIT: {
-          get: () => new Promise((resolve) => setTimeout(() => resolve(null), 10_001)),
+          get: () => new Promise((resolve) => setTimeout(() => resolve(null), 14_001)),
           put: async () => {},
         },
       },
     });
     const pending = app.fetch(request());
-    await vi.advanceTimersByTimeAsync(10_000);
+    await vi.advanceTimersByTimeAsync(14_000);
     const response = await pending;
     expect(response.status).toBe(504);
     expect(response.headers.get('cache-control')).toBe('no-store');
@@ -389,26 +475,16 @@ describe('registered POST /scan', () => {
         ...env,
         AI: { run },
         ENVIRONMENT: 'production',
-        RATE_LIMIT: {
-          get: async () => null,
-          put: async () => {},
-        },
+        RATE_LIMIT: { get: async () => null, put: async () => {} },
       },
     });
-    const upload = {
-      method: 'POST',
-      body: new ReadableStream({ cancel: cancelled }),
-      duplex: 'half',
-    };
+    const upload = { method: 'POST', body: new ReadableStream({ cancel: cancelled }), duplex: 'half' };
     const pending = app.fetch(new Request('https://proxy.test/scan', upload));
-    await vi.advanceTimersByTimeAsync(10_000);
+    await vi.advanceTimersByTimeAsync(14_000);
     expect((await pending).status).toBe(504);
     expect(cancelled).toHaveBeenCalledTimes(1);
     const oversized = await app.fetch(
-      new Request('https://proxy.test/scan', {
-        method: 'POST',
-        headers: { 'content-length': '1500001' },
-      }),
+      new Request('https://proxy.test/scan', { method: 'POST', headers: { 'content-length': '1500001' } }),
     );
     expect(oversized.status).toBe(413);
     expect(oversized.headers.get('cache-control')).toBe('no-store');
@@ -425,7 +501,7 @@ describe('registered POST /scan', () => {
         .mockImplementation(async () => busy()),
     );
     const run = aiRun().mockImplementation(
-      () => new Promise((resolve) => setTimeout(() => resolve(modelOutput(vision)), 9750)),
+      () => new Promise((resolve) => setTimeout(() => resolve(modelOutput(vision)), 13_750)),
     );
     const market = vi.fn<typeof fetch>(() => new Promise(() => {}));
     const app = createApp({
@@ -437,7 +513,7 @@ describe('registered POST /scan', () => {
     await vi.advanceTimersByTimeAsync(700);
     expect(ScanResponse.parse(await (await fast).json()).data.companies[0].quote).toBeNull();
     const slow = app.fetch(request());
-    await vi.advanceTimersByTimeAsync(9750);
+    await vi.advanceTimersByTimeAsync(13_750);
     expect(ScanResponse.parse(await (await slow).json()).data.companies[0].quote).toBeNull();
     expect(market).toHaveBeenCalledTimes(1);
   });
