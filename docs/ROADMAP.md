@@ -1,88 +1,104 @@
-# Development roadmap (single source for the schedule) — 9 Dec 2026
+# Moneta roadmap and checklist
 
-Deadline: **15 Dec 23:59 UTC = 16 Dec 06:59 WIB**. Target: submit **15 Dec evening WIB** (leave the night as buffer).
-Agents: Coordinator = Claude (this chat) · Critical = Codex · Volume = Pi + `surplus/deepseek-v4.1-flash-1017`. Max 4 workers at once.
-Supersedes the Task DAG in `BUILD_PLAN.md`.
+Living checklist kept by Claude as orchestrator. Tick an item in the same change that finishes it. Last updated 13 Dec 2026, 09:45 WIB. The 9 Dec schedule this file replaced is in git history.
 
-The [9 Dec Seeker win plan](WIN_PLAN.md) sets judging and release priorities. Start T3 proxy vision and eval as soon as a Codex worker slot frees up. T5 camera UI follows T6–T8. If the eval misses precision@3 ≥ 0.8 by December 13 at noon, use the best measured model and choose demo scenes it handles well.
+- Feature freeze: **14 Dec, 12:00 WIB**.
+- Submission deadline: **15 Dec, 23:59 UTC**, which is **16 Dec, 06:59 WIB**. Aim to submit on the evening of 15 Dec WIB.
+- Owner-gated items need the owner's explicit approval each time: signing, live Scan, Mainnet trades, publication.
 
-```mermaid
-gantt
-  dateFormat YYYY-MM-DD
-  axisFormat %d %b
-  section Phase 0 Setup
-  Repo, template, contract, specs, agent rules :done, p0, 2026-12-08, 1d
-  D1 Design system + key screens (Figma)      :p0d, 2026-12-08, 2d
-  section Phase 1 Foundations
-  T1 App shell + wallet (Codex)               :t1, 2026-12-08, 2d
-  T2 Proxy core (Pi)                          :t2, 2026-12-08, 2d
-  T4 Data builders + aliases (Pi)             :t4, 2026-12-08, 2d
-  section Phase 2a Features
-  T6 Buy + Demo mode (Codex)                  :t6, 2026-12-10, 2d
-  T7 Jar + weekly save                        :t7, 2026-12-10, 2d
-  T8 Explore + ETF detail (Pi)                :t8, 2026-12-10, 2d
-  T3 Scan AI + eval (Codex, first free slot)  :t3, 2026-12-09, 1d
-  section Phase 2b Scan UI
-  T5 Scan flow UI                             :t5, 2026-12-12, 2d
-  section Phase 3 Harden
-  Integration, reviews, security              :p3, 2026-12-13, 1d
-  section Phase 4 Ship
-  README, APK release, video, submit          :p4, 2026-12-14, 2d
-```
+Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's own actions or decisions.
 
-## Phase 0 — Setup (8 Dec)
-| Who | Work | Done when |
-|---|---|---|
-| Owner | finish Android Studio wizard + emulator · install Fake Wallet on it · app name · OK for `git init` · Cloudflare account · Google AI Studio key for Gemini vision · Alpha Vantage key | each item confirmed |
-| Coordinator | `git init` · scaffold `apps/mobile` with `npx solana-mobile@latest create -t expo-kit-wallet` · npm workspaces (`apps/proxy`, `packages/shared`) · contract v1 (zod) + fixtures · `docs/samples/` (public API samples, no keys) · `AGENTS.md` + `CLAUDE.md`/`GEMINI.md` pointers · specs T1–T4 · `STATUS.md`, `DECISIONS.md` · register the repo in Orca as git + worktree setup script | repo builds, specs ready |
-| Coordinator | **D1** Figma design system + 5 key screens (Scan, Results, Asset detail, Jar, Explore/ETF) → turned into `apps/mobile/src/theme/` + base components before Phase 2 | owner approves (G1) |
-**Gate G1** (8 Dec evening): structure, contract, design direction.
+## 1. Submission
 
-## Phase 1 — Foundations, 4 workers in parallel (9–10 Dec)
-| Task | Agent | Done when (evidence) |
-|---|---|---|
-| T1 App shell: template runs on emulator (fix JDK if needed), demo screens replaced by 3 tabs, theme from Figma tokens, proxy client on mocks, **MWA connect + sign memo on devnet with Fake Wallet** | Codex | debug build runs · screenshots · signature on devnet explorer |
-| T3 Scan AI: vision client (OpenAI-compatible), prompt + JSON schema, catalog matcher, eval harness on ~30 photos, compare 3 models | Codex | eval table: precision@3, latency, cost/scan · chosen model |
-| T2 Proxy core: Hono Worker, routes from the contract, Coingecko client + cache + rate limits, contract tests on fixtures | Pi (pilot first: fixtures) → Codex review | tests pass · deployed URL (deploy step run by coordinator with owner's Cloudflare login) |
-| T4 Data: catalog builder, aliases (brand → company → ticker), themes, ETF profiles builder, eval photo list | Pi (scripts) · Codex/coordinator run them with keys | row counts + samples · aliases validated against catalog |
-**Gate G2** (10 Dec midday): wallet sign works on emulator (**else switch to Consumer web build**), scan eval passes, proxy live.
+### Done
 
-## Phase 2 — Features (11–12 Dec)
-| Task | Agent | Done when |
-|---|---|---|
-| T5 Scan flow: camera with pinned tags, gallery picker and bundled sample photo → compress → `/scan` → results → asset detail → buy or add to Jar | Codex (camera + integration) · Pi (cards/detail UI from mockups) | camera, gallery and bundled sample each reach tagged results through the scan flow. Demo sample leads to a $5 review. |
-| T6 Buy: Jupiter quote → cost vs CoinGecko price → swap tx → MWA sign & send → confirm; **Demo mode** (MWA message signing + simulated holding), `.skr` receipt and Seeker verified badge | Codex | Demo signature from a zero-balance wallet on the judge path. Owner-approved real $1–5 xStock buy with signature and explorer link for the video. |
-| T7 Jar: confirmed Demo holding before setup, `.skr` identity, targets, most-underweight pick, weekly local notification and optional recap | Codex (logic, notifications) · Pi (UI) | initial Demo holding, allocation unit tests and screenshots |
-| T8 Explore: asset list, sourced stock details and ETF detail (holdings, sectors, fees, leverage warning). Custom basket is optional. | Pi · Codex review | screenshots · contract tests |
-Daily: reviews (other provider) → coordinator merges to main → `STATUS.md` updated.
+- [x] Track rules and judging criteria mapped to the [win plan](WIN_PLAN.md)
+- [x] Release runbook, dApp Store kit draft and privacy draft ([release docs](release/README.md))
+- [x] MWA release identity: Digital Asset Links live with the release certificate
+- [x] Argus launcher and store icon, 512 px
+- [x] Website with Terms and Privacy built, reviewed and merged ([website](../apps/website/README.md))
+- [x] Judge quickstart rewritten for the T13 build
+- [x] CoinGecko credit settled: linked "Powered by CoinGecko API" in the app and website
+- [x] First public version set: `1.0.0`, version code `2`
+- [x] Superteam answers drafted ([handoff](../release-artifacts/t13-dispatch/release-handoff-cbe3ecb.md), local)
+- [x] Demo video storyboard and narration drafted
+- [x] CoinGecko Analyst API access in use by the Worker
 
-## Phase 3 — Integration & hardening (13 Dec) — feature freeze at end of day
-- T9 end-to-end on emulator and a real phone if available. Time the Demo path from first launch with a compatible wallet installed to viewing the $5 simulated holding in Jar. Start with zero wallet balance and target about 60 seconds. Cover gallery, bundled sample, and MWA signing.
-- T10 cross-provider review of everything merged.
-- T11 security: gitleaks on full git history, APK strings check, proxy limits test, no keys in logs.
-- Latency/cost check: scan p50 < 5 s, cache hit rate, Coingecko credits used.
+### Before the freeze, 14 Dec 12:00 WIB
 
-## Phase 4 — Ship (14–15 Dec)
-| Day | Work | Who |
-|---|---|---|
-| 14 Dec | README opens with “Judge quickstart” and covers the CoinGecko endpoint-to-feature mapping, MWA, setup, and 2–4 screenshots. Publish the signed release APK on GitHub Releases and make the repo public after **Gate G3**. Install the APK from the release link on a clean emulator and run the full judge path with Fake Wallet, plus Phantom or Solflare if available. | Pi drafts README, coordinator reviews · Codex builds and tests APK |
-| 14 Dec | Prepare the dApp Store kit with an icon, at least four screenshots, short and long descriptions, a privacy policy page and the signed release APK. | Coordinator with Pi |
-| 14 Dec | Record the English demo video on a real Android phone (3 minutes or less) and upload to YouTube or X. Show Explore on launch, then open Scan for the camera tags. Show the real mainnet xStock buy and Jar, include the explorer link, then show the ETF and Seeker features. | Coordinator writes script · owner records and uploads |
-| 15 Dec | buffer for fixes · **Gate G4** final check · submit on Superteam Earn (form answers drafted by coordinator) | owner submits |
+- [ ] **Owner** chooses the publisher name and the support email
+- [ ] **Owner** decides whether to remove the template "Sign and Send Transaction" card from the Jar
+- [~] Repo privacy policy synced with the website policy (Codex, submission session)
+- [~] dApp Store banner, 1200 × 600, proposed for owner approval (Codex)
+- [~] dApp Store listing copy finalized: short and long description, What's New, category (Codex)
+- [~] Superteam answers finalized for the current build (Codex)
+- [~] Demo video script, shot list and recording setup finalized (Codex)
+- [~] README CoinGecko and Solana Mobile sections checked, dApp Store readiness section added (Codex)
+- [~] Cloudflare Pages deploy prepared for the website, not published (Codex)
 
-## Cut list (drop from the top if behind)
-1. T8 custom basket · 2. Jar weekly recap · 3. Settings extras · 4. Additional screen variants.
-**Never cut:** MWA connect and sign, camera tags and sample-photo scan, Demo and real buy, core Jar, CoinGecko attribution, judge quickstart, signed release APK and video.
+### After the freeze, 14 Dec
 
-## Daily rhythm
-Morning: coordinator posts the day plan in `STATUS.md` and starts ready tasks. Evening: short summary to the owner (outcome · evidence · blockers). Workers stay open (`--keep-open`) so the owner can watch or chat.
+- [ ] **Owner** authorizes the final signed build from the frozen commit
+- [ ] Final signed APKs, universal and arm64-v8a, built and verified (Claude, Option B)
+- [ ] Clean-install QA of the final APK: judge path timing, MWA, widget, alerts (Codex)
+- [ ] Security recheck on the final refs and APK (Codex or Pi)
+- [ ] **Owner** phone QA of the final APK
+- [ ] Store and README screenshots recaptured from the final APK, plus a widget image; website previews replaced (Codex)
+- [ ] **Owner** approves publishing the website, then deploy to `pages.dev` with publisher, email and APK link (Codex)
+- [ ] **Owner** clears live Scan ("scan boleh"), then a timed live judge run (Codex)
+- [ ] **Owner** approves the exact Mainnet trade for the video, if wanted
 
-## Risks to watch
-| Risk | Mitigation |
-|---|---|
-| JDK/Gradle mismatch with Expo SDK 58 | T1 checks first; install the required JDK |
-| MWA flow fails on emulator | Gate G2 fallback to Consumer track |
-| Pi output quality / tool-call regressions (DSML text) | pilot task first; Codex reviews all Pi work; compat settings documented |
-| Vision accuracy | catalog-only results, theme fallback, eval-driven model choice |
-| Figma connector drops mid-session (happened 8 Dec, came back) | retry; fall back to Pencil/HTML mockups if it stays down |
-| Claude/Codex rate limits | coordinator stays lean; Pi takes volume; watch `orca account list` |
+### Submit, 14–15 Dec
+
+- [ ] **Owner** records the video, 3 minutes or less, and uploads it to YouTube or X
+- [ ] **Owner** creates the public GitHub repo and pushes after the key check
+- [ ] **Owner** publishes the GitHub Release with both APKs and hashes (release text from Claude)
+- [ ] README final links: release, video, website (Codex)
+- [ ] **Owner** submits the Superteam form
+- [ ] **Owner** completes the dApp Store publisher profile, KYC and publisher wallet, then submits the app
+- [ ] **Owner** optional progress post on X
+
+## 2. App build
+
+### Done
+
+- [x] T0 repo, `expo-kit-wallet` template, contract v1, specs and agent rules
+- [x] D1 design system, later v3 (dark, Geist, Argus branding)
+- [x] T1 app shell and MWA wallet, devnet memo proof with Fake Wallet
+- [x] T2 Cloudflare Worker proxy that keeps the CoinGecko key server-side
+- [x] T4 data: catalog of 1,092 assets, 52 buyable on Solana
+- [x] T3 Scan AI with Gemini and the Workers AI fallback, 30-photo evaluation
+- [x] T5 camera, gallery and bundled sample, with the saved sample fallback
+- [x] T6 Buy: fee-free Demo through an MWA message and guarded Mainnet Jupiter swaps
+- [x] T7 Jar weekly save and reminders
+- [x] T8 Explore and ETF detail
+- [x] T9 live judge path, about 57 seconds on the dev client
+- [x] T10 independent release review and T11 security audit
+- [x] T12 release: Option B signing, MWA identity, Phantom fixes, Genesis receipt sharing, branding
+- [x] v3 screens: Scan, Explore, Jar and receipt, plus the owner phone QA fixes
+- [x] Explore opens first, with the slim home and weekly movers
+- [x] Company logos and `/pulse` served by the Worker
+- [x] T13 Android widget and local price alerts, with the WorkManager release fix
+- [x] Scan to Jar draft
+- [x] Linked CoinGecko credit, version `1.0.0`, Scan layout at large text
+- [x] Release build check of alerts, reminders, background refresh and reboot ([evidence](evidence/T13/signed-f8f3054/release-runtime.md))
+- [x] B: company logos and seven-day sparklines on the Explore movers
+
+### Before the freeze
+
+- [~] A: gold buy, sign and save actions (built, Pi review pending)
+- [~] C: Jar ring in company colours with the unified mix list (Codex finishing QA)
+- [~] Why the weekly reminder fell back to the neutral copy on the release emulator (Codex)
+- [ ] Template memo card on the Jar, if the owner approves removal
+- [ ] Freeze: all reviews passed, `main` tagged as the release source
+
+### After submission
+
+- [ ] "Why this $5?" save explanation (prototype on `prototype/why-this-five`)
+- [ ] Scan tags anchored to the objects in the photo
+- [ ] NFC tag that opens the weekly save
+- [ ] Saving with SKR
+- [ ] "If you had started a year ago" Jar simulation
+- [ ] Custom ETF basket (T8 branch)
+- [ ] More ETF profiles (SPY, GLD, DRAM, COPX)
+- [ ] Install ID read lazily (T1 F3) and smoother tab transitions
