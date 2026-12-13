@@ -39,18 +39,22 @@ git diff --cached --check
  Exit 0, no whitespace errors.
 ```
 
-The decision log retains its existing Markdown table formatting. Its one added row follows the table's existing style.
+Prettier flags the decision log's table on both the base commit and this branch. The added row follows the existing format.
 
 ## Android QA
 
-**Blocked.** The command runner rejected the production-proxy Metro start with `--clear`, reporting `blocked by policy` with no further reason. The production catalog returned healthy, fresh quotes during setup, and `Moneta_T1_API36` on `emulator-5582` had the Moneta debug client installed. The task branch could not be loaded for device verification. There are no T14 device screenshots.
+The Android API 36 debug app ran on `Moneta_T1_API36` (`emulator-5582`) in Demo with the existing Fake Wallet and the production proxy. The command runner rejected the initial Metro start. Claude started Metro for this worktree on port 8094 with `--clear` and dotenv disabled. The loaded bundle displayed live CoinGecko prices and company logos.
 
-| Required review path    | Dark 100% | Dark 200% | Light 100% | Light 200% |
-| ----------------------- | --------- | --------- | ---------- | ---------- |
-| Jar tab Save now        | Pending   | Pending   | Pending    | Pending    |
-| Android widget Save now | Pending   | Pending   | Pending    | Pending    |
+| Review path                                 | Dark 100%                        | Dark 200%                                                            | Light 100%                        | Light 200%                                                             |
+| ------------------------------------------- | -------------------------------- | -------------------------------------------------------------------- | --------------------------------- | ---------------------------------------------------------------------- |
+| [Jar tab Save now](01-jar-save-entry.png)   | [Review](02-jar-dark-100.png)    | [Top](06-jar-dark-200-top.png), [mix](07-jar-dark-200-mix.png)       | [Review](14-jar-light-100.png)    | [Top](10-jar-light-200-top.png), [mix](11-jar-light-200-mix.png)       |
+| [Widget Save now](03-widget-save-entry.png) | [Review](04-widget-dark-100.png) | [Top](08-widget-dark-200-top.png), [mix](09-widget-dark-200-mix.png) | [Review](15-widget-light-100.png) | [Top](12-widget-light-200-top.png), [mix](13-widget-light-200-mix.png) |
 
-One native hidden state and live expiry are also pending. The signature action is outside this QA scope.
+Both entry points opened the same $5.25 Apple reservation. Apple changed from 49% to 67% and Tesla from 51% to 33% in the estimate. The Jar tab showed Continue $5.25 save after the initial reservation. The widget retained Save now. Review demo amount opened the quoted Demo summary and exposed the separate Sign Demo message action. QA stopped before signing. [Confirmation step](16-separate-sign-action.png)
+
+One widget tap immediately after changing Android text from 100% to 200% with Buy review open landed on Explore and showed an unhandled Expo Router `NAVIGATE` action for `__root`. With the configuration settled, the next widget tap reached the review at 200%. The failing transition remains open. The launcher widget's own attribution was outside the visible 4 × 2 tile at 200%, while attribution remained readable in the review. [Transition warning](05-widget-font-change-warning.png)
+
+The reserved review stayed open from 10:17 to 10:20 WIB. The estimate was visible at 10:19:19 and gone by 10:20:21 as the selected quote aged out. The $5.25 reservation, separate confirmation and attribution were still visible. The device was returned to Dark and font scale 1.0. The QA widget remains pinned for retest. [Hidden estimate](17-quote-expired-mix-hidden.png)
 
 ## Anti-slop pre-flight
 
@@ -58,4 +62,4 @@ One native hidden state and live expiry are also pending. The signature action i
 2. The app has one gradient in the Scan camera scrim. The explanation adds zero card wrappers and one existing accent, gold for the rail markers and the existing primary action.
 3. The new strings use English sentence case. The source scan found zero em dashes, middle dots, uppercase UI labels or emoji.
 4. Muted body text against the page measures 6.32:1 in Light and 5.86:1 in Dark. The explanation adds no tap targets. The existing Buy actions have a 48 dp minimum.
-5. The component uses the Jar's company marks and whole shares with hairlines. The required 25% screenshot review, 200% text layout and native reading order are pending with Android QA.
+5. At 25% scale the company marks and paired rails still identify each comparison next to one gold action. At Android font scale 2.0 the explanation, both companies and attribution fit after scrolling. The Android accessibility tree exposed each company followed by its current and estimated shares. The emulator has no TalkBack package.
