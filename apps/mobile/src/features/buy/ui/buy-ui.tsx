@@ -36,7 +36,7 @@ export function BuyButton({
     >
       <Text
         className={secondary ? 'text-foreground' : useGold ? 'text-moneta-on-action' : 'text-background'}
-        style={[typography.strong, { textAlign: 'center' }]}
+        style={secondary ? typography.strong : [typography.strong, { textAlign: 'center' }]}
       >
         {children}
       </Text>
