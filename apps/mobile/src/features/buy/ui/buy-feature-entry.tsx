@@ -23,6 +23,7 @@ import { BUY_SLIPPAGE_BPS, HIGH_PRICE_IMPACT } from '../data-access/jupiter-buil
 import { useBuyFlow } from '../data-access/use-buy-flow'
 import { dollarsToCents, formatCents, formatSkrPrice, type parseBuyRoute } from '../util/buy-values'
 import { formatSkrTime } from '../util/demo-skr-payment'
+import { BuySuccess } from './buy-success'
 import { ApprovalReturn } from './approval-return'
 import { BuyDemoPayment } from './buy-demo-payment'
 import { BuyQuoteRetry } from './buy-quote-retry'
@@ -46,6 +47,8 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
       : (amount.length + 1) * 25 * fontScale <= width - 40
         ? typography.hero
         : typography.quote
+  const [submittedId, setSubmittedId] = useState<string>()
+  const [detailsId, setDetailsId] = useState<string>()
   const [linkError, setLinkError] = useState<string>()
   const cents = dollarsToCents(amount)
   const flow = useBuyFlow(route.assetId, cents, route.jarOccurrenceId)
@@ -66,7 +69,23 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
     )
   }
 
+  function viewJar() {
+    flow.markReceiptSeen()
+    router.replace('/jar')
+  }
+
   if (receipt) {
+    if (receipt.intentId === submittedId && detailsId !== receipt.intentId)
+      return (
+        <BuySuccess
+          key={receipt.intentId}
+          receipt={receipt}
+          asset={receiptAsset}
+          onJar={viewJar}
+          onReceipt={() => setDetailsId(receipt.intentId)}
+        />
+      )
+
     const messageProof = receipt.proof?.kind === 'wallet-message'
     return (
       <View className="flex-1 bg-background" style={{ paddingBottom: bottom }}>
@@ -345,7 +364,10 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
             <BuyButton
               disabled={Boolean(busy) || sampleMainnet || !reviewAllowed}
               gold
-              onPress={() => void flow.run('submit')}
+              onPress={() => {
+                setSubmittedId(prepared?.intentId)
+                void flow.run('submit')
+              }}
             >
               {busy === 'submit'
                 ? 'Waiting for wallet'

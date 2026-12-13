@@ -16,7 +16,8 @@ export function ApprovalFrame({
   children,
   footer,
   attributed,
-}: PropsWithChildren<{ title: string; art: ReactNode; footer: ReactNode; attributed?: boolean }>) {
+  opening,
+}: PropsWithChildren<{ title: string; art: ReactNode; footer: ReactNode; attributed?: boolean; opening?: boolean }>) {
   const { top, bottom } = useSafeAreaInsets()
   const reduced = useReducedMotion()
   return (
@@ -37,7 +38,10 @@ export function ApprovalFrame({
             accessibilityRole="header"
             accessibilityLiveRegion="polite"
             className="text-center text-foreground"
-            style={[typography.title, { fontSize: 21, lineHeight: 30, letterSpacing: -0.4, marginTop: 22 }]}
+            style={[
+              typography.title,
+              { fontSize: 21, lineHeight: 30, letterSpacing: -0.4, marginTop: 22, opacity: opening ? 0 : 1 },
+            ]}
           >
             {title}
           </Text>
