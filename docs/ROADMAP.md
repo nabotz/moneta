@@ -1,6 +1,6 @@
 # Moneta roadmap and checklist
 
-Living checklist kept by Claude as orchestrator. Tick an item in the same change that finishes it. Last updated 13 Dec 2026, 10:20 WIB. The 9 Dec schedule this file replaced is in git history.
+Living checklist kept by Claude as orchestrator. Tick an item in the same change that finishes it. Last updated 13 Dec 2026, 10:45 WIB. The 9 Dec schedule this file replaced is in git history.
 
 - Feature freeze: **14 Dec, 12:00 WIB**.
 - Submission deadline: **15 Dec, 23:59 UTC**, which is **16 Dec, 06:59 WIB**. Aim to submit on the evening of 15 Dec WIB.
@@ -31,7 +31,7 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] Repo privacy policy synced with the [website policy source](../apps/website/legal/privacy.html) (Codex, submission session)
 - [x] Two 1200 × 600 px [dApp Store banner proposals](release/assets/banner-proposals/README.md) ready for owner selection (Codex)
 - [x] **Owner** chose banner 01, Camera to company
-- [~] Banner 01 re-rendered from current v3 captures with gold actions and the linked credit (Codex)
+- [x] Banner 01 re-rendered from current v3 captures with gold actions and the linked credit (Codex); recheck against the final APK
 - [x] [dApp Store listing copy](release/dapp-store-kit.md#3-listing-copy) finalized: short and long description, What's New, category (Codex)
 - [x] [Superteam answers](release/superteam-submission.md) finalized for the current build (Codex)
 - [x] [Demo video script](release/demo-video.md), shot list and recording setup finalized (Codex)
@@ -91,8 +91,9 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] A: gold buy, sign and save actions, with Light-mode contrast fixes (Pi passed)
 - [x] C: Jar ring in company colours with the unified mix list (Pi passed)
 - [x] Weekly reminder fallback explained: a stale catalog at 08:33 cleared the priced copy, so the neutral reminder fired by design
-- [~] W: "Why this $5?" in the Jar save review, owner-approved (Codex)
-- [~] K: Pay with SKR in Demo, owner-approved; needs an owner-approved Worker price route (Codex)
+- [x] W: "Why this $5?" in the Jar save review (Codex, Android QA in Dark and Light at 100% and 200%)
+- [~] Widget fixes: CoinGecko credit clipped at 200% text, and a widget tap after a font-size change landing on Explore (Codex)
+- [~] K: Pay with SKR in Demo (Codex). Worker route `/prices/skr` reviewed and owner-approved; deploy pending
 - [x] Removed the template memo card from the Jar ([Android QA](evidence/T7/memo-card-removal.md))
 - [ ] Freeze: all reviews passed, `main` tagged as the release source
 
