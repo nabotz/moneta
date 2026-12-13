@@ -31,6 +31,10 @@ The updated captures use the same production-proxy debug client after a fresh Me
 
 Both Light fills meet the 3:1 control and 4.5:1 label thresholds. The Dark gold label contrast is 10.46:1 at rest and 8.44:1 when pressed. Disabled actions use the existing neutral styles, including the neutral spinner when a Shell action is busy. Connectivity and Dark mode were restored after capture.
 
+## Jar preview review
+
+Regression tests verify that a ready or stale empty holdings read previews the plan. The ring uses a plain track while holdings are loading, unavailable or in error. Its accessibility label omits mix percentages in those states. A fresh Android build of the JavaScript bundle confirmed the [populated Light Jar](04-jar-light.png) still shows both holdings, their shares and the gold save action.
+
 ## Anti-slop pre-flight
 
 1. The Jar’s focal point is the balance in a ring shaped by the companies’ shares. The two dark-screen arcs, the muted before-save preview and the neutral empty track read distinctly at 25% scale.
@@ -41,7 +45,7 @@ Both Light fills meet the 3:1 control and 4.5:1 label thresholds. The Dark gold 
 
 ## Checks
 
-- `npm test` returned `Test Files 33 passed (33)` and `Tests 368 passed (368)`, including the whole-percent formatter.
+- `npm test` returned `Test Files 33 passed (33)` and `Tests 374 passed (374)`, including the whole-percent formatter and six ring-state tests.
 - `npm exec --workspace @moneta/mobile -- tsc --noEmit` and `npm run lint:check --workspace @moneta/mobile` exited 0.
 - `prettier --check` passed for the changed mobile source and QA Markdown. It flagged the existing decision log table formatting. The decision log changes only add decision rows.
 - `git diff --check` exited 0.

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { deriveJarRows, describeTargets, hasSimulatedValue, isEmptyPlan } from './jar-ui-model'
+import { deriveJarRingMix, deriveJarRows, describeTargets, hasSimulatedValue, isEmptyPlan } from './jar-ui-model'
 import type { JarUiAssetOption, JarUiHoldings, JarUiPlan } from './jar-ui-types'
 
 const catalog: JarUiAssetOption[] = [
@@ -34,6 +34,35 @@ function holdings(overrides: Partial<JarUiHoldings> = {}): JarUiHoldings {
     ...overrides,
   }
 }
+
+describe('deriveJarRingMix', () => {
+  it.each(['ready', 'stale'] as const)('previews the planned mix after an empty %s read', (state) => {
+    expect(deriveJarRingMix(plan().targets, holdings({ state, totalCents: 0, items: [] }))).toEqual({
+      preview: true,
+      slices: [
+        { assetId: 'apple', weight: 6000 },
+        { assetId: 'nvidia', weight: 4000 },
+      ],
+    })
+  })
+
+  it.each(['loading', 'unavailable', 'error'] as const)('uses a plain track when holdings are %s', (state) => {
+    expect(deriveJarRingMix(plan().targets, holdings({ state, totalCents: null, items: [] }))).toEqual({
+      preview: false,
+      slices: [],
+    })
+  })
+
+  it('uses holding values for a known mix', () => {
+    expect(deriveJarRingMix(plan().targets, holdings())).toEqual({
+      preview: false,
+      slices: [
+        { assetId: 'apple', weight: 5300 },
+        { assetId: 'nvidia', weight: 4000 },
+      ],
+    })
+  })
+})
 
 describe('deriveJarRows', () => {
   it('lists holdings by value with their share of the Jar total', () => {

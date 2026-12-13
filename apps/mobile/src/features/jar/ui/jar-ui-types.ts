@@ -138,7 +138,6 @@ export type JarPlanPanelProps = {
   catalogState?: JarUiDataState
   catalogMessage?: string
   holdings: JarUiHoldings
-  mixHoldings?: JarUiHoldings
   recap: JarUiRecap
   nextSave: JarUiNextSave
   reminder: JarUiReminder

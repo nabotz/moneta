@@ -6,7 +6,7 @@ import { typography } from '@/theme/typography'
 
 import { JarPlanEditor } from './jar-plan-editor'
 import { formatCents, formatSharePercent } from './jar-ui-format'
-import { deriveJarRows } from './jar-ui-model'
+import { deriveJarRingMix, deriveJarRows } from './jar-ui-model'
 import { JarUiMixList } from './jar-ui-mix'
 import { JarUiNextSaveBlock } from './jar-ui-next-save'
 import { JarUiRecap } from './jar-ui-recap'
@@ -60,15 +60,14 @@ export function JarPlanPanel({
   const rows = deriveJarRows(plan.targets, catalog, holdings)
   const hasPlan = plan.targets.length > 0
   const heldCount = holdings.items.length
-  const preview = heldCount === 0
-  const slices = preview
-    ? plan.targets.map((target) => ({ assetId: target.assetId, weight: target.weightBps }))
-    : holdings.items.map((item) => ({ assetId: item.assetId, weight: item.valueCents }))
+  const { preview, slices } = deriveJarRingMix(plan.targets, holdings)
   const simulated = isSimulated || holdings.items.some((item) => item.simulated)
   const total = holdings.totalCents !== null ? formatCents(holdings.totalCents) : '---'
-  const shares = rows
-    .flatMap(({ name, shareBps }) => (shareBps === null ? [] : [`${name} ${formatSharePercent(shareBps)}`]))
-    .join(', ')
+  const shares = slices.length
+    ? rows
+        .flatMap(({ name, shareBps }) => (shareBps === null ? [] : [`${name} ${formatSharePercent(shareBps)}`]))
+        .join(', ')
+    : ''
 
   return (
     <View className="gap-6">

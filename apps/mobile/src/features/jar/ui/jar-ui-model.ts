@@ -3,6 +3,7 @@
  * Kept free of React Native imports so they can be unit tested directly.
  */
 
+import type { RingSlice } from '../util/jar-ring'
 import type { JarUiAssetOption, JarUiHoldings, JarUiPlan, JarUiTarget } from './jar-ui-types'
 
 const BASIS_POINTS = 10_000
@@ -15,6 +16,19 @@ export type JarUiListRow = {
   /** Share of the Jar today, or of the plan before the first save. */
   shareBps: number | null
   valueCents: number | null
+}
+
+export function deriveJarRingMix(
+  targets: readonly JarUiTarget[],
+  { state, items }: JarUiHoldings,
+): { preview: boolean; slices: RingSlice[] } {
+  if (state !== 'ready' && state !== 'stale') return { preview: false, slices: [] }
+
+  const preview = items.length === 0
+  const slices = preview
+    ? targets.map(({ assetId, weightBps }) => ({ assetId, weight: weightBps }))
+    : items.map(({ assetId, valueCents }) => ({ assetId, weight: valueCents }))
+  return { preview, slices }
 }
 
 /**
