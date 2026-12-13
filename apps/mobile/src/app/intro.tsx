@@ -2,12 +2,11 @@ import { useRouter } from 'expo-router'
 
 import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet'
 import { WalletAction } from '@/features/wallet/ui/wallet-action'
-import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-button'
 import { Welcome } from '@/features/wallet/ui/welcome'
 
 export default function Introduction() {
   const router = useRouter()
-  const { account, connect } = useMonetaWallet()
+  const { account } = useMonetaWallet()
   return (
     <Welcome
       title="Own what you see"
@@ -19,7 +18,7 @@ export default function Introduction() {
           {account ? (
             <WalletAction secondary label="View Jar" onPress={() => router.dismissTo('/jar')} />
           ) : (
-            <WalletUiConnectButton connect={connect} size="sm" />
+            <WalletAction secondary label="Connect wallet" onPress={() => router.replace('/wallet')} />
           )}
         </>
       }

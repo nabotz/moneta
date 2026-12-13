@@ -15,8 +15,9 @@ export function WalletUiConnectButton({
   children = 'Connect wallet',
   connect,
   reconnect = false,
+  handoff = false,
   size,
-}: PropsWithChildren<{ connect: Connect; reconnect?: boolean; size?: ButtonRootProps['size'] }>) {
+}: PropsWithChildren<{ connect: Connect; handoff?: boolean; reconnect?: boolean; size?: ButtonRootProps['size'] }>) {
   const router = useRouter()
   const { toast } = useToast()
   const id = useId()
@@ -68,29 +69,32 @@ export function WalletUiConnectButton({
     }
   }
 
-  if (!reconnect && size === 'sm')
+  if (!handoff && !reconnect)
+    return (
+      <>
+        <WalletAction label="Connect wallet" onPress={() => router.push('/wallet')} />
+        {size === 'lg' ? (
+          <WalletAction secondary label="How Moneta works" onPress={() => router.push('/intro')} />
+        ) : null}
+      </>
+    )
+  if (handoff)
     return (
       <WalletAction
-        secondary
         label={isConnecting ? 'Waiting for wallet' : 'Connect wallet'}
         disabled={isConnecting}
         onPress={() => void handleConnect(false)}
       />
     )
   return (
-    <>
-      <Button
-        className="min-h-12"
-        isDisabled={isConnecting}
-        onPress={() => void handleConnect(reconnect)}
-        size={size}
-        variant={reconnect ? 'outline' : 'primary'}
-      >
-        {isConnecting ? 'Waiting for wallet' : children}
-      </Button>
-      {!reconnect && size === 'lg' ? (
-        <WalletAction secondary label="How Moneta works" onPress={() => router.push('/intro')} />
-      ) : null}
-    </>
+    <Button
+      className="min-h-12"
+      isDisabled={isConnecting}
+      onPress={() => void handleConnect(reconnect)}
+      size={size}
+      variant={reconnect ? 'outline' : 'primary'}
+    >
+      {isConnecting ? 'Waiting for wallet' : children}
+    </Button>
   )
 }
