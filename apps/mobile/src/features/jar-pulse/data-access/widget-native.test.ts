@@ -22,23 +22,21 @@ const jarWidget = {
   stale: false,
 } satisfies LauncherWidgetPayload
 
+const snapshot = () => JSON.parse(setSnapshot.mock.lastCall?.[0] ?? 'null')
+
 beforeEach(() => {
   setSnapshot.mockClear()
 })
 
-it('sends the contribution, schedule and widget credit separately', async () => {
+it('sends the amount, company and one Save now action for a ready save', async () => {
   await renderMonetaWidget(jarWidget, monday)
   expect(setSnapshot).toHaveBeenCalledOnce()
-  expect(JSON.parse(setSnapshot.mock.lastCall?.[0] ?? 'null')).toMatchObject({
+  expect(snapshot()).toMatchObject({
+    state: 'save',
     caption: 'Weekly save on Wednesday',
     title: '$5.25',
     subtitle: 'into Apple stock',
-    description: 'Weekly save on Wednesday. $5.25 into Apple stock. Open Jar.',
-    action: {
-      label: 'Save now',
-      description: 'Save $5.25 into Apple stock now',
-      url: 'moneta://buy?source=widget&mode=demo',
-    },
+    action: { label: 'Save now', url: 'moneta://buy?source=widget&mode=demo' },
     attributionLabel: 'Source: CoinGecko',
     updatedAt: Date.parse(updatedAt),
     columns: [{ symbol: 'AAPL', price: '$340.77', change: '−1.4%', direction: -1 }],
@@ -50,18 +48,12 @@ it.each([
   [new Date(2026, 11, 17, 9), 'Weekly save is ready'],
 ])('uses the local plan day to describe a due or overdue save', async (now, caption) => {
   await renderMonetaWidget(jarWidget, now)
-  expect(JSON.parse(setSnapshot.mock.lastCall?.[0] ?? 'null')).toMatchObject({
-    caption,
-    description: `${caption}. $5.25 into Apple stock. Open Jar.`,
-  })
+  expect(snapshot()).toMatchObject({ state: 'save', caption })
 })
 
 it('marks an existing review as ready before the plan day', async () => {
   await renderMonetaWidget({ ...jarWidget, saveDetails: { assetType: 'stock', inReview: true } }, monday)
-  expect(JSON.parse(setSnapshot.mock.lastCall?.[0] ?? 'null')).toMatchObject({
-    caption: 'Weekly save is ready',
-    action: { label: 'Save now' },
-  })
+  expect(snapshot()).toMatchObject({ state: 'save', caption: 'Weekly save is ready' })
 })
 
 it.each(['Invesco QQQ ETF', 'Precious Metals Basket'])('uses the investment name for %s', async (name) => {
@@ -69,35 +61,72 @@ it.each(['Invesco QQQ ETF', 'Precious Metals Basket'])('uses the investment name
     { ...jarWidget, nextSave: { ...jarWidget.nextSave, name }, saveDetails: { assetType: 'etf', inReview: false } },
     monday,
   )
-  expect(JSON.parse(setSnapshot.mock.lastCall?.[0] ?? 'null')).toMatchObject({
-    subtitle: `into ${name}`,
-    action: { description: `Save $5.25 into ${name} now` },
-  })
+  expect(snapshot()).toMatchObject({ state: 'save', subtitle: `into ${name}` })
 })
 
 it('keeps the investment name when an older snapshot has no asset type', async () => {
   await renderMonetaWidget({ ...jarWidget, saveDetails: undefined }, monday)
-  expect(JSON.parse(setSnapshot.mock.lastCall?.[0] ?? 'null')).toMatchObject({
-    subtitle: 'into Apple',
-    description: 'Weekly save on Wednesday. $5.25 into Apple. Open Jar.',
-  })
+  expect(snapshot()).toMatchObject({ state: 'save', subtitle: 'into Apple' })
 })
 
-it('uses the weekly save fallback when an amount is unavailable', async () => {
+it('uses one Open Jar action when the weekly save is unavailable', async () => {
   await renderMonetaWidget({ ...jarWidget, nextSave: null, saveDetails: undefined }, monday)
-  expect(JSON.parse(setSnapshot.mock.lastCall?.[0] ?? 'null')).toMatchObject({
+  expect(snapshot()).toMatchObject({
+    state: 'unavailable',
     title: 'Open Jar to plan your weekly save',
-    description: 'Your Jar. Open Jar to plan your weekly save.',
-    action: null,
+    action: { label: 'Open Jar', url: 'moneta://jar' },
   })
 })
 
-it('sends completion without a save amount or action', async () => {
+it('sends completion as one line with one Open Jar action', async () => {
   await renderMonetaWidget({
     ...jarWidget,
     nextSave: { status: 'done', day: 'Wednesday', name: null, amountCents: null, canReview: false },
   })
-  const snapshot = JSON.parse(setSnapshot.mock.lastCall?.[0] ?? 'null')
-  expect(snapshot).toMatchObject({ caption: 'Weekly save on Wednesday', title: 'Saved this week', action: null })
-  expect(snapshot).not.toHaveProperty('subtitle')
+  expect(snapshot()).toMatchObject({
+    state: 'done',
+    title: 'Saved this week',
+    action: { label: 'Open Jar', url: 'moneta://jar' },
+  })
+  expect(snapshot().subtitle).toBeNull()
+})
+
+it('offers Start a Jar when there is no plan yet', async () => {
+  const movers: LauncherWidgetPayload = {
+    kind: 'movers',
+    columns: jarWidget.columns,
+    updatedAt,
+    stale: false,
+  }
+  await renderMonetaWidget(movers, monday)
+  expect(snapshot()).toMatchObject({
+    state: 'empty',
+    caption: '',
+    action: { label: 'Start a Jar', url: 'moneta://jar' },
+  })
+})
+
+it('offers Connect wallet when no wallet is connected', async () => {
+  await renderMonetaWidget(jarWidget, monday, false)
+  expect(snapshot()).toMatchObject({
+    state: 'not-connected',
+    title: 'Open Moneta to connect a wallet',
+    action: { label: 'Connect wallet', url: 'moneta://jar' },
+  })
+})
+
+it('shows stale prices as one line with one action', async () => {
+  await renderMonetaWidget(
+    {
+      ...jarWidget,
+      nextSave: { status: 'unavailable', day: 'Wednesday', name: null, amountCents: null, canReview: false },
+      stale: true,
+    },
+    monday,
+  )
+  expect(snapshot()).toMatchObject({
+    state: 'stale',
+    title: 'Prices may be out of date',
+    action: { label: 'Open Jar', url: 'moneta://jar' },
+  })
 })

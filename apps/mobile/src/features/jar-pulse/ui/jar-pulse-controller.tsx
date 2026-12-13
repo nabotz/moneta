@@ -37,6 +37,7 @@ export function JarPulseController() {
     : []
   const context = JSON.stringify({
     scopeKey: address && mode ? `${mode}:${address}` : 'no-jar',
+    connected: Boolean(address && mode),
     mode,
     settings: hasPlan ? (jar.plan.priceAlerts ?? DEFAULT_PRICE_ALERT_SETTINGS) : undefined,
     watched,
