@@ -92,3 +92,5 @@ Missing path and /_headers                   HTTP 404
 ```
 
 Claude replaced the price-move notification on 13 Dec after the worker's last capture. The new image comes from [a clean Dark capture](../../../T13/alert-down-dark-full.png) with only the Moneta alert visible, cropped below the status bar and scaled to 720 × 1528 like the widget frame. Claude regenerated the desktop after capture with headless Chrome at 1440 px. The mobile after capture predates the swap; only the notification image changed, and the layout is the same.
+
+Claude deployed `e5196b7` to `monetaown.xyz` and `www.monetaown.xyz` as Worker version `149cd5ab-aa3e-4a87-88a7-1335179fde9b`, with owner approval given in advance. The build used publisher Moneta Team and `support@monetaown.xyz`. Live checks returned HTTP 200 for the home page, both hosts, Terms, Privacy and both phone-story images. Terms and Privacy name Moneta Team, and no analytics beacon appears in the page.
