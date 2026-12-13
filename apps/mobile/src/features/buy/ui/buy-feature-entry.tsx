@@ -1,13 +1,15 @@
 import { address } from '@solana/kit'
 import { Link, Stack, useRouter } from 'expo-router'
 import { type ComponentProps, type PropsWithChildren, useState } from 'react'
-import { Linking, ScrollView, Share, Text, TextInput, View } from 'react-native'
+import { Linking, ScrollView, Share, Text, TextInput, useWindowDimensions, View } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useCSSVariable } from 'uniwind'
 import { useReducedMotion } from 'react-native-reanimated'
 
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
+import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
+import { ShellUiMoney } from '@/features/shell/ui/shell-ui-money'
 import { WeeklySaveMix } from '@/features/jar/ui/weekly-save-mix'
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
@@ -35,13 +37,20 @@ type Route = NonNullable<ReturnType<typeof parseBuyRoute>>
 
 export function BuyHeader({ title }: { title: string }) {
   const { navigationHeaderOptions } = useTheme()
-  return <Stack.Screen options={{ ...navigationHeaderOptions, title, headerShown: true }} />
+  return <Stack.Screen options={{ ...navigationHeaderOptions, headerTitleAlign: 'center', title, headerShown: true }} />
 }
 
 export function BuyFeatureEntry({ route }: { route: Route }) {
   const router = useRouter()
   const { bottom } = useSafeAreaInsets()
   const [amount, setAmount] = useState(formatCents(route.cents))
+  const { width, fontScale } = useWindowDimensions()
+  const amountStyle =
+    (amount.length + 1) * 35 * fontScale <= width - 40
+      ? typography.reviewAmount
+      : (amount.length + 1) * 25 * fontScale <= width - 40
+        ? typography.hero
+        : typography.quote
   const [linkError, setLinkError] = useState<string>()
   const cents = dollarsToCents(amount)
   const flow = useBuyFlow(route.assetId, cents, route.jarOccurrenceId)
@@ -119,7 +128,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
   return (
     <View className="flex-1 bg-background" style={{ paddingBottom: bottom }}>
       <BuyHeader title={pending ? 'Confirming purchase' : demo ? 'Review demo buy' : 'Review buy'} />
-      <ScrollView keyboardShouldPersistTaps="handled" contentContainerClassName="gap-4 px-4 pb-7 pt-3">
+      <ScrollView keyboardShouldPersistTaps="handled" contentContainerClassName="gap-4 px-5 pb-7 pt-4">
         {pending ? (
           <View className="gap-3">
             <Text className="text-foreground" style={typography.title}>
@@ -138,45 +147,44 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
         ) : (
           <>
             {asset ? (
-              <View className="gap-1">
-                <Text className="text-foreground" style={typography.title}>
-                  {asset.name}
-                </Text>
-                <Text className="text-muted" style={typography.label}>
-                  {asset.symbol}
-                  {asset.solana?.issuer ? ` / ${asset.solana.issuer}` : ''}
-                </Text>
+              <View className="items-center gap-3">
+                <ExploreUiCompanyMark symbol={asset.symbol} logoPath={asset.logoPath} size={60} />
+                <View className="flex-row flex-wrap items-baseline justify-center gap-x-2">
+                  <Text className="text-center text-foreground" style={typography.section}>
+                    {asset.name}
+                  </Text>
+                  <Text className="text-center text-moneta-secondary" style={typography.label}>
+                    {asset.symbol}
+                    {asset.solana?.issuer ? ` / ${asset.solana.issuer}` : ''}
+                  </Text>
+                </View>
               </View>
             ) : null}
             {!catalog.isPending && !catalog.isError && asset ? (
               <View className="gap-1">
-                <Text className="text-muted" style={typography.label}>
+                <Text className="text-center text-moneta-secondary" style={typography.label}>
                   {demo ? 'Simulated amount in USD' : 'Pay in USDC'}
                 </Text>
-                <View
-                  className={`flex-row items-center gap-1${route.jarOccurrenceId ? '' : ' border-b border-border pb-2'}`}
-                >
-                  <Text className="text-foreground" style={[typography.hero, typography.amount]}>
-                    $
-                  </Text>
-                  {route.jarOccurrenceId ? (
-                    <Text className="text-foreground" style={[typography.hero, typography.amount]}>
-                      {amount}
+                {route.jarOccurrenceId ? (
+                  <ShellUiMoney value={`$${amount}`} style={[amountStyle, { textAlign: 'center' }]} />
+                ) : (
+                  <View className="min-h-16 flex-row items-center justify-center rounded-3xl bg-moneta-panel px-3 py-1">
+                    <Text accessible={false} className="text-foreground" style={[amountStyle, typography.amount]}>
+                      $
                     </Text>
-                  ) : (
                     <TextInput
                       accessibilityLabel={demo ? 'Amount in USD' : 'Amount in USDC'}
-                      className="min-h-14 flex-1 text-foreground"
+                      className="min-h-14 min-w-16 shrink text-foreground"
                       editable={!busy}
                       inputMode="decimal"
                       maxLength={19}
                       onChangeText={setAmount}
                       selectTextOnFocus
-                      style={[typography.hero, typography.amount, { padding: 0 }]}
+                      style={[amountStyle, typography.amount, { padding: 0 }]}
                       value={amount}
                     />
-                  )}
-                </View>
+                  </View>
+                )}
                 {!cents ? (
                   <Text accessibilityLiveRegion="polite" className="text-muted" style={typography.caption}>
                     Enter a positive amount with up to two decimal places.
@@ -245,7 +253,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               />
             ) : null}
             {prepared && buy ? (
-              <View className="gap-3">
+              <View className="gap-3 rounded-3xl bg-moneta-panel p-4">
                 <BuyRow
                   label={demo ? 'Simulated holding' : 'Estimated output'}
                   value={`${formatQuantity(buy.quantityUi)} ${asset?.symbol ?? ''}`}

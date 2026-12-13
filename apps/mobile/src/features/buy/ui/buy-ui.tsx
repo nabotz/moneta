@@ -28,7 +28,7 @@ export function BuyButton({
       className={
         secondary
           ? 'min-h-12 items-center justify-center px-3 py-2 active:bg-default'
-          : `min-h-12 items-center justify-center rounded-xl px-3 py-2 ${primaryColors}`
+          : `min-h-[52px] items-center justify-center rounded-full px-4 py-3 ${primaryColors}`
       }
       disabled={disabled}
       onPress={onPress}
@@ -36,7 +36,7 @@ export function BuyButton({
     >
       <Text
         className={secondary ? 'text-foreground' : useGold ? 'text-moneta-on-action' : 'text-background'}
-        style={typography.strong}
+        style={[typography.strong, { textAlign: 'center' }]}
       >
         {children}
       </Text>
