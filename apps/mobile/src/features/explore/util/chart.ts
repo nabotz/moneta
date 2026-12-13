@@ -54,6 +54,13 @@ export function chartGeometry(points: readonly Point[], width: number, height: n
   }
 }
 
+export function sparklinePath(points: readonly Point[], width: number, height: number) {
+  const geometry = chartGeometry(points, width, height)
+  if (!geometry) return null
+
+  return geometry.points.map(({ x, y }, index) => `${index === 0 ? 'M' : 'L'}${x.toFixed(2)},${y.toFixed(2)}`).join(' ')
+}
+
 function formatPrice(value: number) {
   if (!Number.isFinite(value)) return 'n/a'
   if (Math.abs(value) >= 1) return value.toFixed(2)
