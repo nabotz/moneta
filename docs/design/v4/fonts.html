@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Moneta v4 • Geist and Satoshi</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="fonts.css" />
+  </head>
+  <body class="typeReview">
+    <header id="mast">
+      <a class="logo" href="index.html"
+        ><img class="eye" src="../../../apps/mobile/assets/images/icon.png" alt="" /><b>moneta</b
+        ><span>Design v4</span></a
+      >
+      <nav>
+        <a href="index.html">Screens</a><a href="index.html#direction">Choices</a>
+        <a href="index.html#tokens">Tokens</a><a href="fonts.html" class="current">Fonts</a>
+        <a href="prototype.html">Motion</a><a href="plan.md">Plan</a>
+      </nav>
+    </header>
+    <main>
+      <div class="controlsRow">
+        <h1>Geist or Satoshi?</h1>
+        <nav class="versions" aria-label="Screen">
+          <a data-screen="explore" href="#explore">Explore</a>
+          <a data-screen="jar" href="#jar">Jar</a>
+          <a data-screen="buy" href="#buy">Buy review</a>
+        </nav>
+        <nav class="versions" aria-label="Font scale">
+          <a data-scale="1" href="#explore">100%</a>
+          <a data-scale="2" href="#explore-200">200%</a>
+        </nav>
+      </div>
+      <div class="board">
+        <div class="specimens">
+          <figure>
+            <figcaption>Geist <span>In Moneta</span></figcaption>
+            <div class="paperPhone" tabindex="0" aria-label="Geist specimen"><img id="geist" alt="" /></div>
+            <a class="actual" target="_blank" rel="noopener">Open Geist at full size</a>
+          </figure>
+          <figure>
+            <figcaption>Satoshi <span>In Finvest</span></figcaption>
+            <div class="paperPhone" tabindex="0" aria-label="Satoshi specimen">
+              <img id="satoshi" alt="" />
+            </div>
+            <a class="actual" target="_blank" rel="noopener">Open Satoshi at full size</a>
+          </figure>
+        </div>
+        <aside aria-live="polite">
+          <h2>My pick is Geist</h2>
+          <p>
+            Satoshi’s rounder forms bring the headings closer to Finvest. Geist gives balances and long prices
+            more room. I’d keep it across all three screens for the release. It already ships in Moneta.
+          </p>
+          <h3 id="measureTitle"></h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Text</th>
+                <th>Geist</th>
+                <th>Satoshi</th>
+              </tr>
+            </thead>
+            <tbody id="numbers"></tbody>
+          </table>
+          <p id="finding"></p>
+          <div class="studyActions">
+            <a id="jump" class="docbtn"></a
+            ><button type="button" class="docbtn" id="bottom" hidden>Show wrapping</button>
+          </div>
+          <p id="instruction"></p>
+          <a class="detailLink" href="#terms" id="goTerms">Android licence and method</a><br /><a
+            class="detailLink creditLink"
+            href="https://www.coingecko.com/en/api"
+            >Powered by CoinGecko API</a
+          >
+        </aside>
+      </div>
+      <div class="method" id="terms">
+        <section>
+          <h2>At twice the type size</h2>
+          <p>
+            Both fonts support equal-width digits. At 44 px with tabular figures enabled, each digit measures
+            26.99 px in Geist and 28.80 px in Satoshi. That difference grows from about 1.8 to 3.6 px per
+            digit at 200%. Satoshi’s words often run shorter, so a single width correction would break the
+            comparison.
+          </p>
+          <p>
+            The large layouts stack all three movers, move the balance below the ring, and put the payment
+            switch and each company’s comparison on separate lines. Let the review button grow to two lines.
+            Never shrink money or drop decimals to fit.
+          </p>
+        </section>
+        <section>
+          <h2>Android licence</h2>
+          <p>
+            Fontshare lists <a href="https://www.fontshare.com/fonts/satoshi">Satoshi</a> under the
+            <a href="https://www.fontshare.com/licenses/itf-ffl">ITF Free Font License</a>. Sections 1 and 2
+            of
+            <a href="https://adavia.com/licenses#:~:text=ITF%20Free%20Font%20License">version 2.0</a> permit
+            embedding in a commercial Android app without a fee. Attribution is optional.
+          </p>
+          <p>
+            If selected, obtain the original TTF directly from Fontshare for the release build. Keep the file
+            and its metadata intact. Subsetting, renaming or converting requires prior written permission.
+            Keep standalone fonts out of a public repository. Contractors must obtain their own copies. The
+            app may display its interface in Satoshi but may not offer the font for others to use.
+          </p>
+        </section>
+        <section>
+          <h2>How I compared them</h2>
+          <p>
+            Both columns use the same Focus screens, nominal weights, tracking and tabular figures. I measured
+            unwrapped text in Chrome at 390 × 844 CSS pixels using the bundled Geist variable font and
+            <a href="https://api.fontshare.com/v2/css?f[]=satoshi@variable&amp;display=swap"
+              >Fontshare’s variable Satoshi</a
+            >. Each value is in logical pixels, rounded to a tenth.
+          </p>
+          <p>
+            The 200% study doubles app type, tracking and line height while preserving the device width and
+            system clock. Scroll to see the full layout. This is a stress test. Android font scaling, shaping
+            and weight mapping can change line breaks. Confirm on Seeker before switching. The offline
+            comparison contains rendered images only.
+          </p>
+        </section>
+      </div>
+    </main>
+    <script src="fonts.js"></script>
+  </body>
+</html>

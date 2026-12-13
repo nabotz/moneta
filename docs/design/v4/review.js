@@ -384,7 +384,7 @@ const reduced = () => reduce || matchMedia('(prefers-reduced-motion: reduce)').m
 const easing = 'cubic-bezier(.2,0,0,1)'
 const ref = (id) => '../../evidence/' + id + '.png'
 const anchor = (id, name) => `<a href="index.html#${id}">${name}</a>`
-mast.innerHTML = `<a href="index.html" class="logo">${brand}<b>moneta</b><span>Design v4</span></a><nav>${anchor('explore', 'Screens')}${anchor('direction', 'Choices')}${anchor('tokens', 'Tokens')}<a href="prototype.html">Motion</a><a href="plan.md">Plan ${icon('launch', 15)}</a></nav>`
+mast.innerHTML = `<a href="index.html" class="logo">${brand}<b>moneta</b><span>Design v4</span></a><nav>${anchor('explore', 'Screens')}${anchor('direction', 'Choices')}${anchor('tokens', 'Tokens')}<a href="fonts.html">Fonts</a><a href="prototype.html">Motion</a><a href="plan.md">Plan ${icon('launch', 15)}</a></nav>`
 if (catalog)
   catalog.innerHTML = Object.entries(groups)
     .map(([k, v]) => `<h4>${k}</h4>` + v.map(([id, title]) => anchor(id, title)).join(''))
@@ -517,7 +517,7 @@ function direction() {
     )
     .join('')}</div>
   <h2>What I took from Finvest</h2>
-  <p>The nine slices move from a balance and watchlist to brand, type, grid, entry, analytics and trade review. I kept the large whole dollars, quiet cents, paired marks and quotes, low-contrast layers and four columns. Geist has tabular numerals and is already bundled. The reference’s Satoshi would add a font change without improving the quote column.</p>
+  <p>The nine slices move from a balance and watchlist to brand, type, grid, entry, analytics and trade review. I kept the large whole dollars, quiet cents, paired marks and quotes, low-contrast layers and four columns. Geist has tabular numerals and is already bundled. Compare <a href="fonts.html">Geist and Satoshi at 100% and 200%</a>. Satoshi sets some labels more tightly, but its equal-width digits take more space.</p>
   <p>Finvest’s account entry becomes a wallet handoff. Its broad grid stays at 20 dp margins and 16 dp gutters. Focus shows two movers with the third a swipe away. Compact retains three equal tiles without a swipe. The four-column structure returns in the half-width price comparison, button groups and widget quotes.</p>
   <h2>Where the reference pulls away</h2>
   <div class="decisions">

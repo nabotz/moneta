@@ -1,0 +1,219 @@
+.typeReview main {
+  max-width: 1340px;
+  margin: auto;
+  padding: 0 36px 60px;
+}
+.controlsRow,
+.versions,
+.board,
+.specimens {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.controlsRow {
+  min-height: 84px;
+}
+.controlsRow h1 {
+  font-size: 28px;
+  line-height: 1.15;
+  letter-spacing: -1.25px;
+}
+.versions a {
+  font-size: 14px;
+  padding: 11px 16px;
+  color: #babac2;
+}
+.board {
+  align-items: flex-start;
+  gap: clamp(24px, 4vw, 60px);
+  justify-content: center;
+}
+.specimens {
+  align-items: start;
+  gap: 28px;
+  flex: none;
+}
+.paperPhone {
+  aspect-ratio: 390/844;
+  width: clamp(298px, calc((100vh - 262px) * 0.4621), 390px);
+  border-radius: 30px;
+  overflow: auto;
+  scrollbar-width: none;
+  background: var(--bg);
+  overscroll-behavior: contain;
+}
+.paperPhone::-webkit-scrollbar {
+  display: none;
+}
+.paperPhone img {
+  width: 100%;
+  display: block;
+}
+.actual {
+  display: block;
+  color: var(--sub);
+  font-size: 13px;
+  padding-block: 12px;
+  text-align: center;
+}
+.actual:hover,
+.versions a:hover {
+  color: var(--ink);
+}
+.typeReview aside {
+  width: 330px;
+  max-width: 100%;
+  padding-top: 30px;
+}
+.typeReview h2 {
+  font-size: 22px;
+  letter-spacing: -0.7px;
+}
+.typeReview h3 {
+  font-size: 17px;
+  letter-spacing: -0.4px;
+  margin-top: 26px;
+}
+.typeReview p {
+  color: #bcbcc5;
+  font-size: 14px;
+  line-height: 1.56;
+  margin: 10px 0 18px;
+}
+.typeReview table {
+  font-size: 14px;
+  width: 100%;
+  border-spacing: 0;
+  margin: 8px 0 16px;
+}
+.typeReview th,
+.typeReview td {
+  text-align: right;
+  text-wrap: nowrap;
+  padding: 9px 6px;
+}
+.typeReview th {
+  font-weight: 470;
+  font-size: 13px;
+  color: var(--sub);
+}
+.typeReview td:first-child,
+.typeReview th:first-child {
+  text-align: left;
+  padding-left: 0;
+  text-wrap: wrap;
+}
+.typeReview tr:nth-child(even) {
+  background: #1b1b1e;
+}
+.typeReview .docbtn {
+  justify-content: center;
+  width: max-content;
+}
+.typeReview .detailLink,
+.method a {
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#instruction {
+  font-size: 13px;
+}
+.method {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+  background: #19191c;
+  border-radius: 24px;
+  padding: 32px;
+  margin-top: 30px;
+  scroll-margin-top: 84px;
+}
+@media (max-width: 1290px) {
+  .paperPhone {
+    max-width: calc((100vw - 490px) / 2);
+  }
+}
+@media (max-width: 1080px) {
+  .typeReview main {
+    padding-inline: 20px;
+  }
+  .board {
+    flex-direction: column;
+    align-items: center;
+  }
+  .paperPhone {
+    width: min(390px, calc((100vw - 68px) / 2));
+    max-width: none;
+  }
+  .typeReview aside {
+    width: 100%;
+    max-width: 808px;
+    padding-top: 0;
+  }
+  .method {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .typeReview main {
+    padding-inline: 12px;
+  }
+  .controlsRow {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 18px 0;
+  }
+  .versions a {
+    padding: 11px 8px;
+    font-size: 13px;
+  }
+  .controlsRow h1 {
+    width: 100%;
+    font-size: 24px;
+  }
+  .specimens {
+    gap: 10px;
+  }
+  .paperPhone {
+    width: calc((100vw - 34px) / 2);
+    border-radius: 16px;
+  }
+  .specimens figcaption,
+  .specimens figcaption span,
+  .actual {
+    font-size: 12px;
+  }
+  .method {
+    padding: 20px;
+    gap: 12px;
+  }
+}
+.studyActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.studyActions .docbtn {
+  font-size: 13px;
+  padding-inline: 12px;
+}
+.studyActions [hidden] {
+  display: none;
+}
+.typeReview .creditLink {
+  display: inline-block;
+  font-size: 12px;
+  margin-top: 14px;
+  color: var(--sub);
+}
+@media (max-width: 420px) {
+  #mast nav {
+    gap: 3px;
+  }
+  #mast nav a {
+    font-size: 12px;
+  }
+}
