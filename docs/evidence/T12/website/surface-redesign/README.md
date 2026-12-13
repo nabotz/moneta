@@ -54,4 +54,25 @@ Button boundaries were sampled from rendered pixels with the action hidden. The 
 - The phone story passed desktop and mobile section-level axe scans. Chrome decoded every landing capture and matched its intrinsic dimensions to the markup. The weekly captures measured equal height with the same top edge on desktop and the same left edge when stacked on mobile. A pixel check verified that the widget has four transparent corners and an opaque tile face. Copy was checked against the Android widget size and deep link, the on-device price alert scheduling and limits, and the Jar and Buy review code.
 - All three pages emitted the expected absolute `og:image`, 1200 × 600 dimensions, alt text, and X card tags. The local asset response was `image/png` and byte-identical to the approved banner.
 - JavaScript syntax checks and `git diff --check` passed. `npx vitest run packages/shared` passed all 24 tests across 3 files.
-- No new dependencies. The owner reviews these screenshots before Claude redeploys.
+- No new dependencies.
+
+## Production deployment
+
+The owner approved the combined website from `42eaf82` on 13 December 2026. That source is included in `main` at `47b571d`. The build uses Moneta Team and `support@monetaown.xyz`. The Android download is pending a public APK, and the site shows the approved pre-final app captures above.
+
+The initial rollout `14b2e2d5-435e-48f1-a6e1-61b36ec2e83b` served a Cloudflare Web Analytics script on the custom domains. The Privacy Policy says the website has no analytics scripts. The build now includes the static `_headers` file and serves Home, Terms and Privacy with `Cache-Control: public, max-age=0, must-revalidate, no-transform`. The three pages and eighteen assets are byte-identical to the approved build. [Cloudflare Web Analytics setup](https://developers.cloudflare.com/web-analytics/get-started/) [Workers static asset headers](https://developers.cloudflare.com/workers/static-assets/headers/)
+
+The `moneta-long-tail` Worker serves 100% of traffic on version `df1470ee-ee0e-4f72-a57e-d9da7b27e6f2`. All nine HTML responses matched the approved build, including the apex canonical and social metadata, and carried the `no-transform` directive. The checks also matched the Dark Scan capture and 1200 × 600 banner on all hosts. [Home](https://monetaown.xyz/) [Terms](https://monetaown.xyz/terms/) [Privacy](https://monetaown.xyz/privacy/)
+
+```text
+node --check apps/website/build.mjs          passed
+node --check apps/website/static/cinema.js   passed
+node --check apps/website/static/preview.js  passed
+git diff --check                             passed
+wrangler deploy --dry-run                    passed
+vitest run packages/shared                   3 files passed, 24 tests passed
+monetaown.xyz                                21 HTTP 200, SHA-256 matched
+www.monetaown.xyz                             5 HTTP 200, SHA-256 matched
+moneta-long-tail.kelavosy.workers.dev          5 HTTP 200, SHA-256 matched
+Missing path and /_headers                   HTTP 404
+```

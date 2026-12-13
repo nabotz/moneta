@@ -1,0 +1,7 @@
+# Keep Cloudflare from injecting Web Analytics into the site HTML.
+/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/terms/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/privacy/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform

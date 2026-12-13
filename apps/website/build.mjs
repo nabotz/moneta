@@ -63,6 +63,7 @@ const common = {
 await mkdir(`${output}/assets`, { recursive: true });
 await cp(new URL('static/assets/', source), `${output}/assets`, { recursive: true });
 await Promise.all([
+  copyFile(new URL('static/_headers', source), `${output}/_headers`),
   copyFile(new URL('static/styles.css', source), `${output}/styles.css`),
   copyFile(new URL('static/cinema.css', source), `${output}/cinema.css`),
   copyFile(new URL('static/preview.js', source), `${output}/preview.js`),
