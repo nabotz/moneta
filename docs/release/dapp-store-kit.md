@@ -61,7 +61,9 @@ Point your camera at something you use. Moneta helps you find the listed compani
 
 Browse Explore for token prices, weekly changes and seven-day charts for the movers. Open an asset to check liquidity and read sourced context when available. Eligible Scan matches can open a Jar draft for you to review.
 
-Set a weekly amount, pick your mix and pin Moneta Jar on your Android home screen. The widget shows the next save and weekly moves. Tap Save now to open the review. Turn on Price moves for local alerts from your Jar, and approve each purchase in your wallet.
+Set a weekly amount and pick your companies. The Jar shows company shares in a ring using logo colors and one Your mix list. When current prices and holdings are available, Why this $5? explains the weekly choice and shows your current mix next to the estimated mix after the save. Review the amount and approve each purchase in your wallet.
+
+Pin Moneta Jar on your Android home screen to see the next save and weekly moves with CoinGecko credit. Tap Save now to open the same review, or turn on Price moves for local alerts from your Jar.
 
 With Demo mode, a compatible wallet signs one message to record a simulated purchase. Demo needs no SOL. For eligible Mainnet purchases, review the quoted swap and approve it through Mobile Wallet Adapter. Moneta does not hold your private keys.
 
@@ -71,7 +73,7 @@ Powered by CoinGecko API. Tokenized assets involve risk and this is not financia
 ### What's New for 1.0.0
 
 ```text
-First public release. Scan everyday products, explore tokenized stocks and turn eligible matches into a Jar draft. Add the Android Jar widget to review a weekly save from your home screen. Try local Price moves alerts and a simulated purchase in Demo with no SOL.
+First public release. Scan everyday products, explore tokenized stocks and turn eligible matches into a Jar draft. See company shares in a logo-colored ring and one mix list. Compare your current and estimated mix in the weekly review. Follow the gold buy, sign and save actions in the app. Open a weekly review from the Android widget, try local Price moves alerts, or make a simulated purchase in Demo with no SOL.
 ```
 
 ### Category
