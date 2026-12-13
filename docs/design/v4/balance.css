@@ -473,21 +473,25 @@
   height: 260px;
   margin: 0 auto;
 }
+/* Shade only the inside of the stroke. The transparent gaps stay open as arcs move. */
+.balance .jarView .ring {
+  background: radial-gradient(circle closest-side, #151618 0%, #111214 47%, transparent 76%);
+}
+.balance .jarView .ring > svg,
+.balance .success > svg {
+  mask-image: radial-gradient(
+    circle closest-side,
+    rgb(0 0 0 / 66%) 74%,
+    rgb(0 0 0 / 93%) 79%,
+    #000 83%
+  );
+}
 .balance .allocation .arc {
-  stroke-width: 18;
+  stroke-width: 20;
   stroke-linecap: round;
 }
 .balance .allocation .orbit {
   display: none;
-}
-.balance .dial path {
-  stroke: #38393e;
-  stroke-width: 1.2;
-  stroke-linecap: round;
-}
-.balance .dial path:nth-child(5n + 1) {
-  stroke: #72747b;
-  stroke-width: 1.5;
 }
 .balance .allocation .center,
 .balance .jarState .center {

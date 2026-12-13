@@ -2,7 +2,7 @@
 const balanceNotes = {
   explore:
     'The wallet and Jar value lead. Tap the eye to hide the amount, the plus to edit the plan or the search icon to find a company. Swipe the two price cards for the third mover.',
-  jar: 'The total sits inside the ring. Tap an arc or a company below it to see the holding, then tap the centre for the total.',
+  jar: 'A subtle shadow along the inside of each arc keeps the centre clear for the total. Tap an arc or a company below it to see the holding, then tap the centre for the total.',
   focused: 'Apple is selected. Its logo, value and share replace the total until you tap again.',
   buy: 'The centred Apple mark, amount and grouped order facts follow the review screen in slice 9. A separate step still precedes the wallet.',
   skr: 'The payment unit, exact conversion and price time stay together. A stale quote removes the signing path.',
@@ -92,16 +92,6 @@ function balanceHome(id, saved) {
 }
 // The break includes the two rounded caps and a small strip of visible background.
 const ringGap = 14
-function dialTicks() {
-  return (
-    '<g class="dial" aria-hidden="true">' +
-    Array.from(
-      { length: 60 },
-      (_, i) => `<path transform="rotate(${i * 6})" d="M0 -85v${i % 5 ? 3 : 6}" />`,
-    ).join('') +
-    '</g>'
-  )
-}
 
 function balanceJar(id, selected, saved) {
   const preview = id === 'preview'
@@ -127,7 +117,6 @@ function balanceJar(id, selected, saved) {
             money(0)
           : icon('jar', 40) + '<small>Unavailable</small>'
     centre.replaceWith(state)
-    scroll.querySelector('.ring svg').insertAdjacentHTML('beforeend', dialTicks())
     return page(header + '<div class="jarState ' + id + '">' + scroll.innerHTML + '</div>', {
       nav: 'jar',
       cls: 'jarView',
@@ -162,7 +151,6 @@ function balanceJar(id, selected, saved) {
   const glyph = ring(preview ? 'preview' : 'balance', selected, saved, ringGap)
     .replace('class="arc "', selected < 0 ? 'class="arc"' : 'class="arc focusedArc"')
     .replace(/<button data-focus=.*?<\/button>/gs, '')
-    .replace('</svg>', dialTicks() + '</svg>')
     .replace(/<button class="center".*?<\/button>/s, go('resetFocus', centre, 'center'))
   const schedule = `<div class="saveLine"><div>${squareMark('AAPL', 32)}${titles(saved ? 'Saved in Apple' : 'Next save in Apple', saved ? 'Simulated purchase' : 'Wed, 16 Dec')}</div>${saved ? link('purchaseReceipt', 'Receipt') : action('buy', 'Save $5 now', true)}</div>`
   let body =

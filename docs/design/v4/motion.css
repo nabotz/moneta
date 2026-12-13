@@ -33,7 +33,7 @@
   transform: scale(0.97);
 }
 .balance .allocation .arc.focusedArc {
-  stroke-width: 22;
+  stroke-width: 24;
 }
 .balance .legendItem.chosen i {
   transform: scale(1.24);
