@@ -36,7 +36,7 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] [Superteam answers](release/superteam-submission.md) finalized for the current build (Codex)
 - [x] [Demo video script](release/demo-video.md), shot list and recording setup finalized (Codex)
 - [x] README CoinGecko and Solana Mobile sections checked, [dApp Store readiness](../README.md#solana-dapp-store-readiness) section added (Codex)
-- [x] [Cloudflare Pages deployment instructions](../apps/website/README.md#cloudflare-pages-release) prepared and website build verified locally (Codex)
+- [x] Publisher website, Terms and Privacy deployed on [Workers Static Assets](../apps/website/README.md#cloudflare-workers-release) with `monetaown.xyz` as the canonical origin (Claude)
 
 ### After the freeze, 14 Dec
 
@@ -46,7 +46,7 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [ ] Security recheck on the final refs and APK (Codex or Pi)
 - [ ] **Owner** phone QA of the final APK
 - [ ] Store and README screenshots recaptured from the final APK, plus a widget image; website previews replaced (Codex)
-- [ ] **Owner** approves publishing the website, then deploy to `pages.dev` with publisher, email and APK link (Codex)
+- [ ] **Owner** approves the website update with the public APK link, then Claude redeploys the `moneta-long-tail` Worker
 - [ ] **Owner** clears live Scan ("scan boleh"), then a timed live judge run (Codex)
 - [ ] **Owner** approves the exact Mainnet trade for the video, if wanted
 

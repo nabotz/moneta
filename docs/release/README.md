@@ -9,6 +9,7 @@ Runbooks for the signed Android APK, GitHub release and Solana dApp Store submis
 | [android-apk.md](android-apk.md)                     | Windows build with owner-only Gradle signing, APK verification, clean-device timing, GitHub release after G3, and MWA identity.             |
 | [dapp-store-kit.md](dapp-store-kit.md)               | Verified current dApp Store requirements, the listing copy, the icon and screenshot gaps, evidence candidates, and the submission checklist |
 | [privacy-policy.md](privacy-policy.md)               | The privacy policy text for the required public page, matched to what the app actually does                                                 |
+| [Website deployment](../../apps/website/README.md#cloudflare-workers-release) | Workers Static Assets build, custom domains, fallback and owner-approved deployment steps |
 | [Judge quickstart](../../README.md#judge-quickstart) | The judge path itself, kept at the top of the repository README                                                                             |
 
 ## Order of operations
@@ -24,6 +25,8 @@ Runbooks for the signed Android APK, GitHub release and Solana dApp Store submis
 9. **dApp Store submission.** Owner only, after the website, terms and privacy pages are live.
 
 The owner created the key, keeps the credentials and handles publication. Claude builds and signs the APK on the owner's machine. The coordinator can verify the APK and time the judge path on the approved clean emulator.
+
+The publisher site runs on the `moneta-long-tail` Worker. Use [monetaown.xyz](https://monetaown.xyz), [Terms](https://monetaown.xyz/terms/) and [Privacy](https://monetaown.xyz/privacy/) for submission. The `www` hostname serves the same site with apex canonical URLs. The [Workers fallback](https://moneta-long-tail.kelavosy.workers.dev) is available for checks. The initial website shows a pending download state. Updating it with the public APK URL requires owner approval. [Website deployment](../../apps/website/README.md#cloudflare-workers-release)
 
 ## What is verified and what is still open
 
@@ -43,7 +46,7 @@ Still open, in priority order:
 1. Repeat clean-device timing with live recognition after the scan quota resets. Both replacement APKs have been signed and verified. The universal build reached the live Worker with the bundled photo and displayed the photo in the saved result. [Phase F evidence](../evidence/T12/README.md#replacement-apks-december-10)
 2. The replacement universal APK verified in Fake Wallet. Check the identity and Demo signature on a Seeker using the arm64-v8a APK and a compatible production wallet.
 3. The owner keeps the release key. Retain its secure backup for future updates.
-4. Publisher website, terms of service page, hosting for the privacy policy, and a support email. The privacy policy text is drafted but its public page is unpublished.
+4. Verify delivery to `support@monetaown.xyz` and get owner approval to update the live publisher website with the APK URL once the release is public.
 5. Icon and screenshot exports in store dimensions.
 6. Resolved 13 Dec: the app shows **Powered by CoinGecko API**, linked to the CoinGecko API site, for both market and onchain data. [Attribution](dapp-store-kit.md#5-attribution)
 7. Owner approval of the exact xStock trade for the demo video.
@@ -52,7 +55,8 @@ Still open, in priority order:
 
 | Dependency                                               | Blocks                                          |
 | -------------------------------------------------------- | ----------------------------------------------- |
-| Website, terms page, privacy page hosting, support email | dApp Store submission                           |
+| Support email delivery                                   | dApp Store submission                           |
+| Owner approval of the website APK-link update            | Website download link                           |
 | Publisher wallet with a small SOL balance, KYC or KYB    | dApp Store submission                           |
 | Decision on the attribution string                       | Final store copy and the CoinGecko track answer |
 | Approval of the exact Mainnet trade                      | Mainnet buy in the demo video                   |

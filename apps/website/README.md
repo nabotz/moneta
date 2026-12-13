@@ -2,7 +2,7 @@
 
 Static product site for Moneta's native Android app. The generated site has a landing page, `/terms/` and `/privacy/`. It runs on a static HTTPS host without a server runtime or installed packages.
 
-The canonical public origin is [https://monetaown.xyz](https://monetaown.xyz). Each page emits its own absolute canonical and Open Graph URL. Navigation and assets resolve on the host serving the page, so previews and the Pages fallback work while the apex is being set up.
+The canonical public origin is [https://monetaown.xyz](https://monetaown.xyz). Each page emits its own absolute canonical and Open Graph URL. Navigation and assets resolve on the host serving the page, including [www](https://www.monetaown.xyz), the [Workers fallback](https://moneta-long-tail.kelavosy.workers.dev) and local previews.
 
 ## Build and preview
 
@@ -23,39 +23,31 @@ node apps/website/build.mjs --publisher "Moneta Team" --support-email support@mo
 
 The legal pages default to `Moneta Team`. If the support address or APK URL is omitted, the site shows the corresponding pending state. The dApp Store listing requires public HTTPS policy links and working contact details. [Submission guide](https://docs.solanamobile.com/dapp-store/submit-new-app)
 
-## Cloudflare Pages release
+## Cloudflare Workers release
 
-Use Cloudflare Pages Direct Upload with project **`moneta-long-tail`** and production branch **`main`**. Its expected fallback URL is `https://moneta-long-tail.pages.dev`. Confirm the hostname Cloudflare actually assigns. Direct Upload uses the locally built files and can be used before a Git repository is connected. [Cloudflare Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/)
+The production site is the **`moneta-long-tail`** Worker with Static Assets. The [checked-in Wrangler config](wrangler.jsonc) serves `./dist` relative to this directory. It uses directory indexes at `/`, `/terms/` and `/privacy/`, and returns 404 for missing assets. [Static Assets configuration](https://developers.cloudflare.com/workers/static-assets/binding/) [HTML routing](https://developers.cloudflare.com/workers/static-assets/routing/advanced/html-handling/)
 
-The owner approved publishing to `monetaown.xyz` once the Cloudflare zone is active. Claude runs the release build from the repository root on the approved release source. Replace `[RELEASE_URL]` with the HTTPS APK or GitHub Release URL. The generated site includes the publisher name, support address and release link in its HTML.
+Claude's initial deployment from `1499f43` is Worker version `ef4c668f-fce8-4cb8-a0ed-2b2cd873097d`. It used `Moneta Team` and `support@monetaown.xyz` and displays the pending download state. Read-only checks on 13 December 2026 returned HTTP 200 for the three pages on the apex, `www` and the `workers.dev` fallback, with all canonical and Open Graph URLs pointing at the apex.
+
+### Owner-approved updates
+
+Get owner approval before each production deployment. From the repository root, Claude builds the approved release source. Until the public APK or GitHub Release URL is available, use the build command above to retain the pending download state. Once the release is public, replace `[RELEASE_URL]` with its HTTPS URL and build again.
 
 ```sh
 node apps/website/build.mjs --publisher "Moneta Team" --support-email support@monetaown.xyz --apk-url "[RELEASE_URL]"
 ```
 
-On the owner account, sign in to Wrangler and create the Pages project once. If the account already has the intended Direct Upload project, confirm its name and branch and skip the create command.
+From the repository root, use the Cloudflare account that hosts `moneta-long-tail`. The explicit config path targets the website Worker and keeps the API Worker separate. [Workers deploy command](https://developers.cloudflare.com/workers/wrangler/commands/workers/#wrangler-deploy)
 
 ```sh
-npx wrangler login
-npx wrangler pages project create moneta-long-tail --production-branch main
+npx wrangler deploy --config apps/website/wrangler.jsonc
 ```
 
-Once the Cloudflare zone is active, Claude uploads the built directory to the named Pages project. The same command publishes later updates.
+### Custom domains and verification
 
-```sh
-npx wrangler pages deploy apps/website/dist --project-name moneta-long-tail --branch main
-```
+The Worker has Custom Domain routes for both `monetaown.xyz` and `www.monetaown.xyz`. Both serve the site directly over HTTPS. Cloudflare manages the DNS records and edge certificates for these routes. Keep `workers_dev: true` for the public fallback. [Worker Custom Domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/) [workers.dev configuration](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/)
 
-Check the assigned `.pages.dev` origin, `/terms/` and `/privacy/` in a signed-out browser. Confirm the policy titles, publisher name, support link and APK link. Leave the Pages production address available as a fallback. [Wrangler Pages command reference](https://developers.cloudflare.com/workers/wrangler/commands/pages/) [Pages URL serving](https://developers.cloudflare.com/pages/configuration/serving-pages/)
-
-### Custom domain and www redirect
-
-Use the `monetaown.xyz` Cloudflare zone in the same account as the Worker and the Pages project. The registry already lists the Cloudflare nameservers. Confirm Cloudflare shows the zone as **Active** before publishing. [Pages apex requirements](https://developers.cloudflare.com/pages/configuration/custom-domains/#add-a-custom-apex-domain)
-
-1. In **Workers & Pages → moneta-long-tail → Custom domains**, choose **Set up a custom domain** and enter `monetaown.xyz`. Let Pages provision its DNS record and certificate, then confirm the hostname is active and opens over HTTPS. [Pages custom domains](https://developers.cloudflare.com/pages/configuration/custom-domains/)
-2. In the `monetaown.xyz` zone, use a proxied `www` record. For a new record, use a **CNAME** named `www` pointing to `monetaown.xyz` with proxy status **Proxied**. Confirm Cloudflare can serve HTTPS for `www.monetaown.xyz`. [Proxy status](https://developers.cloudflare.com/dns/proxy-status/)
-3. In **Rules → Redirect Rules**, use a **Single Redirect** that matches `http.host eq "www.monetaown.xyz"`. Choose a dynamic target expression of `concat("https://monetaown.xyz", http.request.uri.path)`, status **301**, with **Preserve query string** enabled. This sends both HTTP and HTTPS `www` requests to the same path on the HTTPS apex. [Redirect rule setup](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/create-dashboard/) [Dynamic URL redirects](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/settings/#dynamic-url-redirect)
-4. Check the [landing page](https://monetaown.xyz), [Terms of Service](https://monetaown.xyz/terms/), and [Privacy Policy](https://monetaown.xyz/privacy/) while signed out. Confirm a `www` request such as `https://www.monetaown.xyz/terms/?source=qa` redirects to `https://monetaown.xyz/terms/?source=qa`. Recheck the Pages hostname directly. Use the apex links in the [listing kit](../../docs/release/dapp-store-kit.md) and [Superteam submission](../../docs/release/superteam-submission.md).
+After an approved deployment, check `/`, `/terms/` and `/privacy/` on all three hosts. Confirm the metadata points to the corresponding apex URL, the policies show `Moneta Team`, the support link uses `support@monetaown.xyz` and the download state matches APK availability. Use the apex links in the [listing kit](../../docs/release/dapp-store-kit.md) and [Superteam submission](../../docs/release/superteam-submission.md).
 
 ### Support email routing
 

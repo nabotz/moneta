@@ -31,9 +31,9 @@ The portal uses the publisher wallet to sign app registration and release transa
 | Listing screenshots or videos | Final set pending. See [capture order](#4-release-screenshots). | Recapture from the approved final APK. |
 | Android APK | Previous signed QA evidence is available. [Signed QA build](../evidence/T13/signed-f8f3054/README.md) | Authorize final signing, verify and publish the release artifact. Add the public release URL when available. |
 | Publisher profile | Moneta Team | Choose individual or company, create profile and complete KYC or KYB. |
-| Developer website | [https://monetaown.xyz](https://monetaown.xyz) | Owner approved publication once the zone is active. Verify the Pages custom domain after Claude deploys. |
-| Terms of Service | [https://monetaown.xyz/terms/](https://monetaown.xyz/terms/) ([site copy](../../apps/website/legal/terms.html)) | Review, publish and check the HTTPS page while signed out. |
-| Privacy Policy | [https://monetaown.xyz/privacy/](https://monetaown.xyz/privacy/) ([canonical source](../../apps/website/legal/privacy.html)) | Review, publish and check the publisher and support email. |
+| Developer website | [https://monetaown.xyz](https://monetaown.xyz) serves the Workers Static Assets site. [Workers fallback](https://moneta-long-tail.kelavosy.workers.dev) | Approve the website update with the public APK URL when it is available. [Deploy runbook](../../apps/website/README.md#cloudflare-workers-release) |
+| Terms of Service | [https://monetaown.xyz/terms/](https://monetaown.xyz/terms/) ([site copy](../../apps/website/legal/terms.html)) | Confirm the public page while signed out before submitting. |
+| Privacy Policy | [https://monetaown.xyz/privacy/](https://monetaown.xyz/privacy/) ([canonical source](../../apps/website/legal/privacy.html)) | Check the public publisher and support details before submitting. |
 | Support email | [support@monetaown.xyz](mailto:support@monetaown.xyz) | Verify Cloudflare Email Routing delivers to the owner's inbox. |
 | Contact email | [support@monetaown.xyz](mailto:support@monetaown.xyz) | Confirm the publisher receives portal mail at this address. |
 | Publisher wallet | Pending. | Connect the publishing wallet, fund it and approve the portal transactions. |
