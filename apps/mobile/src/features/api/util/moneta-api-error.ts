@@ -9,3 +9,10 @@ export class MonetaApiError extends Error {
     this.name = 'MonetaApiError'
   }
 }
+
+export class MonetaTimeoutError extends MonetaApiError {
+  constructor() {
+    super('The request timed out. Check your connection and try again.', true)
+    this.name = 'MonetaTimeoutError'
+  }
+}

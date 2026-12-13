@@ -5,19 +5,13 @@ import { randomUUID } from 'react-native-quick-crypto'
 
 import { playActionHaptic } from '@/features/shell/util/action-haptics'
 import { isMockApi } from '@/features/api/data-access/moneta-api'
-import { useCatalog } from '@/features/api/data-access/use-moneta-api'
+import { catalogQueryOptions, useCatalog } from '@/features/api/data-access/use-moneta-api'
+import { withMarketDeadline } from '@/features/api/util/market-deadline'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
 import { useMonetaWallet, walletSession } from '@/features/wallet/data-access/use-moneta-wallet'
 import { WalletSessionError } from '@/features/wallet/data-access/wallet-session'
-import {
-  BUY_CLUSTERS,
-  BuyError,
-  catalogBuyChanged,
-  centsToUsdcUnits,
-  modeForCluster,
-  requireCatalogBuy,
-  type CatalogBuy,
-} from '../util/buy-values'
+import { assertSigningQuote, readBuyQuote } from '../util/buy-quote'
+import { BUY_CLUSTERS, BuyError, centsToUsdcUnits, modeForCluster, type CatalogBuy } from '../util/buy-values'
 import {
   clearIntent,
   isWalletCancellation,
@@ -44,6 +38,7 @@ import {
 } from '../util/demo-skr-payment'
 
 const catalogParams = { currency: 'usd' } as const
+const catalogKey = catalogQueryOptions(catalogParams).queryKey
 const activeDemoSigns = new Set<string>()
 
 type Review = {
@@ -74,6 +69,12 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
   const queryClient = useQueryClient()
   const catalog = useCatalog(catalogParams)
   const asset = catalog.data?.data.find((entry) => entry.id === assetId)
+  const quote = readBuyQuote(catalog, assetId, isMockApi)
+  const [failedSwap, setFailedSwap] = useState<{ session: string; assetId: string; cents: number; message: string }>()
+  const swapError =
+    failedSwap?.session === session && failedSwap.assetId === assetId && failedSwap.cents === cents
+      ? failedSwap.message
+      : undefined
   const [review, setReview] = useState<Review>()
   const [busy, setBusy] = useState<'review' | 'submit'>()
   const [notice, setNotice] = useState<string>()
@@ -95,7 +96,7 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
   const hasSkrPrice = Boolean(skr.price)
   const canQuoteSkr = Boolean(availableSkr)
   const expiredReview = Boolean(reviewedSkr && (skr.reviewExpired || !skr.price))
-  const prepared = expiredReview && busy !== 'submit' ? undefined : activeReview
+  const prepared = quote.error || (expiredReview && busy !== 'submit') ? undefined : activeReview
   const visibleSkr = !expiredReview && reviewedSkr ? reviewedSkr : availableSkr
   const expiresAt = prepared?.prepared.mode === 'mainnet' ? prepared.prepared.swap.expiresAt : undefined
 
@@ -185,16 +186,20 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
     }
   }
 
-  async function refreshCatalog() {
-    const { data, error } = await catalog.refetch()
-    if (error || !data) throw new BuyError('The catalog is unavailable. Refresh to try again.')
-    return requireCatalogBuy(
-      data.data.find((item) => item.id === assetId),
-      { stale: data.meta.stale, sample: isMockApi },
-    )
+  function retryQuote() {
+    if (busyLock.current || catalog.isFetching) return
+    setReview(undefined)
+    setNotice(undefined)
+    if (swapError && quote.buy) {
+      void run('review')
+    } else {
+      setFailedSwap(undefined)
+      void catalog.refetch()
+    }
   }
 
   async function run(action: 'review' | 'submit') {
+    if (!quote.buy || (action === 'submit' && !prepared)) return
     if (busyLock.current || !cents || !mode || !taker || wallet.chain !== BUY_CLUSTERS[mode]) return
     const store = buyLedgerFor(taker, mode)
     const current = store.store.get()
@@ -205,12 +210,18 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
     busyLock.current = true
     setBusy(action)
     setNotice(undefined)
+    setFailedSwap(undefined)
     let intent: BuyIntent | undefined
     let requestedWalletSend = false
     try {
       centsToUsdcUnits(cents)
       assertCurrent({ session, cents })
-      const fresh = await refreshCatalog()
+      const refreshed = await catalog.refetch()
+      const fresh = readBuyQuote(refreshed, assetId, isMockApi).buy
+      if (!fresh) {
+        setReview(undefined)
+        return
+      }
       assertCurrent({ session, cents })
       if (action === 'review') {
         setReview(undefined)
@@ -219,21 +230,31 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
         const result =
           mode === 'demo'
             ? prepareDemoBuy(fresh, { intentId, walletAddress: taker, spentCents: cents, jarOccurrenceId }, skrQuote)
-            : await prepareMainnetBuy(client.rpc, { taker, catalog: fresh, cents, intentId })
+            : await withMarketDeadline((signal) =>
+                prepareMainnetBuy(client.rpc, { taker, catalog: fresh, cents, intentId }, signal),
+              ).catch((error) => {
+                setFailedSwap({ session, assetId, cents, message: messageFor(error, 'Could not load the swap quote.') })
+              })
+        if (!result) return
         assertCurrent({ session, cents })
         setReview({ intentId, session, cents, catalog: fresh, prepared: result })
         return
       }
-      if (!prepared || prepared.prepared.mode !== mode || catalogBuyChanged(prepared.catalog, fresh, mode)) {
+      if (!prepared || prepared.prepared.mode !== mode) {
         throw new BuyError('The catalog changed. Review the updated purchase before signing.', true)
       }
       const { intentId, prepared: transactionReview } = prepared
-      const authorization = { expectedAddress: taker, assertCurrent: () => assertCurrent({ session, cents }) }
+      const assertReady = () => {
+        assertCurrent({ session, cents })
+        assertSigningQuote(prepared.catalog, queryClient.getQueryState(catalogKey), mode)
+      }
+      assertReady()
+      const authorization = { expectedAddress: taker, assertCurrent: assertReady }
       if (transactionReview.mode === 'demo') {
         if (transactionReview.skrQuote) assertCurrentSkrPrice(transactionReview.skrQuote)
         const demoReceipt = await signDemoBuy(transactionReview, (payload) =>
           walletSession.authorize(wallet, authorization, (adapter, authorized) => {
-            assertCurrent({ session, cents })
+            assertReady()
             if (transactionReview.skrQuote) assertCurrentSkrPrice(transactionReview.skrQuote)
             return adapter.signMessages({ addresses: [authorized.addressBase64], payloads: [payload] })
           }),
@@ -252,7 +273,7 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
         taker,
         cents,
       )
-      assertCurrent({ session, cents })
+      assertReady()
       intent = {
         intentId,
         walletAddress: taker,
@@ -274,7 +295,7 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
       }
       if (store.update((current) => startIntent(current, intent!)).pending !== intent) return
       const submittedSignature = await walletSession.authorize(wallet, authorization, async (adapter) => {
-        assertCurrent({ session, cents })
+        assertReady()
         if (Date.now() >= transactionReview.swap.expiresAt) {
           throw new BuyError('The Jupiter quote expired in the wallet. Request a new quote.', true)
         }
@@ -335,6 +356,9 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
     wallet,
     taker,
     catalog,
+    quoteError: quote.error ?? swapError,
+    quoteReady: Boolean(quote.buy) && !swapError,
+    retryQuote,
     asset,
     prepared,
     receipt,

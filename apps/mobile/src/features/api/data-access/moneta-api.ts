@@ -18,6 +18,7 @@ import {
 import { responses } from '@moneta/shared/fixtures'
 
 import { catalogDisplay } from '../util/catalog-display'
+import { withMarketDeadline } from '../util/market-deadline'
 import { MonetaApiError } from '../util/moneta-api-error'
 import { getInstallId } from './install-id'
 
@@ -34,17 +35,18 @@ export function assetLogoUri(path?: string) {
 
 type ResponseSchema<T> = { safeParse(value: unknown): { success: true; data: T } | { success: false } }
 type Params = Record<string, string | undefined>
+type RequestOptions = {
+  params?: Params
+  body?: ScanRequest
+  signal?: AbortSignal
+  onResponse?: (response: Response) => void
+}
 
 async function request<T>(
   path: string,
   schema: ResponseSchema<T>,
   fixture: () => unknown,
-  options: {
-    params?: Params
-    body?: ScanRequest
-    signal?: AbortSignal
-    onResponse?: (response: Response) => void
-  } = {},
+  options: RequestOptions = {},
 ) {
   let payload: unknown
   if (baseUrl) {
@@ -92,6 +94,10 @@ export type CatalogParams = { type?: AssetType; currency?: Currency }
 export type AssetDetailParams = { range?: ChartRange; currency?: Currency }
 export type ScanInput = Omit<ScanRequest, 'currency'> & { currency?: Currency }
 
+function marketRequest<T>(path: string, schema: ResponseSchema<T>, fixture: () => unknown, options: RequestOptions) {
+  return withMarketDeadline((signal) => request(path, schema, fixture, { ...options, signal }), options.signal)
+}
+
 function missingFixture() {
   throw new MonetaApiError('No sample data is available for this asset.', false, 404)
 }
@@ -104,7 +110,7 @@ export const monetaApi = {
   health: (signal?: AbortSignal) => request('/health', HealthResponse, () => responses.health, { signal }),
   skrPrice: async (signal?: AbortSignal) => {
     let serverDate: string | null = null
-    const price = await request('/prices/skr', SkrPriceResponse, missingFixture, {
+    const price = await marketRequest('/prices/skr', SkrPriceResponse, missingFixture, {
       signal,
       onResponse: (response) => {
         serverDate = response.headers.get('date')
@@ -126,7 +132,7 @@ export const monetaApi = {
     ),
 
   catalog: ({ type, currency }: CatalogParams = {}, signal?: AbortSignal) =>
-    request(
+    marketRequest(
       '/catalog',
       CatalogResponse,
       () => ({
@@ -151,7 +157,7 @@ export const monetaApi = {
   },
 
   asset: (id: string, { range, currency }: AssetDetailParams = {}, signal?: AbortSignal) =>
-    request(
+    marketRequest(
       `/assets/${encodeURIComponent(id)}`,
       AssetDetailResponse,
       () => (id === responses.assetNvidia.data.id ? responses.assetNvidia : missingFixture()),
@@ -159,7 +165,7 @@ export const monetaApi = {
     ).then((asset) => ({ ...asset, data: catalogDisplay(asset.data) })),
 
   etf: (id: string, signal?: AbortSignal) =>
-    request(
+    marketRequest(
       `/etf/${encodeURIComponent(id)}`,
       EtfResponse,
       () => (id === responses.etfQqq.data.assetId ? responses.etfQqq : missingFixture()),
