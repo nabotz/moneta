@@ -27,7 +27,7 @@ The portal uses the publisher wallet to sign app registration and release transa
 | What's New | Ready below for `1.0.0`. | Paste into release form. |
 | Category | DeFi suggested. | Solana Mobile places the app in a category during review. |
 | Icon | [Argus 512 px PNG](assets/moneta-icon-512.png) ready. | Upload the opaque icon. |
-| Banner | Two 1200 × 600 px [v3 proposals](assets/banner-proposals/README.md) are ready for review. | Choose one proposal. |
+| Banner | Owner selected [01. Camera to company](assets/banner-proposals/01-camera-to-company.png). The opaque 1200 × 600 px render uses the Dark saved Apple result with the gold review button and linked CoinGecko credit. [Banner QA](assets/banner-proposals/README.md) | Compare with the final signed APK capture after the freeze, then upload. |
 | Listing screenshots or videos | Final set pending. See [capture order](#4-release-screenshots). | Recapture from the approved final APK. |
 | Android APK | Previous signed QA evidence is available. [Signed QA build](../evidence/T13/signed-f8f3054/README.md) | Authorize final signing, verify and publish the release artifact. `[RELEASE_URL]` |
 | Publisher profile | `[PUBLISHER_NAME]` | Choose individual or company, create profile and complete KYC or KYB. |
@@ -90,7 +90,8 @@ The app and website show **Powered by CoinGecko API**, linked to CoinGecko on th
 
 - [ ] Publisher profile, identity verification and publishing wallet ready.
 - [ ] Public website, Terms and Privacy URLs open while signed out. Confirm support and contact emails.
-- [ ] Owner selects the banner and confirms the final icon and 4 to 8 matching preview captures.
+- [x] Owner chose banner direction 01, Camera to company.
+- [ ] Compare the banner with the final signed APK and confirm the final icon and 4 to 8 matching preview captures.
 - [ ] Verify the approved signed APK supports `arm64-v8a` and matches `app.moneta.own`, `1.0.0` and version code `2`.
 - [ ] Paste approved listing copy and What's New, then approve the required signing prompts.
 - [ ] Confirm the release enters review and watch for the Solana Mobile email.
