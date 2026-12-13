@@ -80,17 +80,18 @@ export default function Layout() {
 
   return (
     <AppProviders>
-      <JarPulseController />
-      {navigationState?.key && (
-        <>
-          <JarReminderNavigation />
-          <WidgetSaveNavigation />
-        </>
-      )}
-      <Stack screenOptions={{ headerShown: false }}>
-        <Stack.Screen name="(tabs)" />
-        <Stack.Screen name="settings" />
-      </Stack>
+      <JarPulseController>
+        {navigationState?.key && (
+          <>
+            <JarReminderNavigation />
+            <WidgetSaveNavigation />
+          </>
+        )}
+        <Stack screenOptions={{ headerShown: false }}>
+          <Stack.Screen name="(tabs)" />
+          <Stack.Screen name="settings" />
+        </Stack>
+      </JarPulseController>
     </AppProviders>
   )
 }

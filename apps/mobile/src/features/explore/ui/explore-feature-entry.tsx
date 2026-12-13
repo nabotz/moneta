@@ -2,12 +2,22 @@ import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import type { CatalogItem } from '@moneta/shared'
 import { useRouter } from 'expo-router'
 import { memo, useCallback, useDeferredValue, useMemo, useState } from 'react'
-import { FlatList, type ListRenderItem, Pressable, RefreshControl, Text, TextInput, View } from 'react-native'
+import {
+  FlatList,
+  type ListRenderItem,
+  Pressable,
+  RefreshControl,
+  Text,
+  TextInput,
+  useWindowDimensions,
+  View,
+} from 'react-native'
 
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
 import { NETWORK_MESSAGE } from '@/features/api/util/present-error'
 import { responseIsStale, useExploreCatalog, useExploreRefresh } from '@/features/explore/data-access/use-explore'
+import { ExploreJarSummary } from '@/features/explore/ui/explore-jar-summary'
 import { ExploreHomeHighlights } from '@/features/explore/ui/explore-home-highlights'
 import { ExploreUiNotice } from '@/features/explore/ui/explore-ui-atoms'
 import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
@@ -58,7 +68,8 @@ export function ExploreFeatureEntry() {
 
   const header = (
     <View className="pb-2 pt-3">
-      <View className="min-h-12 flex-row items-center gap-2 bg-default" style={{ borderRadius: 14, paddingLeft: 12 }}>
+      {!isFiltered ? <ExploreJarSummary /> : null}
+      <View className="min-h-12 flex-row items-center gap-2 rounded-full bg-moneta-panel pl-4">
         <MaterialIcons accessible={false} color={mutedColor} name="search" size={20} />
         <TextInput
           accessibilityLabel="Search by name or ticker"
@@ -114,7 +125,7 @@ export function ExploreFeatureEntry() {
 
       {showMovers ? <ExploreHomeHighlights movers={movers} cachedTone={cachedTone} onOpenAsset={openAsset} /> : null}
 
-      <View className={showMovers ? 'mt-7' : 'mt-3'}>
+      <View className={showMovers ? 'mt-5' : 'mt-3'}>
         <ShellUiSegmentedControl active={filter} onChange={setFilter} options={EXPLORE_FILTERS} />
       </View>
       {isPending ? (
@@ -136,9 +147,9 @@ export function ExploreFeatureEntry() {
             </Text>
           ) : null}
           {rows.length > 0 ? (
-            <View className="flex-row items-center justify-between border-b border-border pb-2">
-              <Text className="text-muted" style={typography.label}>
-                Companies
+            <View className="flex-row flex-wrap items-center justify-between gap-2">
+              <Text accessibilityRole="header" className="text-foreground" style={typography.section}>
+                {listFilter === 'stocks' ? 'Companies' : listFilter === 'etfs' ? 'Funds' : 'Commodities'}
               </Text>
               <Text accessibilityLabel="7 day change" className="text-muted" style={typography.label}>
                 7D
@@ -167,7 +178,7 @@ export function ExploreFeatureEntry() {
             </View>
           ) : undefined
         }
-        contentContainerClassName="px-4 pb-8"
+        contentContainerClassName="px-5 pb-8"
         data={rows}
         className="flex-1"
         initialNumToRender={12}
@@ -197,6 +208,8 @@ const ExploreRow = memo(function ExploreRow({
   onOpen: (assetId: string) => void
   cachedTone?: string
 }) {
+  const { width, fontScale } = useWindowDimensions()
+  const stack = width / fontScale < 300
   const { quote } = item
   const state = buyableState(item)
   const availability = buyabilityLabelForState(state)
@@ -219,23 +232,23 @@ const ExploreRow = memo(function ExploreRow({
         .filter(Boolean)
         .join(', ')}
       accessibilityRole="button"
-      className="min-h-12 flex-row items-center gap-3 p-2 active:bg-default"
-      style={{ borderRadius: 14, opacity: cachedTone ? 0.6 : 1 }}
+      className="min-h-14 flex-row items-center gap-3 py-2 active:bg-moneta-panel"
+      style={{ borderRadius: 14 }}
       onPress={() => onOpen(item.id)}
     >
       <ExploreUiCompanyMark logoPath={item.logoPath} symbol={item.symbol} />
-      <View className="flex-1 border-b border-border pb-2">
-        <View className="flex-row flex-wrap items-baseline justify-between gap-x-3">
-          <View className="min-w-24 flex-1 gap-0.5">
-            <Text className="text-foreground" style={[typography.strong, cachedText]}>
-              {item.name}
-            </Text>
-            <Text className="text-muted" style={[typography.caption, cachedText]}>
+      <View className="flex-1">
+        <View className={stack ? 'gap-1' : 'flex-row flex-wrap items-baseline justify-between gap-x-3'}>
+          <View className={stack ? 'gap-0.5' : 'min-w-24 flex-1 gap-0.5'}>
+            <Text className="text-foreground" style={[typography.ticker, cachedText]}>
               {item.symbol}
             </Text>
+            <Text className="text-moneta-secondary" style={[typography.caption, cachedText]}>
+              {item.name}
+            </Text>
           </View>
-          <View className="shrink gap-0.5" style={{ alignItems: 'flex-end' }}>
-            <Text className="text-right text-foreground" style={[typography.strong, typography.amount, cachedText]}>
+          <View className="shrink gap-0.5" style={{ alignItems: stack ? 'flex-start' : 'flex-end' }}>
+            <Text className="text-foreground" style={[typography.ticker, typography.amount, cachedText]}>
               {price}
             </Text>
             {changeLabel ? (

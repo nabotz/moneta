@@ -1,6 +1,6 @@
 import { DEFAULT_PRICE_ALERT_SETTINGS } from '@moneta/shared'
 import { useQueryClient } from '@tanstack/react-query'
-import { useEffect, useRef } from 'react'
+import { createContext, type PropsWithChildren, useEffect, useRef } from 'react'
 import { AppState, Platform } from 'react-native'
 import { useBuyLedger } from '@/features/buy/data-access/buy-receipts'
 import { modeForCluster } from '@/features/buy/util/buy-values'
@@ -10,7 +10,18 @@ import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet
 import { publishPulseContext, refreshJarPulse, type PulseContext } from '../data-access/pulse-runtime'
 import { buildWidgetPayload } from '../util/widget-payload'
 
-export function JarPulseController() {
+// Reuse this observer for Explore. Never mount a second wallet or recap query there.
+export const JarSummaryContext = createContext<{
+  address: string
+  demo: boolean
+  totalCents: number | null
+  loading: boolean
+  stale: boolean
+  weeklyCents?: number
+  weekday: number
+} | null>(null)
+
+export function JarPulseController({ children }: PropsWithChildren) {
   const { cluster } = useAppCluster()
   const { account } = useMonetaWallet()
   const mode = modeForCluster(cluster.id)
@@ -78,5 +89,17 @@ export function JarPulseController() {
     }
     previousPurchase.current = lastPurchase
   }, [lastPurchase, queryClient])
-  return null
+  const summary =
+    address && mode
+      ? {
+          address,
+          demo: mode === 'demo',
+          totalCents: (jar.demoPortfolio ?? jar.valuation).totalCents,
+          loading: jar.catalogStatus === 'loading' || (mode === 'mainnet' && jar.valuation.status === 'loading'),
+          stale: jar.valuation.status === 'stale-holdings' || jar.catalogStatus === 'stale-catalog',
+          weeklyCents: hasPlan ? jar.plan.weeklyCents : undefined,
+          weekday: jar.plan.weekday,
+        }
+      : null
+  return <JarSummaryContext.Provider value={summary}>{children}</JarSummaryContext.Provider>
 }
