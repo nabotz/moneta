@@ -7,10 +7,17 @@ import { handleScan } from './index';
 import {
   GEMINI_BASE_URL,
   GEMINI_MODEL,
+  GEMMA_HEDGE_DELAY_MS,
   WORKERS_AI_MODEL,
   analyzePhoto as hedgePhoto,
   type VisionOptions,
 } from './vision';
+
+// Use the reviewed themes even when a clean checkout still has the generated stub.
+vi.mock(import('../data.generated'), async (importOriginal) => ({
+  ...(await importOriginal()),
+  themesJson: (await import('../../../../data/themes.json')).default,
+}));
 
 const env = { VISION_API_KEY: 'test-key', VISION_MODEL: GEMINI_MODEL };
 const imageBase64 = '/9j/2Q=='; // Signature bytes used only with mocked vision.
@@ -215,17 +222,83 @@ describe('registered POST /scan', () => {
     expect(ScanResponse.parse(await (await pending).json()).data.companies).toMatchObject([{ assetId: 'apple' }]);
   });
 
-  it('uses a scene-specific fallback when neither response contains a match', async () => {
-    const fetchImpl = vi
-      .fn<typeof fetch>()
-      .mockResolvedValue(completion({ seen: [{ label: 'empty box', confidence: 1 }], companies: [] }));
-    const run = aiRun().mockResolvedValue(
-      modelOutput({ seen: [{ label: 'gold bar', confidence: 0.75 }], companies: [] }),
-    );
-    const response = await handleScan(request(), { ...env, AI: { run } }, { vision: { fetchImpl } });
-    const result = ScanResponse.parse(await response.json());
-    expect(result.data.companies).toEqual([]);
-    expect(result.data.fallback?.assetIds).toContain('gold');
+  describe.each([
+    { order: 'Gemini settles first', geminiDelay: 100, checkPendingAt: 100 },
+    {
+      order: 'Gemma settles first',
+      geminiDelay: GEMMA_HEDGE_DELAY_MS + 200,
+      checkPendingAt: GEMMA_HEDGE_DELAY_MS + 100,
+    },
+    {
+      order: 'both settle on the same tick',
+      geminiDelay: GEMMA_HEDGE_DELAY_MS + 100,
+      checkPendingAt: GEMMA_HEDGE_DELAY_MS + 99,
+    },
+  ])('no catalog match when $order', ({ geminiDelay, checkPendingAt }) => {
+    it.each([
+      {
+        preference: 'Gemini scene-specific fallback over a higher-confidence broad fallback',
+        geminiSeen: { label: 'gold bar', confidence: 0.75 },
+        gemmaSeen: { label: 'empty box', confidence: 1 },
+        winner: 'gold bar',
+        fallbackId: 'gold',
+      },
+      {
+        preference: 'Gemma scene-specific fallback over a higher-confidence broad fallback',
+        geminiSeen: { label: 'empty box', confidence: 1 },
+        gemmaSeen: { label: 'gold bar', confidence: 0.75 },
+        winner: 'gold bar',
+        fallbackId: 'gold',
+      },
+      {
+        preference: 'Gemini on a scene-specific score tie',
+        geminiSeen: { label: 'gold bar', confidence: 0.75 },
+        gemmaSeen: { label: 'gold bars', confidence: 0.75 },
+        winner: 'gold bar',
+        fallbackId: 'gold',
+      },
+      {
+        preference: 'Gemma with a higher scene-specific score',
+        geminiSeen: { label: 'gold bar', confidence: 0.6 },
+        gemmaSeen: { label: 'gold bars', confidence: 0.9 },
+        winner: 'gold bars',
+        fallbackId: 'gold',
+      },
+      {
+        preference: 'Gemini on a broad fallback score tie',
+        geminiSeen: { label: 'empty box', confidence: 0.75 },
+        gemmaSeen: { label: 'bare wall', confidence: 0.75 },
+        winner: 'empty box',
+        fallbackId: 'invesco-qqq-etf',
+      },
+    ])('chooses $preference', async ({ geminiSeen, gemmaSeen, winner, fallbackId }) => {
+      vi.useFakeTimers();
+      const fetchImpl = vi.fn<typeof fetch>(
+        () =>
+          new Promise((resolve) => {
+            setTimeout(() => resolve(completion({ seen: [geminiSeen], companies: [] })), geminiDelay);
+          }),
+      );
+      const run = aiRun().mockImplementation(
+        () =>
+          new Promise((resolve) => {
+            setTimeout(() => resolve(modelOutput({ seen: [gemmaSeen], companies: [] })), 100);
+          }),
+      );
+      let finished = false;
+      const pending = handleScan(request(), { ...env, AI: { run } }, { vision: { fetchImpl } }).then((response) => {
+        finished = true;
+        return response;
+      });
+      await vi.advanceTimersByTimeAsync(checkPendingAt);
+      expect(finished).toBe(false);
+      await vi.advanceTimersByTimeAsync(100);
+      expect(finished).toBe(true);
+      const result = ScanResponse.parse(await (await pending).json());
+      expect(result.data.companies).toEqual([]);
+      expect(result.data.seen[0].label).toBe(winner);
+      expect(result.data.fallback?.assetIds).toContain(fallbackId);
+    });
   });
 
   it('waits for Gemini when Gemma returns first without a match', async () => {

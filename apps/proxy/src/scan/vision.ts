@@ -146,29 +146,24 @@ export async function analyzePhoto<T>(
       timer = setTimeout(resolve, GEMMA_HEDGE_DELAY_MS);
     });
     const gemma = start.then(() => outcome('workers_ai', () => runGemma(ai, messages, deadline, signal, options)));
-    const first = await Promise.race([gemini, gemma]);
-    let winner = first;
-    if (!first.candidate?.matched) {
-      if (first.provider === 'gemini') startGemma();
-      const second = await (first.provider === 'gemini' ? gemma : gemini);
-      if (
-        second.candidate &&
-        (second.candidate.matched ||
-          !first.candidate ||
-          second.candidate.fallbackScore > first.candidate.fallbackScore ||
-          (second.candidate.fallbackScore === first.candidate.fallbackScore && second.provider === 'gemini'))
+    let winner = await Promise.race([gemini, gemma]);
+    if (!winner.candidate?.matched) {
+      if (winner.provider === 'gemini') startGemma();
+      // Each outcome settles by its provider deadline. Compare in provider order so
+      // equal no-match scores always keep Gemini, regardless of which settled first.
+      const [primary, hedge] = await Promise.all([gemini, gemma]);
+      if (primary.candidate && hedge.candidate) {
+        const gemmaWins =
+          hedge.candidate.matched ||
+          (!primary.candidate.matched && hedge.candidate.fallbackScore > primary.candidate.fallbackScore);
+        winner = gemmaWins ? hedge : primary;
+      } else if (
+        primary.candidate ||
+        (!hedge.candidate && primary.error instanceof VisionError && primary.error.kind === 'timeout')
       ) {
-        winner = second;
-      } else if (!first.candidate && !second.candidate) {
-        // Keep the harder timeout or the Gemma error after an unsuccessful race.
-        winner =
-          first.error instanceof VisionError && first.error.kind === 'timeout'
-            ? first
-            : second.error instanceof VisionError && second.error.kind === 'timeout'
-              ? second
-              : first.provider === 'workers_ai'
-                ? first
-                : second;
+        winner = primary;
+      } else {
+        winner = hedge;
       }
     }
     if ('error' in winner) throw winner.error;
