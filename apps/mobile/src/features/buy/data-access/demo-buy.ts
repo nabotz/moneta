@@ -47,6 +47,7 @@ export async function signDemoBuy(
   if (skrQuote) requireFreshSkrQuote(skrQuote)
   const expected = new TextEncoder().encode(message)
   const signed = await signMessages(expected.slice())
+  if (skrQuote) requireFreshSkrQuote(skrQuote)
   try {
     const payload = signed[0]
     const isDetached = payload?.length === ED25519_SIGNATURE_LENGTH

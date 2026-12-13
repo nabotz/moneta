@@ -37,6 +37,7 @@ import {
   quoteDemoSkr,
   readSkrClock,
   requireFreshSkrQuote,
+  SKR_PRICE_CHANGED_MESSAGE,
   skrPriceRemainingMs,
   type DemoSkrQuote,
   type TimedSkrPrice,
@@ -104,7 +105,7 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
       setReview(undefined)
     } else if (expiredReview) {
       setReview(undefined)
-      setNotice('The SKR price expired. Review the purchase again.')
+      setNotice(SKR_PRICE_CHANGED_MESSAGE)
     }
   }
 
@@ -238,6 +239,7 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
           }),
         )
         assertCurrent({ session, cents })
+        if (transactionReview.skrQuote) requireFreshSkrQuote(transactionReview.skrQuote)
         store.update((current) => saveDemoReceipt(current, demoReceipt))
         playActionHaptic('confirm')
         setReview(undefined)

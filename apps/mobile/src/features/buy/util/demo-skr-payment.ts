@@ -2,6 +2,8 @@ import { isSkrPriceFresh, SKR_PRICE_MAX_AGE_MS, type SkrPrice } from '@moneta/sh
 
 import { BuyError, demoSkrAmount } from './buy-values'
 
+export const SKR_PRICE_CHANGED_MESSAGE = 'The SKR price changed. Review the purchase again.'
+
 export type DemoSkrPayment = Readonly<SkrPrice & { amount: string }>
 type SkrClock = Readonly<{ monotonicMs: number; wallMs: number }>
 export type SkrPriceTiming = Readonly<{ startedAt: SkrClock; validForMs: number }>
@@ -40,7 +42,7 @@ export function quoteDemoSkr(cents: number, { price, timing }: TimedSkrPrice): D
 
 export function requireFreshSkrQuote(quote: DemoSkrQuote | undefined, now = readSkrClock()) {
   if (!quote || !(skrPriceRemainingMs(quote.timing, now) > 0)) {
-    throw new BuyError('The SKR price expired. Review the purchase again.', true)
+    throw new BuyError(SKR_PRICE_CHANGED_MESSAGE, true)
   }
   return quote
 }

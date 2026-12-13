@@ -241,6 +241,13 @@ describe('buy intent and receipt', () => {
 })
 
 describe('fee-free Demo authorization', () => {
+  const expiredSkrClocks = [
+    ['ordinary expiry', 60_000, 60_000],
+    ['Android suspension with a frozen monotonic clock', 0, 600_000],
+    ['a wall clock rollback', 1, -1],
+    ['monotonic expiry with a slow wall clock', 60_000, 50_000],
+  ] as const
+
   async function demo(skrQuote?: DemoSkrQuote) {
     const { privateKey, publicKey } = await generateKeyPair()
     const walletAddress = await getAddressFromPublicKey(publicKey)
@@ -280,12 +287,7 @@ describe('fee-free Demo authorization', () => {
     expect(saveDemoReceipt(restored, receipt)).toBe(restored)
   })
 
-  it.each([
-    ['ordinary expiry', 60_000, 60_000],
-    ['Android suspension with a frozen monotonic clock', 0, 600_000],
-    ['a wall clock rollback', 1, -1],
-    ['monotonic expiry with a slow wall clock', 60_000, 50_000],
-  ])('keeps the wallet closed after %s', async (_scenario, monotonicElapsed, wallElapsed) => {
+  it.each(expiredSkrClocks)('keeps the wallet closed after %s', async (_scenario, monotonicElapsed, wallElapsed) => {
     const price = { priceUsd: 0.00831234, updatedAt: '2026-12-13T03:00:00.000Z' }
     const startedAt = readSkrClock()
     const { review } = await demo(quoteDemoSkr(500, { price, timing: { startedAt, validForMs: 60_000 } }))
@@ -293,13 +295,46 @@ describe('fee-free Demo authorization', () => {
     const monotonic = vi.spyOn(performance, 'now').mockReturnValue(startedAt.monotonicMs + monotonicElapsed)
     const wall = vi.spyOn(Date, 'now').mockReturnValue(startedAt.wallMs + wallElapsed)
     try {
-      await expect(signDemoBuy(review, sign)).rejects.toThrow('The SKR price expired.')
+      await expect(signDemoBuy(review, sign)).rejects.toThrow('The SKR price changed.')
       expect(sign).not.toHaveBeenCalled()
     } finally {
       wall.mockRestore()
       monotonic.mockRestore()
     }
   })
+
+  it.each(expiredSkrClocks)(
+    'leaves the Demo ledger untouched when signing spans %s',
+    async (_scenario, monotonicElapsed, wallElapsed) => {
+      const price = { priceUsd: 0.00831234, updatedAt: '2026-12-13T03:00:00.000Z' }
+      const startedAt = readSkrClock()
+      const quote = quoteDemoSkr(500, { price, timing: { startedAt, validForMs: 60_000 } })
+      const { review, signedPayload } = await demo(quote)
+      const monotonic = vi.spyOn(performance, 'now').mockReturnValue(startedAt.monotonicMs)
+      const wall = vi.spyOn(Date, 'now').mockReturnValue(startedAt.wallMs)
+      const sign = vi.fn(async (payload: Uint8Array) => {
+        const signed = await signedPayload(payload)
+        monotonic.mockReturnValue(startedAt.monotonicMs + monotonicElapsed)
+        wall.mockReturnValue(startedAt.wallMs + wallElapsed)
+        return [signed]
+      })
+      let ledger = EMPTY_LEDGER
+      const attempt = async () => {
+        ledger = saveDemoReceipt(ledger, await signDemoBuy(review, sign))
+      }
+      try {
+        await expect(attempt()).rejects.toMatchObject({
+          message: 'The SKR price changed. Review the purchase again.',
+          needsReview: true,
+        })
+        expect(sign).toHaveBeenCalledOnce()
+        expect(ledger).toBe(EMPTY_LEDGER)
+      } finally {
+        wall.mockRestore()
+        monotonic.mockRestore()
+      }
+    },
+  )
 
   it('signs one readable off-chain message and records one compatible receipt across restart', async () => {
     const { review, signedPayload } = await demo()
@@ -454,7 +489,7 @@ describe('Demo SKR source freshness', () => {
         wallMs: startedAt.wallMs + elapsed,
       })
       expect(requireFreshSkrQuote(quote, clockAfter(112_000))).toBe(quote)
-      expect(() => requireFreshSkrQuote(quote, clockAfter(112_001))).toThrow('The SKR price expired.')
+      expect(() => requireFreshSkrQuote(quote, clockAfter(112_001))).toThrow('The SKR price changed.')
     } finally {
       clock.mockRestore()
     }
