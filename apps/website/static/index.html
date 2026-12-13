@@ -24,7 +24,7 @@
       <nav class="main-nav" aria-label="Main navigation">
         <a class="nav-detail" href="#how-it-works">How it works</a>
         <a class="nav-detail" href="#questions">Questions</a>
-        <a class="button button-outline" href="#android">{{androidLinkLabel}}</a>
+        <a class="android-link" href="#android">{{androidLinkLabel}}</a>
       </nav>
     </header>
 
@@ -32,10 +32,10 @@
       <div class="experience shell" id="experience">
         <section class="hero" aria-labelledby="hero-title">
           <div class="hero-copy">
-            <p class="hero-label"><span></span> Built for Solana Seeker</p>
+            <p class="hero-label">Built for Solana Seeker</p>
             <h1 id="hero-title"><span class="title-line"><span>Own what</span></span> <span class="title-line"><span>you see.</span></span></h1>
             <p class="hero-description">Point your camera at something you use. Discover the company behind it and explore its tokenized stock on Solana.</p>
-            <a class="button button-light" href="#how-it-works" data-start-tour>See how it works</a>
+            <a class="button button-gold" href="#how-it-works" data-start-tour>See how it works</a>
           </div>
           <div class="scene-copy cinema-only">
             <div class="scene-chapter" data-copy="scan" aria-hidden="true">
@@ -55,7 +55,6 @@
             <div class="shot-matte">
               <img class="hero-photo" src="assets/studio-phone.webp" alt="" fetchpriority="high">
             </div>
-            <div class="scene-panel cinema-only" aria-hidden="true"></div>
             <div class="focus-frame" aria-hidden="true"><i></i><i></i><i></i><i></i><span class="scan-sweep cinema-only"></span></div>
             <div class="scan-match cinema-only" aria-hidden="true"><span class="match-pin"></span><span>Apple <strong>AAPL</strong></span></div>
             <div class="phone hero-phone" id="cinema-screens">
@@ -67,10 +66,10 @@
               </div>
             </div>
             <div class="scene-detail market-detail cinema-only" aria-hidden="true">
-              <p>Market snapshot</p><div class="detail-crop"><img src="assets/market-detail.webp" width="540" height="276" alt="" loading="lazy"></div>
+              <p>Market snapshot</p><img src="assets/market-detail.webp" width="540" height="276" alt="" loading="lazy">
             </div>
             <div class="scene-detail receipt-detail cinema-only" aria-hidden="true">
-              <p>Demo receipt</p><div class="detail-crop"><img src="assets/receipt.webp" width="540" height="280" alt="" loading="lazy"></div>
+              <p>Demo receipt</p><img src="assets/receipt.webp" width="540" height="280" alt="" loading="lazy">
             </div>
             <figcaption>Moneta on Android <span>Saved scan example</span></figcaption>
           </figure>
@@ -84,7 +83,7 @@
                 <button type="button" data-seek="jar" aria-pressed="false" aria-controls="cinema-screens">Jar</button>
               </div>
               <a class="scene-credit" href="https://www.coingecko.com/en/api">Powered by CoinGecko API</a>
-              <a class="scene-skip" href="#android">Try on Android <span aria-hidden="true">↓</span></a>
+              <a href="#android">Try on Android</a>
             </div>
           </div>
         </section>
@@ -128,12 +127,14 @@
         </div>
       </section>
 
-      <section id="android" class="install shell" aria-labelledby="android-title">
-        <div>
-          <h2 id="android-title">Try Moneta on Android.</h2>
-          <p>Open Demo mode, scan the saved example, and approve a simulated purchase with a compatible wallet. Demo needs no funds and sends no onchain transaction.</p>
+      <section id="android" class="install" aria-labelledby="android-title">
+        <div class="install-layout shell">
+          <div>
+            <h2 id="android-title">Try Moneta on Android.</h2>
+            <p>Open Demo mode, scan the saved example, and approve a simulated purchase with a compatible wallet. Demo needs no funds and sends no onchain transaction.</p>
+          </div>
+          <div class="install-action">{{download}}</div>
         </div>
-        <div class="install-action">{{download}}</div>
       </section>
 
       <section id="questions" class="questions section shell" aria-labelledby="questions-title">

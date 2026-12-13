@@ -104,13 +104,6 @@ function createTracks() {
       [0.69, { opacity: 0, transform: 'translateX(-18%) scale(1.05)' }],
       [0.82, { opacity: 1, transform: 'none' }],
     ]),
-    track('.scene-panel', [
-      [0, { opacity: 0, transform: 'perspective(1000px) rotateY(17deg) scale(0.92)' }],
-      [0.33, { opacity: 0, transform: 'perspective(1000px) rotateY(17deg) scale(0.92)' }],
-      [0.57, { opacity: 1, transform: 'perspective(1000px) rotateY(-7deg) scale(1)' }],
-      [0.74, { opacity: 0.68, transform: 'perspective(1000px) rotateY(14deg) scale(0.9)' }],
-      [0.91, { opacity: 1, transform: 'perspective(1000px) rotateY(-11deg) scale(1.04)' }],
-    ]),
     track('.market-detail', [
       [0, { opacity: 0, transform: 'translate3d(-56%, 20%, 0) scale(0.82)' }],
       [0.49, { opacity: 0, transform: 'translate3d(-56%, 20%, 0) scale(0.82)' }],

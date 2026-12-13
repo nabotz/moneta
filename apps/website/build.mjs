@@ -64,7 +64,7 @@ const landing = render(await read('static/index.html'), {
   ...common,
   canonicalUrl: new URL('/', canonicalOrigin).href,
   androidLinkLabel: apkUrl ? 'Get Moneta' : 'Android app',
-  download: apkUrl ? `<a class="button button-dark" href="${escapeHtml(apkUrl.href)}">Get Android release</a>`
+  download: apkUrl ? `<a class="button button-light" href="${escapeHtml(apkUrl.href)}">Get Android release</a>`
     : '<p>The download link will appear here when the Android release is public.</p>',
 });
 await writeFile(`${output}/index.html`, landing);
