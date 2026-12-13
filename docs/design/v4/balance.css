@@ -124,7 +124,7 @@
   padding: 4px;
   margin: 4px auto 8px;
   border-radius: 29px;
-  background: var(--brand);
+  background: var(--high);
   box-shadow: 0 5px 16px #0004;
 }
 .balance .tabs button {
@@ -147,7 +147,7 @@
   right: 0;
 }
 .balance .tabs button.here {
-  color: var(--brand);
+  color: var(--bg);
 }
 .balance .tabs .tabSpot {
   position: absolute;
