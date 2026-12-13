@@ -6,14 +6,18 @@
   android:background="@drawable/moneta_widget_cell"
   android:minHeight="48dp"
   android:orientation="vertical"
-  android:paddingHorizontal="9dp"
-  android:paddingVertical="8dp">
+  android:paddingHorizontal="7dp"
+  android:paddingVertical="4dp">
   <TextView
     android:id="@+id/moneta_symbol"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:ellipsize="end"
+    android:includeFontPadding="false"
     android:maxLines="1"
+    android:autoSizeTextType="uniform"
+    android:autoSizeMinTextSize="7dp"
+    android:autoSizeMaxTextSize="10.5sp"
+    android:autoSizeStepGranularity="1dp"
     android:fontFamily="sans-serif-medium"
     android:textColor="#8B8B94"
     android:textSize="10.5sp" />
@@ -21,20 +25,25 @@
     android:id="@+id/moneta_change"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
+    android:includeFontPadding="false"
     android:maxLines="1"
     android:fontFamily="sans-serif-medium"
     android:textColor="#F4F4F5"
     android:textSize="15sp"
     android:autoSizeTextType="uniform"
-    android:autoSizeMinTextSize="10sp"
+    android:autoSizeMinTextSize="7dp"
     android:autoSizeMaxTextSize="15sp"
-    android:autoSizeStepGranularity="1sp" />
+    android:autoSizeStepGranularity="1dp" />
   <TextView
     android:id="@+id/moneta_price"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:ellipsize="end"
+    android:includeFontPadding="false"
     android:maxLines="1"
+    android:autoSizeTextType="uniform"
+    android:autoSizeMinTextSize="7dp"
+    android:autoSizeMaxTextSize="10.5sp"
+    android:autoSizeStepGranularity="1dp"
     android:textColor="#8B8B94"
     android:textSize="10.5sp" />
 </LinearLayout>

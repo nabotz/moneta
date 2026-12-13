@@ -1,0 +1,68 @@
+# Jar widget credit and font-size transition
+
+13 December 2026 WIB. Branch `nabotz/widget-fixes` starts from the Task W merge `3cbe1cb`.
+
+## Before
+
+- At 200% Android text size, the old 4 × 2 launcher tile ran out of vertical space before the CoinGecko credit. The header, Save now and both quote columns were visible. Captured before the in-place update on API 36. [100% text](01-before-light-100.png), [200% text](02-before-light-200.png)
+
+## Widget credit
+
+The widget places the credit in a full-width wrapping line above the price timestamp. The footer reserves its height before the weighted area for the header and quotes. Smaller gaps and font padding leave more room for the system text scale. Single-line quote fields can use a smaller font when they run out of width.
+
+## Open widget navigation race
+
+1. On the API 36 debug client, use the existing Demo Jar and pin its 4 × 2 launcher widget.
+2. At 100% Android text, tap the widget's **Save now** and leave the **Review demo buy** screen open.
+3. Set Android text to 200% while Moneta is foregrounded with `adb shell settings put system font_scale 2.0`. Press Home and tap the widget's **Save now** again as soon as it is available.
+4. In the original failure Moneta landed on Explore. Expo Router logged overlapping mounts for the deep-link handler at 10:13:22 WIB, then rejected the widget `NAVIGATE` action addressed to `__root` at 10:13:36. The payload retained `/buy?source=widget&mode=demo`. Another widget tap after the UI settled opened the review. [Original Android capture](../../T14/05-widget-font-change-warning.png), [Device log](initial-navigation-warning.txt)
+
+Android recreates the single-task MainActivity for a font-size change. Its generated `MainActivity` calls `super.onCreate(null)`. Expo Router can receive the widget's `ACTION_VIEW` while the handler and navigator are remounting. The device log confirms overlapping mounts and an unhandled action during that transition. A routing repair would need to defer and deliver the widget link once to the active navigator across recreation, with cold and warm launches verified. It remains open for the freeze. [Android configuration changes](https://developer.android.com/guide/topics/manifest/activity-element.html#config)
+
+## Rejected manifest candidate
+
+`6c4d586` added `fontScale` to prevent recreation. On that APK, changing the font size from 100% to 200% while the application stayed in the foreground left Explore's Stocks text at 48 px high after eight seconds. On Jar, Your mix stayed at 48 px after ten seconds. Both checks kept the same MainActivity and process. Other renders sometimes picked up the new size, so the candidate could not reliably rescale an already settled screen. The rollback restores the original generated manifest. [Explore at 100%](03-explore-100.png), [Explore after switching to 200%](04-explore-candidate-system-200.png), [Jar at 100%](06-jar-100.png), [Jar after switching to 200%](07-jar-candidate-system-200.png)
+
+## Verification
+
+The layout-only x86_64 build installed over the existing debug app on `emulator-5582` at 12:32:48 WIB. The Fake Wallet, Demo Jar and pinned widget kept their data. The app used the production proxy through the existing Metro server on port 8094.
+
+### Launcher widget
+
+| Android theme | 100% text                           | 200% text                           |
+| ------------- | ----------------------------------- | ----------------------------------- |
+| Light         | [Full tile](09-after-light-100.png) | [Full tile](10-after-light-200.png) |
+| Dark          | [Full tile](18-after-dark-100.png)  | [Full tile](19-after-dark-200.png)  |
+
+The next contribution, Save now, both quote columns, the complete credit and the timestamp fit in all four captures. [Accessibility bounds](final-widget-bounds.txt)
+
+### Foreground font-size changes
+
+- With Explore in the foreground, switching Android from 100% to 200% grew the Stocks label from 48 to 79 px and stacked the mover cards. Android relaunched the activity in the same process. QA issued no app relaunch. [Explore at 100%](13-final-explore-100.png), [Explore at 200%](14-final-explore-200.png)
+- With Jar in the foreground, switching Android from 200% to 100% recreated the activity and reset the route to Explore. Tapping Jar again in the same process showed Your mix at 48 px, down from 79 px at 200%. The label scales after recreation. The Jar route does not remain selected through the change. [Jar at 200%](15-final-jar-200.png), [Route after the change](16-final-post-change-route.png), [Jar at 100%](17-final-jar-100.png)
+
+### Build and checks
+
+| Check                               | Result                                                     |
+| ----------------------------------- | ---------------------------------------------------------- |
+| Vitest                              | 392 tests passed across 35 files                           |
+| Mobile typecheck                    | Passed                                                     |
+| Expo lint                           | Passed                                                     |
+| Prettier                            | App configuration and evidence README passed               |
+| Git whitespace                      | Passed                                                     |
+| Expo prebuild                       | Passed. MainActivity uses the baseline configuration flags |
+| Android x86_64 debug build          | Passed in 3m 34s                                           |
+| Android debug widget                | Four launcher cases passed                                 |
+| Android debug navigation transition | Race remains open                                          |
+
+The final local debug APK is `apps/mobile/android/app/build/outputs/apk/debug/app-debug.apk`. SHA-256 is `fde12c037014417b87199bd48113919801278ad7e864464064652f5290228a1f`.
+
+The decision log keeps its existing table format, which Prettier also flags at the base commit. The debug build compiled both changed Android resources. No packages were added.
+
+## Anti-slop pre-flight
+
+1. The next contribution and the quoted companies are the tile's focal elements. The credit remains part of the footer.
+2. The widget keeps one Save now action and adds no gradients or card wrappers.
+3. English strings use the existing wording, including **Powered by CoinGecko API**.
+4. Muted text remains the existing AA-contrast token on the charcoal background. The Save now container is at least 48 dp tall.
+5. At 25% screenshot scale the next contribution and quote cells remain distinguishable, with the credit grouped above the timestamp.

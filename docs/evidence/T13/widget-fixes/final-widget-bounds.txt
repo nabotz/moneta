@@ -1,0 +1,43 @@
+Night mode: no. Font scale: 1.0. Capture: 09-after-light-100.png
+[71,764][593,798] app.moneta.own:id/moneta_caption Next save on Wednesday
+[71,798][593,847] app.moneta.own:id/moneta_title $5.25 of Apple
+[614,771][803,841] app.moneta.own:id/moneta_action_label Save now
+[89,891][279,924] app.moneta.own:id/moneta_symbol AAPL
+[89,970][279,1003] app.moneta.own:id/moneta_price $340.77
+[341,891][532,924] app.moneta.own:id/moneta_symbol TSLA
+[341,970][532,1003] app.moneta.own:id/moneta_price $352.42
+[71,1192][803,1222] app.moneta.own:id/moneta_attribution Powered by CoinGecko API
+[71,1222][182,1252] app.moneta.own:id/moneta_updated 12:32 PM
+
+Night mode: no. Font scale: 2.0. Capture: 10-after-light-200.png
+[71,576][459,712] app.moneta.own:id/moneta_caption Next save on Wednesday
+[71,712][459,886] app.moneta.own:id/moneta_title $5.25 of Apple
+[480,678][803,783] app.moneta.own:id/moneta_action_label Save now
+[89,908][279,972] app.moneta.own:id/moneta_symbol AAPL
+[89,1055][279,1106] app.moneta.own:id/moneta_price $340.77
+[341,908][532,972] app.moneta.own:id/moneta_symbol TSLA
+[341,1055][532,1106] app.moneta.own:id/moneta_price $352.42
+[71,1128][803,1190] app.moneta.own:id/moneta_attribution Powered by CoinGecko API
+[71,1190][296,1252] app.moneta.own:id/moneta_updated 12:32 PM
+
+Night mode: yes. Font scale: 1.0. Capture: 18-after-dark-100.png
+[71,764][593,798] app.moneta.own:id/moneta_caption Next save on Wednesday
+[71,798][593,847] app.moneta.own:id/moneta_title $5.25 of Apple
+[614,771][803,841] app.moneta.own:id/moneta_action_label Save now
+[89,891][279,924] app.moneta.own:id/moneta_symbol AAPL
+[89,970][279,1003] app.moneta.own:id/moneta_price $340.77
+[341,891][532,924] app.moneta.own:id/moneta_symbol TSLA
+[341,970][532,1003] app.moneta.own:id/moneta_price $352.42
+[71,1192][803,1222] app.moneta.own:id/moneta_attribution Powered by CoinGecko API
+[71,1222][182,1252] app.moneta.own:id/moneta_updated 12:32 PM
+
+Night mode: yes. Font scale: 2.0. Capture: 19-after-dark-200.png
+[71,576][459,712] app.moneta.own:id/moneta_caption Next save on Wednesday
+[71,712][459,886] app.moneta.own:id/moneta_title $5.25 of Apple
+[480,678][803,783] app.moneta.own:id/moneta_action_label Save now
+[89,908][279,972] app.moneta.own:id/moneta_symbol AAPL
+[89,1055][279,1106] app.moneta.own:id/moneta_price $340.77
+[341,908][532,972] app.moneta.own:id/moneta_symbol TSLA
+[341,1055][532,1106] app.moneta.own:id/moneta_price $352.42
+[71,1128][803,1190] app.moneta.own:id/moneta_attribution Powered by CoinGecko API
+[71,1190][296,1252] app.moneta.own:id/moneta_updated 12:32 PM

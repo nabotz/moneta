@@ -6,81 +6,93 @@
   android:clipToOutline="true"
   android:orientation="vertical"
   android:gravity="center_vertical"
-  android:padding="14dp">
+  android:paddingHorizontal="12dp"
+  android:paddingVertical="8dp">
   <LinearLayout
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="horizontal"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:orientation="vertical"
     android:gravity="center_vertical">
     <LinearLayout
-      android:id="@+id/moneta_header"
-      android:layout_width="0dp"
+      android:layout_width="match_parent"
       android:layout_height="wrap_content"
-      android:layout_weight="1"
-      android:minHeight="44dp"
-      android:gravity="center_vertical"
-      android:orientation="vertical">
-      <TextView
-        android:id="@+id/moneta_caption"
-        android:layout_width="match_parent"
+      android:orientation="horizontal"
+      android:gravity="center_vertical">
+      <LinearLayout
+        android:id="@+id/moneta_header"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:textColor="#8B8B94"
-        android:textSize="11sp"
-        android:visibility="gone" />
-      <TextView
-        android:id="@+id/moneta_title"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:fontFamily="sans-serif-medium"
-        android:text="@string/moneta_widget_open"
-        android:textColor="#F4F4F5"
-        android:textSize="16sp" />
-    </LinearLayout>
-    <FrameLayout
-      android:id="@+id/moneta_action"
-      android:layout_width="wrap_content"
-      android:layout_height="wrap_content"
-      android:minHeight="48dp"
-      android:layout_marginStart="8dp"
-      android:visibility="gone">
-      <TextView
-        android:id="@+id/moneta_action_label"
+        android:layout_weight="1"
+        android:minHeight="44dp"
+        android:gravity="center_vertical"
+        android:orientation="vertical">
+        <TextView
+          android:id="@+id/moneta_caption"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:includeFontPadding="false"
+          android:textColor="#8B8B94"
+          android:textSize="11sp"
+          android:visibility="gone" />
+        <TextView
+          android:id="@+id/moneta_title"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:fontFamily="sans-serif-medium"
+          android:includeFontPadding="false"
+          android:text="@string/moneta_widget_open"
+          android:textColor="#F4F4F5"
+          android:textSize="16sp" />
+      </LinearLayout>
+      <FrameLayout
+        android:id="@+id/moneta_action"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:background="@drawable/moneta_widget_pill"
-        android:fontFamily="sans-serif-medium"
-        android:paddingHorizontal="13dp"
-        android:paddingVertical="8dp"
-        android:textColor="#0A0A0B"
-        android:textSize="12sp" />
-    </FrameLayout>
+        android:minHeight="48dp"
+        android:layout_marginStart="8dp"
+        android:visibility="gone">
+        <TextView
+          android:id="@+id/moneta_action_label"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_gravity="center"
+          android:background="@drawable/moneta_widget_pill"
+          android:fontFamily="sans-serif-medium"
+          android:includeFontPadding="false"
+          android:paddingHorizontal="10dp"
+          android:paddingVertical="6dp"
+          android:textColor="#0A0A0B"
+          android:textSize="12sp" />
+      </FrameLayout>
+    </LinearLayout>
+    <LinearLayout
+      android:id="@+id/moneta_columns"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="4dp"
+      android:orientation="horizontal"
+      android:visibility="gone" />
   </LinearLayout>
-  <LinearLayout
-    android:id="@+id/moneta_columns"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:layout_marginTop="10dp"
-    android:orientation="horizontal"
-    android:visibility="gone" />
   <LinearLayout
     android:id="@+id/moneta_footer"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginTop="10dp"
-    android:orientation="horizontal"
+    android:layout_marginTop="4dp"
+    android:orientation="vertical"
     android:visibility="gone">
     <TextView
-      android:layout_width="0dp"
-      android:layout_height="wrap_content"
-      android:layout_weight="1"
       android:id="@+id/moneta_attribution"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:includeFontPadding="false"
       android:textColor="#8B8B94"
       android:textSize="10sp" />
     <TextView
       android:id="@+id/moneta_updated"
       android:layout_width="wrap_content"
       android:layout_height="wrap_content"
+      android:includeFontPadding="false"
       android:textColor="#8B8B94"
       android:textSize="10sp" />
   </LinearLayout>
