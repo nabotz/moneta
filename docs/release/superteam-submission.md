@@ -15,7 +15,7 @@ Long Tail, Seeker Mobile Apps. Copy these answers once the release links are ava
 | CoinGecko API feedback (optional) | Copy the feedback below. |
 | Project website (supplemental, where the form permits) | [https://monetaown.xyz](https://monetaown.xyz) |
 
-The publisher is **Moneta Team**. The public support address is [support@monetaown.xyz](mailto:support@monetaown.xyz), with delivery to be verified through Cloudflare Email Routing. The Publisher Portal uses the standalone [Terms of Service](https://monetaown.xyz/terms/) and [Privacy Policy](https://monetaown.xyz/privacy/) URLs. The website runs on Workers Static Assets. The [Workers fallback](https://moneta-long-tail.kelavosy.workers.dev) is available for checks. Use the apex URLs in the submission. Updating the site's pending download state with the public APK link requires owner approval.
+The publisher is **Moneta Team**. The owner confirmed delivery to [support@monetaown.xyz](mailto:support@monetaown.xyz) through Cloudflare Email Routing. The Publisher Portal uses the standalone [Terms of Service](https://monetaown.xyz/terms/) and [Privacy Policy](https://monetaown.xyz/privacy/) URLs. The website runs on Workers Static Assets. The [Workers fallback](https://moneta-long-tail.kelavosy.workers.dev) is available for checks. Use the apex URLs in the submission. Updating the site's pending download state with the public APK link requires owner approval.
 
 ## What role does CoinGecko API play in your project?
 

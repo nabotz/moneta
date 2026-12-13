@@ -37,7 +37,7 @@ Label the bundled Scan result as a saved example when using it. Capture a live r
 ## Scope rules from now on
 - **Must work flawlessly:** the judge path, MWA connect + sign, scan with the sample photo, buy (Demo mode and a real mainnet buy), the Jar, attribution, and the README quickstart.
 - **Cut first if behind:** the custom basket in T8, the recap, settings extras, and every second variant of a screen.
-- Freeze features on 13 Dec at the end of the day. 14–15 Dec is only for the APK, README, video, dApp Store kit and submission.
+- Freeze features on 14 Dec at 12:00 WIB. After the freeze, finish the APK, README, video, dApp Store kit and submission.
 - The owner approved starting T3 scan AI and eval (proxy side) as soon as a worker slot frees up. Codex runs the Gemini Flash-Lite eval. T5 (camera UI) stays after T6–T8.
 
 ## Submission checklist

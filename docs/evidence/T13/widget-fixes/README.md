@@ -10,20 +10,27 @@
 
 The widget places the credit in a full-width wrapping line above the price timestamp. The footer reserves its height before the weighted area for the header and quotes. Smaller gaps and font padding leave more room for the system text scale. Single-line quote fields can use a smaller font when they run out of width.
 
-## Open widget navigation race
+## Widget navigation during an Android activity relaunch
 
 1. On the API 36 debug client, use the existing Demo Jar and pin its 4 × 2 launcher widget.
 2. At 100% Android text, tap the widget's **Save now** and leave the **Review demo buy** screen open.
 3. Set Android text to 200% while Moneta is foregrounded with `adb shell settings put system font_scale 2.0`. Press Home and tap the widget's **Save now** again as soon as it is available.
 4. In the original failure Moneta landed on Explore. Expo Router logged overlapping mounts for the deep-link handler at 10:13:22 WIB, then rejected the widget `NAVIGATE` action addressed to `__root` at 10:13:36. The payload retained `/buy?source=widget&mode=demo`. Another widget tap after the UI settled opened the review. [Original Android capture](../../T14/05-widget-font-change-warning.png), [Device log](initial-navigation-warning.txt)
 
-Android recreates the single-task MainActivity for a font-size change. Its generated `MainActivity` calls `super.onCreate(null)`. Expo Router can receive the widget's `ACTION_VIEW` while the handler and navigator are remounting. The device log confirms overlapping mounts and an unhandled action during that transition. A routing repair would need to defer and deliver the widget link once to the active navigator across recreation, with cold and warm launches verified. It remains open for the freeze. [Android configuration changes](https://developer.android.com/guide/topics/manifest/activity-element.html#config)
+Android recreates the single-task MainActivity for a font-size change. Its generated `MainActivity` calls `super.onCreate(null)`. Expo Router can receive the widget's `ACTION_VIEW` while the handler and navigator are remounting. The device log confirms overlapping mounts and an unhandled action during that transition. [Android configuration changes](https://developer.android.com/guide/topics/manifest/activity-element.html#config)
+
+The pre-freeze candidate defers warm `Save now` links in Expo Router's native intent hook. The pending request survives a navigator remount in the same JS process. The foreground app consumes it once when the active navigator is ready and calls the existing Buy route. A cold launch uses the initial URL. [Expo Router native intents](https://docs.expo.dev/router/advanced/native-intent/)
+
+- Tapped `Save now` on the launcher at 100% text and reached the reserved Demo review for $5.25 of Apple. [Warm review](20-save-now-warm.png)
+- Changed the foreground app from 100% to 200% text and dispatched the widget's Android intent immediately. The review opened with large text and the reserved mix. A subsequent launcher tap at 200% opened the same review. The React Native log did not report an unhandled navigation action for those checks. [Review after changing font size](21-save-now-after-font-change.png)
+- The automated cases cover both Demo and Mainnet widget modes, repeated delivery, cold-link handling, price-alert links and malformed widget URLs.
+- The debug launcher intercepted a cold `moneta://buy` launch before the JS bundle loaded. Check the cold widget entry again on the signed release APK.
 
 ## Rejected manifest candidate
 
 `6c4d586` added `fontScale` to prevent recreation. On that APK, changing the font size from 100% to 200% while the application stayed in the foreground left Explore's Stocks text at 48 px high after eight seconds. On Jar, Your mix stayed at 48 px after ten seconds. Both checks kept the same MainActivity and process. Other renders sometimes picked up the new size, so the candidate could not reliably rescale an already settled screen. The rollback restores the original generated manifest. [Explore at 100%](03-explore-100.png), [Explore after switching to 200%](04-explore-candidate-system-200.png), [Jar at 100%](06-jar-100.png), [Jar after switching to 200%](07-jar-candidate-system-200.png)
 
-## Verification
+## Verification of the original layout-only build
 
 The layout-only x86_64 build installed over the existing debug app on `emulator-5582` at 12:32:48 WIB. The Fake Wallet, Demo Jar and pinned widget kept their data. The app used the production proxy through the existing Metro server on port 8094.
 
@@ -53,7 +60,7 @@ The next contribution, Save now, both quote columns, the complete credit and the
 | Expo prebuild                       | Passed. MainActivity uses the baseline configuration flags |
 | Android x86_64 debug build          | Passed in 3m 34s                                           |
 | Android debug widget                | Four launcher cases passed                                 |
-| Android debug navigation transition | Race remains open                                          |
+| Android debug navigation transition | Reproduced before the navigation repair                  |
 
 The final local debug APK is `apps/mobile/android/app/build/outputs/apk/debug/app-debug.apk`. SHA-256 is `fde12c037014417b87199bd48113919801278ad7e864464064652f5290228a1f`.
 

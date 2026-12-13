@@ -3,6 +3,7 @@ import { requireOptionalNativeModule } from 'expo'
 import { ATTRIBUTION_LABEL } from '../../api/util/attribution-copy'
 import { formatMoney, formatSignedWeekChange } from '../../explore/util/format'
 import { formatCents } from '../../jar/ui/jar-ui-format'
+import { widgetSaveLink } from './widget-save-link'
 
 const module = requireOptionalNativeModule<{
   hasWidget(): boolean
@@ -35,7 +36,7 @@ export async function renderMonetaWidget(payload?: WidgetPayload) {
         ? {
             label: 'Save now',
             description: `Save ${buyTitle} now`,
-            url: `moneta://buy?source=widget&mode=${payload.mode}`,
+            url: widgetSaveLink(payload.mode),
           }
         : null
   await module.setSnapshot(

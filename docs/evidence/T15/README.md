@@ -22,20 +22,31 @@ wrangler 4.171.1 deploy --dry-run         exit 0, 1258.54 KiB / gzip 229.12 KiB
 
 These checks were rerun after rebasing onto `20f5eb4` and fixing expiry across Android sleep. The dry-run used a tracked-only copy with isolated Wrangler configuration. The coordinator reported a passing review of Worker commit `5a610b5`. It is retained on `nabotz/skr-worker-reviewed` and has an identical patch in the rebased branch. The task introduced no dependencies.
 
-## Android debug QA pending
+## Android debug QA
 
-The branch includes the weekly-save Buy review from main at `20f5eb4`. The rebuilt debug client was handed over on `emulator-5582`, but ADB stopped responding before Moneta could load the candidate bundle. After the coordinator restarted ADB, the first port-forward command timed out at 18 seconds. The timed-out client was terminated and device testing stopped. The mocked and live Android passes remain open.
+The original debug pass stopped when ADB hung on `emulator-5582`. After restoring the ADB server and port mappings, the API 36 debug client loaded the integrated pre-freeze source.
 
-| Check               | Required evidence                                                                                                                                                                                                   |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Demo review         | USDC starts selected. SKR shows 601.515337 SKR, the precise mocked rate, the UTC source time, and the linked CoinGecko credit. Verify in Dark and Light at 100% and 200% text.                                      |
-| Weekly save review  | Start a reserved $5 Demo save from Jar. Capture the SKR picker and **Why this $5?** together, then select SKR and check that the amount, plan estimate and review action remain legible and reachable at 200% text. |
-| Fake Wallet         | Decline leaves no local receipt. Approval shows the SKR amount, rate, price time and simulated intent in the signed message.                                                                                        |
-| Receipt and Jar     | Match the signed SKR amount across both screens, verify the receipt's timestamp and message signature, and reopen the receipt after an app restart. This simulated flow uses a wallet message signature.            |
-| Unavailable price   | A missing or expired price hides the SKR control and explains why. USDC can still be reviewed.                                                                                                                      |
-| Resume after expiry | Open the SKR review using the short-lived fixture, lock Android until the quote expires, and unlock. The SKR option disappears and the app requires a new review before signing.                                    |
-| Mainnet             | The review shows USDC without an SKR control or quote request.                                                                                                                                                      |
+- Wallet QA began with a reserved $5.25 Apple save from the launcher widget. USDC was the default. Selecting SKR showed 631.591104 SKR at the $0.00831234 fixture price, its UTC source time, the CoinGecko credit, and **Why this $5.25?** at 200% text. [Weekly review](01-widget-skr-review-200.png)
+- Declining the first MWA prompt returned to the review and required reviewing the amount again. Approving the next Fake Wallet message opened the Demo receipt for 631.591104 SKR. The same save appeared in Jar after force-stopping and relaunching the app. [Wallet prompt](02-fake-wallet-skr-message.png) [Receipt](03-skr-demo-receipt-200.png) [Jar after restart](04-skr-jar-after-restart-200.png)
+- The deployed Worker quote reached the Android Demo review with the price, source time and linked credit. The local QA gateway forwarded the SKR price read to production and served the remaining catalog data from fixtures. [Light at 100%](05-live-skr-review-light-100.png) [Light at 200%](06-live-skr-review-light-200.png)
+- A short-lived fixture reached the signing review before Android was locked. After the quote expired and Android resumed, the signing action reverted to **Review demo amount**, the SKR control disappeared, and USDC remained available. [Dark at 100%](07-skr-review-dark-100.png) [After Android sleep](08-expired-after-android-sleep.png)
+- A fresh review with an HTTP 503 from the SKR price endpoint explained that a current SKR price was unavailable and kept USDC available. [Unavailable quote](09-skr-unavailable-usdc.png)
+- Mainnet showed **Pay in USDC** with the SKR picker absent. The code enables the SKR price query only in Demo. QA stopped at review and used a temporary public RPC URL on the emulator. [Mainnet review](10-mainnet-usdc-review.png) [Solana public RPC documentation](https://solana.com/developers/docs/references/clusters#mainnet-endpoint)
 
-The $5 amount is the review's focal point. The new choice uses the existing segmented control, including its selection mark and 48 dp targets. The source review found no additional gradients, card wrappers, decorative icons or accent colors. Check wrapping, contrast and the 25% silhouette on the Android captures before accepting the feature.
+The USD amount and one gold action lead the review at thumbnail scale. The payment choice uses the existing segmented control with 48 dp targets. The rendered screen keeps the ticker and currency abbreviations, plain English labels, and no added gradient or card. Muted text contrast against the page is 6.32:1 in Light and 5.86:1 in Dark. The action label contrast against gold is 5.55:1 in Light and 10.46:1 in Dark. At 200% text, the price and timestamp wrap within the scrollable review and the amount action remains reachable. Demo authorization is a verified wallet message for a simulated holding.
 
-The coordinator reported deployment `fd07def0` and a successful SKR route check. An independent GET returned HTTP 200 on December 13 at 08:19:29 UTC, with a CoinGecko source time of 08:19:11 UTC and a price of $0.00850015 per SKR. This check confirms the live response and its Date header. The app's live review, Fake Wallet approval, receipt and Jar still require device evidence.
+The coordinator reported deployment `fd07def0`. An independent GET returned HTTP 200 on December 13 at 08:19:29 UTC, with a CoinGecko source time of 08:19:11 UTC and a price of $0.00850015 per SKR.
+
+## Integrated pre-freeze validation
+
+```text
+npm test                                          37 files passed, 431 tests passed
+tsc -p apps/mobile/tsconfig.json --noEmit          passed
+tsc -p packages/shared/tsconfig.json --noEmit       passed
+tsc -p apps/proxy/tsconfig.json --noEmit            passed
+npm run lint:check --workspace @moneta/mobile      passed
+npm run format:check --workspace @moneta/mobile    passed
+git diff --check                                  passed
+```
+
+The integration uses the existing shared contract, Worker route and dependencies. The signed Android APK verification follows the freeze and owner approval.

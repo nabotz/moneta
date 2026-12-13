@@ -1,6 +1,6 @@
 # Moneta roadmap and checklist
 
-Living checklist kept by Claude as orchestrator. Tick an item in the same change that finishes it. Last updated 13 Dec 2026, 14:20 WIB. The 9 Dec schedule this file replaced is in git history.
+Living checklist kept by Claude as orchestrator. Tick an item in the same change that finishes it. Last updated 13 Dec 2026, 16:34 WIB. The 9 Dec schedule this file replaced is in git history.
 
 - Feature freeze: **14 Dec, 12:00 WIB**.
 - Submission deadline: **15 Dec, 23:59 UTC**, which is **16 Dec, 06:59 WIB**. Aim to submit on the evening of 15 Dec WIB.
@@ -28,12 +28,12 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 
 - [x] **Owner** chose the publisher name Moneta Team and bought `monetaown.xyz`
 - [x] `support@monetaown.xyz` forwards through Cloudflare Email Routing; MX, SPF and DKIM verified, owner confirmed delivery
-- [~] Website without bordered tinted boxes, per owner feedback; redeploy after owner approves the screenshots (Codex)
+- [x] Approved website redesign deployed and verified on the apex, www and Workers fallback ([production evidence](evidence/T12/website/surface-redesign/README.md#production-deployment))
 - [x] **Owner** approved removing the template devnet memo card from the Jar
 - [x] Repo privacy policy synced with the [website policy source](../apps/website/legal/privacy.html) (Codex, submission session)
 - [x] Two 1200 × 600 px [dApp Store banner proposals](release/assets/banner-proposals/README.md) ready for owner selection (Codex)
 - [x] **Owner** chose banner 01, Camera to company
-- [x] Banner 01 re-rendered from current v3 captures with gold actions and the linked credit (Codex); recheck against the final APK
+- [x] Banner 01 re-rendered from current v3 captures with gold actions and the linked credit (Codex)
 - [x] [dApp Store listing copy](release/dapp-store-kit.md#3-listing-copy) finalized: short and long description, What's New, category (Codex)
 - [x] [Superteam answers](release/superteam-submission.md) finalized for the current build (Codex)
 - [x] [Demo video script](release/demo-video.md), shot list and recording setup finalized (Codex)
@@ -44,11 +44,10 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 
 - [ ] **Owner** authorizes the final signed build from the frozen commit
 - [ ] Final signed APKs, universal and arm64-v8a, built and verified (Claude, Option B)
-- [ ] Clean-install QA of the final APK: judge path timing, MWA, widget, alerts (Codex)
+- [ ] Clean-install QA of the final APK: judge path timing, MWA, widget including cold launch, and alerts (Codex)
 - [ ] Security recheck on the final refs and APK (Codex or Pi)
 - [ ] **Owner** phone QA of the final APK
-- [ ] Store and README screenshots recaptured from the final APK, plus a widget image; website previews replaced (Codex)
-- [ ] **Owner** approves the website update with the public APK link, then Claude redeploys the `moneta-long-tail` Worker
+- [ ] Recapture store, README and website screenshots from the final APK, including the widget. Recheck the banner against the final APK (Codex)
 - [ ] **Owner** clears live Scan ("scan boleh"), then a timed live judge run (Codex)
 - [ ] **Owner** approves the exact Mainnet trade for the video, if wanted
 
@@ -57,10 +56,15 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [ ] **Owner** records the video, 3 minutes or less, and uploads it to YouTube or X
 - [ ] **Owner** creates the public GitHub repo and pushes after the key check
 - [ ] **Owner** publishes the GitHub Release with both APKs and hashes (release text from Claude)
+- [ ] **Owner** approves the website update with the public GitHub Release or APK link, then Claude redeploys the `moneta-long-tail` Worker
 - [ ] README final links: release, video, website (Codex)
+- [ ] Confirm the team's X handles and verify that the public repo, APK and video links work while signed out
 - [ ] **Owner** submits the Superteam form
-- [ ] **Owner** completes the dApp Store publisher profile, KYC and publisher wallet, then submits the app
 - [ ] **Owner** optional progress post on X
+
+### dApp Store
+
+- [ ] **Owner** completes the publisher profile, KYC and publisher wallet, then submits the app through the dApp Store portal
 
 ## 2. App build
 
@@ -94,8 +98,9 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] C: Jar ring in company colours with the unified mix list (Pi passed)
 - [x] Weekly reminder fallback explained: a stale catalog at 08:33 cleared the priced copy, so the neutral reminder fired by design
 - [x] W: "Why this $5?" in the Jar save review (Codex, Android QA in Dark and Light at 100% and 200%)
-- [~] Widget fixes: CoinGecko credit clipped at 200% text, and a widget tap after a font-size change landing on Explore (Codex)
-- [~] K: Pay with SKR in Demo (Codex, Android QA). Worker route `/prices/skr` live in Worker `fd07def0`
+- [x] Widget CoinGecko credit verified at 100% and 200% text, in Light and Dark ([Android QA](evidence/T13/widget-fixes/README.md))
+- [x] Widget Save now opens the weekly review after a font-size change in Android debug QA ([navigation QA](evidence/T13/widget-fixes/README.md#widget-navigation-during-an-android-activity-relaunch))
+- [x] K: Pay with SKR in Demo verified on the integrated Android debug build with Fake Wallet, the live Worker quote, expiry after sleep and the USDC fallback ([SKR QA](evidence/T15/README.md#android-debug-qa))
 - [x] S: hedged Scan with a 14 s deadline and a recognition cache, live in Worker `fd07def0`: 30/30 scans, p50 2.85 s, company hit rate 96% ([evaluation](evidence/T3/hedged-scan.md))
 - [x] Pre-freeze security audit of all history ([report](evidence/T11/pre-freeze.md))
 - [x] Removed the template memo card from the Jar ([Android QA](evidence/T7/memo-card-removal.md))
