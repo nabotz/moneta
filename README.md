@@ -218,7 +218,6 @@ Open items, listed so they are not mistaken for finished work:
 - Scan latency and availability are a best-effort budget. On the 30-photo evaluation the whole path succeeded on 21 photos with a p50 of 7.69 seconds and nine deadline expirations, and Gemini's own live responses have ranged from about 3.4 to 8.5 seconds. See [the T3 eval](docs/evidence/T3/live-fallback.md).
 - Wallet compatibility beyond Fake Wallet is unverified.
 - One ETF has a fund profile. Other ETFs show the live token price and a clear missing-profile state.
-- Demo mode runs on the devnet cluster, so the Jar shows the template's memo transaction panel below the holdings. It is unused by the Demo path.
 - The optional Explore basket and the Jar handoff for it stay on a task branch and are not on `main`.
 
 ## Credit

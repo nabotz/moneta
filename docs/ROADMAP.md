@@ -27,7 +27,7 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 ### Before the freeze, 14 Dec 12:00 WIB
 
 - [ ] **Owner** chooses the publisher name and the support email
-- [ ] **Owner** decides whether to remove the template "Sign and Send Transaction" card from the Jar
+- [x] **Owner** approved removing the template devnet memo card from the Jar
 - [x] Repo privacy policy synced with the [website policy source](../apps/website/legal/privacy.html) (Codex, submission session)
 - [x] Two 1200 × 600 px [dApp Store banner proposals](release/assets/banner-proposals/README.md) ready for owner selection (Codex)
 - [x] **Owner** chose banner 01, Camera to company
@@ -93,7 +93,7 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] Weekly reminder fallback explained: a stale catalog at 08:33 cleared the priced copy, so the neutral reminder fired by design
 - [~] W: "Why this $5?" in the Jar save review, owner-approved (Codex)
 - [~] K: Pay with SKR in Demo, owner-approved; needs an owner-approved Worker price route (Codex)
-- [ ] Template memo card on the Jar, if the owner approves removal
+- [x] Removed the template memo card from the Jar ([Android QA](evidence/T7/memo-card-removal.md))
 - [ ] Freeze: all reviews passed, `main` tagged as the release source
 
 ### After submission

@@ -33,22 +33,5 @@ export function useMonetaWallet() {
     [chain, identity, store],
   )
 
-  const getSdkTransactionSigner = wallet.getTransactionSigner
-  const getTransactionSigner = useCallback<typeof getSdkTransactionSigner>(
-    (address, minContextSlot) => {
-      const signer = getSdkTransactionSigner(address, minContextSlot)
-      return {
-        ...signer,
-        signAndSendTransactions: (transactions, config) =>
-          walletSession.runExclusive(async () => {
-            assertCurrent()
-            if (store.$selectedAccount.get()?.address !== address) throw new WalletSessionError('changed')
-            return await signer.signAndSendTransactions(transactions, config)
-          }),
-      }
-    },
-    [assertCurrent, getSdkTransactionSigner, store],
-  )
-
-  return { ...wallet, connect, disconnect, getTransactionSigner }
+  return { ...wallet, connect, disconnect }
 }

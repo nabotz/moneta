@@ -10,7 +10,6 @@ import { modeForCluster } from '@/features/buy/util/buy-values'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
 import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
 import { playActionHaptic } from '@/features/shell/util/action-haptics'
-import { ToolsFeatureSignAndSendTransaction } from '@/features/tools/tools-feature-sign-and-send-transaction'
 import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet'
 import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-button'
 import { WalletFeatureAccount } from '@/features/wallet/wallet-feature-account'
@@ -25,8 +24,8 @@ import { holdingsView, nextSaveView, recapView } from './jar-ui-live-model'
 import { addAssetToMix } from './jar-ui-validation'
 
 export function JarFeatureEntry() {
-  const { client, cluster } = useAppCluster()
-  const { account, connect, disconnect, getTransactionSigner } = useMonetaWallet()
+  const { cluster } = useAppCluster()
+  const { account, connect, disconnect } = useMonetaWallet()
   const mode = modeForCluster(cluster.id)
   const activeWallet = mode ? account?.address : undefined
   const previousWallet = useRef(activeWallet)
@@ -49,15 +48,6 @@ export function JarFeatureEntry() {
             </Text>
           )}
           <WalletFeatureAccount account={account} connect={connect} disconnect={disconnect} />
-          {cluster.id === 'solana:devnet' ? (
-            <ToolsFeatureSignAndSendTransaction
-              key={account.address}
-              account={account}
-              client={client}
-              defaultText="Moneta T1 test"
-              getTransactionSigner={getTransactionSigner}
-            />
-          ) : null}
         </>
       ) : (
         <View className="gap-2">
