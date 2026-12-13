@@ -33,7 +33,7 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] [dApp Store listing copy](release/dapp-store-kit.md#3-listing-copy) finalized: short and long description, What's New, category (Codex)
 - [x] [Superteam answers](release/superteam-submission.md) finalized for the current build (Codex)
 - [x] [Demo video script](release/demo-video.md), shot list and recording setup finalized (Codex)
-- [~] README CoinGecko and Solana Mobile sections checked, dApp Store readiness section added (Codex)
+- [x] README CoinGecko and Solana Mobile sections checked, [dApp Store readiness](../README.md#solana-dapp-store-readiness) section added (Codex)
 - [~] Cloudflare Pages deploy prepared for the website, not published (Codex)
 
 ### After the freeze, 14 Dec
