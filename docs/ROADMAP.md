@@ -1,6 +1,6 @@
 # Moneta roadmap and checklist
 
-Living checklist kept by Claude as orchestrator. Tick an item in the same change that finishes it. Last updated 13 Dec 2026, 16:34 WIB. The 9 Dec schedule this file replaced is in git history.
+Living checklist kept by Claude as orchestrator. Tick an item in the same change that finishes it. Last updated 13 Dec 2026, 21:00 WIB. The 9 Dec schedule this file replaced is in git history.
 
 - Feature freeze: **14 Dec, 12:00 WIB**.
 - Submission deadline: **15 Dec, 23:59 UTC**, which is **16 Dec, 06:59 WIB**. Aim to submit on the evening of 15 Dec WIB.
@@ -39,6 +39,8 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] [Demo video script](release/demo-video.md), shot list and recording setup finalized (Codex)
 - [x] README CoinGecko and Solana Mobile sections checked, [dApp Store readiness](../README.md#solana-dapp-store-readiness) section added (Codex)
 - [x] Publisher website, Terms and Privacy deployed on [Workers Static Assets](../apps/website/README.md#cloudflare-workers-release) with `monetaown.xyz` as the canonical origin (Claude)
+- [x] Phone story aligned, with the new widget and a clean Dark price alert, live as version `149cd5ab` (Codex, Claude deployed)
+- [x] README judge quickstart under the tagline (Pi)
 
 ### After the freeze, 14 Dec
 
@@ -104,6 +106,13 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] S: hedged Scan with a 14 s deadline and a recognition cache, live in Worker `fd07def0`: 30/30 scans, p50 2.85 s, company hit rate 96% ([evaluation](evidence/T3/hedged-scan.md))
 - [x] Pre-freeze security audit of all history ([report](evidence/T11/pre-freeze.md))
 - [x] Removed the template memo card from the Jar ([Android QA](evidence/T7/memo-card-removal.md))
+- [x] Widget redesign: amount first, full width, no dividers, "Weekly save on Wednesday / into Apple stock", "Source: CoinGecko" credit ([Android QA](evidence/T13/widget-fixes/README.md))
+- [x] Jar and Buy review without hairline dividers, gold target ticks on the mix rails ([Android QA](evidence/T14/ui-polish/README.md))
+- [x] Security recheck since the audit: SKR price rechecked after signing, `exp+moneta` kept out of the release manifest
+- [x] Worker hardened for judging, live as `f8c33880` ([evidence](evidence/T13/worker-hardening.md))
+- [x] `main` at `2ba9fd8`: 453 tests, typecheck, lint and format pass
+- [~] Responsive widget: 2×2 square by default, prices when stretched wide (Pi, owner review pending)
+- [ ] Workload profile on a release build: memory, start time, scroll and tab jank, monkey test, offline (Codex, waiting for quota)
 - [ ] Freeze: all reviews passed, `main` tagged as the release source
 
 ### After submission
