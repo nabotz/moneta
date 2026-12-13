@@ -1,10 +1,11 @@
-import { ATTRIBUTION, type CatalogItem } from '@moneta/shared'
+import { type CatalogItem } from '@moneta/shared'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { AppState } from 'react-native'
 import { createMMKV, useMMKVString } from 'react-native-mmkv'
 
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { useCatalog, useRecap, useWalletSummary } from '@/features/api/data-access/use-moneta-api'
+import { ATTRIBUTION_LABEL } from '@/features/api/util/attribution-copy'
 
 import { localWeekKey } from '../util/jar-calendar'
 import { parseJarBasket, validateJarPlan, type JarMode, type JarPlan } from '../util/jar-plan'
@@ -190,7 +191,7 @@ export function useJar({
       mode === 'demo'
         ? { source: 'Demo' as const, receipts: demoRecap }
         : {
-            source: ATTRIBUTION,
+            source: ATTRIBUTION_LABEL,
             status: recapStatus,
             data: mainnetRecap,
           },

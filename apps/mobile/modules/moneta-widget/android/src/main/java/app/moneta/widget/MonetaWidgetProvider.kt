@@ -93,7 +93,7 @@ class MonetaWidgetProvider : AppWidgetProvider() {
         val time = DateFormat.getTimeFormat(context).format(Date(updatedAt))
         val stale = data.optBoolean("stale") || System.currentTimeMillis() - updatedAt > MAX_AGE_MS
         view.setViewVisibility(R.id.moneta_footer, View.VISIBLE)
-        view.setTextViewText(R.id.moneta_attribution, data.optString("attribution", "Data by CoinGecko API"))
+        view.setTextViewText(R.id.moneta_attribution, data.optString("attribution", "Powered by CoinGecko API"))
         view.setTextViewText(R.id.moneta_updated, if (stale) "Prices from $time" else time)
       }
       return view

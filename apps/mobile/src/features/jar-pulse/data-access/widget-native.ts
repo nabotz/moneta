@@ -1,5 +1,6 @@
-import { ATTRIBUTION, MONETA_JAR_LINK, type WidgetPayload } from '@moneta/shared'
+import { MONETA_JAR_LINK, type WidgetPayload } from '@moneta/shared'
 import { requireOptionalNativeModule } from 'expo'
+import { ATTRIBUTION_LABEL } from '../../api/util/attribution-copy'
 import { formatMoney, formatSignedWeekChange } from '../../explore/util/format'
 import { formatCents } from '../../jar/ui/jar-ui-format'
 
@@ -44,7 +45,7 @@ export async function renderMonetaWidget(payload?: WidgetPayload) {
       action,
       description: `${caption}, ${title}. Open Jar`,
       updatedAt: payload.updatedAt ? Date.parse(payload.updatedAt) : null,
-      attribution: ATTRIBUTION,
+      attribution: ATTRIBUTION_LABEL,
       stale: payload.stale,
       columns: payload.columns.map(({ assetId, name, symbol, change7d, price, currency }) => {
         const rounded = Number(change7d.toFixed(1))

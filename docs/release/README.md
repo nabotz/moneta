@@ -45,7 +45,7 @@ Still open, in priority order:
 3. The owner keeps the release key. Retain its secure backup for future updates.
 4. Publisher website, terms of service page, hosting for the privacy policy, and a support email. The privacy policy text is drafted but its public page is unpublished.
 5. Icon and screenshot exports in store dimensions.
-6. The CoinGecko attribution string question. `Data by CoinGecko API` is a paraphrase of the four accepted forms, and the onchain layer is attributed to GeckoTerminal separately. Both are contract or coordinator decisions.
+6. Resolved 13 Dec: the app shows **Powered by CoinGecko API**, linked to the CoinGecko API site, for both market and onchain data. [Attribution](dapp-store-kit.md#5-attribution)
 7. Owner approval of the exact xStock trade for the demo video.
 
 ## Dependencies on the owner

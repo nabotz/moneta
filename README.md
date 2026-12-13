@@ -114,12 +114,9 @@ Read-only checks of the deployed Worker on 9 December 2026 returned 1,092 catalo
 
 ### Attribution
 
-`Data by CoinGecko API` is shown on every screen that shows CoinGecko data: Scan results, Explore, asset detail, ETF detail, the buy review, the receipt and the Jar. The string comes from `ATTRIBUTION` in `packages/shared/src/schemas.ts` and is carried in every proxy response as `meta.attribution`, so a screen cannot show the data without the string it was served with.
+Every screen that shows CoinGecko data carries **Powered by CoinGecko API**, linked to the CoinGecko API site: Scan results, Explore, asset detail, ETF detail, the buy review, the receipt and the Jar. The home-screen widget and the priced weekly reminder show the same credit as text. The [CoinGecko attribution guide](https://brand.coingecko.com/resources/attribution-guide) accepts this form for both market data and onchain data, so one credit covers prices, liquidity, holders, token security and wallet balances.
 
-Two attribution points are open and are tracked in [docs/release/dapp-store-kit.md](docs/release/dapp-store-kit.md#5-open-attribution-questions):
-
-- The [CoinGecko attribution guide](https://brand.coingecko.com/resources/attribution-guide) lists four accepted text forms: "Data provided by Coingecko", "Price data by Coingecko", "Source: Coingecko" and "Powered by Coingecko API". Its onchain section accepts "Powered by Coingecko API" for onchain data too. Our string is a close paraphrase, not one of the four. Changing it is a contract change, so it is a coordinator decision.
-- Holders, liquidity, token security and wallet balances come from CoinGecko's onchain layer, which the guide attributes to GeckoTerminal on its own. Both layers currently share one footer string.
+Every proxy response still carries `meta.attribution` from `ATTRIBUTION` in `packages/shared/src/schemas.ts`, so a screen cannot render data that arrived without it. The visible label lives in `apps/mobile/src/features/api/util/attribution-copy.ts`.
 
 ## How Solana Mobile is used
 

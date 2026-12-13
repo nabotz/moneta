@@ -64,7 +64,7 @@ it('prices only the dated occurrence and leaves an overdue Android alarm to fini
   ).toBe('scheduled')
   expect(requests.get(priced)).toMatchObject({
     trigger: { type: 'date', date },
-    content: { subtitle: 'Data by CoinGecko API' },
+    content: { subtitle: 'Powered by CoinGecko API' },
   })
   expect(requests.get(recurring)).toMatchObject({
     trigger: { type: 'weekly' },

@@ -153,14 +153,9 @@ Use the six [signed-release PNGs](../evidence/T12/listing/README.md) in their li
 
 The Scan preview shows the labeled saved sample. The Demo review and Explore use live pricing. The receipt and Jar come from a single test-wallet message signature.
 
-## 5. Open attribution questions
+## 5. Attribution
 
-Two items should be settled before the store submission, because the store review and the CoinGecko track rules both care.
-
-1. **The attribution string is a paraphrase.** The [CoinGecko attribution guide](https://brand.coingecko.com/resources/attribution-guide) lists four accepted text forms for price and market data: "Data provided by Coingecko", "Price data by Coingecko", "Source: Coingecko" and "Powered by Coingecko API". Our shipped string is `Data by CoinGecko API`, which is close but not one of the four. Changing it means changing `ATTRIBUTION` in `packages/shared/src/schemas.ts`, which is a contract change owned by the coordinator.
-2. **Two data layers share one string.** Holders, DEX liquidity, token security and wallet balances come from CoinGecko's onchain layer, which the guide attributes to GeckoTerminal separately, and its onchain section does accept "Powered by Coingecko API" as one option. A stricter reading would show a GeckoTerminal credit on the About this token and Jar sections. This is a decision for the coordinator, not a worker.
-
-A logo credit with a hyperlink is also accepted by the guide, but the guide warns against overloading a screen with attributions, so one clear footer string is the current choice.
+Resolved on 13 Dec 2026 by the owner. Moneta shows **Powered by CoinGecko API**, linked to `https://www.coingecko.com/en/api/`, near the data on every data screen. The [CoinGecko attribution guide](https://brand.coingecko.com/resources/attribution-guide) lists it among the accepted forms for market data and for onchain data, so one credit covers prices, DEX liquidity, holders, token security and wallet balances. The widget and the priced weekly reminder show the same credit as plain text. The proxy envelope keeps its v1 `meta.attribution` value, so the deployed Worker did not change.
 
 ## 6. Submission checklist
 

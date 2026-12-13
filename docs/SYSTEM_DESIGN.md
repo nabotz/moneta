@@ -82,7 +82,7 @@ Why this shape: the proxy holds every key and every expensive call (vision, Coin
 | Swap | quote, build tx, show cost, submit via MWA | Jupiter Swap API (exact version pinned in T6) |
 | Notifications | weekly "time to save" reminder (local, no server push) | expo-notifications |
 | Theme | tokens from Figma (colors, type, spacing, components) | one `theme.ts` |
-| Attribution | "Data by CoinGecko API" on every data screen | shared component |
+| Attribution | "Powered by CoinGecko API", linked, on every data screen | shared component |
 
 ### 4.2 Proxy (`apps/proxy`)
 Cloudflare Worker + Hono, TypeScript, validates every response with the zod schemas from `packages/shared`.

@@ -13,7 +13,7 @@ Hackathon: Long Tail (Coingecko API × Solana), **Seeker Mobile Apps** track. De
 - **Never read, print, copy or commit secrets.** Don't open `.env`, `.dev.vars`, keystores or `~/.pi`. Don't echo env vars. If a step needs a key, stop and ask the coordinator.
 - **All app copy is English.** UI text, errors, notifications, README.
 - **The app never calls Coingecko or the vision model directly** — only our proxy (`apps/proxy`). No keys in `apps/mobile` ever (an APK can be unpacked).
-- **"Data by CoinGecko API"** is shown on every screen that shows Coingecko data.
+- **"Powered by CoinGecko API"** (the `Attribution` component, linked to the CoinGecko API site) is shown on every screen that shows Coingecko data.
 - **Contract first.** Code against `packages/shared`. Never edit `packages/shared` in a feature branch — ask the coordinator for a contract change (`ask`).
 - **Edit only the paths your spec owns.** Touching another module = ask first.
 - **No new dependency without a one-line reason** in your report. Prefer what the template already has (Expo SDK 58, RN 0.88, `@solana/kit`, `@wallet-ui/react-native-kit`, Uniwind, HeroUI Native, TanStack Query, nanostores, MMKV).

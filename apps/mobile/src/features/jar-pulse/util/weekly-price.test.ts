@@ -15,7 +15,7 @@ it('uses the live line only when the quote will still be fresh for the scheduled
     date: new Date(2026, 11, 16, 9).getTime(),
     title: 'Wednesday save: $5.25 of Apple',
     body: 'Apple $209.28, down 2.1% this week.',
-    subtitle: 'Data by CoinGecko API',
+    subtitle: 'Powered by CoinGecko API',
     mode: 'demo',
   })
   expect(weeklyPriceOccurrence(copy, 3, new Date(2026, 11, 16, 9, 1))).toBeNull()

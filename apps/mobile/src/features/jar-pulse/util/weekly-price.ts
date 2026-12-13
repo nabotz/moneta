@@ -1,4 +1,5 @@
-import { ATTRIBUTION, MAX_PULSE_QUOTE_AGE_MS, type JarPulseMode, type PulseQuote } from '@moneta/shared'
+import { MAX_PULSE_QUOTE_AGE_MS, type JarPulseMode, type PulseQuote } from '@moneta/shared'
+import { ATTRIBUTION_LABEL } from '../../api/util/attribution-copy'
 import { formatMoney } from '../../explore/util/format'
 import { formatCents } from '../../jar/ui/jar-ui-format'
 import { nextJarDate } from '../../jar/util/jar-calendar'
@@ -33,5 +34,5 @@ export function weeklyPriceCopy(
 export function weeklyPriceOccurrence(copy: WeeklyPriceCopy | null, weekday: number, now: Date) {
   const date = nextJarDate(now, weekday, false).getTime()
   if (!copy?.body || date <= now.getTime() || (copy.validUntil ?? 0) < date) return null
-  return { date, title: copy.title, body: copy.body, subtitle: ATTRIBUTION, mode: copy.mode }
+  return { date, title: copy.title, body: copy.body, subtitle: ATTRIBUTION_LABEL, mode: copy.mode }
 }
