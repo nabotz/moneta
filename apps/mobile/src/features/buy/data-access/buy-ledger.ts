@@ -1,4 +1,5 @@
 import type { BuyMode, MintAmounts } from '../util/buy-values'
+import type { DemoSkrPayment } from '../util/demo-skr-payment'
 
 export type BuyReceipt = Readonly<{
   intentId: string
@@ -11,9 +12,13 @@ export type BuyReceipt = Readonly<{
   confirmedAt: string
   jarOccurrenceId?: string
   proof?: Readonly<{ kind: 'wallet-message'; message: string }>
+  skrPayment?: DemoSkrPayment
 }>
 
-export type BuyIntent = Omit<BuyReceipt, 'mode' | 'quantityUi' | 'signature' | 'confirmedAt' | 'proof'> & {
+export type BuyIntent = Omit<
+  BuyReceipt,
+  'mode' | 'quantityUi' | 'signature' | 'confirmedAt' | 'proof' | 'skrPayment'
+> & {
   mode: 'mainnet'
   memo: string
   messageBase64: string

@@ -9,6 +9,7 @@ import {
   RecapResponse,
   ScanRequest,
   ScanResponse,
+  SkrPriceResponse,
   WalletResponse,
   type AssetType,
   type ChartRange,
@@ -38,7 +39,12 @@ async function request<T>(
   path: string,
   schema: ResponseSchema<T>,
   fixture: () => unknown,
-  options: { params?: Params; body?: ScanRequest; signal?: AbortSignal } = {},
+  options: {
+    params?: Params
+    body?: ScanRequest
+    signal?: AbortSignal
+    onResponse?: (response: Response) => void
+  } = {},
 ) {
   let payload: unknown
   if (baseUrl) {
@@ -57,6 +63,7 @@ async function request<T>(
       body: options.body ? JSON.stringify(options.body) : undefined,
       signal: options.signal,
     })
+    options.onResponse?.(response)
     payload = await response.json().catch(() => undefined)
 
     if (!response.ok) {
@@ -95,6 +102,17 @@ export function getSampleScan() {
 
 export const monetaApi = {
   health: (signal?: AbortSignal) => request('/health', HealthResponse, () => responses.health, { signal }),
+  skrPrice: async (signal?: AbortSignal) => {
+    const requestStartedAt = performance.now()
+    let serverDate: string | null = null
+    const price = await request('/prices/skr', SkrPriceResponse, missingFixture, {
+      signal,
+      onResponse: (response) => {
+        serverDate = response.headers.get('date')
+      },
+    })
+    return { ...price, serverDate, requestStartedAt }
+  },
   pulse: (ids: readonly string[], signal?: AbortSignal) =>
     request(
       '/pulse',

@@ -9,7 +9,7 @@ import {
   getProgramDerivedAddress,
   signBytes,
 } from '@solana/kit'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 
 import {
   clearIntent,
@@ -36,6 +36,7 @@ import {
   tokenQuantityUi,
   USDC_MINT,
 } from './util/buy-values'
+import { quoteDemoSkr, requireFreshSkrQuote, skrPriceDeadline, type DemoSkrQuote } from './util/demo-skr-payment'
 
 const apple = responses.catalog.data.find(({ id }) => id === 'apple')!
 const now = Date.parse('2026-12-08T18:00:00Z')
@@ -234,16 +235,15 @@ describe('buy intent and receipt', () => {
 })
 
 describe('fee-free Demo authorization', () => {
-  async function demo() {
+  async function demo(skrQuote?: DemoSkrQuote) {
     const { privateKey, publicKey } = await generateKeyPair()
     const walletAddress = await getAddressFromPublicKey(publicKey)
     const catalog = requireCatalogBuy(apple, { sample: true })
-    const review = prepareDemoBuy(catalog, {
-      intentId: 'demo-one',
-      walletAddress,
-      spentCents: 500,
-      jarOccurrenceId: 'week-one',
-    })
+    const review = prepareDemoBuy(
+      catalog,
+      { intentId: 'demo-one', walletAddress, spentCents: 500, jarOccurrenceId: 'week-one' },
+      skrQuote,
+    )
     const detachedSignature = (payload: Uint8Array, key = privateKey) => signBytes(key, payload)
     const signedPayload = async (payload: Uint8Array, key = privateKey) => {
       const signed = new Uint8Array(payload.length + 64)
@@ -253,6 +253,34 @@ describe('fee-free Demo authorization', () => {
     }
     return { review, signedPayload, detachedSignature }
   }
+
+  it('signs and restores the exact SKR amount, price and source time while retaining the Jar USD cost', async () => {
+    const price = { priceUsd: 0.00831234, updatedAt: '2026-12-13T03:00:00.000Z' }
+    const skrQuote = quoteDemoSkr(500, { price, expiresAt: performance.now() + 60_000 })!
+    const { review, signedPayload } = await demo(skrQuote)
+    const receipt = await signDemoBuy(review, async (payload) => {
+      const message = new TextDecoder().decode(payload)
+      expect(message).toContain('This adds a simulated holding. No funds will move.')
+      expect(message).toContain(
+        'Amount: 601.515337 SKR (simulated)\nUSD equivalent: $5.00\nCoinGecko price: $0.00831234 per SKR\n' +
+          'Price time: 2026-12-13T03:00:00.000Z',
+      )
+      return [await signedPayload(payload)]
+    })
+    const restored = restoreBuyLedger(JSON.stringify(saveDemoReceipt(EMPTY_LEDGER, receipt)), 'demo')
+    expect(restored.receipts[0]).toMatchObject({ spentCents: 500, skrPayment: { ...price, amount: '601.515337' } })
+    expect(restored.receipts[0]).not.toHaveProperty('skrQuote')
+    expect(restored.receipts[0].proof?.message).toBe(review.message)
+    expect(saveDemoReceipt(restored, receipt)).toBe(restored)
+  })
+
+  it('keeps the wallet closed when the SKR quote expires before signing', async () => {
+    const price = { priceUsd: 0.00831234, updatedAt: '2026-12-13T03:00:00.000Z' }
+    const { review } = await demo(quoteDemoSkr(500, { price, expiresAt: performance.now() - 1 }))
+    const sign = vi.fn()
+    await expect(signDemoBuy(review, sign)).rejects.toThrow('The SKR price expired.')
+    expect(sign).not.toHaveBeenCalled()
+  })
 
   it('signs one readable off-chain message and records one compatible receipt across restart', async () => {
     const { review, signedPayload } = await demo()
@@ -388,5 +416,36 @@ describe('fee-free Demo authorization', () => {
     }
     expect(ledger).toBe(original)
     expect(ledger.receipts).toEqual([receipt])
+  })
+})
+
+describe('Demo SKR source freshness', () => {
+  const updatedAt = '2026-12-13T03:00:00.000Z'
+  const serverDate = 'Sun, 13 Dec 2026 03:00:07 GMT'
+
+  it.each([-10, 10])('uses server time and monotonic elapsed time with the phone clock %+d minutes off', (minutes) => {
+    const clock = vi.spyOn(Date, 'now').mockReturnValue(Date.parse(serverDate) + minutes * 60_000)
+    try {
+      const expiresAt = skrPriceDeadline(updatedAt, serverDate, 500)!
+      expect(expiresAt).toBe(112_501)
+      const quote = quoteDemoSkr(500, { price: { updatedAt, priceUsd: 0.008 }, expiresAt })
+      expect(requireFreshSkrQuote(quote, 112_500)).toBe(quote)
+      expect(() => requireFreshSkrQuote(quote, 112_501)).toThrow('The SKR price expired.')
+    } finally {
+      clock.mockRestore()
+    }
+  })
+
+  it('withholds a quote without trustworthy server and source times', () => {
+    expect(skrPriceDeadline(updatedAt, null, 0)).toBeUndefined()
+    expect(skrPriceDeadline(updatedAt, 'invalid date', 0)).toBeUndefined()
+    expect(skrPriceDeadline(updatedAt, 'Sun, 13 Dec 2026 02:59:59 GMT', 0)).toBeUndefined()
+    expect(skrPriceDeadline(updatedAt, 'Sun, 13 Dec 2026 03:02:01 GMT', 0)).toBeUndefined()
+  })
+
+  it('rounds once to SKR mint precision and omits a quantity below half a base unit', () => {
+    const expiry = { expiresAt: 1, price: { updatedAt, priceUsd: 20_000 } }
+    expect(quoteDemoSkr(1, expiry)?.payment.amount).toBe('0.000001')
+    expect(quoteDemoSkr(1, { ...expiry, price: { updatedAt, priceUsd: 20_001 } })).toBeUndefined()
   })
 })

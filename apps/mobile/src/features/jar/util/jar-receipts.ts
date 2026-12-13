@@ -1,4 +1,5 @@
 import { isJarCents, type JarMode, type JarScope } from './jar-plan'
+import type { DemoSkrPayment } from '../../buy/util/demo-skr-payment'
 
 /** Structural copy of the T6 confirmed receipt contract. */
 export type JarBuyReceipt = {
@@ -11,6 +12,7 @@ export type JarBuyReceipt = {
   signature: string
   confirmedAt: string
   jarOccurrenceId?: string
+  skrPayment?: DemoSkrPayment
 }
 
 export function isConfirmationTimestamp(value: unknown): value is string {

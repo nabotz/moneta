@@ -32,6 +32,8 @@ import { buyLedgerFor, useBuyLedger } from './buy-receipts'
 import { checkSettlement } from './buy-settlement'
 import { buyMessageBase64, prepareMainnetBuy, validateSubmission, type PreparedMainnetBuy } from './buy-transactions'
 import { prepareDemoBuy, signDemoBuy, type PreparedDemoBuy } from './demo-buy'
+import { DEMO_SKR_PRICE_KEY, useDemoSkrPrice } from './use-demo-skr-price'
+import { quoteDemoSkr, requireFreshSkrQuote, type DemoSkrQuote, type TimedSkrPrice } from '../util/demo-skr-payment'
 
 const catalogParams = { currency: 'usd' } as const
 const activeDemoSigns = new Set<string>()
@@ -67,16 +69,37 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
   const [review, setReview] = useState<Review>()
   const [busy, setBusy] = useState<'review' | 'submit'>()
   const [notice, setNotice] = useState<string>()
+  const [paymentChoice, setPaymentChoice] = useState<'USDC' | 'SKR'>('USDC')
   const busyLock = useRef(false)
-  const latest = useRef<{ session: string; cents: number | undefined } | null>(null)
+  const latest = useRef<{ session: string; assetId: string; cents: number | undefined } | null>(null)
   useLayoutEffect(() => {
-    latest.current = { session, cents }
+    latest.current = { session, assetId, cents }
     return () => {
       latest.current = null
     }
-  }, [session, cents])
-  const prepared = review?.session === session && review.cents === cents ? review : undefined
+  }, [session, assetId, cents])
+  const receipt = currentReceipt(ledger, jarOccurrenceId)
+  const activeReview =
+    review?.session === session && review.cents === cents && review.catalog.asset.id === assetId ? review : undefined
+  const reviewedSkr = activeReview?.prepared.mode === 'demo' ? activeReview.prepared.skrQuote : undefined
+  const skr = useDemoSkrPrice(mode === 'demo' && !receipt, reviewedSkr?.expiresAt)
+  const availableSkr = skr.price && cents ? quoteDemoSkr(cents, skr.price) : undefined
+  const hasSkrPrice = Boolean(skr.price)
+  const canQuoteSkr = Boolean(availableSkr)
+  const expiredReview = Boolean(reviewedSkr && (skr.reviewExpired || !skr.price))
+  const prepared = expiredReview && busy !== 'submit' ? undefined : activeReview
+  const visibleSkr = !expiredReview && reviewedSkr ? reviewedSkr : availableSkr
   const expiresAt = prepared?.prepared.mode === 'mainnet' ? prepared.prepared.swap.expiresAt : undefined
+
+  if (paymentChoice === 'SKR' && !busy) {
+    if (mode !== 'demo' || !hasSkrPrice || (cents && !canQuoteSkr)) {
+      setPaymentChoice('USDC')
+      setReview(undefined)
+    } else if (expiredReview) {
+      setReview(undefined)
+      setNotice('The SKR price expired. Review the purchase again.')
+    }
+  }
 
   useEffect(() => {
     if (expiresAt === undefined) return
@@ -121,12 +144,27 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
     },
   })
 
-  const receipt = currentReceipt(ledger, jarOccurrenceId)
   const receiptAsset = catalog.data?.data.find((entry) => entry.id === receipt?.assetId)
+
+  function selectDemoPayment(choice: 'USDC' | 'SKR') {
+    if (mode !== 'demo' || busyLock.current || (choice === 'SKR' && !availableSkr)) return
+    setPaymentChoice(choice)
+    setReview(undefined)
+    setNotice(undefined)
+  }
+
+  function assertCurrentSkrPrice(quote: DemoSkrQuote | undefined) {
+    const latestPrice = queryClient.getQueryState<TimedSkrPrice | null>(DEMO_SKR_PRICE_KEY)
+    if (!latestPrice?.data || latestPrice.status !== 'success' || performance.now() >= latestPrice.data.expiresAt) {
+      throw new BuyError('A current SKR price is unavailable. Review the purchase again.', true)
+    }
+    return requireFreshSkrQuote(quote)
+  }
 
   function assertCurrent(expected: { session: string; cents: number }) {
     if (
       latest.current?.session !== expected.session ||
+      latest.current.assetId !== assetId ||
       latest.current.cents !== expected.cents ||
       wallet.store.$selectedAccount.get()?.address !== taker
     ) {
@@ -164,9 +202,10 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
       if (action === 'review') {
         setReview(undefined)
         const intentId = randomUUID()
+        const skrQuote = mode === 'demo' && paymentChoice === 'SKR' ? assertCurrentSkrPrice(availableSkr) : undefined
         const result =
           mode === 'demo'
-            ? prepareDemoBuy(fresh, { intentId, walletAddress: taker, spentCents: cents, jarOccurrenceId })
+            ? prepareDemoBuy(fresh, { intentId, walletAddress: taker, spentCents: cents, jarOccurrenceId }, skrQuote)
             : await prepareMainnetBuy(client.rpc, { taker, catalog: fresh, cents, intentId })
         assertCurrent({ session, cents })
         setReview({ intentId, session, cents, catalog: fresh, prepared: result })
@@ -178,9 +217,11 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
       const { intentId, prepared: transactionReview } = prepared
       const authorization = { expectedAddress: taker, assertCurrent: () => assertCurrent({ session, cents }) }
       if (transactionReview.mode === 'demo') {
+        if (transactionReview.skrQuote) assertCurrentSkrPrice(transactionReview.skrQuote)
         const demoReceipt = await signDemoBuy(transactionReview, (payload) =>
           walletSession.authorize(wallet, authorization, (adapter, authorized) => {
             assertCurrent({ session, cents })
+            if (transactionReview.skrQuote) assertCurrentSkrPrice(transactionReview.skrQuote)
             return adapter.signMessages({ addresses: [authorized.addressBase64], payloads: [payload] })
           }),
         )
@@ -287,6 +328,16 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
     pending,
     busy,
     notice,
+    demoPayment: {
+      selected: visibleSkr ? paymentChoice : 'USDC',
+      skrPayment: visibleSkr?.payment,
+      unavailableReason: !skr.price
+        ? skr.reason
+        : cents
+          ? 'This amount is too small to quote in SKR.'
+          : 'Enter an amount to see the SKR equivalent.',
+      select: selectDemoPayment,
+    },
     settlementError: settlement.error
       ? messageFor(settlement.error, 'Confirmation is unavailable from this RPC. Try checking again.')
       : undefined,

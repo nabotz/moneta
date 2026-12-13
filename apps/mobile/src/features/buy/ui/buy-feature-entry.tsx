@@ -20,7 +20,16 @@ import { typography } from '@/theme/typography'
 import type { BuyReceipt } from '../data-access/buy-receipts'
 import { BUY_SLIPPAGE_BPS, HIGH_PRICE_IMPACT } from '../data-access/jupiter-build'
 import { useBuyFlow } from '../data-access/use-buy-flow'
-import { BuyError, dollarsToCents, formatCents, requireCatalogBuy, type parseBuyRoute } from '../util/buy-values'
+import {
+  BuyError,
+  dollarsToCents,
+  formatCents,
+  formatSkrPrice,
+  requireCatalogBuy,
+  type parseBuyRoute,
+} from '../util/buy-values'
+import { formatSkrTime } from '../util/demo-skr-payment'
+import { BuyDemoPayment } from './buy-demo-payment'
 import { BuyButton, BuyRow, BuyWarning, buyExplorerLink, formatQuantity, formatUsd } from './buy-ui'
 
 type Route = NonNullable<ReturnType<typeof parseBuyRoute>>
@@ -143,7 +152,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
             {!catalog.isPending && !catalog.isError && asset ? (
               <View className="gap-1">
                 <Text className="text-muted" style={typography.label}>
-                  {demo ? 'Simulated amount in USDC' : 'Pay in USDC'}
+                  {demo ? 'Simulated amount in USD' : 'Pay in USDC'}
                 </Text>
                 <View className="flex-row items-center gap-1 border-b border-border pb-2">
                   <Text className="text-foreground" style={[typography.hero, typography.amount]}>
@@ -155,7 +164,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                     </Text>
                   ) : (
                     <TextInput
-                      accessibilityLabel="Amount in USDC"
+                      accessibilityLabel={demo ? 'Amount in USD' : 'Amount in USDC'}
                       className="min-h-14 flex-1 text-foreground"
                       editable={!busy}
                       inputMode="decimal"
@@ -173,6 +182,9 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                   </Text>
                 ) : null}
               </View>
+            ) : null}
+            {demo && !catalog.isPending && !catalog.isError && asset && !eligibilityError ? (
+              <BuyDemoPayment {...flow.demoPayment} disabled={Boolean(busy)} />
             ) : null}
             {invalidNetwork ? (
               <View className="gap-2">
@@ -278,7 +290,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               <Text className="text-muted" style={typography.caption}>
                 Not financial advice.
               </Text>
-              {catalog.data ? <Attribution /> : null}
+              {catalog.data && (!demo || flow.demoPayment.selected !== 'SKR') ? <Attribution /> : null}
             </View>
           </>
         )}
@@ -340,6 +352,7 @@ function Receipt({
   onDone(): void
 }>) {
   const demo = receipt.mode === 'demo'
+  const skrPayment = demo ? receipt.skrPayment : undefined
   const reduceMotion = useReducedMotion()
   const pinGold = useCSSVariable('--moneta-gold') as string
   const quantity = formatQuantity(receipt.quantityUi)
@@ -379,7 +392,9 @@ function Receipt({
             {`${assetName} tokens`}
           </Text>
           <Text className="text-muted" style={[typography.body, typography.amount]}>
-            {`${demo ? 'Simulated' : 'Spent'} ${formatUsd(receipt.spentCents / 100)} USDC`}
+            {skrPayment
+              ? `Simulated, paid with ${skrPayment.amount} SKR`
+              : `${demo ? 'Simulated' : 'Spent'} ${formatUsd(receipt.spentCents / 100)} USDC`}
           </Text>
           {seekerVerified ? (
             <Text className="self-start rounded-md bg-default px-2 py-1 text-foreground" style={typography.label}>
@@ -389,6 +404,13 @@ function Receipt({
         </View>
         <View accessible={false} style={{ backgroundColor: pinGold, height: 2 }} />
         <View>
+          {skrPayment ? (
+            <>
+              <BuyRow label="USD equivalent" value={formatUsd(receipt.spentCents / 100)} />
+              <BuyRow label="CoinGecko price" value={formatSkrPrice(skrPayment.priceUsd)} />
+              <BuyRow label="Price time" value={formatSkrTime(skrPayment.updatedAt)} amount={false} />
+            </>
+          ) : null}
           {!demo ? (
             <BuyRow
               label="Price paid per token"
@@ -412,7 +434,7 @@ function Receipt({
             amount={false}
           />
         </View>
-        {attributed ? <Attribution /> : null}
+        {attributed || skrPayment ? <Attribution /> : null}
         {linkError ? (
           <Text className="text-muted" style={typography.body}>
             {linkError}

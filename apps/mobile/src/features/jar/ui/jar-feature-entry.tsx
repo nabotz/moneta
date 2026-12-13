@@ -115,6 +115,13 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
   const catalogState =
     jar.catalogStatus === 'stale-catalog' ? 'stale' : jar.catalogStatus === 'sample-data' ? 'ready' : jar.catalogStatus
   const holdings = holdingsView(jar.demoPortfolio ?? jar.valuation)
+  const lastBuy = jar.latestDemoReceipt
+  const latestSkrBuy = lastBuy?.skrPayment
+    ? {
+        amount: lastBuy.skrPayment.amount,
+        asset: catalog.find(({ assetId }) => assetId === lastBuy.assetId)?.name ?? lastBuy.assetId,
+      }
+    : undefined
   const proposal = jar.basketProposal
   const selectedAsset =
     typeof addAsset === 'string' && addAsset !== dismissedAsset && catalogState === 'ready'
@@ -184,6 +191,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
         draftSource={draft?.source}
         holdings={holdings}
         isSimulated={mode === 'demo'}
+        latestSkrBuy={latestSkrBuy}
         nextSave={nextSaveView(jar.nextSave, catalog)}
         onCancelEdit={() => {
           clearConsumedTargets()

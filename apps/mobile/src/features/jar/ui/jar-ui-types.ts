@@ -143,6 +143,7 @@ export type JarPlanPanelProps = {
   reminder: JarUiReminder
   /** Demo or bundled sample data is on screen. */
   isSimulated?: boolean
+  latestSkrBuy?: { asset: string; amount: string }
   onEdit(): void
   onDraftChange(next: JarUiPlan): void
   onCommit(next: JarUiPlan): void

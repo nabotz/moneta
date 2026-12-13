@@ -168,3 +168,15 @@ export function demoQuantityUi(cents: number, price: number) {
   if (!quantity) throw new BuyError('Increase the amount to create a simulated holding.')
   return formatDecimal(quantity, places)
 }
+
+export function demoSkrAmount(cents: number, priceUsd: number) {
+  const { integer, scale } = decimalFactor(priceUsd)
+  const numerator = BigInt(cents) * 10n ** BigInt(4 + scale)
+  const rounded = (2n * numerator + integer) / (2n * integer)
+  return rounded > 0n ? formatDecimal(rounded, 6) : undefined
+}
+
+export function formatSkrPrice(priceUsd: number) {
+  const { integer, scale } = decimalFactor(priceUsd)
+  return `$${formatDecimal(integer, scale)} per SKR`
+}

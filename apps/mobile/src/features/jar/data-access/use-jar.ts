@@ -182,6 +182,7 @@ export function useJar({
         ? parseJarBasket(proposedTargets, catalogIds)
         : null,
     valuation: inputs.valuation,
+    latestDemoReceipt: mode === 'demo' ? confirmedReceipts[0] : undefined,
     demoPortfolio:
       mode === 'demo'
         ? valueDemoPortfolio(assets, confirmedReceipts, now, catalogStatus === 'ready', sampleQuotes)

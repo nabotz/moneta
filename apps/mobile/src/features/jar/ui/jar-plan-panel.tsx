@@ -31,6 +31,7 @@ export function JarPlanPanel({
   nextSave,
   reminder,
   isSimulated,
+  latestSkrBuy,
   onEdit,
   onDraftChange,
   onCommit,
@@ -81,6 +82,16 @@ export function JarPlanPanel({
         slices={slices}
         total={total}
       />
+      {mode === 'demo' && latestSkrBuy ? (
+        <View className="gap-1">
+          <Text className="text-muted" style={typography.label}>
+            Latest purchase of {latestSkrBuy.asset}
+          </Text>
+          <Text className="text-foreground" style={[typography.body, typography.amount]}>
+            Simulated, paid with {latestSkrBuy.amount} SKR
+          </Text>
+        </View>
+      ) : null}
 
       {!hasPlan && heldCount === 0 ? (
         <View className="gap-4">

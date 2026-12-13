@@ -1,6 +1,7 @@
 import { getBase58Decoder, getPublicKeyFromAddress, signatureBytes, verifySignature, type Address } from '@solana/kit'
 
-import { BuyError, demoQuantityUi, formatCents, type CatalogBuy } from '../util/buy-values'
+import { BuyError, demoQuantityUi, formatCents, formatSkrPrice, type CatalogBuy } from '../util/buy-values'
+import { requireFreshSkrQuote, type DemoSkrQuote } from '../util/demo-skr-payment'
 import type { BuyReceipt } from './buy-ledger'
 
 const ED25519_SIGNATURE_LENGTH = 64
@@ -12,29 +13,38 @@ type DemoIntent = {
   jarOccurrenceId?: string
 }
 
-export function prepareDemoBuy({ asset, quote }: CatalogBuy, intent: DemoIntent) {
+export function prepareDemoBuy({ asset, quote }: CatalogBuy, intent: DemoIntent, skrQuote?: DemoSkrQuote) {
   const { walletAddress, spentCents, intentId } = intent
   const assetId = asset.id
   const ticker = asset.symbol.replace(/[^a-z0-9.-]/gi, '').slice(0, 16)
   const quantityUi = demoQuantityUi(spentCents, quote.price)
+  const skrPayment = skrQuote?.payment
   const message = [
     'Moneta Demo purchase authorization',
     'This adds a simulated holding. No funds will move.',
     '',
     `Wallet: ${walletAddress}`,
     `Asset: ${ticker ? `${ticker} (${assetId})` : assetId}`,
-    `Amount: $${formatCents(spentCents)} USDC (simulated)`,
+    ...(skrPayment
+      ? [
+          `Amount: ${skrPayment.amount} SKR (simulated)`,
+          `USD equivalent: $${formatCents(spentCents)}`,
+          `CoinGecko price: ${formatSkrPrice(skrPayment.priceUsd)}`,
+          `Price time: ${skrPayment.updatedAt}`,
+        ]
+      : [`Amount: $${formatCents(spentCents)} USDC (simulated)`]),
     `Intent: ${intentId}`,
   ].join('\n')
-  return { ...intent, mode: 'demo', assetId, quantityUi, message } as const
+  return { ...intent, mode: 'demo', assetId, quantityUi, message, skrQuote } as const
 }
 
 export type PreparedDemoBuy = ReturnType<typeof prepareDemoBuy>
 
 export async function signDemoBuy(
-  { message, ...review }: PreparedDemoBuy,
+  { message, skrQuote, ...review }: PreparedDemoBuy,
   signMessages: (payload: Uint8Array) => Promise<Uint8Array[]>,
 ): Promise<BuyReceipt> {
+  if (skrQuote) requireFreshSkrQuote(skrQuote)
   const expected = new TextEncoder().encode(message)
   const signed = await signMessages(expected.slice())
   try {
@@ -53,6 +63,7 @@ export async function signDemoBuy(
       if (await verifySignature(publicKey, bytes, expected)) {
         return {
           ...review,
+          ...(skrQuote ? { skrPayment: skrQuote.payment } : {}),
           signature: getBase58Decoder().decode(bytes),
           confirmedAt: new Date().toISOString(),
           proof: { kind: 'wallet-message', message },
