@@ -13,7 +13,9 @@ node apps/website/build.mjs
 python -m http.server 4173 --bind 127.0.0.1 --directory apps/website/dist
 ```
 
-Open `http://127.0.0.1:4173`. The build copies the existing Moneta icon and licensed Geist font from the repository. Only deploy the generated `dist` directory.
+Open `http://127.0.0.1:4173`. The build copies the existing Moneta icon and licensed Geist font from the repository. It also copies the selected [Camera to company banner](../../docs/release/assets/banner-proposals/01-camera-to-company.png) to `dist/assets/camera-to-company.png`. Home, Terms, and Privacy use that 1200 × 600 PNG for their social cards with an absolute apex URL. Only deploy the generated `dist` directory.
+
+The landing page uses pre-final app captures. Replace them with screenshots from the final signed APK, including the widget, Jar ring, weekly review, and the app crop in the banner. Keep the banner at 1200 × 600 for the declared social image dimensions. [Screenshot sources and review](../../docs/evidence/T12/website/surface-redesign/README.md#capture-sources)
 
 To preview the publisher and support address locally, pass the public values below. `--apk-url` accepts an HTTPS release page or direct APK URL when available. `--out-dir` overrides the destination for a separate build.
 

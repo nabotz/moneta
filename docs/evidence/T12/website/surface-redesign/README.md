@@ -1,20 +1,35 @@
-# Moneta website surface redesign
+# Moneta website review
 
-Compare matching Chrome viewports from local builds with `Moneta Team`, `support@monetaown.xyz`, and the download pending. Before is local `main` at `a117ca2`. The desktop viewport is 1440 × 940 and mobile is 390 × 844.
+Compare local Chrome builds with `Moneta Team`, `support@monetaown.xyz`, and the download pending. Before is local `main` at `a117ca2`. The owner approved the surface design in `cd268e8`. After includes that design, the phone story, and the social preview. The desktop viewport is 1440 × 940 and mobile is 390 × 844. The phone story crops show the full section at those widths.
 
 | View | Desktop before | Desktop after | Mobile before | Mobile after |
 | --- | --- | --- | --- | --- |
 | Landing, header and hero | [Before](before-desktop-landing-hero.jpg) | [After](after-desktop-landing-hero.jpg) | [Before](before-mobile-landing-hero.jpg) | [After](after-mobile-landing-hero.jpg) |
+| Landing, home screen and weekly save | [Before](before-desktop-phone-story.jpg) | [After](after-desktop-phone-story.jpg) | [Before](before-mobile-phone-story.jpg) | [After](after-mobile-phone-story.jpg) |
 | Landing, Android section | [Before](before-desktop-landing-android.jpg) | [After](after-desktop-landing-android.jpg) | [Before](before-mobile-landing-android.jpg) | [After](after-mobile-landing-android.jpg) |
 | Privacy Policy | [Before](before-desktop-privacy.jpg) | [After](after-desktop-privacy.jpg) | [Before](before-mobile-privacy.jpg) | [After](after-mobile-privacy.jpg) |
+| Social preview | [Before](before-desktop-social-preview.jpg) | [After](after-desktop-social-preview.jpg) | [Before](before-mobile-social-preview.jpg) | [After](after-mobile-social-preview.jpg) |
+
+The social previews are local renders from the built landing page metadata. Home, Terms, and Privacy all use the same banner and declare `summary_large_image`.
+
+## Capture sources
+
+| Landing image | Pre-final source |
+| --- | --- |
+| 4 × 2 Moneta Jar widget with Save now | [T13 signed QA capture](../../../T13/signed-f8f3054/qa/18-widget-ready-save-now.png) |
+| Jar ring with Apple and Tesla | [T7 Dark Jar](../../../T7/jar-ring/01-jar-dark.png) |
+| Current mix and After this save | [T14 Dark weekly review opened from the widget](../../../T14/04-widget-dark-100.png) |
+| Social image | [Owner-selected Camera to company banner](../../../../release/assets/banner-proposals/01-camera-to-company.png) |
+
+The captures show different QA states. The widget has the earlier credit and ready-save styling. The example review shows a $5.25 reservation because the app uses the reserved amount in its heading. After the freeze, replace all on-page app captures and the image inside the banner with final signed APK captures.
 
 ## Anti-slop pre-flight
 
-1. The hero pairs a real phone photo with the Moneta Android Scan screen. The peacock band marks where the reader can try that flow.
-2. One accent, Moneta gold. One active photo scrim in the cinematic hero. Zero content card wrappers, bordered tints, or outlined pills across Home, Terms, and Privacy. The camera brackets and solid phone bezel belong to the product visual.
+1. The hero pairs a real phone photo with the Moneta Android Scan screen. The phone story shows the actual launcher widget, Jar ring, and paired weekly mix. The social preview uses the same camera-to-company composition.
+2. One accent, Moneta gold. One active photo scrim in the cinematic hero. Zero content card wrappers, bordered tints, or outlined pills across Home, Terms, and Privacy. The phone story uses two rows with a hairline rule and places the real app captures directly on the page.
 3. Checked visible copy for em dashes, middle dots, emojis, and all-caps labels. Uppercase remains for acronyms and the Apple ticker. Android navigation is a text link. Each section has at most one filled action.
 4. Twelve axe scans reported zero WCAG A/AA violations across the three routes at desktop and mobile sizes in both motion settings. Standalone nav links, actions, selectors, and FAQ controls measured at least 44 CSS px. The gold fill against the pale page tests at 1.76:1, so the gold action sits on the dark hero.
-5. At 25% scale the phone photo, app screen, and gold action still define the landing silhouette. The Android band reads as its own section, and the policies read as plain documents with a clear title and contents.
+5. At 25% scale the phone photo, app screen, and gold action still define the landing silhouette. The widget, split ring, and paired rails are distinguishable, and the banner retains the headline, photo and Android screen.
 
 ## Checks
 
@@ -27,5 +42,7 @@ Button boundaries were sampled from rendered pixels with the action hidden. The 
 
 - Built both pending and configured site output. Checked Home, Terms, and Privacy from 320 to 1440 CSS px with no horizontal overflow or broken same-page links.
 - Exercised the cinematic tour, Android anchor, FAQ, and Privacy contents links. Checked keyboard skip navigation and rendered text contrast in all four cinematic scenes at 360, 390, and 1440 CSS px. With Reduced Motion enabled, the static hero shows only the saved Scan result, and the preview controls switch screenshots without a transition.
+- The phone story passed desktop and mobile section-level axe scans. The Chrome checks decoded all three capture assets and verified their alt text. Copy was checked against the Android widget size and deep link, the on-device price alert scheduling and limits, and the Jar and Buy review code.
+- All three pages emitted the expected absolute `og:image`, 1200 × 600 dimensions, alt text, and X card tags. The local asset response was `image/png` and byte-identical to the approved banner.
 - JavaScript syntax checks and `git diff --check` passed. `npx vitest run packages/shared` passed all 24 tests across 3 files.
 - No new dependencies. The owner reviews these screenshots before Claude redeploys.

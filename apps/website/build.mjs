@@ -3,6 +3,9 @@ import { resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 
 const canonicalOrigin = 'https://monetaown.xyz';
+const socialImage = 'assets/camera-to-company.png';
+const socialImageUrl = new URL(socialImage, canonicalOrigin).href;
+const socialImageAlt = 'Moneta: Own what you see. A gold viewfinder and the saved Apple scan on an Android phone.';
 
 const { values } = parseArgs({
   options: {
@@ -46,6 +49,15 @@ const common = {
   supportLink: supportEmail ? `<a href="mailto:${escapeHtml(supportEmail)}">Support</a>` : '',
   contact: emailLink ? `For questions or requests, email ${emailLink}.`
     : 'Contact details will be listed here before the app is publicly distributed.',
+  socialMetadata: [
+    `<meta property="og:image" content="${socialImageUrl}">`,
+    '<meta property="og:image:width" content="1200">',
+    '<meta property="og:image:height" content="600">',
+    `<meta property="og:image:alt" content="${escapeHtml(socialImageAlt)}">`,
+    '<meta name="twitter:card" content="summary_large_image">',
+    `<meta name="twitter:image" content="${socialImageUrl}">`,
+    `<meta name="twitter:image:alt" content="${escapeHtml(socialImageAlt)}">`,
+  ].join('\n    '),
 };
 
 await mkdir(`${output}/assets`, { recursive: true });
@@ -58,6 +70,7 @@ await Promise.all([
   copyFile(new URL('../mobile/assets/fonts/Geist-Variable.ttf', source), `${output}/assets/geist.ttf`),
   copyFile(new URL('../mobile/assets/fonts/OFL-Geist.txt', source), `${output}/assets/OFL-Geist.txt`),
   copyFile(new URL('../../docs/release/assets/moneta-icon-512.png', source), `${output}/assets/moneta-icon.png`),
+  copyFile(new URL('../../docs/release/assets/banner-proposals/01-camera-to-company.png', source), `${output}/${socialImage}`),
 ]);
 
 const landing = render(await read('static/index.html'), {

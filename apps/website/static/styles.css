@@ -94,6 +94,16 @@ h2 { font-size: clamp(36px, 4.6vw, 68px); font-weight: 625; line-height: 1.02; l
 .workflow-preview figcaption { color: var(--muted); font-size: 13px; }
 .workflow-preview figcaption a { display: inline-flex; min-height: 44px; align-items: center; }
 
+.phone-story { padding-top: 0; }
+.phone-story h2 { max-width: 15ch; margin-bottom: clamp(24px, 4vw, 46px); }
+.phone-story-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: center; gap: clamp(24px, 5vw, 72px); padding-block: clamp(24px, 4vw, 44px); border-top: 1px solid var(--line); }
+.phone-story-copy h3 { font-size: clamp(24px, 2.8vw, 40px); font-weight: 630; letter-spacing: -0.052em; line-height: 1.13; }
+.phone-story-copy p { max-width: 47ch; margin-top: 12px; color: var(--muted); }
+.phone-story-row img { width: 100%; height: auto; }
+.phone-story-row .widget-capture { max-width: 360px; }
+.weekly-captures { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: center; gap: clamp(12px, 2vw, 24px); max-width: 680px; }
+.phone-story-credit { display: inline-flex; min-height: 44px; align-items: center; color: var(--muted); font-size: 13px; }
+
 @media (prefers-reduced-motion: no-preference) {
   .preview-screens img { transform: translateX(8px); transition: opacity 210ms ease, transform 250ms ease; }
   .preview-screens img[data-current] { transform: none; }
@@ -162,7 +172,7 @@ h2 { font-size: clamp(36px, 4.6vw, 68px); font-weight: 625; line-height: 1.02; l
   .hero-visual { min-height: clamp(325px, 88vw, 480px); }
   .hero-phone { right: 9%; width: clamp(146px, 41vw, 228px); }
   .hero-visual figcaption { inset: auto 10px 9px; }
-  .section-heading, .workflow, .install-layout, .questions, .legal-layout { grid-template-columns: 1fr; }
+  .section-heading, .workflow, .phone-story-row, .install-layout, .questions, .legal-layout { grid-template-columns: 1fr; }
   .section-heading { gap: 13px; }
   .workflow-steps { padding-right: 0; }
   .workflow-preview { margin-top: 9px; }
@@ -171,6 +181,11 @@ h2 { font-size: clamp(36px, 4.6vw, 68px); font-weight: 625; line-height: 1.02; l
   .legal-toc { position: static; }
   .legal-toc ul { grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); column-gap: 10px; }
   .legal-nav { justify-content: flex-end; gap: 0 14px; }
+}
+
+@media (max-width: 500px) {
+  .weekly-captures { grid-template-columns: 1fr; }
+  .weekly-captures .ring-capture { width: 148px; }
 }
 
 @media (max-width: 370px) {
