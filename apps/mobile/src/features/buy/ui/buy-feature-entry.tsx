@@ -8,6 +8,7 @@ import { useReducedMotion } from 'react-native-reanimated'
 
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
+import { WeeklySaveMix } from '@/features/jar/ui/weekly-save-mix'
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { ShellUiPinTag } from '@/features/shell/ui/shell-ui-pin-tag'
@@ -201,6 +202,21 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                   Refresh catalog
                 </BuyButton>
               </View>
+            ) : null}
+            {route.jarOccurrenceId &&
+            taker &&
+            mode &&
+            !invalidNetwork &&
+            catalog.data &&
+            !catalog.isError &&
+            !eligibilityError ? (
+              <WeeklySaveMix
+                amountCents={route.cents}
+                assetId={route.assetId}
+                mode={mode}
+                occurrenceId={route.jarOccurrenceId}
+                walletAddress={taker}
+              />
             ) : null}
             {prepared && buy ? (
               <View>
