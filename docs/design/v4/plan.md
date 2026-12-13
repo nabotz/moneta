@@ -37,7 +37,7 @@ These estimates assume existing data and navigation. Do not add a new wallet rea
 
 ## Floating navigation
 
-The owner requested the [floating bar](floating-tabs.png) on 13 December. Balance keeps the Explore, Scan and Jar routes and native Back behaviour. The 208 × 58 dp charcoal bar (#2b2b30) clears the system inset by 8 dp. Keep the labelled native bar in the current build until the custom presentation has passed Android checks. Budget 1.5 additional hours after submission for the bar, accessible names and selection state, 260 ms selection motion and reduced-motion support. Test gesture and three-button system navigation with the shutter, attribution and large text.
+The owner requested the [floating bar](floating-tabs.png) on 13 December. Balance keeps the Explore, Scan and Jar routes and native Back behaviour. The 218 × 62 dp charcoal bar (#2b2b30) clears the system inset by 8 dp. Keep the labelled native bar in the current build until the custom presentation has passed Android checks. Budget 1.5 additional hours after submission for the bar, accessible names and selection state, 280 ms selection motion and reduced-motion support. Test gesture and three-button system navigation with the shutter, attribution and large text.
 
 ## Data and transitions
 

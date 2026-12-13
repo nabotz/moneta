@@ -367,10 +367,12 @@ function balanceScreen(phone, id, selection, saved) {
 }
 
 // Keep the same three destinations, including their screen-reader names.
+// Rounded silhouettes stay recognizable without text at the resting 24 dp size.
+// The Jar uses the same two rounded arcs as the allocation view.
 const dockIcons = [
-  '<path fill-rule="evenodd" d="M2.5 10.4c0-1 .45-1.88 1.24-2.5l6.3-4.9a3.2 3.2 0 0 1 3.92 0l6.3 4.9a3.17 3.17 0 0 1 1.24 2.5V19a2.5 2.5 0 0 1-2.5 2.5H5A2.5 2.5 0 0 1 2.5 19ZM9.5 17.5a.85.85 0 0 0 0 1.7h5a.85.85 0 0 0 0-1.7Z"/>',
-  '<path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3m-8 0H5a2 2 0 0 1-2-2v-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="4.6"/>',
-  '<path d="M10.6 2.4a9.75 9.75 0 1 0 11 11h-11zM12.8 1.6v9.6h9.6a10.4 10.4 0 0 0-9.6-9.6Z"/>',
+  '<path fill-rule="evenodd" d="M9.32 3.07a4.3 4.3 0 0 1 5.36 0l5.42 4.32a4.3 4.3 0 0 1 1.61 3.36v6.85a4.1 4.1 0 0 1-4.1 4.1H6.39a4.1 4.1 0 0 1-4.1-4.1v-6.85A4.3 4.3 0 0 1 3.9 7.39ZM9.6 16.18a1.05 1.05 0 0 0 0 2.1h4.8a1.05 1.05 0 0 0 0-2.1Z"/>',
+  '<g stroke="currentColor" fill="none" stroke-linecap="round"><path stroke-width="2.4" d="M3 8V6a3 3 0 0 1 3-3h2m8 0h2a3 3 0 0 1 3 3v2m0 8v2a3 3 0 0 1-3 3h-2m-8 0H6a3 3 0 0 1-3-3v-2"/></g><circle cx="12" cy="12" r="4.45"/>',
+  '<path d="M15.1 4.96A7.7 7.7 0 1 1 7.43 18.20M4.36 12.94A7.7 7.7 0 0 1 8.9 4.96" stroke="currentColor" stroke-linecap="round" stroke-width="4.9" fill="none"/>',
 ]
 function floatingTabs(nav) {
   const active = [...nav.children].findIndex((el) => el.classList.contains('here'))
@@ -381,7 +383,7 @@ function floatingTabs(nav) {
     ['Explore', 'Scan', 'Jar']
       .map(
         (name, i) =>
-          `<button data-go="${name.toLowerCase()}" aria-label="${name}" title="${name}" ${i === active ? 'class="here" aria-current="page"' : ''}><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${dockIcons[i]}</svg></button>`,
+          `<button data-go="${name.toLowerCase()}" aria-label="${name}" title="${name}" ${i === active ? 'class="here" aria-current="page"' : ''}><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${dockIcons[i]}</svg></button>`,
       )
       .join('') + '<i class="tabSpot" aria-hidden="true"></i>'
 }
@@ -394,18 +396,20 @@ function moveTabSpot(nav, previous, previousX) {
       ? nav.children[+previous].offsetLeft - nav.querySelector('.here').offsetLeft
       : previousX - localBox(nav.closest('.phone'), spot).x
   const glyph = nav.querySelector('.here svg')
-  move(glyph, [{ transform: 'scale(.87)' }, { transform: 'scale(1)' }], 180)
+  move(
+    glyph,
+    [{ transform: 'scale(.95)' }, { transform: 'scale(1.14)', offset: 0.72 }, { transform: 'scale(1.08)' }],
+    280,
+    { easing: 'ease-in-out' },
+  )
   nav.classList.add('inTransit')
   const glide = spot.animate(
     [
-      { transform: 'translateX(' + start + 'px)' },
-      { transform: 'translateX(' + -Math.sign(start) * 2 + 'px)', offset: 0.78 },
+      { transform: 'translateX(' + start + 'px)', easing: 'cubic-bezier(.26,.05,.19,1)' },
+      { transform: 'translateX(' + -Math.sign(start) * 2 + 'px)', offset: 0.72, easing: 'ease-out' },
       { transform: 'translateX(0)' },
     ],
-    {
-      duration: 260,
-      easing: 'cubic-bezier(.23,.7,.32,1)',
-    },
+    { duration: 280 },
   )
   glide.onfinish = () => nav.classList.remove('inTransit')
 }

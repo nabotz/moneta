@@ -336,9 +336,6 @@
   color: white;
   mix-blend-mode: difference;
 }
-.balance .tabs.inTransit .tabSpot {
-  background: #fff;
-}
 .balance .tabs.inTransit svg {
   transition: none;
 }
