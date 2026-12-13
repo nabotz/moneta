@@ -49,7 +49,44 @@ export function ScanUiCamera({
   const flashStyle = useAnimatedStyle(() => ({ opacity: flash.value }))
   const shutterDisabled = busy || (open && !ready)
   const gold = useCSSVariable('--moneta-gold') as string
-  const { fontScale } = useWindowDimensions()
+  const { fontScale, width } = useWindowDimensions()
+  // Each side action gets half of the row left after the shutter, gaps and padding. Stack the actions when
+  // that cannot hold "Gallery" or "sample" on one line, so large text never breaks a word.
+  const stackActions = (width - 128) / 2 - 32 < 48 * fontScale
+
+  const gallery = (
+    <ShellUiAction disabled={busy} label="Gallery" onDarkSurface={open} onPress={onGallery} primary={false} />
+  )
+  const sample = (
+    <ShellUiAction disabled={busy} label="Try a sample photo" onDarkSurface={open} onPress={onSample} primary={false} />
+  )
+
+  const shutter = (
+    <Animated.View style={motion.style}>
+      <Pressable
+        accessibilityLabel={open ? 'Take photo' : 'Open camera'}
+        accessibilityRole="button"
+        accessibilityState={{ disabled: shutterDisabled }}
+        disabled={shutterDisabled}
+        onPress={() => {
+          if (open) {
+            playActionHaptic('shutter')
+            if (!reduceMotion) {
+              flash.set(withSequence(withTiming(0.82, { duration: 50 }), withTiming(0, { duration: 210 })))
+            }
+          }
+          onShutter()
+        }}
+        onPressIn={motion.pressIn}
+        onPressOut={motion.pressOut}
+        style={[styles.shutter, { opacity: shutterDisabled ? 0.45 : 1 }]}
+      >
+        <View style={styles.shutterCenter}>
+          {open ? null : <MaterialIcons color="#0a0a0b" name="photo-camera" size={26} />}
+        </View>
+      </Pressable>
+    </Animated.View>
+  )
 
   return (
     <View className="flex-1 bg-background">
@@ -106,44 +143,19 @@ export function ScanUiCamera({
           ) : null}
           {onSettings ? <ShellUiAction label="Open Android settings" onPress={onSettings} primary={false} /> : null}
           {privacy}
-          <View className="flex-row items-center gap-3">
-            <View className="flex-1">
-              <ShellUiAction disabled={busy} label="Gallery" onDarkSurface={open} onPress={onGallery} primary={false} />
+          {stackActions ? (
+            <>
+              <View className="items-center">{shutter}</View>
+              {gallery}
+              {sample}
+            </>
+          ) : (
+            <View className="flex-row items-center gap-3">
+              <View className="flex-1">{gallery}</View>
+              {shutter}
+              <View className="flex-1">{sample}</View>
             </View>
-            <Animated.View style={motion.style}>
-              <Pressable
-                accessibilityLabel={open ? 'Take photo' : 'Open camera'}
-                accessibilityRole="button"
-                accessibilityState={{ disabled: shutterDisabled }}
-                disabled={shutterDisabled}
-                onPress={() => {
-                  if (open) {
-                    playActionHaptic('shutter')
-                    if (!reduceMotion) {
-                      flash.set(withSequence(withTiming(0.82, { duration: 50 }), withTiming(0, { duration: 210 })))
-                    }
-                  }
-                  onShutter()
-                }}
-                onPressIn={motion.pressIn}
-                onPressOut={motion.pressOut}
-                style={[styles.shutter, { opacity: shutterDisabled ? 0.45 : 1 }]}
-              >
-                <View style={styles.shutterCenter}>
-                  {open ? null : <MaterialIcons color="#0a0a0b" name="photo-camera" size={26} />}
-                </View>
-              </Pressable>
-            </Animated.View>
-            <View className="flex-1">
-              <ShellUiAction
-                disabled={busy}
-                label="Try a sample photo"
-                onDarkSurface={open}
-                onPress={onSample}
-                primary={false}
-              />
-            </View>
-          </View>
+          )}
         </View>
       </ScrollView>
       <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: '#fff' }, flashStyle]} />
