@@ -30,7 +30,7 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [ ] **Owner** decides whether to remove the template "Sign and Send Transaction" card from the Jar
 - [x] Repo privacy policy synced with the [website policy source](../apps/website/legal/privacy.html) (Codex, submission session)
 - [~] dApp Store banner, 1200 × 600, proposed for owner approval (Codex)
-- [~] dApp Store listing copy finalized: short and long description, What's New, category (Codex)
+- [x] [dApp Store listing copy](release/dapp-store-kit.md#3-listing-copy) finalized: short and long description, What's New, category (Codex)
 - [x] [Superteam answers](release/superteam-submission.md) finalized for the current build (Codex)
 - [~] Demo video script, shot list and recording setup finalized (Codex)
 - [~] README CoinGecko and Solana Mobile sections checked, dApp Store readiness section added (Codex)
