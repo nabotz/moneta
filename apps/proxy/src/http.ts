@@ -1,9 +1,8 @@
 /**
  * Response plumbing: the `{ data, meta }` envelope, contract validation and error mapping.
  *
- * Rule we hold ourselves to: a body leaves this Worker only if it passed its zod schema from
- * `@moneta/shared`. If validation ever fails that is a proxy bug, so we answer `internal` with a
- * short message, log the zod issues, and never leak internals to the phone.
+ * `sendContract` validates its body before sending it. The large catalog envelope is checked in
+ * tests, with static entries and upstream-derived quotes validated before assembly at runtime.
  */
 import {
   ApiError as ApiErrorSchema,

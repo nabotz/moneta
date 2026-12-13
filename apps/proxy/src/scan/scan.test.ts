@@ -165,7 +165,7 @@ describe('Gemini scan client', () => {
           },
         ]),
         chat_template_kwargs: { enable_thinking: false },
-        max_completion_tokens: 1024,
+        max_completion_tokens: 512,
       }),
       { signal: expect.any(AbortSignal) },
     );

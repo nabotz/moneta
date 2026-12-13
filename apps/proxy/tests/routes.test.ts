@@ -15,11 +15,12 @@ import {
   CONTRACT_VERSION,
   ATTRIBUTION,
 } from '@moneta/shared';
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { createApp } from '../src/app';
-import { MemoryCache } from '../src/cache';
+import { EdgeCache, MemoryCache, STALE_MAX_SECONDS, TTL } from '../src/cache';
 import { resetCatalogCache } from '../src/catalog';
 import type { Env } from '../src/env';
+import { MockEdgeCache } from './mock-edge-cache';
 import { createMockFetch, sample } from './mock-fetch';
 
 vi.mock('../src/data.generated', async () => {
@@ -54,6 +55,7 @@ async function get(app: Harness['app'], path: string, init: RequestInit = {}) {
 beforeEach(() => {
   resetCatalogCache();
 });
+afterEach(() => vi.restoreAllMocks());
 
 describe('GET /health', () => {
   it('answers without a Coingecko key and matches HealthResponse', async () => {
@@ -162,6 +164,79 @@ describe('GET /catalog', () => {
     const afterSecond = calls.filter((call) => call.pathname.endsWith('/rwas/markets')).length;
     expect(afterFirst).toBe(1);
     expect(afterSecond).toBe(1);
+  });
+
+  it('reuses the assembled edge response for normalized queries with a separate quota per request', async () => {
+    const now = Date.now();
+    const clock = vi.spyOn(Date, 'now').mockReturnValue(now);
+    const cache = new EdgeCache(new MockEdgeCache() as unknown as Cache);
+    const read = vi.spyOn(cache, 'read');
+    const mock = createMockFetch();
+    const counts = new Map<string, string>();
+    const app = createApp({
+      cache,
+      fetchImpl: mock.fetch,
+      env: {
+        ...env,
+        RATE_LIMIT: {
+          get: async (key) => counts.get(key) ?? null,
+          put: async (key, value) => {
+            counts.set(key, value);
+          },
+        },
+      },
+    });
+
+    const first = await get(app, '/catalog?type=stock');
+    expect(first.headers.get('cache-control')).toBe('public, max-age=60');
+    expect(first.headers.get('x-ratelimit-remaining')).toBe('299');
+    const body = CatalogResponse.parse(await first.json());
+    read.mockClear();
+
+    const hit = await get(app, '/catalog?currency=USD&type=STOCK');
+    expect(hit.headers.get('x-ratelimit-remaining')).toBe('298');
+    expect(hit.headers.get('access-control-allow-origin')).toBe('*');
+    expect(await hit.json()).toEqual(body);
+    expect(read).not.toHaveBeenCalled();
+
+    const etfs = CatalogResponse.parse(await (await get(app, '/catalog?type=etf')).json());
+    expect(etfs.data.map(({ type }) => type)).not.toContain('stock');
+    const idr = CatalogResponse.parse(await (await get(app, '/catalog?type=stock&currency=idr')).json());
+    expect(idr.data.find(({ id }) => id === 'nvidia')?.quote?.currency).toBe('idr');
+
+    read.mockClear();
+    clock.mockReturnValue(now + TTL.quotes * 1000);
+    expect((await get(app, '/catalog?type=stock')).status).toBe(200);
+    expect(read).toHaveBeenCalled();
+  });
+
+  it.each([401, 403])('serves cached quotes through HTTP %i, then returns null quotes after seven days', async (status) => {
+    const now = Date.now();
+    const clock = vi.spyOn(Date, 'now').mockReturnValue(now);
+    const cache = new EdgeCache(new MockEdgeCache() as unknown as Cache);
+    const mock = createMockFetch({ failWith: status, failWhen: () => Date.now() !== now });
+    const app = createApp({ cache, fetchImpl: mock.fetch, rateLimit: false, env });
+    const url = '/catalog?currency=idr';
+    const original = CatalogResponse.parse(await (await get(app, url)).json());
+
+    clock.mockReturnValue(now + STALE_MAX_SECONDS * 1000 - 1000);
+    const stale = await get(app, url);
+    expect(stale.status).toBe(200);
+    expect(stale.headers.get('cache-control')).toBe('no-store');
+    const body = CatalogResponse.parse(await stale.json());
+    expect(body.meta.stale).toBe(true);
+    expect(body.data.find(({ id }) => id === 'nvidia')?.quote).toEqual(
+      original.data.find(({ id }) => id === 'nvidia')?.quote,
+    );
+
+    clock.mockReturnValue(now + STALE_MAX_SECONDS * 1000 + 1000);
+    const expired = await get(app, url);
+    expect(expired.status).toBe(200);
+    expect(expired.headers.get('cache-control')).toBe('no-store');
+    const empty = CatalogResponse.parse(await expired.json());
+    expect(empty.data).toHaveLength(original.data.length);
+    expect(empty.data.every(({ quote }) => quote === null)).toBe(true);
+    expect(empty.meta.stale).toBeUndefined();
   });
 });
 

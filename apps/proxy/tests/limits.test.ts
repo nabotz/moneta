@@ -1,26 +1,28 @@
 /**
- * Rate limits: 30 scans/day, 300 other calls/hour, per install id **and** per IP.
+ * Rate limits: 30 scans/day per install id and IP, and 300 other calls/hour per install id
+ * or IP for anonymous requests.
  *
- * The limiter is tested at the unit level with a fake KV (so window math and the both-subjects rule
- * are explicit) and end to end through the app (so the 429 body and `retry-after` are contractual).
+ * The limiter is tested with a fake KV for window math and writes, and through the app for the
+ * contract's 429 body and `retry-after` header.
  */
 import { INSTALL_ID_HEADER } from '@moneta/shared';
 import { describe, expect, it } from 'vitest';
 import { LIMITS, RateLimiter } from '../src/limits';
 import { MemoryCache } from '../src/cache';
 import { createApp } from '../src/app';
-import type { KvLike } from '../src/env';
-import type { Env } from '../src/env';
+import type { Env, KvLike } from '../src/env';
 import { createMockFetch } from './mock-fetch';
 
 class FakeKv implements KvLike {
   readonly store = new Map<string, string>();
+  writes = 0;
 
   async get(key: string): Promise<string | null> {
     return this.store.get(key) ?? null;
   }
 
   async put(key: string, value: string): Promise<void> {
+    this.writes += 1;
     this.store.set(key, value);
   }
 }
@@ -39,23 +41,30 @@ describe('RateLimiter', () => {
     expect(decisions.at(-1)).toMatchObject({ allowed: false, remaining: 0, limitedBy: 'install-id' });
   });
 
-  it('counts scans against a separate, stricter bucket', async () => {
-    const limiter = new RateLimiter(new FakeKv());
+  it('counts both keys for an allowed scan and keeps the install quota across IP changes', async () => {
+    const kv = new FakeKv();
+    const limiter = new RateLimiter(kv);
     for (let i = 0; i < LIMITS.scan.limit; i += 1) {
-      expect((await limiter.check('scan', { installId: 'install-b' })).allowed).toBe(true);
+      expect((await limiter.check('scan', { installId: 'install-b', ip: `203.0.113.${i}` })).allowed).toBe(true);
+      expect(kv.writes).toBe(2 * (i + 1));
     }
-    expect(await limiter.check('scan', { installId: 'install-b' })).toMatchObject({ allowed: false });
+    expect(await limiter.check('scan', { installId: 'install-b', ip: '198.51.100.10' })).toMatchObject({
+      allowed: false,
+      limitedBy: 'install-id',
+    });
+    expect(kv.writes).toBe(2 * LIMITS.scan.limit);
     // A scan does not consume the general hourly budget, and vice versa.
     expect(await limiter.check('standard', { installId: 'install-b' })).toMatchObject({ allowed: true });
   });
 
-  it('counts per IP even when the install id rotates', async () => {
+  it('counts by IP for requests without an install id', async () => {
     const limiter = new RateLimiter(new FakeKv());
-    let last = { allowed: true } as { allowed: boolean };
-    for (let i = 0; i < LIMITS.standard.limit + 1; i += 1) {
-      last = await limiter.check('standard', { installId: `install-${i}`, ip: '203.0.113.7' });
+    const subject = { ip: '203.0.113.7' };
+    for (let i = 0; i < LIMITS.standard.limit; i += 1) {
+      expect((await limiter.check('standard', subject)).allowed).toBe(true);
     }
-    expect(last.allowed).toBe(false);
+    expect(await limiter.check('standard', subject)).toMatchObject({ allowed: false, limitedBy: 'ip' });
+    expect(await limiter.check('standard', { ip: '203.0.113.8' })).toMatchObject({ allowed: true });
   });
 
   it('resets when the window rolls over', async () => {
@@ -120,8 +129,9 @@ describe('rate limit through the app', () => {
     expect(Number(response.headers.get('retry-after'))).toBeGreaterThan(0);
   });
 
-  it('sets x-ratelimit-remaining on an allowed request', async () => {
-    const env: Env = { COINGECKO_API_KEY: 'test-key', RATE_LIMIT: new FakeKv() };
+  it('sets x-ratelimit-remaining and writes one counter with both headers present', async () => {
+    const kv = new FakeKv();
+    const env: Env = { COINGECKO_API_KEY: 'test-key', RATE_LIMIT: kv };
     const app = createApp({ fetchImpl: createMockFetch().fetch, cache: new MemoryCache(), env });
     const response = await app.request(
       'https://x.test/health',
@@ -130,6 +140,7 @@ describe('rate limit through the app', () => {
     );
     expect(response.status).toBe(200);
     expect(response.headers.get('x-ratelimit-remaining')).toBe(String(LIMITS.standard.limit - 1));
+    expect(kv.writes).toBe(1);
   });
 
   it('gives scans their own 30/day budget', async () => {
@@ -151,6 +162,37 @@ describe('rate limit through the app', () => {
     );
     expect(response.status).toBe(429);
     expect(((await response.json()) as { error: { code: string } }).error.code).toBe('rate_limited');
+  });
+
+  it('rejects scans from one IP after 30 requests even when the install ID rotates', async () => {
+    const kv = new FakeKv();
+    const app = createApp({
+      env: { RATE_LIMIT: kv },
+      fetchImpl: createMockFetch().fetch,
+      now: () => Date.parse('2026-12-13T10:00:00Z'),
+    });
+    const scan = (install: number) =>
+      app.request('/scan', {
+        method: 'POST',
+        headers: {
+          [INSTALL_ID_HEADER]: `rotating-install-${install}`,
+          'CF-Connecting-IP': '198.51.100.10',
+          'content-type': 'application/json',
+        },
+        // A bad body stops the route before inference once the limiter admits the request.
+        body: '{}',
+      });
+    for (let i = 0; i < LIMITS.scan.limit; i += 1) {
+      const response = await scan(i);
+      expect(response.status).toBe(400);
+      expect(response.headers.get('x-ratelimit-remaining')).toBe(String(LIMITS.scan.limit - i - 1));
+    }
+    expect(kv.writes).toBe(2 * LIMITS.scan.limit);
+
+    const response = await scan(LIMITS.scan.limit);
+    expect(response.status).toBe(429);
+    expect(await response.json()).toMatchObject({ error: { code: 'rate_limited' } });
+    expect(kv.writes).toBe(2 * LIMITS.scan.limit);
   });
 
   it('rejects an oversized body with 413 before the route runs', async () => {

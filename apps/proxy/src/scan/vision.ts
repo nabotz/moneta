@@ -272,7 +272,7 @@ async function runGemma(
       async (signal) => {
         const result = await ai.run(
           WORKERS_AI_MODEL,
-          { messages, max_completion_tokens: 1024, temperature: 0, chat_template_kwargs: { enable_thinking: false } },
+          { messages, max_completion_tokens: 512, temperature: 0, chat_template_kwargs: { enable_thinking: false } },
           { signal },
         );
         signal.throwIfAborted();

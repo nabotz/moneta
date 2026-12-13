@@ -1,6 +1,6 @@
 /**
- * Rate limits (T2 spec step 6): 30 scans/day and 300 other calls/hour, counted per install id
- * (header `x-moneta-install-id`) **and** per client IP.
+ * Scan has a daily quota of 30 per install id and per client IP. Other calls have an hourly
+ * quota of 300 per install id, using the client IP when no install id is supplied.
  *
  * Counters live in the `RATE_LIMIT` KV namespace as fixed windows: a key is
  *   `rl:<bucket>:<window-start-unix>:<id>`
@@ -13,6 +13,7 @@ import type { KvLike } from './env';
 import { HttpError } from './errors';
 
 export type LimitBucket = 'scan' | 'standard';
+type LimitKind = 'install-id' | 'ip';
 
 interface WindowSpec {
   limit: number;
@@ -41,7 +42,7 @@ export interface LimitDecision {
   /** Seconds until the current window resets. */
   resetSeconds: number;
   /** Which subject tripped the limit — handy in logs and tests. */
-  limitedBy?: 'install-id' | 'ip';
+  limitedBy?: LimitKind;
 }
 
 function windowStart(now: number, windowSeconds: number): number {
@@ -58,52 +59,53 @@ export class RateLimiter {
     return `rl:${bucket}:${start}:${subject}`;
   }
 
-  /** Count one request against `subject`; returns the decision and never throws on KV trouble. */
-  async hit(bucket: LimitBucket, subject: string): Promise<LimitDecision> {
-    const spec = LIMITS[bucket];
-    const start = windowStart(this.now(), spec.windowSeconds);
-    const resetSeconds = start + spec.windowSeconds - Math.floor(this.now() / 1000);
-    if (!this.kv) {
-      return { allowed: true, remaining: spec.limit, resetSeconds };
-    }
-    const key = this.key(bucket, subject, start);
-    try {
-      const current = Number((await this.kv.get(key)) ?? '0');
-      const used = Number.isFinite(current) ? current : 0;
-      if (used >= spec.limit) {
-        return { allowed: false, remaining: 0, resetSeconds };
-      }
-      await this.kv.put(key, String(used + 1), { expirationTtl: spec.windowSeconds + 60 });
-      return { allowed: true, remaining: spec.limit - used - 1, resetSeconds };
-    } catch (error) {
-      console.warn('rate-limit: KV unavailable, failing open', error instanceof Error ? error.message : error);
-      return { allowed: true, remaining: spec.limit, resetSeconds };
-    }
-  }
-
-  /**
-   * Enforce each present subject's quota before serving a request. Return the first rejection.
-   */
+  /** Check every applicable quota before incrementing the counters. */
   async check(bucket: LimitBucket, subject: LimitSubject): Promise<LimitDecision> {
-    const subjects: Array<{ kind: 'install-id' | 'ip'; value: string }> = [];
-    if (subject.installId) subjects.push({ kind: 'install-id', value: subject.installId });
-    if (subject.ip) subjects.push({ kind: 'ip', value: subject.ip });
-    if (subjects.length === 0) {
-      // No install id and no IP (local dev): count against a shared anonymous bucket.
-      subjects.push({ kind: 'ip', value: 'anonymous' });
+    const spec = LIMITS[bucket];
+    const now = this.now();
+    const start = windowStart(now, spec.windowSeconds);
+    const resetSeconds = start + spec.windowSeconds - Math.floor(now / 1000);
+    const kv = this.kv;
+    if (!kv) {
+      return { allowed: true, remaining: spec.limit, resetSeconds };
     }
 
-    let worst: LimitDecision = { allowed: true, remaining: Number.POSITIVE_INFINITY, resetSeconds: 0 };
-    for (const { kind, value } of subjects) {
-      const decision = await this.hit(bucket, `${kind}:${value}`);
-      if (!decision.allowed) return { ...decision, limitedBy: kind };
-      worst = {
-        allowed: true,
-        remaining: Math.min(worst.remaining, decision.remaining),
-        resetSeconds: Math.max(worst.resetSeconds, decision.resetSeconds),
-      };
+    const subjects: { kind: LimitKind; value: string }[] = [];
+    if (subject.installId) subjects.push({ kind: 'install-id', value: subject.installId });
+    if (!subject.installId || (bucket === 'scan' && subject.ip)) {
+      subjects.push({ kind: 'ip', value: subject.ip || 'anonymous' });
     }
-    return worst;
+
+    const counters = await Promise.all(
+      subjects.map(async ({ kind, value }) => {
+        const key = this.key(bucket, `${kind}:${value}`, start);
+        try {
+          const current = Number((await kv.get(key)) ?? '0');
+          return { kind, key, used: Number.isFinite(current) ? current : 0 };
+        } catch (error) {
+          console.warn('rate-limit: KV read failed', error instanceof Error ? error.message : error);
+          return { kind, key, used: undefined };
+        }
+      }),
+    );
+    const exceeded = counters.find(({ used }) => used !== undefined && used >= spec.limit);
+    if (exceeded) {
+      return { allowed: false, remaining: 0, resetSeconds, limitedBy: exceeded.kind };
+    }
+
+    const remaining = await Promise.all(
+      counters.map(async ({ key, used }) => {
+        if (used === undefined) return spec.limit;
+        try {
+          await kv.put(key, String(used + 1), { expirationTtl: spec.windowSeconds + 60 });
+          return spec.limit - used - 1;
+        } catch (error) {
+          console.warn('rate-limit: KV write failed', error instanceof Error ? error.message : error);
+          return spec.limit;
+        }
+      }),
+    );
+    return { allowed: true, remaining: Math.min(...remaining), resetSeconds };
   }
 
   /** Throws the contract's `rate_limited` 429 — `retryable: true` so the app backs off and retries. */

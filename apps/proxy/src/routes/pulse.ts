@@ -1,7 +1,8 @@
 import { MAX_PULSE_IDS, PulseAssetId, PulseResponse, type Currency, type PulseQuote } from '@moneta/shared';
 import type { Context } from 'hono';
 import { loadCatalog } from '../catalog';
-import { isPermanentUpstreamError, HttpError } from '../errors';
+import { STALE_MAX_SECONDS } from '../cache';
+import { isPermanentUpstreamError, isUpstreamAuthError, HttpError } from '../errors';
 import type { ProxyServices } from '../deps';
 import { meta, sendContract } from '../http';
 import { parseCurrency } from './params';
@@ -14,11 +15,19 @@ type Snapshot = { quotes: PulseQuote[]; stale: boolean };
 export function createPulseRoute() {
   const getSnapshot = async (currency: Currency, services: ProxyServices): Promise<Snapshot> => {
     const key = `pulse:v1:${currency}`;
+    const readAt = Date.now();
     const cached = await services.cache.read<PulseQuote[]>(key);
     if (cached?.fresh) return { quotes: cached.value, stale: false };
     const backoffKey = `pulse-stale:v1:${currency}`;
     const backoff = await services.cache.read<PulseQuote[]>(backoffKey);
     if (backoff?.fresh) return { quotes: backoff.value, stale: true };
+    const serveStale = async (quotes: PulseQuote[], ageSeconds: number): Promise<Snapshot> => {
+      const ttl = Math.min(STALE_RETRY_SECONDS, STALE_MAX_SECONDS - ageSeconds);
+      if (ttl > 0) await services.cache.write(backoffKey, quotes, ttl);
+      return { quotes, stale: true };
+    };
+    const cachedAge = () => (cached ? cached.ageSeconds + (Date.now() - readAt) / 1000 : Infinity);
+    services.stale.allowAuthFallback = true;
     try {
       const entries = loadCatalog().filter((entry) => entry.solana?.buyable);
       const quotes = await services.quotes.pulseQuotesFor(entries, currency);
@@ -26,13 +35,13 @@ export function createPulseRoute() {
         await services.cache.write(key, quotes, PULSE_TTL_SECONDS);
         return { quotes, stale: false };
       }
-      const fallback = quotes.length ? quotes : cached?.value ?? [];
-      await services.cache.write(backoffKey, fallback, STALE_RETRY_SECONDS);
-      return { quotes: fallback, stale: true };
+      if (!quotes.length && cached && cachedAge() <= STALE_MAX_SECONDS) return serveStale(cached.value, cachedAge());
+      return serveStale(quotes, services.stale.oldestStaleAgeSeconds);
     } catch (error) {
-      if (!cached || isPermanentUpstreamError(error)) throw error;
-      await services.cache.write(backoffKey, cached.value, STALE_RETRY_SECONDS);
-      return { quotes: cached.value, stale: true };
+      if (!isUpstreamAuthError(error) && isPermanentUpstreamError(error)) throw error;
+      if (cached && cachedAge() <= STALE_MAX_SECONDS) return serveStale(cached.value, cachedAge());
+      if (isUpstreamAuthError(error)) return serveStale([], 0);
+      throw error;
     }
   };
 

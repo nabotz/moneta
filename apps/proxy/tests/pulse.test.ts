@@ -1,7 +1,8 @@
 import { PulseResponse } from '@moneta/shared';
-import { describe, expect, it, vi } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createApp } from '../src/app';
-import { MemoryCache } from '../src/cache';
+import { MemoryCache, STALE_MAX_SECONDS } from '../src/cache';
+import { createMockFetch } from './mock-fetch';
 
 const updatedAt = '2026-12-12T09:00:00Z';
 const market = (id: string, change7d?: number) => ({
@@ -12,6 +13,8 @@ const market = (id: string, change7d?: number) => ({
     last_updated: updatedAt,
   },
 });
+
+afterEach(() => vi.restoreAllMocks());
 
 describe('/pulse', () => {
   const env = { COINGECKO_API_KEY: 'fixture', ENVIRONMENT: 'production' as const };
@@ -51,5 +54,26 @@ describe('/pulse', () => {
     expect(data[0]?.updatedAt).toBe(updatedAt);
     expect(PulseResponse.parse(await (await app.request('/pulse?ids=apple')).json()).meta.stale).toBe(true);
     expect(fetchImpl).toHaveBeenCalledTimes(1);
+  });
+
+  it.each([401, 403])('keeps the last pulse through HTTP %i and expires it after seven days', async (status) => {
+    const now = Date.now();
+    const clock = vi.spyOn(Date, 'now').mockReturnValue(now);
+    const cache = new MemoryCache();
+    const mock = createMockFetch({ failWith: status, failWhen: () => Date.now() !== now });
+    const app = createApp({ env, cache, fetchImpl: mock.fetch });
+    const request = () => app.request('/pulse?ids=nvidia');
+    const fresh = PulseResponse.parse(await (await request()).json());
+    expect(fresh.data).toHaveLength(1);
+
+    clock.mockReturnValue(now + (STALE_MAX_SECONDS - 2) * 1000);
+    const stale = await request();
+    expect(stale.status).toBe(200);
+    expect(PulseResponse.parse(await stale.json())).toMatchObject({ data: fresh.data, meta: { stale: true } });
+
+    clock.mockReturnValue(now + (STALE_MAX_SECONDS + 1) * 1000);
+    const expired = await request();
+    expect(expired.status).toBe(200);
+    expect(PulseResponse.parse(await expired.json())).toMatchObject({ data: [], meta: { stale: true } });
   });
 });
