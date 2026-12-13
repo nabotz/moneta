@@ -53,7 +53,7 @@ button { font: inherit; }
 .hero { display: grid; grid-template-columns: 43% 57%; min-height: clamp(525px, 44vw, 677px); overflow: hidden; background: var(--peacock-deep); color: var(--light); }
 .hero-copy { position: relative; z-index: 1; align-self: center; padding: clamp(35px, 5.2vw, 85px); padding-inline-end: 16px; }
 .hero-label { margin-bottom: clamp(19px, 2vw, 29px); font-size: 14px; font-weight: 560; color: var(--light-muted); }
-.hero h1 { font-size: clamp(56px, 7.2vw, 115px); font-weight: 660; letter-spacing: -0.083em; line-height: 0.94; }
+.hero h1 { font-size: clamp(56px, 7.2vw, 115px); font-weight: 660; letter-spacing: -0.067em; word-spacing: 0.08em; line-height: 0.94; }
 .hero-description { max-width: 35ch; margin-block: 24px 27px; color: var(--light-muted); font-size: clamp(16px, 1.37vw, 20px); }
 .hero-visual { position: relative; isolation: isolate; min-width: 0; }
 .hero-photo { position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: 38% center; }
