@@ -8,7 +8,7 @@
 - A local Worker with a mocked CoinGecko feed returned HTTP 200 for valid and soon-to-expire quotes, and HTTP 503 for missing and stale quotes. The responses included the HTTP Date used by the client. The $5 example at the mock price of $0.00831234 per SKR gives 601.515337 SKR.
 
 ```text
-npm test                                35 files, 389 tests passed
+npm test                                36 files, 406 tests passed
 vitest run packages/shared              1 file, 8 tests passed
 npm run test --workspace @moneta/proxy   9 files, 99 tests passed
 npm run typecheck:shared                exit 0
@@ -20,19 +20,20 @@ git diff --check                        exit 0
 wrangler 4.171.1 deploy --dry-run         exit 0, 1258.54 KiB / gzip 229.12 KiB
 ```
 
-The dry-run used a tracked-only copy with isolated Wrangler configuration. The coordinator reported a passing Worker review. The task introduced no dependencies.
+These checks were rerun after rebasing onto `20f5eb4`. The dry-run used a tracked-only copy with isolated Wrangler configuration. The coordinator reported a passing review of Worker commit `5a610b5`. It is retained on `nabotz/skr-worker-reviewed` and has an identical patch in the rebased branch. The task introduced no dependencies.
 
 ## Android debug QA pending
 
-The coordinator reserved the T1 emulator for a widget debug rebuild. The checks below remain open until that emulator is released and the combined Buy review is available.
+The branch includes the weekly-save Buy review from main at `20f5eb4`. The coordinator reserved the T1 emulator for a widget debug rebuild, so the device checks remain open until that emulator is released.
 
-| Check | Required evidence |
-| --- | --- |
-| Demo review | USDC starts selected. SKR shows 601.515337 SKR, the precise mocked rate, the UTC source time, and the linked CoinGecko credit. Verify in Dark and Light at 100% and 200% text. |
-| Fake Wallet | Decline leaves no local receipt. Approval shows the SKR amount, rate, price time and simulated intent in the signed message. |
-| Receipt and Jar | Match the signed SKR amount across both screens, verify the receipt's timestamp and message signature, and reopen the receipt after an app restart. This simulated flow uses a wallet message signature. |
-| Unavailable price | A missing or expired price hides the SKR control and explains why. USDC can still be reviewed. |
-| Mainnet | The review shows USDC without an SKR control or quote request. |
+| Check              | Required evidence                                                                                                                                                                                                   |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Demo review        | USDC starts selected. SKR shows 601.515337 SKR, the precise mocked rate, the UTC source time, and the linked CoinGecko credit. Verify in Dark and Light at 100% and 200% text.                                      |
+| Weekly save review | Start a reserved $5 Demo save from Jar. Capture the SKR picker and **Why this $5?** together, then select SKR and check that the amount, plan estimate and review action remain legible and reachable at 200% text. |
+| Fake Wallet        | Decline leaves no local receipt. Approval shows the SKR amount, rate, price time and simulated intent in the signed message.                                                                                        |
+| Receipt and Jar    | Match the signed SKR amount across both screens, verify the receipt's timestamp and message signature, and reopen the receipt after an app restart. This simulated flow uses a wallet message signature.            |
+| Unavailable price  | A missing or expired price hides the SKR control and explains why. USDC can still be reviewed.                                                                                                                      |
+| Mainnet            | The review shows USDC without an SKR control or quote request.                                                                                                                                                      |
 
 The $5 amount is the review's focal point. The new choice uses the existing segmented control, including its selection mark and 48 dp targets. The source review found no additional gradients, card wrappers, decorative icons or accent colors. Check wrapping, contrast and the 25% silhouette on the Android captures before accepting the feature.
 
