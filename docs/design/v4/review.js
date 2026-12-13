@@ -374,7 +374,8 @@ const mast = document.querySelector('#mast'),
   review = document.querySelector('#review'),
   catalog = document.querySelector('#catalog')
 const proto = !catalog
-let compact = false,
+let balance = true,
+  compact = false,
   focus = -1,
   current = '',
   saved = false,
@@ -394,13 +395,13 @@ function compare([id, title, file, why, near]) {
   const prev = entries[(Math.max(0, n) - 1 + entries.length) % entries.length][0],
     next = entries[(n + 1) % entries.length][0]
   review.innerHTML = `<div class="toolbar"><div><h1>${title}</h1><span>${n < 0 ? 'Detail' : n + 1 + ' / ' + entries.length}</span></div>
-    <div class="versions">${go('focusStyle', 'Focus', compact ? '' : 'active')}${go('compactStyle', 'Compact', compact ? 'active' : '')}</div>
+    <div class="versions">${go('balanceStyle', 'Balance', balance ? 'active' : '')}${go('focusStyle', 'Focus', compact || balance ? '' : 'active')}${go('compactStyle', 'Compact', compact ? 'active' : '')}</div>
     <div>${tool('prev', prev, 'Previous screen')}${tool('next', next, 'Next screen')}</div></div>
     <div class="pair"><figure><figcaption>Proposed <span>390 × 844</span></figcaption><div class="holder"><div class="phone" aria-label="Moneta design"></div></div></figure>
     <figure><figcaption>${near ? 'Related capture' : 'Current capture'} <a href="${ref(file)}" target="_blank" rel="noopener">${file.split('/')[0]} ${icon('launch', 14)}</a></figcaption>
     <div class="holder"><div class="capture"><img src="${ref(file)}" alt="${title} Android evidence"></div></div></figure>
-    <section class="notes"><h3>${compact ? 'Compact' : 'Focus'}</h3><p>${why}</p>${near ? '<p>This state has no exact capture. The nearest available step is shown.</p>' : ''}
-    <p>${anchor('direction', 'Design choices')} &nbsp; <a href="prototype.html">Play motion</a></p>
+    <section class="notes"><h3>${balance ? 'Balance' : compact ? 'Compact' : 'Focus'}</h3><p>${balance ? balanceNotes[id] || why : why}</p>${near ? '<p>This state has no exact capture. The nearest available step is shown.</p>' : ''}
+    <p>${anchor('direction', 'Design choices')} &nbsp; <a href="prototype.html">Play motion</a></p>${balance ? '<p><a href="balance-preview.png" target="_blank">View three screens in Satoshi</a></p>' : ''}
     <small>Scroll inside the phone. Use the arrow keys to compare pages. Each page uses a recorded example. No money moves.</small></section></div>`
   focus = id === 'focused' ? 0 : -1
   paint(id)
@@ -410,9 +411,11 @@ function paint(id, animate = false) {
   const prev = phone.querySelector('.scroll')?.scrollTop || 0
   current = id
   phone.innerHTML = renderScreen(id === 'focused' ? 'jar' : id, focus, saved)
+  phone.classList.toggle('balance', balance)
+  if (balance) balanceScreen(phone, id, focus, saved)
   if (!animate) phone.querySelector('.scroll').scrollTop = prev
   const rail = phone.querySelector('.movers')
-  if (rail)
+  if (rail && phone.querySelector('.more'))
     rail.onscroll = () => phone.querySelector('.more')?.classList.toggle('reverse', rail.scrollLeft > 5)
   if (!reduced()) {
     if (animate)
@@ -457,6 +460,13 @@ function scrub(phone) {
     cursor.querySelector('circle').setAttribute('cy', y)
     hero.innerHTML = money(p[i])
     deltaEl.hidden = true
+    const tip = phone.querySelector('.quoteTip')
+    if (tip) {
+      tip.hidden = false
+      tip.textContent = '$' + p[i].toFixed(2)
+      tip.style.left = Math.max(0, Math.min(278, x - 34)) + 'px'
+      tip.style.top = Math.max(-8, (y * 183) / 158 - 31) + 'px'
+    }
     date.textContent =
       new Date(Date.UTC(2026, 11, 1, 9 + i)).toLocaleString('en-GB', {
         timeZone: 'UTC',
@@ -472,6 +482,8 @@ function scrub(phone) {
     cursor.setAttribute('visibility', 'hidden')
     hero.innerHTML = endHTML
     deltaEl.hidden = false
+    const tip = phone.querySelector('.quoteTip')
+    if (tip) tip.hidden = true
     date.textContent = 'Past 7 days'
     i = p.length - 1
     svg.setAttribute('aria-valuenow', i)
@@ -501,7 +513,15 @@ function scrub(phone) {
 
 function direction() {
   review.innerHTML = `<article class="paper"><h1>What should lead?</h1>
-  <p class="lead">I’d ship Focus. The price leads on Explore, the next save sits directly below the Jar balance, and only a money action gets a gold button. Try Compact for more rows and a quieter ring.</p>
+  <p class="lead">I’d choose Balance. It opens on the wallet and the amount saved. The first version gave the most space to a title, search field and filters. You can still compare it under Focus.</p>
+  <a href="balance-preview.png" target="_blank"><img class="balancePreview" src="balance-preview.png" alt="Balance direction on Explore, Jar and Buy review"></a>
+  <a href="balance-discovery.png" target="_blank"><img class="balancePreview" src="balance-discovery.png" alt="Balance onboarding, camera and Nvidia market detail"></a>
+  ${go('tryBalance', 'Open Balance on Explore', 'docbtn')}
+  <h2>From reference to screen</h2>
+  <p>In slices 1 and 7, the balance sits on the page. I used the same open space for the Jar total, with a privacy toggle and a shortcut to the plan. Search moves to the top right. The market selector sits beside the list. Each mover has a small issuer name, a separate logo tile, muted cents and a chart that runs to the edges.</p>
+  <p>Slices 3–5 set the Satoshi hierarchy and four-column grid. Slice 6 shows the spacing inside a single price tile. The orbital marks on entry in slice 7 now frame the Argus icon from Moneta. In Jar, that circle becomes the allocation chart. It gets two columns, and the two adjacent columns carry the interactive legend.</p>
+  <p>From slices 8 and 9 I used a range switch above the plot, a floating scrub value, a grouped price summary, and a centred order review. The API supplies no volume bars. Demo and Mainnet keep their existing payment and approval rules.</p>
+  <h2>Earlier options</h2>
   <div class="examples">${[false, true]
     .map(
       (
@@ -523,12 +543,12 @@ function direction() {
   <div class="decisions">
   <div><span>Signed text</span>${delta(29.4)}<span class="badge">${delta(29.4)}</span><p>Use plain changes. A pill looks tappable beside the filter.</p></div>
   <div><span>Surface</span><b class="flat">AAPL</b><b class="outline">AAPL</b><p>Use a tonal step. A repeated outline competes with tiny charts.</p></div>
-  <div><span>Price chart</span>${chart('RBLX', true)}<span class="filledSample">${chart('RBLX', true)}</span><p>Use a neutral line with a 4.8% wash. Reserve the only gradient for Scan. Red and green encode signed prices only.</p></div>
-  <div><span>Approval</span><b class="box">Review</b><b class="round">Review</b><p>Dock the 18 dp action in the footer. A floating capsule can cover the disclosure.</p></div>
+  <div><span>Price chart</span>${chart('RBLX', true)}<span class="filledSample">${chart('RBLX', true)}</span><p>Balance uses a thin neutral line over a soft fade, as in slice 6. Focus keeps the flat wash. Red and green encode changes only.</p></div>
+  <div><span>Approval</span><b class="box">Review</b><b class="round">Review</b><p>Balance rounds the ends like slice 9. Both options keep the button in the footer below the disclosure.</p></div>
   </div>
   <p>Other departures are deliberate. Keep the Android tab bar and system chooser, skip the trading shortcuts and use the Argus icon in place of an avatar or decorative imagery. The two motion choices are ${anchor('jar', 'a still balance')} and a <a href="prototype.html">single confirmed-save count</a>. Default to the still balance through freeze. The latter is an explicit exception to the motion checklist.</p>
-  <h2>How to review</h2><p>Switch Focus and Compact above any screen. Use the left rail or arrow keys to visit all ${entries.length} comparisons. Controls link key frames. Inputs, date ranges and system dialogs illustrate layout only. No camera, wallet or network service is called. A related capture is marked where the exact state was never recorded.</p>
-  <h2>Evidence and assets</h2><p>Quotes and marks come from <a href="../../evidence/T8/mover-sparklines/README.md">T8</a>, <a href="../../evidence/T7/jar-ring/README.md">T7</a> and <a href="../../evidence/T14/ui-polish/README.md">T14</a>. The movers and SOXL trace recorded chart pixels. Only <a href="../../samples/rwas_market_chart_nvidia_7d.json">Nvidia’s hourly data</a> supports scrubbing. Other frames use <a href="../../../packages/shared/src/fixtures.ts">fixture values</a>, the T13 widget and T15 SKR examples. These independent snapshots differ by date. Ticker fallbacks indicate missing local marks. The sample photo is Pang Kakit’s <a href="https://commons.wikimedia.org/wiki/File:Iphone_back.jpg">Iphone back</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The camera view crops it. ${credit}</p></article>`
+  <h2>How to review</h2><p>Switch between Balance, Focus and Compact above any screen. Use the left rail or arrow keys to visit all ${entries.length} comparisons. Controls link key frames. Inputs, date ranges and system dialogs illustrate layout only. No camera, wallet or market service is called. Balance loads Satoshi through Fontshare and falls back to Geist offline. The two PNGs above preserve Satoshi offline. A related capture is marked where the exact state was never recorded.</p>
+  <h2>Evidence and assets</h2><p>Quotes and marks come from <a href="../../evidence/T8/mover-sparklines/README.md">T8</a>, <a href="../../evidence/T7/jar-ring/README.md">T7</a> and <a href="../../evidence/T14/ui-polish/README.md">T14</a>. The movers and SOXL trace recorded chart pixels. Only <a href="../../samples/rwas_market_chart_nvidia_7d.json">Nvidia’s hourly data</a> supports scrubbing. Other frames use <a href="../../../packages/shared/src/fixtures.ts">fixture values</a>, the T13 widget and T15 SKR examples. These independent snapshots differ by date. Ticker fallbacks indicate missing local marks. The sample photo is Pang Kakit’s <a href="https://commons.wikimedia.org/wiki/File:Iphone_back.jpg">Iphone back</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The camera view in the second preview crops it. ${credit}</p></article>`
 }
 function tokens() {
   const swatches = [
@@ -547,10 +567,14 @@ function tokens() {
     ['Up', '#3dd68c'],
     ['Down', '#ff6b6b'],
   ]
-  review.innerHTML = `<article class="paper"><h1>Tokens</h1><p class="lead">Focus at 390 × 844. Use dp for layout and scalable sp for type. Keep the approved dark base, Geist and tabular figures.</p>
+  review.innerHTML = `<article class="paper"><h1>Tokens</h1><p class="lead">Balance at 390 × 844. Four 75.5 dp columns, 16 dp gutters and 20 dp outside margins. Prices use tabular figures. Android type scales in sp.</p>
+  <section class="balanceSpec"><h2>Satoshi variable</h2>
+  <p>Use 36/43 at weight 570 for the open balance, 42/47 at 570 for review, 35/39 at 700 for detail and 21/24 at 570 for movers. Dim cents at 470. Rows use 15/21 at 610, section labels use 14/20 at 460, and secondary labels use 12/17 at 440.</p>
+  <p>Set mover tiles to 167 × 164 dp with a 15 dp radius. Financial buttons are 52 dp high with 26 dp ends. Use circular 36 dp surfaces inside 44 dp touch targets. The welcome orbit, faint tile shading and chart fade extend the older single-scrim treatment.</p>
+  <p>The Jar ring now fits one 167 dp half of the grid. At that size the radius is 70 dp and the stroke is 10.8 dp. A 5° break clears about 6 dp. Use the existing hue resolver. Touch the arc or the adjacent company to reveal its value inside. The overall balance never shifts. At 200%, stack the legend and rows below the ring, keep the balance outside it and let action text wrap.</p></section>
     <h2>Surface and ink</h2><div class="palette">${swatches.map(([n, c]) => `<div><b style="background:${c}"></b>${n}<small>${c}</small></div>`).join('')}</div>
     <p>Use ink #0a0a0b on all money buttons. Disable with neutral fill. Reserve peacock for the launcher and brand. Color the seven-day number, including its sign. The gold pin and target tick remain graphics.</p>
-    <h2>Geist variable</h2>${[
+    <h2>Earlier Focus and Compact tokens</h2><p>Geist variable. The earlier alternatives keep the total inside the ring.</p>${[
       ['Price', '50 / 56', '560', '−2.5', money(133.48)],
       ['Jar', '44 / 49', '560', '−2.15', money(14.97)],
       ['Title', '34 / 40', '570', '−1.45', 'Explore'],
@@ -572,7 +596,7 @@ function tokens() {
     <h2>Grid and rhythm</h2><div class="gridSample">${'<i></i>'.repeat(4)}</div>
     <p>20 dp sides + 4 × 75.5 dp + 3 × 16 dp = 390. Focus uses two 167 dp tiles, a 16 dp gutter and a swipe to the third tile. Compact subdivides 350 dp into three 111.3 dp tiles with 8 dp gaps. Use 4, 8, 12, 16, 20, 24 and 32 dp steps. Rows start at 65 dp. Buttons are 54 dp high. Minimum target 44 dp. Respect Android insets.</p>
     <p>Radii in dp are 9 for tags, 12 for segment selection, 17 for search, 18 for actions, 19 for movers, 22 for photos, 26 for the widget and 30 for sheets. Circles are reserved for company marks and round controls.</p>
-    <h2>Jar geometry</h2><div class="geometry">${ring()}<p>248 dp box, 104 dp radius, 17 dp stroke. Start at noon, clockwise in list order. Centre a 5° gap on each boundary and cap it at a quarter of the smaller neighboring angle. No gap for a single holding. Use the existing logo hue resolver, including its cyan fallback for Apple. Color never carries the meaning alone.</p></div>
+    <h2>Focus ring geometry</h2><div class="geometry">${ring()}<p>248 dp box, 104 dp radius, 17 dp stroke. Start at noon, clockwise in list order. Centre a 5° gap on each boundary and cap it at a quarter of the smaller neighboring angle. No gap for a single holding. Use the existing logo hue resolver, including its cyan fallback for Apple. Color never carries the meaning alone.</p></div>
     <p>Centre each logo over its segment. Drop both colliding marks when centres come within 48 dp. Use the list for tiny slices. Extend the hit area to 44 dp. A tap keeps angles fixed and changes the centre to that holding. Repeat or tap the total to reset. Announce value, percentage and selection to TalkBack. Keep the list as the legend.</p>
     <p>At large type, stack mover cards, payment controls and comparison values. Move the total below the ring when the text exceeds its 176 dp opening. Reflow the day selector and keep footer actions reachable by scrolling. Compact uses 56 dp rows, a 9 dp stroke, list-only logos and a 42 sp hero.</p></article>`
 }
@@ -658,7 +682,7 @@ function save() {
       else hi = u
     }
     const w = hi * hi * (3 - 2 * hi)
-    review.querySelector('.center .amount').outerHTML = money(
+    review.querySelector(balance ? '.totalLink .amount' : '.center .amount').outerHTML = money(
       (1497 + Math.round(500 * (countEnabled ? w : 1))) / 100,
     )
     const angle = (0.66 + 0.09 * w) * 360
@@ -672,6 +696,7 @@ function save() {
       arc.nextElementSibling.setAttribute('d', d)
       const [x, y] = pt((s + e) / 2),
         el = review.querySelectorAll('.orbit')[i]
+      if (!el) return
       el.style.left = 124 + x + 'px'
       el.style.top = 124 + y + 'px'
     })
@@ -707,6 +732,24 @@ document.addEventListener('click', (e) => {
   const hit = e.target.closest('[data-focus],[data-go]')
   if (!hit) return
   const { go: to, focus: index } = hit.dataset
+  if (to === 'balancePrivacy') {
+    const amount = review.querySelector('.totalLink')
+    if (!amount.dataset.value) amount.dataset.value = amount.innerHTML
+    const hide = amount.classList.toggle('hiddenAmount')
+    amount.innerHTML = hide ? '••••••' : amount.dataset.value
+    hit.setAttribute('aria-label', hide ? 'Show balance' : 'Hide balance')
+    hit.innerHTML = icon(hide ? 'conceal' : 'view', 18)
+    return
+  }
+  if (to === 'filter' || to === 'allMovers') {
+    overlayMenu(to)
+    return
+  }
+  if (to === 'closeMenu' || (hit.closest('.veil') && to === current)) {
+    hit.closest('.veil').remove()
+    return
+  }
+
   if (to === 'moreMovers') {
     const rail = review.querySelector('.movers')
     rail.scrollTo({
@@ -725,7 +768,7 @@ document.addEventListener('click', (e) => {
     focus = index == null || +index === focus ? -1 : +index
     const phone = hit.closest('.phone'),
       top = phone.querySelector('.scroll').scrollTop
-    if (proto) {
+    if (proto || balance) {
       paint(current)
       return
     }
@@ -741,7 +784,8 @@ document.addEventListener('click', (e) => {
     phone.querySelector('.scroll').scrollTop = top
     return
   }
-  if (['tryCompact', 'tryFocus', 'compactStyle', 'focusStyle'].includes(to)) {
+  if (['tryBalance', 'balanceStyle', 'tryCompact', 'tryFocus', 'compactStyle', 'focusStyle'].includes(to)) {
+    balance = ['balanceStyle', 'tryBalance'].includes(to)
     compact = ['tryCompact', 'compactStyle'].includes(to)
     document.body.classList.toggle('compact', compact)
     if (to.startsWith('try')) location.hash = 'explore'
@@ -754,7 +798,10 @@ document.addEventListener('click', (e) => {
     else if (to === 'cycle') show({ jar: 'explore', explore: 'scan', scan: 'jar' }[current] || 'jar')
     else if (['jar', 'explore', 'scan'].includes(to)) show(to)
     else location.href = 'index.html#' + to
-  } else if (all.some((x) => x[0] === to)) location.hash = to
+  } else if (all.some((x) => x[0] === to)) {
+    if (to === current) route()
+    else location.hash = to
+  }
 })
 document.addEventListener('keydown', (e) => {
   if (proto || e.target.matches('input') || e.altKey || e.ctrlKey) return
