@@ -10,17 +10,24 @@ Native Android app for the [Long Tail hackathon](https://superteam.fun/earn/list
 
 The universal and arm64 Android releases are signed. The GitHub release link follows the release gate. [Phase F evidence](docs/evidence/T12/README.md)
 
-You need an Android 7.0 or newer device or emulator, and a Mobile Wallet Adapter wallet such as Fake Wallet, Phantom or Solflare. Demo works with a wallet that holds zero SOL. The labels are the exact strings in the app today.
+You need an Android 7.0 or newer device or emulator, and a Mobile Wallet Adapter wallet such as Fake Wallet, Phantom or Solflare. Demo works with a wallet that holds zero SOL. The labels are the exact strings in the app.
 
-1. Open **Moneta** on **Explore**. Tap the gear icon, then **Network**, then the **Demo** row.
+**Scan to Jar, about one minute**
+
+1. Open **Moneta** on **Explore**. Demo is the default network. To check, tap the gear icon, then **Network**, and select the **Demo** row.
 2. Open **Jar**, tap **Connect wallet** and approve. The Jar reads $0.00.
-3. Open **Scan** and tap **Try a sample photo**.
-4. Under Apple, tap **Review $5 demo buy**, then **Review demo amount**, then **Sign Demo message**, and approve the one message request in your wallet.
+3. Open **Scan** and tap **Try a sample photo**. The bundled photo goes to the live scan service.
+4. On the Apple row, tap **Review demo buy**, or tap **Review $5 demo buy of Apple** at the bottom. Then tap **Review demo amount**, then **Sign Demo message**, and approve the one message request in your wallet.
 5. The receipt reads **Demo confirmed**. Tap **View Jar** for the $5 simulated Apple holding.
 
-If the live scan fails, tap **View saved sample result** to continue on the bundled Apple example.
+**Make it weekly, about one more minute**
 
-The proxy allows 30 live scans per day for each installation and IP address. That includes live scans of the bundled photo. The saved sample result skips the live vision call.
+6. In **Jar**, tap **Set up my Jar**, choose one or more companies and tap **Continue**. Pick an amount and a day. Turn on **Price moves** and tap **Send a test alert** to see the notification and its action. Then tap **Save plan**.
+7. Add the **Moneta Jar** widget, 4×2, from your launcher's widget list. It shows the next save and this week's moves. **Save now** opens this week's Demo review. After you sign, the widget reads **Saved this week**.
+
+From a scan result, **Open a Jar draft** turns the eligible companies in the photo into a Jar mix you can review and save.
+
+**If the live scan is slow or fails.** Tap **View saved sample result** on the error to continue on the bundled Apple example, which is labeled as sample data. For a repeatable run, turn on airplane mode before step 3, wait for the error, tap **View saved sample result**, then turn the connection back on before step 4. The proxy allows 30 live scans per day for each installation and IP address, including live scans of the bundled photo.
 
 Demo uses an MWA message signature to add a local simulated holding. The signature requires zero SOL and incurs no network fee. [How Solana Mobile is used](#how-solana-mobile-is-used)
 
