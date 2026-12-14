@@ -17,6 +17,7 @@ export const JarSummaryContext = createContext<{
   totalCents: number | null
   loading: boolean
   stale: boolean
+  save?: { status: 'ready' | 'review' | 'confirmed'; cents: number }
   weeklyCents?: number
   weekday: number
 } | null>(null)
@@ -97,6 +98,13 @@ export function JarPulseController({ children }: PropsWithChildren) {
           totalCents: (jar.demoPortfolio ?? jar.valuation).totalCents,
           loading: jar.catalogStatus === 'loading' || (mode === 'mainnet' && jar.valuation.status === 'loading'),
           stale: jar.valuation.status === 'stale-holdings' || jar.catalogStatus === 'stale-catalog',
+          save: !hasPlan
+            ? undefined
+            : next?.status === 'confirmed'
+              ? { status: next.status, cents: next.receipt.amountCents }
+              : next?.status === 'ready' || next?.status === 'review'
+                ? { status: next.status, cents: next.amountCents }
+                : undefined,
           weeklyCents: hasPlan ? jar.plan.weeklyCents : undefined,
           weekday: jar.plan.weekday,
         }

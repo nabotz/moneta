@@ -1,77 +1,133 @@
-import MaterialIcons from '@expo/vector-icons/MaterialIcons'
-import { Link } from 'expo-router'
-import { useContext, useState } from 'react'
+import { useStore } from '@nanostores/react'
+import { useRouter } from 'expo-router'
+import { useContext } from 'react'
 import { Image, Pressable, Text, useWindowDimensions, View } from 'react-native'
+import Animated, { useAnimatedStyle, type SharedValue } from 'react-native-reanimated'
+import { useCSSVariable } from 'uniwind'
 
 import { JarSummaryContext } from '@/features/jar-pulse/ui/jar-pulse-controller'
-import { formatCents, WEEKDAY_LABELS } from '@/features/jar/ui/jar-ui-format'
-import { useTheme } from '@/features/shell/data-access/use-theme'
+import { formatCents, WEEKDAY_SHORT_LABELS } from '@/features/jar/ui/jar-ui-format'
+import { balanceHidden, toggleBalance } from '@/features/shell/data-access/balance-privacy'
+import { ShellUiIcon, ShellUiIconButton } from '@/features/shell/ui/shell-ui-icon-button'
 import { ShellUiMoney } from '@/features/shell/ui/shell-ui-money'
+import { useSystemReduceMotion } from '@/features/shell/ui/shell-ui-motion'
 import { ellipsify } from '@/features/wallet/util/ellipsify'
 import { typography } from '@/theme/typography'
 
-export function ExploreJarSummary() {
+export function ExploreAccount({ onSearch, scroll }: { onSearch(): void; scroll: SharedValue<number> }) {
   const summary = useContext(JarSummaryContext)
-  const [hidden, setHidden] = useState(false)
-  const { foregroundColor } = useTheme()
+  const router = useRouter()
   const { width, fontScale } = useWindowDimensions()
-  if (!summary) return null
-  const { address, demo, loading, stale, totalCents, weeklyCents, weekday } = summary
-  const total = totalCents === null ? null : formatCents(totalCents)
-  const compact = (total?.length ?? 6) * 30 * fontScale > width - 48
+  const reduced = useSystemReduceMotion()
+  const header = useAnimatedStyle(() => ({ transform: [{ translateY: reduced ? 0 : -6 * scroll.value }] }))
+  const owner = useAnimatedStyle(() => ({ transform: [{ scale: reduced ? 1 : 1 - 0.12 * scroll.value }] }))
+  const length = Math.min(6, Math.max(3, Math.floor((width - 145) / fontScale / 22)))
   return (
-    <View className="mb-4 gap-1">
-      <View className="mb-1 flex-row items-center gap-3">
-        <Link href="/jar" asChild>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityHint="Open Jar"
-            className="min-h-12 flex-1 flex-row items-center gap-3"
-          >
-            <Image
-              accessible={false}
-              source={require('@/assets/images/icon.png')}
-              style={{ width: 42, height: 42, borderRadius: 21 }}
-            />
-            <View className="flex-1">
-              <Text className="text-moneta-secondary" style={typography.caption}>
-                {demo ? 'Demo wallet' : 'Mainnet wallet'}
-              </Text>
-              <Text className="text-foreground" style={typography.ticker}>
-                {ellipsify(address, 5)}
-              </Text>
-            </View>
-          </Pressable>
-        </Link>
+    <Animated.View style={[{ minHeight: 62 }, header]} className="ml-5 mr-4 flex-row items-center gap-1">
+      <Animated.View style={[{ flex: 1, transformOrigin: 'left center' }, owner]}>
         <Pressable
           accessibilityRole="button"
-          accessibilityLabel={hidden ? 'Show balance' : 'Hide balance'}
-          className="size-12 items-center justify-center rounded-full bg-moneta-panel active:bg-moneta-elevated"
-          onPress={() => setHidden(!hidden)}
+          accessibilityLabel={summary ? 'Open wallet' : 'Open Jar'}
+          className="min-h-11 flex-row items-center gap-3 rounded-xl active:bg-moneta-panel"
+          onPress={() => router.navigate(summary ? { pathname: '/jar', params: { panel: 'wallet' } } : '/jar')}
         >
-          <MaterialIcons name={hidden ? 'visibility-off' : 'visibility'} size={20} color={foregroundColor} />
+          <Image
+            accessible={false}
+            source={require('@/assets/images/icon.png')}
+            style={{ width: 42, height: 42, borderRadius: 21 }}
+          />
+          <View className="flex-1">
+            {summary ? (
+              <Text className="text-moneta-secondary" style={typography.caption}>
+                {summary.demo ? 'Demo wallet' : 'Mainnet wallet'}
+              </Text>
+            ) : null}
+            <Text
+              className="text-foreground"
+              style={summary ? [typography.ticker, { fontWeight: '500' }] : typography.bar}
+            >
+              {summary ? ellipsify(summary.address, length).replace('...', '…') : 'moneta'}
+            </Text>
+          </View>
         </Pressable>
-      </View>
-      <Link href="/jar" asChild>
-        <Pressable accessibilityRole="button" accessibilityHint="Open Jar" className="min-h-12 items-start">
-          <Text style={typography.label} className="text-moneta-secondary">
-            {demo ? 'Simulated Jar balance' : 'Jar balance'}
-            {stale ? ' (cached)' : ''}
-          </Text>
+      </Animated.View>
+      <ShellUiIconButton name="search" label="Search companies" onPress={onSearch} />
+    </Animated.View>
+  )
+}
+
+export function ExploreJarSummary() {
+  const summary = useContext(JarSummaryContext)
+  const hidden = useStore(balanceHidden)
+  const router = useRouter()
+  const { width, fontScale } = useWindowDimensions()
+  const color = useCSSVariable('--moneta-link') as string
+  if (!summary) return null
+  const { demo, loading, stale, totalCents, weeklyCents, weekday, save } = summary
+  const total = totalCents === null ? null : formatCents(totalCents)
+  const maxSize = (width - 136) / (fontScale * (hidden ? 6 : (total?.length ?? 6)) * 0.6)
+  const amountStyle = maxSize >= 48 ? typography.balance : maxSize >= 40 ? typography.hero : typography.quote
+  const openJar = () => router.navigate('/jar')
+  const day = WEEKDAY_SHORT_LABELS[weekday]
+  const hint =
+    save?.status === 'confirmed'
+      ? `Saved ${formatCents(save.cents)} this week`
+      : save?.status === 'review'
+        ? `Continue ${formatCents(save.cents)} save`
+        : save?.status === 'ready'
+          ? `Next save on ${day}, ${formatCents(save.cents)}`
+          : weeklyCents
+            ? `${formatCents(weeklyCents)} weekly on ${day}`
+            : null
+  return (
+    <View className="pt-1">
+      <Text style={typography.compact} className="text-moneta-secondary">
+        {demo ? 'Simulated Jar balance' : 'Jar balance'}
+        {stale ? ' (cached)' : ''}
+      </Text>
+      <View className="flex-row items-center gap-1">
+        <Pressable
+          accessibilityRole="button"
+          accessibilityHint="Open Jar"
+          className="min-h-11 shrink justify-center rounded-xl active:bg-moneta-panel"
+          onPress={openJar}
+        >
           {hidden || loading || total === null ? (
-            <Text className="text-foreground" style={typography.title}>
+            <Text className="text-foreground" style={hidden ? amountStyle : typography.strong}>
               {hidden ? '••••••' : loading ? 'Loading balance' : 'Balance unavailable'}
             </Text>
           ) : (
-            <ShellUiMoney value={total} style={compact ? typography.quote : typography.balance} />
+            <ShellUiMoney value={total} style={amountStyle} />
           )}
-          {weeklyCents && !hidden ? (
-            <Text className="mt-1 text-moneta-secondary" style={typography.label}>
-              {formatCents(weeklyCents)} weekly on {WEEKDAY_LABELS[weekday]}
-            </Text>
-          ) : null}
         </Pressable>
-      </Link>
+        <ShellUiIconButton
+          name={hidden ? 'conceal' : 'view'}
+          label={hidden ? 'Show balance' : 'Hide balance'}
+          variant="plain"
+          onPress={toggleBalance}
+        />
+        <View className="flex-1" />
+        <ShellUiIconButton
+          name="plus"
+          variant="filled"
+          label="Edit Jar plan"
+          onPress={() => router.navigate({ pathname: '/jar', params: { panel: 'plan' } })}
+        />
+      </View>
+      {hint && !hidden ? (
+        <Pressable
+          accessibilityRole="button"
+          className="min-h-11 max-w-full justify-center self-start"
+          onPress={openJar}
+        >
+          <View className="flex-row items-center gap-1.5 rounded-full bg-moneta-panel px-2.5 py-1.5">
+            <ShellUiIcon name="clock" size={14} color={color} />
+            <Text className="shrink text-foreground" style={[typography.tag, typography.amount]}>
+              {hint}
+            </Text>
+          </View>
+        </Pressable>
+      ) : null}
     </View>
   )
 }

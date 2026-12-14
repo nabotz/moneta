@@ -1,9 +1,15 @@
-import MaterialIcons from '@expo/vector-icons/MaterialIcons'
+import { useSafeAreaInsets } from 'react-native-safe-area-context'
+import Animated, { useAnimatedScrollHandler, useSharedValue } from 'react-native-reanimated'
+import { ShellUiBar, ShellUiIcon, ShellUiIconButton, ShellUiSection } from '@/features/shell/ui/shell-ui-icon-button'
+import { ShellUiSheet } from '@/features/shell/ui/shell-ui-sheet'
+import { usePressScale } from '@/features/shell/ui/shell-ui-action'
 import type { CatalogItem } from '@moneta/shared'
-import { useRouter } from 'expo-router'
-import { memo, useCallback, useDeferredValue, useMemo, useState } from 'react'
+import { useRouter, useFocusEffect } from 'expo-router'
+import { memo, useCallback, useDeferredValue, useMemo, useState, useRef } from 'react'
 import {
-  FlatList,
+  type FlatList,
+  BackHandler,
+  Keyboard,
   type ListRenderItem,
   Pressable,
   RefreshControl,
@@ -17,7 +23,7 @@ import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
 import { NETWORK_MESSAGE } from '@/features/api/util/present-error'
 import { responseIsStale, useExploreCatalog, useExploreRefresh } from '@/features/explore/data-access/use-explore'
-import { ExploreJarSummary } from '@/features/explore/ui/explore-jar-summary'
+import { ExploreAccount, ExploreJarSummary } from '@/features/explore/ui/explore-jar-summary'
 import { ExploreHomeHighlights } from '@/features/explore/ui/explore-home-highlights'
 import { ExploreUiNotice } from '@/features/explore/ui/explore-ui-atoms'
 import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
@@ -32,7 +38,7 @@ import { exploreHighlights } from '@/features/explore/util/explore-highlights'
 import { describeError, formatMoney, formatSignedWeekChange } from '@/features/explore/util/format'
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
-import { ShellUiSegmentedControl } from '@/features/shell/ui/shell-ui-segmented-control'
+
 import { typography } from '@/theme/typography'
 
 const keyExtractor = (item: CatalogItem) => item.id
@@ -41,15 +47,38 @@ export function ExploreFeatureEntry() {
   const router = useRouter()
   const { foregroundColor, mutedColor } = useTheme()
   const [filter, setFilter] = useState<ExploreFilter>('stocks')
+  const { top } = useSafeAreaInsets()
+  const { fontScale, width } = useWindowDimensions()
+  const [searching, setSearching] = useState(false)
+  const [choosing, setChoosing] = useState(false)
+  const list = useRef<FlatList<CatalogItem>>(null)
+  const scroll = useSharedValue(0)
+  const collapse = useAnimatedScrollHandler((event) => {
+    scroll.value = Math.min(1, Math.max(0, event.contentOffset.y / 56))
+  })
   const listFilter = useDeferredValue(filter)
   const [query, setQuery] = useState('')
+  const closeSearch = useCallback(() => {
+    Keyboard.dismiss()
+    setQuery('')
+    setSearching(false)
+    list.current?.scrollToOffset({ offset: 0, animated: false })
+    return true
+  }, [])
+  useFocusEffect(
+    useCallback(() => {
+      if (!searching) return
+      const sub = BackHandler.addEventListener('hardwareBackPress', closeSearch)
+      return () => sub.remove()
+    }, [searching, closeSearch]),
+  )
   const { data, dataUpdatedAt, error, isError, isPending, isRefetching, refetch } = useExploreCatalog()
   const refresh = useExploreRefresh()
   const items = data?.data
   const movers = useMemo(() => exploreHighlights(items ?? []), [items])
   const rows = useMemo(() => filterCatalog(items ?? [], { filter: listFilter, query }), [items, listFilter, query])
   const isFiltered = query.trim().length > 0
-  const showMovers = !isFiltered && movers.length > 0
+  const showMovers = !searching && movers.length > 0
   const failure = isError ? describeError(error) : undefined
   const offline = failure?.message === NETWORK_MESSAGE
   const cachedTone = offline ? foregroundColor : undefined
@@ -67,34 +96,8 @@ export function ExploreFeatureEntry() {
   )
 
   const header = (
-    <View className="pb-2 pt-3">
-      {!isFiltered ? <ExploreJarSummary /> : null}
-      <View className="min-h-12 flex-row items-center gap-2 rounded-full bg-moneta-panel pl-4">
-        <MaterialIcons accessible={false} color={mutedColor} name="search" size={20} />
-        <TextInput
-          accessibilityLabel="Search by name or ticker"
-          autoCapitalize="none"
-          autoCorrect={false}
-          className="min-h-12 flex-1 text-foreground"
-          onChangeText={setQuery}
-          placeholder="Search companies"
-          placeholderTextColor={mutedColor}
-          returnKeyType="search"
-          style={typography.body}
-          value={query}
-        />
-        {query.length ? (
-          <Pressable
-            accessibilityLabel="Clear search"
-            accessibilityRole="button"
-            className="size-12 items-center justify-center"
-            onPress={() => setQuery('')}
-          >
-            <MaterialIcons color={mutedColor} name="close" size={20} />
-          </Pressable>
-        ) : null}
-      </View>
-
+    <View>
+      {!searching ? <ExploreJarSummary /> : null}
       {failure ? (
         <View
           className="mt-3 flex-row flex-wrap items-center gap-3 rounded-xl bg-default px-3 py-2"
@@ -125,8 +128,16 @@ export function ExploreFeatureEntry() {
 
       {showMovers ? <ExploreHomeHighlights movers={movers} cachedTone={cachedTone} onOpenAsset={openAsset} /> : null}
 
-      <View className={showMovers ? 'mt-5' : 'mt-3'}>
-        <ShellUiSegmentedControl active={filter} onChange={setFilter} options={EXPLORE_FILTERS} />
+      <View className="mt-2">
+        <ShellUiSection
+          title={listFilter === 'stocks' ? 'Companies' : listFilter === 'etfs' ? 'Funds' : 'Commodities'}
+          action={EXPLORE_FILTERS.find((f) => f.id === filter)?.label}
+          onPress={() => {
+            Keyboard.dismiss()
+            setChoosing(true)
+          }}
+          dropdown
+        />
       </View>
       {isPending ? (
         <View className="mt-3">
@@ -134,8 +145,7 @@ export function ExploreFeatureEntry() {
         </View>
       ) : null}
       {data ? (
-        <View className="mt-3 gap-2">
-          <Attribution />
+        <View>
           {isMockApi ? (
             <Text className="text-muted" style={typography.caption}>
               Sample market data
@@ -146,24 +156,53 @@ export function ExploreFeatureEntry() {
               Showing the last saved prices. The market source did not answer just now.
             </Text>
           ) : null}
-          {rows.length > 0 ? (
-            <View className="flex-row flex-wrap items-center justify-between gap-2">
-              <Text accessibilityRole="header" className="text-foreground" style={typography.section}>
-                {listFilter === 'stocks' ? 'Companies' : listFilter === 'etfs' ? 'Funds' : 'Commodities'}
-              </Text>
-              <Text accessibilityLabel="7 day change" className="text-muted" style={typography.label}>
-                7D
-              </Text>
-            </View>
-          ) : null}
         </View>
       ) : null}
     </View>
   )
 
   return (
-    <View className="flex-1 bg-background">
-      <FlatList
+    <View className="flex-1 bg-background" style={{ paddingTop: top }}>
+      {searching ? (
+        <View>
+          <ShellUiBar title="Search" onBack={closeSearch} />
+          <View className="mx-5 min-h-12 flex-row items-center gap-2 rounded-full bg-moneta-panel pl-4">
+            <ShellUiIcon name="search" color={mutedColor} />
+            <TextInput
+              autoFocus
+              accessibilityLabel="Search by name or ticker"
+              autoCapitalize="none"
+              autoCorrect={false}
+              className="min-h-12 flex-1 text-foreground"
+              onChangeText={(v) => {
+                list.current?.scrollToOffset({ offset: 0, animated: false })
+                setQuery(v)
+              }}
+              placeholder={width / fontScale < 300 ? 'Search' : 'Search companies'}
+              placeholderTextColor={mutedColor}
+              returnKeyType="search"
+              style={typography.body}
+              value={query}
+            />
+            {query.length ? (
+              <ShellUiIconButton name="close" variant="plain" label="Clear search" onPress={() => setQuery('')} />
+            ) : null}
+          </View>
+        </View>
+      ) : (
+        <ExploreAccount
+          scroll={scroll}
+          onSearch={() => {
+            list.current?.scrollToOffset({ offset: 0, animated: false })
+            setSearching(true)
+          }}
+        />
+      )}
+      <Animated.FlatList
+        ref={list}
+        onScroll={collapse}
+        scrollEventThrottle={16}
+        ListFooterComponent={<Attribution />}
         ListHeaderComponent={header}
         ListEmptyComponent={
           data ? (
@@ -178,9 +217,9 @@ export function ExploreFeatureEntry() {
             </View>
           ) : undefined
         }
-        contentContainerClassName="px-5 pb-8"
+        contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: 4 }}
         data={rows}
-        className="flex-1"
+        style={{ flex: 1 }}
         initialNumToRender={12}
         keyExtractor={keyExtractor}
         keyboardShouldPersistTaps="handled"
@@ -195,6 +234,25 @@ export function ExploreFeatureEntry() {
         renderItem={renderItem}
         windowSize={7}
       />
+      <ShellUiSheet title="Choose a market" visible={choosing} onClose={() => setChoosing(false)}>
+        {EXPLORE_FILTERS.map((option) => (
+          <Pressable
+            key={option.id}
+            accessibilityRole="radio"
+            accessibilityState={{ checked: option.id === filter }}
+            onPress={() => {
+              setFilter(option.id)
+              setChoosing(false)
+            }}
+            className="min-h-14 flex-row items-center justify-between rounded-xl active:bg-moneta-elevated"
+          >
+            <Text style={typography.ticker} className="text-foreground">
+              {option.label}
+            </Text>
+            {option.id === filter ? <ShellUiIcon name="check" size={22} /> : null}
+          </Pressable>
+        ))}
+      </ShellUiSheet>
     </View>
   )
 }
@@ -209,6 +267,7 @@ const ExploreRow = memo(function ExploreRow({
   cachedTone?: string
 }) {
   const { width, fontScale } = useWindowDimensions()
+  const motion = usePressScale(0.92)
   const stack = width / fontScale < 300
   const { quote } = item
   const state = buyableState(item)
@@ -232,11 +291,15 @@ const ExploreRow = memo(function ExploreRow({
         .filter(Boolean)
         .join(', ')}
       accessibilityRole="button"
-      className="min-h-14 flex-row items-center gap-3 py-2 active:bg-moneta-panel"
+      className="min-h-14 flex-row items-center gap-3 py-1.5 active:bg-moneta-panel"
       style={{ borderRadius: 14 }}
+      onPressIn={motion.pressIn}
+      onPressOut={motion.pressOut}
       onPress={() => onOpen(item.id)}
     >
-      <ExploreUiCompanyMark logoPath={item.logoPath} symbol={item.symbol} />
+      <Animated.View style={motion.style}>
+        <ExploreUiCompanyMark logoPath={item.logoPath} symbol={item.symbol} size={29} tile={37} />
+      </Animated.View>
       <View className="flex-1">
         <View className={stack ? 'gap-1' : 'flex-row flex-wrap items-baseline justify-between gap-x-3'}>
           <View className={stack ? 'gap-0.5' : 'min-w-24 flex-1 gap-0.5'}>

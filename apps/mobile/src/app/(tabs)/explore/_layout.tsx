@@ -1,36 +1,16 @@
-import MaterialIcons from '@expo/vector-icons/MaterialIcons'
-import { Link, Stack } from 'expo-router'
-import { Pressable } from 'react-native'
-
+import { Stack } from 'expo-router'
+import { ShellUiScreen } from '@/features/shell/ui/shell-ui-motion'
 import { useTheme } from '@/features/shell/data-access/use-theme'
 
-/**
- * The Explore stack: the list plus one detail route. The native header keeps the platform back
- * affordance, and the title is set per-route so the hardware back gesture and the header agree.
- */
 export default function ExploreLayout() {
-  const { backgroundColor, navigationHeaderOptions, tintColor } = useTheme()
+  const { backgroundColor, navigationHeaderOptions } = useTheme()
 
   return (
-    <Stack screenOptions={{ ...navigationHeaderOptions, contentStyle: { backgroundColor } }}>
-      <Stack.Screen
-        name="index"
-        options={{
-          headerRight: () => (
-            <Link asChild href="/settings">
-              <Pressable
-                accessibilityLabel="Settings"
-                accessibilityRole="button"
-                className="size-12 items-center justify-center"
-              >
-                <MaterialIcons color={tintColor} name="settings" size={24} />
-              </Pressable>
-            </Link>
-          ),
-          headerTitle: 'Explore',
-          title: 'Explore',
-        }}
-      />
+    <Stack
+      screenLayout={({ children }) => <ShellUiScreen>{children}</ShellUiScreen>}
+      screenOptions={{ ...navigationHeaderOptions, animation: 'none', contentStyle: { backgroundColor } }}
+    >
+      <Stack.Screen name="index" options={{ headerShown: false, title: 'Explore' }} />
       <Stack.Screen
         name="[assetId]"
         options={{
