@@ -14,12 +14,14 @@ export function SettingsFeatureCluster() {
   const [selected, setSelected] = useState<SolanaClusterId>()
   const [drafts, setDrafts] = useState<Record<string, string>>({})
   const [status, setStatus] = useState<string>()
+  const mainnet = clusters.find((cluster) => cluster.id === 'solana:mainnet')
+  const clusterOptions = mainnet ? [mainnet, ...clusters.filter((cluster) => cluster !== mainnet)] : clusters
   const item = clusters.find((c) => c.id === selected)
   const url = item ? (drafts[item.id] ?? item.url) : ''
   return (
     <SettingsPage title="Cluster">
       <PreferenceHeading>Solana RPC</PreferenceHeading>
-      {clusters.map((c) => (
+      {clusterOptions.map((c) => (
         <PreferenceRow
           key={c.id}
           title={c.label}
@@ -27,6 +29,7 @@ export function SettingsFeatureCluster() {
           onPress={() => {
             setSelected(c.id)
             setStatus(undefined)
+            if (c.isEnabled) setCluster(c.id)
           }}
         />
       ))}
@@ -66,9 +69,6 @@ export function SettingsFeatureCluster() {
               }
             }}
           />
-          {item.isEnabled && item.id !== cluster.id ? (
-            <ShellUiAction label={'Use ' + item.label} primary={false} onPress={() => setCluster(item.id)} />
-          ) : null}
           <ShellUiAction
             label="Reset to default"
             primary={false}
