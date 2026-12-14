@@ -23,7 +23,8 @@ export function PreferenceSegments<T extends string>({
   useEffect(() => {
     position.set(reduced ? index : withTiming(index, { duration: 180, easing: ease }))
   }, [index, position, reduced])
-  const stack = width > 0 && (days ? width < 308 : width / fontScale < 174)
+  const wrapDays = days && width > 0 && width < 308
+  const stack = !days && width > 0 && width / fontScale < 174
   const pad = days ? 0 : 4
   const cell = (width - 2 * pad) / options.length
   const indicator = useAnimatedStyle(() => ({ transform: [{ translateX: position.value * cell }] }))
@@ -32,9 +33,15 @@ export function PreferenceSegments<T extends string>({
       accessibilityRole="radiogroup"
       onLayout={(e) => setWidth(e.nativeEvent.layout.width)}
       className={days ? '' : 'rounded-full bg-moneta-panel'}
-      style={{ padding: pad, flexDirection: stack ? 'column' : 'row', borderRadius: stack ? 22 : 32 }}
+      style={{
+        padding: pad,
+        flexDirection: stack ? 'column' : 'row',
+        flexWrap: wrapDays ? 'wrap' : 'nowrap',
+        gap: wrapDays ? 6 : 0,
+        borderRadius: stack ? 22 : 32,
+      }}
     >
-      {days && !stack
+      {days && !wrapDays
         ? options.map(({ id }, i) => (
             <View
               key={id}
@@ -43,7 +50,7 @@ export function PreferenceSegments<T extends string>({
             />
           ))
         : null}
-      {!stack && width > 0 ? (
+      {!stack && !wrapDays && width > 0 && index >= 0 ? (
         <Animated.View
           pointerEvents="none"
           className="absolute rounded-full bg-foreground"
@@ -56,20 +63,21 @@ export function PreferenceSegments<T extends string>({
           accessibilityRole="radio"
           accessibilityLabel={label}
           accessibilityState={{ checked: value === id }}
+          style={wrapDays ? { width: Math.max(44, (width - 18) / 4) } : undefined}
           onPress={() => {
             Keyboard.dismiss()
             onChange(id)
           }}
           className={
             'min-h-11 items-center justify-center rounded-full py-1 active:opacity-60 ' +
-            (stack ? (id === value ? 'bg-foreground' : 'bg-moneta-panel') : 'flex-1')
+            (stack || wrapDays ? (id === value ? 'bg-foreground' : 'bg-moneta-panel') : 'flex-1')
           }
         >
           <Text
             style={[typography.strong, { fontSize: 14 }]}
             className={value === id ? 'text-background' : 'text-moneta-secondary'}
           >
-            {days && !stack ? label[0] : label}
+            {days && !wrapDays ? label[0] : label}
           </Text>
         </Pressable>
       ))}
