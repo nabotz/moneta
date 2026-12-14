@@ -46,7 +46,7 @@ export default function ConnectWallet() {
           ) : (
             <WalletUiConnectButton connect={connect} handoff />
           )}
-          <WalletAction secondary label="Keep browsing" onPress={leave} />
+          <WalletAction secondary label="Skip" onPress={leave} />
         </>
       }
     >
