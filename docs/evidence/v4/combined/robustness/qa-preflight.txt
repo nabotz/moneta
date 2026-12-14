@@ -1,0 +1,12 @@
+Success
+  bash arg: -p
+  bash arg: app.moneta.own
+  bash arg: 1
+args: [-p, app.moneta.own, 1]
+ arg: "-p"
+ arg: "app.moneta.own"
+ arg: "1"
+data="app.moneta.own"
+Events injected: 1
+## Network stats: elapsed time=52ms (0ms mobile, 0ms wifi, 52ms not connected)
+ERROR: null root node returned by UiTestAutomationBridge.
