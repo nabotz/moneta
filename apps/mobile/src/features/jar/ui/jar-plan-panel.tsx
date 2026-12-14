@@ -1,5 +1,7 @@
-import { Link } from 'expo-router'
+import { useStore } from '@nanostores/react'
+import { balanceHidden } from '@/features/shell/data-access/balance-privacy'
 import { useState } from 'react'
+import { Link } from 'expo-router'
 import { Pressable, Text, View } from 'react-native'
 import { useCSSVariable } from 'uniwind'
 
@@ -38,6 +40,7 @@ export function JarPlanPanel({
   reminder,
   isSimulated,
   latestSkrBuy,
+  settledReceiptId,
   onEdit,
   onDraftChange,
   onCommit,
@@ -47,6 +50,7 @@ export function JarPlanPanel({
   onRequestReminderPermission,
 }: JarPlanPanelProps) {
   const [selectedId, setSelectedId] = useState<string>()
+  const hidden = useStore(balanceHidden)
   const lightness = useCSSVariable('--moneta-ring-lightness')
   if (draft) {
     return (
@@ -100,18 +104,21 @@ export function JarPlanPanel({
         rounded={rounded}
         selected={selected}
         onSelect={select}
-        total={total}
+        cents={holdings.totalCents}
+        receipt={settledReceiptId}
+        hidden={hidden}
+        empty={!hasPlan && heldCount === 0 && holdings.state === 'ready'}
       />
       <JarUiMixList
         arcs={arcs}
         selectedId={selected?.assetId}
         onSelect={select}
-        detail={hasPlan ? `${formatCents(plan.weeklyCents)} a week` : undefined}
         heading={hasPlan ? (preview ? 'Planned mix' : 'Your mix') : 'In your Jar'}
         message={holdings.message}
         onEdit={hasPlan ? onEdit : undefined}
         rows={rows}
         state={holdings.state}
+        hidden={hidden}
       />
       {mode === 'demo' && latestSkrBuy ? (
         <View className="gap-1">
@@ -173,7 +180,7 @@ export function JarPlanPanel({
             <Link href="/jar/recap" asChild>
               <Pressable className="min-h-11 min-w-11 justify-center active:opacity-60" accessibilityRole="link">
                 <Text className="text-moneta-secondary" style={typography.label}>
-                  Recap ?
+                  Recap
                 </Text>
               </Pressable>
             </Link>
