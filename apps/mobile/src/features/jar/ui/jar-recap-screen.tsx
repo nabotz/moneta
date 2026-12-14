@@ -1,15 +1,18 @@
 import { Stack, useFocusEffect, useRouter } from 'expo-router'
 import { useCallback, useState } from 'react'
-import { BackHandler, Text, View, useWindowDimensions } from 'react-native'
+import { BackHandler, Linking, Text, View, useWindowDimensions } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { Attribution } from '@/features/api/ui/attribution'
 import { useBuyLedger } from '@/features/buy/data-access/buy-receipts'
+import { buyExplorerLink } from '@/features/buy/ui/buy-ui'
 import { modeForCluster } from '@/features/buy/util/buy-values'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
 import { JarCompanyMark } from './jar-company-mark'
 import { Note, PreferenceFrame, PreferenceHeading, PreferencePress } from '@/features/settings/preferences'
 import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet'
 import { typography } from '@/theme/typography'
+import { localWeekKey } from '../util/jar-calendar'
+import { confirmedJarReceipts } from '../util/jar-receipts'
 import { useJar } from '../data-access/use-jar'
 import { formatCents, formatPercentChange } from './jar-ui-format'
 import { recapView } from './jar-ui-live-model'
@@ -47,6 +50,7 @@ export function JarRecapScreen() {
   const { receipts } = useBuyLedger(address, mode)
   const jar = useJar({ mode: mode ?? 'demo', walletAddress: address, receipts, observeOnly: true })
   const [receiptId, setReceiptId] = useState<string>()
+  const [linkFailed, setLinkFailed] = useState(false)
   const demoReceipts = jar.recap.receipts
   const assetById = new Map(jar.catalog.map((asset) => [asset.id, asset]))
   const model = recapView(
@@ -60,12 +64,21 @@ export function JarRecapScreen() {
       leveraged: !!item.leveraged,
     })),
   )
-  const latest = demoReceipts?.reduce<(typeof demoReceipts)[number] | undefined>(
+  const week = localWeekKey(new Date())
+  const targetIds = new Set(jar.plan.targets.map(({ assetId }) => assetId))
+  const weeklyReceipts =
+    demoReceipts ??
+    (mode === 'mainnet' && address
+      ? confirmedJarReceipts(receipts, { mode, walletAddress: address }).filter(
+          (receipt) => targetIds.has(receipt.assetId) && localWeekKey(new Date(receipt.confirmedAt)) === week,
+        )
+      : [])
+  const latest = weeklyReceipts.reduce<(typeof weeklyReceipts)[number] | undefined>(
     (current, receipt) =>
       !current || Date.parse(receipt.confirmedAt) > Date.parse(current.confirmedAt) ? receipt : current,
     undefined,
   )
-  const displayed = demoReceipts?.find((item) => item.intentId === receiptId)
+  const displayed = weeklyReceipts.find((item) => item.intentId === receiptId)
   useFocusEffect(
     useCallback(() => {
       if (!displayed) return
@@ -78,7 +91,7 @@ export function JarRecapScreen() {
   )
   const wide = width / fontScale >= 330
   const back = () => (displayed ? setReceiptId(undefined) : router.canGoBack() ? router.back() : router.replace('/jar'))
-  const title = displayed ? 'Demo receipt' : 'This week'
+  const title = displayed ? (displayed.mode === 'demo' ? 'Demo receipt' : 'Mainnet receipt') : 'This week'
   return (
     <View style={{ paddingTop: top }} className="flex-1 bg-background">
       <Stack.Screen options={{ headerShown: false, animation: 'none' }} />
@@ -90,7 +103,7 @@ export function JarRecapScreen() {
               {displayed.quantityUi} {assetById.get(displayed.assetId)?.symbol}
             </Text>
             <PaymentLine
-              label="Simulated payment"
+              label={displayed.mode === 'demo' ? 'Simulated payment' : 'Paid in USDC'}
               value={
                 displayed.skrPayment
                   ? displayed.skrPayment.amount + ' SKR'
@@ -100,8 +113,25 @@ export function JarRecapScreen() {
             {displayed.skrPayment ? (
               <PaymentLine label="USD equivalent" value={formatCents(displayed.spentCents)} />
             ) : null}
-            <PaymentLine label="Network" value="Demo" />
-            <Note>Approved with a wallet message. No funds moved.</Note>
+            <PaymentLine label="Network" value={displayed.mode === 'demo' ? 'Demo' : 'Mainnet'} />
+            {displayed.mode === 'demo' ? (
+              <Note>Approved with a wallet message. No funds moved.</Note>
+            ) : (
+              <>
+                <PreferencePress
+                  className="min-h-11 justify-center self-start active:opacity-60"
+                  onPress={() => {
+                    setLinkFailed(false)
+                    void Linking.openURL(buyExplorerLink(displayed.signature, false)).catch(() => setLinkFailed(true))
+                  }}
+                >
+                  <Text className="text-foreground" style={typography.strong}>
+                    View in Solana Explorer
+                  </Text>
+                </PreferencePress>
+                {linkFailed ? <Note>Solana Explorer could not open. Try again.</Note> : null}
+              </>
+            )}
           </>
         ) : !address ? (
           <Note>Connect a wallet to see your weekly recap.</Note>
@@ -188,7 +218,9 @@ export function JarRecapScreen() {
               <>
                 <PreferenceHeading>Last payment</PreferenceHeading>
                 <PaymentLine
-                  label={latest.skrPayment ? 'Paid in SKR' : 'Simulated payment'}
+                  label={
+                    latest.skrPayment ? 'Paid in SKR' : latest.mode === 'demo' ? 'Simulated payment' : 'Paid in USDC'
+                  }
                   value={latest.skrPayment ? latest.skrPayment.amount : formatCents(latest.spentCents) + ' USDC'}
                 />
                 {latest.skrPayment ? (
