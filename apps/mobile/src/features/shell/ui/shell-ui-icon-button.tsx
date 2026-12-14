@@ -71,7 +71,7 @@ export function ShellUiIconButton({
         className={
           filled
             ? 'size-11 items-center justify-center overflow-hidden rounded-full bg-foreground'
-            : 'size-9 items-center justify-center overflow-hidden rounded-full'
+            : 'size-10 items-center justify-center overflow-hidden rounded-full'
         }
       >
         {variant === 'tool' ? <ShellUiLighting /> : null}

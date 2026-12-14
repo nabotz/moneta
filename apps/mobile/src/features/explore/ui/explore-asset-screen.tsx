@@ -173,7 +173,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
         </View>
 
         <View className="gap-3">
-          <ShellUiSegmentedControl active={range} onChange={setRange} options={RANGES} />
+          <ShellUiSegmentedControl active={range} onChange={setRange} options={RANGES} pill />
           {detail.isPending ? <ShellUiListSkeleton label="Loading chart" /> : null}
           {detail.isError ? (
             <View className="gap-2">
