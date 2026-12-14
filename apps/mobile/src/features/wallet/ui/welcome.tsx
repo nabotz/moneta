@@ -19,9 +19,9 @@ export const companyMarks: Record<string, number> = {
 }
 
 function WelcomeOrbit() {
-  const { width } = useWindowDimensions()
+  const { width, fontScale } = useWindowDimensions()
   const { isLight } = useTheme()
-  const size = Math.min(width - 40, 336)
+  const size = Math.min(width - 40, 336 / Math.max(1, fontScale))
   const lines = isLight ? ['#deebeb', '#c1d9d9', '#a3c9ca'] : ['#151d1f', '#1e3639', '#214046']
   return (
     <View

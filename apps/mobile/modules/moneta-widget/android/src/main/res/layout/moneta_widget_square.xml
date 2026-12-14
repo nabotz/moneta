@@ -23,7 +23,7 @@
       android:orientation="vertical">
       <TextView
         android:id="@+id/moneta_amount"
-        style="@style/WidgetText.Amount"
+        style="@style/WidgetText.SquareAmount"
         android:importantForAccessibility="no"
         android:text="@string/moneta_widget_preview_amount" />
       <TextView

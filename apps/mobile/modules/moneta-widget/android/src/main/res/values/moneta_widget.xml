@@ -50,6 +50,12 @@
     <item name="android:fontFeatureSettings">tnum</item>
     <item name="android:maxLines">1</item>
   </style>
+  <!-- Keep the one-line figure inside the narrow launcher slot at large system font scales. -->
+  <style name="WidgetText.SquareAmount" parent="@style/WidgetText.Amount">
+    <item name="android:ellipsize">none</item>
+    <item name="android:autoSizeMaxTextSize">42dp</item>
+    <item name="android:textSize">42dp</item>
+  </style>
   <style name="WidgetText.Company">
     <item name="android:fontFamily">sans-serif-medium</item>
     <item name="android:autoSizeMaxTextSize">14sp</item>

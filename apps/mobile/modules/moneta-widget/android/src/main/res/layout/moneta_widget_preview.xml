@@ -14,7 +14,7 @@
       android:importantForAccessibility="no"
       android:text="@string/moneta_widget_preview_day" />
     <TextView
-      style="@style/WidgetText.Amount"
+      style="@style/WidgetText.SquareAmount"
       android:layout_height="0dp"
       android:layout_weight="1"
       android:importantForAccessibility="no"

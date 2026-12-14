@@ -1,5 +1,6 @@
 import { CameraView } from 'expo-camera'
-import { useRouter } from 'expo-router'
+import { useIsFocused, useRouter } from 'expo-router'
+import { StatusBar } from 'expo-status-bar'
 import type { RefObject, ReactNode } from 'react'
 import { Image, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native'
 import Animated, { useAnimatedStyle, useSharedValue, withSequence, withTiming } from 'react-native-reanimated'
@@ -47,6 +48,7 @@ export function ScanUiCamera({
   const flashStyle = useAnimatedStyle(() => ({ opacity: flash.value }))
   const { width, fontScale } = useWindowDimensions()
   const compact = width / fontScale < 300
+  const focused = useIsFocused()
   const denied = onSettings !== undefined
   const shutter = (
     <DiscoveryButton
@@ -68,6 +70,7 @@ export function ScanUiCamera({
   )
   return (
     <SafeAreaView edges={['top']} style={styles.screen}>
+      {focused && <StatusBar style="light" />}
       <View style={styles.viewfinder}>
         {open ? (
           <CameraView
