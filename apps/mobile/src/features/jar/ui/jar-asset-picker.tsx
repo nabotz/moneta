@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { Keyboard, Text, TextInput, useWindowDimensions, View } from 'react-native'
 import { useCSSVariable } from 'uniwind'
 import { Attribution } from '@/features/api/ui/attribution'
-import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
+import { JarCompanyMark } from './jar-company-mark'
 import { formatSignedWeekChange } from '@/features/explore/util/format'
 import {
   Note,
@@ -83,7 +83,7 @@ export function JarAssetPicker({
               >
                 <View className={stacked ? 'gap-1' : 'flex-row items-center gap-3'}>
                   <View className={'flex-row items-center gap-3 ' + (stacked ? '' : 'flex-1')}>
-                    <ExploreUiCompanyMark size={40} logoPath={item.logoPath} symbol={item.symbol} />
+                    <JarCompanyMark assetId={item.assetId} logoPath={item.logoPath} symbol={item.symbol} />
                     <View className="flex-1">
                       <Text className="text-foreground" style={typography.ticker}>
                         {item.name}

@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { Keyboard, Text, TextInput, useWindowDimensions, View } from 'react-native'
 import { useCSSVariable } from 'uniwind'
 import { Attribution } from '@/features/api/ui/attribution'
-import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
+import { JarCompanyMark } from './jar-company-mark'
 import { PriceMovesSettings } from '@/features/jar-pulse/ui/price-moves-settings'
 import { Note, PreferenceFrame, PreferenceModal, PreferenceTool } from '@/features/settings/preferences'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
@@ -180,7 +180,11 @@ export function JarPlanEditor({
                 <View className="py-2" key={target.assetId}>
                   <View className={stacked ? 'gap-2' : 'min-h-12 flex-row items-center gap-2'}>
                     <View className={'flex-row items-center gap-3 ' + (stacked ? '' : 'flex-1')}>
-                      <ExploreUiCompanyMark logoPath={asset?.logoPath} symbol={asset?.symbol ?? name} size={40} />
+                      <JarCompanyMark
+                        assetId={target.assetId}
+                        logoPath={asset?.logoPath}
+                        symbol={asset?.symbol ?? name}
+                      />
                       <View className="flex-1">
                         <Text className="text-foreground" style={typography.ticker}>
                           {name}

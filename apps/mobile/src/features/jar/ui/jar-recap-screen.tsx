@@ -6,7 +6,7 @@ import { Attribution } from '@/features/api/ui/attribution'
 import { useBuyLedger } from '@/features/buy/data-access/buy-receipts'
 import { modeForCluster } from '@/features/buy/util/buy-values'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
-import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
+import { JarCompanyMark } from './jar-company-mark'
 import { Note, PreferenceFrame, PreferenceHeading, PreferencePress } from '@/features/settings/preferences'
 import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet'
 import { typography } from '@/theme/typography'
@@ -140,7 +140,11 @@ export function JarRecapScreen() {
                 <View key={item.assetId} className="gap-1 py-2">
                   <View className={wide ? 'min-h-12 flex-row items-center gap-3' : 'gap-2'}>
                     <View className="flex-1 flex-row items-center gap-3">
-                      <ExploreUiCompanyMark symbol={item.symbol} logoPath={asset?.logoPath} size={40} />
+                      <JarCompanyMark
+                        assetId={asset?.id ?? item.assetId}
+                        symbol={item.symbol}
+                        logoPath={asset?.logoPath}
+                      />
                       <View className="flex-1">
                         <Text className="text-foreground" style={typography.ticker}>
                           {item.name}
