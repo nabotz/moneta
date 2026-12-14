@@ -6,7 +6,7 @@ Own what you see. Point the camera at something you use, see the listed companie
 
 <!-- Captured from the signed 1.0.0 release APK. Keep each image at the same fixed width. -->
 
-<img src="docs/assets/screenshots/explore.png" alt="Explore screen with tokenized companies" width="220"> <img src="docs/assets/screenshots/scan.png" alt="Scan result showing listed companies" width="220"> <img src="docs/assets/screenshots/jar.png" alt="Jar screen with a weekly saving plan" width="220"> <img src="docs/assets/screenshots/detail.png" alt="Company detail with seven-day token prices" width="220">
+<img src="docs/assets/screenshots/explore.png" alt="Explore screen with tokenized companies" width="220"> <img src="docs/assets/screenshots/scan.png" alt="Scan result showing listed companies" width="220"> <img src="docs/assets/screenshots/jar.png" alt="Jar ring with two simulated holdings" width="220"> <img src="docs/assets/screenshots/detail.png" alt="Company detail with seven-day token prices" width="220">
 
 ## Judge quickstart
 
