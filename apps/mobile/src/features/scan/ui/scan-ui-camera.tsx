@@ -1,4 +1,3 @@
-import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import { CameraView } from 'expo-camera'
 import { useRouter } from 'expo-router'
 import type { RefObject, ReactNode } from 'react'
@@ -63,9 +62,7 @@ export function ScanUiCamera({
       }}
     >
       <View style={styles.shutter}>
-        <View className="size-16 items-center justify-center rounded-full bg-white">
-          {!open && <MaterialIcons color="#0a0a0b" name="photo-camera" size={26} />}
-        </View>
+        <View style={styles.shutterCore} />
       </View>
     </DiscoveryButton>
   )
@@ -109,11 +106,9 @@ export function ScanUiCamera({
         )}
         <ScrollView contentContainerStyle={styles.controls}>
           <View className="flex-row items-center gap-2" style={{ minHeight: 65 }}>
-            <Image
-              accessible={false}
-              source={require('@/assets/images/icon.png')}
-              style={{ width: 32, height: 32, borderRadius: 11 }}
-            />
+            <View style={styles.brandMark}>
+              <Image accessible={false} source={require('@/assets/images/icon.png')} style={styles.brandImage} />
+            </View>
             <Text
               style={[
                 typography.title,
@@ -122,7 +117,9 @@ export function ScanUiCamera({
             >
               moneta
             </Text>
-            <DiscoveryTool name="settings" label="Settings" onPress={() => router.push('/settings')} />
+            <View style={styles.settingsButton}>
+              <DiscoveryTool name="settings" label="Settings" onPress={() => router.push('/settings')} />
+            </View>
           </View>
           {denied ? (
             <View className="flex-1 items-center justify-center gap-4 py-5">
@@ -154,6 +151,7 @@ export function ScanUiCamera({
                 <Text className="text-center text-white" style={[typography.section, styles.hint]}>
                   Point at something you use
                 </Text>
+                {privacy}
                 {!open && (
                   <Text className="text-center text-white" style={typography.caption}>
                     Sample preview by Pang Kakit, CC BY-SA 4.0
@@ -168,7 +166,6 @@ export function ScanUiCamera({
             </>
           )}
           <View style={compact ? styles.backdrop : undefined}>
-            <View style={{ minHeight: 76, justifyContent: 'center', marginVertical: 12 }}>{privacy}</View>
             {compact && !denied && shutter}
             <View className="flex-row items-center justify-around gap-3" style={{ marginTop: compact ? 16 : 0 }}>
               <View className="flex-1">
@@ -211,13 +208,24 @@ const styles = StyleSheet.create({
   hint: { textShadowColor: '#000', textShadowRadius: 5, textShadowOffset: { width: 0, height: 1 } },
   label: { ...typography.label, textAlign: 'center', color: 'white' },
   backdrop: { backgroundColor: 'rgba(8,8,10,.84)', marginHorizontal: -20, paddingHorizontal: 20, paddingVertical: 6 },
+  brandMark: { width: 32, height: 32, borderRadius: 11, overflow: 'hidden' },
+  brandImage: { width: 32, height: 32 },
+  settingsButton: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: '#252629',
+  },
+  shutterCore: { width: 64, height: 64, borderRadius: 32, backgroundColor: 'white' },
   shutter: {
     width: 80,
     height: 80,
     borderRadius: 40,
     borderWidth: 3,
     borderColor: 'white',
-    backgroundColor: '#08080a',
+    backgroundColor: 'transparent',
     alignItems: 'center',
     justifyContent: 'center',
   },

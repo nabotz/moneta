@@ -1,31 +1,30 @@
-import { Text, useWindowDimensions, View } from 'react-native'
-import { DiscoveryTool, DiscoveryButton } from '@/features/explore/ui/discovery-controls'
+import { Image, Text, View } from 'react-native'
+import { DiscoveryButton, DiscoveryTool } from '@/features/explore/ui/discovery-controls'
 import { typography } from '@/theme/typography'
+import { useRouter } from 'expo-router'
 
 export function ScanPhotoHeader({ title, retake }: { title: string; retake: () => void }) {
-  const { fontScale, width } = useWindowDimensions()
-  const stacked = width / fontScale < 310
-  const heading = (
-    <Text accessibilityRole="header" className="text-center text-foreground" style={typography.ticker}>
-      {title}
-    </Text>
-  )
+  const router = useRouter()
   return (
-    <View className="mb-3">
-      <View className="flex-row items-center justify-between" style={{ minHeight: 58, marginLeft: -4 }}>
-        <View className="items-start" style={{ minWidth: 64 }}>
-          <DiscoveryTool name="back" label="Back to camera" onPress={retake} />
-        </View>
-        {!stacked && heading}
-        <View className="items-end" style={{ minWidth: 60 }}>
-          <DiscoveryButton label="Retake" onPress={retake}>
-            <Text className="text-foreground" style={typography.label}>
-              Retake
-            </Text>
-          </DiscoveryButton>
-        </View>
-      </View>
-      {stacked && heading}
+    <View className="mb-3 flex-row items-center gap-2" style={{ minHeight: 58 }} accessibilityLabel={`${title} screen`}>
+      <Image
+        accessible={false}
+        source={require('@/assets/images/icon.png')}
+        style={{ width: 32, height: 32, borderRadius: 11 }}
+      />
+      <Text
+        accessibilityRole="header"
+        className="flex-1 text-foreground"
+        style={[typography.title, { letterSpacing: -0.65 }]}
+      >
+        moneta
+      </Text>
+      <DiscoveryButton label="Retake photo" onPress={retake}>
+        <Text className="text-foreground" style={typography.label}>
+          Retake
+        </Text>
+      </DiscoveryButton>
+      <DiscoveryTool name="settings" label="Settings" onPress={() => router.push('/settings')} />
     </View>
   )
 }

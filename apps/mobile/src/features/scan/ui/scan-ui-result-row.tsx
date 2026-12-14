@@ -39,7 +39,7 @@ export function ScanUiResultRow({
       accessibilityLabel={accessibilityLabel}
       accessibilityRole="button"
       onPressIn={mark.remember}
-      className="flex-row items-center gap-3 rounded-xl py-2 active:bg-default"
+      className="flex-row items-center gap-3 border-b border-border py-3 active:bg-default"
       style={{ minHeight: 56 }}
       onAccessibilityAction={(event) => {
         if (event.nativeEvent.actionName === 'review' && canReview) onBuyDemo?.(row.assetId)
