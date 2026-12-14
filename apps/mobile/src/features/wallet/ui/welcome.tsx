@@ -1,6 +1,6 @@
 import { Stack } from 'expo-router'
 import { type PropsWithChildren, type ReactNode } from 'react'
-import { Image, ScrollView, Text, useWindowDimensions, View } from 'react-native'
+import { Image, Pressable, ScrollView, Text, useWindowDimensions, View } from 'react-native'
 import Animated, { useReducedMotion } from 'react-native-reanimated'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import Svg, { Circle, Defs, RadialGradient, Stop } from 'react-native-svg'
@@ -75,7 +75,16 @@ export function Welcome({
   compact = false,
   children,
   footer,
-}: PropsWithChildren<{ title: string; body: string; note: string; compact?: boolean; footer: ReactNode }>) {
+  onSkip,
+}: PropsWithChildren<{
+  title: string
+  body: string
+  note: string
+  compact?: boolean
+  children?: ReactNode
+  footer: ReactNode
+  onSkip?: () => void
+}>) {
   const { top, bottom } = useSafeAreaInsets()
   const reduced = useReducedMotion()
   return (
@@ -83,15 +92,28 @@ export function Welcome({
       <Stack.Screen options={{ headerShown: false, animation: 'none' }} />
       <Animated.View className="flex-1" entering={reduced ? undefined : enterBody}>
         <ScrollView contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 18, paddingBottom: 18 }}>
-          <View className="flex-row items-center" style={{ gap: 7 }}>
-            <Image
-              accessible={false}
-              source={require('@/assets/images/icon.png')}
-              style={{ width: 30, height: 30, borderRadius: 15 }}
-            />
-            <Text className="text-foreground" style={[typography.section, { fontSize: 18, letterSpacing: -0.6 }]}>
-              moneta
-            </Text>
+          <View className="min-h-11 flex-row items-center justify-between" style={{ gap: 7 }}>
+            <View className="flex-row items-center" style={{ gap: 7 }}>
+              <Image
+                accessible={false}
+                source={require('@/assets/images/icon.png')}
+                style={{ width: 30, height: 30, borderRadius: 15 }}
+              />
+              <Text className="text-foreground" style={[typography.section, { fontSize: 18, letterSpacing: -0.6 }]}>
+                moneta
+              </Text>
+            </View>
+            {onSkip ? (
+              <Pressable
+                accessibilityRole="button"
+                className="min-h-11 min-w-11 items-end justify-center"
+                onPress={onSkip}
+              >
+                <Text className="text-moneta-secondary" style={typography.label}>
+                  Skip
+                </Text>
+              </Pressable>
+            ) : null}
           </View>
           <WelcomeOrbit compact={compact} />
           <Text
