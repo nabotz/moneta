@@ -9,13 +9,23 @@ import type { JarUiRecap as JarUiRecapModel } from './jar-ui-types'
  * "This week" is factual and sourced. When the source cannot cover every held
  * target, the aggregate change is withheld rather than understated.
  */
-export function JarUiRecap({ recap, showAggregate = true }: { recap: JarUiRecapModel; showAggregate?: boolean }) {
+export function JarUiRecap({
+  recap,
+  showAggregate = true,
+  showHeading = true,
+}: {
+  recap: JarUiRecapModel
+  showAggregate?: boolean
+  showHeading?: boolean
+}) {
   if (recap.state === 'loading') {
     return (
       <View className="gap-2">
-        <Text className="text-muted" style={typography.label}>
-          This week
-        </Text>
+        {showHeading ? (
+          <Text className="text-muted" style={typography.label}>
+            This week
+          </Text>
+        ) : null}
         <Text className="text-muted" style={typography.caption} accessibilityLiveRegion="polite">
           Reading this week so far.
         </Text>
@@ -26,9 +36,11 @@ export function JarUiRecap({ recap, showAggregate = true }: { recap: JarUiRecapM
   if (recap.state === 'error' || recap.state === 'unavailable') {
     return (
       <View className="gap-2">
-        <Text className="text-muted" style={typography.label}>
-          This week
-        </Text>
+        {showHeading ? (
+          <Text className="text-muted" style={typography.label}>
+            This week
+          </Text>
+        ) : null}
         <Text className="text-foreground" style={typography.body}>
           {recap.message ?? 'This week could not be read right now.'}
         </Text>
@@ -41,9 +53,11 @@ export function JarUiRecap({ recap, showAggregate = true }: { recap: JarUiRecapM
   return (
     <View className="gap-4">
       <View className="flex-row items-baseline justify-between gap-3">
-        <Text className="text-muted" style={typography.label}>
-          This week
-        </Text>
+        {showHeading ? (
+          <Text className="text-muted" style={typography.label}>
+            This week
+          </Text>
+        ) : null}
         {showAggregate && recap.weekChangePct !== null ? (
           <Text
             className={recap.weekChangePct >= 0 ? 'text-moneta-up' : 'text-moneta-down'}

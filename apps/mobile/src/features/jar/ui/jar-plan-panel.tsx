@@ -1,5 +1,6 @@
+import { Link } from 'expo-router'
 import { useState } from 'react'
-import { Text, View } from 'react-native'
+import { Pressable, Text, View } from 'react-native'
 import { useCSSVariable } from 'uniwind'
 
 import { Attribution } from '@/features/api/ui/attribution'
@@ -163,7 +164,23 @@ export function JarPlanPanel({
         />
       ) : null}
 
-      {hasPlan ? <JarUiRecap recap={recap} /> : null}
+      {hasPlan ? (
+        <View>
+          <View className="min-h-11 flex-row items-center justify-between gap-2">
+            <Text className="text-foreground" style={typography.section}>
+              This week
+            </Text>
+            <Link href="/jar/recap" asChild>
+              <Pressable className="min-h-11 min-w-11 justify-center active:opacity-60" accessibilityRole="link">
+                <Text className="text-moneta-secondary" style={typography.label}>
+                  Recap ?
+                </Text>
+              </Pressable>
+            </Link>
+          </View>
+          <JarUiRecap recap={recap} showHeading={false} />
+        </View>
+      ) : null}
 
       {heldCount === 0 && hasPlan ? (
         <Text className="text-muted" style={typography.caption}>
