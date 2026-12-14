@@ -88,15 +88,6 @@ export function BuyWarning({ children }: PropsWithChildren) {
   )
 }
 
-export function formatQuantity(quantity: string) {
-  const [whole, fraction] = quantity.split('.')
-  if (!fraction) return whole
-  const firstNonZero = fraction.search(/[1-9]/)
-  const places = whole === '0' ? Math.max(8, firstNonZero + 3) : 8
-  const shown = fraction.slice(0, places).replace(/0+$/, '')
-  return shown ? `${whole}.${shown}` : whole
-}
-
 export function formatUsd(price: number) {
   return Number.isFinite(price)
     ? '$' +

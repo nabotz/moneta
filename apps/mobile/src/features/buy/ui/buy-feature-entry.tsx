@@ -13,13 +13,13 @@ import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-bu
 import { typography } from '@/theme/typography'
 import { BUY_SLIPPAGE_BPS, HIGH_PRICE_IMPACT } from '../data-access/jupiter-build'
 import { useBuyFlow } from '../data-access/use-buy-flow'
-import { dollarsToCents, formatCents, type parseBuyRoute } from '../util/buy-values'
+import { dollarsToCents, formatCents, formatQuantity, type parseBuyRoute } from '../util/buy-values'
 import { Receipt } from './receipt'
 import { BuySuccess } from './buy-success'
 import { ApprovalReturn } from './approval-return'
 import { BuyDemoPayment } from './buy-demo-payment'
 import { BuyQuoteRetry } from './buy-quote-retry'
-import { BuyButton, BuyRow, BuyWarning, buyExplorerLink, formatQuantity, formatUsd } from './buy-ui'
+import { BuyButton, BuyRow, BuyWarning, buyExplorerLink, formatUsd } from './buy-ui'
 
 type Route = NonNullable<ReturnType<typeof parseBuyRoute>>
 

@@ -28,6 +28,7 @@ import {
   centsToUsdcUnits,
   demoQuantityUi,
   dollarsToCents,
+  formatQuantity,
   parseBuyRoute,
   readMintAmounts,
   requireCatalogBuy,
@@ -49,6 +50,14 @@ const now = Date.parse('2026-12-08T18:00:00Z')
 const taker = address('9xQeWvG816bUx9EPjHmaT23yvVM2ZWmRJ3xFMJ7em1kL')
 const jupiter = 'JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4'
 const request = { taker, outputMint: address(apple.solana!.mint), cents: 100, outputProgram: TOKEN_2022_PROGRAM }
+
+it('caps confirmation precision without describing a small nonzero holding as zero', () => {
+  expect(formatQuantity('0.015107478921', 8)).toBe('0.01510747')
+  expect(formatQuantity('1.230000000000', 8)).toBe('1.23')
+  expect(formatQuantity('0.000000001234', 8)).toBe('<0.00000001')
+  expect(formatQuantity('0.000000001234')).toBe('0.00000000123')
+  expect(formatQuantity('0.000000000000', 8)).toBe('0')
+})
 
 async function build() {
   const encoder = getAddressEncoder()

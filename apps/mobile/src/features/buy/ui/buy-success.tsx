@@ -22,6 +22,7 @@ import { ease, WalletAction } from '@/features/wallet/ui/wallet-action'
 import { companyMarks } from '@/features/wallet/ui/welcome'
 import { typography } from '@/theme/typography'
 import { useBuyReceipts, type BuyReceipt } from '../data-access/buy-receipts'
+import { formatQuantity } from '../util/buy-values'
 import { ApprovalFrame } from './approval-return'
 import { formatUsd } from './buy-ui'
 
@@ -181,7 +182,7 @@ export function BuySuccess({
             { marginTop: 32, marginBottom: 4, fontSize: 27, letterSpacing: -0.85 },
           ]}
         >
-          {receipt.quantityUi}
+          {formatQuantity(receipt.quantityUi, 8)}
         </Text>
         <Text className="text-center text-foreground" style={[typography.ticker, { fontSize: 14 }]}>
           {demo ? 'Simulated ' : ''}

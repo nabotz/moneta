@@ -2,6 +2,16 @@ import type { CatalogItem, SolanaListing } from '@moneta/shared'
 
 export type BuyMode = 'mainnet' | 'demo'
 
+export function formatQuantity(quantity: string, maxFractionDigits?: number) {
+  const [whole, fraction] = quantity.split('.')
+  if (!fraction) return whole
+  const firstNonZero = whole === '0' ? fraction.search(/[1-9]/) : -1
+  const places = maxFractionDigits ?? Math.max(8, firstNonZero + 3)
+  if (maxFractionDigits !== undefined && firstNonZero >= places) return `<0.${'0'.repeat(places - 1)}1`
+  const shown = fraction.slice(0, places).replace(/0+$/, '')
+  return shown ? `${whole}.${shown}` : whole
+}
+
 export const BUY_CLUSTERS = { mainnet: 'solana:mainnet', demo: 'solana:devnet' } as const
 export const USDC_MINT = 'EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v'
 export const TOKEN_PROGRAM = 'TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA'
