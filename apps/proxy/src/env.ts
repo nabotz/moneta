@@ -8,7 +8,7 @@
 
 /** The slice of a Workers KV namespace we use (lets tests pass a plain in-memory object). */
 export interface KvLike {
-  get(key: string): Promise<string | null>;
+  get(key: string, options?: { cacheTtl?: number }): Promise<string | null>;
   put(key: string, value: string, options?: { expirationTtl?: number }): Promise<void>;
 }
 

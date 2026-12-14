@@ -16,12 +16,16 @@ import { createMockFetch } from './mock-fetch';
 class FakeKv implements KvLike {
   readonly store = new Map<string, string>();
   writes = 0;
+  reads = 0;
+  cacheTtls: Array<number | undefined> = [];
 
-  async get(key: string): Promise<string | null> {
+  async get(key: string, options?: { cacheTtl?: number }): Promise<string | null> {
+    this.reads += 1;
+    this.cacheTtls.push(options?.cacheTtl);
     return this.store.get(key) ?? null;
   }
 
-  async put(key: string, value: string): Promise<void> {
+  async put(key: string, value: string, _options?: { expirationTtl?: number }): Promise<void> {
     this.writes += 1;
     this.store.set(key, value);
   }
@@ -100,6 +104,12 @@ describe('RateLimiter', () => {
     // 10:30 → the hour window ends at 11:00 = 1800 s.
     expect(decision.resetSeconds).toBe(1800);
   });
+
+  it('uses the edge cache TTL for counter reads', async () => {
+    const kv = new FakeKv();
+    await new RateLimiter(kv).check('standard', { installId: 'cached-install' });
+    expect(kv.cacheTtls).toEqual([60]);
+  });
 });
 
 describe('rate limit through the app', () => {
@@ -122,7 +132,7 @@ describe('rate limit through the app', () => {
     const windowStart = Math.floor(now / 1000 / 3600) * 3600;
     await kv.put(`rl:standard:${windowStart}:ip:198.51.100.9`, String(LIMITS.standard.limit));
 
-    const response = await app.request('https://x.test/health', { headers: { 'CF-Connecting-IP': '198.51.100.9' } }, {});
+    const response = await app.request('https://x.test/catalog', { headers: { 'CF-Connecting-IP': '198.51.100.9' } }, {});
     expect(response.status).toBe(429);
     const body = (await response.json()) as { error: { code: string; retryable: boolean } };
     expect(body.error).toMatchObject({ code: 'rate_limited', retryable: true });
@@ -134,13 +144,69 @@ describe('rate limit through the app', () => {
     const env: Env = { COINGECKO_API_KEY: 'test-key', RATE_LIMIT: kv };
     const app = createApp({ fetchImpl: createMockFetch().fetch, cache: new MemoryCache(), env });
     const response = await app.request(
-      'https://x.test/health',
+      'https://x.test/catalog',
       { headers: { [INSTALL_ID_HEADER]: 'install-x', 'CF-Connecting-IP': '198.51.100.10' } },
       {},
     );
     expect(response.status).toBe(200);
     expect(response.headers.get('x-ratelimit-remaining')).toBe(String(LIMITS.standard.limit - 1));
     expect(kv.writes).toBe(1);
+  });
+
+  it('returns before a slow KV write and keeps the write in waitUntil', async () => {
+    class SlowPutKv extends FakeKv {
+      started = false;
+      private releasePut?: () => void;
+
+      override async put(key: string, value: string, options?: { expirationTtl?: number }): Promise<void> {
+        this.started = true;
+        await new Promise<void>((resolve) => {
+          this.releasePut = resolve;
+        });
+        await super.put(key, value, options);
+      }
+
+      release(): void {
+        this.releasePut?.();
+      }
+    }
+
+    const kv = new SlowPutKv();
+    const pending: Promise<void>[] = [];
+    const app = createApp({
+      fetchImpl: createMockFetch().fetch,
+      cache: new MemoryCache(),
+      env: { COINGECKO_API_KEY: 'test-key', RATE_LIMIT: kv },
+    });
+    const executionCtx = {
+      waitUntil: (promise: Promise<void>) => {
+        pending.push(promise);
+      },
+    } as unknown as ExecutionContext;
+    const response = await app.request(
+      'https://x.test/catalog',
+      { headers: { [INSTALL_ID_HEADER]: 'slow-install' } },
+      {},
+      executionCtx,
+    );
+    expect(response.status).toBe(200);
+    expect(kv.started).toBe(true);
+    expect(pending).toHaveLength(1);
+    kv.release();
+    await Promise.all(pending);
+  });
+
+  it('skips the limiter for health, logos and Android association metadata', async () => {
+    const kv = new FakeKv();
+    const fingerprint = Array(32).fill('A1').join(':');
+    const app = createApp({
+      env: { ENVIRONMENT: 'production', RATE_LIMIT: kv, ANDROID_RELEASE_CERT_SHA256: fingerprint },
+      fetchImpl: async () => new Response(new Uint8Array([1]), { headers: { 'content-type': 'image/png' } }),
+    });
+    expect((await app.request('https://x.test/health')).status).toBe(200);
+    expect((await app.request('https://x.test/logos/1/small/a.png')).status).toBe(200);
+    expect((await app.request('https://x.test/.well-known/assetlinks.json')).status).toBe(200);
+    expect(kv.reads).toBe(0);
   });
 
   it('gives scans their own 30/day budget', async () => {

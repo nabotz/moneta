@@ -30,6 +30,10 @@ import { DeadlineExceeded, SCAN_TIMEOUT_MS, beforeDeadline } from './scan/deadli
 
 const ANDROID_CERT_SHA256 = /^(?:[0-9A-F]{2}:){31}[0-9A-F]{2}$/;
 
+function isRateLimitExcludedPath(path: string): boolean {
+  return path === '/health' || path === '/.well-known/assetlinks.json' || path.startsWith('/logos/');
+}
+
 export interface AppOptions extends ServiceOptions {
   /** Disable for unit tests that should not exercise limits. */
   rateLimit?: boolean;
@@ -105,13 +109,25 @@ export function createApp(options: AppOptions = {}) {
   });
 
   app.use('*', async (c, next) => {
-    if (options.rateLimit === false) return next();
+    if (options.rateLimit === false || isRateLimitExcludedPath(c.req.path)) return next();
     const { limiter, envForScan: env } = c.var.services;
-    if (env.ENVIRONMENT === 'production' && !env.RATE_LIMIT && c.req.path !== '/health') {
+    if (env.ENVIRONMENT === 'production' && !env.RATE_LIMIT) {
       return errorResponse(c, 503, 'internal', 'The proxy rate limiter is unavailable. Please try again later.', true);
     }
     const bucket = c.req.method === 'POST' && c.req.path === '/scan' ? 'scan' : 'standard';
-    const decision = await limiter.check(bucket, subjectFromHeaders(c.req.raw.headers, INSTALL_ID_HEADER));
+    const scheduleWrite = (promise: Promise<void>) => {
+      try {
+        c.executionCtx.waitUntil(promise);
+      } catch {
+        // Hono's test adapter has no execution context; the promise is already self-contained.
+        void promise;
+      }
+    };
+    const decision = await limiter.check(
+      bucket,
+      subjectFromHeaders(c.req.raw.headers, INSTALL_ID_HEADER),
+      scheduleWrite,
+    );
     if (!decision.allowed) {
       return errorResponse(
         c,

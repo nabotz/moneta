@@ -25,6 +25,9 @@ export const LIMITS: Record<LimitBucket, WindowSpec> = {
   standard: { limit: 300, windowSeconds: 60 * 60 },
 };
 
+/** Keep hot counter reads at the edge without changing the fixed-window decision. */
+export const RATE_LIMIT_CACHE_TTL_SECONDS = 60;
+
 /** Request bodies are small (a ≤1024 px JPEG); anything bigger is not our client. */
 export const MAX_BODY_BYTES = 1_500_000;
 
@@ -59,8 +62,17 @@ export class RateLimiter {
     return `rl:${bucket}:${start}:${subject}`;
   }
 
-  /** Check every applicable quota before incrementing the counters. */
-  async check(bucket: LimitBucket, subject: LimitSubject): Promise<LimitDecision> {
+  /**
+   * Check every applicable quota before incrementing the counters.
+   *
+   * When `waitUntil` is supplied, the decision is returned after the reads and each counter write
+   * is handed to the Worker runtime instead of delaying the response.
+   */
+  async check(
+    bucket: LimitBucket,
+    subject: LimitSubject,
+    waitUntil?: (promise: Promise<void>) => void,
+  ): Promise<LimitDecision> {
     const spec = LIMITS[bucket];
     const now = this.now();
     const start = windowStart(now, spec.windowSeconds);
@@ -80,7 +92,7 @@ export class RateLimiter {
       subjects.map(async ({ kind, value }) => {
         const key = this.key(bucket, `${kind}:${value}`, start);
         try {
-          const current = Number((await kv.get(key)) ?? '0');
+          const current = Number((await kv.get(key, { cacheTtl: RATE_LIMIT_CACHE_TTL_SECONDS })) ?? '0');
           return { kind, key, used: Number.isFinite(current) ? current : 0 };
         } catch (error) {
           console.warn('rate-limit: KV read failed', error instanceof Error ? error.message : error);
@@ -96,13 +108,17 @@ export class RateLimiter {
     const remaining = await Promise.all(
       counters.map(async ({ key, used }) => {
         if (used === undefined) return spec.limit;
-        try {
-          await kv.put(key, String(used + 1), { expirationTtl: spec.windowSeconds + 60 });
-          return spec.limit - used - 1;
-        } catch (error) {
+        let failed = false;
+        const write = kv.put(key, String(used + 1), { expirationTtl: spec.windowSeconds + 60 }).catch((error) => {
+          failed = true;
           console.warn('rate-limit: KV write failed', error instanceof Error ? error.message : error);
-          return spec.limit;
+        });
+        if (waitUntil) {
+          waitUntil(write);
+          return spec.limit - used - 1;
         }
+        await write;
+        return failed ? spec.limit : spec.limit - used - 1;
       }),
     );
     return { allowed: true, remaining: Math.min(...remaining), resetSeconds };

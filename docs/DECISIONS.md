@@ -147,4 +147,5 @@
 | 14 Dec | Preserve Explore as the origin when the Jar editor or weekly-save review is opened from Explore; cancel, close or save returns to Explore, while Jar-origin flows remain in Jar. | owner approved batch, relayed by Claude, coordinator |
 | 14 Dec | Explore search indexes normalized catalog fields per snapshot, debounces text by 150 ms, caps results at 100 and retains the existing Explore screen and mover queries under the search route. | owner approved batch, relayed by Claude, coordinator |
 | 14 Dec | Memoize Jar arcs, mix rows and Explore mover cards, downsample small company marks on image load, and pause screen-owned Jar clocks while blurred; retain the root clock required by widget and alert publishing. | owner approved batch, relayed by Claude, coordinator |
+| 14 Dec | Keep Worker rate-limit reads edge-cached for 60 seconds, schedule counter writes with `ExecutionContext.waitUntil`, and exclude health, logo and Android association metadata routes from the limiter to remove remote KV latency from hot paths. | Claude, coordinator |
 
