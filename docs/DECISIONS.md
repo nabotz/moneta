@@ -140,4 +140,5 @@
 | 14 Dec | Use full-screen views for editing the Jar plan and picking an asset. Apply preference changes on explicit save. Use confirmed receipt amounts in the recap, and keep Android’s native notification presentation. | Codex, lane D |
 | 14 Dec | In the 2×2 widget, show the completed weekly save’s confirmed amount, company and next scheduled day. The completed widget opens Jar and does not offer another buy. | Claude, coordinator, at combined v4 checkpoint review |
 | 14 Dec | Use charcoal (`#2b2b30`) for the launcher widget surface in every size, state and picker preview to match the v4 app. Keep the gold Save now action. | decided by owner, relayed by Claude |
+| 14 Dec | Keep Android's normal activity recreation on font-scale changes. Present the full-screen Jar plan editor and company picker in the activity instead of separate dialog windows. | Claude, coordinator, and Codex |
 

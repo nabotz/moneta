@@ -1,7 +1,7 @@
 import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import { Stack, useRouter } from 'expo-router'
 import type { ComponentProps, ReactNode } from 'react'
-import { Modal, Pressable, ScrollView, Text, View } from 'react-native'
+import { Pressable, ScrollView, Text, View } from 'react-native'
 import Animated, {
   Easing,
   FadeInRight,
@@ -155,16 +155,5 @@ export function PreferenceRow({
           <MaterialIcons accessible={false} color={color} name={checked ? 'check' : 'chevron-right'} size={20} />
         ))}
     </PreferencePress>
-  )
-}
-
-export function PreferenceModal({ children, onBack }: { children: ReactNode; onBack(): void }) {
-  const { top, bottom } = useSafeAreaInsets()
-  return (
-    <Modal statusBarTranslucent navigationBarTranslucent onRequestClose={onBack}>
-      <View className="flex-1 bg-background" style={{ paddingTop: top, paddingBottom: bottom }}>
-        {children}
-      </View>
-    </Modal>
   )
 }

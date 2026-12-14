@@ -134,17 +134,9 @@ export type JarUiReminder = {
 }
 
 export type JarPlanPanelProps = {
-  commitError?: boolean
-  initialStep?: 'mix' | 'schedule' | 'alerts'
   mode?: import('@moneta/shared').JarPulseMode
   plan: JarUiPlan
-  /** Non-null while the target editor is open with uncommitted changes. */
-  draft: JarUiPlan | null
-  /** Why the editor is open. A basket proposal comes from the Explore route. */
-  draftSource?: 'editor' | 'basket'
   catalog: JarUiAssetOption[]
-  catalogState?: JarUiDataState
-  catalogMessage?: string
   holdings: JarUiHoldings
   recap: JarUiRecap
   nextSave: JarUiNextSave
@@ -154,9 +146,6 @@ export type JarPlanPanelProps = {
   settledReceiptId?: string
   latestSkrBuy?: { asset: string; amount: string }
   onEdit(): void
-  onDraftChange(next: JarUiPlan): void
-  onCommit(next: JarUiPlan): void
-  onCancelEdit(): void
   onReviewBuy(next: JarUiNextSave): void
   onRetry(): void
   onRequestReminderPermission?(): void

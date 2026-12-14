@@ -1,6 +1,6 @@
-import { useLocalSearchParams, useRouter } from 'expo-router'
+import { useIsFocused, useLocalSearchParams, useNavigation, useRouter } from 'expo-router'
 import { Button } from 'heroui-native/button'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type PropsWithChildren } from 'react'
 import { Text, View } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
 import { useCSSVariable } from 'uniwind'
@@ -20,6 +20,7 @@ import { typography } from '@/theme/typography'
 import { jarReminderManager } from '../data-access/expo-jar-reminders'
 import { useJar } from '../data-access/use-jar'
 import type { JarMode, JarPlan } from '../util/jar-plan'
+import { JarPlanEditor } from './jar-plan-editor'
 import { JarPlanPanel } from './jar-plan-panel'
 import { JarUiHeader } from './jar-ui-header'
 import { holdingsView, nextSaveView, recapView } from './jar-ui-live-model'
@@ -40,27 +41,37 @@ export function JarFeatureEntry() {
 
   return (
     <SafeAreaView edges={['top']} style={{ flex: 1, backgroundColor }}>
-      <ShellUiPage contentContainerClassName="px-5 py-3" contentClassName="gap-4" keyboardShouldPersistTaps="handled">
-        <JarUiHeader showBalanceControl={Boolean(activeWallet)} />
-        {account && mode ? (
-          <ConnectedJar key={mode + ':' + account.address} mode={mode} walletAddress={account.address} />
-        ) : account ? (
-          <Text className="text-muted" style={typography.body}>
-            Choose Mainnet or Demo in Settings to use your Jar.
-          </Text>
-        ) : (
-          <View className="gap-2">
+      {account && mode ? (
+        <ConnectedJar key={mode + ':' + account.address} mode={mode} walletAddress={account.address} />
+      ) : (
+        <JarPage>
+          {account ? (
             <Text className="text-muted" style={typography.body}>
-              Connect a wallet to set up a weekly saving plan and see your holdings.
+              Choose Mainnet or Demo in Settings to use your Jar.
             </Text>
-            <WalletUiConnectButton connect={connect} size="lg">
-              Connect wallet
-            </WalletUiConnectButton>
-            <Attribution />
-          </View>
-        )}
-      </ShellUiPage>
+          ) : (
+            <View className="gap-2">
+              <Text className="text-muted" style={typography.body}>
+                Connect a wallet to set up a weekly saving plan and see your holdings.
+              </Text>
+              <WalletUiConnectButton connect={connect} size="lg">
+                Connect wallet
+              </WalletUiConnectButton>
+              <Attribution />
+            </View>
+          )}
+        </JarPage>
+      )}
     </SafeAreaView>
+  )
+}
+
+function JarPage({ children, connected = false }: PropsWithChildren<{ connected?: boolean }>) {
+  return (
+    <ShellUiPage contentContainerClassName="px-5 py-3" contentClassName="gap-4" keyboardShouldPersistTaps="handled">
+      <JarUiHeader showBalanceControl={connected} />
+      {children}
+    </ShellUiPage>
   )
 }
 
@@ -70,6 +81,8 @@ type JarDraft = { plan: JarPlan; initialStep?: 'mix' | 'schedule' | 'alerts' } &
 
 function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: string }) {
   const router = useRouter()
+  const navigation = useNavigation()
+  const focused = useIsFocused()
   const { targets, addAsset, reviewSave, editPlan } = useLocalSearchParams<{
     targets?: string | string[]
     addAsset?: string | string[]
@@ -116,20 +129,20 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
   )
   const catalogState =
     jar.catalogStatus === 'stale-catalog' ? 'stale' : jar.catalogStatus === 'sample-data' ? 'ready' : jar.catalogStatus
-  const holdings = holdingsView(jar.demoPortfolio ?? jar.valuation)
-  const lastBuy = jar.latestDemoReceipt
-  const latestSkrBuy = lastBuy?.skrPayment
-    ? {
-        amount: lastBuy.skrPayment.amount,
-        asset: catalog.find(({ assetId }) => assetId === lastBuy.assetId)?.name ?? lastBuy.assetId,
-      }
-    : undefined
   const initialStep = editPlan === 'mix' || editPlan === 'schedule' || editPlan === 'alerts' ? editPlan : undefined
   const draft: JarDraft | null =
     localDraft ??
     (initialStep && catalogState === 'ready'
       ? { plan: jar.plan, source: 'editor', initialStep: jar.plan.targets.length ? initialStep : 'mix' }
       : null)
+  const editing = draft !== null
+  useLayoutEffect(() => {
+    if (!editing || !focused) return
+    const tabs = navigation.getParent()
+    tabs?.setOptions({ tabBarStyle: { display: 'none' } })
+    return () => tabs?.setOptions({ tabBarStyle: undefined })
+  }, [editing, focused, navigation])
+
   const proposal = jar.basketProposal
   const selectedAsset =
     typeof addAsset === 'string' && addAsset !== dismissedAsset && catalogState === 'ready'
@@ -153,9 +166,45 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
     }
   }
 
+  if (draft) {
+    return (
+      <JarPlanEditor
+        key={draft.source}
+        catalog={catalog}
+        catalogState={catalogState}
+        commitError={commitError}
+        draft={draft.plan}
+        draftSource={draft.source}
+        initialStep={draft.initialStep}
+        mode={mode}
+        onCancel={() => {
+          clearDraftParams()
+          setDraft(null)
+          setCommitError(false)
+        }}
+        onChange={(plan) => {
+          setDraft({ ...draft, plan })
+          setCommitError(false)
+        }}
+        onCommit={commit}
+        onRequestReminderPermission={jar.requestReminderPermission}
+        reminder={{ state: jar.reminderStatus }}
+      />
+    )
+  }
+
+  const holdings = holdingsView(jar.demoPortfolio ?? jar.valuation)
+  const lastBuy = jar.latestDemoReceipt
+  const latestSkrBuy = lastBuy?.skrPayment
+    ? {
+        amount: lastBuy.skrPayment.amount,
+        asset: catalog.find(({ assetId }) => assetId === lastBuy.assetId)?.name ?? lastBuy.assetId,
+      }
+    : undefined
+
   return (
-    <>
-      {selectedAsset && proposedMix && !draft ? (
+    <JarPage connected>
+      {selectedAsset && proposedMix ? (
         <Button
           className="min-h-12 rounded-full"
           onPress={() => {
@@ -167,12 +216,12 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
           Review adding {selectedAsset.name}
         </Button>
       ) : null}
-      {alreadyAdded && !draft && (
+      {alreadyAdded && (
         <Text className="text-muted" style={typography.body}>
           {selectedAsset.name} is already in your mix.
         </Text>
       )}
-      {proposal?.ok && typeof targets === 'string' && !draft ? (
+      {proposal?.ok && typeof targets === 'string' ? (
         <Button
           className="min-h-12 rounded-xl"
           onPress={() => setDraft({ plan: { ...jar.plan, targets: proposal.value }, source: 'basket', targets })}
@@ -187,27 +236,12 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
         </Text>
       ) : null}
       <JarPlanPanel
-        commitError={commitError}
-        initialStep={draft?.initialStep}
         mode={mode}
         catalog={catalog}
-        catalogState={catalogState}
-        draft={draft?.plan ?? null}
-        draftSource={draft?.source}
         holdings={holdings}
         isSimulated={mode === 'demo'}
         latestSkrBuy={latestSkrBuy}
         nextSave={nextSaveView(jar.nextSave, catalog)}
-        onCancelEdit={() => {
-          clearDraftParams()
-          setDraft(null)
-          setCommitError(false)
-        }}
-        onCommit={commit}
-        onDraftChange={(plan) => {
-          if (draft) setDraft({ ...draft, plan })
-          setCommitError(false)
-        }}
         onEdit={() => setDraft({ plan: jar.plan, source: 'editor' })}
         onRequestReminderPermission={jar.requestReminderPermission}
         onRetry={() => void jar.retry()}
@@ -225,6 +259,6 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
           Mainnet holdings require live market data.
         </Text>
       ) : null}
-    </>
+    </JarPage>
   )
 }

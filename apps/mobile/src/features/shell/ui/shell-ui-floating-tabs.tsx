@@ -28,6 +28,8 @@ export function ShellUiFloatingTabs({ state, descriptors, emitter, navigateToTab
   const slide = useAnimatedStyle(() => ({ transform: [{ translateX: offset.value }] }))
   // Keep the dark glyphs stationary inside the moving clip, even during an interrupted slide.
   const counterSlide = useAnimatedStyle(() => ({ transform: [{ translateX: -offset.value }] }))
+  const focusedOptions = descriptors[state.routes[state.index].key].options
+  if (StyleSheet.flatten(focusedOptions.tabBarStyle)?.display === 'none') return null
 
   return (
     // In flow, so every scroll viewport and fixed action ends above the dock, including nested stacks.

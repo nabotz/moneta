@@ -10,7 +10,6 @@ import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { typography } from '@/theme/typography'
 
 import { allocationRing } from '../util/jar-ring'
-import { JarPlanEditor } from './jar-plan-editor'
 import { formatCents, formatSharePercent } from './jar-ui-format'
 import { deriveJarRingMix, deriveJarRows } from './jar-ui-model'
 import { JarUiMixList } from './jar-ui-mix'
@@ -20,20 +19,14 @@ import { JarUiRing } from './jar-ui-ring'
 import type { JarPlanPanelProps } from './jar-ui-types'
 
 /**
- * The Jar screen body. Presentational only: the route owns the plan, the draft
+ * The Jar screen body. Presentational only: the route owns the plan
  * and the data queries, and passes them in. Every state below can be reached
  * with fixture props, so it renders without a wallet, a proxy or a plan.
  */
 export function JarPlanPanel({
   mode,
   plan,
-  draft,
-  draftSource,
-  commitError,
-  initialStep,
   catalog,
-  catalogState,
-  catalogMessage,
   holdings,
   recap,
   nextSave,
@@ -42,9 +35,6 @@ export function JarPlanPanel({
   latestSkrBuy,
   settledReceiptId,
   onEdit,
-  onDraftChange,
-  onCommit,
-  onCancelEdit,
   onReviewBuy,
   onRetry,
   onRequestReminderPermission,
@@ -52,25 +42,6 @@ export function JarPlanPanel({
   const [selectedId, setSelectedId] = useState<string>()
   const hidden = useStore(balanceHidden)
   const lightness = useCSSVariable('--moneta-ring-lightness')
-  if (draft) {
-    return (
-      <JarPlanEditor
-        commitError={commitError}
-        initialStep={initialStep}
-        mode={mode}
-        catalog={catalog}
-        catalogMessage={catalogMessage}
-        catalogState={catalogState}
-        draft={draft}
-        draftSource={draftSource}
-        onCancel={onCancelEdit}
-        onChange={onDraftChange}
-        onCommit={onCommit}
-        onRequestReminderPermission={onRequestReminderPermission}
-        reminder={reminder}
-      />
-    )
-  }
 
   const rows = deriveJarRows(plan.targets, catalog, holdings)
   const hasPlan = plan.targets.length > 0
