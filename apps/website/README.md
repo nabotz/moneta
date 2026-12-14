@@ -15,19 +15,20 @@ python -m http.server 4173 --bind 127.0.0.1 --directory apps/website/dist
 
 Open `http://127.0.0.1:4173`. The build copies the existing Moneta icon and licensed Geist font from the repository. It also copies the selected [Camera to company banner](../../docs/release/assets/banner-proposals/01-camera-to-company.png) to `dist/assets/camera-to-company.png`. Home, Terms, and Privacy use that 1200 × 600 PNG for their social cards with an absolute apex URL. Only deploy the generated `dist` directory.
 
-The landing page keeps named slots for the final v4 captures. Replace the files in place after the final signed APK is available. Do not add invented or generated screenshots. Expected files and intrinsic sizes:
+The landing page uses named slots for the signed v4 emulator captures in `C:/Users/nabotz/moneta-release/screenshots-emu/`. The source screenshots are 1080 × 2400 PNGs with the 9:41 status bar and current app data. Keep that status bar visible when preparing replacements. Do not add invented or generated screenshots. The existing phone frames, radii, and alignment remain unchanged.
 
-| Slot | File | Size |
-| --- | --- | --- |
-| Hero image | `static/assets/studio-phone.webp` | 1430 × 953 |
-| Hero overview | `static/assets/scan-entry.webp` | 672 × 1195 |
-| Hero scan | `static/assets/scan.webp` | 672 × 1195 |
-| Hero explore | `static/assets/explore.webp` | 672 × 1195 |
-| Hero Jar | `static/assets/jar.webp` | 672 × 1195 |
-| Phone story widget | `static/assets/widget-next-save.webp` | 720 × 1528 |
-| Phone story price alert | `static/assets/price-move-notification.webp` | 720 × 1528 |
-| Phone story Jar ring | `static/assets/jar-ring.webp` | 720 × 1528 |
-| Phone story weekly review | `static/assets/weekly-save-mix.webp` | 720 × 1528 |
+| Slot | WebP file | v4 source | Output size |
+| --- | --- | --- | --- |
+| Hero overview | `static/assets/scan-entry.webp` | `01-intro.png` | 672 × 1195 |
+| Hero scan and walkthrough scan | `static/assets/scan.webp` | `03-scan-results.png` | 672 × 1195 |
+| Hero and walkthrough Explore | `static/assets/explore.webp` | `02-explore.png` | 672 × 1195 |
+| Hero and walkthrough Jar | `static/assets/jar.webp` | `07-jar.png` | 672 × 1195 |
+| Widget image slot | `static/assets/widget-next-save.webp` | `04-company-detail.png` | 720 × 1528 |
+| Phone story price alert | `static/assets/price-move-notification.webp` | Existing capture retained | 720 × 1528 |
+| Weekly-save Jar | `static/assets/jar-ring.webp` | `07-jar.png` | 720 × 1528 |
+| Weekly-save review | `static/assets/weekly-save-mix.webp` | `05b-buy-review-skr.png` | 720 × 1528 |
+
+The v4 widget is charcoal, but the supplied set has no widget capture. The widget image slot temporarily shows `04-company-detail.png`; the notification frame remains alongside it. The weekly review uses the SKR variant. The `studio-phone.webp` editorial hero background and the 1200 × 600 social banner remain unchanged.
 
 Keep the social banner at 1200 × 600 for its declared dimensions. [Screenshot sources and review](../../docs/evidence/T12/website/surface-redesign/README.md#capture-sources)
 
