@@ -1,4 +1,4 @@
-import { useRef, type ComponentRef, type RefObject } from 'react'
+import { useEffect, useRef, type ComponentRef, type RefObject } from 'react'
 import { Image, Text, View } from 'react-native'
 import Animated, {
   Easing,
@@ -11,6 +11,7 @@ import Animated, {
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { typography } from '@/theme/typography'
 import { ExploreUiCompanyMark } from './explore-ui-company-mark'
+import { attemptMarkArrival, rememberMarkOrigin, type MarkOrigin } from './discovery-mark-arrival'
 
 // The saved catalog has no proxy URL. Use the matching Balance artwork for those records only.
 const sampleMarks: Record<string, number> = {
@@ -19,15 +20,34 @@ const sampleMarks: Record<string, number> = {
   MU: require('./marks/MU.png'),
 }
 
-type Origin = { id: string; x: number; y: number; size: number; time: number }
-let origin: Origin | undefined
+let origin: MarkOrigin | undefined
 
 export function useMarkOrigin(id: string) {
   const ref = useRef<ComponentRef<typeof View>>(null)
+  const mounted = useRef(true)
+  useEffect(() => {
+    mounted.current = true
+    return () => {
+      mounted.current = false
+    }
+  }, [])
+
   function remember() {
-    ref.current?.measureInWindow((x, y, size) => {
-      if (size > 0) origin = { id, x, y, size, time: Date.now() }
-    })
+    const currentId = id
+    try {
+      const node = ref.current
+      if (!node || !mounted.current) return
+      node.measureInWindow((x, y, size) => {
+        try {
+          if (!mounted.current) return
+          origin = rememberMarkOrigin({ id: currentId, x, y, size, time: Date.now() })
+        } catch {
+          origin = undefined
+        }
+      })
+    } catch {
+      origin = undefined
+    }
   }
   return { ref, remember }
 }
@@ -46,7 +66,15 @@ export function DiscoveryMark({
   arrivalId?: string
 }) {
   const target = useRef<ComponentRef<typeof View>>(null)
+  const mounted = useRef(true)
+  const arrival = useRef({ started: false })
   const reduce = useReducedMotion()
+  useEffect(() => {
+    mounted.current = true
+    return () => {
+      mounted.current = false
+    }
+  }, [])
   const progress = useSharedValue(1)
   const offset = useSharedValue({ x: 0, y: 0, scale: 1 })
   const motion = useAnimatedStyle(() => ({
@@ -57,15 +85,25 @@ export function DiscoveryMark({
     ],
   }))
   function arrive() {
-    const from = origin
-    if (!from || from.id !== arrivalId || Date.now() - from.time > 1500 || reduce) return
-    origin = undefined
-    target.current?.measureInWindow((x, y, width) => {
-      if (!width) return
-      const center = (from.size - width) / 2
-      offset.set({ x: from.x - x + center, y: from.y - y + center, scale: from.size / width })
-      progress.set(0)
-      progress.set(withTiming(1, { duration: 250, easing: Easing.bezier(0.2, 0, 0, 1) }))
+    attemptMarkArrival({
+      state: arrival.current,
+      arrivalId,
+      readOrigin: () => origin,
+      consumeOrigin: () => {
+        origin = undefined
+      },
+      isMounted: () => mounted.current && Boolean(target.current),
+      reduceMotion: Boolean(reduce),
+      measure: (callback) => {
+        const node = target.current
+        if (node) node.measureInWindow(callback)
+      },
+      now: Date.now(),
+      animate: (value) => {
+        offset.set(value)
+        progress.set(0)
+        progress.set(withTiming(1, { duration: 250, easing: Easing.bezier(0.2, 0, 0, 1) }))
+      },
     })
   }
   const image = isMockApi ? sampleMarks[symbol] : undefined
