@@ -26,6 +26,8 @@ export function JarPlanPanel({
   plan,
   draft,
   draftSource,
+  commitError,
+  initialStep,
   catalog,
   catalogState,
   catalogMessage,
@@ -48,6 +50,8 @@ export function JarPlanPanel({
   if (draft) {
     return (
       <JarPlanEditor
+        commitError={commitError}
+        initialStep={initialStep}
         mode={mode}
         catalog={catalog}
         catalogMessage={catalogMessage}

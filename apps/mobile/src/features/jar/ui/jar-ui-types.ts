@@ -130,6 +130,8 @@ export type JarUiReminder = {
 }
 
 export type JarPlanPanelProps = {
+  commitError?: boolean
+  initialStep?: 'mix' | 'schedule' | 'alerts'
   mode?: import('@moneta/shared').JarPulseMode
   plan: JarUiPlan
   /** Non-null while the target editor is open with uncommitted changes. */

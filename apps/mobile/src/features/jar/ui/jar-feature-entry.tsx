@@ -180,13 +180,8 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
           This suggested mix could not be opened. You can still edit your plan.
         </Text>
       ) : null}
-      {commitError ? (
-        <Text accessibilityRole="alert" className="text-down" style={typography.body}>
-          This plan could not be saved. Check the settings or refresh the catalog.
-        </Text>
-      ) : null}
-      {draft?.source === 'basket' ? <Attribution /> : null}
       <JarPlanPanel
+        commitError={commitError}
         mode={mode}
         catalog={catalog}
         catalogState={catalogState}
