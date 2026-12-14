@@ -117,8 +117,15 @@ export function ExploreJarSummary() {
       {hint && !hidden ? (
         <Pressable
           accessibilityRole="button"
+          accessibilityHint={save?.status === 'ready' || save?.status === 'review' ? 'Review weekly save' : 'Open Jar'}
           className="min-h-11 max-w-full justify-center self-start"
-          onPress={openJar}
+          onPress={() => {
+            if (save?.status === 'ready' || save?.status === 'review') {
+              router.navigate({ pathname: '/jar', params: { reviewSave: demo ? 'demo' : 'mainnet' } })
+            } else {
+              openJar()
+            }
+          }}
         >
           <View className="flex-row items-center gap-1.5 rounded-full bg-moneta-panel px-2.5 py-1.5">
             <ShellUiIcon name="clock" size={14} color={color} />

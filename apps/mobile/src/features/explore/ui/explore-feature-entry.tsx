@@ -202,7 +202,6 @@ export function ExploreFeatureEntry() {
         ref={list}
         onScroll={collapse}
         scrollEventThrottle={16}
-        ListFooterComponent={<Attribution />}
         ListHeaderComponent={header}
         ListEmptyComponent={
           data ? (
@@ -234,6 +233,7 @@ export function ExploreFeatureEntry() {
         renderItem={renderItem}
         windowSize={7}
       />
+      {data ? <Attribution /> : null}
       <ShellUiSheet title="Choose a market" visible={choosing} onClose={() => setChoosing(false)}>
         {EXPLORE_FILTERS.map((option) => (
           <Pressable
