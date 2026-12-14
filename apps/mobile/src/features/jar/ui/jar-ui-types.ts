@@ -33,6 +33,8 @@ export type JarUiAssetOption = {
   leveraged: boolean
   /** Logo path on the Moneta proxy, when CoinGecko has one. */
   logoPath?: string
+  priceLabel?: string
+  change7d?: number
 }
 
 export type JarUiHolding = {
@@ -132,6 +134,8 @@ export type JarUiReminder = {
 }
 
 export type JarPlanPanelProps = {
+  commitError?: boolean
+  initialStep?: 'mix' | 'schedule' | 'alerts'
   mode?: import('@moneta/shared').JarPulseMode
   plan: JarUiPlan
   /** Non-null while the target editor is open with uncommitted changes. */

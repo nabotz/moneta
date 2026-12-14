@@ -1,11 +1,11 @@
 import { DEFAULT_PRICE_ALERT_SETTINGS, MAX_PULSE_IDS, type JarPulseMode, type PriceAlertSettings } from '@moneta/shared'
-import { Button } from 'heroui-native/button'
-import { Switch } from 'heroui-native/switch'
 import { useEffect, useRef, useState } from 'react'
 import { AppState, Linking, Text, View } from 'react-native'
-import { useCSSVariable } from 'uniwind'
 import { monetaApi } from '@/features/api/data-access/moneta-api'
-import { ShellUiSegmentedControl } from '@/features/shell/ui/shell-ui-segmented-control'
+import { PreferenceHeading, PreferenceRow, Note } from '@/features/settings/preferences'
+import { PreferenceSegments, PreferenceToggle } from '@/features/settings/preference-controls'
+import { Attribution } from '@/features/api/ui/attribution'
+import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { typography } from '@/theme/typography'
 import {
   priceMovesPermission,
@@ -33,7 +33,6 @@ export function PriceMovesSettings({
   targets: readonly { assetId: string; name: string }[]
   onChange(settings: PriceAlertSettings): void
 }) {
-  const [muted, foreground] = useCSSVariable(['--muted', '--foreground']) as [string, string]
   const [permission, setPermission] = useState<'granted' | 'ask' | 'denied'>('ask')
   const [message, setMessage] = useState<string>()
   const [sending, setSending] = useState(false)
@@ -93,72 +92,79 @@ export function PriceMovesSettings({
     }
   }
 
+  const blocked = settings.enabled && permission === 'denied'
   return (
-    <View className="gap-3">
-      <View className="flex-row items-center justify-between gap-3">
-        <View className="flex-1 gap-0.5">
-          <Text className="text-foreground" style={typography.body}>
-            Price moves
-          </Text>
-          <Text className="text-muted" style={typography.caption}>
-            Tell me when a company in my Jar moves this much in a week.
-          </Text>
+    <View>
+      <Text accessibilityRole="header" className="text-foreground" style={typography.screenTitle}>
+        Jar price alerts
+      </Text>
+      <Text className="mb-3 mt-2 text-moneta-secondary" style={typography.body}>
+        Get an alert when a company in your Jar moves up or down over 7 days.
+      </Text>
+      <PreferenceRow
+        title="Price moves"
+        detail={
+          blocked
+            ? 'Notifications blocked'
+            : settings.enabled
+              ? permission === 'granted'
+                ? 'Notifications on'
+                : 'Permission required'
+              : 'Notifications off'
+        }
+        accessory={<PreferenceToggle value={settings.enabled && !blocked} />}
+        checked={settings.enabled && !blocked}
+        onPress={() => {
+          const enabled = !settings.enabled
+          onChange({ ...settings, enabled })
+          setMessage(undefined)
+          if (enabled)
+            void priceMovesPermission(true)
+              .then(setPermission)
+              .catch(() => setPermission('denied'))
+        }}
+      />
+      {blocked ? (
+        <View className="mt-3 gap-4">
+          <Note>Allow notifications in Android Settings to receive alerts.</Note>
+          <ShellUiAction
+            label="Open settings"
+            onPress={() =>
+              void Linking.openSettings().catch(() =>
+                setMessage('Open Android Settings and allow Moneta notifications.'),
+              )
+            }
+          />
         </View>
-        <Switch
-          accessibilityLabel="Price moves"
-          animation={{ backgroundColor: { value: [muted, foreground] } }}
-          hitSlop={12}
-          isSelected={settings.enabled}
-          onSelectedChange={(enabled) => {
-            onChange({ ...settings, enabled })
-            setMessage(undefined)
-            if (enabled)
-              void priceMovesPermission(true)
-                .then(setPermission)
-                .catch(() => setPermission('denied'))
-          }}
-        />
-      </View>
-      {settings.enabled ? (
-        <>
-          <ShellUiSegmentedControl
-            active={String(settings.threshold) as keyof typeof thresholds}
+      ) : settings.enabled ? (
+        <View>
+          <PreferenceHeading>Alert threshold</PreferenceHeading>
+          <PreferenceSegments
+            value={String(settings.threshold) as keyof typeof thresholds}
             onChange={(id) => onChange({ ...settings, threshold: thresholds[id] })}
             options={options}
           />
-          <Text className="text-muted" style={typography.caption}>
-            At most one alert per company a day, and none between 21:00 and 08:00.
-          </Text>
-          {permission === 'denied' ? (
-            <>
-              <Text className="text-muted" style={typography.body}>
-                Notifications are off for Moneta
-              </Text>
-              <Button
-                className="min-h-12 rounded-full"
-                onPress={() => void Linking.openSettings().catch(() => undefined)}
-                variant="outline"
-              >
-                Open settings
-              </Button>
-            </>
-          ) : (
-            <Button
-              className="min-h-12 rounded-full"
-              isDisabled={sending}
+          <PreferenceHeading>Delivery</PreferenceHeading>
+          <Note>At most one alert per company and two in total each day. No alerts between 9 pm and 8 am.</Note>
+          <View className="mt-4">
+            <ShellUiAction
+              label="Send a test alert"
+              busy={sending}
+              disabled={targets.length === 0}
               onPress={() => void sendTest()}
-              variant="outline"
-            >
-              Send a test alert
-            </Button>
-          )}
-          {message ? (
-            <Text accessibilityLiveRegion="polite" className="text-muted" style={typography.caption}>
-              {message}
-            </Text>
-          ) : null}
-        </>
+            />
+          </View>
+        </View>
       ) : null}
+      {message ? (
+        <Text accessibilityLiveRegion="polite" className="mt-2 text-moneta-secondary" style={typography.label}>
+          {message}
+        </Text>
+      ) : null}
+      <View className="mt-4">
+        <Note>Save your weekly plan to apply changes.</Note>
+      </View>
+      <Attribution />
     </View>
   )
 }

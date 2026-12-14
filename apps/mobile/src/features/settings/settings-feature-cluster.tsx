@@ -1,107 +1,86 @@
-import Ionicons from '@expo/vector-icons/Ionicons'
 import type { SolanaClusterId } from '@wallet-ui/react-native-kit'
 import { useState } from 'react'
-import { Button } from 'heroui-native/button'
-import { Card } from 'heroui-native/card'
-import { Input } from 'heroui-native/input'
-import { Text, View } from 'react-native'
-
+import { TextInput, View } from 'react-native'
 import { presentError } from '@/features/api/util/present-error'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
-import { AppClusterSwitcher } from '@/features/core/ui/app-cluster-switcher'
-import { useTheme } from '@/features/shell/data-access/use-theme'
-import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
+import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
+import { typography } from '@/theme/typography'
+import { SettingsPage, PreferenceHeading, PreferenceRow, Note } from './preferences'
 
 const CLUSTER_URL_REQUIRED = 'At least one cluster must have an RPC URL.'
 
 export function SettingsFeatureCluster() {
-  const { cluster, clusters, resetClusters, updateClusterUrl } = useAppCluster()
-  const { tintColor } = useTheme()
-  const [selectedClusterId, setSelectedClusterId] = useState<SolanaClusterId>(cluster.id)
-  const selectedCluster = clusters.find((item) => item.id === selectedClusterId) ?? clusters[0]
-  const [draftUrls, setDraftUrls] = useState<Record<string, string>>({})
-  const [status, setStatus] = useState<string | null>(null)
-  const url = selectedCluster ? (draftUrls[selectedCluster.id] ?? selectedCluster.url) : ''
-
+  const { cluster, clusters, resetClusters, updateClusterUrl, setCluster } = useAppCluster()
+  const [selected, setSelected] = useState<SolanaClusterId>()
+  const [drafts, setDrafts] = useState<Record<string, string>>({})
+  const [status, setStatus] = useState<string>()
+  const mainnet = clusters.find((cluster) => cluster.id === 'solana:mainnet')
+  const clusterOptions = mainnet ? [mainnet, ...clusters.filter((cluster) => cluster !== mainnet)] : clusters
+  const item = clusters.find((c) => c.id === selected)
+  const url = item ? (drafts[item.id] ?? item.url) : ''
   return (
-    <ShellUiPage>
-      <Card className="gap-4 p-5">
-        <Card.Body className="gap-1">
-          <View className="flex-row items-center gap-2">
-            <Ionicons color={tintColor} name="server-outline" size={22} />
-            <Card.Title className="text-xl font-bold">Cluster</Card.Title>
-          </View>
-          <Card.Description className="leading-relaxed">RPC and wallet authorization target.</Card.Description>
-        </Card.Body>
-        <AppClusterSwitcher
-          onSelectCluster={(clusterId) => {
-            setSelectedClusterId(clusterId)
-            setStatus(null)
+    <SettingsPage title="Cluster">
+      <PreferenceHeading>Solana RPC</PreferenceHeading>
+      {clusterOptions.map((c) => (
+        <PreferenceRow
+          key={c.id}
+          title={c.label}
+          detail={cluster.id === c.id ? 'Active cluster' : c.isEnabled ? 'RPC URL configured' : 'Set RPC URL'}
+          onPress={() => {
+            setSelected(c.id)
+            setStatus(undefined)
+            if (c.isEnabled) setCluster(c.id)
           }}
-          selectedClusterId={selectedClusterId}
         />
-      </Card>
-      {selectedCluster ? (
-        <Card className="gap-4 p-5">
-          <Card.Body className="gap-1">
-            <View className="flex-row items-center gap-2">
-              <Ionicons color={tintColor} name="link-outline" size={22} />
-              <Card.Title className="text-xl font-bold">{selectedCluster.label} URL</Card.Title>
-            </View>
-            <Card.Description className="leading-relaxed">
-              Leave the URL empty to keep this cluster visible but disabled.
-            </Card.Description>
-          </Card.Body>
-          <Input
+      ))}
+      {item ? (
+        <View className="gap-3">
+          <PreferenceHeading>{item.label} URL</PreferenceHeading>
+          <Note>Leave the URL empty to keep this cluster visible but disabled.</Note>
+          <TextInput
+            accessibilityLabel="RPC URL"
+            secureTextEntry
             autoCapitalize="none"
             autoCorrect={false}
             keyboardType="url"
-            onChangeText={(value) => {
-              setDraftUrls((current) => ({
-                ...current,
-                [selectedCluster.id]: value,
-              }))
-            }}
+            className="min-h-14 rounded-2xl bg-moneta-panel px-4 text-foreground"
+            style={typography.body}
             placeholder="RPC URL"
             value={url}
+            onChangeText={(value) => setDrafts((current) => ({ ...current, [item.id]: value }))}
           />
-          {status ? <Text className="text-sm text-neutral-600 dark:text-neutral-300">{status}</Text> : null}
-          <View className="gap-3">
-            <Button
-              variant="outline"
-              onPress={() => {
-                try {
-                  updateClusterUrl(selectedCluster.id, url)
-                  setDraftUrls((current) => {
-                    const next = { ...current }
-                    delete next[selectedCluster.id]
-                    return next
-                  })
-                  setStatus(`${selectedCluster.label} URL updated.`)
-                } catch (error) {
-                  setStatus(
-                    error instanceof Error && error.message === CLUSTER_URL_REQUIRED
-                      ? CLUSTER_URL_REQUIRED
-                      : presentError(error, 'Moneta could not save this URL. Try again.').message,
-                  )
-                }
-              }}
-            >
-              Update URL
-            </Button>
-            <Button
-              variant="ghost"
-              onPress={() => {
-                resetClusters()
-                setDraftUrls({})
-                setStatus('Cluster settings reset to default.')
-              }}
-            >
-              Reset to Default
-            </Button>
-          </View>
-        </Card>
+          <ShellUiAction
+            label="Update URL"
+            onPress={() => {
+              try {
+                updateClusterUrl(item.id, url)
+                setDrafts((current) => {
+                  const next = { ...current }
+                  delete next[item.id]
+                  return next
+                })
+                setStatus(item.label + ' URL updated.')
+              } catch (error) {
+                setStatus(
+                  error instanceof Error && error.message === CLUSTER_URL_REQUIRED
+                    ? CLUSTER_URL_REQUIRED
+                    : presentError(error, 'Moneta could not save this URL. Try again.').message,
+                )
+              }
+            }}
+          />
+          <ShellUiAction
+            label="Reset to default"
+            primary={false}
+            onPress={() => {
+              resetClusters()
+              setDrafts({})
+              setStatus('Cluster settings reset to default.')
+            }}
+          />
+          {status ? <Note>{status}</Note> : null}
+        </View>
       ) : null}
-    </ShellUiPage>
+    </SettingsPage>
   )
 }

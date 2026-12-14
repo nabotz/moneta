@@ -111,7 +111,7 @@ export function ExploreJarSummary() {
           name="plus"
           variant="filled"
           label="Edit Jar plan"
-          onPress={() => router.navigate({ pathname: '/jar', params: { panel: 'plan' } })}
+          onPress={() => router.navigate({ pathname: '/jar', params: { editPlan: 'mix' } })}
         />
       </View>
       {hint && !hidden ? (

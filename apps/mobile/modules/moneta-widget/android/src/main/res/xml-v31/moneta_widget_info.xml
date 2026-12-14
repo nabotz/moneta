@@ -1,0 +1,13 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+  android:description="@string/moneta_widget_description"
+  android:initialLayout="@layout/moneta_widget_square"
+  android:previewLayout="@layout/moneta_widget_preview"
+  android:minWidth="110dp"
+  android:minHeight="110dp"
+  android:minResizeWidth="110dp"
+  android:minResizeHeight="70dp"
+  android:targetCellWidth="2"
+  android:targetCellHeight="2"
+  android:resizeMode="horizontal|vertical"
+  android:updatePeriodMillis="3600000"
+  android:widgetCategory="home_screen" />
