@@ -1,14 +1,14 @@
 import type { CatalogItem } from '@moneta/shared'
 import { address } from '@solana/kit'
 import { Stack, useFocusEffect } from 'expo-router'
-import { useCallback, useState } from 'react'
-import { BackHandler, Pressable, ScrollView, Share, Text, useWindowDimensions, View } from 'react-native'
+import { useCallback, useLayoutEffect, useRef, useState } from 'react'
+import { BackHandler, ScrollView, Share, Text, useWindowDimensions, View } from 'react-native'
 import Animated, { useReducedMotion } from 'react-native-reanimated'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import Svg, { Circle, Defs, LinearGradient, Path, Stop } from 'react-native-svg'
+import { ReceiptTool } from './receipt-tool'
 
 import { Attribution } from '@/features/api/ui/attribution'
-import { useTheme } from '@/features/shell/data-access/use-theme'
+
 import { useGetPrimarySkrDomain } from '@/features/wallet/data-access/use-get-primary-skr-domain'
 import { useHasSeekerGenesisToken } from '@/features/wallet/data-access/use-has-seeker-genesis-token'
 import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet'
@@ -19,43 +19,7 @@ import { formatSkrPrice } from '../util/buy-values'
 import { formatSkrTime } from '../util/demo-skr-payment'
 import { PurchasedMark } from './buy-success'
 import { formatUsd } from './buy-ui'
-
-const paths = {
-  Back: 'M20 12H4m7-7-7 7 7 7',
-  Close: 'M6 6l12 12M6 18 18 6',
-  'Share receipt':
-    'M8 11l8-5M8 13l8 5M8 12a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M21 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M21 19a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0',
-}
-export function ReceiptTool({ label, onPress }: { label: keyof typeof paths; onPress: () => void }) {
-  const { isLight, foregroundColor } = useTheme()
-  return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={label}
-      className="h-11 w-11 items-center justify-center active:opacity-60"
-      onPress={onPress}
-    >
-      <Svg width={36} height={36} viewBox="0 0 36 36">
-        <Defs>
-          <LinearGradient id="lighting" x1="0%" y1="0%" x2="84%" y2="65%">
-            <Stop offset="0%" stopColor={isLight ? '#f4f4f5' : '#252629'} />
-            <Stop offset="100%" stopColor={isLight ? '#e9e9ec' : '#191a1c'} />
-          </LinearGradient>
-        </Defs>
-        <Circle cx={18} cy={18} r={18} fill="url(#lighting)" />
-        <Path
-          d={paths[label]}
-          transform="translate(8.5 8.5) scale(0.792)"
-          fill="none"
-          stroke={foregroundColor}
-          strokeWidth={1.85}
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-      </Svg>
-    </Pressable>
-  )
-}
+import { ReceiptSharePreview } from './receipt-share-preview'
 
 function Row({ label, value }: { label: string; value: string }) {
   const { fontScale, width } = useWindowDimensions()
@@ -118,13 +82,26 @@ export function Receipt({
   const { data: domain } = useGetPrimarySkrDomain(owner)
   const genesis = useHasSeekerGenesisToken(owner)
   const verified = account?.address === owner && genesis.isSuccess && genesis.data === true
+  const [preview, setPreview] = useState<string>()
   const [shareError, setShareError] = useState(false)
-  function share() {
-    if (!verified) return
+  const canShare = useRef(false)
+  useLayoutEffect(() => {
+    canShare.current = verified
+
+    return () => {
+      canShare.current = false
+    }
+  }, [verified])
+  if (!verified && preview) setPreview(undefined)
+  function openPreview() {
+    if (!canShare.current) return
     setShareError(false)
-    void Share.share({
-      message: `Moneta receipt\n${demo ? 'Simulated Demo buy' : 'Real Mainnet buy'} of ${assetName}.\nSeeker verified`,
-    }).catch(() => setShareError(true))
+    const name = assetName.replace(/\s+/g, ' ').trim()
+    setPreview(`Moneta receipt\n${demo ? 'Simulated Demo buy' : 'Real Mainnet buy'} of ${name}.\nSeeker verified`)
+  }
+  function sendPreview(message: string) {
+    if (!canShare.current) return
+    void Share.share({ message }).catch(() => setShareError(true))
   }
   useFocusEffect(
     useCallback(() => {
@@ -151,7 +128,7 @@ export function Receipt({
             >
               {demo ? 'Demo receipt' : 'Receipt'}
             </Text>
-            {verified && skr ? <ReceiptTool label="Share receipt" onPress={share} /> : <View className="w-11" />}
+            {verified && skr ? <ReceiptTool label="Share receipt" onPress={openPreview} /> : <View className="w-11" />}
           </View>
           {skr ? (
             <View className="mt-1 items-center">
@@ -240,11 +217,18 @@ export function Receipt({
       <Animated.View entering={reduced ? undefined : enterFooter} className="gap-1 px-5 pb-1 pt-2">
         <WalletAction label="View Jar" onPress={onJar} />
         {verified && !skr ? (
-          <WalletAction secondary label="Share receipt" onPress={share} />
+          <WalletAction secondary label="Share receipt" onPress={openPreview} />
         ) : (
           <WalletAction secondary label="Done" onPress={onDone} />
         )}
       </Animated.View>
+      {verified && preview ? (
+        <ReceiptSharePreview
+          message={preview}
+          onClose={() => setPreview(undefined)}
+          onShare={() => sendPreview(preview)}
+        />
+      ) : null}
     </View>
   )
 }
