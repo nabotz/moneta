@@ -1,7 +1,7 @@
 import type { ScanResult } from '@moneta/shared'
 import type { ReactNode } from 'react'
-import { ScrollView, Text, View } from 'react-native'
-import { useSafeAreaInsets } from 'react-native-safe-area-context'
+import { ScrollView, Text, useWindowDimensions, View } from 'react-native'
+import { ScanPhotoHeader } from './scan-photo-header'
 
 import { Attribution } from '@/features/api/ui/attribution'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
@@ -33,6 +33,8 @@ export type ScanUiResultsProps = {
   /** Returns to the camera, gallery and sample choices. */
   onScanAgain: () => void
   /** Catalog names for the ids in a theme fallback, when the integration already has the catalog. */
+  onSearch: () => void
+  logos?: Record<string, string | undefined>
   catalogNames?: Record<string, string>
 }
 
@@ -45,6 +47,8 @@ export type ScanUiResultsProps = {
  */
 export function ScanUiResults({
   catalogNames,
+  onSearch,
+  logos,
   isSampleData,
   onBuyDemo,
   onOpenAsset,
@@ -55,28 +59,50 @@ export function ScanUiResults({
   result,
 }: ScanUiResultsProps) {
   const { isResolved, reduceMotion } = useReduceMotion()
-  const { bottom } = useSafeAreaInsets()
-  const sample = isSampleData ?? false
-  const view = scanResultsView(result, { isSampleData: sample })
+
+  const { width, fontScale, height } = useWindowDimensions()
+  const view = scanResultsView(result, { isSampleData })
   const demoTarget = onBuyDemo && view.rows.find((row) => row.canReviewDemo)
-
+  const inline = height / fontScale < 450 || width / fontScale < 200
+  const actions = (
+    <View className="pb-2">
+      <View className="self-center">
+        <Attribution />
+      </View>
+      {demoTarget && (
+        <ShellUiAction
+          gold
+          label={`Review $5 Demo buy of ${demoTarget.name}`}
+          onPress={() => onBuyDemo?.(demoTarget.assetId)}
+          testID={`scan-demo-${demoTarget.assetId}`}
+        />
+      )}
+      {onOpenJarDraft && (
+        <ShellUiAction
+          primary={!demoTarget}
+          label="Open a Jar draft"
+          onPress={onOpenJarDraft}
+          testID="scan-jar-draft"
+        />
+      )}
+      {view.isFallback && (
+        <>
+          <ShellUiAction label="Take another photo" onPress={onScanAgain} />
+          <ShellUiAction label="Search companies" onPress={onSearch} primary={false} />
+        </>
+      )}
+    </View>
+  )
   return (
-    <View className="flex-1 bg-background" testID="scan-ui-results">
-      <ScrollView contentContainerClassName="gap-3 px-4 pb-6 pt-3" contentInsetAdjustmentBehavior="automatic">
+    <View className="flex-1 bg-background px-5" testID="scan-ui-results">
+      <ScrollView contentContainerClassName="pb-2">
+        <ScanPhotoHeader title={view.isFallback ? 'Scan' : 'Behind this photo'} retake={onScanAgain} />
         <ScanUiResultPhoto isResolved={isResolved} photoUri={photoUri} reduceMotion={reduceMotion} tags={view.tags} />
-
-        <View className="gap-1">
-          <Text accessibilityRole="header" className="text-foreground" style={typography.title}>
-            {view.headline}
+        {!view.isFallback && (
+          <Text className="py-2.5 text-moneta-secondary" style={typography.label}>
+            {isSampleData ? view.headline.replace('behind this photo', 'from the saved sample') : view.headline}
           </Text>
-          {sample ? (
-            <Text className="text-muted" style={typography.caption}>
-              Sample result, built from bundled example data
-            </Text>
-          ) : null}
-          <Attribution />
-        </View>
-
+        )}
         {view.isFallback ? (
           <ScanUiResultFallback
             assetIds={view.fallbackAssetIds}
@@ -85,41 +111,23 @@ export function ScanUiResults({
             reason={view.fallbackReason ?? 'No specific company matched the catalog.'}
           />
         ) : (
-          <View>
-            {view.rows.map((row) => (
-              <ScanUiResultRow key={row.assetId} onBuyDemo={onBuyDemo} onOpenAsset={onOpenAsset} row={row} />
-            ))}
-          </View>
+          view.rows.map((row) => (
+            <ScanUiResultRow
+              key={row.assetId}
+              row={row}
+              logoPath={logos?.[row.assetId]}
+              onOpenAsset={onOpenAsset}
+              onBuyDemo={onBuyDemo}
+            />
+          ))
         )}
-
-        <View className="gap-1">
-          {photoCredit}
-          <Text className="text-muted" style={typography.caption}>
-            Not financial advice.
-          </Text>
-          {demoTarget || onOpenJarDraft ? (
-            <ShellUiAction label="Scan another photo" onPress={onScanAgain} primary={false} />
-          ) : null}
-        </View>
+        {photoCredit}
+        <Text className="text-moneta-secondary" style={typography.caption}>
+          Not financial advice.
+        </Text>
+        {inline && actions}
       </ScrollView>
-
-      <View className="gap-1 border-t border-border bg-background px-4 py-3" style={{ paddingBottom: bottom + 12 }}>
-        {demoTarget && onOpenJarDraft ? (
-          <ShellUiAction label="Open a Jar draft" onPress={onOpenJarDraft} primary={false} testID="scan-jar-draft" />
-        ) : null}
-        <ShellUiAction
-          label={
-            demoTarget
-              ? `Review $5 demo buy of ${demoTarget.name}`
-              : onOpenJarDraft
-                ? 'Open a Jar draft'
-                : 'Scan another photo'
-          }
-          gold={Boolean(demoTarget)}
-          onPress={demoTarget ? () => onBuyDemo?.(demoTarget.assetId) : (onOpenJarDraft ?? onScanAgain)}
-          testID={demoTarget ? `scan-demo-${demoTarget.assetId}` : onOpenJarDraft ? 'scan-jar-draft' : undefined}
-        />
-      </View>
+      {!inline && actions}
     </View>
   )
 }

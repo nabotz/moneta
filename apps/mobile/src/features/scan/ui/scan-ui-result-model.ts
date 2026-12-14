@@ -163,11 +163,11 @@ export function scanResultsView(result: ScanResult, options: ScanResultsOptions 
  * image, and every tag stays clear of the wordmark and the bottom control band.
  */
 export const TAG_SLOTS = [
-  { left: 6, top: 14 },
-  { left: 44, top: 34 },
-  { left: 10, top: 53 },
-  { left: 48, top: 71 },
-  { left: 18, top: 86 },
+  { left: 6, top: 28 },
+  { left: 40, top: 55 },
+  { left: 78, top: 36 },
+  { left: 45, top: 8 },
+  { left: 18, top: 78 },
 ] as const satisfies readonly { left: number; top: number }[]
 
 export function tagSlotFor(index: number) {

@@ -1,16 +1,19 @@
 import { Camera, CameraView } from 'expo-camera'
 import { launchImageLibraryAsync } from 'expo-image-picker'
-import { useFocusEffect, useRouter } from 'expo-router'
+import { useFocusEffect, useIsFocused, useRouter } from 'expo-router'
 import { Button } from 'heroui-native/button'
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
-import { AppState, Image, Linking, Pressable, Text, View } from 'react-native'
+import { AppState, Image, Linking, Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native'
 
 import { getSampleScan, isMockApi } from '@/features/api/data-access/moneta-api'
 import { useCatalog, useScan } from '@/features/api/data-access/use-moneta-api'
 import { modeForCluster } from '@/features/buy/util/buy-values'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
-import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
+import Animated, { FadeOut, FadeInRight, Easing } from 'react-native-reanimated'
+import { useSafeAreaInsets } from 'react-native-safe-area-context'
+import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
+import { ScanPhotoHeader } from './scan-photo-header'
 import { typography } from '@/theme/typography'
 
 import {
@@ -24,6 +27,7 @@ import type { ScanPhoto } from '../util/scan-image'
 import { scanAssetRoute, scanDemoRoute, scanJarRoute } from '../util/scan-results'
 import { createScanUpload, type ScanUploadState } from '../util/scan-upload'
 import { ScanUiCamera } from './scan-ui-camera'
+import { useReduceMotion } from './scan-ui-result-use-reduce-motion'
 import { ScanUiResults, type ScanUiResultsProps } from './scan-ui-results'
 
 export function ScanFeatureEntry() {
@@ -67,6 +71,13 @@ export function ScanFeatureEntry() {
     )
   }
 
+  function showPhoto(content: ReactNode) {
+    return (
+      <ScanPhotoScreen retake={startOver} expose={photo?.source === 'sample'}>
+        {content}
+      </ScanPhotoScreen>
+    )
+  }
   if (state.status === 'success') {
     const { result, isSampleData } = state
     const canBuy = result.companies.some(({ assetId }) => scanDemoRoute(result, mode, assetId))
@@ -86,9 +97,10 @@ export function ScanFeatureEntry() {
           }
         : undefined,
       onScanAgain: startOver,
+      onSearch: () => router.push('/explore/search'),
     }
 
-    return <ScanResults {...props} canOpenJar={mode !== undefined} />
+    return showPhoto(<ScanResults {...props} canOpenJar={mode !== undefined} />)
   }
 
   const canSubmit = !isMockApi || photo.source === 'sample'
@@ -100,41 +112,78 @@ export function ScanFeatureEntry() {
     error: state.status === 'error' ? state.message : undefined,
   }[state.status]
 
-  return (
-    <ShellUiPage contentClassName="gap-3" contentContainerClassName="py-4">
-      <ScanPhotoPreview uri={photo.uri} />
-      {photo.source === 'sample' ? <SampleCredit /> : null}
-      {message ? (
-        <Text accessibilityLiveRegion="polite" className="text-foreground" style={typography.body}>
-          {message}
-        </Text>
-      ) : null}
-      {state.status === 'uploading' && !isMockApi ? <ScanWaitMessage /> : null}
-      {state.status === 'idle' && canSubmit ? <ScanPrivacy /> : null}
-      {canSubmit && (busy || state.status === 'idle' || (state.status === 'error' && state.retryable)) ? (
-        <ShellUiAction
-          busy={busy}
-          label={busy ? 'Scanning photo' : state.status === 'error' ? 'Retry scan' : 'Scan photo'}
-          onPress={() => submit(photo)}
-        />
-      ) : null}
-      {state.status === 'error' && mode === 'demo' && photo.source === 'sample' && !isMockApi ? (
-        <ScanButton
-          secondary
-          onPress={() => {
-            const sample = getSampleScan()
-            const companies = sample.companies.filter(({ assetId }) => assetId === 'apple')
-            setState({ status: 'success', result: { ...sample, companies }, isSampleData: true })
-          }}
-        >
-          View saved sample result
+  return showPhoto(
+    <ScrollView contentContainerClassName="px-5 pb-6">
+      <ScanPhotoHeader title="Scan" retake={startOver} />
+      <ScanPhotoPreview crop={busy} uri={photo.uri} />
+      <View className="mt-4 gap-3">
+        {message ? (
+          <Text accessibilityLiveRegion="polite" className="text-foreground" style={typography.body}>
+            {message}
+          </Text>
+        ) : null}
+        {busy && <ShellUiListSkeleton label="Finding companies" />}
+        {state.status === 'uploading' && !isMockApi ? <ScanWaitMessage /> : null}
+        {state.status === 'idle' && canSubmit ? <ScanPrivacy /> : null}
+        {canSubmit && (state.status === 'idle' || (state.status === 'error' && state.retryable)) ? (
+          <ShellUiAction label={state.status === 'error' ? 'Retry scan' : 'Scan photo'} onPress={() => submit(photo)} />
+        ) : null}
+        {state.status === 'error' && mode === 'demo' && photo.source === 'sample' && !isMockApi ? (
+          <ScanButton
+            secondary
+            onPress={() => {
+              const sample = getSampleScan()
+              const companies = sample.companies.filter(({ assetId }) => assetId === 'apple')
+              setState({ status: 'success', result: { ...sample, companies }, isSampleData: true })
+            }}
+          >
+            View saved sample result
+          </ScanButton>
+        ) : null}
+        <ScanButton secondary onPress={startOver}>
+          {busy ? 'Cancel' : 'Choose another photo'}
         </ScanButton>
-      ) : null}
-      <ScanButton secondary onPress={startOver}>
-        Choose another photo
-      </ScanButton>
-    </ShellUiPage>
+        {photo.source === 'sample' ? <SampleCredit /> : null}
+      </View>
+    </ScrollView>,
   )
+}
+
+const push = FadeInRight.withInitialValues({ opacity: 0.22, transform: [{ translateX: 16 }] })
+  .duration(220)
+  .easing(Easing.bezier(0.2, 0, 0, 1))
+
+function ScanPhotoScreen({ children, retake, expose }: { children: ReactNode; retake(): void; expose: boolean }) {
+  const focused = useIsFocused()
+  const { isResolved, reduceMotion } = useReduceMotion()
+  const { top, bottom } = useSafeAreaInsets()
+  return (
+    <Modal visible={focused} statusBarTranslucent navigationBarTranslucent onRequestClose={retake}>
+      <Animated.View
+        entering={push}
+        className="flex-1 bg-background"
+        style={{ paddingTop: top, paddingBottom: bottom }}
+      >
+        {children}
+        {expose && isResolved && !reduceMotion && <Exposure />}
+      </Animated.View>
+    </Modal>
+  )
+}
+
+function Exposure() {
+  const [lit, setLit] = useState(true)
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => setLit(false))
+    return () => cancelAnimationFrame(frame)
+  }, [])
+  return lit ? (
+    <Animated.View
+      pointerEvents="none"
+      exiting={FadeOut.duration(155)}
+      style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(255,255,255,.22)' }]}
+    />
+  ) : null
 }
 
 function ScanWaitMessage() {
@@ -167,6 +216,7 @@ function ScanResults({ canOpenJar, ...props }: ScanUiResultsProps & { canOpenJar
     <ScanUiResults
       {...props}
       catalogNames={catalogNames}
+      logos={Object.fromEntries((catalog.data?.data ?? []).map(({ id, logoPath }) => [id, logoPath]))}
       onOpenJarDraft={jarRoute ? () => router.push(jarRoute) : undefined}
     />
   )
@@ -326,7 +376,7 @@ function SampleCredit() {
 
   return (
     <View>
-      <View className="flex-row flex-wrap items-center gap-x-4">
+      <View className="flex-row flex-wrap items-center justify-between gap-x-4">
         <Pressable accessibilityRole="link" className="min-h-12 justify-center" onPress={() => open(samplePhotoSource)}>
           <Text className="text-muted underline" style={typography.caption}>
             Photo by Pang Kakit
@@ -351,13 +401,13 @@ function SampleCredit() {
   )
 }
 
-function ScanPhotoPreview({ uri }: { uri: string }) {
+function ScanPhotoPreview({ uri, crop }: { uri: string; crop: boolean }) {
   return (
-    <View className="overflow-hidden rounded-xl bg-default" style={{ aspectRatio: 4 / 3 }}>
+    <View className="overflow-hidden bg-default" style={{ aspectRatio: 4 / 3, borderRadius: 17 }}>
       <Image
         accessibilityLabel="Selected photo"
         accessible
-        resizeMode="contain"
+        resizeMode={crop ? 'cover' : 'contain'}
         source={{ uri }}
         style={{ width: '100%', height: '100%' }}
       />
