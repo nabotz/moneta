@@ -137,7 +137,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
         >
           {controls}
           <View className="mb-3 gap-0.5">
-            <Text accessibilityRole="header" className="text-foreground" style={typography.ticker}>
+            <Text accessibilityRole="header" className="text-foreground" style={typography.section}>
               {symbol}
             </Text>
             <Text className="text-moneta-secondary" style={typography.caption}>
@@ -222,7 +222,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
                   onSample={(point) => setSample({ history, point })}
                 />
               )}
-              {summary && !leverage && (
+              {summary && (
                 <>
                   <Text accessibilityRole="header" className="text-foreground" style={typography.section}>
                     {summaryCopy[range]} token prices
