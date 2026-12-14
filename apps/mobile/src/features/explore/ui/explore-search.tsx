@@ -170,7 +170,7 @@ function SearchRow({ item }: { item: CatalogItem }) {
   return (
     <Pressable
       accessibilityRole="button"
-      className="flex-row items-center gap-3 rounded-xl py-2 active:bg-moneta-panel"
+      className="flex-row items-center gap-3 border-b border-border py-3 active:bg-moneta-panel"
       style={{ minHeight: 62 }}
       onPressIn={mark.remember}
       onPress={() => {

@@ -113,7 +113,7 @@ export function EtfSection({
               {largest.map((holding) => (
                 <View
                   key={holding.symbol + holding.name}
-                  className="min-h-11 flex-row items-center gap-2.5"
+                  className="min-h-11 flex-row items-center gap-2.5 border-b border-border py-2"
                   accessible
                   accessibilityLabel={`${holding.name}, ${holding.weightLabel}, ${holding.statusLabel}`}
                 >
