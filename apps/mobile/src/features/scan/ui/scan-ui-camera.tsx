@@ -67,7 +67,7 @@ export function ScanUiCamera({
     </DiscoveryButton>
   )
   return (
-    <SafeAreaView edges={['top']} className="flex-1 bg-background">
+    <SafeAreaView edges={['top']} style={styles.screen}>
       <View style={styles.viewfinder}>
         {open ? (
           <CameraView
@@ -193,6 +193,7 @@ export function ScanUiCamera({
 }
 
 const styles = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: '#08080a' },
   viewfinder: { flex: 1, backgroundColor: '#08080a' },
   controls: { flexGrow: 1, paddingHorizontal: 20, paddingBottom: 18 },
   guides: { flexGrow: 1, minHeight: 124, marginHorizontal: 30, marginTop: 54, marginBottom: 36 },

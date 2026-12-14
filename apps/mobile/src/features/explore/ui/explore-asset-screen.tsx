@@ -4,6 +4,7 @@ import { useMemo, useState } from 'react'
 import { RefreshControl, ScrollView, Text, useWindowDimensions, View } from 'react-native'
 import Animated, { Easing, FadeInRight } from 'react-native-reanimated'
 import { SafeAreaView } from 'react-native-safe-area-context'
+import { useCSSVariable } from 'uniwind'
 
 import { Attribution } from '@/features/api/ui/attribution'
 import { isMockApi } from '@/features/api/data-access/moneta-api'
@@ -51,6 +52,7 @@ const enter = FadeInRight.withInitialValues({ opacity: 0.22, transform: [{ trans
 
 export function ExploreAssetScreen({ assetId }: { assetId: string }) {
   const router = useRouter()
+  const backgroundColor = useCSSVariable('--background') as string
   const { width, fontScale } = useWindowDimensions()
   const compact = width / fontScale < 315
   const [range, setRange] = useState<ChartRange>('7d')
@@ -111,7 +113,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
 
   if (!header || isUnknownAsset) {
     return (
-      <SafeAreaView className="flex-1 bg-background px-5">
+      <SafeAreaView style={{ flex: 1, backgroundColor, paddingHorizontal: 20 }}>
         {controls}
         {catalog.isPending || detail.isPending ? (
           <ShellUiListSkeleton label="Loading asset" showTotal />
@@ -127,8 +129,8 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
     )
   }
   return (
-    <SafeAreaView className="flex-1 bg-background" edges={['top', 'bottom']}>
-      <Animated.View entering={enter} className="flex-1">
+    <SafeAreaView style={{ flex: 1, backgroundColor }} edges={['top', 'bottom']}>
+      <Animated.View entering={enter} style={{ flex: 1 }}>
         <ScrollView
           contentContainerClassName="px-5 pb-4"
           refreshControl={
