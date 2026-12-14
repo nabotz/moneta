@@ -65,9 +65,11 @@ export function ReceiptSharePreview({
   const drag = usePanGesture({
     activeOffsetY: 5,
     onUpdate: ({ translationY }) => {
+      'worklet'
       if (!reduced) translate.set(Math.max(0, translationY))
     },
     onDeactivate: ({ translationY, canceled }) => {
+      'worklet'
       if (!canceled && translationY > 44) scheduleOnRN(dismiss)
       else if (!reduced) translate.set(withTiming(0, { duration: 150, easing: ease }))
     },

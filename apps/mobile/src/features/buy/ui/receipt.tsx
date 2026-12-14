@@ -17,6 +17,7 @@ import { typography } from '@/theme/typography'
 import type { BuyReceipt } from '../data-access/buy-receipts'
 import { formatSkrPrice } from '../util/buy-values'
 import { formatSkrTime } from '../util/demo-skr-payment'
+import { receiptShareText } from '../util/receipt-share-text'
 import { PurchasedMark } from './buy-success'
 import { formatUsd } from './buy-ui'
 import { ReceiptSharePreview } from './receipt-share-preview'
@@ -96,8 +97,7 @@ export function Receipt({
   function openPreview() {
     if (!canShare.current) return
     setShareError(false)
-    const name = assetName.replace(/\s+/g, ' ').trim()
-    setPreview(`Moneta receipt\n${demo ? 'Simulated Demo buy' : 'Real Mainnet buy'} of ${name}.\nSeeker verified`)
+    setPreview(receiptShareText(receipt.mode, assetName))
   }
   function sendPreview(message: string) {
     if (!canShare.current) return
