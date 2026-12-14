@@ -148,4 +148,5 @@
 | 14 Dec | Explore search indexes normalized catalog fields per snapshot, debounces text by 150 ms, caps results at 100 and retains the existing Explore screen and mover queries under the search route. | owner approved batch, relayed by Claude, coordinator |
 | 14 Dec | Memoize Jar arcs, mix rows and Explore mover cards, downsample small company marks on image load, and pause screen-owned Jar clocks while blurred; retain the root clock required by widget and alert publishing. | owner approved batch, relayed by Claude, coordinator |
 | 14 Dec | Keep Worker rate-limit reads edge-cached for 60 seconds, schedule counter writes with `ExecutionContext.waitUntil`, and exclude health, logo and Android association metadata routes from the limiter to remove remote KV latency from hot paths. | Claude, coordinator |
+| 15 Dec | Edit the Moneta demo in a standalone Remotion project. Use emotional ElevenLabs v3 narration and the per-scene script in [narration.json](release/video/narration.json), with a 2:50 cap. | Owner chose Remotion and the voice direction, relayed by Claude, coordinator. |
 

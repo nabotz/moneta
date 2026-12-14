@@ -1,0 +1,10 @@
+/node_modules/
+/out/*
+!/out/preview/
+/out/preview/*
+!/out/preview/hook.png
+!/out/preview/wallet.png
+!/out/preview/end-card.png
+/public/audio/
+/public/clips/
+/public/music.mp3

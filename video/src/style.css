@@ -1,0 +1,155 @@
+.moneta-demo {
+  --base: #0a0a0b;
+  --charcoal: #2b2b30;
+  --gold: #e9b44c;
+  --ink: #f4f4f5;
+  --secondary: #a5a5af;
+  --phone-radius: 34px;
+  overflow: hidden;
+  background: var(--base);
+  color: var(--ink);
+  font-family: Geist, Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.moneta-demo h1,
+.moneta-demo p {
+  margin: 0;
+}
+
+.shot {
+  background: var(--base);
+  overflow: hidden;
+}
+
+.scene-title {
+  position: absolute;
+  left: 108px;
+  top: 50%;
+  width: 580px;
+  transform: translateY(calc(-50% - 35px));
+}
+
+.scene-title .chapter {
+  color: var(--gold);
+  font-size: 24px;
+  font-weight: 550;
+  margin-bottom: 20px;
+}
+
+.scene-title h1,
+.end-card h1 {
+  font-size: 80px;
+  font-weight: 640;
+  line-height: 1.02;
+  letter-spacing: -4px;
+  text-wrap: balance;
+}
+
+.phone-anchor {
+  position: absolute;
+  inset: 0 0 70px;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.phone {
+  box-sizing: border-box;
+  height: 794px;
+  width: 367px;
+  padding: 8px;
+  border: 1px solid #525258;
+  border-radius: var(--phone-radius);
+  background: var(--charcoal);
+  box-shadow: 0 20px 52px #0008;
+}
+
+.screen {
+  height: 100%;
+  overflow: hidden;
+  border-radius: calc(var(--phone-radius) - 9px);
+  background: var(--base);
+  display: grid;
+  place-items: center;
+}
+
+.scene-labels {
+  position: absolute;
+  top: 50%;
+  left: 1230px;
+  transform: translateY(calc(-50% - 35px));
+  color: var(--secondary);
+  font-size: 23px;
+  line-height: 1.45;
+}
+
+.scene-labels .demo-label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.photo-credit {
+  position: absolute;
+  top: 44px;
+  right: 56px;
+  padding: 8px 13px;
+  background: #0a0a0be0;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+.end-card {
+  position: absolute;
+  inset: 0 0 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.argus {
+  width: 154px;
+  height: 154px;
+  border-radius: var(--phone-radius);
+  margin-bottom: 38px;
+}
+
+.end-card p {
+  color: var(--secondary);
+  font-size: 26px;
+  line-height: 1.45;
+}
+
+.end-card .site {
+  margin: 29px 0 8px;
+  color: var(--gold);
+  font-size: 34px;
+  font-weight: 550;
+}
+
+.end-card .credits {
+  margin-top: 37px;
+  font-size: 23px;
+}
+
+.caption {
+  position: absolute;
+  left: 80px;
+  right: 80px;
+  bottom: 40px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.caption span {
+  padding: 12px 25px 14px;
+  border-radius: 12px;
+  background: #151518eb;
+}
