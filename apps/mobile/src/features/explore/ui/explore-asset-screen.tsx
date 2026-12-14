@@ -1,9 +1,9 @@
-import type { AssetDetail, CatalogItem, ChartRange, EtfProfile } from '@moneta/shared'
-import { Stack, useRouter } from 'expo-router'
-import { Button } from 'heroui-native/button'
+import type { AssetDetail, CatalogItem, ChartRange } from '@moneta/shared'
+import { useRouter } from 'expo-router'
 import { useMemo, useState } from 'react'
-import { Pressable, RefreshControl, ScrollView, Text, View } from 'react-native'
-import { useReducedMotion } from 'react-native-reanimated'
+import { RefreshControl, ScrollView, Text, useWindowDimensions, View } from 'react-native'
+import Animated, { Easing, FadeInRight } from 'react-native-reanimated'
+import { SafeAreaView } from 'react-native-safe-area-context'
 
 import { Attribution } from '@/features/api/ui/attribution'
 import { isMockApi } from '@/features/api/data-access/moneta-api'
@@ -15,14 +15,9 @@ import {
   responseIsStale,
 } from '@/features/explore/data-access/use-explore'
 import { buyableState } from '@/features/explore/util/catalog-filter'
-import { chartChange, chartWithQuote } from '@/features/explore/util/chart'
-import {
-  LEVERAGED_ETF_WARNING,
-  fundFacts,
-  isLeveraged,
-  sortedHoldings,
-  sortedSectors,
-} from '@/features/explore/util/etf'
+import { chartChange } from '@/features/explore/util/chart'
+import { priceSamples, priceSummary, type PriceSample } from '@/features/explore/util/chart-scrub'
+import { fundFacts, isLeveraged, sortedHoldings, sortedSectors } from '@/features/explore/util/etf'
 import {
   describeError,
   formatIsoDate,
@@ -31,375 +26,322 @@ import {
   formatSourceAge,
 } from '@/features/explore/util/format'
 import { sourcedInsights } from '@/features/explore/util/insights'
-import { ExploreUiChart } from '@/features/explore/ui/explore-ui-chart'
-import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
-import {
-  ExploreUiChange,
-  ExploreUiFact,
-  ExploreUiNotice,
-  ExploreUiWeightBar,
-} from '@/features/explore/ui/explore-ui-atoms'
-import { ShellUiPinTag } from '@/features/shell/ui/shell-ui-pin-tag'
+import { ExploreUiChart, sampleTime } from '@/features/explore/ui/explore-ui-chart'
+import { ExploreUiFact, ExploreUiNotice } from '@/features/explore/ui/explore-ui-atoms'
 import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
-import { ShellUiSegmentedControl } from '@/features/shell/ui/shell-ui-segmented-control'
+import { ShellUiMoney } from '@/features/shell/ui/shell-ui-money'
 import { ellipsify } from '@/features/wallet/util/ellipsify'
 import { typography } from '@/theme/typography'
+import { DiscoveryTool, PanelLight } from './discovery-controls'
+import { DiscoveryMark } from './discovery-mark'
+import { DiscoverySegments } from './discovery-segments'
+import { EtfSection } from './explore-etf-section'
 
-const RANGES: readonly { id: ChartRange; label: string }[] = [
+const ranges = [
   { id: '7d', label: '1W' },
   { id: '30d', label: '1M' },
   { id: '1y', label: '1Y' },
-]
+] as const
+const rangeCopy = { '7d': 'Past 7 days', '30d': 'Past 30 days', '1y': 'Past year' } as const
+const summaryCopy = { '7d': '7-day', '30d': '30-day', '1y': 'One-year' } as const
+const enter = FadeInRight.withInitialValues({ opacity: 0.22, transform: [{ translateX: 16 }] })
+  .duration(220)
+  .easing(Easing.bezier(0.2, 0, 0, 1))
 
-/**
- * `/explore/[assetId]`. Reusable from Scan (T5) because it takes the catalog id as the only input and
- * reads everything else through the proxy hooks.
- */
 export function ExploreAssetScreen({ assetId }: { assetId: string }) {
   const router = useRouter()
-  const reduceMotion = useReducedMotion()
+  const { width, fontScale } = useWindowDimensions()
+  const compact = width / fontScale < 315
   const [range, setRange] = useState<ChartRange>('7d')
+  const [sample, setSample] = useState<{ history: readonly PriceSample[]; point?: PriceSample }>()
   const catalog = useExploreCatalog()
   const { detail, entry, isUnknownAsset } = useExploreAsset(assetId, range, catalog.index)
   const refresh = useExploreRefresh(assetId)
-
-  const isEtf = (entry?.type ?? detail.data?.data.type) === 'etf'
-  const embeddedProfile = detail.data?.data.etf
-  const etf = useExploreEtf(assetId, isEtf, embeddedProfile)
+  const asset = detail.data?.data
+  const header = entry ?? asset
+  const isEtf = header?.type === 'etf'
+  const etf = useExploreEtf(assetId, isEtf, asset?.etf)
   const profile = etf.profile
-  const data = detail.data?.meta
-  const leverage = isLeveraged(entry, profile)
-
-  const holdings = useMemo(() => (profile ? sortedHoldings(profile, catalog.index) : []), [catalog.index, profile])
+  const leverage = isLeveraged(header, profile)
+  const holdings = useMemo(() => (profile ? sortedHoldings(profile, catalog.index) : []), [profile, catalog.index])
   const sectors = useMemo(() => (profile ? sortedSectors(profile) : []), [profile])
   const facts = useMemo(() => (profile ? fundFacts(profile) : undefined), [profile])
-  const insights = useMemo(() => sourcedInsights(detail.data?.data.whyItMoved), [detail.data])
+  const insights = useMemo(() => sourcedInsights(asset?.whyItMoved), [asset?.whyItMoved])
+  const chart = asset?.chart
+  const history = useMemo(() => priceSamples(chart?.range === range ? chart.points : []), [chart, range])
+  const summary = priceSummary(history)
+  const focused = sample?.history === history ? sample.point : undefined
 
-  if (catalog.isPending) {
-    return (
-      <View className="flex-1 bg-background px-4 pt-4">
-        <ShellUiListSkeleton label="Loading asset" showTotal />
-      </View>
-    )
-  }
-
-  if (catalog.isError && !catalog.data && !detail.data) {
-    return (
-      <ScrollView className="flex-1 bg-background" contentContainerClassName="gap-4 px-4 py-4">
-        <ExploreUiNotice title="The catalog did not load">{describeError(catalog.error).message}</ExploreUiNotice>
-        <Button className="min-h-12 rounded-xl" variant="outline" onPress={() => void catalog.refetch()}>
-          Try again
-        </Button>
-      </ScrollView>
-    )
-  }
-
-  if (isUnknownAsset) {
-    return (
-      <ScrollView className="flex-1 bg-background" contentContainerClassName="gap-4 px-4 py-4">
-        <ExploreUiNotice title="No asset with that id">
-          The link points to “{assetId}”, which is not in the Moneta catalog.
-        </ExploreUiNotice>
-        <Button className="min-h-12 rounded-xl" variant="outline" onPress={() => router.back()}>
-          Back to Explore
-        </Button>
-      </ScrollView>
-    )
-  }
-
-  const header = entry ?? detail.data?.data
-  const quote = detail.data ? detail.data.data.quote : (header?.quote ?? null)
-  const title = detail.data?.data.name ?? header?.name ?? assetId
-  const symbol = detail.data?.data.symbol ?? header?.symbol ?? assetId
-  const state = header ? buyableState({ ...header, quote }) : 'no-listing'
-  const canBuy = state === 'buyable'
-  const chart = detail.data?.data.chart
-  const chartPoints = chart ? chartWithQuote(chart.points, quote) : []
-  const rangeChange = chart && (!quote || chart.range !== '7d') ? chartChange(chartPoints) : undefined
-
-  return (
-    <View className="flex-1 bg-background">
-      <Stack.Screen options={{ title: symbol }} />
-      <ScrollView
-        contentContainerClassName="gap-6 px-4 pb-10 pt-3"
-        refreshControl={
-          <RefreshControl
-            accessibilityLabel="Refresh this asset"
-            onRefresh={() => void refresh()}
-            refreshing={detail.isRefetching || catalog.isRefetching}
-          />
-        }
-      >
-        <View className="gap-2">
-          <View className="flex-row items-center gap-3">
-            <ExploreUiCompanyMark logoPath={detail.data?.data.logoPath ?? header?.logoPath} size={48} symbol={symbol} />
-            <View className="flex-1 items-start gap-1">
-              <Text className="text-foreground" style={typography.screenTitle}>
-                {title}
-              </Text>
-              <ShellUiPinTag animate={!reduceMotion} text={symbol} />
-            </View>
-          </View>
-          {quote ? (
-            <>
-              <Text
-                className="text-foreground"
-                maxFontSizeMultiplier={1.6}
-                style={[typography.hero, typography.amount]}
-              >
-                {formatMoney(quote.price, quote.currency)}
-              </Text>
-              <ExploreUiChange caption="over the last 7 days" change={quote.change7d} />
-              <Text className="text-muted" style={typography.caption}>
-                Token market price on Solana. It can differ from the share price on a stock exchange.
-              </Text>
-            </>
-          ) : (
-            <ExploreUiNotice title="No price right now">
-              Moneta has no current token price for this asset, so it shows no buy action.
-            </ExploreUiNotice>
-          )}
-          {isMockApi ? (
-            <Text className="text-muted" style={typography.caption}>
-              Sample market data
-            </Text>
-          ) : null}
-          {responseIsStale(data) ? (
-            <Text className="text-muted" style={typography.caption}>
-              Showing the last saved prices. The market source did not answer just now.
-            </Text>
-          ) : null}
-        </View>
-
-        <View className="gap-3">
-          <ShellUiSegmentedControl active={range} onChange={setRange} options={RANGES} pill />
-          {detail.isPending ? <ShellUiListSkeleton label="Loading chart" /> : null}
-          {detail.isError ? (
-            <View className="gap-2">
-              <Text className="text-foreground" style={typography.body}>
-                {describeError(detail.error).message}
-              </Text>
-              <Pressable
-                accessibilityRole="button"
-                className="min-h-11 justify-center"
-                onPress={() => void detail.refetch()}
-              >
-                <Text className="text-foreground underline" style={typography.strong}>
-                  Try again
-                </Text>
-              </Pressable>
-            </View>
-          ) : null}
-          {detail.data ? (
-            <>
-              <ExploreUiChart
-                label={RANGES.find((option) => option.id === detail.data.data.chart.range)?.label ?? 'Chart'}
-                points={chartPoints}
-              />
-              {rangeChange === undefined ? null : (
-                <ExploreUiChange caption={`over the last ${detail.data.data.chart.range}`} change={rangeChange} />
-              )}
-            </>
-          ) : null}
-        </View>
-
-        {insights.length ? (
-          <View className="gap-3 border-t border-border pt-4">
-            <Text className="text-foreground" style={typography.title}>
-              Why it moved
-            </Text>
-            {insights.map((insight) => (
-              <View key={`${insight.title}-${insight.postedAt}`} className="gap-1">
-                <Text className="text-foreground" style={typography.strong}>
-                  {insight.title}
-                </Text>
-                {insight.summary ? (
-                  <Text className="text-muted" style={typography.body}>
-                    {insight.summary}
-                  </Text>
-                ) : null}
-                <Text className="text-muted" style={typography.caption}>
-                  {formatSourceAge(insight.postedAt)}
-                </Text>
-              </View>
-            ))}
-          </View>
-        ) : null}
-
-        {isEtf ? (
-          <EtfSection
-            entry={header}
-            error={etf.isError ? describeError(etf.error) : undefined}
-            facts={facts}
-            holdings={holdings}
-            isMissing={etf.isProfileMissing}
-            isPending={etf.isPending && !profile}
-            isStale={responseIsStale(etf.data?.meta)}
-            leverage={leverage}
-            onRetry={() => void etf.refetch()}
-            profile={profile}
-            sectors={sectors}
-          />
-        ) : null}
-
-        <TokenFacts detail={detail.data?.data} />
-
-        <Attribution />
-      </ScrollView>
-
-      <View className="gap-1 border-t border-border bg-background px-4 py-3">
-        <ShellUiAction
-          disabled={!canBuy}
-          gold={canBuy}
-          label={canBuy ? `Buy $5 of ${title}` : 'Buying is not open for this asset'}
-          onPress={() => router.push({ pathname: '/buy', params: { assetId, amountCents: '500' } })}
+  const catalogQuote = entry?.quote ?? null
+  const detailQuote = asset?.quote ?? null
+  const quote =
+    asset && (!detailQuote || !catalogQuote || Date.parse(detailQuote.updatedAt) >= Date.parse(catalogQuote.updatedAt))
+      ? detailQuote
+      : catalogQuote
+  const currentPrice = quote && quote.price > 0 ? quote.price : undefined
+  const currency = quote?.currency ?? 'usd'
+  const historicalLow = leverage && currentPrice === undefined && summary ? summary.low : undefined
+  const price = focused?.p ?? currentPrice ?? historicalLow
+  const change = range === '7d' ? quote?.change7d : chartChange(history)
+  const stale =
+    responseIsStale(detail.data?.meta) ||
+    (!asset && responseIsStale(catalog.data?.meta)) ||
+    detail.fetchStatus === 'paused'
+  const canBuy = !!header && !stale && buyableState({ ...header, quote }) === 'buyable'
+  const title = header?.name ?? assetId
+  const symbol = header?.symbol ?? assetId
+  const detailError = detail.isError && !(isMockApi && header) ? describeError(detail.error) : undefined
+  const back = () => (router.canGoBack() ? router.back() : router.replace('/explore'))
+  const controls = (
+    <View
+      className="flex-row items-center justify-between"
+      style={{ height: 58, marginHorizontal: -4, marginBottom: 6 }}
+    >
+      <DiscoveryTool name="back" label="Back" onPress={back} />
+      {canBuy && (
+        <DiscoveryTool
+          name="plus"
+          label="Add to Jar"
+          onPress={() => router.navigate({ pathname: '/jar', params: { addAsset: assetId } })}
         />
-        {canBuy ? (
-          <ShellUiAction
-            label="Add to Jar"
-            onPress={() => router.navigate({ pathname: '/jar', params: { addAsset: assetId } })}
-            primary={false}
-          />
-        ) : null}
-        {!canBuy ? (
-          <Text className="pt-2 text-muted" style={typography.caption}>
-            Buying opens only when the Solana listing has a live price and enough liquidity.
-          </Text>
-        ) : null}
-      </View>
+      )}
     </View>
   )
-}
 
-function EtfSection({
-  entry,
-  error,
-  facts,
-  holdings,
-  isMissing,
-  isPending,
-  isStale,
-  leverage,
-  onRetry,
-  profile,
-  sectors,
-}: {
-  entry?: CatalogItem
-  error?: { message: string; canRetry: boolean }
-  facts?: ReturnType<typeof fundFacts>
-  holdings: ReturnType<typeof sortedHoldings>
-  isMissing: boolean
-  isPending: boolean
-  isStale: boolean
-  leverage: boolean
-  onRetry: () => void
-  profile?: EtfProfile
-  sectors: ReturnType<typeof sortedSectors>
-}) {
+  if (!header || isUnknownAsset) {
+    return (
+      <SafeAreaView className="flex-1 bg-background px-5">
+        {controls}
+        {catalog.isPending || detail.isPending ? (
+          <ShellUiListSkeleton label="Loading asset" showTotal />
+        ) : (
+          <ExploreUiNotice title={isUnknownAsset ? 'Asset unavailable' : 'The catalog did not load'}>
+            {isUnknownAsset
+              ? 'Open an asset from Explore to see its market details.'
+              : describeError(catalog.error ?? detail.error).message}
+          </ExploreUiNotice>
+        )}
+        {catalog.isError && <ShellUiAction label="Try again" primary={false} onPress={() => void refresh()} />}
+      </SafeAreaView>
+    )
+  }
   return (
-    <View className="gap-3 border-t border-border pt-4">
-      <Text className="text-foreground" style={typography.title}>
-        Fund overview
-      </Text>
-
-      {leverage ? (
-        <ExploreUiNotice title="Leveraged fund" tone="warning">
-          {LEVERAGED_ETF_WARNING}
-        </ExploreUiNotice>
-      ) : null}
-
-      {isPending ? <ShellUiListSkeleton label="Loading fund details" /> : null}
-
-      {isMissing || error ? (
-        <View className="gap-2">
-          <Text className="text-foreground" style={typography.body}>
-            Moneta has no fund profile for {entry?.symbol ?? 'this fund'} yet, so holdings, sectors and fees are not
-            shown. The price above is still the live token price.
-          </Text>
-          {error ? (
-            <Text className="text-muted" style={typography.caption}>
-              {error.message}
+    <SafeAreaView className="flex-1 bg-background" edges={['top', 'bottom']}>
+      <Animated.View entering={enter} className="flex-1">
+        <ScrollView
+          contentContainerClassName="px-5 pb-4"
+          refreshControl={
+            <RefreshControl refreshing={detail.isRefetching || catalog.isRefetching} onRefresh={() => void refresh()} />
+          }
+        >
+          {controls}
+          <View className="mb-3 gap-0.5">
+            <Text accessibilityRole="header" className="text-foreground" style={typography.section}>
+              {symbol}
             </Text>
-          ) : null}
-          {error?.canRetry === false ? null : (
-            <Pressable accessibilityRole="button" className="min-h-11 justify-center" onPress={onRetry}>
-              <Text className="text-foreground underline" style={typography.strong}>
-                Try again
-              </Text>
-            </Pressable>
-          )}
-        </View>
-      ) : null}
-
-      {profile ? (
-        <>
-          {isStale ? (
-            <Text className="text-muted" style={typography.caption}>
-              Showing the last saved fund data.
+            <Text className="text-moneta-secondary" style={typography.caption}>
+              {title}
             </Text>
-          ) : null}
-          <View className="gap-2">
-            <ExploreUiFact label="Expense ratio" tabular value={facts?.expenseRatio ?? 'Not available'} />
-            {facts?.dividendYield ? <ExploreUiFact label="Dividend yield" tabular value={facts.dividendYield} /> : null}
-            {facts?.netAssets ? <ExploreUiFact label="Net assets" tabular value={facts.netAssets} /> : null}
-            <ExploreUiFact label="Fund data date" tabular value={formatIsoDate(profile.updatedAt)} />
-            {facts?.topHoldingsShare ? (
-              <ExploreUiFact label="Share in listed holdings" tabular value={facts.topHoldingsShare} />
-            ) : null}
           </View>
-
-          {sectors.length ? (
-            <View className="gap-3 pt-2">
-              <Text className="text-foreground" style={typography.strong}>
-                Sector allocation
-              </Text>
-              {sectors.map((sector) => (
-                <View key={sector.sector} className="gap-1">
-                  <View className="flex-row flex-wrap items-baseline justify-between gap-x-3">
-                    <Text className="flex-shrink text-foreground" style={typography.body}>
-                      {sector.sector}
+          <View className="mb-3.5 flex-row items-center justify-between gap-2">
+            <View className="flex-1">
+              {historicalLow !== undefined && !focused && (
+                <Text style={typography.label} className="text-moneta-secondary">
+                  {summaryCopy[range]} low
+                </Text>
+              )}
+              {price === undefined ? (
+                <Text className="text-foreground" style={typography.title}>
+                  Price unavailable
+                </Text>
+              ) : (
+                <ShellUiMoney
+                  style={[
+                    typography.hero,
+                    { fontSize: compact ? 27 : 35, lineHeight: compact ? 34 : 41, fontWeight: '700' },
+                  ]}
+                  value={formatMoney(price, currency)}
+                />
+              )}
+              <View className="mt-1 flex-row flex-wrap items-baseline gap-x-1.5">
+                {focused ? (
+                  <Text style={typography.label} className="text-moneta-secondary">
+                    {sampleTime(focused.t)}
+                  </Text>
+                ) : change === undefined ? null : (
+                  <>
+                    <Text
+                      style={[typography.label, typography.amount, { fontSize: 14 }]}
+                      className={
+                        change > 0 ? 'text-moneta-up' : change < 0 ? 'text-moneta-down' : 'text-moneta-secondary'
+                      }
+                    >
+                      {change < 0 ? '−' : change > 0 ? '+' : ''}
+                      {formatPercentChange(change)}
                     </Text>
-                    <Text className="text-muted" style={[typography.body, typography.amount]}>
-                      {sector.weightLabel}
+                    <Text style={typography.label} className="text-moneta-secondary">
+                      {rangeCopy[range]}
                     </Text>
+                  </>
+                )}
+              </View>
+            </View>
+            <View
+              className="items-center justify-center bg-moneta-panel"
+              style={{ width: 52, height: 52, borderRadius: 13 }}
+            >
+              <DiscoveryMark
+                arrivalId={assetId}
+                logoPath={asset?.logoPath ?? header.logoPath}
+                size={38}
+                symbol={symbol}
+              />
+            </View>
+          </View>
+          {(!isEtf || asset || detail.isPending) && (
+            <View className="mb-3 gap-4">
+              <DiscoverySegments<ChartRange>
+                active={range}
+                options={ranges}
+                onChange={(value) => {
+                  setSample(undefined)
+                  setRange(value)
+                }}
+                period
+              />
+              {detail.isPending ? (
+                <ShellUiListSkeleton label="Loading price history" />
+              ) : (
+                <ExploreUiChart
+                  key={`${range}:${detail.dataUpdatedAt}`}
+                  currency={currency}
+                  label={symbol}
+                  points={history}
+                  extrema={historicalLow !== undefined ? summary : undefined}
+                  onSample={(point) => setSample({ history, point })}
+                />
+              )}
+              {summary && (
+                <>
+                  <Text accessibilityRole="header" className="text-foreground" style={typography.section}>
+                    {summaryCopy[range]} token prices
+                  </Text>
+                  <View className="overflow-hidden bg-moneta-panel px-3.5 py-1.5" style={{ borderRadius: 22 }}>
+                    <PanelLight />
+                    <View className={compact ? 'gap-y-1' : 'flex-row flex-wrap gap-x-4'}>
+                      {(
+                        [
+                          ['First', summary.first],
+                          ['High', summary.high],
+                          ['Last', summary.last],
+                          ['Low', summary.low],
+                        ] as const
+                      ).map(([label, value]) => (
+                        <View
+                          key={label}
+                          className="min-h-[34px] flex-row flex-wrap items-center justify-between gap-x-2"
+                          style={{ width: compact ? '100%' : '47%' }}
+                        >
+                          <Text className="text-moneta-secondary" style={typography.label}>
+                            {label}
+                          </Text>
+                          <Text className="text-foreground" style={[typography.strong, typography.amount]}>
+                            {formatMoney(value, currency)}
+                          </Text>
+                        </View>
+                      ))}
+                    </View>
                   </View>
-                  <ExploreUiWeightBar fraction={sector.weight} label={`${sector.sector}, ${sector.weightLabel}`} />
+                </>
+              )}
+            </View>
+          )}
+          <Text className="mb-2 text-moneta-secondary" style={typography.label}>
+            {header.type === 'stock'
+              ? 'Token price on Solana. The exchange share price can differ.'
+              : 'Token price on Solana.'}
+          </Text>
+          {stale && (
+            <Text className="mb-2 text-moneta-secondary" style={typography.body}>
+              Showing the last saved prices.
+            </Text>
+          )}
+          {detailError && (
+            <>
+              <Text className="text-moneta-secondary" style={typography.body}>
+                {detailError.message}
+              </Text>
+              {detailError.canRetry && (
+                <ShellUiAction primary={false} label="Try again" onPress={() => void detail.refetch()} />
+              )}
+            </>
+          )}
+          {insights.length > 0 && (
+            <View className="gap-2 py-3">
+              <Text accessibilityRole="header" className="text-foreground" style={typography.section}>
+                Why it moved
+              </Text>
+              {insights.map((insight) => (
+                <View key={insight.title + insight.postedAt} className="gap-1">
+                  <Text className="text-moneta-secondary" style={typography.body}>
+                    {insight.summary || insight.title}
+                  </Text>
+                  <Text className="text-moneta-secondary" style={typography.caption}>
+                    {formatSourceAge(insight.postedAt)}
+                  </Text>
                 </View>
               ))}
             </View>
-          ) : null}
-
-          <View className="gap-3 pt-2">
-            <Text className="text-foreground" style={typography.strong}>
-              Largest holdings
+          )}
+          {isEtf && (
+            <EtfSection
+              entry={header}
+              catalog={catalog.index}
+              error={etf.isError ? describeError(etf.error) : undefined}
+              facts={facts}
+              holdings={holdings}
+              isMissing={etf.isProfileMissing}
+              isPending={etf.isPending && !profile}
+              isStale={responseIsStale(etf.data?.meta)}
+              leverage={leverage}
+              onRetry={() => void etf.refetch()}
+              profile={profile}
+              sectors={sectors}
+            />
+          )}
+          <TokenFacts entry={header} detail={asset} />
+          {!canBuy && (
+            <Text className="mt-2 text-moneta-secondary" style={typography.caption}>
+              Buying opens only when the Solana listing has a live price and enough liquidity.
             </Text>
-            {holdings.slice(0, 10).map((holding) => (
-              <View key={`${holding.symbol}-${holding.name}`} className="gap-1">
-                <View className="flex-row flex-wrap items-baseline justify-between gap-x-3">
-                  <Text className="flex-shrink text-foreground" style={typography.body}>
-                    {holding.name}
-                  </Text>
-                  <Text className="text-muted" style={[typography.body, typography.amount]}>
-                    {holding.weightLabel}
-                  </Text>
-                </View>
-                <ExploreUiWeightBar fraction={holding.weight} label={`${holding.symbol}, ${holding.weightLabel}`} />
-                <Text className="text-muted" style={typography.caption}>
-                  {holding.symbol} {holding.statusLabel}
-                </Text>
-              </View>
-            ))}
+          )}
+          <Text className="mt-3 text-moneta-secondary" style={typography.caption}>
+            Not financial advice.
+          </Text>
+        </ScrollView>
+        <View className="bg-background px-5 pb-1.5">
+          <View className="flex-row flex-wrap items-center justify-center gap-x-2">
+            <Attribution />
+            {isMockApi && (
+              <Text className="text-moneta-secondary" style={typography.caption}>
+                Sample market data
+              </Text>
+            )}
           </View>
-        </>
-      ) : null}
-    </View>
+          <ShellUiAction
+            disabled={!canBuy}
+            gold={canBuy}
+            label={canBuy ? `Buy $5 of ${title}` : 'Buying unavailable'}
+            onPress={() => router.push({ pathname: '/buy', params: { assetId, amountCents: '500' } })}
+          />
+        </View>
+      </Animated.View>
+    </SafeAreaView>
   )
 }
 
-function TokenFacts({ detail }: { detail?: AssetDetail }) {
-  const entry = detail
-  if (!entry) return null
+function TokenFacts({ entry, detail }: { entry: CatalogItem; detail?: AssetDetail }) {
   return (
     <View className="gap-2 border-t border-border pt-4">
       <Text className="text-foreground" style={typography.title}>
@@ -421,20 +363,24 @@ function TokenFacts({ detail }: { detail?: AssetDetail }) {
           No Solana listing is available for this asset yet.
         </Text>
       )}
-      {entry.holdersOnchain !== undefined ? (
+      {detail?.holdersOnchain !== undefined ? (
         <ExploreUiFact
           label="Holders on Solana"
           tabular
-          value={new Intl.NumberFormat('en-US').format(entry.holdersOnchain)}
+          value={new Intl.NumberFormat('en-US').format(detail.holdersOnchain)}
         />
       ) : null}
-      <ExploreUiFact
-        label="Issuer can freeze or pause"
-        value={entry.risk.freezable || entry.risk.pausable ? 'Yes' : 'No'}
-      />
-      <Text className="text-muted" style={typography.body}>
-        {entry.risk.note}
-      </Text>
+      {detail && (
+        <>
+          <ExploreUiFact
+            label="Issuer can freeze or pause"
+            value={detail.risk.freezable || detail.risk.pausable ? 'Yes' : 'No'}
+          />
+          <Text className="text-moneta-secondary" style={typography.body}>
+            {detail.risk.note}
+          </Text>
+        </>
+      )}
       {entry.sector ? <ExploreUiFact label="Sector" value={entry.sector} /> : null}
       {entry.quote ? (
         <ExploreUiFact label="24-hour change" tabular value={formatPercentChange(entry.quote.change24h)} />

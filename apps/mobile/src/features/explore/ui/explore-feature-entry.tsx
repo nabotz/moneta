@@ -194,7 +194,7 @@ export function ExploreFeatureEntry() {
           scroll={scroll}
           onSearch={() => {
             list.current?.scrollToOffset({ offset: 0, animated: false })
-            setSearching(true)
+            router.push('/explore/search')
           }}
         />
       )}

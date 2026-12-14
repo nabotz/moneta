@@ -1,4 +1,6 @@
-import { ShellUiPinTag } from '@/features/shell/ui/shell-ui-pin-tag'
+import { Text, View } from 'react-native'
+import Animated, { FadeIn } from 'react-native-reanimated'
+import { typography } from '@/theme/typography'
 import { TAG_TICKER_DURATION_MS, shouldAnimateTags } from './scan-ui-result-motion'
 
 /** Scan matches have fixed display slots on the photo. The API supplies no object coordinates. */
@@ -20,14 +22,28 @@ export function ScanUiResultTag({
   ticker: string
 }) {
   return (
-    <ShellUiPinTag
-      animate={shouldAnimateTags(reduceMotion)}
-      delay={delay}
-      duration={TAG_TICKER_DURATION_MS}
-      label={label}
-      style={[{ position: 'absolute' }, style]}
+    <Animated.View
+      accessible
+      accessibilityLabel={label}
       testID={`scan-tag-${index}`}
-      text={ticker}
-    />
+      entering={shouldAnimateTags(reduceMotion) ? FadeIn.duration(TAG_TICKER_DURATION_MS).delay(delay) : undefined}
+      className="absolute flex-row items-center gap-1.5 bg-background"
+      style={[
+        style,
+        { maxWidth: '32%', borderRadius: 9, paddingHorizontal: 10, paddingVertical: 5 },
+        index === 2 && { left: undefined, right: '6%' },
+      ]}
+    >
+      <View className="bg-moneta-action" style={{ width: 7, height: 7, borderRadius: 4 }} />
+      <Text
+        className="shrink text-foreground"
+        style={[typography.tag, { fontWeight: '600' }]}
+        numberOfLines={1}
+        adjustsFontSizeToFit
+        maxFontSizeMultiplier={1.3}
+      >
+        {ticker}
+      </Text>
+    </Animated.View>
   )
 }

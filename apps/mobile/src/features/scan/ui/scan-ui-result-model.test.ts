@@ -185,7 +185,7 @@ describe('tag slots', () => {
   })
 
   it('returns a percentage position and wraps for extra indices', () => {
-    expect(tagSlotFor(0)).toEqual({ left: '6%', top: '14%' })
+    expect(tagSlotFor(0)).toEqual({ left: '6%', top: '28%' })
     expect(tagSlotFor(TAG_SLOTS.length)).toEqual(tagSlotFor(0))
   })
 })
@@ -214,6 +214,7 @@ describe('tag ticker motion', () => {
 
   it('finishes the last tag after its own duration', () => {
     expect(tagTickerTotalMs(3, false)).toBe(2 * TAG_TICKER_STEP_MS + TAG_TICKER_DURATION_MS)
-    expect(tagTickerTotalMs(5, false)).toBeLessThanOrEqual(300)
+    expect(tagTickerDelays(5, false)).toEqual([0, 65, 130, 195, 260])
+    expect(tagTickerTotalMs(5, false)).toBe(380)
   })
 })

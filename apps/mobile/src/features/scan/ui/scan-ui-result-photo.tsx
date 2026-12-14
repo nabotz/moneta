@@ -7,7 +7,7 @@ import { ScanUiResultTag } from './scan-ui-result-tag'
 export type ScanUiResultPhotoTag = { assetId: string; symbol: string; name: string }
 
 /** The photo uses the sample JPEG ratio and leaves room for the first company action. */
-const FRAME = StyleSheet.create({ frame: { aspectRatio: 4 / 3, width: '100%' } })
+const FRAME = StyleSheet.create({ frame: { aspectRatio: 4 / 3, width: '100%', borderRadius: 17 } })
 
 /**
  * The user's photo with one ticker tag per matched company.
@@ -33,7 +33,7 @@ export function ScanUiResultPhoto({
   const delays = tagTickerDelays(tags.length, reduceMotion)
 
   return (
-    <View className="overflow-hidden rounded-xl bg-default" style={FRAME.frame} testID="scan-result-photo">
+    <View className="overflow-hidden bg-default" style={FRAME.frame} testID="scan-result-photo">
       {photoUri ? (
         <Image
           accessibilityIgnoresInvertColors

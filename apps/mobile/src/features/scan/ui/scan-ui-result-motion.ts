@@ -7,9 +7,9 @@
  */
 
 /** Gap between two ticker tags when the ticker is allowed to animate. */
-export const TAG_TICKER_STEP_MS = 18
+export const TAG_TICKER_STEP_MS = 65
 /** How long a single tag takes to fade and settle into place. */
-export const TAG_TICKER_DURATION_MS = 220
+export const TAG_TICKER_DURATION_MS = 120
 
 export function shouldAnimateTags(reduceMotion: boolean) {
   return !reduceMotion

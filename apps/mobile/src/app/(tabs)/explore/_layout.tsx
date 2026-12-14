@@ -11,13 +11,7 @@ export default function ExploreLayout() {
       screenOptions={{ ...navigationHeaderOptions, animation: 'none', contentStyle: { backgroundColor } }}
     >
       <Stack.Screen name="index" options={{ headerShown: false, title: 'Explore' }} />
-      <Stack.Screen
-        name="[assetId]"
-        options={{
-          headerBackTitle: 'Explore',
-          title: 'Asset',
-        }}
-      />
+      <Stack.Screen name="search" options={{ headerShown: false, animation: 'none' }} />
     </Stack>
   )
 }
