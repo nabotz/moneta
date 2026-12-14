@@ -12,7 +12,7 @@
   <string name="moneta_widget_preview_company">into Apple stock</string>
   <string name="moneta_widget_preview_action">Save now</string>
   <dimen name="moneta_widget_radius">26dp</dimen>
-  <color name="moneta_widget_surface">#10282C</color>
+  <color name="moneta_widget_surface">#2B2B30</color>
   <color name="moneta_widget_text">#F4F5F5</color>
   <color name="moneta_widget_secondary">#ADC2C2</color>
   <color name="moneta_widget_action_fill">#E9B44C</color>
