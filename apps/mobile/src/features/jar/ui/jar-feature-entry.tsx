@@ -1,3 +1,8 @@
+import { useStore } from '@nanostores/react'
+import { useSafeAreaInsets } from 'react-native-safe-area-context'
+import { balanceHidden, toggleBalance } from '@/features/shell/data-access/balance-privacy'
+import { ShellUiIconButton } from '@/features/shell/ui/shell-ui-icon-button'
+import { ShellUiSheet } from '@/features/shell/ui/shell-ui-sheet'
 import { useLocalSearchParams, useRouter } from 'expo-router'
 import { Button } from 'heroui-native/button'
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -24,6 +29,11 @@ import { holdingsView, nextSaveView, recapView } from './jar-ui-live-model'
 import { addAssetToMix } from './jar-ui-validation'
 
 export function JarFeatureEntry() {
+  const router = useRouter()
+  const { top } = useSafeAreaInsets()
+  const { panel } = useLocalSearchParams<{ panel?: string }>()
+  const [wallet, setWallet] = useState(false)
+  const hidden = useStore(balanceHidden)
   const { cluster } = useAppCluster()
   const { account, connect, disconnect } = useMonetaWallet()
   const mode = modeForCluster(cluster.id)
@@ -36,34 +46,62 @@ export function JarFeatureEntry() {
   }, [activeWallet])
 
   return (
-    <ShellUiPage contentContainerClassName="px-5 py-3" contentClassName="gap-4" keyboardShouldPersistTaps="handled">
-      {account ? (
-        <>
-          <JarUiAccountHeading address={account.address} />
-          {mode ? (
-            <ConnectedJar key={mode + ':' + account.address} mode={mode} walletAddress={account.address} />
-          ) : (
+    <View className="flex-1 bg-background" style={{ paddingTop: top }}>
+      <View className="ml-5 mr-4 min-h-[60px] flex-row items-center gap-1">
+        <Text accessibilityRole="header" className="flex-1 text-foreground" style={typography.pageTitle}>
+          My Jar
+        </Text>
+        {activeWallet ? (
+          <ShellUiIconButton
+            name={hidden ? 'conceal' : 'view'}
+            label={hidden ? 'Show balance' : 'Hide balance'}
+            onPress={toggleBalance}
+          />
+        ) : null}
+        <ShellUiIconButton name="wallet" label="Wallet" onPress={() => setWallet(true)} />
+        <ShellUiIconButton name="settings" label="Settings" onPress={() => router.push('/settings')} />
+      </View>
+      <ShellUiPage contentContainerClassName="px-5 py-3" contentClassName="gap-4" keyboardShouldPersistTaps="handled">
+        {account ? (
+          <>
+            {mode ? (
+              <ConnectedJar key={mode + ':' + account.address} mode={mode} walletAddress={account.address} />
+            ) : (
+              <Text className="text-muted" style={typography.body}>
+                Choose Mainnet or Demo in Settings to use your Jar.
+              </Text>
+            )}
+          </>
+        ) : (
+          <View className="gap-2">
             <Text className="text-muted" style={typography.body}>
-              Choose Mainnet or Demo in Settings to use your Jar.
+              Connect a wallet to set up a weekly saving plan and see your holdings.
             </Text>
-          )}
-          <WalletFeatureAccount account={account} connect={connect} disconnect={disconnect} />
-        </>
-      ) : (
-        <View className="gap-2">
-          <Text className="text-foreground" style={typography.title}>
-            Your Jar
-          </Text>
-          <Text className="text-muted" style={typography.body}>
-            Connect a wallet to set up a weekly saving plan and see your holdings.
-          </Text>
-          <WalletUiConnectButton connect={connect} size="lg">
-            Connect wallet
-          </WalletUiConnectButton>
-          <Attribution />
-        </View>
-      )}
-    </ShellUiPage>
+            <WalletUiConnectButton connect={connect} size="lg">
+              Connect wallet
+            </WalletUiConnectButton>
+            <Attribution />
+          </View>
+        )}
+      </ShellUiPage>
+      <ShellUiSheet
+        title="Wallet"
+        visible={wallet || panel === 'wallet'}
+        onClose={() => {
+          setWallet(false)
+          if (panel === 'wallet') router.setParams({ panel: undefined })
+        }}
+      >
+        {account ? (
+          <View className="gap-4">
+            <JarUiAccountHeading address={account.address} />
+            <WalletFeatureAccount account={account} connect={connect} disconnect={disconnect} />
+          </View>
+        ) : (
+          <WalletUiConnectButton connect={connect}>Connect wallet</WalletUiConnectButton>
+        )}
+      </ShellUiSheet>
+    </View>
   )
 }
 
@@ -71,7 +109,8 @@ type JarDraft = { plan: JarPlan } & ({ source: 'editor' } | { source: 'basket'; 
 
 function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: string }) {
   const router = useRouter()
-  const { targets, addAsset, reviewSave } = useLocalSearchParams<{
+  const { targets, addAsset, reviewSave, panel } = useLocalSearchParams<{
+    panel?: string
     targets?: string | string[]
     addAsset?: string | string[]
     reviewSave?: string | string[]
@@ -85,6 +124,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
     proposedTargets: targets,
   })
   const [draft, setDraft] = useState<JarDraft | null>(null)
+  const activeDraft = draft ?? (panel === 'plan' ? { plan: jar.plan, source: 'editor' as const } : null)
   const [commitError, setCommitError] = useState(false)
   const [dismissedAsset, setDismissedAsset] = useState<string>()
   const consumedReview = useRef(false)
@@ -140,13 +180,14 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
     if (result.ok) {
       playActionHaptic('confirm')
       setDraft(null)
+      if (panel === 'plan') router.setParams({ panel: undefined })
       clearConsumedTargets()
     }
   }
 
   return (
     <>
-      {selectedAsset && proposedMix && !draft ? (
+      {selectedAsset && proposedMix && !activeDraft ? (
         <Button
           className="min-h-12 rounded-full"
           onPress={() => {
@@ -158,12 +199,12 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
           Review adding {selectedAsset.name}
         </Button>
       ) : null}
-      {alreadyAdded && !draft && (
+      {alreadyAdded && !activeDraft && (
         <Text className="text-muted" style={typography.body}>
           {selectedAsset.name} is already in your mix.
         </Text>
       )}
-      {proposal?.ok && typeof targets === 'string' && !draft ? (
+      {proposal?.ok && typeof targets === 'string' && !activeDraft ? (
         <Button
           className="min-h-12 rounded-xl"
           onPress={() => setDraft({ plan: { ...jar.plan, targets: proposal.value }, source: 'basket', targets })}
@@ -187,20 +228,22 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
         mode={mode}
         catalog={catalog}
         catalogState={catalogState}
-        draft={draft?.plan ?? null}
-        draftSource={draft?.source}
+        draft={activeDraft?.plan ?? null}
+        draftSource={activeDraft?.source}
+        settledReceiptId={ledger.receipts[0]?.intentId}
         holdings={holdings}
         isSimulated={mode === 'demo'}
         latestSkrBuy={latestSkrBuy}
         nextSave={nextSaveView(jar.nextSave, catalog)}
         onCancelEdit={() => {
           clearConsumedTargets()
+          if (panel === 'plan') router.setParams({ panel: undefined })
           setDraft(null)
           setCommitError(false)
         }}
         onCommit={commit}
         onDraftChange={(plan) => {
-          if (draft) setDraft({ ...draft, plan })
+          if (activeDraft) setDraft({ ...activeDraft, plan })
           setCommitError(false)
         }}
         onEdit={() => setDraft({ plan: jar.plan, source: 'editor' })}

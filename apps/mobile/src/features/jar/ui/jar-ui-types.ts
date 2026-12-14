@@ -63,6 +63,8 @@ export type JarUiRecapNote = {
 }
 
 export type JarUiRecapItem = {
+  logoPath?: string
+  purchase?: { amountCents: number; skr: boolean }
   assetId: string
   symbol: string
   name: string
@@ -98,6 +100,7 @@ export type JarUiNextSave =
     }
   | {
       state: 'in-review'
+      nextDateIso?: string
       assetId: string
       symbol: string
       name: string
@@ -106,6 +109,7 @@ export type JarUiNextSave =
     }
   | {
       state: 'confirmed'
+      nextDateIso?: string
       assetId: string
       symbol: string
       name: string
@@ -143,6 +147,7 @@ export type JarPlanPanelProps = {
   reminder: JarUiReminder
   /** Demo or bundled sample data is on screen. */
   isSimulated?: boolean
+  settledReceiptId?: string
   latestSkrBuy?: { asset: string; amount: string }
   onEdit(): void
   onDraftChange(next: JarUiPlan): void

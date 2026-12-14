@@ -81,6 +81,8 @@ export function recapView(recap: JarView['recap'], catalog: JarUiAssetOption[]):
         const item = catalog.find(({ assetId }) => assetId === receipt.assetId)
         return {
           assetId: receipt.intentId,
+          logoPath: item?.logoPath,
+          purchase: { amountCents: receipt.spentCents, skr: Boolean(receipt.skrPayment) },
           symbol: item?.symbol ?? receipt.assetId,
           name: item?.name ?? receipt.assetId,
           change7d: null,
@@ -96,6 +98,7 @@ export function recapView(recap: JarView['recap'], catalog: JarUiAssetOption[]):
     weekChangePct: recap.data?.weekChangePct ?? null,
     items: (recap.data?.items ?? []).map((item) => ({
       assetId: item.assetId,
+      logoPath: catalog.find(({ assetId }) => assetId === item.assetId)?.logoPath,
       symbol: item.symbol,
       name: catalog.find(({ assetId }) => assetId === item.assetId)?.name ?? item.symbol,
       change7d: item.change7d,

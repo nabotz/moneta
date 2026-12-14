@@ -1,3 +1,5 @@
+import { useStore } from '@nanostores/react'
+import { balanceHidden } from '@/features/shell/data-access/balance-privacy'
 import { useState } from 'react'
 import { Text, View } from 'react-native'
 import { useCSSVariable } from 'uniwind'
@@ -35,6 +37,7 @@ export function JarPlanPanel({
   reminder,
   isSimulated,
   latestSkrBuy,
+  settledReceiptId,
   onEdit,
   onDraftChange,
   onCommit,
@@ -44,6 +47,7 @@ export function JarPlanPanel({
   onRequestReminderPermission,
 }: JarPlanPanelProps) {
   const [selectedId, setSelectedId] = useState<string>()
+  const hidden = useStore(balanceHidden)
   const lightness = useCSSVariable('--moneta-ring-lightness')
   if (draft) {
     return (
@@ -75,7 +79,12 @@ export function JarPlanPanel({
     setSelectedId(id === selected?.assetId ? undefined : id)
   }
   const simulated = isSimulated || holdings.items.some((item) => item.simulated)
-  const total = holdings.totalCents !== null ? formatCents(holdings.totalCents) : '---'
+  const total = hidden
+    ? 'Balance hidden'
+    : holdings.totalCents !== null
+      ? formatCents(holdings.totalCents)
+      : 'unavailable'
+  const empty = !hasPlan && heldCount === 0 && holdings.state === 'ready'
   const shares = slices.length
     ? rows
         .flatMap(({ name, shareBps }) => (shareBps === null ? [] : [`${name} ${formatSharePercent(shareBps)}`]))
@@ -95,20 +104,28 @@ export function JarPlanPanel({
         rounded={rounded}
         selected={selected}
         onSelect={select}
-        total={total}
+        cents={holdings.totalCents}
+        receipt={settledReceiptId}
+        hidden={hidden}
+        empty={empty}
       />
       <JarUiMixList
         arcs={arcs}
         selectedId={selected?.assetId}
         onSelect={select}
-        detail={hasPlan ? `${formatCents(plan.weeklyCents)} a week` : undefined}
+        hidden={hidden}
         heading={hasPlan ? (preview ? 'Planned mix' : 'Your mix') : 'In your Jar'}
         message={holdings.message}
         onEdit={hasPlan ? onEdit : undefined}
         rows={rows}
         state={holdings.state}
       />
-      {mode === 'demo' && latestSkrBuy ? (
+      {mode === 'demo' && holdings.items.length > 0 ? (
+        <Text className="text-moneta-secondary text-center" style={typography.caption}>
+          Simulated holdings
+        </Text>
+      ) : null}
+      {mode === 'demo' && latestSkrBuy && !hasPlan && !hidden ? (
         <View className="gap-1">
           <Text className="text-muted" style={typography.label}>
             Latest purchase of {latestSkrBuy.asset}
@@ -120,12 +137,12 @@ export function JarPlanPanel({
       ) : null}
 
       {!hasPlan && heldCount === 0 ? (
-        <View className="gap-4">
-          <Text className="text-foreground" style={typography.title}>
-            Start saving every week
+        <View className="gap-4 mt-6">
+          <Text className="text-foreground text-center" style={typography.title}>
+            Start a weekly Jar
           </Text>
           <Text className="text-muted" style={typography.body}>
-            Choose the companies you want to own and how much to set aside each week. You approve every save.
+            Choose companies and a weekly amount. You approve each save in your wallet.
           </Text>
           <ShellUiAction label="Set up my Jar" onPress={onEdit} />
         </View>
@@ -145,8 +162,9 @@ export function JarPlanPanel({
 
       {hasPlan ? (
         <JarUiNextSaveBlock
+          hidden={hidden}
           logoPath={
-            nextSave.state === 'ready'
+            nextSave.state === 'ready' || nextSave.state === 'in-review' || nextSave.state === 'confirmed'
               ? catalog.find((asset) => asset.assetId === nextSave.assetId)?.logoPath
               : undefined
           }
@@ -159,7 +177,7 @@ export function JarPlanPanel({
         />
       ) : null}
 
-      {hasPlan ? <JarUiRecap recap={recap} /> : null}
+      {hasPlan ? <JarUiRecap recap={recap} hidden={hidden} /> : null}
 
       {heldCount === 0 && hasPlan ? (
         <Text className="text-muted" style={typography.caption}>

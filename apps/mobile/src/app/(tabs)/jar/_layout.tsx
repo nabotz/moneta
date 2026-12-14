@@ -1,5 +1,5 @@
-import { ShellUiTabStack } from '@/features/shell/ui/shell-ui-tab-stack'
+import { Stack } from 'expo-router'
 
 export default function JarLayout() {
-  return <ShellUiTabStack title="Jar" />
+  return <Stack screenOptions={{ headerShown: false }} />
 }
