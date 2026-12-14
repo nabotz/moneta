@@ -32,11 +32,13 @@ import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-m
 import {
   buyabilityLabelForState,
   buyableState,
+  createCatalogSearchIndex,
   EXPLORE_FILTERS,
   filterCatalog,
   type ExploreFilter,
 } from '@/features/explore/util/catalog-filter'
 import { exploreHighlights } from '@/features/explore/util/explore-highlights'
+import { useDebouncedSearch } from '@/features/explore/util/search-debounce'
 import { describeError, formatMoney, formatSignedWeekChange } from '@/features/explore/util/format'
 import { useTheme } from '@/features/shell/data-access/use-theme'
 import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
@@ -78,9 +80,14 @@ export function ExploreFeatureEntry() {
   const { data, dataUpdatedAt, error, isError, isPending, isRefetching, refetch } = useExploreCatalog()
   const refresh = useExploreRefresh()
   const items = data?.data
+  const searchIndex = useMemo(() => createCatalogSearchIndex(items ?? []), [items])
+  const searchQuery = useDebouncedSearch(query)
   const movers = useMemo(() => exploreHighlights(items ?? []), [items])
-  const rows = useMemo(() => filterCatalog(items ?? [], { filter: listFilter, query }), [items, listFilter, query])
-  const isFiltered = query.trim().length > 0
+  const rows = useMemo(
+    () => filterCatalog(items ?? [], { filter: listFilter, query: searchQuery }, searchIndex),
+    [items, listFilter, searchIndex, searchQuery],
+  )
+  const isFiltered = searchQuery.trim().length > 0
   const showMovers = !searching && movers.length > 0
   const failure = isError ? describeError(error) : undefined
   const offline = failure?.message === NETWORK_MESSAGE

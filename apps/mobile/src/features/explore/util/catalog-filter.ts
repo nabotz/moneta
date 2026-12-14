@@ -14,6 +14,9 @@ export const EXPLORE_FILTERS: readonly { id: ExploreFilter; label: string; type:
 
 export type BuyableState = 'buyable' | 'no-listing' | 'thin-liquidity' | 'no-price'
 
+export const MAX_EXPLORE_RESULTS = 100
+export type CatalogSearchIndex = readonly { item: CatalogItem; terms: readonly string[] }[]
+
 /**
  * A row may only say "Buyable on Solana" when the catalog listing clears the liquidity threshold
  * **and** a live quote marks it buyable. A missing price never becomes a buyable listing.
@@ -59,6 +62,14 @@ export function isValidCatalogEntry(item: CatalogItem) {
   return Number.isFinite(liquidityUsd) && liquidityUsd >= 0
 }
 
+/** Precompute the normalized fields once per catalog snapshot instead of lowercasing every keystroke. */
+export function createCatalogSearchIndex(items: readonly CatalogItem[]): CatalogSearchIndex {
+  return items.map((item) => ({
+    item,
+    terms: [item.symbol, item.name, ...item.aliases].map((value) => value.toLocaleLowerCase('en')),
+  }))
+}
+
 /** Name, ticker or alias, case-insensitive. An empty query keeps every row in the current filter. */
 export function matchesQuery(item: CatalogItem, query: string) {
   const needle = query.trim().toLowerCase()
@@ -76,11 +87,18 @@ function compareRows(a: CatalogItem, b: CatalogItem) {
 export function filterCatalog(
   items: readonly CatalogItem[],
   { filter, query }: { filter: ExploreFilter; query: string },
+  index: CatalogSearchIndex = createCatalogSearchIndex(items),
 ) {
   const wanted = EXPLORE_FILTERS.find((option) => option.id === filter)?.type ?? 'stock'
-  return items
-    .filter((item) => isValidCatalogEntry(item) && item.type === wanted && matchesQuery(item, query))
+  const needle = query.trim().toLocaleLowerCase('en')
+  return index
+    .filter(
+      ({ item, terms }) =>
+        isValidCatalogEntry(item) && item.type === wanted && (!needle || terms.some((term) => term.includes(needle))),
+    )
+    .map(({ item }) => item)
     .sort(compareRows)
+    .slice(0, MAX_EXPLORE_RESULTS)
 }
 
 /** Look a catalog row up by id without another request. */

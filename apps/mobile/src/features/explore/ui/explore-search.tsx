@@ -1,6 +1,6 @@
 import type { CatalogItem } from '@moneta/shared'
 import { useRouter } from 'expo-router'
-import { type ComponentRef, useMemo, useRef, useState } from 'react'
+import { memo, type ComponentRef, useCallback, useMemo, useRef, useState } from 'react'
 import { FlatList, Keyboard, Pressable, RefreshControl, Text, TextInput, useWindowDimensions, View } from 'react-native'
 import Animated, { Easing, FadeInRight } from 'react-native-reanimated'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
@@ -14,16 +14,20 @@ import { typography } from '@/theme/typography'
 
 import { responseIsStale, useExploreCatalog } from '../data-access/use-explore'
 import {
+  createCatalogSearchIndex,
   EXPLORE_FILTERS,
   buyabilityLabel,
   buyableState,
   filterCatalog,
   type ExploreFilter,
 } from '../util/catalog-filter'
+import { useDebouncedSearch } from '../util/search-debounce'
 import { describeError, formatMoney, formatSignedWeekChange } from '../util/format'
 import { DiscoveryIcon, DiscoveryTool } from './discovery-controls'
 import { DiscoveryMark, useMarkOrigin } from './discovery-mark'
 import { DiscoverySegments } from './discovery-segments'
+
+const searchKeyExtractor = (item: CatalogItem) => item.id
 
 const push = FadeInRight.withInitialValues({ opacity: 0.22, transform: [{ translateX: 16 }] })
   .duration(220)
@@ -38,7 +42,13 @@ export function ExploreSearch() {
   const [query, setQuery] = useState('')
   const [filter, setFilter] = useState<ExploreFilter>('stocks')
   const { data, isPending, isError, error, isRefetching, refetch, fetchStatus } = useExploreCatalog()
-  const rows = useMemo(() => filterCatalog(data?.data ?? [], { filter, query }), [data, filter, query])
+  const items = data?.data
+  const searchIndex = useMemo(() => createCatalogSearchIndex(items ?? []), [items])
+  const searchQuery = useDebouncedSearch(query)
+  const rows = useMemo(
+    () => filterCatalog(items ?? [], { filter, query: searchQuery }, searchIndex),
+    [filter, items, searchIndex, searchQuery],
+  )
   const failure = isError ? describeError(error) : undefined
   const cached = responseIsStale(data?.meta) || isError || fetchStatus === 'paused'
   const clear = () => {
@@ -46,6 +56,7 @@ export function ExploreSearch() {
     input.current?.focus()
   }
   const suggestion = data?.data.find((item) => item.id === 'apple' && filter === 'stocks')
+  const renderRow = useCallback(({ item }: { item: CatalogItem }) => <SearchRow item={item} />, [])
   return (
     <Animated.View entering={push} style={{ flex: 1, paddingTop: top }} className="bg-background px-5">
       <View className="mb-3 flex-row items-center" style={{ minHeight: 58, marginHorizontal: -4 }}>
@@ -99,7 +110,7 @@ export function ExploreSearch() {
         keyboardShouldPersistTaps="handled"
         keyboardDismissMode="on-drag"
         data={rows}
-        keyExtractor={(item) => item.id}
+        keyExtractor={searchKeyExtractor}
         refreshControl={<RefreshControl refreshing={isRefetching} onRefresh={() => void refetch()} />}
         ListHeaderComponent={
           <>
@@ -119,13 +130,13 @@ export function ExploreSearch() {
             )}
           </>
         }
-        renderItem={({ item }) => <SearchRow item={item} />}
+        renderItem={renderRow}
         ListEmptyComponent={
           data ? (
             <View className="items-center gap-3 py-8">
               <DiscoveryIcon name="search" size={36} />
               <Text className="text-center text-foreground" style={typography.title}>
-                {query.trim() ? `No matches for “${query.trim()}”` : 'Nothing listed here yet'}
+                {searchQuery.trim() ? `No matches for “${searchQuery.trim()}”` : 'Nothing listed here yet'}
               </Text>
               <Text className="text-center text-moneta-secondary" style={typography.body}>
                 Check the spelling or try a ticker.
@@ -159,7 +170,7 @@ function SearchCredit() {
   )
 }
 
-function SearchRow({ item }: { item: CatalogItem }) {
+const SearchRow = memo(function SearchRow({ item }: { item: CatalogItem }) {
   const router = useRouter()
   const { width, fontScale } = useWindowDimensions()
   const stacked = width / fontScale < 305
@@ -215,4 +226,4 @@ function SearchRow({ item }: { item: CatalogItem }) {
       </View>
     </Pressable>
   )
-}
+})
