@@ -98,6 +98,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
     receipts: ledger.receipts,
     pendingOccurrenceId: ledger.pending?.jarOccurrenceId,
     proposedTargets: targets,
+    clockEnabled: focused,
   })
   const [localDraft, setDraft] = useState<JarDraft | null>(null)
   const [commitError, setCommitError] = useState(false)

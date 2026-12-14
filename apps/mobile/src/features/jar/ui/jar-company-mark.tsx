@@ -11,5 +11,13 @@ const sampleMarks: Record<string, number> = {
 export function JarCompanyMark({ assetId, logoPath, symbol }: { assetId: string; logoPath?: string; symbol: string }) {
   const sample = sampleMarks[assetId]
   if (logoPath || !sample) return <ExploreUiCompanyMark size={40} symbol={symbol} logoPath={logoPath} />
-  return <Image accessible={false} className="size-10 rounded-full" resizeMode="contain" source={sample} />
+  return (
+    <Image
+      accessible={false}
+      className="size-10 rounded-full"
+      resizeMethod="resize"
+      resizeMode="contain"
+      source={sample}
+    />
+  )
 }

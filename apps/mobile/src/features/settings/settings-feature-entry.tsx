@@ -28,6 +28,7 @@ export function SettingsFeatureEntry() {
     mode: mode ?? 'demo',
     walletAddress: mode ? account?.address : undefined,
     observeOnly: true,
+    clockEnabled: false,
   })
   const hasPlan = plan.targets.length > 0
   const jarStatus = hasPlan ? 'Off' : 'Set up a weekly plan'

@@ -48,7 +48,7 @@ export function JarRecapScreen() {
   const mode = modeForCluster(cluster.id)
   const address = mode ? account?.address : undefined
   const { receipts } = useBuyLedger(address, mode)
-  const jar = useJar({ mode: mode ?? 'demo', walletAddress: address, receipts, observeOnly: true })
+  const jar = useJar({ mode: mode ?? 'demo', walletAddress: address, receipts, observeOnly: true, clockEnabled: false })
   const [receiptId, setReceiptId] = useState<string>()
   const [linkFailed, setLinkFailed] = useState(false)
   const demoReceipts = jar.recap.receipts

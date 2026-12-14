@@ -1,5 +1,5 @@
 import { useIsFocused } from 'expo-router'
-import { useEffect, useRef, useState } from 'react'
+import { memo, useEffect, useRef, useState } from 'react'
 import { Easing as NativeEasing, Pressable, Text, useWindowDimensions, View } from 'react-native'
 import Animated, {
   cancelAnimation,
@@ -30,7 +30,7 @@ const focusEnter = new Keyframe({
 }).duration(160)
 const AnimatedCircle = Animated.createAnimatedComponent(Circle)
 
-function AllocationArc({
+const AllocationArc = memo(function AllocationArc({
   arc,
   index,
   rounded,
@@ -88,7 +88,7 @@ function AllocationArc({
       animatedProps={animatedProps}
     />
   )
-}
+})
 
 // The wallet-and-network keyed parent owns the last settled total. Quote refreshes and focus changes snap.
 function useSettledAmount(cents: number | null, receipt: string | undefined, visible: boolean, animate: boolean) {

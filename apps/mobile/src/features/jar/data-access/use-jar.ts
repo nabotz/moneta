@@ -35,6 +35,7 @@ export type UseJarOptions = {
   pendingOccurrenceId?: string
   reminders?: typeof jarReminderManager
   observeOnly?: boolean
+  clockEnabled?: boolean
 }
 
 export function useJar({
@@ -45,6 +46,7 @@ export function useJar({
   pendingOccurrenceId,
   reminders = jarReminderManager,
   observeOnly = false,
+  clockEnabled = true,
 }: UseJarOptions) {
   const scope = useMemo(() => ({ walletAddress, mode }), [walletAddress, mode])
   const key = walletAddress ? jarStorageKey(scope) : 'disconnected'
@@ -80,6 +82,7 @@ export function useJar({
   const planIsUsable = catalogStatus === 'ready' && planStatus?.ok === true
 
   useEffect(() => {
+    if (!clockEnabled) return
     const clock = setInterval(() => {
       if (AppState.currentState === 'active') setNow(new Date())
     }, 60_000)
@@ -90,7 +93,7 @@ export function useJar({
       clearInterval(clock)
       subscription.remove()
     }
-  }, [])
+  }, [clockEnabled])
 
   useEffect(() => {
     if (!walletAddress || observeOnly) return

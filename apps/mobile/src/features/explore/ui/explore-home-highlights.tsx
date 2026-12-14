@@ -56,7 +56,7 @@ export const ExploreHomeHighlights = memo(function ExploreHomeHighlights({
   )
 })
 
-function MoverCard({
+const MoverCard = memo(function MoverCard({
   item,
   tileWidth,
   alternate,
@@ -146,4 +146,4 @@ function MoverCard({
       </Pressable>
     </Animated.View>
   )
-}
+})

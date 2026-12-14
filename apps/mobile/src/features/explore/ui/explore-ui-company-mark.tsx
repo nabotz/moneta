@@ -42,6 +42,7 @@ export function ExploreUiCompanyMark({
         <Image
           accessible={false}
           onError={() => setFailed(uri)}
+          resizeMethod="resize"
           resizeMode="contain"
           source={source}
           style={[StyleSheet.absoluteFill, { width: size, height: size }]}

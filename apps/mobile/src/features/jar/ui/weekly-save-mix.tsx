@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useIsFocused } from 'expo-router'
 import { AppState, Text, useWindowDimensions, View } from 'react-native'
 import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated'
 import { ShellUiIcon } from '@/features/shell/ui/shell-ui-icon-button'
@@ -21,6 +22,7 @@ const CURRENT_LABEL = 'Current mix'
 const AFTER_LABEL = 'After this save'
 
 export function WeeklySaveMix({ mode, walletAddress, ...review }: JarScope & WeeklySaveReview) {
+  const focused = useIsFocused()
   const ledger = useBuyLedger(walletAddress, mode)
   const jar = useJar({
     mode,
@@ -28,6 +30,7 @@ export function WeeklySaveMix({ mode, walletAddress, ...review }: JarScope & Wee
     receipts: ledger.receipts,
     pendingOccurrenceId: ledger.pending?.jarOccurrenceId,
     observeOnly: true,
+    clockEnabled: false,
   })
   const { width, fontScale } = useWindowDimensions()
   const large = width / fontScale < 325
@@ -35,7 +38,7 @@ export function WeeklySaveMix({ mode, walletAddress, ...review }: JarScope & Wee
   const [now, setNow] = useState(Date.now)
   const updatedAt = jar.catalog.find((asset) => asset.id === review.assetId)?.quote?.updatedAt
   useEffect(() => {
-    if (isMockApi) return
+    if (isMockApi || !focused) return
     const tick = () => setNow(Date.now())
     const clock = setInterval(tick, 60_000)
     const subscription = AppState.addEventListener('change', (status) => {
@@ -49,7 +52,7 @@ export function WeeklySaveMix({ mode, walletAddress, ...review }: JarScope & Wee
       clearTimeout(expiry)
       subscription.remove()
     }
-  }, [updatedAt])
+  }, [focused, updatedAt])
 
   const mix = estimateWeeklySaveMix(jar, { mode, walletAddress }, review, { sample: isMockApi, now })
   if (!mix) return null

@@ -1,3 +1,4 @@
+import { memo, useMemo } from 'react'
 import { Pressable, Text, useWindowDimensions, View } from 'react-native'
 import Animated from 'react-native-reanimated'
 import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
@@ -32,6 +33,7 @@ export function JarUiMixList({
 }) {
   const { width, fontScale } = useWindowDimensions()
   const columns = width / fontScale >= 350 && rows.length > 1
+  const arcColors = useMemo(() => new Map(arcs.map((arc) => [arc.assetId, arc.color])), [arcs])
   if (state === 'loading')
     return (
       <Text className="text-moneta-secondary" style={typography.caption} accessibilityLiveRegion="polite">
@@ -48,7 +50,7 @@ export function JarUiMixList({
             key={row.assetId}
             row={row}
             columns={columns}
-            color={arcs.find((arc) => arc.assetId === row.assetId)?.color}
+            color={arcColors.get(row.assetId)}
             selected={row.assetId === selectedId}
             dimmed={Boolean(selectedId) && row.assetId !== selectedId}
             onSelect={onSelect}
@@ -65,7 +67,7 @@ export function JarUiMixList({
   )
 }
 
-function MixRow({
+const MixRow = memo(function MixRow({
   row,
   columns,
   color,
@@ -125,4 +127,4 @@ function MixRow({
       ) : null}
     </Pressable>
   )
-}
+})

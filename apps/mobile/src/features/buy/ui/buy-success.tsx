@@ -78,7 +78,13 @@ function ConfirmationRing({
   replay: boolean
 }) {
   const receipts = useBuyReceipts(receipt.walletAddress, receipt.mode)
-  const jar = useJar({ mode: receipt.mode, walletAddress: receipt.walletAddress, receipts, observeOnly: true })
+  const jar = useJar({
+    mode: receipt.mode,
+    walletAddress: receipt.walletAddress,
+    receipts,
+    observeOnly: true,
+    clockEnabled: false,
+  })
   const holdings = holdingsView(jar.demoPortfolio ?? jar.valuation)
   const [lightness, track] = useCSSVariable(['--moneta-ring-lightness', '--moneta-elevated']) as [number, string]
   const slices =

@@ -1,6 +1,6 @@
 import { useStore } from '@nanostores/react'
 import { balanceHidden } from '@/features/shell/data-access/balance-privacy'
-import { useState } from 'react'
+import { useCallback, useMemo, useState } from 'react'
 import { Link } from 'expo-router'
 import { Pressable, Text, View } from 'react-native'
 import { useCSSVariable } from 'uniwind'
@@ -43,17 +43,19 @@ export function JarPlanPanel({
   const hidden = useStore(balanceHidden)
   const lightness = useCSSVariable('--moneta-ring-lightness')
 
-  const rows = deriveJarRows(plan.targets, catalog, holdings)
+  const rows = useMemo(() => deriveJarRows(plan.targets, catalog, holdings), [catalog, holdings, plan.targets])
   const hasPlan = plan.targets.length > 0
   const heldCount = holdings.items.length
-  const { preview, slices } = deriveJarRingMix(plan.targets, holdings)
-  const { arcs, rounded } = allocationRing(slices, Number(lightness) || 0.74)
-  const selected = arcs.some((arc) => arc.assetId === selectedId)
-    ? rows.find((row) => row.assetId === selectedId)
-    : undefined
-  function select(id?: string) {
-    setSelectedId(id === selected?.assetId ? undefined : id)
-  }
+  const { preview, slices } = useMemo(() => deriveJarRingMix(plan.targets, holdings), [holdings, plan.targets])
+  const ringLightness = Number(lightness) || 0.74
+  const { arcs, rounded } = useMemo(() => allocationRing(slices, ringLightness), [ringLightness, slices])
+  const selected = useMemo(
+    () => (arcs.some((arc) => arc.assetId === selectedId) ? rows.find((row) => row.assetId === selectedId) : undefined),
+    [arcs, rows, selectedId],
+  )
+  const select = useCallback((id?: string) => {
+    setSelectedId((current) => (id === current ? undefined : id))
+  }, [])
   const simulated = isSimulated || holdings.items.some((item) => item.simulated)
   const total = holdings.totalCents !== null ? formatCents(holdings.totalCents) : '---'
   const shares = slices.length
