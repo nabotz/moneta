@@ -32,11 +32,13 @@ export function ExploreUiChart({
   points,
   currency,
   label,
+  extrema,
   onSample,
 }: {
   points: readonly PriceSample[]
   currency: Currency
   label: string
+  extrema?: { low: number; high: number }
   onSample(sample?: PriceSample): void
 }) {
   const [width, setWidth] = useState(0)
@@ -157,10 +159,10 @@ export function ExploreUiChart({
           </GestureDetector>
           <View className="flex-row justify-between gap-2">
             <Text className="text-moneta-secondary" style={typography.caption}>
-              {axis.format(points[0].t)}
+              {extrema ? 'Low ' + formatMoney(extrema.low, currency) : axis.format(points[0].t)}
             </Text>
             <Text className="text-moneta-secondary" style={typography.caption}>
-              {axis.format(points[points.length - 1].t)}
+              {extrema ? 'High ' + formatMoney(extrema.high, currency) : axis.format(points[points.length - 1].t)}
             </Text>
           </View>
         </>

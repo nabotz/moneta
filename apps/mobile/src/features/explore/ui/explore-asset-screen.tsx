@@ -1,7 +1,7 @@
-import type { AssetDetail, CatalogItem, ChartRange, EtfProfile } from '@moneta/shared'
+import type { AssetDetail, CatalogItem, ChartRange } from '@moneta/shared'
 import { useRouter } from 'expo-router'
 import { useMemo, useState } from 'react'
-import { Pressable, RefreshControl, ScrollView, Text, useWindowDimensions, View } from 'react-native'
+import { RefreshControl, ScrollView, Text, useWindowDimensions, View } from 'react-native'
 import Animated, { Easing, FadeInRight } from 'react-native-reanimated'
 import { SafeAreaView } from 'react-native-safe-area-context'
 
@@ -17,13 +17,7 @@ import {
 import { buyableState } from '@/features/explore/util/catalog-filter'
 import { chartChange } from '@/features/explore/util/chart'
 import { priceSamples, priceSummary, type PriceSample } from '@/features/explore/util/chart-scrub'
-import {
-  LEVERAGED_ETF_WARNING,
-  fundFacts,
-  isLeveraged,
-  sortedHoldings,
-  sortedSectors,
-} from '@/features/explore/util/etf'
+import { fundFacts, isLeveraged, sortedHoldings, sortedSectors } from '@/features/explore/util/etf'
 import {
   describeError,
   formatIsoDate,
@@ -33,7 +27,7 @@ import {
 } from '@/features/explore/util/format'
 import { sourcedInsights } from '@/features/explore/util/insights'
 import { ExploreUiChart, sampleTime } from '@/features/explore/ui/explore-ui-chart'
-import { ExploreUiFact, ExploreUiNotice, ExploreUiWeightBar } from '@/features/explore/ui/explore-ui-atoms'
+import { ExploreUiFact, ExploreUiNotice } from '@/features/explore/ui/explore-ui-atoms'
 import { ShellUiListSkeleton } from '@/features/shell/ui/shell-ui-list-skeleton'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { ShellUiMoney } from '@/features/shell/ui/shell-ui-money'
@@ -42,6 +36,7 @@ import { typography } from '@/theme/typography'
 import { DiscoveryTool, PanelLight } from './discovery-controls'
 import { DiscoveryMark } from './discovery-mark'
 import { DiscoverySegments } from './discovery-segments'
+import { EtfSection } from './explore-etf-section'
 
 const ranges = [
   { id: '7d', label: '1W' },
@@ -86,7 +81,8 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
       : catalogQuote
   const currentPrice = quote && quote.price > 0 ? quote.price : undefined
   const currency = quote?.currency ?? 'usd'
-  const price = focused?.p ?? currentPrice
+  const historicalLow = leverage && currentPrice === undefined && summary ? summary.low : undefined
+  const price = focused?.p ?? currentPrice ?? historicalLow
   const change = range === '7d' ? quote?.change7d : chartChange(history)
   const stale =
     responseIsStale(detail.data?.meta) ||
@@ -150,6 +146,11 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
           </View>
           <View className="mb-3.5 flex-row items-center justify-between gap-2">
             <View className="flex-1">
+              {historicalLow !== undefined && !focused && (
+                <Text style={typography.label} className="text-moneta-secondary">
+                  {summaryCopy[range]} low
+                </Text>
+              )}
               {price === undefined ? (
                 <Text className="text-foreground" style={typography.title}>
                   Price unavailable
@@ -217,10 +218,11 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
                   currency={currency}
                   label={symbol}
                   points={history}
+                  extrema={historicalLow !== undefined ? summary : undefined}
                   onSample={(point) => setSample({ history, point })}
                 />
               )}
-              {summary && (
+              {summary && !leverage && (
                 <>
                   <Text accessibilityRole="header" className="text-foreground" style={typography.section}>
                     {summaryCopy[range]} token prices
@@ -295,6 +297,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
           {isEtf && (
             <EtfSection
               entry={header}
+              catalog={catalog.index}
               error={etf.isError ? describeError(etf.error) : undefined}
               facts={facts}
               holdings={holdings}
@@ -307,7 +310,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
               sectors={sectors}
             />
           )}
-          <TokenFacts detail={asset} />
+          <TokenFacts entry={header} detail={asset} />
           {!canBuy && (
             <Text className="mt-2 text-moneta-secondary" style={typography.caption}>
               Buying opens only when the Solana listing has a live price and enough liquidity.
@@ -338,134 +341,7 @@ export function ExploreAssetScreen({ assetId }: { assetId: string }) {
   )
 }
 
-function EtfSection({
-  entry,
-  error,
-  facts,
-  holdings,
-  isMissing,
-  isPending,
-  isStale,
-  leverage,
-  onRetry,
-  profile,
-  sectors,
-}: {
-  entry?: CatalogItem
-  error?: { message: string; canRetry: boolean }
-  facts?: ReturnType<typeof fundFacts>
-  holdings: ReturnType<typeof sortedHoldings>
-  isMissing: boolean
-  isPending: boolean
-  isStale: boolean
-  leverage: boolean
-  onRetry: () => void
-  profile?: EtfProfile
-  sectors: ReturnType<typeof sortedSectors>
-}) {
-  return (
-    <View className="gap-3 border-t border-border pt-4">
-      <Text className="text-foreground" style={typography.title}>
-        Fund overview
-      </Text>
-
-      {leverage ? (
-        <ExploreUiNotice title="Leveraged fund" tone="warning">
-          {LEVERAGED_ETF_WARNING}
-        </ExploreUiNotice>
-      ) : null}
-
-      {isPending ? <ShellUiListSkeleton label="Loading fund details" /> : null}
-
-      {isMissing || error ? (
-        <View className="gap-2">
-          <Text className="text-foreground" style={typography.body}>
-            Moneta has no fund profile for {entry?.symbol ?? 'this fund'} yet, so holdings, sectors and fees are not
-            shown. The price above is still the live token price.
-          </Text>
-          {error ? (
-            <Text className="text-muted" style={typography.caption}>
-              {error.message}
-            </Text>
-          ) : null}
-          {error?.canRetry === false ? null : (
-            <Pressable accessibilityRole="button" className="min-h-11 justify-center" onPress={onRetry}>
-              <Text className="text-foreground underline" style={typography.strong}>
-                Try again
-              </Text>
-            </Pressable>
-          )}
-        </View>
-      ) : null}
-
-      {profile ? (
-        <>
-          {isStale ? (
-            <Text className="text-muted" style={typography.caption}>
-              Showing the last saved fund data.
-            </Text>
-          ) : null}
-          <View className="gap-2">
-            <ExploreUiFact label="Expense ratio" tabular value={facts?.expenseRatio ?? 'Not available'} />
-            {facts?.dividendYield ? <ExploreUiFact label="Dividend yield" tabular value={facts.dividendYield} /> : null}
-            {facts?.netAssets ? <ExploreUiFact label="Net assets" tabular value={facts.netAssets} /> : null}
-            <ExploreUiFact label="Fund data date" tabular value={formatIsoDate(profile.updatedAt)} />
-            {facts?.topHoldingsShare ? (
-              <ExploreUiFact label="Share in listed holdings" tabular value={facts.topHoldingsShare} />
-            ) : null}
-          </View>
-
-          {sectors.length ? (
-            <View className="gap-3 pt-2">
-              <Text className="text-foreground" style={typography.strong}>
-                Sector allocation
-              </Text>
-              {sectors.map((sector) => (
-                <View key={sector.sector} className="gap-1">
-                  <View className="flex-row flex-wrap items-baseline justify-between gap-x-3">
-                    <Text className="flex-shrink text-foreground" style={typography.body}>
-                      {sector.sector}
-                    </Text>
-                    <Text className="text-muted" style={[typography.body, typography.amount]}>
-                      {sector.weightLabel}
-                    </Text>
-                  </View>
-                  <ExploreUiWeightBar fraction={sector.weight} label={`${sector.sector}, ${sector.weightLabel}`} />
-                </View>
-              ))}
-            </View>
-          ) : null}
-
-          <View className="gap-3 pt-2">
-            <Text className="text-foreground" style={typography.strong}>
-              Largest holdings
-            </Text>
-            {holdings.slice(0, 10).map((holding) => (
-              <View key={`${holding.symbol}-${holding.name}`} className="gap-1">
-                <View className="flex-row flex-wrap items-baseline justify-between gap-x-3">
-                  <Text className="flex-shrink text-foreground" style={typography.body}>
-                    {holding.name}
-                  </Text>
-                  <Text className="text-muted" style={[typography.body, typography.amount]}>
-                    {holding.weightLabel}
-                  </Text>
-                </View>
-                <ExploreUiWeightBar fraction={holding.weight} label={`${holding.symbol}, ${holding.weightLabel}`} />
-                <Text className="text-muted" style={typography.caption}>
-                  {holding.symbol} {holding.statusLabel}
-                </Text>
-              </View>
-            ))}
-          </View>
-        </>
-      ) : null}
-    </View>
-  )
-}
-
-function TokenFacts({ detail }: { detail?: AssetDetail }) {
-  const entry = detail
-  if (!entry) return null
+function TokenFacts({ entry, detail }: { entry: CatalogItem; detail?: AssetDetail }) {
   return (
     <View className="gap-2 border-t border-border pt-4">
       <Text className="text-foreground" style={typography.title}>
@@ -487,20 +363,24 @@ function TokenFacts({ detail }: { detail?: AssetDetail }) {
           No Solana listing is available for this asset yet.
         </Text>
       )}
-      {entry.holdersOnchain !== undefined ? (
+      {detail?.holdersOnchain !== undefined ? (
         <ExploreUiFact
           label="Holders on Solana"
           tabular
-          value={new Intl.NumberFormat('en-US').format(entry.holdersOnchain)}
+          value={new Intl.NumberFormat('en-US').format(detail.holdersOnchain)}
         />
       ) : null}
-      <ExploreUiFact
-        label="Issuer can freeze or pause"
-        value={entry.risk.freezable || entry.risk.pausable ? 'Yes' : 'No'}
-      />
-      <Text className="text-muted" style={typography.body}>
-        {entry.risk.note}
-      </Text>
+      {detail && (
+        <>
+          <ExploreUiFact
+            label="Issuer can freeze or pause"
+            value={detail.risk.freezable || detail.risk.pausable ? 'Yes' : 'No'}
+          />
+          <Text className="text-moneta-secondary" style={typography.body}>
+            {detail.risk.note}
+          </Text>
+        </>
+      )}
       {entry.sector ? <ExploreUiFact label="Sector" value={entry.sector} /> : null}
       {entry.quote ? (
         <ExploreUiFact label="24-hour change" tabular value={formatPercentChange(entry.quote.change24h)} />
