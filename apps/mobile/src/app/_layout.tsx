@@ -2,7 +2,14 @@ import '../global.css'
 
 import { useStore } from '@nanostores/react'
 import { useFonts } from 'expo-font'
-import { useNavigationContainerRef, useRootNavigationState, useRouter } from 'expo-router'
+import {
+  DarkTheme,
+  DefaultTheme,
+  ThemeProvider,
+  useNavigationContainerRef,
+  useRootNavigationState,
+  useRouter,
+} from 'expo-router'
 import { Stack } from 'expo-router/stack'
 import { useCallback, useEffect } from 'react'
 import { AppState } from 'react-native'
@@ -14,7 +21,7 @@ import {
 } from '@/features/jar/data-access/expo-jar-reminders'
 import { pendingWidgetSave, takeWidgetSave } from '@/features/jar-pulse/data-access/widget-save-link'
 import { JarPulseController } from '@/features/jar-pulse/ui/jar-pulse-controller'
-import { setTheme } from '@/features/shell/data-access/use-theme'
+import { setTheme, useTheme } from '@/features/shell/data-access/use-theme'
 import { ShellUiScreen } from '@/features/shell/ui/shell-ui-motion'
 import { appFontFamily } from '@/theme/typography'
 
@@ -81,8 +88,26 @@ export default function Layout() {
 
   return (
     <AppProviders>
+      <NavigationShell navigationStateReady={Boolean(navigationState?.key)} />
+    </AppProviders>
+  )
+}
+
+function NavigationShell({ navigationStateReady }: { navigationStateReady: boolean }) {
+  const { backgroundColor, theme } = useTheme()
+  const navigationTheme = {
+    ...(theme === 'dark' ? DarkTheme : DefaultTheme),
+    colors: {
+      ...(theme === 'dark' ? DarkTheme : DefaultTheme).colors,
+      background: backgroundColor,
+      card: backgroundColor,
+    },
+  }
+
+  return (
+    <ThemeProvider value={navigationTheme}>
       <JarPulseController>
-        {navigationState?.key && (
+        {navigationStateReady && (
           <>
             <JarReminderNavigation />
             <WidgetSaveNavigation />
@@ -90,12 +115,12 @@ export default function Layout() {
         )}
         <Stack
           screenLayout={({ children }) => <ShellUiScreen>{children}</ShellUiScreen>}
-          screenOptions={{ headerShown: false, animation: 'none' }}
+          screenOptions={{ headerShown: false, animation: 'none', contentStyle: { backgroundColor } }}
         >
           <Stack.Screen name="(tabs)" />
           <Stack.Screen name="settings" />
         </Stack>
       </JarPulseController>
-    </AppProviders>
+    </ThemeProvider>
   )
 }

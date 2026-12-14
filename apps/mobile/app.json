@@ -1,6 +1,7 @@
 {
   "expo": {
     "android": {
+      "backgroundColor": "#0A0A0B",
       "adaptiveIcon": {
         "backgroundColor": "#0B3742",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -20,6 +21,7 @@
       "icon": "./assets/expo.icon"
     },
     "name": "Moneta",
+    "backgroundColor": "#0A0A0B",
     "orientation": "portrait",
     "plugins": [
       [
