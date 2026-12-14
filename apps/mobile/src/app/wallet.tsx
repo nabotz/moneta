@@ -24,7 +24,7 @@ export default function ConnectWallet() {
   }, [account, navigation, router])
   const demo = mode === 'demo'
   const change = () => router.push('/settings/network')
-  const leave = () => (router.canGoBack() ? router.back() : router.replace('/explore'))
+  const leave = () => router.dismissTo('/explore')
   return (
     <Welcome
       compact
