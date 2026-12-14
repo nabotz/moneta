@@ -1,6 +1,8 @@
 import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import type { PropsWithChildren } from 'react'
 import { Pressable, Text, View } from 'react-native'
+import Animated from 'react-native-reanimated'
+import { usePressScale } from '@/features/shell/ui/shell-ui-action'
 import { useCSSVariable } from 'uniwind'
 
 import { typography } from '@/theme/typography'
@@ -18,29 +20,34 @@ export function BuyButton({
   /** Gold marks the step that buys or signs. */
   gold?: boolean
 }>) {
+  const motion = usePressScale(0.98)
   const useGold = gold && !disabled
   const primaryColors = useGold ? 'bg-moneta-action active:bg-moneta-action-pressed' : 'bg-foreground active:opacity-80'
 
   return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityState={{ disabled: Boolean(disabled) }}
-      className={
-        secondary
-          ? 'min-h-12 items-center justify-center px-3 py-2 active:bg-default'
-          : `min-h-[52px] items-center justify-center rounded-full px-4 py-3 ${primaryColors}`
-      }
-      disabled={disabled}
-      onPress={onPress}
-      style={disabled ? { opacity: 0.5 } : undefined}
-    >
-      <Text
-        className={secondary ? 'text-foreground' : useGold ? 'text-moneta-on-action' : 'text-background'}
-        style={secondary ? typography.strong : [typography.strong, { textAlign: 'center' }]}
+    <Animated.View style={motion.style}>
+      <Pressable
+        onPressIn={motion.pressIn}
+        onPressOut={motion.pressOut}
+        accessibilityRole="button"
+        accessibilityState={{ disabled: Boolean(disabled) }}
+        className={
+          secondary
+            ? 'min-h-12 items-center justify-center px-3 py-2 active:bg-default'
+            : `min-h-[52px] items-center justify-center rounded-full px-4 py-3 ${primaryColors}`
+        }
+        disabled={disabled}
+        onPress={onPress}
+        style={disabled ? { opacity: 0.5 } : undefined}
       >
-        {children}
-      </Text>
-    </Pressable>
+        <Text
+          className={secondary ? 'text-foreground' : useGold ? 'text-moneta-on-action' : 'text-background'}
+          style={secondary ? typography.strong : [typography.button, { textAlign: 'center' }]}
+        >
+          {children}
+        </Text>
+      </Pressable>
+    </Animated.View>
   )
 }
 

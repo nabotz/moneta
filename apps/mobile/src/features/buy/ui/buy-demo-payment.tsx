@@ -1,15 +1,12 @@
 import { Text, useWindowDimensions, View } from 'react-native'
+import Animated, { FadeIn, LinearTransition } from 'react-native-reanimated'
 
-import { Attribution } from '@/features/api/ui/attribution'
+import { ShellUiPanel } from '@/features/shell/ui/shell-ui-lighting'
+import { balanceEase, useSystemReduceMotion } from '@/features/shell/ui/shell-ui-motion'
 import { ShellUiSegmentedControl } from '@/features/shell/ui/shell-ui-segmented-control'
 import { typography } from '@/theme/typography'
 import { formatSkrPrice } from '../util/buy-values'
 import { formatSkrTime, type DemoSkrPayment } from '../util/demo-skr-payment'
-
-const options = [
-  { id: 'USDC', label: 'USDC' },
-  { id: 'SKR', label: 'SKR' },
-] as const
 
 export function BuyDemoPayment({
   selected,
@@ -25,46 +22,42 @@ export function BuyDemoPayment({
   disabled: boolean
 }) {
   const { width, fontScale } = useWindowDimensions()
-  const inline = Boolean(skrPayment) && width / fontScale >= 345
+  const inline = width / fontScale >= 345
+  const reduced = useSystemReduceMotion()
+  const options = [
+    { id: 'USDC', label: 'USDC' },
+    { id: 'SKR', label: 'SKR', disabled: !skrPayment },
+  ] as const
   return (
-    <View className="gap-3 rounded-3xl bg-moneta-panel p-3">
-      <View className={inline ? 'flex-row items-center justify-between gap-2' : 'gap-2'}>
-        <Text className="text-moneta-secondary" style={typography.strong}>
-          Pay with
-        </Text>
-        {skrPayment ? (
-          <View
-            style={inline ? { width: '64%' } : undefined}
-            importantForAccessibility={disabled ? 'no-hide-descendants' : 'auto'}
-            pointerEvents={disabled ? 'none' : 'auto'}
-          >
-            <ShellUiSegmentedControl active={selected} onChange={select} options={options} />
+    <Animated.View layout={reduced ? undefined : LinearTransition.duration(200).easing(balanceEase)}>
+      <ShellUiPanel className="gap-2 px-3.5 py-2.5">
+        <View className={inline ? 'flex-row items-center justify-between gap-2' : 'gap-2'}>
+          <Text className="text-moneta-secondary" style={typography.compact}>
+            Pay with
+          </Text>
+          <View style={inline ? { width: '59%' } : undefined}>
+            <ShellUiSegmentedControl pill active={selected} onChange={select} options={options} disabled={disabled} />
           </View>
-        ) : (
-          <>
-            <Text className="text-foreground" style={typography.body}>
-              USDC
-            </Text>
-            <Text accessibilityLiveRegion="polite" className="text-muted" style={typography.caption}>
-              {unavailableReason}
-            </Text>
-          </>
-        )}
-      </View>
-      {selected === 'SKR' && skrPayment ? (
-        <View className="gap-1">
-          <Text className="text-foreground" style={[typography.strong, typography.amount]}>
-            {skrPayment.amount} SKR
-          </Text>
-          <Text className="text-moneta-secondary" style={[typography.body, typography.amount]}>
-            {formatSkrPrice(skrPayment.priceUsd)}
-          </Text>
-          <Text className="text-muted" style={typography.caption}>
-            {formatSkrTime(skrPayment.updatedAt)}
-          </Text>
-          <Attribution />
         </View>
-      ) : null}
-    </View>
+        {!skrPayment && unavailableReason ? (
+          <Text className="text-moneta-secondary" accessibilityLiveRegion="polite" style={typography.caption}>
+            {unavailableReason}
+          </Text>
+        ) : null}
+        {selected === 'SKR' && skrPayment ? (
+          <Animated.View entering={reduced ? undefined : FadeIn.duration(160)} className="gap-1 pb-1 pt-2">
+            <Text className="text-foreground" style={[typography.strong, typography.amount]}>
+              {skrPayment.amount} SKR
+            </Text>
+            <Text className="text-moneta-secondary" style={[typography.caption, typography.amount]}>
+              {formatSkrPrice(skrPayment.priceUsd)}
+            </Text>
+            <Text className="text-moneta-secondary" style={typography.caption}>
+              {formatSkrTime(skrPayment.updatedAt)}
+            </Text>
+          </Animated.View>
+        ) : null}
+      </ShellUiPanel>
+    </Animated.View>
   )
 }

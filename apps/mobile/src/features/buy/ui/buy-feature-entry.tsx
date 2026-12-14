@@ -1,5 +1,5 @@
 import { address } from '@solana/kit'
-import { Link, Stack, useRouter } from 'expo-router'
+import { Link, useRouter } from 'expo-router'
 import { type ComponentProps, type PropsWithChildren, useState } from 'react'
 import { Linking, ScrollView, Share, Text, TextInput, useWindowDimensions, View } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
@@ -11,7 +11,8 @@ import { Attribution } from '@/features/api/ui/attribution'
 import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
 import { ShellUiMoney } from '@/features/shell/ui/shell-ui-money'
 import { WeeklySaveMix } from '@/features/jar/ui/weekly-save-mix'
-import { useTheme } from '@/features/shell/data-access/use-theme'
+import { ShellUiBar } from '@/features/shell/ui/shell-ui-icon-button'
+import { ShellUiPanel } from '@/features/shell/ui/shell-ui-lighting'
 import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
 import { ShellUiPinTag } from '@/features/shell/ui/shell-ui-pin-tag'
 import { useGetPrimarySkrDomain } from '@/features/wallet/data-access/use-get-primary-skr-domain'
@@ -30,8 +31,13 @@ import { BuyButton, BuyRow, BuyWarning, buyExplorerLink, formatQuantity, formatU
 type Route = NonNullable<ReturnType<typeof parseBuyRoute>>
 
 export function BuyHeader({ title }: { title: string }) {
-  const { navigationHeaderOptions } = useTheme()
-  return <Stack.Screen options={{ ...navigationHeaderOptions, headerTitleAlign: 'center', title, headerShown: true }} />
+  const router = useRouter()
+  const { top } = useSafeAreaInsets()
+  return (
+    <View style={{ paddingTop: top }}>
+      <ShellUiBar title={title} onBack={() => (router.canGoBack() ? router.back() : router.replace('/explore'))} />
+    </View>
+  )
 }
 
 export function BuyFeatureEntry({ route }: { route: Route }) {
@@ -45,6 +51,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
       : (amount.length + 1) * 25 * fontScale <= width - 40
         ? typography.hero
         : typography.quote
+  const [editingAmount, setEditingAmount] = useState(false)
   const [linkError, setLinkError] = useState<string>()
   const cents = dollarsToCents(amount)
   const flow = useBuyFlow(route.assetId, cents, route.jarOccurrenceId)
@@ -114,8 +121,8 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
 
   return (
     <View className="flex-1 bg-background" style={{ paddingBottom: bottom }}>
-      <BuyHeader title={pending ? 'Confirming purchase' : demo ? 'Review demo buy' : 'Review buy'} />
-      <ScrollView keyboardShouldPersistTaps="handled" contentContainerClassName="gap-4 px-5 pb-7 pt-4">
+      <BuyHeader title={pending ? 'Confirming purchase' : demo ? 'Review Demo buy' : 'Review buy'} />
+      <ScrollView keyboardShouldPersistTaps="handled" contentContainerClassName="gap-5 px-5 pb-2 pt-2">
         {pending ? (
           <View className="gap-3">
             <Text className="text-foreground" style={typography.title}>
@@ -134,40 +141,52 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
         ) : (
           <>
             {asset ? (
-              <View className="items-center gap-3">
-                <ExploreUiCompanyMark symbol={asset.symbol} logoPath={asset.logoPath} size={60} />
+              <View className="items-center gap-2.5">
+                <View className="size-[76px] items-center justify-center rounded-full bg-moneta-panel">
+                  <ExploreUiCompanyMark symbol={asset.symbol} logoPath={asset.logoPath} size={60} />
+                </View>
                 <View className="flex-row flex-wrap items-baseline justify-center gap-x-2">
                   <Text className="text-center text-foreground" style={typography.section}>
                     {asset.name}
                   </Text>
                   <Text className="text-center text-moneta-secondary" style={typography.label}>
                     {asset.symbol}
-                    {asset.solana?.issuer ? ` / ${asset.solana.issuer}` : ''}
+                    {!demo && asset.solana?.issuer ? ` / ${asset.solana.issuer}` : ''}
                   </Text>
                 </View>
               </View>
             ) : null}
             {!catalog.isPending && !catalog.isError && asset ? (
               <View className="gap-1">
-                <Text className="text-center text-moneta-secondary" style={typography.label}>
-                  {demo ? 'Simulated amount in USD' : 'Pay in USDC'}
-                </Text>
+                {!demo ? (
+                  <Text className="text-center text-moneta-secondary" style={typography.label}>
+                    Pay in USDC
+                  </Text>
+                ) : null}
                 {route.jarOccurrenceId ? (
                   <ShellUiMoney value={`$${amount}`} style={[amountStyle, { textAlign: 'center' }]} />
                 ) : (
-                  <View className="min-h-16 flex-row items-center justify-center rounded-3xl bg-moneta-panel px-3 py-1">
-                    <Text accessible={false} className="text-foreground" style={[amountStyle, typography.amount]}>
-                      $
-                    </Text>
+                  <View className="min-h-16 items-center justify-center">
+                    <View
+                      pointerEvents="none"
+                      importantForAccessibility="no-hide-descendants"
+                      className="absolute inset-0 justify-center"
+                    >
+                      {!editingAmount ? (
+                        <ShellUiMoney value={`${amount}`} style={[amountStyle, { textAlign: 'center' }]} />
+                      ) : null}
+                    </View>
                     <TextInput
                       accessibilityLabel={demo ? 'Amount in USD' : 'Amount in USDC'}
-                      className="min-h-14 min-w-16 shrink text-foreground"
+                      className="min-h-14 w-full text-center text-foreground"
+                      onFocus={() => setEditingAmount(true)}
+                      onBlur={() => setEditingAmount(false)}
                       editable={!busy}
                       inputMode="decimal"
                       maxLength={19}
                       onChangeText={setAmount}
                       selectTextOnFocus
-                      style={[amountStyle, typography.amount, { padding: 0 }]}
+                      style={[amountStyle, typography.amount, { padding: 0, opacity: editingAmount ? 1 : 0 }]}
                       value={amount}
                     />
                   </View>
@@ -191,13 +210,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                   Open network settings
                 </BuyButton>
               </View>
-            ) : (
-              <Text className="text-muted" style={typography.body}>
-                {demo
-                  ? 'Sign a wallet message to add a simulated holding. No funds are needed.'
-                  : 'Mainnet uses real USDC and SOL. The swap may also create a token account with a SOL deposit.'}
-              </Text>
-            )}
+            ) : null}
             {loading ? (
               <View
                 accessible
@@ -237,7 +250,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               />
             ) : null}
             {prepared && buy ? (
-              <View className="gap-3 rounded-3xl bg-moneta-panel p-4">
+              <ShellUiPanel className="gap-3 p-4">
                 <BuyRow
                   label={demo ? 'Simulated holding' : 'Estimated output'}
                   value={`${formatQuantity(buy.quantityUi)} ${asset?.symbol ?? ''}`}
@@ -274,7 +287,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                     }
                   />
                 ) : null}
-              </View>
+              </ShellUiPanel>
             ) : null}
             {buy?.mode === 'mainnet' &&
             buy.swap.priceImpact !== undefined &&
@@ -292,12 +305,14 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                 Sample catalog. Mainnet signing requires live CoinGecko prices.
               </Text>
             ) : null}
-            <View className="gap-1">
-              <Text className="text-muted" style={typography.caption}>
-                Not financial advice.
-              </Text>
-              {catalog.data && (!demo || flow.demoPayment.selected !== 'SKR') ? <Attribution /> : null}
-            </View>
+            <Text className="text-moneta-secondary" style={typography.caption}>
+              {!invalidNetwork
+                ? demo
+                  ? 'Sign a wallet message to simulate this buy. No funds or fees are needed. '
+                  : 'Mainnet uses real USDC and SOL. Creating a token account may require a SOL deposit. '
+                : ''}
+              Not financial advice.
+            </Text>
           </>
         )}
         {status ? (
@@ -306,8 +321,9 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
           </Text>
         ) : null}
       </ScrollView>
+      {catalog.data && !pending ? <Attribution /> : null}
       {!invalidNetwork ? (
-        <View className={pending ? 'border-t border-border px-4 py-3' : 'px-4 py-3'}>
+        <View className="px-5 pb-1">
           {pending ? (
             <BuyButton disabled={busy === 'submit'} onPress={() => void flow.recheck()}>
               {busy === 'submit' ? 'Waiting for wallet' : 'Check confirmation'}
@@ -332,7 +348,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               gold
               onPress={() => void flow.run('review')}
             >
-              {busy === 'review' ? 'Preparing review' : demo ? 'Review demo amount' : 'Get swap quote'}
+              {busy === 'review' ? 'Preparing review' : demo ? 'Review Demo amount' : 'Get swap quote'}
             </BuyButton>
           )}
         </View>
@@ -471,17 +487,19 @@ function Receipt({
 
 export function InvalidBuyEntry() {
   return (
-    <View className="flex-1 gap-4 bg-background px-4 py-3">
+    <View className="flex-1 gap-4 bg-background">
       <BuyHeader title="Review buy" />
-      <Text className="text-foreground" style={typography.title}>
-        This purchase link is invalid
-      </Text>
-      <Text className="text-muted" style={typography.body}>
-        Open an asset in Explore or start a new save from your Jar.
-      </Text>
-      <Link href="/explore" className="min-h-12 py-3 text-foreground" style={typography.strong}>
-        Open Explore
-      </Link>
+      <View className="gap-3 px-5">
+        <Text className="text-foreground" style={typography.title}>
+          This purchase link is invalid
+        </Text>
+        <Text className="text-muted" style={typography.body}>
+          Open an asset in Explore or start a new save from your Jar.
+        </Text>
+        <Link href="/explore" className="min-h-12 py-3 text-foreground" style={typography.strong}>
+          Open Explore
+        </Link>
+      </View>
     </View>
   )
 }
