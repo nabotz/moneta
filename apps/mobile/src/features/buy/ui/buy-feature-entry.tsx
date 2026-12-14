@@ -1,30 +1,22 @@
-import { address } from '@solana/kit'
-import { Link, useRouter } from 'expo-router'
-import { type ComponentProps, type PropsWithChildren, useState } from 'react'
-import { Linking, ScrollView, Share, Text, TextInput, useWindowDimensions, View } from 'react-native'
+import { Link, Stack, useRouter } from 'expo-router'
+import { useState } from 'react'
+import { Linking, ScrollView, Text, TextInput, useWindowDimensions, View } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import { useCSSVariable } from 'uniwind'
-import { useReducedMotion } from 'react-native-reanimated'
 
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
 import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
-import { ShellUiShimmer } from '@/features/shell/ui/shell-ui-shimmer'
 import { ShellUiMoney } from '@/features/shell/ui/shell-ui-money'
 import { WeeklySaveMix } from '@/features/jar/ui/weekly-save-mix'
-import { ShellUiBar } from '@/features/shell/ui/shell-ui-icon-button'
-import { ShellUiPanel } from '@/features/shell/ui/shell-ui-lighting'
-import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
-import { ShellUiPinTag } from '@/features/shell/ui/shell-ui-pin-tag'
-import { useGetPrimarySkrDomain } from '@/features/wallet/data-access/use-get-primary-skr-domain'
-import { useHasSeekerGenesisToken } from '@/features/wallet/data-access/use-has-seeker-genesis-token'
+import { useTheme } from '@/features/shell/data-access/use-theme'
 import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-button'
 import { typography } from '@/theme/typography'
-import type { BuyReceipt } from '../data-access/buy-receipts'
 import { BUY_SLIPPAGE_BPS, HIGH_PRICE_IMPACT } from '../data-access/jupiter-build'
 import { useBuyFlow } from '../data-access/use-buy-flow'
-import { dollarsToCents, formatCents, formatSkrPrice, type parseBuyRoute } from '../util/buy-values'
-import { formatSkrTime } from '../util/demo-skr-payment'
+import { dollarsToCents, formatCents, type parseBuyRoute } from '../util/buy-values'
+import { Receipt } from './receipt'
+import { BuySuccess } from './buy-success'
+import { ApprovalReturn } from './approval-return'
 import { BuyDemoPayment } from './buy-demo-payment'
 import { BuyQuoteRetry } from './buy-quote-retry'
 import { BuyButton, BuyRow, BuyWarning, buyExplorerLink, formatQuantity, formatUsd } from './buy-ui'
@@ -32,13 +24,8 @@ import { BuyButton, BuyRow, BuyWarning, buyExplorerLink, formatQuantity, formatU
 type Route = NonNullable<ReturnType<typeof parseBuyRoute>>
 
 export function BuyHeader({ title }: { title: string }) {
-  const router = useRouter()
-  const { top } = useSafeAreaInsets()
-  return (
-    <View style={{ paddingTop: top }}>
-      <ShellUiBar title={title} onBack={() => (router.canGoBack() ? router.back() : router.replace('/explore'))} />
-    </View>
-  )
+  const { navigationHeaderOptions } = useTheme()
+  return <Stack.Screen options={{ ...navigationHeaderOptions, headerTitleAlign: 'center', title, headerShown: true }} />
 }
 
 export function BuyFeatureEntry({ route }: { route: Route }) {
@@ -52,7 +39,9 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
       : (amount.length + 1) * 25 * fontScale <= width - 40
         ? typography.hero
         : typography.quote
-  const [editingAmount, setEditingAmount] = useState(false)
+  const [submittedId, setSubmittedId] = useState<string>()
+  const [detailsId, setDetailsId] = useState<string>()
+  const [openedReceiptId, setOpenedReceiptId] = useState<string>()
   const [linkError, setLinkError] = useState<string>()
   const cents = dollarsToCents(amount)
   const flow = useBuyFlow(route.assetId, cents, route.jarOccurrenceId)
@@ -73,40 +62,59 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
     )
   }
 
+  function viewJar() {
+    flow.markReceiptSeen()
+    router.replace('/jar')
+  }
+
   if (receipt) {
-    const messageProof = receipt.proof?.kind === 'wallet-message'
-    return (
-      <View className="flex-1 bg-background" style={{ paddingBottom: bottom }}>
-        <BuyHeader title={receipt.mode === 'demo' ? 'Demo confirmed' : 'Confirmed'} />
-        <Receipt
+    if (receipt.intentId === submittedId && detailsId !== receipt.intentId)
+      return (
+        <BuySuccess
           key={receipt.intentId}
           receipt={receipt}
-          assetName={receiptAsset?.name ?? receipt.assetId}
-          assetSymbol={receiptAsset?.symbol}
-          attributed={Boolean(receiptAsset)}
-          linkError={linkError}
-          onDone={done}
-        >
-          {receipt.mode === 'demo' ? (
-            <ShellUiAction
-              label="View Jar"
-              onPress={() => {
-                flow.markReceiptSeen()
-                if (route.jarOccurrenceId && router.canGoBack()) router.back()
-                else router.replace('/jar')
-              }}
-              primary={false}
-            />
-          ) : null}
-          {!messageProof ? (
-            <ShellUiAction
-              label="View on Solana Explorer"
-              onPress={() => openSignature(receipt.signature, receipt.mode === 'demo')}
-              primary={false}
-            />
-          ) : null}
-        </Receipt>
-      </View>
+          asset={receiptAsset}
+          onJar={viewJar}
+          replay={openedReceiptId !== receipt.intentId}
+          onReceipt={() => {
+            setOpenedReceiptId(receipt.intentId)
+            setDetailsId(receipt.intentId)
+          }}
+        />
+      )
+
+    return (
+      <Receipt
+        key={receipt.intentId}
+        receipt={receipt}
+        asset={receiptAsset}
+        linkError={linkError}
+        onBack={submittedId === receipt.intentId ? () => setDetailsId(undefined) : undefined}
+        onDone={done}
+        onJar={viewJar}
+        onExplorer={() => openSignature(receipt.signature, receipt.mode === 'demo')}
+      />
+    )
+  }
+
+  if (!pending?.signature && (flow.declined || (busy === 'submit' && prepared))) {
+    const payment = buy?.mode === 'demo' ? buy.skrQuote?.payment : undefined
+    const cost = payment ? payment.amount + ' SKR' : prepared ? formatUsd(prepared.cents / 100) : ''
+    const request = demo ? 'Sign the Demo message for' : 'Review the Mainnet purchase of'
+    return (
+      <ApprovalReturn
+        key={flow.declined ? 'declined' : 'signing'}
+        declined={flow.declined}
+        onReview={flow.dismissDecline}
+        description={
+          request +
+          ' ' +
+          cost +
+          ' of ' +
+          (prepared?.catalog.asset.name ?? route.assetId) +
+          '. Return here to see the result.'
+        }
+      />
     )
   }
 
@@ -123,8 +131,8 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
 
   return (
     <View className="flex-1 bg-background" style={{ paddingBottom: bottom }}>
-      <BuyHeader title={pending ? 'Confirming purchase' : demo ? 'Review Demo buy' : 'Review buy'} />
-      <ScrollView keyboardShouldPersistTaps="handled" contentContainerClassName="gap-5 px-5 pb-2 pt-2">
+      <BuyHeader title={pending ? 'Confirming purchase' : demo ? 'Review demo buy' : 'Review buy'} />
+      <ScrollView keyboardShouldPersistTaps="handled" contentContainerClassName="gap-4 px-5 pb-7 pt-4">
         {pending ? (
           <View className="gap-3">
             <Text className="text-foreground" style={typography.title}>
@@ -143,52 +151,40 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
         ) : (
           <>
             {asset ? (
-              <View className="items-center gap-2.5">
-                <View className="size-[76px] items-center justify-center rounded-full bg-moneta-panel">
-                  <ExploreUiCompanyMark symbol={asset.symbol} logoPath={asset.logoPath} size={60} />
-                </View>
+              <View className="items-center gap-3">
+                <ExploreUiCompanyMark symbol={asset.symbol} logoPath={asset.logoPath} size={60} />
                 <View className="flex-row flex-wrap items-baseline justify-center gap-x-2">
                   <Text className="text-center text-foreground" style={typography.section}>
                     {asset.name}
                   </Text>
                   <Text className="text-center text-moneta-secondary" style={typography.label}>
                     {asset.symbol}
-                    {!demo && asset.solana?.issuer ? ` / ${asset.solana.issuer}` : ''}
+                    {asset.solana?.issuer ? ` / ${asset.solana.issuer}` : ''}
                   </Text>
                 </View>
               </View>
             ) : null}
             {!catalog.isPending && !catalog.isError && asset ? (
               <View className="gap-1">
-                {!demo ? (
-                  <Text className="text-center text-moneta-secondary" style={typography.label}>
-                    Pay in USDC
-                  </Text>
-                ) : null}
+                <Text className="text-center text-moneta-secondary" style={typography.label}>
+                  {demo ? 'Simulated amount in USD' : 'Pay in USDC'}
+                </Text>
                 {route.jarOccurrenceId ? (
                   <ShellUiMoney value={`$${amount}`} style={[amountStyle, { textAlign: 'center' }]} />
                 ) : (
-                  <View className="min-h-16 items-center justify-center">
-                    <View
-                      pointerEvents="none"
-                      importantForAccessibility="no-hide-descendants"
-                      className="absolute inset-0 justify-center"
-                    >
-                      {!editingAmount ? (
-                        <ShellUiMoney value={`${amount}`} style={[amountStyle, { textAlign: 'center' }]} />
-                      ) : null}
-                    </View>
+                  <View className="min-h-16 flex-row items-center justify-center rounded-3xl bg-moneta-panel px-3 py-1">
+                    <Text accessible={false} className="text-foreground" style={[amountStyle, typography.amount]}>
+                      $
+                    </Text>
                     <TextInput
                       accessibilityLabel={demo ? 'Amount in USD' : 'Amount in USDC'}
-                      className="min-h-14 w-full text-center text-foreground"
-                      onFocus={() => setEditingAmount(true)}
-                      onBlur={() => setEditingAmount(false)}
+                      className="min-h-14 min-w-16 shrink text-foreground"
                       editable={!busy}
                       inputMode="decimal"
                       maxLength={19}
                       onChangeText={setAmount}
                       selectTextOnFocus
-                      style={[amountStyle, typography.amount, { padding: 0, opacity: editingAmount ? 1 : 0 }]}
+                      style={[amountStyle, typography.amount, { padding: 0 }]}
                       value={amount}
                     />
                   </View>
@@ -212,7 +208,13 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                   Open network settings
                 </BuyButton>
               </View>
-            ) : null}
+            ) : (
+              <Text className="text-muted" style={typography.body}>
+                {demo
+                  ? 'Sign a wallet message to add a simulated holding. No funds are needed.'
+                  : 'Mainnet uses real USDC and SOL. The swap may also create a token account with a SOL deposit.'}
+              </Text>
+            )}
             {loading ? (
               <View
                 accessible
@@ -223,7 +225,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               >
                 {[0, 1, 2].map((row) => (
                   <View key={row} className="flex-row justify-between gap-4">
-                    <ShellUiShimmer className="h-4 w-32 rounded-sm" />
+                    <View className="h-4 w-32 rounded-sm bg-default" />
                     <View className="h-4 w-16 rounded-sm bg-default" />
                   </View>
                 ))}
@@ -252,7 +254,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               />
             ) : null}
             {prepared && buy ? (
-              <ShellUiPanel className="gap-3 p-4">
+              <View className="gap-3 rounded-3xl bg-moneta-panel p-4">
                 <BuyRow
                   label={demo ? 'Simulated holding' : 'Estimated output'}
                   value={`${formatQuantity(buy.quantityUi)} ${asset?.symbol ?? ''}`}
@@ -289,7 +291,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                     }
                   />
                 ) : null}
-              </ShellUiPanel>
+              </View>
             ) : null}
             {buy?.mode === 'mainnet' &&
             buy.swap.priceImpact !== undefined &&
@@ -307,25 +309,27 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
                 Sample catalog. Mainnet signing requires live CoinGecko prices.
               </Text>
             ) : null}
-            <Text className="text-moneta-secondary" style={typography.caption}>
-              {!invalidNetwork
-                ? demo
-                  ? 'Sign a wallet message to simulate this buy. No funds or fees are needed. '
-                  : 'Mainnet uses real USDC and SOL. Creating a token account may require a SOL deposit. '
-                : ''}
-              Not financial advice.
-            </Text>
+            <View className="gap-1">
+              <Text className="text-muted" style={typography.caption}>
+                Not financial advice.
+              </Text>
+              {catalog.data && (!demo || flow.demoPayment.selected !== 'SKR') ? <Attribution /> : null}
+            </View>
           </>
         )}
+        {flow.signingFailed ? (
+          <Text accessibilityRole="header" className="text-foreground" style={typography.section}>
+            Wallet could not sign
+          </Text>
+        ) : null}
         {status ? (
           <Text accessibilityLiveRegion="polite" className="text-foreground" style={typography.body}>
             {status}
           </Text>
         ) : null}
       </ScrollView>
-      {catalog.data && !pending ? <Attribution /> : null}
       {!invalidNetwork ? (
-        <View className="px-5 pb-1">
+        <View className={pending ? 'border-t border-border px-4 py-3' : 'px-4 py-3'}>
           {pending ? (
             <BuyButton disabled={busy === 'submit'} onPress={() => void flow.recheck()}>
               {busy === 'submit' ? 'Waiting for wallet' : 'Check confirmation'}
@@ -336,7 +340,10 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
             <BuyButton
               disabled={Boolean(busy) || sampleMainnet || !reviewAllowed}
               gold
-              onPress={() => void flow.run('submit')}
+              onPress={() => {
+                setSubmittedId(prepared?.intentId)
+                void flow.run('submit')
+              }}
             >
               {busy === 'submit'
                 ? 'Waiting for wallet'
@@ -350,7 +357,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               gold
               onPress={() => void flow.run('review')}
             >
-              {busy === 'review' ? 'Preparing review' : demo ? 'Review Demo amount' : 'Get swap quote'}
+              {busy === 'review' ? 'Preparing review' : demo ? 'Review demo amount' : 'Get swap quote'}
             </BuyButton>
           )}
         </View>
@@ -359,149 +366,19 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
   )
 }
 
-function ReceiptRow(props: ComponentProps<typeof BuyRow>) {
-  return <BuyRow {...props} divider />
-}
-
-function Receipt({
-  receipt,
-  assetName,
-  assetSymbol,
-  attributed,
-  linkError,
-  onDone,
-  children,
-}: PropsWithChildren<{
-  receipt: BuyReceipt
-  assetName: string
-  assetSymbol?: string
-  attributed: boolean
-  linkError?: string
-  onDone(): void
-}>) {
-  const demo = receipt.mode === 'demo'
-  const skrPayment = demo ? receipt.skrPayment : undefined
-  const reduceMotion = useReducedMotion()
-  const pinGold = useCSSVariable('--moneta-gold') as string
-  const quantity = formatQuantity(receipt.quantityUi)
-  const messageProof = receipt.proof?.kind === 'wallet-message'
-  const owner = address(receipt.walletAddress)
-  const { data: skrDomain } = useGetPrimarySkrDomain(owner)
-  const { data: seekerVerified } = useHasSeekerGenesisToken(owner)
-  const [shareError, setShareError] = useState<string>()
-
-  async function shareReceipt() {
-    setShareError(undefined)
-    try {
-      await Share.share({
-        message: `Moneta receipt\n${demo ? 'Simulated Demo buy' : 'Real Mainnet buy'} of ${assetName}.\nSeeker verified`,
-      })
-    } catch {
-      setShareError('Could not open the share sheet. Tap Share receipt to try again.')
-    }
-  }
-
-  return (
-    <>
-      <ScrollView className="flex-1" contentContainerClassName="gap-5 px-4 pb-7 pt-3">
-        <View className="gap-2">
-          <ShellUiPinTag
-            animate={!reduceMotion}
-            style={{ alignSelf: 'flex-start' }}
-            text={assetSymbol ?? (demo ? 'Demo' : assetName)}
-          />
-          <Text accessibilityRole="header" className="text-foreground" style={typography.title}>
-            {demo ? 'Simulated buy' : 'You now own'}
-          </Text>
-          <Text className="text-foreground" maxFontSizeMultiplier={1.6} style={[typography.hero, typography.amount]}>
-            {quantity}
-          </Text>
-          <Text className="text-foreground" style={typography.title}>
-            {`${assetName} tokens`}
-          </Text>
-          <Text className="text-muted" style={[typography.body, typography.amount]}>
-            {skrPayment
-              ? `Simulated, paid with ${skrPayment.amount} SKR`
-              : `${demo ? 'Simulated' : 'Spent'} ${formatUsd(receipt.spentCents / 100)} USDC`}
-          </Text>
-          {seekerVerified ? (
-            <Text className="self-start rounded-md bg-default px-2 py-1 text-foreground" style={typography.label}>
-              Seeker verified
-            </Text>
-          ) : null}
-        </View>
-        <View accessible={false} style={{ backgroundColor: pinGold, height: 2 }} />
-        <View>
-          {skrPayment ? (
-            <>
-              <ReceiptRow label="USD equivalent" value={formatUsd(receipt.spentCents / 100)} />
-              <ReceiptRow label="CoinGecko price" value={formatSkrPrice(skrPayment.priceUsd)} />
-              <ReceiptRow label="Price time" value={formatSkrTime(skrPayment.updatedAt)} amount={false} />
-            </>
-          ) : null}
-          {!demo ? (
-            <ReceiptRow
-              label="Price paid per token"
-              value={formatUsd(receipt.spentCents / 100 / Number(receipt.quantityUi))}
-            />
-          ) : null}
-          <ReceiptRow label="Wallet" value={skrDomain || receipt.walletAddress} amount={false} />
-          <ReceiptRow
-            label={messageProof ? 'Mode' : 'Network'}
-            value={messageProof ? 'Demo' : demo ? 'Demo on devnet' : 'Solana mainnet'}
-            amount={false}
-          />
-          <ReceiptRow
-            label={messageProof ? 'Signed' : 'Finalized'}
-            value={new Date(receipt.confirmedAt).toLocaleString('en-US')}
-            amount={false}
-          />
-          <ReceiptRow
-            label={messageProof ? 'Wallet message signature' : 'Signature'}
-            value={receipt.signature}
-            amount={false}
-          />
-        </View>
-        {attributed || skrPayment ? <Attribution /> : null}
-        {linkError ? (
-          <Text className="text-muted" style={typography.body}>
-            {linkError}
-          </Text>
-        ) : null}
-      </ScrollView>
-      <View className="gap-1 border-t border-border px-4 py-3">
-        {children}
-        {seekerVerified ? (
-          <>
-            <ShellUiAction label="Share receipt" onPress={() => void shareReceipt()} primary={false} />
-            {shareError ? (
-              <Text accessibilityLiveRegion="polite" className="text-foreground" style={typography.body}>
-                {shareError}
-              </Text>
-            ) : null}
-          </>
-        ) : null}
-        <ShellUiAction label="Done" onPress={onDone} />
-      </View>
-    </>
-  )
-}
-
 export function InvalidBuyEntry() {
   return (
-    <View className="flex-1 gap-4 bg-background">
+    <View className="flex-1 gap-4 bg-background px-4 py-3">
       <BuyHeader title="Review buy" />
-      <View className="gap-3 px-5">
-        <Text className="text-foreground" style={typography.title}>
-          This purchase link is invalid
-        </Text>
-        <Text className="text-muted" style={typography.body}>
-          Open an asset in Explore or start a new save from your Jar.
-        </Text>
-        <Link href="/explore" className="min-h-12 py-3 text-foreground" style={typography.strong}>
-          Open Explore
-        </Link>
-      </View>
+      <Text className="text-foreground" style={typography.title}>
+        This purchase link is invalid
+      </Text>
+      <Text className="text-muted" style={typography.body}>
+        Open an asset in Explore or start a new save from your Jar.
+      </Text>
+      <Link href="/explore" className="min-h-12 py-3 text-foreground" style={typography.strong}>
+        Open Explore
+      </Link>
     </View>
   )
 }

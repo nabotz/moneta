@@ -39,6 +39,8 @@ import {
 
 const catalogParams = { currency: 'usd' } as const
 const catalogKey = catalogQueryOptions(catalogParams).queryKey
+const cancellationNotice = 'You canceled the wallet request. Review the purchase to try again.'
+const signingError = 'The wallet could not sign the Demo message. Try signing again.'
 const activeDemoSigns = new Set<string>()
 
 type Review = {
@@ -326,14 +328,12 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
       }
       setNotice(
         canceled
-          ? 'You canceled the wallet request. Review the purchase to try again.'
+          ? cancellationNotice
           : requestedWalletSend
             ? 'The wallet did not return a signature. Checking Solana for the transaction.'
             : messageFor(
                 error,
-                demoSigning
-                  ? 'The wallet could not sign the Demo message. Try signing again.'
-                  : 'The network request failed. Check your connection and try again.',
+                demoSigning ? signingError : 'The network request failed. Check your connection and try again.',
               ),
       )
       if (canceled) setReview(undefined)
@@ -366,6 +366,9 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
     pending,
     busy,
     notice,
+    declined: notice === cancellationNotice,
+    dismissDecline: () => setNotice(undefined),
+    signingFailed: notice === signingError,
     demoPayment: {
       selected: visibleSkr ? paymentChoice : 'USDC',
       skrPayment: visibleSkr?.payment,

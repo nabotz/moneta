@@ -1,9 +1,11 @@
-import { useFocusEffect } from 'expo-router'
+import { useFocusEffect, useRouter } from 'expo-router'
 import { Button, type ButtonRootProps } from 'heroui-native/button'
 import { useToast } from 'heroui-native/toast'
 import { useCallback, useId, useRef, useState, type PropsWithChildren } from 'react'
 
 import { WalletSessionError } from '../data-access/wallet-session'
+
+import { WalletAction } from './wallet-action'
 
 export const WALLET_DISCONNECT_TOAST_ID = 'wallet-disconnect'
 
@@ -13,8 +15,10 @@ export function WalletUiConnectButton({
   children = 'Connect wallet',
   connect,
   reconnect = false,
+  handoff = false,
   size,
-}: PropsWithChildren<{ connect: Connect; reconnect?: boolean; size?: ButtonRootProps['size'] }>) {
+}: PropsWithChildren<{ connect: Connect; handoff?: boolean; reconnect?: boolean; size?: ButtonRootProps['size'] }>) {
+  const router = useRouter()
   const { toast } = useToast()
   const id = useId()
   const [isConnecting, setIsConnecting] = useState(false)
@@ -65,6 +69,23 @@ export function WalletUiConnectButton({
     }
   }
 
+  if (!handoff && !reconnect)
+    return (
+      <>
+        <WalletAction label="Connect wallet" onPress={() => router.push('/wallet')} />
+        {size === 'lg' ? (
+          <WalletAction secondary label="How Moneta works" onPress={() => router.push('/intro')} />
+        ) : null}
+      </>
+    )
+  if (handoff)
+    return (
+      <WalletAction
+        label={isConnecting ? 'Waiting for wallet' : 'Connect wallet'}
+        disabled={isConnecting}
+        onPress={() => void handleConnect(false)}
+      />
+    )
   return (
     <Button
       className="min-h-12"
