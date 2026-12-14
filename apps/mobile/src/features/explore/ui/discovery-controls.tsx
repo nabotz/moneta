@@ -100,7 +100,7 @@ export function DiscoveryTool({
   label,
   onPress,
 }: {
-  name: 'back' | 'settings' | 'plus'
+  name: 'back' | 'settings' | 'plus' | 'search'
   label: string
   onPress(): void
 }) {

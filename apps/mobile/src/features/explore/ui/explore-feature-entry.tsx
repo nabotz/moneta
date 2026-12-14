@@ -1,17 +1,7 @@
-import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import type { CatalogItem } from '@moneta/shared'
 import { useRouter } from 'expo-router'
 import { memo, useCallback, useDeferredValue, useMemo, useState } from 'react'
-import {
-  FlatList,
-  type ListRenderItem,
-  Pressable,
-  RefreshControl,
-  Text,
-  TextInput,
-  useWindowDimensions,
-  View,
-} from 'react-native'
+import { FlatList, type ListRenderItem, Pressable, RefreshControl, Text, useWindowDimensions, View } from 'react-native'
 
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
@@ -39,17 +29,15 @@ const keyExtractor = (item: CatalogItem) => item.id
 
 export function ExploreFeatureEntry() {
   const router = useRouter()
-  const { foregroundColor, mutedColor } = useTheme()
+  const { foregroundColor } = useTheme()
   const [filter, setFilter] = useState<ExploreFilter>('stocks')
   const listFilter = useDeferredValue(filter)
-  const [query, setQuery] = useState('')
   const { data, dataUpdatedAt, error, isError, isPending, isRefetching, refetch } = useExploreCatalog()
   const refresh = useExploreRefresh()
   const items = data?.data
   const movers = useMemo(() => exploreHighlights(items ?? []), [items])
-  const rows = useMemo(() => filterCatalog(items ?? [], { filter: listFilter, query }), [items, listFilter, query])
-  const isFiltered = query.trim().length > 0
-  const showMovers = !isFiltered && movers.length > 0
+  const rows = useMemo(() => filterCatalog(items ?? [], { filter: listFilter, query: '' }), [items, listFilter])
+  const showMovers = movers.length > 0
   const failure = isError ? describeError(error) : undefined
   const offline = failure?.message === NETWORK_MESSAGE
   const cachedTone = offline ? foregroundColor : undefined
@@ -68,33 +56,7 @@ export function ExploreFeatureEntry() {
 
   const header = (
     <View className="pb-2 pt-3">
-      {!isFiltered ? <ExploreJarSummary /> : null}
-      <View className="min-h-12 flex-row items-center gap-2 rounded-full bg-moneta-panel pl-4">
-        <MaterialIcons accessible={false} color={mutedColor} name="search" size={20} />
-        <TextInput
-          accessibilityLabel="Search by name or ticker"
-          autoCapitalize="none"
-          autoCorrect={false}
-          className="min-h-12 flex-1 text-foreground"
-          onChangeText={setQuery}
-          placeholder="Search companies"
-          placeholderTextColor={mutedColor}
-          returnKeyType="search"
-          style={typography.body}
-          value={query}
-        />
-        {query.length ? (
-          <Pressable
-            accessibilityLabel="Clear search"
-            accessibilityRole="button"
-            className="size-12 items-center justify-center"
-            onPress={() => setQuery('')}
-          >
-            <MaterialIcons color={mutedColor} name="close" size={20} />
-          </Pressable>
-        ) : null}
-      </View>
-
+      <ExploreJarSummary />
       {failure ? (
         <View
           className="mt-3 flex-row flex-wrap items-center gap-3 rounded-xl bg-default px-3 py-2"
@@ -168,13 +130,9 @@ export function ExploreFeatureEntry() {
         ListEmptyComponent={
           data ? (
             <View className="py-2">
-              {isFiltered ? (
-                <ExploreUiNotice title="No match">No asset matches “{query.trim()}” in this list.</ExploreUiNotice>
-              ) : (
-                <ExploreUiNotice title="Nothing listed here yet">
-                  This filter has no assets yet. Pull down to refresh.
-                </ExploreUiNotice>
-              )}
+              <ExploreUiNotice title="Nothing listed here yet">
+                This filter has no assets yet. Pull down to refresh.
+              </ExploreUiNotice>
             </View>
           ) : undefined
         }
