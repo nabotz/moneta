@@ -1,6 +1,6 @@
-import { Stack, useRouter } from 'expo-router'
-import { useState } from 'react'
-import { Text, View, useWindowDimensions } from 'react-native'
+import { Stack, useFocusEffect, useRouter } from 'expo-router'
+import { useCallback, useState } from 'react'
+import { BackHandler, Text, View, useWindowDimensions } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { Attribution } from '@/features/api/ui/attribution'
 import { useBuyLedger } from '@/features/buy/data-access/buy-receipts'
@@ -66,6 +66,16 @@ export function JarRecapScreen() {
     undefined,
   )
   const displayed = demoReceipts?.find((item) => item.intentId === receiptId)
+  useFocusEffect(
+    useCallback(() => {
+      if (!displayed) return
+      const back = BackHandler.addEventListener('hardwareBackPress', () => {
+        setReceiptId(undefined)
+        return true
+      })
+      return () => back.remove()
+    }, [displayed]),
+  )
   const wide = width / fontScale >= 330
   const back = () => (displayed ? setReceiptId(undefined) : router.canGoBack() ? router.back() : router.replace('/jar'))
   const title = displayed ? 'Demo receipt' : 'This week'
