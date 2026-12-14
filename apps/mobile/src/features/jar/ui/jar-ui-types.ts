@@ -33,6 +33,8 @@ export type JarUiAssetOption = {
   leveraged: boolean
   /** Logo path on the Moneta proxy, when CoinGecko has one. */
   logoPath?: string
+  priceLabel?: string
+  change7d?: number
 }
 
 export type JarUiHolding = {

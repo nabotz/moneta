@@ -8,6 +8,7 @@ import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { useBuyLedger } from '@/features/buy/data-access/buy-receipts'
 import { modeForCluster } from '@/features/buy/util/buy-values'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
+import { formatMoney } from '@/features/explore/util/format'
 import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
 import { playActionHaptic } from '@/features/shell/util/action-haptics'
 import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet'
@@ -109,6 +110,8 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
         buyable: Boolean(item.solana?.buyable),
         leveraged: Boolean(item.leveraged),
         logoPath: item.logoPath,
+        priceLabel: item.quote ? formatMoney(item.quote.price, item.quote.currency) : undefined,
+        change7d: item.quote?.change7d,
       })),
     [jar.catalog],
   )

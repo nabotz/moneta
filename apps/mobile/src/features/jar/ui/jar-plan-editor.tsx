@@ -2,10 +2,10 @@ import MaterialIcons from '@expo/vector-icons/MaterialIcons'
 import type { JarPulseMode } from '@moneta/shared'
 import { Button } from 'heroui-native/button'
 import { Input } from 'heroui-native/input'
-import { Select } from 'heroui-native/select'
+import { JarAssetPicker } from './jar-asset-picker'
 import { Switch } from 'heroui-native/switch'
 import { useState } from 'react'
-import { Keyboard, Pressable, ScrollView, Text, useWindowDimensions, View } from 'react-native'
+import { Keyboard, Pressable, Text, useWindowDimensions, View } from 'react-native'
 import Animated from 'react-native-reanimated'
 import { useCSSVariable } from 'uniwind'
 
@@ -23,7 +23,7 @@ import {
   WEEKDAY_LABELS,
   WEEKDAY_SHORT_LABELS,
 } from './jar-ui-format'
-import { availablePickerOptions, pickerListMaxHeight } from './jar-ui-picker'
+import { availablePickerOptions } from './jar-ui-picker'
 import type { JarUiAssetOption, JarUiDataState, JarUiPlan, JarUiReminder } from './jar-ui-types'
 import {
   addAssetToMix,
@@ -65,7 +65,6 @@ export function JarPlanEditor({
   onRequestReminderPermission,
 }: JarPlanEditorProps) {
   const [step, setStep] = useState<'mix' | 'schedule'>('mix')
-  const [search, setSearch] = useState('')
   const [weeklyInput, setWeeklyInput] = useState(() =>
     draft.weeklyCents > 0 ? centsToAmountInput(draft.weeklyCents) : '',
   )
@@ -78,13 +77,11 @@ export function JarPlanEditor({
   const mixIssues = issues.filter(({ field }) => field === 'targets' || field === 'total')
   const remaining = remainingWeightBps(draft.targets)
   const available = availablePickerOptions(catalog, draft.targets)
-  const needle = search.trim().toLowerCase()
-  const matches = available.filter(({ name, symbol }) => `${name} ${symbol}`.toLowerCase().includes(needle))
   const suggestions = SUGGESTED_SYMBOLS.flatMap(
     (symbol) => catalog.find((item) => item.symbol === symbol && item.buyable) ?? [],
   )
   const byId = new Map(catalog.map((item) => [item.assetId, item]))
-  const { fontScale, height: windowHeight } = useWindowDimensions()
+  const { fontScale } = useWindowDimensions()
   const [muted, foreground] = useCSSVariable(['--muted', '--foreground']) as [string, string]
 
   function toggleAsset(assetId: string) {
@@ -279,60 +276,7 @@ export function JarPlanEditor({
           ) : null}
 
           {available.length > 0 && catalogState === 'ready' ? (
-            <Select
-              onOpenChange={(open) => {
-                if (!open) {
-                  setSearch('')
-                  Keyboard.dismiss()
-                }
-              }}
-              onValueChange={(option) => {
-                if (option) toggleAsset(option.value)
-              }}
-            >
-              <Select.Trigger className="w-full" onPress={Keyboard.dismiss}>
-                <Text className="flex-1 text-foreground" style={typography.body}>
-                  Add a company
-                </Text>
-                <Select.TriggerIndicator />
-              </Select.Trigger>
-              <Select.Portal>
-                <Select.Overlay />
-                <Select.Content align="start" placement="bottom" presentation="popover" width="trigger">
-                  <Select.ListLabel>Buyable on Solana</Select.ListLabel>
-                  <Input
-                    accessibilityLabel="Search Jar companies"
-                    autoCapitalize="none"
-                    className="min-h-12 font-sans"
-                    onChangeText={setSearch}
-                    placeholder="Search companies"
-                    value={search}
-                  />
-                  <ScrollView
-                    accessibilityLabel="Companies you can add"
-                    keyboardShouldPersistTaps="handled"
-                    style={{ flexGrow: 0, maxHeight: pickerListMaxHeight(windowHeight) }}
-                  >
-                    {matches.length === 0 ? (
-                      <Text className="px-3 py-4 text-muted" style={typography.label}>
-                        No matching companies.
-                      </Text>
-                    ) : null}
-                    {matches.map((item) => (
-                      <Select.Item key={item.assetId} label={item.name} value={item.assetId}>
-                        <View className="flex-1 gap-1">
-                          <Select.ItemLabel />
-                          <Select.ItemDescription>
-                            {item.symbol}
-                            {item.leveraged ? ' (leveraged)' : ''}
-                          </Select.ItemDescription>
-                        </View>
-                      </Select.Item>
-                    ))}
-                  </ScrollView>
-                </Select.Content>
-              </Select.Portal>
-            </Select>
+            <JarAssetPicker options={available} simulated={mode === 'demo'} onSelect={toggleAsset} />
           ) : null}
           {catalogState !== 'ready' ? (
             <Text className="text-muted" style={typography.caption}>
