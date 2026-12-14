@@ -45,7 +45,12 @@ function WelcomeOrbit({ compact }: { compact: boolean }) {
             <Circle key={radius} cx={169} cy={169} r={radius} stroke={lines[i]} fill="none" />
           ))}
         </Svg>
-        <Image source={require('@/assets/images/icon.png')} style={{ width: 82, height: 82, borderRadius: 41 }} />
+        <View
+          className="items-center justify-center"
+          style={{ width: 82, height: 82, borderRadius: 41, backgroundColor: '#10282c' }}
+        >
+          <Image source={require('@/assets/images/splash-icon.png')} style={{ width: 62, height: 62 }} />
+        </View>
         {Object.entries(companyMarks).map(([symbol, source], i) => {
           const angle = (i * Math.PI) / 3
           return (
