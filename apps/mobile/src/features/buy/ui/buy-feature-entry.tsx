@@ -1,10 +1,7 @@
-import { address } from '@solana/kit'
 import { Link, Stack, useRouter } from 'expo-router'
-import { type ComponentProps, type PropsWithChildren, useState } from 'react'
-import { Linking, ScrollView, Share, Text, TextInput, useWindowDimensions, View } from 'react-native'
+import { useState } from 'react'
+import { Linking, ScrollView, Text, TextInput, useWindowDimensions, View } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import { useCSSVariable } from 'uniwind'
-import { useReducedMotion } from 'react-native-reanimated'
 
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
@@ -12,17 +9,12 @@ import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-m
 import { ShellUiMoney } from '@/features/shell/ui/shell-ui-money'
 import { WeeklySaveMix } from '@/features/jar/ui/weekly-save-mix'
 import { useTheme } from '@/features/shell/data-access/use-theme'
-import { ShellUiAction } from '@/features/shell/ui/shell-ui-action'
-import { ShellUiPinTag } from '@/features/shell/ui/shell-ui-pin-tag'
-import { useGetPrimarySkrDomain } from '@/features/wallet/data-access/use-get-primary-skr-domain'
-import { useHasSeekerGenesisToken } from '@/features/wallet/data-access/use-has-seeker-genesis-token'
 import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-button'
 import { typography } from '@/theme/typography'
-import type { BuyReceipt } from '../data-access/buy-receipts'
 import { BUY_SLIPPAGE_BPS, HIGH_PRICE_IMPACT } from '../data-access/jupiter-build'
 import { useBuyFlow } from '../data-access/use-buy-flow'
-import { dollarsToCents, formatCents, formatSkrPrice, type parseBuyRoute } from '../util/buy-values'
-import { formatSkrTime } from '../util/demo-skr-payment'
+import { dollarsToCents, formatCents, type parseBuyRoute } from '../util/buy-values'
+import { Receipt } from './receipt'
 import { BuySuccess } from './buy-success'
 import { ApprovalReturn } from './approval-return'
 import { BuyDemoPayment } from './buy-demo-payment'
@@ -86,38 +78,17 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
         />
       )
 
-    const messageProof = receipt.proof?.kind === 'wallet-message'
     return (
-      <View className="flex-1 bg-background" style={{ paddingBottom: bottom }}>
-        <BuyHeader title={receipt.mode === 'demo' ? 'Demo confirmed' : 'Confirmed'} />
-        <Receipt
-          key={receipt.intentId}
-          receipt={receipt}
-          assetName={receiptAsset?.name ?? receipt.assetId}
-          assetSymbol={receiptAsset?.symbol}
-          attributed={Boolean(receiptAsset)}
-          linkError={linkError}
-          onDone={done}
-        >
-          {receipt.mode === 'demo' ? (
-            <ShellUiAction
-              label="View Jar"
-              onPress={() => {
-                flow.markReceiptSeen()
-                router.replace('/jar')
-              }}
-              primary={false}
-            />
-          ) : null}
-          {!messageProof ? (
-            <ShellUiAction
-              label="View on Solana Explorer"
-              onPress={() => openSignature(receipt.signature, receipt.mode === 'demo')}
-              primary={false}
-            />
-          ) : null}
-        </Receipt>
-      </View>
+      <Receipt
+        key={receipt.intentId}
+        receipt={receipt}
+        asset={receiptAsset}
+        linkError={linkError}
+        onBack={submittedId === receipt.intentId ? () => setDetailsId(undefined) : undefined}
+        onDone={done}
+        onJar={viewJar}
+        onExplorer={() => openSignature(receipt.signature, receipt.mode === 'demo')}
+      />
     )
   }
 
@@ -387,134 +358,6 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
         </View>
       ) : null}
     </View>
-  )
-}
-
-function ReceiptRow(props: ComponentProps<typeof BuyRow>) {
-  return <BuyRow {...props} divider />
-}
-
-function Receipt({
-  receipt,
-  assetName,
-  assetSymbol,
-  attributed,
-  linkError,
-  onDone,
-  children,
-}: PropsWithChildren<{
-  receipt: BuyReceipt
-  assetName: string
-  assetSymbol?: string
-  attributed: boolean
-  linkError?: string
-  onDone(): void
-}>) {
-  const demo = receipt.mode === 'demo'
-  const skrPayment = demo ? receipt.skrPayment : undefined
-  const reduceMotion = useReducedMotion()
-  const pinGold = useCSSVariable('--moneta-gold') as string
-  const quantity = formatQuantity(receipt.quantityUi)
-  const messageProof = receipt.proof?.kind === 'wallet-message'
-  const owner = address(receipt.walletAddress)
-  const { data: skrDomain } = useGetPrimarySkrDomain(owner)
-  const { data: seekerVerified } = useHasSeekerGenesisToken(owner)
-  const [shareError, setShareError] = useState<string>()
-
-  async function shareReceipt() {
-    setShareError(undefined)
-    try {
-      await Share.share({
-        message: `Moneta receipt\n${demo ? 'Simulated Demo buy' : 'Real Mainnet buy'} of ${assetName}.\nSeeker verified`,
-      })
-    } catch {
-      setShareError('Could not open the share sheet. Tap Share receipt to try again.')
-    }
-  }
-
-  return (
-    <>
-      <ScrollView className="flex-1" contentContainerClassName="gap-5 px-4 pb-7 pt-3">
-        <View className="gap-2">
-          <ShellUiPinTag
-            animate={!reduceMotion}
-            style={{ alignSelf: 'flex-start' }}
-            text={assetSymbol ?? (demo ? 'Demo' : assetName)}
-          />
-          <Text accessibilityRole="header" className="text-foreground" style={typography.title}>
-            {demo ? 'Simulated buy' : 'You now own'}
-          </Text>
-          <Text className="text-foreground" maxFontSizeMultiplier={1.6} style={[typography.hero, typography.amount]}>
-            {quantity}
-          </Text>
-          <Text className="text-foreground" style={typography.title}>
-            {`${assetName} tokens`}
-          </Text>
-          <Text className="text-muted" style={[typography.body, typography.amount]}>
-            {skrPayment
-              ? `Simulated, paid with ${skrPayment.amount} SKR`
-              : `${demo ? 'Simulated' : 'Spent'} ${formatUsd(receipt.spentCents / 100)} USDC`}
-          </Text>
-          {seekerVerified ? (
-            <Text className="self-start rounded-md bg-default px-2 py-1 text-foreground" style={typography.label}>
-              Seeker verified
-            </Text>
-          ) : null}
-        </View>
-        <View accessible={false} style={{ backgroundColor: pinGold, height: 2 }} />
-        <View>
-          {skrPayment ? (
-            <>
-              <ReceiptRow label="USD equivalent" value={formatUsd(receipt.spentCents / 100)} />
-              <ReceiptRow label="CoinGecko price" value={formatSkrPrice(skrPayment.priceUsd)} />
-              <ReceiptRow label="Price time" value={formatSkrTime(skrPayment.updatedAt)} amount={false} />
-            </>
-          ) : null}
-          {!demo ? (
-            <ReceiptRow
-              label="Price paid per token"
-              value={formatUsd(receipt.spentCents / 100 / Number(receipt.quantityUi))}
-            />
-          ) : null}
-          <ReceiptRow label="Wallet" value={skrDomain || receipt.walletAddress} amount={false} />
-          <ReceiptRow
-            label={messageProof ? 'Mode' : 'Network'}
-            value={messageProof ? 'Demo' : demo ? 'Demo on devnet' : 'Solana mainnet'}
-            amount={false}
-          />
-          <ReceiptRow
-            label={messageProof ? 'Signed' : 'Finalized'}
-            value={new Date(receipt.confirmedAt).toLocaleString('en-US')}
-            amount={false}
-          />
-          <ReceiptRow
-            label={messageProof ? 'Wallet message signature' : 'Signature'}
-            value={receipt.signature}
-            amount={false}
-          />
-        </View>
-        {attributed || skrPayment ? <Attribution /> : null}
-        {linkError ? (
-          <Text className="text-muted" style={typography.body}>
-            {linkError}
-          </Text>
-        ) : null}
-      </ScrollView>
-      <View className="gap-1 border-t border-border px-4 py-3">
-        {children}
-        {seekerVerified ? (
-          <>
-            <ShellUiAction label="Share receipt" onPress={() => void shareReceipt()} primary={false} />
-            {shareError ? (
-              <Text accessibilityLiveRegion="polite" className="text-foreground" style={typography.body}>
-                {shareError}
-              </Text>
-            ) : null}
-          </>
-        ) : null}
-        <ShellUiAction label="Done" onPress={onDone} />
-      </View>
-    </>
   )
 }
 
