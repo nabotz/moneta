@@ -64,11 +64,11 @@ it('prices only the dated occurrence and leaves an overdue Android alarm to fini
   ).toBe('scheduled')
   expect(requests.get(priced)).toMatchObject({
     trigger: { type: 'date', date },
-    content: { subtitle: 'Powered by CoinGecko API' },
+    content: { subtitle: 'Powered by CoinGecko API', title: 'Demo: Wednesday save: $5.25 of Apple' },
   })
   expect(requests.get(recurring)).toMatchObject({
     trigger: { type: 'weekly' },
-    content: { title: 'Time to save', body: expect.stringContaining('Open your Jar') },
+    content: { title: 'Time to save', subtitle: 'Demo', body: expect.stringContaining('Open your Jar') },
   })
   expect(defer).toHaveBeenLastCalledWith(recurring, date)
 

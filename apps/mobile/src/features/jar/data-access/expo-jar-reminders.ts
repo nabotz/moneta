@@ -15,6 +15,7 @@ import {
 } from './jar-reminders'
 
 const CHANNEL_ID = 'jar-reminders'
+const NOTIFICATION_ACCENT = '#198785'
 const WEEKLY_CATEGORY = 'moneta-jar-weekly'
 const WEEKLY_REVIEW = 'weekly-review'
 const PRICED_ID = `${JAR_REMINDER_KEY}.price`
@@ -34,11 +35,14 @@ function weeklyCopy(weekday: number) {
 }
 
 function weeklyContent(weekday: number) {
+  const mode = weeklyCopy(weekday)?.mode ?? null
   return {
     title: 'Time to save',
     body: WEEKLY_PRICE_FALLBACK,
+    color: NOTIFICATION_ACCENT,
+    subtitle: mode === 'demo' ? 'Demo' : undefined,
     categoryIdentifier: WEEKLY_CATEGORY,
-    data: { kind: JAR_REMINDER_KEY, mode: weeklyCopy(weekday)?.mode ?? null },
+    data: { kind: JAR_REMINDER_KEY, mode },
   }
 }
 
@@ -76,6 +80,7 @@ export const expoJarReminderAdapter: JarReminderAdapter = {
         const expected = weeklyContent(weekday)
         const matches =
           content.title === expected.title &&
+          (content.subtitle ?? undefined) === expected.subtitle &&
           content.body === expected.body &&
           content.categoryIdentifier === WEEKLY_CATEGORY &&
           content.data?.mode === expected.data.mode
@@ -138,7 +143,12 @@ export const expoJarReminderAdapter: JarReminderAdapter = {
     const { date, mode, ...copy } = occurrence
     await Notifications.scheduleNotificationAsync({
       identifier: PRICED_ID,
-      content: { ...weeklyContent(weekday), ...copy, data: { kind: JAR_REMINDER_KEY, mode } },
+      content: {
+        ...weeklyContent(weekday),
+        ...copy,
+        title: mode === 'demo' ? `Demo: ${copy.title}` : copy.title,
+        data: { kind: JAR_REMINDER_KEY, mode },
+      },
       trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date, channelId: CHANNEL_ID },
     })
     try {

@@ -7,6 +7,7 @@ import { priceMoveMessage, type PriceAlert } from '../util/price-alert-rules'
 
 export const PRICE_MOVES_KIND = 'moneta.jar.price-move'
 const CHANNEL = 'jar-price-moves'
+const NOTIFICATION_ACCENT = '#198785'
 const REVIEW = 'review'
 const DISMISS = 'dismiss'
 const UP = 'jar-price-up'
@@ -57,10 +58,13 @@ export async function registerPriceNotificationActions() {
 
 export async function sendPriceMove(alert: PriceAlert, mode: JarPulseMode, identifier: string) {
   const down = alert.direction === 'down'
+  const copy = priceMoveMessage(alert)
   return Notifications.scheduleNotificationAsync({
     identifier,
     content: {
-      ...priceMoveMessage(alert),
+      ...copy,
+      color: NOTIFICATION_ACCENT,
+      title: mode === 'demo' ? `Demo: ${copy.title}` : copy.title,
       categoryIdentifier: down ? DOWN : UP,
       data: { kind: PRICE_MOVES_KIND, assetId: alert.assetId, direction: alert.direction, mode },
     },
