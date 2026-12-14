@@ -25,6 +25,7 @@ import { JarPlanPanel } from './jar-plan-panel'
 import { JarUiHeader } from './jar-ui-header'
 import { holdingsView, nextSaveView, recapView } from './jar-ui-live-model'
 import { addAssetToMix } from './jar-ui-validation'
+import { isExploreOrigin } from '../util/jar-navigation'
 
 export function JarFeatureEntry() {
   const { cluster } = useAppCluster()
@@ -83,11 +84,12 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
   const router = useRouter()
   const navigation = useNavigation()
   const focused = useIsFocused()
-  const { targets, addAsset, reviewSave, editPlan } = useLocalSearchParams<{
+  const { targets, addAsset, reviewSave, editPlan, from } = useLocalSearchParams<{
     targets?: string | string[]
     addAsset?: string | string[]
     reviewSave?: string | string[]
     editPlan?: string | string[]
+    from?: string | string[]
   }>()
   const ledger = useBuyLedger(walletAddress, mode)
   const jar = useJar({
@@ -101,6 +103,13 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
   const [commitError, setCommitError] = useState(false)
   const [dismissedAsset, setDismissedAsset] = useState<string>()
   const consumedReview = useRef(false)
+  const returningFromExploreReview = useRef(false)
+  useEffect(() => {
+    if (focused && returningFromExploreReview.current) {
+      returningFromExploreReview.current = false
+      router.replace('/explore')
+    }
+  }, [focused, router])
   useEffect(() => {
     if (!reviewSave) {
       consumedReview.current = false
@@ -111,8 +120,11 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
     consumedReview.current = true
     const route = jar.reviewBuy()
     router.setParams({ reviewSave: undefined })
-    if (route) router.push(route)
-  }, [jar, mode, reviewSave, router])
+    if (route) {
+      if (isExploreOrigin(from)) returningFromExploreReview.current = true
+      router.push(route)
+    }
+  }, [from, jar, mode, reviewSave, router])
   const catalog = useMemo(
     () =>
       jar.catalog.map((item) => ({
@@ -163,6 +175,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
       playActionHaptic('confirm')
       setDraft(null)
       clearDraftParams()
+      if (isExploreOrigin(from)) router.replace('/explore')
     }
   }
 
@@ -181,6 +194,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
           clearDraftParams()
           setDraft(null)
           setCommitError(false)
+          if (isExploreOrigin(from)) router.replace('/explore')
         }}
         onChange={(plan) => {
           setDraft({ ...draft, plan })

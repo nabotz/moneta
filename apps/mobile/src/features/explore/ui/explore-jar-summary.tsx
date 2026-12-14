@@ -111,7 +111,7 @@ export function ExploreJarSummary() {
           name="plus"
           variant="filled"
           label="Edit Jar plan"
-          onPress={() => router.navigate({ pathname: '/jar', params: { editPlan: 'mix' } })}
+          onPress={() => router.navigate({ pathname: '/jar', params: { editPlan: 'mix', from: 'explore' } })}
         />
       </View>
       {hint && !hidden ? (
@@ -121,7 +121,7 @@ export function ExploreJarSummary() {
           className="min-h-11 max-w-full justify-center self-start"
           onPress={() => {
             if (save?.status === 'ready' || save?.status === 'review') {
-              router.navigate({ pathname: '/jar', params: { reviewSave: demo ? 'demo' : 'mainnet' } })
+              router.navigate({ pathname: '/jar', params: { reviewSave: demo ? 'demo' : 'mainnet', from: 'explore' } })
             } else {
               openJar()
             }
