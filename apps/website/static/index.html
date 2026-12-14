@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="cinema.css">
     <script src="preview.js" defer></script>
+    <script src="video.js" defer></script>
     <script src="cinema.js" type="module"></script>
   </head>
   <body>
@@ -25,6 +26,7 @@
       <nav class="main-nav" aria-label="Main navigation">
         <a class="nav-detail" href="#how-it-works">How it works</a>
         <a class="nav-detail" href="#questions">Questions</a>
+        {{githubLink}}
         <a class="android-link" href="#android">{{androidLinkLabel}}</a>
       </nav>
     </header>
@@ -33,7 +35,7 @@
       <div class="experience shell" id="experience">
         <section class="hero" aria-labelledby="hero-title">
           <div class="hero-copy">
-            <p class="hero-label">Built for Solana Seeker</p>
+            <p class="hero-label"><span>Built for Solana Seeker</span><a href="https://www.coingecko.com/en/api">Powered by CoinGecko API</a></p>
             <h1 id="hero-title"><span class="title-line"><span>Own what</span></span> <span class="title-line"><span>you see.</span></span></h1>
             <p class="hero-description">Point your camera at something you use. Discover the company behind it and explore its tokenized stock on Solana.</p>
             <a class="button button-gold" href="#how-it-works" data-start-tour>See how it works</a>
@@ -60,10 +62,10 @@
             <div class="scan-match cinema-only" aria-hidden="true"><span class="match-pin"></span><span>Apple <strong>AAPL</strong></span></div>
             <div class="phone hero-phone" id="cinema-screens">
               <div class="hero-screens">
-                <img data-hero-screen="overview" class="cinema-only" src="assets/scan-entry.webp" width="672" height="1195" alt="Moneta's Dark Scan screen with a gold viewfinder, privacy notice, Gallery and Try a sample photo" aria-hidden="true">
-                <img data-hero-screen="scan" src="assets/scan.webp" width="672" height="1195" alt="Saved Apple Scan result with a company match and the Review $5 demo buy action">
-                <img data-hero-screen="explore" class="cinema-only" src="assets/explore.webp" width="672" height="1195" alt="Explore with market quotes for tokenized stocks" aria-hidden="true" loading="lazy">
-                <img data-hero-screen="jar" class="cinema-only" src="assets/jar.webp" width="672" height="1195" alt="Jar with a simulated Apple and Tesla mix and the next weekly save" aria-hidden="true" loading="lazy">
+                <img data-hero-screen="overview" class="cinema-only" src="assets/scan-entry.webp" width="672" height="1195" alt="Moneta welcome screen with its camera-first pitch and Explore companies action" aria-hidden="true">
+                <img data-hero-screen="scan" src="assets/scan.webp" width="672" height="1195" alt="Scan results showing three company matches to the saved product photo">
+                <img data-hero-screen="explore" class="cinema-only" src="assets/explore.webp" width="672" height="1195" alt="Explore showing weekly movers, company prices and market data" aria-hidden="true" loading="lazy">
+                <img data-hero-screen="jar" class="cinema-only" src="assets/jar.webp" width="672" height="1195" alt="Jar with Nvidia and Apple holdings and a weekly plan action" aria-hidden="true" loading="lazy">
               </div>
             </div>
             <div class="scene-detail market-detail cinema-only" aria-hidden="true">
@@ -89,6 +91,14 @@
           </div>
         </section>
       </div>
+
+      <section class="demo-video section shell" aria-labelledby="video-title">
+        <div class="section-heading">
+          <h2 id="video-title">See Moneta in action.</h2>
+          <p>Watch the scan, market view and weekly Jar review in a short demo.</p>
+        </div>
+        {{video}}
+      </section>
 
       <section id="how-it-works" class="section shell" aria-labelledby="workflow-title">
         <div class="section-heading">
@@ -118,9 +128,9 @@
             </div>
             <div class="phone preview-phone">
               <div class="preview-screens" id="preview-screens">
-                <img data-preview="scan" data-current src="assets/scan.webp" width="672" height="1195" alt="Saved scan results with Apple as a match" loading="lazy">
-                <img data-preview="explore" aria-hidden="true" src="assets/explore.webp" width="672" height="1195" alt="Explore with tokenized stock quotes and company listings" loading="lazy">
-                <img data-preview="jar" aria-hidden="true" src="assets/jar.webp" width="672" height="1195" alt="Jar with simulated Apple and Tesla holdings and a weekly saving plan" loading="lazy">
+                <img data-preview="scan" data-current src="assets/scan.webp" width="672" height="1195" alt="Scan results showing company matches for a photo" loading="lazy">
+                <img data-preview="explore" aria-hidden="true" src="assets/explore.webp" width="672" height="1195" alt="Explore with weekly movers and company prices" loading="lazy">
+                <img data-preview="jar" aria-hidden="true" src="assets/jar.webp" width="672" height="1195" alt="Jar showing Nvidia and Apple holdings" loading="lazy">
               </div>
             </div>
             <figcaption><a href="https://www.coingecko.com/en/api">Powered by CoinGecko API</a></figcaption>
@@ -133,11 +143,11 @@
         <div class="phone-story-row">
           <div class="phone-story-copy">
             <h3>The Moneta Jar widget</h3>
-            <p>Pin the 4 × 2 widget to see your next save and this week’s price moves. When a save is ready, tap <strong>Save now</strong> to open the weekly buy review.</p>
+            <p>Pin the widget. Stretch it wide to see prices.</p>
             <p>Turn on <strong>Price moves</strong> for local alerts. They pause from 9 p.m. to 8 a.m. local time, with a limit of two a day and one per asset in 24 hours. Any purchase requires your wallet signature.</p>
           </div>
           <div class="phone-story-media">
-            <img src="assets/widget-next-save.webp" width="720" height="1528" alt="Android home screen with the Wednesday Apple stock save, two price quotes and a gold Save now action" loading="lazy" decoding="async">
+            <img src="assets/widget-next-save.webp" width="720" height="1528" alt="Apple company detail screen shown in the widget image slot until a charcoal widget capture is available" loading="lazy" decoding="async">
             <img src="assets/price-move-notification.webp" width="720" height="1528" alt="Expanded Moneta notification for a Tesla price drop with a Review $5 buy action" loading="lazy" decoding="async">
           </div>
         </div>
@@ -148,8 +158,8 @@
             <p>In the weekly review, <strong>Why this $5?</strong> compares <strong>Current mix</strong> with the estimate under <strong>After this save</strong>. See how the purchase would change your mix before you sign.</p>
           </div>
           <div class="phone-story-media">
-            <img src="assets/jar-ring.webp" width="720" height="1528" alt="Jar ring showing an Apple and Tesla mix above the next weekly save" loading="lazy" decoding="async">
-            <img src="assets/weekly-save-mix.webp" width="720" height="1528" alt="Weekly review showing the current and estimated Apple and Tesla shares with gold target ticks" loading="lazy" decoding="async">
+            <img src="assets/jar-ring.webp" width="720" height="1528" alt="Jar with Nvidia and Apple holdings and a weekly plan action" loading="lazy" decoding="async">
+            <img src="assets/weekly-save-mix.webp" width="720" height="1528" alt="SKR buy review showing the payment choice and simulated buy amount" loading="lazy" decoding="async">
           </div>
         </div>
         <a class="phone-story-credit" href="https://www.coingecko.com/en/api">Powered by CoinGecko API</a>
@@ -158,8 +168,9 @@
       <section id="android" class="install" aria-labelledby="android-title">
         <div class="install-layout shell">
           <div>
-            <h2 id="android-title">Try Moneta on Android.</h2>
-            <p>Open Demo mode, scan the saved example, and approve a simulated purchase with a compatible wallet. Demo needs no funds and sends no onchain transaction.</p>
+            <h2 id="android-title">Download Moneta.</h2>
+            <p>Choose the APK for your device. Open Demo mode, scan the saved example, and approve a simulated purchase with a compatible wallet.</p>
+            <p class="trust-line trust-line-dark">You sign every purchase in your own wallet. Moneta never holds your funds. Demo needs no funds.</p>
           </div>
           <div class="install-action">{{download}}</div>
         </div>
@@ -178,7 +189,7 @@
     <footer class="site-footer shell">
       <div class="footer-main">
         <a class="wordmark" href="./" aria-label="Moneta home"><img src="assets/moneta-icon.png" width="30" height="30" alt="">Moneta</a>
-        <nav aria-label="Legal"><a href="terms/">Terms of Service</a><a href="privacy/">Privacy Policy</a>{{supportLink}}</nav>
+        <nav aria-label="Legal"><a href="terms/">Terms of Service</a><a href="privacy/">Privacy Policy</a>{{githubLink}}{{supportLink}}</nav>
       </div>
       <div class="footer-note"><p>Tokenized assets involve risk. Moneta does not provide financial advice.</p><a href="https://www.coingecko.com/en/api">Powered by CoinGecko API</a></div>
     </footer>

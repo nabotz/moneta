@@ -52,7 +52,8 @@ button { font: inherit; }
 
 .hero { display: grid; grid-template-columns: 43% 57%; min-height: clamp(525px, 44vw, 677px); overflow: hidden; background: var(--peacock-deep); color: var(--light); }
 .hero-copy { position: relative; z-index: 1; align-self: center; padding: clamp(35px, 5.2vw, 85px); padding-inline-end: 16px; }
-.hero-label { margin-bottom: clamp(19px, 2vw, 29px); font-size: 14px; font-weight: 560; color: var(--light-muted); }
+.hero-label { display: flex; flex-wrap: wrap; gap: 7px 18px; margin-bottom: clamp(19px, 2vw, 29px); font-size: 14px; font-weight: 560; color: var(--light-muted); }
+.hero-label a { color: var(--light); text-underline-offset: 4px; }
 .hero h1 { font-size: clamp(56px, 7.2vw, 115px); font-weight: 660; letter-spacing: -0.067em; word-spacing: 0.08em; line-height: 0.94; }
 .hero-description { max-width: 35ch; margin-block: 24px 27px; color: var(--light-muted); font-size: clamp(16px, 1.37vw, 20px); }
 .hero-visual { position: relative; isolation: isolate; min-width: 0; }
@@ -102,6 +103,20 @@ h2 { font-size: clamp(36px, 4.6vw, 68px); font-weight: 625; line-height: 1.02; l
 .phone-story-media { container-type: inline-size; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: clamp(12px, 2vw, 24px); }
 .phone-story-media img { width: 100%; height: auto; border-radius: 8.04cqi; }
 .phone-story-credit { display: inline-flex; min-height: 44px; align-items: center; color: var(--muted); font-size: 13px; }
+.trust-line { padding-block: 19px; color: var(--muted); font-size: 14px; }
+.trust-line-dark { padding: 0; color: var(--light-muted); }
+.demo-video { background: var(--peacock-deep); color: var(--light); padding: clamp(35px, 5vw, 72px); }
+.demo-video .section-heading { margin-bottom: 28px; }
+.demo-video .section-heading p { color: var(--light-muted); }
+.demo-video h2 { color: var(--light); }
+.video-player { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #071f27; }
+.video-poster { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; color: var(--light); background: transparent; cursor: pointer; }
+.video-poster img { width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0.78; }
+.video-poster:hover img { opacity: 0.9; }
+.play-button { position: absolute; inset: 50% auto auto 50%; display: grid; width: 86px; height: 86px; place-items: center; border-radius: 50%; color: #0a0a0b; background: var(--gold); font-size: 14px; font-weight: 700; transform: translate(-50%, -50%); }
+.video-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pending { color: var(--light-muted); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 @media (prefers-reduced-motion: no-preference) {
   .preview-screens img { transform: translateX(8px); transition: opacity 210ms ease, transform 250ms ease; }
@@ -110,10 +125,20 @@ h2 { font-size: clamp(36px, 4.6vw, 68px); font-weight: 625; line-height: 1.02; l
 
 
 .install { background: var(--peacock); color: var(--light); }
-.install-layout { display: grid; grid-template-columns: 1fr minmax(210px, 26%); align-items: end; gap: clamp(24px, 5vw, 72px); padding-block: clamp(48px, 7vw, 104px); }
+.install-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: start; gap: clamp(24px, 5vw, 72px); padding-block: clamp(48px, 7vw, 104px); }
 .install h2 { font-size: clamp(33px, 4.3vw, 60px); }
 .install p { max-width: 59ch; margin-top: 15px; color: var(--light-muted); font-size: 17px; }
-.install .install-action p { max-width: 27ch; margin-top: 0; font-size: 15px; }
+.install-action { min-width: 0; }
+.download-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(22px, 3vw, 46px); }
+.download-option h3 { font-size: 20px; line-height: 1.15; }
+.download-option p { margin-top: 8px; font-size: 14px; }
+.download-option .button { margin-top: 18px; }
+.download-option dl { display: grid; gap: 5px; margin: 19px 0 0; color: var(--light-muted); font-size: 12px; }
+.download-option dl div { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 8px; }
+.download-option dt { color: var(--light); font-weight: 620; }
+.download-option dd { margin: 0; overflow-wrap: anywhere; }
+.install-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 22px; padding: 0; margin: 34px 0 0; color: var(--light-muted); font-size: 13px; list-style-position: inside; }
+.install-steps li::marker { color: var(--gold); font-weight: 700; }
 .questions { display: grid; grid-template-columns: 39% 1fr; gap: 26px; }
 .question-list { border-top: 1px solid var(--line); }
 .question-list details { border-bottom: 1px solid var(--line); }
@@ -172,6 +197,8 @@ h2 { font-size: clamp(36px, 4.6vw, 68px); font-weight: 625; line-height: 1.02; l
   .hero-phone { right: 9%; width: clamp(146px, 41vw, 228px); }
   .hero-visual figcaption { inset: auto 10px 9px; }
   .section-heading, .workflow, .phone-story-row, .install-layout, .questions, .legal-layout { grid-template-columns: 1fr; }
+  .demo-video { padding-inline: 25px; }
+  .download-options, .install-steps { grid-template-columns: 1fr; }
   .section-heading { gap: 13px; }
   .workflow-steps { padding-right: 0; }
   .workflow-preview { margin-top: 9px; }
@@ -184,6 +211,8 @@ h2 { font-size: clamp(36px, 4.6vw, 68px); font-weight: 625; line-height: 1.02; l
 
 @media (max-width: 500px) {
   .phone-story-media { grid-template-columns: 1fr; }
+  .demo-video { padding-inline: 19px; }
+  .play-button { width: 70px; height: 70px; }
 }
 
 @media (max-width: 370px) {
