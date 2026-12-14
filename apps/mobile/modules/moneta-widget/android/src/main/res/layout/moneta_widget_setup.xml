@@ -46,9 +46,11 @@
     <Button
       android:id="@+id/moneta_action"
       style="@style/WidgetText.Action"
-      android:layout_width="100dp"
-      android:layout_gravity="center_vertical"
-      android:layout_marginStart="0dp" />
+      android:layout_width="wrap_content"
+      android:gravity="start|center_vertical"
+      android:background="@android:color/transparent"
+      android:paddingStart="0dp"
+      android:textColor="@color/moneta_widget_text" />
   </LinearLayout>
   <LinearLayout
     android:id="@+id/moneta_market"

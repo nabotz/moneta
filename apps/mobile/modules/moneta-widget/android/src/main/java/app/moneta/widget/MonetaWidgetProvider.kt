@@ -117,14 +117,14 @@ class MonetaWidgetProvider : AppWidgetProvider() {
     }
 
     private fun renderLayout(context: Context, layout: Layout, data: JSONObject?): RemoteViews {
-      val resource = if (layout == Layout.WIDE && data?.optString("state") == "empty") R.layout.moneta_widget_setup else layout.resource
-      val view = RemoteViews(context.packageName, resource)
-      val wide = layout == Layout.WIDE
-      val content = content(context, data)
-      // The 4x1 row is one line: amount and company, or the single status line. No caption there.
       val state = data?.optString("state")
-      val setup = state == "empty" && wide && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+      val wide = layout == Layout.WIDE
+      val setup = state == "empty" && wide
+      val resource = if (setup) R.layout.moneta_widget_setup else layout.resource
+      val view = RemoteViews(context.packageName, resource)
+      val content = content(context, data)
       val closed = state == "done" || state == "stale" || state == "unavailable"
+      // The 4x1 row shows amount and company, or a single status line.
       val caption = if (layout == Layout.SHORT) "" else content.caption
       setText(view, R.id.moneta_caption, caption)
       val amount = SpannableString(content.amount)
@@ -135,23 +135,20 @@ class MonetaWidgetProvider : AppWidgetProvider() {
       }
       setText(view, R.id.moneta_amount, amount)
       setText(view, R.id.moneta_subtitle, content.company)
-      val status = if (setup) "Start a Jar" else content.status
+      val status = if (setup) context.getString(R.string.moneta_widget_setup_title) else content.status
+      val description = if (setup) context.getString(R.string.moneta_widget_setup_description) else ""
+      val actionLabel = if (setup) context.getString(R.string.moneta_widget_setup_action) else content.actionLabel
       setText(view, R.id.moneta_title, status)
-      if (setup) {
-        setText(view, R.id.moneta_setup, "Choose companies and set a weekly amount.")
-        view.setInt(R.id.moneta_action, "setBackgroundResource", android.R.color.transparent)
-        view.setTextColor(R.id.moneta_action, context.getColor(R.color.moneta_widget_text))
-      }
+      if (setup) setText(view, R.id.moneta_setup, description)
       view.setViewVisibility(R.id.moneta_action, if (closed) View.GONE else View.VISIBLE)
 
-      // The spoken text is exactly the visible text, in reading order.
-      val spoken = listOf(caption, content.amount, content.company, status, if (setup) "Choose companies and set a weekly amount." else "", content.actionLabel)
+      val spoken = listOf(caption, content.amount, content.company, status, description)
         .filter(String::isNotBlank)
         .joinToString(". ")
       view.setContentDescription(R.id.moneta_header, spoken)
       view.setOnClickPendingIntent(R.id.moneta_header, open(context, JAR))
-      view.setTextViewText(R.id.moneta_action, if (setup) "Set up my Jar" else content.actionLabel)
-      view.setContentDescription(R.id.moneta_action, if (setup) "Set up my Jar" else content.actionLabel)
+      view.setTextViewText(R.id.moneta_action, actionLabel)
+      view.setContentDescription(R.id.moneta_action, actionLabel)
       view.setOnClickPendingIntent(R.id.moneta_action, open(context, content.actionUrl))
 
       if (wide) renderMarket(context, view, if (setup) null else data)

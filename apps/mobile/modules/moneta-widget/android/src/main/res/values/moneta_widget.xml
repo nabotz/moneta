@@ -3,6 +3,9 @@
   <string name="moneta_widget_description">Your weekly save. Stretch it wide to see prices.</string>
   <string name="moneta_widget_open_action">Open Jar</string>
   <string name="moneta_widget_empty">Plan your weekly save</string>
+  <string name="moneta_widget_setup_title">Start a Jar</string>
+  <string name="moneta_widget_setup_description">Choose companies and set a weekly amount.</string>
+  <string name="moneta_widget_setup_action">Set up my Jar</string>
   <string name="moneta_widget_stale">Prices may be out of date</string>
   <string name="moneta_widget_preview_day">Weekly save on Wednesday</string>
   <string name="moneta_widget_preview_amount">$5.25</string>
@@ -70,7 +73,7 @@
     <item name="android:layout_width">match_parent</item>
     <item name="android:layout_height">48dp</item>
     <item name="android:minHeight">48dp</item>
-    <item name="android:minWidth">94dp</item>
+    <item name="android:minWidth">48dp</item>
     <item name="android:background">@drawable/moneta_widget_pill</item>
     <item name="android:backgroundTint">@null</item>
     <item name="android:stateListAnimator">@null</item>
