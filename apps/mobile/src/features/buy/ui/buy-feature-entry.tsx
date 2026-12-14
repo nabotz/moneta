@@ -9,6 +9,7 @@ import { useReducedMotion } from 'react-native-reanimated'
 import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { Attribution } from '@/features/api/ui/attribution'
 import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
+import { ShellUiShimmer } from '@/features/shell/ui/shell-ui-shimmer'
 import { ShellUiMoney } from '@/features/shell/ui/shell-ui-money'
 import { WeeklySaveMix } from '@/features/jar/ui/weekly-save-mix'
 import { ShellUiBar } from '@/features/shell/ui/shell-ui-icon-button'
@@ -91,7 +92,8 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               label="View Jar"
               onPress={() => {
                 flow.markReceiptSeen()
-                router.replace('/jar')
+                if (route.jarOccurrenceId && router.canGoBack()) router.back()
+                else router.replace('/jar')
               }}
               primary={false}
             />
@@ -221,7 +223,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               >
                 {[0, 1, 2].map((row) => (
                   <View key={row} className="flex-row justify-between gap-4">
-                    <View className="h-4 w-32 rounded-sm bg-default" />
+                    <ShellUiShimmer className="h-4 w-32 rounded-sm" />
                     <View className="h-4 w-16 rounded-sm bg-default" />
                   </View>
                 ))}
