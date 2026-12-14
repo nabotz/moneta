@@ -1,0 +1,104 @@
+{
+  "voiceNote": "One warm, curious, unhurried voice. ElevenLabs v3 audio tags are in square brackets; they are spoken as delivery directions, not words. Generate one audio file per scene and save it as public/audio/<id>.mp3 in the Remotion project.",
+  "scenes": [
+    {
+      "id": "01-hook",
+      "act": "Hook",
+      "clip": "A-hook",
+      "chapter": "",
+      "headline": "",
+      "tts": "[curious] I use these every day. [thoughtful] Do I actually own any of them?",
+      "caption": "I use these every day. Do I actually own any of them?"
+    },
+    {
+      "id": "02-intro",
+      "act": "Hook",
+      "clip": "9-intro",
+      "chapter": "Moneta",
+      "headline": "Own what you see",
+      "tts": "[warm] Moneta turns what you see into stock you can own on Solana.",
+      "caption": "Moneta turns what you see into stock you can own on Solana."
+    },
+    {
+      "id": "03-scan",
+      "act": "Main flow",
+      "clip": "1-scan",
+      "chapter": "1 See",
+      "headline": "Point. See the company.",
+      "tts": "[gently excited] Point the camera at something you use, and Moneta finds the listed companies behind it.",
+      "caption": "Point the camera at something you use, and Moneta finds the listed companies behind it."
+    },
+    {
+      "id": "04-detail",
+      "act": "Main flow",
+      "clip": "2-detail",
+      "chapter": "1 See",
+      "headline": "Real prices, every week",
+      "tts": "[calm] Live token prices and a seven day history, powered by the CoinGecko API.",
+      "caption": "Live token prices and a seven-day history, powered by the CoinGecko API."
+    },
+    {
+      "id": "05-review",
+      "act": "Main flow",
+      "clip": "3-review",
+      "chapter": "2 Own",
+      "headline": "Five dollars a week",
+      "tts": "[warm] Save five dollars a week. Moneta explains why this company, and you can pay with U S D C or S K R.",
+      "caption": "Save five dollars a week. Moneta explains why this company, and you can pay with USDC or SKR."
+    },
+    {
+      "id": "06-wallet",
+      "act": "Main flow",
+      "clip": "4-wallet",
+      "chapter": "2 Own",
+      "headline": "You sign. Always.",
+      "tts": "[reassuring] Every purchase is signed in your own wallet, through Mobile Wallet Adapter. [lightly] Demo mode needs no funds at all.",
+      "caption": "Every purchase is signed in your own wallet, through Mobile Wallet Adapter. Demo mode needs no funds."
+    },
+    {
+      "id": "07-jar",
+      "act": "Main flow",
+      "clip": "5-success-jar",
+      "chapter": "3 Keep",
+      "headline": "Your Jar grows",
+      "tts": "[satisfied] And it lands in your Jar. One ring of the companies you actually use.",
+      "caption": "It lands in your Jar: one ring of the companies you actually use."
+    },
+    {
+      "id": "08-widget",
+      "act": "Why a phone",
+      "clip": "7-widget",
+      "chapter": "3 Keep",
+      "headline": "On your home screen",
+      "tts": "[warm] Your weekly save lives on your home screen. One tap opens the review.",
+      "caption": "Your weekly save lives on your home screen. One tap opens the review."
+    },
+    {
+      "id": "09-alert",
+      "act": "Why a phone",
+      "clip": "8-alert",
+      "chapter": "3 Keep",
+      "headline": "You decide",
+      "tts": "[calm] When a company you hold moves, Moneta lets you know. [softly] And you decide.",
+      "caption": "When a company you hold moves, Moneta lets you know, and you decide."
+    },
+    {
+      "id": "10-explore",
+      "act": "Big picture",
+      "clip": "6-explore",
+      "chapter": "Built for Seeker",
+      "headline": "Solana, CoinGecko, Seeker",
+      "tts": "[confident] Moneta is built for Solana Seeker. Tokenized stocks on Solana, market data from CoinGecko, [warm] and a saving habit you can actually keep.",
+      "caption": "Built for Solana Seeker: tokenized stocks on Solana, market data from CoinGecko, and a habit you can keep."
+    },
+    {
+      "id": "11-end",
+      "act": "Close",
+      "clip": "end-card",
+      "chapter": "",
+      "headline": "Own what you see.",
+      "tts": "[warm, smiling] Moneta. Own what you see.",
+      "caption": "Moneta. Own what you see."
+    }
+  ]
+}
