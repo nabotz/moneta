@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Easing as NativeEasing, Pressable, Text, useWindowDimensions, View } from 'react-native'
 import Animated, {
   cancelAnimation,
-  FadeIn,
+  Keyframe,
   useAnimatedProps,
   useSharedValue,
   withTiming,
@@ -12,6 +12,7 @@ import Svg, { Circle, Defs, G, RadialGradient, Stop } from 'react-native-svg'
 import { useCSSVariable } from 'uniwind'
 
 import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
+import { ShellUiShimmer } from '@/features/shell/ui/shell-ui-shimmer'
 import { ShellUiMoney } from '@/features/shell/ui/shell-ui-money'
 import { balanceEase, useSystemReduceMotion } from '@/features/shell/ui/shell-ui-motion'
 import { typography } from '@/theme/typography'
@@ -23,6 +24,10 @@ import type { JarUiListRow } from './jar-ui-model'
 const SIZE = 260
 const CENTRE = SIZE / 2
 const countEase = NativeEasing.bezier(0.2, 0, 0, 1)
+const focusEnter = new Keyframe({
+  0: { opacity: 0.25, transform: [{ scale: 0.96 }] },
+  100: { opacity: 1, transform: [{ scale: 1 }], easing: balanceEase },
+}).duration(160)
 const AnimatedCircle = Animated.createAnimatedComponent(Circle)
 
 function AllocationArc({
@@ -108,7 +113,10 @@ function useSettledAmount(cents: number | null, receipt: string | undefined, vis
       id = requestAnimationFrame(tick)
     }
     id = requestAnimationFrame(tick)
-    return () => cancelAnimationFrame(id)
+    return () => {
+      cancelAnimationFrame(id)
+      setFrame(undefined)
+    }
   }, [animate, cents, receipt, visible])
   return visible && animate && frame && frame.receipt === receipt && frame.target === cents ? frame.value : cents
 }
@@ -172,7 +180,7 @@ export function JarUiRing({
         </Text>
       ) : null}
       {loading ? (
-        <View className="h-10 w-28 rounded-xl bg-moneta-panel" />
+        <ShellUiShimmer className="h-10 w-28 rounded-xl" />
       ) : value ? (
         <ShellUiMoney
           value={value}
@@ -266,9 +274,7 @@ export function JarUiRing({
           </Svg>
           <Animated.View
             key={selected?.assetId ?? 'total'}
-            entering={
-              reduced ? undefined : FadeIn.duration(160).easing(balanceEase).withInitialValues({ opacity: 0.25 })
-            }
+            entering={reduced ? undefined : focusEnter}
             className="absolute items-center justify-center gap-1"
             style={{ width: size * 0.65 }}
           >
