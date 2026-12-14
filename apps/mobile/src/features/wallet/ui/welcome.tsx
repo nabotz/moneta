@@ -18,7 +18,7 @@ export const companyMarks: Record<string, number> = {
   CRCL: require('./marks/CRCL.png'),
 }
 
-function WelcomeOrbit({ compact }: { compact: boolean }) {
+function WelcomeOrbit() {
   const { width } = useWindowDimensions()
   const { isLight } = useTheme()
   const size = Math.min(width - 40, 336)
@@ -26,11 +26,11 @@ function WelcomeOrbit({ compact }: { compact: boolean }) {
   return (
     <View
       importantForAccessibility="no-hide-descendants"
-      style={{ height: compact ? 260 : size, marginTop: compact ? 0 : 22, marginBottom: compact ? 4 : 35 }}
+      style={{ height: size, marginTop: 22, marginBottom: 35 }}
       className="items-center justify-center"
     >
       <View
-        style={{ width: 336, height: 336, transform: [{ scale: (size / 336) * (compact ? 0.68 : 1) }] }}
+        style={{ width: 336, height: 336, transform: [{ scale: size / 336 }] }}
         className="items-center justify-center"
       >
         <Svg width={338} height={338} style={{ position: 'absolute' }}>
@@ -72,7 +72,6 @@ export function Welcome({
   title,
   body,
   note,
-  compact = false,
   children,
   footer,
   onSkip,
@@ -80,7 +79,6 @@ export function Welcome({
   title: string
   body: string
   note: string
-  compact?: boolean
   children?: ReactNode
   footer: ReactNode
   onSkip?: () => void
@@ -115,7 +113,7 @@ export function Welcome({
               </Pressable>
             ) : null}
           </View>
-          <WelcomeOrbit compact={compact} />
+          <WelcomeOrbit />
           <Text
             accessibilityRole="header"
             className="text-center text-foreground"

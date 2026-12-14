@@ -27,7 +27,6 @@ export default function ConnectWallet() {
   const leave = () => router.dismissTo('/explore')
   return (
     <Welcome
-      compact
       title="Connect a wallet"
       body="Use your Solana wallet to approve each purchase. Connecting alone moves no funds."
       note={
