@@ -68,14 +68,17 @@ export function JarFeatureEntry() {
   )
 }
 
-type JarDraft = { plan: JarPlan } & ({ source: 'editor' } | { source: 'basket'; targets: string })
+type JarDraft = { plan: JarPlan; initialStep?: 'mix' | 'schedule' | 'alerts' } & (
+  { source: 'editor' } | { source: 'basket'; targets: string }
+)
 
 function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: string }) {
   const router = useRouter()
-  const { targets, addAsset, reviewSave } = useLocalSearchParams<{
+  const { targets, addAsset, reviewSave, editPlan } = useLocalSearchParams<{
     targets?: string | string[]
     addAsset?: string | string[]
     reviewSave?: string | string[]
+    editPlan?: string | string[]
   }>()
   const ledger = useBuyLedger(walletAddress, mode)
   const jar = useJar({
@@ -85,7 +88,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
     pendingOccurrenceId: ledger.pending?.jarOccurrenceId,
     proposedTargets: targets,
   })
-  const [draft, setDraft] = useState<JarDraft | null>(null)
+  const [localDraft, setDraft] = useState<JarDraft | null>(null)
   const [commitError, setCommitError] = useState(false)
   const [dismissedAsset, setDismissedAsset] = useState<string>()
   const consumedReview = useRef(false)
@@ -125,6 +128,12 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
         asset: catalog.find(({ assetId }) => assetId === lastBuy.assetId)?.name ?? lastBuy.assetId,
       }
     : undefined
+  const initialStep = editPlan === 'mix' || editPlan === 'schedule' || editPlan === 'alerts' ? editPlan : undefined
+  const draft: JarDraft | null =
+    localDraft ??
+    (initialStep && catalogState === 'ready'
+      ? { plan: jar.plan, source: 'editor', initialStep: jar.plan.targets.length ? initialStep : 'mix' }
+      : null)
   const proposal = jar.basketProposal
   const selectedAsset =
     typeof addAsset === 'string' && addAsset !== dismissedAsset && catalogState === 'ready'
@@ -133,7 +142,8 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
   const proposedMix = selectedAsset ? addAssetToMix(jar.plan.targets, selectedAsset.assetId) : undefined
   const alreadyAdded = selectedAsset && jar.plan.targets.some((target) => target.assetId === selectedAsset.assetId)
 
-  function clearConsumedTargets() {
+  function clearDraftParams() {
+    if (initialStep) router.setParams({ editPlan: undefined })
     if (draft?.source === 'basket' && targets === draft.targets) router.setParams({ targets: undefined })
   }
 
@@ -143,7 +153,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
     if (result.ok) {
       playActionHaptic('confirm')
       setDraft(null)
-      clearConsumedTargets()
+      clearDraftParams()
     }
   }
 
@@ -182,6 +192,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
       ) : null}
       <JarPlanPanel
         commitError={commitError}
+        initialStep={draft?.initialStep}
         mode={mode}
         catalog={catalog}
         catalogState={catalogState}
@@ -192,7 +203,7 @@ function ConnectedJar({ mode, walletAddress }: { mode: JarMode; walletAddress: s
         latestSkrBuy={latestSkrBuy}
         nextSave={nextSaveView(jar.nextSave, catalog)}
         onCancelEdit={() => {
-          clearConsumedTargets()
+          clearDraftParams()
           setDraft(null)
           setCommitError(false)
         }}
