@@ -1,8 +1,14 @@
 # v4 full mockup evidence, lane A
 
-Android captures and approved-mockup comparisons for Explore, Jar (including ring focus) and Buy review. Each `compare-*.png` places the approved Balance screen and the Android screen side by side at 100%.
+Android captures and mockup comparisons for Explore, Jar (including ring focus) and Buy review. The `mockup-vs-capture-*.png` files pair crops from the approved static mockup sheets (`balance-preview.png` / `balance-states.png`) with the named Android screenshot; these are not HTML prototype renders. Dark/Light 100% and 200% captures cover the listed states.
 
-## Captures
+## Mockup comparisons
+
+- Explore: `mockup-vs-capture-explore.png` uses `balance-preview.png` and `dark-100-explore.png`.
+- Jar: `mockup-vs-capture-jar.png` uses `balance-preview.png` and `dark-100-jar.png`.
+- Focused Jar: `mockup-vs-capture-jar-focus.png` uses `balance-states.png` and `dark-100-jar-focus.png`.
+- Buy review: `mockup-vs-capture-buy.png` uses `balance-preview.png` and `dark-100-buy.png`.
+- The original `compare-*.png` files are earlier prototype-to-app comparisons; use the `mockup-vs-capture-*.png` images for approved-art comparisons.
 
 - Explore: `compare-explore.png`; Dark 100% `dark-100-explore.png`, `dark-100-explore-movers.png`, `dark-100-explore-market.png`; Light 100% `light-100-explore.png`, `light-100-explore-search.png`; Dark 200% `dark-200-explore.png`, `dark-200-explore-list.png`; Light 200% `light-200-explore.png`, `light-200-explore-list.png`.
 - Jar and ring focus: `compare-jar.png`, `compare-jar-focus.png`; Dark 100% `dark-100-jar.png`, `dark-100-jar-focus.png`, `dark-100-jar-hidden.png`, `dark-100-jar-credit.png`, `dark-100-jar-recap.png`; Light 100% `light-100-jar.png`, `light-100-jar-focus.png`; Dark 200% `dark-200-jar.png`, `dark-200-jar-save.png`; Light 200% `light-200-jar.png`, `light-200-jar-save.png`.
