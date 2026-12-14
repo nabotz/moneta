@@ -15,15 +15,29 @@ python -m http.server 4173 --bind 127.0.0.1 --directory apps/website/dist
 
 Open `http://127.0.0.1:4173`. The build copies the existing Moneta icon and licensed Geist font from the repository. It also copies the selected [Camera to company banner](../../docs/release/assets/banner-proposals/01-camera-to-company.png) to `dist/assets/camera-to-company.png`. Home, Terms, and Privacy use that 1200 × 600 PNG for their social cards with an absolute apex URL. Only deploy the generated `dist` directory.
 
-The landing page uses pre-final app captures. Replace them with screenshots from the final signed APK, including the widget, Jar ring, weekly review, and the app crop in the banner. Keep the banner at 1200 × 600 for the declared social image dimensions. [Screenshot sources and review](../../docs/evidence/T12/website/surface-redesign/README.md#capture-sources)
+The landing page keeps named slots for the final v4 captures. Replace the files in place after the final signed APK is available. Do not add invented or generated screenshots. Expected files and intrinsic sizes:
 
-To preview the publisher and support address locally, pass the public values below. `--apk-url` accepts an HTTPS release page or direct APK URL when available. `--out-dir` overrides the destination for a separate build.
+| Slot | File | Size |
+| --- | --- | --- |
+| Hero image | `static/assets/studio-phone.webp` | 1430 × 953 |
+| Hero overview | `static/assets/scan-entry.webp` | 672 × 1195 |
+| Hero scan | `static/assets/scan.webp` | 672 × 1195 |
+| Hero explore | `static/assets/explore.webp` | 672 × 1195 |
+| Hero Jar | `static/assets/jar.webp` | 672 × 1195 |
+| Phone story widget | `static/assets/widget-next-save.webp` | 720 × 1528 |
+| Phone story price alert | `static/assets/price-move-notification.webp` | 720 × 1528 |
+| Phone story Jar ring | `static/assets/jar-ring.webp` | 720 × 1528 |
+| Phone story weekly review | `static/assets/weekly-save-mix.webp` | 720 × 1528 |
+
+Keep the social banner at 1200 × 600 for its declared dimensions. [Screenshot sources and review](../../docs/evidence/T12/website/surface-redesign/README.md#capture-sources)
+
+To preview the publisher, support address and release values locally, pass the public values below. `--out-dir` overrides the destination for a separate build.
 
 ```sh
-node apps/website/build.mjs --publisher "Moneta Team" --support-email support@monetaown.xyz
+node apps/website/build.mjs --publisher "Moneta Team" --support-email support@monetaown.xyz --apk-arm64-url "https://example.com/moneta-arm64-v8a.apk" --apk-universal-url "https://example.com/moneta-universal.apk" --apk-arm64-sha256 "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef" --apk-universal-sha256 "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef" --apk-arm64-size "86 MB" --apk-universal-size "92 MB" --video-url "https://www.youtube.com/watch?v=abcdefghijk" --github-url "https://github.com/monetaown/moneta"
 ```
 
-The legal pages default to `Moneta Team`. If the support address or APK URL is omitted, the site shows the corresponding pending state. The dApp Store listing requires public HTTPS policy links and working contact details. [Submission guide](https://docs.solanamobile.com/dapp-store/submit-new-app)
+The legal pages default to `Moneta Team`. If a release, video or GitHub URL is omitted, the site shows a short pending state or renders that link only when its flag is present. The dApp Store listing requires public HTTPS policy links and working contact details. [Submission guide](https://docs.solanamobile.com/dapp-store/submit-new-app)
 
 ## Cloudflare Workers release
 
@@ -33,11 +47,8 @@ Claude's initial deployment from `1499f43` is Worker version `ef4c668f-fce8-4cb8
 
 ### Owner-approved updates
 
-Get owner approval before each production deployment. From the repository root, Claude builds the approved release source. Until the public APK or GitHub Release URL is available, use the build command above to retain the pending download state. Once the release is public, replace `[RELEASE_URL]` with its HTTPS URL and build again.
+Get owner approval before each production deployment. From the repository root, build with the final public HTTPS URLs, file sizes, and SHA-256 values. Until release values are available, omit their flags to retain the pending states. Supply the published YouTube URL and GitHub repository URL when those are ready.
 
-```sh
-node apps/website/build.mjs --publisher "Moneta Team" --support-email support@monetaown.xyz --apk-url "[RELEASE_URL]"
-```
 
 From the repository root, use the Cloudflare account that hosts `moneta-long-tail`. The explicit config path targets the website Worker and keeps the API Worker separate. [Workers deploy command](https://developers.cloudflare.com/workers/wrangler/commands/workers/#wrangler-deploy)
 

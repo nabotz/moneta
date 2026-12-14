@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="cinema.css">
     <script src="preview.js" defer></script>
+    <script src="video.js" defer></script>
     <script src="cinema.js" type="module"></script>
   </head>
   <body>
@@ -25,6 +26,7 @@
       <nav class="main-nav" aria-label="Main navigation">
         <a class="nav-detail" href="#how-it-works">How it works</a>
         <a class="nav-detail" href="#questions">Questions</a>
+        {{githubLink}}
         <a class="android-link" href="#android">{{androidLinkLabel}}</a>
       </nav>
     </header>
@@ -33,7 +35,7 @@
       <div class="experience shell" id="experience">
         <section class="hero" aria-labelledby="hero-title">
           <div class="hero-copy">
-            <p class="hero-label">Built for Solana Seeker</p>
+            <p class="hero-label"><span>Built for Solana Seeker</span><a href="https://www.coingecko.com/en/api">Powered by CoinGecko API</a></p>
             <h1 id="hero-title"><span class="title-line"><span>Own what</span></span> <span class="title-line"><span>you see.</span></span></h1>
             <p class="hero-description">Point your camera at something you use. Discover the company behind it and explore its tokenized stock on Solana.</p>
             <a class="button button-gold" href="#how-it-works" data-start-tour>See how it works</a>
@@ -90,6 +92,14 @@
         </section>
       </div>
 
+      <section class="demo-video section shell" aria-labelledby="video-title">
+        <div class="section-heading">
+          <h2 id="video-title">See Moneta in action.</h2>
+          <p>Watch the scan, market view and weekly Jar review in a short demo.</p>
+        </div>
+        {{video}}
+      </section>
+
       <section id="how-it-works" class="section shell" aria-labelledby="workflow-title">
         <div class="section-heading">
           <h2 id="workflow-title">From photo to portfolio.</h2>
@@ -133,7 +143,7 @@
         <div class="phone-story-row">
           <div class="phone-story-copy">
             <h3>The Moneta Jar widget</h3>
-            <p>Pin the 4 × 2 widget to see your next save and this week’s price moves. When a save is ready, tap <strong>Save now</strong> to open the weekly buy review.</p>
+            <p>Pin the widget. Stretch it wide to see prices.</p>
             <p>Turn on <strong>Price moves</strong> for local alerts. They pause from 9 p.m. to 8 a.m. local time, with a limit of two a day and one per asset in 24 hours. Any purchase requires your wallet signature.</p>
           </div>
           <div class="phone-story-media">
@@ -158,8 +168,9 @@
       <section id="android" class="install" aria-labelledby="android-title">
         <div class="install-layout shell">
           <div>
-            <h2 id="android-title">Try Moneta on Android.</h2>
-            <p>Open Demo mode, scan the saved example, and approve a simulated purchase with a compatible wallet. Demo needs no funds and sends no onchain transaction.</p>
+            <h2 id="android-title">Download Moneta.</h2>
+            <p>Choose the APK for your device. Open Demo mode, scan the saved example, and approve a simulated purchase with a compatible wallet.</p>
+            <p class="trust-line trust-line-dark">You sign every purchase in your own wallet. Moneta never holds your funds. Demo needs no funds.</p>
           </div>
           <div class="install-action">{{download}}</div>
         </div>
@@ -178,7 +189,7 @@
     <footer class="site-footer shell">
       <div class="footer-main">
         <a class="wordmark" href="./" aria-label="Moneta home"><img src="assets/moneta-icon.png" width="30" height="30" alt="">Moneta</a>
-        <nav aria-label="Legal"><a href="terms/">Terms of Service</a><a href="privacy/">Privacy Policy</a>{{supportLink}}</nav>
+        <nav aria-label="Legal"><a href="terms/">Terms of Service</a><a href="privacy/">Privacy Policy</a>{{githubLink}}{{supportLink}}</nav>
       </div>
       <div class="footer-note"><p>Tokenized assets involve risk. Moneta does not provide financial advice.</p><a href="https://www.coingecko.com/en/api">Powered by CoinGecko API</a></div>
     </footer>
