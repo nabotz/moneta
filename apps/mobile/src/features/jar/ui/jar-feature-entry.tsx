@@ -2,6 +2,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router'
 import { Button } from 'heroui-native/button'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Text, View } from 'react-native'
+import { SafeAreaView } from 'react-native-safe-area-context'
 
 import { Attribution } from '@/features/api/ui/attribution'
 import { isMockApi } from '@/features/api/data-access/moneta-api'
@@ -13,20 +14,19 @@ import { ShellUiPage } from '@/features/shell/ui/shell-ui-page'
 import { playActionHaptic } from '@/features/shell/util/action-haptics'
 import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet'
 import { WalletUiConnectButton } from '@/features/wallet/ui/wallet-ui-connect-button'
-import { WalletFeatureAccount } from '@/features/wallet/wallet-feature-account'
 import { typography } from '@/theme/typography'
 
 import { jarReminderManager } from '../data-access/expo-jar-reminders'
 import { useJar } from '../data-access/use-jar'
 import type { JarMode, JarPlan } from '../util/jar-plan'
-import { JarUiAccountHeading } from './jar-ui-account'
 import { JarPlanPanel } from './jar-plan-panel'
+import { JarUiHeader } from './jar-ui-header'
 import { holdingsView, nextSaveView, recapView } from './jar-ui-live-model'
 import { addAssetToMix } from './jar-ui-validation'
 
 export function JarFeatureEntry() {
   const { cluster } = useAppCluster()
-  const { account, connect, disconnect } = useMonetaWallet()
+  const { account, connect } = useMonetaWallet()
   const mode = modeForCluster(cluster.id)
   const activeWallet = mode ? account?.address : undefined
   const previousWallet = useRef(activeWallet)
@@ -37,34 +37,28 @@ export function JarFeatureEntry() {
   }, [activeWallet])
 
   return (
-    <ShellUiPage contentContainerClassName="px-5 py-3" contentClassName="gap-4" keyboardShouldPersistTaps="handled">
-      {account ? (
-        <>
-          <JarUiAccountHeading address={account.address} />
-          {mode ? (
-            <ConnectedJar key={mode + ':' + account.address} mode={mode} walletAddress={account.address} />
-          ) : (
-            <Text className="text-muted" style={typography.body}>
-              Choose Mainnet or Demo in Settings to use your Jar.
-            </Text>
-          )}
-          <WalletFeatureAccount account={account} connect={connect} disconnect={disconnect} />
-        </>
-      ) : (
-        <View className="gap-2">
-          <Text className="text-foreground" style={typography.title}>
-            Your Jar
-          </Text>
+    <SafeAreaView edges={['top']} style={{ flex: 1 }}>
+      <ShellUiPage contentContainerClassName="px-5 py-3" contentClassName="gap-4" keyboardShouldPersistTaps="handled">
+        <JarUiHeader showBalanceControl={Boolean(activeWallet)} />
+        {account && mode ? (
+          <ConnectedJar key={mode + ':' + account.address} mode={mode} walletAddress={account.address} />
+        ) : account ? (
           <Text className="text-muted" style={typography.body}>
-            Connect a wallet to set up a weekly saving plan and see your holdings.
+            Choose Mainnet or Demo in Settings to use your Jar.
           </Text>
-          <WalletUiConnectButton connect={connect} size="lg">
-            Connect wallet
-          </WalletUiConnectButton>
-          <Attribution />
-        </View>
-      )}
-    </ShellUiPage>
+        ) : (
+          <View className="gap-2">
+            <Text className="text-muted" style={typography.body}>
+              Connect a wallet to set up a weekly saving plan and see your holdings.
+            </Text>
+            <WalletUiConnectButton connect={connect} size="lg">
+              Connect wallet
+            </WalletUiConnectButton>
+            <Attribution />
+          </View>
+        )}
+      </ShellUiPage>
+    </SafeAreaView>
   )
 }
 

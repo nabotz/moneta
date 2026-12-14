@@ -29,7 +29,7 @@ export function ExploreAccount({ onSearch, scroll }: { onSearch(): void; scroll:
           accessibilityRole="button"
           accessibilityLabel={summary ? 'Open wallet' : 'Open Jar'}
           className="min-h-11 flex-row items-center gap-3 rounded-xl active:bg-moneta-panel"
-          onPress={() => router.navigate(summary ? { pathname: '/jar', params: { panel: 'wallet' } } : '/jar')}
+          onPress={() => router.navigate(summary ? '/settings/wallet' : '/jar')}
         >
           <Image
             accessible={false}

@@ -1,8 +1,9 @@
 import { Text, View } from 'react-native'
 
+import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
 import { typography } from '@/theme/typography'
 
-import { formatPercentChange } from './jar-ui-format'
+import { formatCents, formatPercentChange } from './jar-ui-format'
 import type { JarUiRecap as JarUiRecapModel } from './jar-ui-types'
 
 /**
@@ -52,28 +53,42 @@ export function JarUiRecap({
 
   return (
     <View className="gap-4">
-      <View className="flex-row items-baseline justify-between gap-3">
-        {showHeading ? (
-          <Text className="text-muted" style={typography.label}>
-            This week
-          </Text>
-        ) : null}
-        {showAggregate && recap.weekChangePct !== null ? (
-          <Text
-            className={recap.weekChangePct >= 0 ? 'text-moneta-up' : 'text-moneta-down'}
-            style={[typography.strong, typography.amount]}
-          >
-            {formatPercentChange(recap.weekChangePct)}
-          </Text>
-        ) : null}
-      </View>
+      {showHeading || (showAggregate && recap.weekChangePct !== null) ? (
+        <View className="flex-row items-baseline justify-between gap-3">
+          {showHeading ? (
+            <Text className="text-muted" style={typography.label}>
+              This week
+            </Text>
+          ) : null}
+          {showAggregate && recap.weekChangePct !== null ? (
+            <Text
+              className={recap.weekChangePct >= 0 ? 'text-moneta-up' : 'text-moneta-down'}
+              style={[typography.strong, typography.amount]}
+            >
+              {formatPercentChange(recap.weekChangePct)}
+            </Text>
+          ) : null}
+        </View>
+      ) : null}
       {recap.items.map((item) => (
         <View className="gap-1" key={item.assetId}>
-          <View className="flex-row items-baseline justify-between gap-3">
-            <Text className="flex-1 text-foreground" style={typography.strong} numberOfLines={1}>
-              {item.name}
-            </Text>
-            {item.change7d !== null ? (
+          <View className="min-h-11 flex-row items-center gap-3">
+            <ExploreUiCompanyMark logoPath={item.logoPath} symbol={item.symbol} size={32} />
+            <View className="flex-1">
+              <Text className="text-foreground" style={typography.ticker}>
+                {item.purchase ? item.symbol : item.name}
+              </Text>
+              {item.purchase && (
+                <Text className="text-moneta-secondary" style={typography.caption}>
+                  {item.purchase.skr ? 'Demo purchase in SKR' : 'Demo purchase'}
+                </Text>
+              )}
+            </View>
+            {item.purchase ? (
+              <Text className="text-right text-foreground" style={[typography.ticker, typography.amount]}>
+                {formatCents(item.purchase.amountCents)}
+              </Text>
+            ) : item.change7d !== null ? (
               <Text
                 className={item.change7d >= 0 ? 'text-moneta-up' : 'text-moneta-down'}
                 style={[typography.body, typography.amount]}

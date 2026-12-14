@@ -1,6 +1,6 @@
 import type { useJar } from '../data-access/use-jar'
 import type { JarNextSave } from '../util/jar-save'
-import { formatCents, formatDateLabel } from './jar-ui-format'
+import { formatDateLabel } from './jar-ui-format'
 import type { JarUiAssetOption, JarUiHoldings, JarUiNextSave, JarUiRecap } from './jar-ui-types'
 
 type JarView = ReturnType<typeof useJar>
@@ -87,7 +87,7 @@ export function recapView(recap: JarView['recap'], catalog: JarUiAssetOption[]):
           name: item?.name ?? receipt.assetId,
           change7d: null,
           leveraged: item?.leveraged,
-          note: { text: `${formatCents(receipt.spentCents)} simulated purchase`, source: 'Demo' },
+          note: null,
         }
       }),
     }
