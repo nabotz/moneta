@@ -11,22 +11,21 @@ export default function TabsLayout() {
   return (
     <Tabs
       backBehavior="initialRoute"
-      screenOptions={({ navigation }) => ({
+      screenOptions={{
         headerShown: false,
         transitionSpec: reduced
           ? undefined
           : {
               animation: 'timing',
-              config: { duration: navigation.isFocused() ? 190 : 145, easing: Easing.bezier(0.2, 0, 0, 1) },
+              config: { duration: 190, easing: Easing.bezier(0.2, 0, 0, 1) },
             },
         sceneStyleInterpolator: ({ current }) => {
-          const focused = navigation.isFocused()
-          const dx = focused ? 12 : 10
+          const dx = 12
           return {
             sceneStyle: {
               opacity: current.progress.interpolate({
                 inputRange: [-1, 0, 1],
-                outputRange: focused ? [0.2, 1, 0.2] : [0, 1, 0],
+                outputRange: [0.2, 1, 0.2],
               }),
               transform: [
                 { translateX: current.progress.interpolate({ inputRange: [-1, 0, 1], outputRange: [-dx, 0, dx] }) },
@@ -34,7 +33,7 @@ export default function TabsLayout() {
             },
           }
         },
-      })}
+      }}
       tabBar={(props) => <ShellUiFloatingTabs {...props} />}
     >
       <Tabs.Screen name="explore" options={{ title: 'Explore' }} />
