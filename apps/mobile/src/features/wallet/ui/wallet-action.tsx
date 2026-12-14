@@ -3,6 +3,7 @@ import Animated, {
   Easing,
   FadeIn,
   FadeInRight,
+  FadeInLeft,
   useAnimatedStyle,
   useReducedMotion,
   useSharedValue,
@@ -15,6 +16,9 @@ import { typography } from '@/theme/typography'
 export const ease = Easing.bezier(0.2, 0, 0, 1)
 export const enterBody = FadeInRight.withInitialValues({ opacity: 0.22, transform: [{ translateX: 16 }] })
   .duration(220)
+  .easing(ease)
+export const enterBack = FadeInLeft.withInitialValues({ opacity: 0.22, transform: [{ translateX: -12 }] })
+  .duration(180)
   .easing(ease)
 export const enterFooter = FadeIn.withInitialValues({ opacity: 0.25 }).duration(155).easing(ease)
 

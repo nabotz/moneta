@@ -7,7 +7,7 @@ import Svg, { Path } from 'react-native-svg'
 
 import { Attribution } from '@/features/api/ui/attribution'
 import { useTheme } from '@/features/shell/data-access/use-theme'
-import { enterBody, enterFooter, WalletAction } from '@/features/wallet/ui/wallet-action'
+import { enterBack, enterBody, enterFooter, WalletAction } from '@/features/wallet/ui/wallet-action'
 import { typography } from '@/theme/typography'
 
 export function ApprovalFrame({
@@ -17,13 +17,21 @@ export function ApprovalFrame({
   footer,
   attributed,
   opening,
-}: PropsWithChildren<{ title: string; art: ReactNode; footer: ReactNode; attributed?: boolean; opening?: boolean }>) {
+  back,
+}: PropsWithChildren<{
+  title: string
+  art: ReactNode
+  footer: ReactNode
+  attributed?: boolean
+  opening?: boolean
+  back?: boolean
+}>) {
   const { top, bottom } = useSafeAreaInsets()
   const reduced = useReducedMotion()
   return (
     <View className="flex-1 bg-background" style={{ paddingTop: top, paddingBottom: bottom }}>
       <Stack.Screen options={{ headerShown: false }} />
-      <Animated.View className="flex-1" entering={reduced ? undefined : enterBody}>
+      <Animated.View className="flex-1" entering={reduced ? undefined : back ? enterBack : enterBody}>
         <ScrollView
           contentContainerStyle={{
             flexGrow: 1,

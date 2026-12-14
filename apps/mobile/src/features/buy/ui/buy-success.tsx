@@ -156,6 +156,7 @@ export function BuySuccess({
   return (
     <ApprovalFrame
       opening={opening}
+      back={!replay}
       title={demo ? 'Demo buy confirmed' : 'Buy confirmed'}
       attributed
       art={
