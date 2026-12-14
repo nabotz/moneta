@@ -10,13 +10,14 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated'
 
+import { observeSystemReduceMotion } from './shell-ui-reduce-motion'
+
 export const balanceEase = Easing.bezier(0.2, 0, 0, 1)
 
 export function useSystemReduceMotion() {
   const [reduced, setReduced] = useState(useReducedMotion())
   useEffect(() => {
-    const subscription = AccessibilityInfo.addEventListener('reduceMotionChanged', setReduced)
-    return () => subscription.remove()
+    return observeSystemReduceMotion(AccessibilityInfo, setReduced)
   }, [])
   return reduced
 }

@@ -5,7 +5,7 @@ import { ShellUiSheet } from '@/features/shell/ui/shell-ui-sheet'
 import { usePressScale } from '@/features/shell/ui/shell-ui-action'
 import type { CatalogItem } from '@moneta/shared'
 import { useRouter, useFocusEffect } from 'expo-router'
-import { memo, useCallback, useDeferredValue, useMemo, useState, useRef } from 'react'
+import { memo, useCallback, useContext, useDeferredValue, useMemo, useState, useRef } from 'react'
 import {
   type FlatList,
   BackHandler,
@@ -24,6 +24,8 @@ import { Attribution } from '@/features/api/ui/attribution'
 import { NETWORK_MESSAGE } from '@/features/api/util/present-error'
 import { responseIsStale, useExploreCatalog, useExploreRefresh } from '@/features/explore/data-access/use-explore'
 import { ExploreAccount, ExploreJarSummary } from '@/features/explore/ui/explore-jar-summary'
+import { JarSummaryContext } from '@/features/jar-pulse/ui/jar-pulse-controller'
+import { exploreNeedsAttribution } from '@/features/explore/util/explore-attribution'
 import { ExploreHomeHighlights } from '@/features/explore/ui/explore-home-highlights'
 import { ExploreUiNotice } from '@/features/explore/ui/explore-ui-atoms'
 import { ExploreUiCompanyMark } from '@/features/explore/ui/explore-ui-company-mark'
@@ -46,6 +48,7 @@ const keyExtractor = (item: CatalogItem) => item.id
 export function ExploreFeatureEntry() {
   const router = useRouter()
   const { foregroundColor, mutedColor } = useTheme()
+  const jarSummary = useContext(JarSummaryContext)
   const [filter, setFilter] = useState<ExploreFilter>('stocks')
   const { top } = useSafeAreaInsets()
   const { fontScale, width } = useWindowDimensions()
@@ -233,7 +236,12 @@ export function ExploreFeatureEntry() {
         renderItem={renderItem}
         windowSize={7}
       />
-      {data ? <Attribution /> : null}
+      {exploreNeedsAttribution({
+        hasCatalogData: Boolean(data),
+        hasJarValuation: Boolean(jarSummary) && !searching,
+      }) ? (
+        <Attribution />
+      ) : null}
       <ShellUiSheet title="Choose a market" visible={choosing} onClose={() => setChoosing(false)}>
         {EXPLORE_FILTERS.map((option) => (
           <Pressable
