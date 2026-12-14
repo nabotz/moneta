@@ -78,17 +78,39 @@ it('uses one Open Jar action when the weekly save is unavailable', async () => {
   })
 })
 
-it('sends completion as one line with one Open Jar action', async () => {
-  await renderMonetaWidget({
-    ...jarWidget,
-    nextSave: { status: 'done', day: 'Wednesday', name: null, amountCents: null, canReview: false },
-  })
+it('sends the confirmed amount, company and next day without a buy action', async () => {
+  await renderMonetaWidget(
+    {
+      ...jarWidget,
+      nextSave: { status: 'done', day: 'Wednesday', name: 'Apple', amountCents: 525, canReview: false },
+    },
+    monday,
+  )
   expect(snapshot()).toMatchObject({
     state: 'done',
     title: 'Saved this week',
+    savedAmount: '$5.25',
+    subtitle: 'into Apple stock',
+    nextSaveDay: 'Next save on Wednesday',
     action: { label: 'Open Jar', url: 'moneta://jar' },
   })
-  expect(snapshot().subtitle).toBeNull()
+})
+
+it('does not substitute a market mover for a confirmed company missing from the catalog', async () => {
+  await renderMonetaWidget(
+    {
+      ...jarWidget,
+      nextSave: { status: 'done', day: 'Wednesday', name: null, amountCents: 525, canReview: false },
+      saveDetails: undefined,
+    },
+    monday,
+  )
+  expect(snapshot()).toMatchObject({
+    state: 'done',
+    savedAmount: '$5.25',
+    subtitle: null,
+    action: { label: 'Open Jar', url: 'moneta://jar' },
+  })
 })
 
 it('offers Start a Jar when there is no plan yet', async () => {

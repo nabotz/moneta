@@ -97,7 +97,8 @@ export function buildWidgetPayload({
   const save = plan.nextSave
   const day = save.nextDate.toLocaleDateString('en-US', { weekday: 'long' })
   const ready = save.status === 'ready' || save.status === 'review'
-  const asset = ready ? byId.get(save.assetId) : undefined
+  const confirmed = save.status === 'confirmed' ? save.receipt : undefined
+  const asset = ready ? byId.get(save.assetId) : confirmed ? byId.get(confirmed.assetId) : undefined
   const name = asset?.name ?? null
   return {
     kind: 'jar',
@@ -106,7 +107,7 @@ export function buildWidgetPayload({
       status: ready && name ? 'ready' : save.status === 'confirmed' ? 'done' : 'unavailable',
       day,
       name,
-      amountCents: ready ? save.amountCents : null,
+      amountCents: ready ? save.amountCents : (confirmed?.amountCents ?? null),
       canReview: ready && Boolean(name),
     },
     saveDetails: asset ? { assetType: asset.type, inReview: save.status === 'review' } : undefined,

@@ -101,7 +101,7 @@ it('distinguishes a confirmed save and leaves fresh columns fresh when another t
   expect(WidgetPayload.parse(widget)).toMatchObject({
     kind: 'jar',
     stale: false,
-    nextSave: { status: 'done', canReview: false },
+    nextSave: { status: 'done', name: 'Apple', amountCents: 525, canReview: false },
   })
   expect(widget.columns).toHaveLength(1)
   const saturday = new Date(2026, 11, 19, 23, 59)

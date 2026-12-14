@@ -14,22 +14,35 @@
       style="@style/WidgetText.Caption"
       android:importantForAccessibility="no"
       android:text="@string/moneta_widget_preview_day" />
-    <TextView
-      android:id="@+id/moneta_amount"
-      style="@style/WidgetText.Amount"
+    <LinearLayout
+      android:id="@+id/moneta_payment"
+      android:layout_width="match_parent"
       android:layout_height="0dp"
       android:layout_weight="1"
-      android:importantForAccessibility="no"
-      android:text="@string/moneta_widget_preview_amount" />
-    <TextView
-      android:id="@+id/moneta_subtitle"
-      style="@style/WidgetText.Company"
-      android:importantForAccessibility="no"
-      android:text="@string/moneta_widget_preview_company" />
+      android:gravity="center_vertical"
+      android:orientation="vertical">
+      <TextView
+        android:id="@+id/moneta_amount"
+        style="@style/WidgetText.Amount"
+        android:importantForAccessibility="no"
+        android:text="@string/moneta_widget_preview_amount" />
+      <TextView
+        android:id="@+id/moneta_subtitle"
+        style="@style/WidgetText.Company"
+        android:layout_marginTop="4dp"
+        android:importantForAccessibility="no"
+        android:text="@string/moneta_widget_preview_company" />
+    </LinearLayout>
     <TextView
       android:id="@+id/moneta_title"
       style="@style/WidgetText.Status"
       android:importantForAccessibility="no" />
+    <TextView
+      android:id="@+id/moneta_next_save"
+      style="@style/WidgetText.Caption"
+      android:layout_marginTop="8dp"
+      android:importantForAccessibility="no"
+      android:visibility="gone" />
   </LinearLayout>
   <Button
     android:id="@+id/moneta_action"

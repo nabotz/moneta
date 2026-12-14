@@ -125,24 +125,44 @@ class MonetaWidgetProvider : AppWidgetProvider() {
       val content = content(context, data)
       val closed = state == "done" || state == "stale" || state == "unavailable"
       // The 4x1 row shows amount and company, or a single status line.
-      val caption = if (layout == Layout.SHORT) "" else content.caption
-      setText(view, R.id.moneta_caption, caption)
-      val amount = SpannableString(content.amount)
-      val decimal = content.amount.indexOf('.')
+      val savedAmount = if (layout == Layout.SQUARE && state == "done") data?.optString("savedAmount").orEmpty() else ""
+      val hasSavedDetails = savedAmount.isNotBlank()
+      val caption = when {
+        hasSavedDetails -> content.status
+        layout == Layout.SHORT -> ""
+        else -> content.caption
+      }
+      val amount = SpannableString(if (hasSavedDetails) savedAmount else content.amount)
+      val decimal = amount.indexOf('.')
       if (decimal >= 0) {
         val muted = context.getColor(R.color.moneta_widget_secondary)
         amount.setSpan(ForegroundColorSpan(muted), decimal, amount.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
       }
+      setText(view, R.id.moneta_caption, caption)
       setText(view, R.id.moneta_amount, amount)
-      setText(view, R.id.moneta_subtitle, content.company)
-      val status = if (setup) context.getString(R.string.moneta_widget_setup_title) else content.status
+      val company = if (hasSavedDetails) {
+        data?.takeUnless { it.isNull("subtitle") }?.optString("subtitle").orEmpty()
+      } else {
+        content.company
+      }
+      val footer = if (hasSavedDetails) data?.optString("nextSaveDay").orEmpty() else ""
+      val status = when {
+        setup -> context.getString(R.string.moneta_widget_setup_title)
+        hasSavedDetails -> ""
+        else -> content.status
+      }
+      setText(view, R.id.moneta_subtitle, company)
       val description = if (setup) context.getString(R.string.moneta_widget_setup_description) else ""
       val actionLabel = if (setup) context.getString(R.string.moneta_widget_setup_action) else content.actionLabel
       setText(view, R.id.moneta_title, status)
       if (setup) setText(view, R.id.moneta_setup, description)
+      if (layout == Layout.SQUARE) {
+        view.setViewVisibility(R.id.moneta_payment, if (amount.isBlank()) View.GONE else View.VISIBLE)
+        setText(view, R.id.moneta_next_save, footer)
+      }
       view.setViewVisibility(R.id.moneta_action, if (closed) View.GONE else View.VISIBLE)
 
-      val spoken = listOf(caption, content.amount, content.company, status, description)
+      val spoken = listOf(caption, amount.toString(), company, status, description, footer)
         .filter(String::isNotBlank)
         .joinToString(". ")
       view.setContentDescription(R.id.moneta_header, spoken)

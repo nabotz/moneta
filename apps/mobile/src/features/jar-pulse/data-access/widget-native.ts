@@ -8,10 +8,7 @@ import { widgetSaveLink } from './widget-save-link'
 const WIDGET_ATTRIBUTION_LABEL = 'Source: CoinGecko'
 const OPEN_JAR_COPY = 'Open Jar to plan your weekly save'
 
-/**
- * Native layouts read `state` to pick one compact shape. `save` is the only state with an amount,
- * a company and a Save now action; every other state is one line of status and one action.
- */
+/** A completed save carries receipt details but never a Save now action. */
 export type WidgetState = 'save' | 'done' | 'empty' | 'not-connected' | 'stale' | 'unavailable'
 
 const module = requireOptionalNativeModule<{
@@ -37,9 +34,8 @@ export async function renderMonetaWidget(payload?: LauncherWidgetPayload, now = 
     return
   }
   const next = payload.kind === 'jar' ? payload.nextSave : null
-  const amount = next?.status === 'ready' && next.amountCents && next.name ? formatCents(next.amountCents) : null
-  const company =
-    amount && next?.name ? `into ${next.name}${payload.saveDetails?.assetType === 'stock' ? ' stock' : ''}` : null
+  const amount = next?.status === 'ready' && next.canReview && next.amountCents ? formatCents(next.amountCents) : null
+  const company = next?.name ? `into ${next.name}${payload.saveDetails?.assetType === 'stock' ? ' stock' : ''}` : null
   const caption =
     payload.kind === 'movers'
       ? ''
@@ -84,7 +80,9 @@ export async function renderMonetaWidget(payload?: LauncherWidgetPayload, now = 
       state,
       caption,
       title,
-      subtitle: state === 'save' ? company : null,
+      subtitle: state === 'save' || state === 'done' ? company : null,
+      savedAmount: state === 'done' && next?.amountCents ? formatCents(next.amountCents) : undefined,
+      nextSaveDay: state === 'done' && next ? `Next save on ${next.day}` : undefined,
       action,
       updatedAt: payload.updatedAt ? Date.parse(payload.updatedAt) : null,
       attributionLabel: WIDGET_ATTRIBUTION_LABEL,
