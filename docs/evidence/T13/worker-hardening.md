@@ -55,3 +55,18 @@ Post-deploy checks:
 - `/prices/skr` returned a current CoinGecko price.
 
 No live `/scan` call was made.
+
+## Latency fix deployment, 14 Dec
+
+The limiter now reads counters with a 60 second KV cache and schedules counter writes with `waitUntil`, so responses no longer wait on a remote KV write. `/health`, logos and `/.well-known/assetlinks.json` skip the limiter. Scan limits per install ID and IP are unchanged. Claude deployed `7888ba7` with owner approval as Worker version `67940bed-58dc-4d3b-86a6-723988773215`; rollback target `f8c33880`. 162 proxy tests and the typecheck passed before the deploy.
+
+Time to first byte from Indonesia, before and after:
+
+| Route | Before | After, warm |
+| --- | --- | --- |
+| `/health` | 0.56 to 0.89 s | 0.17 to 0.20 s |
+| `/pulse` | 0.51 to 0.62 s | 0.16 s |
+| `/prices/skr` | 0.66 to 0.74 s | 0.14 s |
+| `/catalog` | 0.78 to 1.53 s | 0.20 s warm, about 1 s on a cold edge cache |
+
+All checked routes returned HTTP 200, including a catalog logo.
