@@ -137,6 +137,7 @@
 | 14 Dec | Give mobile market requests a 15-second deadline. Offer Retry when Buy cannot load a current quote and require a fresh quote before signing. Keep Scan at 20 seconds and retain the SKR freshness rules. | owner approved, relayed by Claude |
 | 13 Dec | Default the launcher widget to a 2×2 square and show prices when it is stretched wide. | decided by owner, relayed by Claude |
 | 14 Dec | Implement the full approved v4 screens across four lanes. Drop the bell and use a horizontal mover swipe in place of View all. Keep the responsive Android widget and separate wallet approval. | owner direction relayed by Claude, coordinator |
+| 14 Dec | Keep network/RPC confirmation and trust validation as a post-submission follow-up, not a v4 release blocker: the same direct cluster selection and RPC URL persistence behavior is present in baseline `main` at `711b784`. | owner |
 | 14 Dec | Use full-screen views for editing the Jar plan and picking an asset. Apply preference changes on explicit save. Use confirmed receipt amounts in the recap, and keep Android’s native notification presentation. | Codex, lane D |
 | 14 Dec | In the 2×2 widget, show the completed weekly save’s confirmed amount, company and next scheduled day. The completed widget opens Jar and does not offer another buy. | Claude, coordinator, at combined v4 checkpoint review |
 | 14 Dec | Use charcoal (`#2b2b30`) for the launcher widget surface in every size, state and picker preview to match the v4 app. Keep the gold Save now action. | decided by owner, relayed by Claude |

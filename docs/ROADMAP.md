@@ -124,3 +124,4 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [ ] Custom ETF basket (T8 branch)
 - [ ] More ETF profiles (SPY, GLD, DRAM, COPX)
 - [ ] Install ID read lazily (T1 F3) and smoother tab transitions
+- [ ] Add a network/RPC confirmation and trust gate before cluster changes are enabled; same behavior is present in release baseline `711b784` and is deferred from the v4 gate by owner direction (14 Dec).

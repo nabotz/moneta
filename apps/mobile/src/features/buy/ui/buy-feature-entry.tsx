@@ -313,7 +313,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
               <Text className="text-muted" style={typography.caption}>
                 Not financial advice.
               </Text>
-              {catalog.data && (!demo || flow.demoPayment.selected !== 'SKR') ? <Attribution /> : null}
+              {catalog.data ? <Attribution /> : null}
             </View>
           </>
         )}
