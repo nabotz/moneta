@@ -65,23 +65,33 @@ function ConfirmationArc({
   )
 }
 
-function ConfirmationRing({ receipt, opening, onJar }: { receipt: BuyReceipt; opening: boolean; onJar: () => void }) {
+function ConfirmationRing({
+  receipt,
+  opening,
+  onJar,
+  replay,
+}: {
+  receipt: BuyReceipt
+  opening: boolean
+  onJar: () => void
+  replay: boolean
+}) {
   const receipts = useBuyReceipts(receipt.walletAddress, receipt.mode)
   const jar = useJar({ mode: receipt.mode, walletAddress: receipt.walletAddress, receipts, observeOnly: true })
   const holdings = holdingsView(jar.demoPortfolio ?? jar.valuation)
   const [lightness, track] = useCSSVariable(['--moneta-ring-lightness', '--moneta-elevated']) as [number, string]
   const slices =
     holdings.state === 'ready' ? holdings.items.map((item) => ({ assetId: item.assetId, weight: item.valueCents })) : []
-  const { arcs, rounded } = allocationRing(slices, Number(lightness))
+  const { arcs, rounded } = allocationRing(slices, Number(lightness) || 0.74)
   const reduced = useReducedMotion()
-  const progress = useSharedValue(reduced ? 1 : 0)
+  const progress = useSharedValue(reduced || !replay ? 1 : 0)
   const grow = useSharedValue(0)
   const style = useAnimatedStyle(() => ({ transform: [{ scale: 1 + grow.value * (260 / 118 - 1) }] }))
   const ready = arcs.length > 0
   useEffect(() => {
-    if (ready) progress.set(reduced ? 1 : withTiming(1, { duration: 380, easing: ease }))
+    if (ready) progress.set(reduced || !replay ? 1 : withTiming(1, { duration: 380, easing: ease }))
     return () => cancelAnimation(progress)
-  }, [ready, progress, reduced])
+  }, [ready, progress, reduced, replay])
   useEffect(() => {
     if (!opening) return
     grow.set(
@@ -122,20 +132,22 @@ export function BuySuccess({
   receipt,
   onJar,
   onReceipt,
+  replay,
 }: {
   asset?: CatalogItem
   receipt: BuyReceipt
   onJar: () => void
   onReceipt: () => void
+  replay: boolean
 }) {
   const demo = receipt.mode === 'demo'
   const reduced = useReducedMotion()
   const [opening, setOpening] = useState(false)
-  const appear = useSharedValue(reduced ? 1 : 0)
+  const appear = useSharedValue(reduced || !replay ? 1 : 0)
   useEffect(() => {
-    appear.set(reduced ? 1 : withTiming(1, { duration: 240, easing: ease }))
+    appear.set(reduced || !replay ? 1 : withTiming(1, { duration: 240, easing: ease }))
     return () => cancelAnimation(appear)
-  }, [appear, reduced])
+  }, [appear, reduced, replay])
   const style = useAnimatedStyle(() => ({
     opacity: 0.2 + appear.value * 0.8,
     transform: [{ scale: 0.91 + appear.value * 0.09 }],
@@ -148,7 +160,7 @@ export function BuySuccess({
       attributed
       art={
         <Animated.View style={[{ width: 118, height: 118 }, style]} className="items-center justify-center">
-          <ConfirmationRing receipt={receipt} opening={opening} onJar={onJar} />
+          <ConfirmationRing receipt={receipt} opening={opening} onJar={onJar} replay={replay} />
           <PurchasedMark receipt={receipt} asset={asset} size={72} />
         </Animated.View>
       }

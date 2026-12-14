@@ -41,6 +41,7 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
         : typography.quote
   const [submittedId, setSubmittedId] = useState<string>()
   const [detailsId, setDetailsId] = useState<string>()
+  const [openedReceiptId, setOpenedReceiptId] = useState<string>()
   const [linkError, setLinkError] = useState<string>()
   const cents = dollarsToCents(amount)
   const flow = useBuyFlow(route.assetId, cents, route.jarOccurrenceId)
@@ -74,7 +75,11 @@ export function BuyFeatureEntry({ route }: { route: Route }) {
           receipt={receipt}
           asset={receiptAsset}
           onJar={viewJar}
-          onReceipt={() => setDetailsId(receipt.intentId)}
+          replay={openedReceiptId !== receipt.intentId}
+          onReceipt={() => {
+            setOpenedReceiptId(receipt.intentId)
+            setDetailsId(receipt.intentId)
+          }}
         />
       )
 
