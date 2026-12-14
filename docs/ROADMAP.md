@@ -44,9 +44,9 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 
 ### After the freeze, 14 Dec
 
-- [ ] **Owner** authorizes the final signed build from the frozen commit
+- [x] **Owner** authorizes the final signed build from the frozen commit (14 Dec)
 - [ ] Final signed APKs, universal and arm64-v8a, built and verified (Claude, Option B)
-- [ ] Clean-install QA of the final APK: judge path timing, MWA, widget including cold launch, and alerts (Codex)
+- [ ] Clean-install QA of the final APK: judge path timing, MWA, widget including cold launch, alerts, Monkey and offline/throttled-network checks (Codex)
 - [ ] Security recheck on the final refs and APK (Codex or Pi)
 - [ ] **Owner** phone QA of the final APK
 - [ ] Recapture store, README and website screenshots from the final APK, including the widget. Recheck the banner against the final APK (Codex)
@@ -110,10 +110,10 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` open. **Owner** marks the owner's o
 - [x] Jar and Buy review without hairline dividers, gold target ticks on the mix rails ([Android QA](evidence/T14/ui-polish/README.md))
 - [x] Security recheck since the audit: SKR price rechecked after signing, `exp+moneta` kept out of the release manifest
 - [x] Worker hardened for judging, live as `f8c33880` ([evidence](evidence/T13/worker-hardening.md))
-- [x] `main` at `2ba9fd8`: 453 tests, typecheck, lint and format pass
-- [~] Responsive widget: 2×2 square by default, prices when stretched wide (Pi, owner review pending)
-- [ ] Workload profile on a release build: memory, start time, scroll and tab jank, monkey test, offline (Codex, waiting for quota)
-- [ ] Freeze: all reviews passed, `main` tagged as the release source
+- [x] `main` v4: 486 tests, mobile typecheck and lint pass
+- [x] Responsive widget: 2×2 square by default, prices when stretched wide (owner approved; QA evidence in `evidence/v4/combined/`)
+- [~] Workload profile on a release build: memory, start time, scroll and tab jank, Monkey, offline and throttled network (dev-client QA was inconclusive; rerun on signed release APK after freeze)
+- [x] Freeze: `main` tagged as the release source after 486 tests, mobile typecheck and lint passed
 
 ### After submission
 
