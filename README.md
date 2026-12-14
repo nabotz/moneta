@@ -2,7 +2,7 @@
 
 Own what you see. Point the camera at something you use, see the listed companies behind it, and save a little each week into their tokenized stock on Solana.
 
-[Website](https://monetaown.xyz) | [Download GitHub Release v1.0.0](RELEASE_URL) | [Demo video](VIDEO_URL)
+[Website](https://monetaown.xyz) | [Download GitHub Release v1.0.0](https://github.com/nabotz/moneta/releases/tag/v1.0.0) | [Demo video](VIDEO_URL)
 
 <!-- Captured from the signed 1.0.0 release APK. Keep each image at the same fixed width. -->
 
@@ -10,7 +10,7 @@ Own what you see. Point the camera at something you use, see the listed companie
 
 ## Judge quickstart
 
-Download the [arm64-v8a APK](RELEASE_URL) for a Seeker or modern Android phone. Download the [universal APK](RELEASE_URL) for an emulator or older device. Android 7.0 or newer is required. Both files are version 1.0.0, version code 2, and package `app.moneta.own`.
+Download the [arm64-v8a APK](https://github.com/nabotz/moneta/releases/download/v1.0.0/moneta-release-arm64-v8a.apk) for a Seeker or modern Android phone. Download the [universal APK](https://github.com/nabotz/moneta/releases/download/v1.0.0/moneta-release-universal.apk) for an emulator or older device. Android 7.0 or newer is required. Both files are version 1.0.0, version code 2, and package `app.moneta.own`.
 
 Demo needs no SOL and no funds. Connect a Mobile Wallet Adapter wallet, such as Phantom or Seed Vault, and sign one message. Holdings are simulated and labelled Demo.
 
