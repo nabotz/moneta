@@ -1,4 +1,5 @@
-import { StyleSheet, View, type ViewProps } from 'react-native'
+import { useState } from 'react'
+import { StyleSheet, View, type LayoutChangeEvent, type ViewProps } from 'react-native'
 import Svg, { Defs, LinearGradient, Path, RadialGradient, Rect, Stop } from 'react-native-svg'
 import { useUniwind } from 'uniwind'
 
@@ -20,9 +21,20 @@ export function ShellUiLighting({ variant = 'panel' }: { variant?: 'panel' | 'mo
       stopColor={color}
     />
   ))
+  // Size the SVG in pixels from layout: percentage sizes keep the first measured height when the surface grows.
+  const [size, setSize] = useState({ width: 0, height: 0 })
+  const onLayout = (event: LayoutChangeEvent) => {
+    const { width, height } = event.nativeEvent.layout
+    if (width !== size.width || height !== size.height) setSize({ width, height })
+  }
   return (
-    <View pointerEvents="none" accessible={false} style={StyleSheet.absoluteFill}>
-      <Svg height="100%" width="100%" accessible={false}>
+    <View
+      pointerEvents="none"
+      accessible={false}
+      onLayout={onLayout}
+      style={[StyleSheet.absoluteFill, { backgroundColor: stops[stops.length - 1] }]}
+    >
+      <Svg height={size.height || '100%'} width={size.width || '100%'} accessible={false}>
         <Defs>
           {mover ? (
             <RadialGradient id="light" cx="12%" cy="0%" rx="130%" ry="90%">

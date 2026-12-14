@@ -1,12 +1,12 @@
 import { Text, useWindowDimensions, View } from 'react-native'
-import Animated, { FadeIn, LinearTransition } from 'react-native-reanimated'
+import Animated, { FadeIn } from 'react-native-reanimated'
 
 import { ShellUiPanel } from '@/features/shell/ui/shell-ui-lighting'
-import { balanceEase, useSystemReduceMotion } from '@/features/shell/ui/shell-ui-motion'
+import { useSystemReduceMotion } from '@/features/shell/ui/shell-ui-motion'
 import { ShellUiSegmentedControl } from '@/features/shell/ui/shell-ui-segmented-control'
 import { typography } from '@/theme/typography'
-import { formatSkrPrice } from '../util/buy-values'
-import { formatSkrTime, type DemoSkrPayment } from '../util/demo-skr-payment'
+import { type DemoSkrPayment } from '../util/demo-skr-payment'
+import { displaySkrAmount, displaySkrPrice, displaySkrTime } from '../util/skr-display'
 
 export function BuyDemoPayment({
   selected,
@@ -29,7 +29,7 @@ export function BuyDemoPayment({
     { id: 'SKR', label: 'SKR', disabled: !skrPayment },
   ] as const
   return (
-    <Animated.View layout={reduced ? undefined : LinearTransition.duration(200).easing(balanceEase)}>
+    <View>
       <ShellUiPanel className="gap-2 px-3.5 py-2.5">
         <View className={inline ? 'flex-row items-center justify-between gap-2' : 'gap-2'}>
           <Text className="text-moneta-secondary" style={typography.compact}>
@@ -45,19 +45,21 @@ export function BuyDemoPayment({
           </Text>
         ) : null}
         {selected === 'SKR' && skrPayment ? (
-          <Animated.View entering={reduced ? undefined : FadeIn.duration(160)} className="gap-1 pb-1 pt-2">
+          <Animated.View
+            entering={reduced ? undefined : FadeIn.duration(160)}
+            className="flex-row flex-wrap items-baseline justify-between gap-x-3 gap-y-1 pb-1 pt-1"
+            accessible
+            accessibilityLabel={`You pay ${skrPayment.amount} SKR at ${displaySkrPrice(skrPayment.priceUsd)}`}
+          >
             <Text className="text-foreground" style={[typography.strong, typography.amount]}>
-              {skrPayment.amount} SKR
+              {displaySkrAmount(skrPayment.amount)}
             </Text>
             <Text className="text-moneta-secondary" style={[typography.caption, typography.amount]}>
-              {formatSkrPrice(skrPayment.priceUsd)}
-            </Text>
-            <Text className="text-moneta-secondary" style={typography.caption}>
-              {formatSkrTime(skrPayment.updatedAt)}
+              {[displaySkrPrice(skrPayment.priceUsd), displaySkrTime(skrPayment.updatedAt)].filter(Boolean).join(', ')}
             </Text>
           </Animated.View>
         ) : null}
       </ShellUiPanel>
-    </Animated.View>
+    </View>
   )
 }
