@@ -3,6 +3,7 @@ import { Button } from 'heroui-native/button'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Text, View } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
+import { useCSSVariable } from 'uniwind'
 
 import { Attribution } from '@/features/api/ui/attribution'
 import { isMockApi } from '@/features/api/data-access/moneta-api'
@@ -27,6 +28,7 @@ import { addAssetToMix } from './jar-ui-validation'
 export function JarFeatureEntry() {
   const { cluster } = useAppCluster()
   const { account, connect } = useMonetaWallet()
+  const backgroundColor = useCSSVariable('--background') as string
   const mode = modeForCluster(cluster.id)
   const activeWallet = mode ? account?.address : undefined
   const previousWallet = useRef(activeWallet)
@@ -37,7 +39,7 @@ export function JarFeatureEntry() {
   }, [activeWallet])
 
   return (
-    <SafeAreaView edges={['top']} style={{ flex: 1 }}>
+    <SafeAreaView edges={['top']} style={{ flex: 1, backgroundColor }}>
       <ShellUiPage contentContainerClassName="px-5 py-3" contentClassName="gap-4" keyboardShouldPersistTaps="handled">
         <JarUiHeader showBalanceControl={Boolean(activeWallet)} />
         {account && mode ? (
