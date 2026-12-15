@@ -26,7 +26,6 @@ function EndCard({headline}: {headline: string}) {
       </h1>
       <div style={{opacity: links, translate: `0 ${18 * (1 - links)}px`}}>
         <p className="site">monetaown.xyz</p>
-        <p>Android APK on GitHub: github.com/nabotz/moneta</p>
         <p className="credits">Built for Solana Seeker. {CREDIT}.</p>
       </div>
     </div>
