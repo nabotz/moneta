@@ -1,39 +1,72 @@
 # Moneta demo video
 
-**Final edit: 2:56.** Use the Demo narration as the default cut. The optional Mainnet and SKR shots share one 10-second slot. Use at most one. Live Scan and Mainnet require separate owner approval. Use the SKR shot only if it passes QA before the 14 December 12:00 WIB freeze and ships in the final signed APK. Keep the wallet connect and Demo signature visible in every cut. Publish an unlisted or public video that plays for anyone with the link. [Track rules](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data#what-to-submit)
+This is the current plan for the submission video. It replaces the earlier 2:56 and v4 plans. Narration and captions live in [`video/narration.json`](video/narration.json), and the edit is the Remotion project in [`/video`](../../video/README.md).
 
-## Shot list, narration and captions
+## Decisions
 
-| Time | Capture and edit | English narration | On-screen caption |
+- **Runtime about 1:10 to 1:30.** Each scene lasts as long as its narration take plus 0.6 seconds, so the narration sets the length. The hard limit is 2:50.
+- **Demo mode only.** No Mainnet purchase appears in the video.
+- **AI voice with emotion.** One ElevenLabs v3 voice, one MP3 per scene, saved as `video/public/audio/<id>.mp3`.
+- **Coca-Cola is the hero product.** Clips 1 to 5 all use Coca-Cola: it is buyable through xStocks and easy to buy at any minimarket. The fallback screenshots in the Remotion project still show Apple, so clips 1 to 5 must all be recorded.
+- **Edited with Remotion, not HyperFrames.** The project already handles timing, captions, the SRT export, the phone frame and the end card.
+
+## Clips
+
+Record on the Samsung A55 with Do not disturb, Dark mode, Show taps, 1080p and no audio. Each clip plays from its first frame and is cut when the next scene starts, so start the action immediately and trim waiting time before use.
+
+| Clip | Required | On screen | Content |
 | --- | --- | --- | --- |
-| 0:00–0:15 | Show an everyday phone in hand. Cut to Moneta opening Explore. Hold on **Moving this week**, its sparklines and the linked CoinGecko credit. | “I use this phone every day. Moneta helps me find the company behind it and build a small weekly saving plan. Explore shows the week's movers and how their token prices changed.” | Moneta. Own what you see. |
-| 0:15–0:27 | Open Jar in **Demo**. Tap **Connect wallet** and show the actual Mobile Wallet Adapter authorization prompt, then return to Moneta. | “I connect my wallet with Mobile Wallet Adapter. Here I'm using Demo, so my wallet can start with zero SOL.” | Demo mode. Wallet connection via Mobile Wallet Adapter. |
-| 0:27–0:48 | Default: enter Scan and show the labeled offline fallback result. Keep the saved-example label and AAPL tag legible. Open Apple details briefly if a current quote is available. Use the approved live shot only as described below. | “Here is the saved Scan example. Moneta shows Apple and explains the match. In Explore I can check the token price and liquidity, and read sourced context when it's available.” | Saved example. Prices refer to Solana tokens. |
-| 0:48–1:02 | With a current catalog, tap **Open a Jar draft** and show the prefilled mix. Go back before saving. If the saved result cannot open a draft, show manual mix selection from Jar and use the alternate line below. | “Eligible matches can start a Jar draft. I can check the mix, change it and decide when to save.” | Scan match opens a draft for review. |
-| 1:02–1:36 | Return to the saved or approved live result. Tap **Review $5 demo buy of Apple** (or **Review demo buy** on Apple), **Review demo amount** and **Sign Demo message**. Hold on the wallet prompt, approval, **Demo confirmed**, and **View Jar**. | “I review a five-dollar Demo buy. My wallet signs one message, and Moneta verifies it before recording a simulated Apple holding in my Jar. No SOL is spent and nothing is sent to Solana.” | Demo purchase. Simulated holding. |
-| 1:36–1:47 | After the first Demo buy, tap **Add a weekly plan**. Cut from choosing two companies, a $5 weekly amount and a day to **Save plan** and the company-colored ring above **Your mix**. | “I set aside five dollars a week and choose two companies. The ring and the mix list show what each company represents in my Jar.” | Jar. Company shares in one mix. |
-| 1:47–2:03 | Show the pinned 4 × 2 **Moneta Jar** widget, next save and CoinGecko credit. Tap **Save now**. Hold on **Why this $5?** long enough to read the reserved company and compare **Current mix** with **After this save**. | “Save now opens my weekly review. I can see why the Jar picked this company and how the save is estimated to change my mix.” | Why this $5? Current mix and estimated mix after the save. |
-| 2:03–2:16 | Tap the gold **Review demo amount**, then **Sign Demo message**. Show the wallet approval and Demo confirmation. Return to the launcher to show **Saved this week**. | “I review the amount and approve the Demo message in my wallet. The widget now shows that I've saved for the week.” | Weekly Demo save. Wallet approval required. |
-| 2:16–2:36 | Open the plan editor and **Price moves**. With Android permission and a fresh quote, tap **Send a test alert** and show **Test alert sent**. Open the notification shade. For an up move tap **Why it moved** to show asset detail. For a down move tap **Review $5 buy** and stop at the Demo review. | “Price moves can alert me locally when a company in my Jar crosses my threshold. This is a test alert. It takes me back to Moneta to decide what to do.” | Test price alert. No purchase from the notification. |
-| 2:36–2:46 | Show the weekly Demo receipt and resulting Jar holding. Replace this 10-second shot with the conditional SKR insert or approved Mainnet insert when applicable. | “This receipt records my approval for the simulated save. It appears in my Jar with the week's activity.” | Demo receipt. Simulated holding. |
-| 2:46–2:56 | End with Argus, **Moneta**, the project name and credit. A previously verified Seeker shot may lead into the end card. | “Moneta. Own what you see. Built with Solana Mobile. Powered by CoinGecko API.” | Moneta. Own what you see. Powered by CoinGecko API. |
+| `A-hook` | Replaced by the motion hook below once it exists | about 5 s | Coca-Cola close-up, landscape |
+| `1-scan` | Yes | about 7 s | Scan a Coca-Cola can or bottle, results appear |
+| `2-detail` | Yes | about 6 s | Coca-Cola detail, chart scrub, 7-day card, CoinGecko credit |
+| `3-review` | Yes | about 9 s | Buy $5, Why this $5?, USDC and SKR |
+| `4-wallet` | Yes | about 8 s | Wallet prompt held 2 to 3 s, then approve |
+| `5-success-jar` | Yes | about 6 s | Demo buy confirmed, View Jar, ring and total |
+| `7-widget` | Yes | about 6 s | 4x2 widget, tap Save now, review opens |
+| `6-explore` | Optional | about 10 s | Balance, Weekly movers, Companies |
+| `8-alert` | Optional | about 6 s | Price-move notification opens the review |
+| `9-intro` | Optional, record last | about 5 s | Intro screen after clearing app data |
 
-## Conditional shots and Demo fallbacks
+The owner's step-by-step recording guide is `PANDUAN-REKAM-MONETA.txt`, kept outside the repository.
 
-| Shot | Approved variant | Default or fallback |
+## Planned: motion-graphics hook
+
+Build this later. It replaces the `A-hook` clip and the iPhone fallback photo, so the video no longer needs a hand-held opening shot.
+
+**Reference.** The owner shared a third-party ad as a style reference: kinetic serif typography with an italic accent word, rows of small image tiles sliding across the frame, and the tiles wrapping into a globe and then a world map. Take the style only. Do not use or commit the reference footage.
+
+**Moneta version, about 6 seconds, timed to the `01-hook` narration:**
+
+| Time | Picture | Narration |
 | --- | --- | --- |
-| Scan, 0:27–0:48 | With separate owner approval, film one camera capture of an approved everyday product and the actual live result. Say “I scan something I use. Moneta explains why it matched this company, then I can look at the token price and liquidity.” Caption **Live Scan**. | Before **Try a sample photo**, turn on airplane mode and verify Wi-Fi and mobile data are off. Wait for the offline error, tap **View saved sample result**, then restore connectivity for market data and the wallet. Keep the app's sample label on screen. The bundled sample button sends a live upload when online. |
-| Jar draft, 0:48–1:02 | Use **Open a Jar draft** when an eligible match and current catalog make it available. Show the draft before saving. | If the action stays unavailable after reconnecting, open Jar and show manual mix selection. Say “I can choose the companies in my Jar and change the mix before I save.” Caption **Choose a Jar mix**. Do not repeat the scan online to get this shot. |
-| Weekly mix, 1:47–2:03 | Capture **Why this $5?** on a $5 reservation with current prices and holdings. Keep the estimate label and both mix columns visible. [Weekly review QA](../evidence/T14/README.md) | If the estimate is unavailable, refresh the catalog and rehearse with an existing Demo holding. If it still stays hidden, show the ordinary review. Say “Save now opens my weekly review so I can check the amount and company.” Caption **Weekly save review**. |
-| Test alert, 2:16–2:36 | Use the final build's **Send a test alert** with a fresh quote and capture its actual direction and action. The test button reads current pricing without waiting for an automatic threshold crossing. | Rehearse with notifications enabled and a second eligible asset in the Demo plan. If the take fails, use a successful test take from the same signed APK. If none is available, show the setting and say “Moneta can send local alerts for price moves.” Caption **Price moves settings**. |
-| SKR, 2:36–2:46, conditional 10-second insert | Only if the feature clears QA before the freeze and ships in the signed APK. In **Demo**, show **Pay with** set to **SKR**, the quoted amount and source time, then cut to the matching **Demo confirmed** receipt from that take. Say “Demo can quote my simulated purchase in SKR. I sign a wallet message and no tokens move.” Caption **Simulated SKR payment. No tokens move.** | Keep the slot's default Demo receipt and Jar shot if SKR misses the gate, the quote is unavailable or the take cannot be verified. |
-| Mainnet, 2:36–2:46, alternate insert | With separate approval of the exact asset, amount, wallet and trade, show the real swap review, wallet confirmation and confirmed Solana explorer signature. Say “This approved Mainnet purchase settled on Solana. Here is the confirmed transaction.” Caption **Mainnet swap. Real funds.** | Keep the slot's default Demo receipt and Jar shot when the trade is unapproved or settlement proof is unavailable. |
-| Seeker, 2:46–2:56 | If a verified Seeker wallet is available, show the actual `.skr` name or Genesis badge for a few seconds before the end card. | End directly on the branded title and credit. |
+| 0 to 2 s | Rows of everyday brand logos slide across the frame: Coca-Cola, Apple, Alphabet, McDonald's, Nike, Microsoft, Amazon and others. Centered text: "You use these *every day*." | "I use these every day." |
+| 2 to 4 s | The tiles shrink and gather into the multi-colored Jar ring. | |
+| 4 to 6 s | The ring settles in the center. Text: "Do you *own* any of them?", with *own* in gold. | "Do I actually own any of them?" |
+| 6 s onward | Cut to the `02-intro` scene. | "Moneta turns what you see..." |
 
-## Recording setup
+**Style.**
 
-1. Record on the approved signed `1.0.0` APK. Write down the source commit, APK SHA-256, phone model and Android version. Prefer a physical Android phone or Seeker. An Android emulator with Fake Wallet is a supported fallback for the wallet shot. Use a zero-SOL Demo test wallet and keep unrelated phone and wallet data off screen. [Prior signed QA](../evidence/T13/signed-f8f3054/qa/README.md)
-2. Use a consistent 1080p export and frame the portrait device capture without covering the wallet prompt, data credit or app labels. Record the physical object in a few seconds of separate footage. Record clean English voice-over and add matching captions. Use system screen recording where it can show the approval prompt, or film the test device externally if the wallet blocks capture.
-3. Set the app to **Demo**. Pin the **Moneta Jar** widget, allow Moneta notifications and confirm fresh market quotes. For **Why this $5?**, use two eligible targets, a positive existing simulated holding, a $5 weekly amount with no carry, and an occurrence that has yet to be saved. Test the launcher and notification actions before recording. Capture **Save now** before completing the weekly save, then capture **Saved this week**.
-4. Rehearse the offline Scan fallback as its own take. For a Mainnet insert, get separate approval before preparing the exact trade on a dedicated wallet. For an approved SKR insert, obtain a fresh quote and keep the receipt from the same simulated purchase. Keep the required Demo connect and sign take in the final edit. [Win plan](../WIN_PLAN.md) [T13 widget and alert QA](../evidence/T13/README.md)
-5. Export at **2:56 or shorter**, including any replacement shot. Check readable captions, audible narration, visible MWA approval, and accurate Demo, SKR or Mainnet labeling. Paste `[VIDEO_URL]` into the submission kit only after it plays in a signed-out browser.
+- Background #0a0a0b, accent gold #e9b44c, Geist for body text.
+- One italic serif for the accent words only. Bundle the font under an open license, as Geist is bundled now.
+- Movement is fast but smooth. No flashes and no glitch effects.
+
+**Assets.** Use the token logos for catalog companies that the app already shows. These are CoinGecko coin images for each `solana.coinId`, served through the Worker `/logos` route. Bundle the downloaded images in `video/public/hook/` and credit CoinGecko.
+
+**Implementation.**
+
+- Add a `HookMosaic` scene in `video/src`. Use it for `01-hook` when `public/clips/A-hook.mp4` is missing.
+- The Jar ring should match the app's ring colors, so the opening echoes the Jar scene later in the video.
+- Keep the scene length driven by the `01-hook` audio, as every other scene is.
+
+**Done when:**
+
+- preview stills at 1 s, 3 s and 5 s match the storyboard;
+- the typecheck and `npm run preview` pass;
+- the owner approves the stills before the final render.
+
+## Upload
+
+1. Run `npm run render` and `npm run captions` in `video/`.
+2. Upload to YouTube as unlisted or public, never private. Add the SRT as captions.
+3. Test the link in a signed-out browser.
+4. Add the link to the README, the GitHub release, the website (`--video-url`) and the Superteam submission before 15 December 2026 23:59 UTC.
