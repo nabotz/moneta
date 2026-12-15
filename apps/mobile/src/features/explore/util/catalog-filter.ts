@@ -62,11 +62,22 @@ export function isValidCatalogEntry(item: CatalogItem) {
   return Number.isFinite(liquidityUsd) && liquidityUsd >= 0
 }
 
+/**
+ * Compare English catalog text without Intl. Hermes on Android routes localeCompare and
+ * toLocaleLowerCase through JNI, and thousands of calls per catalog refresh froze the JS thread.
+ */
+export function compareCatalogText(a: string, b: string) {
+  const x = a.toLowerCase()
+  const y = b.toLowerCase()
+  if (x !== y) return x < y ? -1 : 1
+  return a < b ? -1 : a > b ? 1 : 0
+}
+
 /** Precompute the normalized fields once per catalog snapshot instead of lowercasing every keystroke. */
 export function createCatalogSearchIndex(items: readonly CatalogItem[]): CatalogSearchIndex {
   return items.map((item) => ({
     item,
-    terms: [item.symbol, item.name, ...item.aliases].map((value) => value.toLocaleLowerCase('en')),
+    terms: [item.symbol, item.name, ...item.aliases].map((value) => value.toLowerCase()),
   }))
 }
 
@@ -81,7 +92,7 @@ export function matchesQuery(item: CatalogItem, query: string) {
 
 function compareRows(a: CatalogItem, b: CatalogItem) {
   const liquidityDelta = (b.quote?.liquidityUsd ?? -1) - (a.quote?.liquidityUsd ?? -1)
-  return liquidityDelta || a.name.localeCompare(b.name, 'en') || a.id.localeCompare(b.id, 'en')
+  return liquidityDelta || compareCatalogText(a.name, b.name) || compareCatalogText(a.id, b.id)
 }
 
 export function filterCatalog(
@@ -90,7 +101,7 @@ export function filterCatalog(
   index: CatalogSearchIndex = createCatalogSearchIndex(items),
 ) {
   const wanted = EXPLORE_FILTERS.find((option) => option.id === filter)?.type ?? 'stock'
-  const needle = query.trim().toLocaleLowerCase('en')
+  const needle = query.trim().toLowerCase()
   return index
     .filter(
       ({ item, terms }) =>

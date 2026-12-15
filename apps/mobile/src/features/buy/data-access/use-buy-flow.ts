@@ -75,20 +75,8 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
     [catalog.data],
   )
   const asset = catalogIndex.get(assetId)
-  const quote = useMemo(
-    () =>
-      readBuyQuote(
-        {
-          status: catalog.status,
-          fetchStatus: catalog.fetchStatus,
-          data: catalog.data,
-          error: catalog.error,
-        },
-        assetId,
-        isMockApi,
-      ),
-    [assetId, catalog.data, catalog.error, catalog.fetchStatus, catalog.status],
-  )
+  // Not memoized: the quote age check reads the clock on every render.
+  const quote = readBuyQuote(catalog, assetId, isMockApi)
   const [failedSwap, setFailedSwap] = useState<{ session: string; assetId: string; cents: number; message: string }>()
   const swapError =
     failedSwap?.session === session && failedSwap.assetId === assetId && failedSwap.cents === cents

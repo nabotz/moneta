@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import { catalogItems } from '@moneta/shared/fixtures'
 
-import { createCatalogSearchIndex, filterCatalog, MAX_EXPLORE_RESULTS } from './catalog-filter'
+import { compareCatalogText, createCatalogSearchIndex, filterCatalog, MAX_EXPLORE_RESULTS } from './catalog-filter'
 
 describe('catalog search index', () => {
   it('matches normalized ticker, name and aliases within the selected category', () => {
@@ -24,5 +24,17 @@ describe('catalog search index', () => {
     }))
 
     expect(filterCatalog(items, { filter: 'stocks', query: '' })).toHaveLength(MAX_EXPLORE_RESULTS)
+  })
+})
+
+describe('catalog text order', () => {
+  it('sorts English names case-insensitively without Intl', () => {
+    expect(['nvidia', 'Apple', 'apple', 'Microsoft'].sort(compareCatalogText)).toEqual([
+      'Apple',
+      'apple',
+      'Microsoft',
+      'nvidia',
+    ])
+    expect(compareCatalogText('Tesla', 'Tesla')).toBe(0)
   })
 })
