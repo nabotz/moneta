@@ -150,3 +150,6 @@
 | 14 Dec | Keep Worker rate-limit reads edge-cached for 60 seconds, schedule counter writes with `ExecutionContext.waitUntil`, and exclude health, logo and Android association metadata routes from the limiter to remove remote KV latency from hot paths. | Claude, coordinator |
 | 15 Dec | Edit the Moneta demo in a standalone Remotion project. Use emotional ElevenLabs v3 narration and the per-scene script in [narration.json](release/video/narration.json), with a 2:50 cap. | Owner chose Remotion and the voice direction, relayed by Claude, coordinator. |
 
+| Date | Decision | By |
+|---|---|---|
+| 15 Dec | V1 demo uses a twelve-logo Jar animation when A-hook is absent. Fit the three beats to the voice take and cut to Intro. Use Instrument Serif Italic for accents and the dark Jar palette for equal slices. Keep the full first-person hook caption in the SRT while the video shows the second-person storyboard titles. | Codex, following the V1 brief for review by Claude. |

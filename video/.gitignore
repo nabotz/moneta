@@ -2,7 +2,7 @@
 /out/*
 !/out/preview/
 /out/preview/*
-!/out/preview/hook.png
+!/out/preview/hook-[135]s.png
 !/out/preview/wallet.png
 !/out/preview/end-card.png
 /public/audio/

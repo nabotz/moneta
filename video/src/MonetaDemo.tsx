@@ -4,13 +4,14 @@ import {
   interpolate, staticFile, useCurrentFrame, useDelayRender,
 } from 'remotion';
 import {FADE_FRAMES, musicLevel, treatmentFor, type DemoProps, type TimedScene} from './timeline';
+import {HookMosaic} from './HookMosaic';
 import './style.css';
 
 const CREDIT = 'Powered by CoinGecko API';
 const fill: CSSProperties = {height: '100%', width: '100%'};
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const ease = Easing.bezier(0.2, 0, 0, 1);
-let geist: Promise<FontFace> | undefined;
+let fonts: Promise<FontFace[]> | undefined;
 
 function EndCard({headline}: {headline: string}) {
   return (
@@ -24,13 +25,13 @@ function EndCard({headline}: {headline: string}) {
   );
 }
 
-function Shot({scene, first}: {scene: TimedScene; first: boolean}) {
+function Shot({scene, cut}: {scene: TimedScene; cut: boolean}) {
   const frame = useCurrentFrame();
   const {id, video, videoFrames, frames, chapter, headline} = scene;
   const hook = id === '01-hook';
   const end = scene.clip === 'end-card';
   const treatment = treatmentFor(id);
-  const opacity = first ? 1 : interpolate(frame, [0, FADE_FRAMES], [0, 1], {
+  const opacity = cut ? 1 : interpolate(frame, [0, FADE_FRAMES], [0, 1], {
     ...clamp, easing: Easing.inOut(Easing.sin),
   });
   const scale = interpolate(frame, [0, frames - 1], [1, treatment?.detailZoom ? 1.12 : video ? 1 : 1.045], {
@@ -43,18 +44,13 @@ function Shot({scene, first}: {scene: TimedScene; first: boolean}) {
     <Freeze frame={lastVideoFrame} active={frame > lastVideoFrame}>
       <OffthreadVideo src={video} muted style={mediaStyle} />
     </Freeze>
-  ) : end ? null : (
+  ) : end ? null : hook ? <HookMosaic frames={frames} /> : (
     <Img src={staticFile(`fallback/${treatment.fallback}`)} style={mediaStyle} />
   );
 
   return (
     <AbsoluteFill className="shot" style={{opacity}}>
-      {end ? <EndCard headline={headline} /> : hook ? (
-        <>
-          <AbsoluteFill style={{transform: `scale(${scale})`}}>{media}</AbsoluteFill>
-          {!video && <div className="photo-credit">Photo by Pang Kakit, cropped. CC BY-SA 4.0.</div>}
-        </>
-      ) : (
+      {end ? <EndCard headline={headline} /> : hook ? media : (
         <>
           <div className="scene-title">
             <p className="chapter">{chapter}</p>
@@ -81,24 +77,27 @@ export function MonetaDemo({scenes, music}: DemoProps) {
   const frame = useCurrentFrame();
   const {delayRender, continueRender, cancelRender} = useDelayRender();
   useEffect(() => {
-    const handle = delayRender('Loading Geist');
-    if (!geist) {
-      geist = new FontFace('Geist', `url(${staticFile('brand/Geist-Variable.ttf')})`, {weight: '100 900'}).load();
-    }
-    void geist.then((font) => {
-      document.fonts.add(font);
+    const handle = delayRender('Loading Geist and Instrument Serif');
+    fonts ??= Promise.all([
+      new FontFace('Geist', `url(${staticFile('brand/Geist-Variable.ttf')})`, {weight: '100 900'}).load(),
+      new FontFace('Instrument Serif', `url(${staticFile('brand/InstrumentSerif-Italic.ttf')})`, {style: 'italic'}).load(),
+    ]);
+    void fonts.then((loaded) => {
+      loaded.forEach((font) => document.fonts.add(font));
       continueRender(handle);
     }, cancelRender);
     return () => continueRender(handle);
   }, [delayRender, continueRender, cancelRender]);
 
   const current = scenes.find(({start, frames}) => frame >= start && frame < start + frames);
+  // The mosaic carries its own two title beats. Keep the verbatim voice line in the SRT.
+  const mosaic = current?.id === '01-hook' && !current.video;
   return (
     <AbsoluteFill className="moneta-demo">
       {scenes.map((scene, i) => (
         <Sequence key={scene.id} name={scene.id} from={scene.start}
-          durationInFrames={scene.frames + (i < scenes.length - 1 ? FADE_FRAMES : 0)}>
-          <Shot scene={scene} first={i === 0} />
+          durationInFrames={scene.frames + (scene.id !== '01-hook' && i < scenes.length - 1 ? FADE_FRAMES : 0)}>
+          <Shot scene={scene} cut={i === 0 || scenes[i - 1].id === '01-hook'} />
         </Sequence>
       ))}
       {scenes.map(({id, audio, start, voiceFrames}) => audio && (
@@ -107,7 +106,7 @@ export function MonetaDemo({scenes, music}: DemoProps) {
         </Sequence>
       ))}
       {music && <Html5Audio src={music} loop loopVolumeCurveBehavior="extend" volume={(f) => musicLevel(f, scenes)} />}
-      <div className="caption"><span>{current?.caption}</span></div>
+      {!mosaic && <div className="caption"><span>{current?.caption}</span></div>}
     </AbsoluteFill>
   );
 }

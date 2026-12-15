@@ -7,9 +7,7 @@ export const FADE_FRAMES = 10;
 const MAX_SECONDS = 170;
 const TAIL_SECONDS = 0.6;
 
-// The app's original sample photo is the clean, full-bleed version of the Scan still.
 const treatment: Record<string, {fallback: string; market?: boolean; detailZoom?: boolean}> = {
-  '01-hook': {fallback: 'phone-apple-01.jpg'},
   '02-intro': {fallback: '01-intro.png'},
   '03-scan': {fallback: '03-scan-results.png', market: true},
   '04-detail': {fallback: '04-company-detail.png', market: true},
@@ -95,5 +93,7 @@ export function musicLevel(frame: number, scenes: TimedScene[]) {
     const distance = Math.max(start - frame, afterVoice, 0);
     level = Math.min(level, 0.12 + (0.3 - 0.12) * Math.min(distance / rampFrames, 1));
   }
-  return level;
+  const remaining = totalFrames(scenes) - 1 - frame;
+  const fade = Math.max(0, Math.min(1, frame / (0.5 * FPS), remaining / (2 * FPS)));
+  return level * fade;
 }

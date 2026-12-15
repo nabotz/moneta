@@ -90,14 +90,20 @@
   color: var(--ink);
 }
 
-.photo-credit {
-  position: absolute;
-  top: 44px;
-  right: 56px;
-  padding: 8px 13px;
-  background: #0a0a0be0;
-  border-radius: 8px;
-  font-size: 18px;
+.hook-title {
+  text-align: center;
+  font-weight: 550;
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+}
+
+.hook-title em {
+  font-family: 'Instrument Serif', serif;
+  font-weight: 400;
+  font-size: 1.28em;
+  line-height: 0.8;
+  letter-spacing: -0.025em;
+  color: var(--gold);
 }
 
 .end-card {

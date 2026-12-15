@@ -6,17 +6,23 @@
 
 1. In ElevenLabs Text to Speech, choose **Eleven v3** and a warm, curious voice. Keep the same voice and settings for all takes.
 2. For each scene, paste its `tts` value verbatim, including bracketed audio tags such as `[curious]` and `[warm, smiling]`. They guide delivery. Do not paste the `caption` value into the voice generator.
-3. Export one MP3 per scene to `public/audio/<id>.mp3`, from `01-hook.mp3` through `11-end.mp3`. Listen for spoken tags, rushed acronyms and excess silence; regenerate or trim the take if needed.
+3. Export one MP3 per scene to `public/audio/<id>.mp3`. There are ten takes from `01-hook.mp3` through `11-end.mp3`, skipping `09-alert`. Listen for spoken tags, rushed acronyms and excess silence. Regenerate or trim the take if needed.
 
-Each scene adds about 0.6 seconds after the voice line. Without audio, timing estimates the take at 2.6 spoken words per second without counting the tags. A cut longer than 2:50 fails export rather than cutting off narration. Optionally add a licensed instrumental bed as `public/music.mp3`. It loops and drops from 0.30 to 0.12 during the narration takes.
+Each scene adds about 0.6 seconds after the voice line. Without audio, timing estimates the take at 2.6 spoken words per second without counting the tags. A cut longer than 2:50 fails export. Optionally add a licensed instrumental bed as `public/music.mp3`. It loops, fades in over 0.5 seconds, drops from 0.30 to 0.12 during the narration takes and fades out over the final two seconds.
+
+## Opening animation
+
+With no `A-hook.mp4`, `HookMosaic` fits the sliding rows, Jar ring and question to the duration of `01-hook`. The animation displays the storyboard titles and the SRT retains the exact narration caption. The logo paths and timing are computed in [HookMosaic.tsx](src/HookMosaic.tsx). The ring uses the dark Jar colors for twelve equal slices in clockwise order.
+
+The token images in [public/hook](public/hook/) come from [CoinGecko](https://www.coingecko.com/en/api) via the Moneta Worker's `/assets/<id>` and `/logos` routes. The render uses local copies. The italic accents use [Instrument Serif Italic](https://github.com/google/fonts/tree/main/ofl/instrumentserif) under the [SIL Open Font License](public/brand/OFL-InstrumentSerif.txt).
 
 ## Clip names
 
-Put MP4s in `public/clips/` with the exact names below. Film the hook in landscape and capture app shots in portrait at native aspect ratio. Clips are muted. A short clip holds its last frame; a long one plays from the start until the next cut. Keep the Demo wallet connect and signature prompt in the same wallet take. Do not use Mainnet or Live Scan footage without the separate approvals in the release brief.
+Put MP4s in `public/clips/` with the exact names below. Capture app shots in portrait at native aspect ratio. Clips are muted. A short clip holds its last frame. A long one plays from the start until the next cut. Keep the Demo wallet connect and signature prompt in the same wallet take. Use Demo mode for submission.
 
 | File | Show |
 | --- | --- |
-| `A-hook.mp4` | Full-bleed camera shot of an everyday object or phone in hand. |
+| `A-hook.mp4` | Optional landscape shot that overrides the motion hook. |
 | `1-scan.mp4` | Camera and company match. Keep the saved-example label legible on a Demo take. |
 | `2-detail.mp4` | Company detail, token price and seven-day chart with CoinGecko credit. |
 | `3-review.mp4` | Weekly save review, with the amount, chosen company and payment options actually available in the take. |
@@ -24,10 +30,9 @@ Put MP4s in `public/clips/` with the exact names below. Film the hook in landsca
 | `5-success-jar.mp4` | Demo confirmation and the resulting holding in the Jar ring. |
 | `6-explore.mp4` | Explore, weekly movers and the market-data credit. |
 | `7-widget.mp4` | Home-screen Moneta Jar widget opening the weekly review. |
-| `8-alert.mp4` | Price-move test notification and its route back into Moneta. |
-| `9-intro.mp4` | Opening Moneta, with the introduction visible. |
+| `9-intro.mp4` | Optional recording of the Moneta introduction. |
 
-The end card uses the app's Argus icon and does not need a clip. Missing clips use emulator screenshots with a slow push-in. In the fallback preview only, the wallet scene shows the review before signing, the widget scene shows Jar, and the alert scene shows Explore. These stills do not demonstrate the actions. Replace them with recorded clips before submission. The full-bleed hook fallback uses the photograph shown in the Scan still: [Iphone back.jpg](https://commons.wikimedia.org/wiki/File:Iphone_back.jpg) by Pang Kakit, cropped for the frame, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+The end card uses the app's Argus icon and needs no clip. Preview and final exports warn once per missing clip. The missing hook warning is expected for the animation. Missing app clips use emulator screenshots with a slow push-in. Several show Apple, so keep all five Coca-Cola takes together. The wallet fallback shows the review before signing and the widget fallback shows Jar. These stills do not demonstrate the actions.
 
 ## Render locally
 
@@ -41,4 +46,6 @@ npm run render
 npm run captions
 ```
 
-`preview` renders `out/preview/moneta-demo.mp4` at 960 × 540 and saves full-resolution hook, wallet and end card PNGs beside it. `render` writes the full-size H.264 `out/moneta-demo.mp4`. `captions` writes `out/moneta-demo.srt` using the same frame timing and captions as the composition. Remotion may download headless Chromium on the first export. Refresh Studio after adding or replacing assets. Check that the Demo wallet prompt and CoinGecko credit remain readable and that captions match the final voice takes.
+`preview` renders `out/preview/moneta-demo.mp4` at 960 × 540 and saves full-resolution `hook-1s.png`, `hook-3s.png`, `hook-5s.png`, wallet and end card PNGs beside it. If a take ends before a requested still, the exporter warns and uses the last hook frame.
+
+Wait for the owner's approval of the hook stills and add the voice takes before running `render`. It writes the full-size H.264 `out/moneta-demo.mp4`. Rerun `captions` to write `out/moneta-demo.srt` with the final timing. Remotion may download headless Chromium on the first export. Refresh Studio after adding or replacing assets. Check that the Demo wallet prompt and CoinGecko credit remain readable and that captions match the final voice takes.

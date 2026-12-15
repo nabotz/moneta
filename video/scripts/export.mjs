@@ -32,13 +32,28 @@ try {
       console.log(`out/moneta-demo.srt: ${scenes.length} cues`);
     } else {
       const preview = mode === 'preview';
+      for (const {id, clip, video} of scenes) {
+        if (!video && clip !== 'end-card') {
+          const fallback = id === '01-hook' ? 'the planned HookMosaic animation' : 'a fallback screenshot';
+          console.warn(`Warning: missing clips/${clip}.mp4 for ${id}. Using ${fallback}.`);
+        }
+      }
       if (preview) {
         await mkdir(resolve(out, 'preview'), {recursive: true});
-        for (const [id, name] of [['01-hook', 'hook'], ['06-wallet', 'wallet'], ['11-end', 'end-card']]) {
-          const {start, frames} = scenes.find((scene) => scene.id === id);
+        const still = async (name, frame) => {
           const output = `out/preview/${name}.png`;
-          await renderStill({...options, composition, frame: start + Math.floor(frames * 0.75), output: resolve(root, output)});
+          await renderStill({...options, composition, frame, output: resolve(root, output)});
           console.log(output);
+        };
+        const hook = scenes.find((scene) => scene.id === '01-hook');
+        for (const seconds of [1, 3, 5]) {
+          const offset = Math.min(seconds * fps, hook.frames - 1);
+          if (offset < seconds * fps) console.warn(`Hook ends before ${seconds}s. Capturing its last frame.`);
+          await still(`hook-${seconds}s`, hook.start + offset);
+        }
+        for (const [id, name] of [['06-wallet', 'wallet'], ['11-end', 'end-card']]) {
+          const {start, frames} = scenes.find((scene) => scene.id === id);
+          await still(name, start + Math.floor(frames * 0.75));
         }
       }
       const output = preview ? 'out/preview/moneta-demo.mp4' : 'out/moneta-demo.mp4';
