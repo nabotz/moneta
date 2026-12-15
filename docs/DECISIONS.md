@@ -153,3 +153,4 @@
 | Date | Decision | By |
 |---|---|---|
 | 15 Dec | V1 demo uses a twelve-logo Jar animation when A-hook is absent. Fit the three beats to the voice take and cut to Intro. Use Instrument Serif Italic for accents and the dark Jar palette for equal slices. Keep the full first-person hook caption in the SRT while the video shows the second-person storyboard titles. | Codex, following the V1 brief for review by Claude. |
+| 15 Dec | Use JSON2Video with elevenlabs-v4 and Miles (Technical, Precise and British) for all ten English narration takes. Strip bracketed directions before synthesis, match speech levels without changing tempo and keep the MP3s and exports local. | Owner selected the provider, model and voice. Codex handled speech preparation. |
