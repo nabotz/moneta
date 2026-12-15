@@ -1,4 +1,5 @@
 /node_modules/
+/audio/
 /out/*
 !/out/preview/
 /out/preview/*

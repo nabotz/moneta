@@ -1,4 +1,5 @@
 import {AbsoluteFill, Easing, Img, Interactive, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {FADE_FRAMES, type TimedScene} from './timeline';
 
 // Clockwise, equal weights. Dark Jar palette from jar-ring.ts (LOGO_HUES,
 // neutral fallbacks and 45° collision turns, OKLCH lightness 0.74, chroma 0.13).
@@ -28,9 +29,9 @@ const progress = (time: number, start: number, end: number) =>
     easing: ease, extrapolateLeft: 'clamp', extrapolateRight: 'clamp',
   });
 
-export function JarRing({time, orbit}: {time: number; orbit: number}) {
+export function JarRing({draw, orbit = radius}: {draw: number; orbit?: number}) {
   // Grow outward from each tile's landing point, leaving the Jar's 14° breaks.
-  const span = (step - 14) * progress(time, 3, 3.66);
+  const span = (step - 14) * draw;
   return (
     <svg width="100%" height="100%" viewBox="-960 -540 1920 1080"
       style={{position: 'absolute', scale: orbit / radius}}>
@@ -46,7 +47,7 @@ export function JarRing({time, orbit}: {time: number; orbit: number}) {
       {brands.map(([id], index) => (
         <circle key={id} r={radius} fill="none" stroke={`url(#rim-${id})`} strokeLinecap="round"
           strokeWidth={stroke} pathLength={360}
-          strokeDasharray={`${span} 360`} opacity={progress(time, 3.12, 3.42)}
+          strokeDasharray={`${span} 360`} opacity={progress(draw, 0.08, 0.7)}
           transform={`rotate(${(index + 0.5) * step - 90 - span / 2})`} />
       ))}
     </svg>
@@ -56,7 +57,7 @@ export function JarRing({time, orbit}: {time: number; orbit: number}) {
 // Each row feeds one semicircle in reading order. Surplus tiles leave at the edges.
 function LogoRow({time, top, orbit}: {time: number; top: boolean; orbit: number}) {
   const direction = top ? -1 : 1;
-  const travel = Math.min(time - 2, 0) * 158 + 52 * progress(time, 2, 2.65);
+  const travel = Math.min(time - 2, 0) * 310 + 52 * progress(time, 2, 2.65);
   // The middle six slots in each row follow the ring. Offset the outer repeats.
   const row = top ? [6, 3, 7, 9, 10, 11, 0, 1, 2, 5, 8, 4] : [1, 9, 2, 8, 7, 6, 5, 4, 3, 10, 11, 0];
   return row.map((index, i) => {
@@ -93,20 +94,27 @@ function LogoRow({time, top, orbit}: {time: number; top: boolean; orbit: number}
   });
 }
 
-export function HookMosaic({frames}: {frames: number}) {
-  // Map the six storyboard seconds onto the actual take, excluding any transition tail.
+export function HookMosaic({scene}: {scene: TimedScene}) {
   const frame = useCurrentFrame();
-  const time = 6 * frame / frames;
-  const enter = progress(time, 0, 0.55);
-  const exit = progress(time, 1.94, 2.56);
+  const {frames, start, cues} = scene;
+  const everyday = cues[1].start - start;
+  const ownership = cues[2].start - start;
+  // Keep the rows moving through the list. Gather just before the question
+  // so the ring and title appear together on the third sentence.
+  const gather = ownership - Math.round(cues[1].frames * 0.4);
+  const time = interpolate(frame, [0, gather, ownership, frames], [0, 2, 3.24, 6], {
+    extrapolateRight: 'clamp',
+  });
+  const enter = progress(frame, everyday - 3, everyday + 8);
+  const accent = progress(frame, everyday + 2, everyday + 15);
+  const exit = progress(frame, gather, ownership - 2);
   const question = progress(time, 3.24, 3.96);
-  const accent = progress(time, 0.36, 1.05);
-  const release = progress(frame, frames - 6, frames + 15);
+  const release = progress(frame, frames - 6, frames + FADE_FRAMES);
   const orbit = radius * (1 + 0.035 * (1 - progress(time, 3.3, 4.35)));
   return (
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: 1 - release,
       scale: 1 + 0.55 * release}}>
-      <JarRing time={time} orbit={orbit} />
+      <JarRing draw={progress(time, 3, 3.66)} orbit={orbit} />
       <LogoRow time={time} orbit={orbit} top />
       <LogoRow time={time} orbit={orbit} top={false} />
       {exit < 1 && (

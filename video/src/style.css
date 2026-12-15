@@ -191,7 +191,7 @@
   position: absolute;
   left: 80px;
   right: 80px;
-  bottom: 40px;
+  bottom: 26px;
   display: flex;
   justify-content: center;
   text-align: center;
@@ -201,7 +201,19 @@
 }
 
 .caption span {
+  white-space: pre;
   padding: 12px 25px 14px;
   border-radius: 12px;
   background: #151518db;
+}
+
+.caption.opening-line {
+  top: 0;
+  bottom: 0;
+  align-items: center;
+  font-size: 56px;
+}
+
+.opening-line span {
+  background: none;
 }

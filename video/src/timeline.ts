@@ -12,7 +12,7 @@ const treatment: Record<string, {fallback: string; market?: boolean; detailZoom?
   '03-scan': {fallback: '03-scan-results.png', market: true},
   '04-detail': {fallback: '04-company-detail.png', market: true},
   '05-review': {fallback: '05b-buy-review-skr.png', market: true},
-  '06-wallet': {fallback: '05-buy-review.png', market: true, detailZoom: true},
+  '06-wallet': {fallback: '05-buy-review.png', market: true},
   '07-jar': {fallback: '07-jar.png', market: true},
   '08-widget': {fallback: '07-jar.png', market: true, detailZoom: true},
   '09-alert': {fallback: '02-explore.png', market: true},
@@ -38,19 +38,56 @@ function estimatedSeconds(tts: string) {
   return tts.replace(/\[[^\]]*\]/g, '').trim().split(/\s+/).length / 2.6;
 }
 
+// Sentence starts after the first, in seconds from the start of each take.
+// FFmpeg silencedetect (-35 dB, 150 ms), checked against the spoken phrases.
+const sentenceStarts: Record<string, number[]> = {
+  '01-hook': [5.51, 7.37],
+  '02-intro': [3.55],
+  '03-scan': [2.42, 5.63],
+  '04-detail': [3.56],
+  '05-review': [1.60, 4.01],
+  '06-wallet': [7.27, 11.25],
+  '07-jar': [3.66],
+  '08-widget': [4.76],
+  '10-explore': [4.38],
+  '11-end': [1.04, 7.06],
+};
+
+function captionLines(sentence: string) {
+  if (sentence.length <= 60) return sentence;
+  const middle = Math.floor(sentence.length / 2);
+  const before = sentence.lastIndexOf(' ', middle);
+  const after = sentence.indexOf(' ', middle);
+  const split = middle - before <= after - middle ? before : after;
+  return `${sentence.slice(0, split)}\n${sentence.slice(split + 1)}`;
+}
+
+function cueOffsets(id: string, sentences: string[], speech: number, recorded: boolean) {
+  const starts = sentenceStarts[id];
+  if (recorded && starts?.length === sentences.length - 1 && starts.every(s => Math.round(s * FPS) < speech)) {
+    return [0, ...starts.map(s => Math.round(s * FPS))];
+  }
+  // Studio without audio, or a script with no reliable pause markers.
+  const words = sentences.map(sentence => sentence.split(/\s+/).length);
+  const total = words.reduce((sum, count) => sum + count, 0);
+  let spoken = 0;
+  return words.map(count => {
+    const offset = Math.round(speech * spoken / total);
+    spoken += count;
+    return offset;
+  });
+}
+
 function positionScenes(scenes: Omit<TimedScene, 'start' | 'cues'>[]): TimedScene[] {
   let start = 0;
   return scenes.map((scene) => {
-    // The first two pauses in Miles' 9.64s review take separate the
-    // weekly choice, the example and the payment options.
-    const sentences = scene.caption.split(/(?<=\.)\s+/);
-    const review = scene.id === '05-review' && sentences.length === 3;
+    const sentences = scene.caption.split(/(?<=[.!?])\s+/);
     const speech = scene.voiceFrames || scene.frames - TAIL_SECONDS * FPS;
-    const offsets = review ? [0, Math.round(speech * 2.2 / 9.64), Math.round(speech * 4.1 / 9.64)] : [0];
+    const offsets = cueOffsets(scene.id, sentences, speech, Boolean(scene.audio));
     const cues = offsets.map((offset, i) => ({
       start: start + offset,
       frames: (offsets[i + 1] ?? scene.frames) - offset,
-      caption: review ? sentences[i] : scene.caption,
+      caption: captionLines(sentences[i]),
     }));
     const positioned = {...scene, start, cues};
     start += scene.frames;
@@ -97,16 +134,16 @@ export const calculateMetadata: CalculateMetadataFunction<DemoProps> = async () 
 };
 
 export function musicLevel(frame: number, scenes: TimedScene[]) {
-  // Deep Techno Ambience is mastered at about -7 LUFS. Keep it behind Miles
-  // and use a curved release so the short gaps between lines don't pump.
+  // The -7.3 LUFS track sits near -38 LUFS under the owner's -20 to -18
+  // LUFS mono takes. Ease up only slightly between scenes.
   const rampFrames = 12;
-  let level = 0.1;
+  let level = 0.05;
   for (const {start, voiceFrames} of scenes) {
     if (!voiceFrames) continue;
     const afterVoice = frame - (start + voiceFrames - 1);
     const distance = Math.max(start - frame, afterVoice, 0);
     const release = (1 - Math.cos(Math.PI * Math.min(distance / rampFrames, 1))) / 2;
-    level = Math.min(level, 0.06 + 0.04 * release);
+    level = Math.min(level, 0.03 + 0.02 * release);
   }
   const remaining = totalFrames(scenes) - 1 - frame;
   const fade = Math.max(0, Math.min(1, frame / (0.5 * FPS), remaining / (2 * FPS)));

@@ -3,7 +3,7 @@ import {
   AbsoluteFill, Freeze, Html5Audio, Img, OffthreadVideo, Sequence,
   staticFile, useCurrentFrame, useDelayRender,
 } from 'remotion';
-import {FADE_FRAMES, musicLevel, treatmentFor, type DemoProps, type TimedScene} from './timeline';
+import {FADE_FRAMES, FPS, musicLevel, treatmentFor, type DemoProps, type TimedScene} from './timeline';
 import {HookMosaic} from './HookMosaic';
 import {ease, KineticTitle, OrbitStage, SceneCue} from './Motion';
 import './style.css';
@@ -32,6 +32,15 @@ function EndCard({headline}: {headline: string}) {
   );
 }
 
+// The Phantom sheet's message is centered 58% down the screen. Spread the
+// push across the whole hold, then keep the crop steady under the next wipe.
+function walletPush(scene: TimedScene, frame: number) {
+  if (scene.id !== '06-wallet' || !scene.videoFrames || scene.videoFrames >= scene.frames) return 0;
+  const last = scene.videoFrames - 1;
+  const t = Math.min(1, Math.max(0, (frame - last) / (scene.frames - last)));
+  return (1 - Math.cos(Math.PI * t)) / 2;
+}
+
 function Footage({scene}: {scene: TimedScene}) {
   const frame = useCurrentFrame();
   const {id, video, videoFrames, frames} = scene;
@@ -39,18 +48,16 @@ function Footage({scene}: {scene: TimedScene}) {
   const treatment = treatmentFor(id);
   const mediaStyle: CSSProperties = {...fill, objectFit: hook || !video ? 'cover' : 'contain'};
 
-  // In the A55 scan take, shorten only the still photo review and loading holds
-  // if the narration would cut off the company match. Keep the camera at 1x.
-  const overflow = id === '03-scan' ? Math.max(0, (videoFrames ?? frames) - frames) : 0;
-  const reviewSkip = Math.min(overflow, 36);
-  const loadingSkip = Math.min(overflow - reviewSkip, 21);
-  const skip = (frame >= 100 ? reviewSkip : 0) + (frame + reviewSkip >= 165 ? loadingSkip : 0);
-  const lastVideoFrame = Math.min(frames, (videoFrames ?? frames) - skip) - 1;
+  // The recut A55 scan navigates off the match at 11.3s. Hold the result,
+  // not the empty screen between routes.
+  const holdAt = id === '03-scan' ? 11 * FPS : frames - 1;
+  const lastVideoFrame = Math.min(holdAt, (videoFrames ?? frames) - 1);
+  const push = walletPush(scene, frame);
   const media = video ? (
     <Freeze frame={lastVideoFrame} active={frame > lastVideoFrame}>
-      <OffthreadVideo src={video} trimBefore={skip} muted style={mediaStyle} />
+      <OffthreadVideo src={video} muted style={{...mediaStyle, scale: 1 + 0.065 * push, transformOrigin: '50% 58%'}} />
     </Freeze>
-  ) : hook ? <HookMosaic frames={frames} /> : (
+  ) : hook ? <HookMosaic scene={scene} /> : (
     <Img src={staticFile(`fallback/${treatment.fallback}`)}
       style={{...mediaStyle, scale: 1 + 0.045 * ease(frame, 0, frames)}} />
   );
@@ -74,9 +81,12 @@ function Phone({shots, end}: {shots: TimedScene[]; end: number}) {
   const detail = shots.find(s => treatmentFor(s.id)?.detailZoom && frame >= s.start && frame < s.start + s.frames);
   const push = detail ? ease(frame, detail.start, detail.start + 32) *
     (1 - ease(frame, detail.start + detail.frames - 23, detail.start + detail.frames)) : 0;
+  const wallet = shots.find(s => s.id === '06-wallet');
+  const walletZoom = wallet ? walletPush(wallet, frame - wallet.start) *
+    (1 - ease(frame, wallet.start + wallet.frames, wallet.start + wallet.frames + 24)) : 0;
   return (
     <div className="phone-anchor" style={{opacity: enter * (1 - exit)}}>
-      <div className="phone" style={{scale: 0.82 + 0.26 * enter + 0.06 * push - 0.35 * exit,
+      <div className="phone" style={{scale: 0.82 + 0.26 * enter + 0.06 * push + 0.07 * walletZoom - 0.35 * exit,
         translate: `0 ${58 * (1 - enter) - 42 * exit}px`}}>
         <div className="screen">
           {shots.map(scene => (
@@ -114,8 +124,7 @@ export function MonetaDemo({scenes, music}: DemoProps) {
   const cue = current?.cues.find(({start, frames}) => frame >= start && frame < start + frames);
   const captionAge = frame - (cue?.start ?? 0);
   const captionRemaining = (cue?.frames ?? 0) - captionAge;
-  // The mosaic carries its own two title beats. Keep the verbatim voice line in the SRT.
-  const mosaic = current?.id === '01-hook' && !current.video;
+  const openingLine = current === hook && !hook.video && cue === hook.cues[0];
   return (
     <AbsoluteFill className="moneta-demo">
       <OrbitStage intro={shots[0].start} end={end.start} />
@@ -136,13 +145,14 @@ export function MonetaDemo({scenes, music}: DemoProps) {
       </Sequence>
       {scenes.map(({id, audio, start, voiceFrames}) => audio && (
         <Sequence key={id} name={`${id} narration`} from={start} durationInFrames={voiceFrames}>
-          <Html5Audio src={audio} volume={1.3} />
+          <Html5Audio src={audio} />
         </Sequence>
       ))}
       {music && <Html5Audio src={music} loop loopVolumeCurveBehavior="extend" volume={(f) => musicLevel(f, scenes)} />}
-      {!mosaic && <div className="caption" style={{opacity: ease(captionAge, -1, 5) * ease(captionRemaining, 0, 6)}}>
+      <div className={openingLine ? 'caption opening-line' : 'caption'}
+        style={{opacity: ease(captionAge, -1, 5) * ease(captionRemaining, 0, 6)}}>
         <span>{cue?.caption}</span>
-      </div>}
+      </div>
     </AbsoluteFill>
   );
 }

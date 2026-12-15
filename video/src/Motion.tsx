@@ -121,7 +121,7 @@ function Illustration({scene, f}: {scene: TimedScene; f: number}) {
       </svg>;
     case '07-jar':
       return <div style={{position: 'absolute', inset: 0, scale: 2.05, rotate: `${(1 - draw) * -48}deg`}}>
-        <JarRing time={2.98 + draw * 1.2} orbit={384} />
+        <JarRing draw={draw} />
       </div>;
     case '08-widget':
       return <svg viewBox="0 0 240 240" {...line}>
@@ -151,9 +151,10 @@ function Illustration({scene, f}: {scene: TimedScene; f: number}) {
 export function SceneCue({scene}: {scene: TimedScene}) {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
+  // Start the coin with "Let's start with five dollars", not the weekly choice.
   const example = scene.id === '05-review' ? scene.cues[1] : undefined;
   const delay = example ? example.start - scene.start : 0;
-  const show = ease(f - delay, 6, 24) * (1 - ease(f, scene.frames - 14, scene.frames));
+  const show = ease(f - delay, example ? 0 : 6, example ? 15 : 24) * (1 - ease(f, scene.frames - 14, scene.frames));
   return (
     <div className="scene-cue" style={{opacity: show, scale: 0.88 + show * 0.12,
       translate: `0 ${-7 * Math.sin(f / fps * 2)}px`}}>
