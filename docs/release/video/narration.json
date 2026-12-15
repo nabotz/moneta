@@ -1,5 +1,5 @@
 {
-  "voiceNote": "One warm, curious, unhurried voice. ElevenLabs v3 audio tags are in square brackets; they are spoken as delivery directions, not words. Generate one audio file per scene and save it as public/audio/<id>.mp3 in the Remotion project.",
+  "voiceNote": "The owner records each line in their own voice, one file per scene, saved as public/audio/<id>.mp3 in the Remotion project. The tts field spells acronyms letter by letter as a reading guide.",
   "scenes": [
     {
       "id": "01-hook",
@@ -7,8 +7,8 @@
       "clip": "A-hook",
       "chapter": "",
       "headline": "",
-      "tts": "[curious] I use these every day. [thoughtful] Do I actually own any of them?",
-      "caption": "I use these every day. Do I actually own any of them?"
+      "tts": "I drink Coca-Cola, I use an iPhone, I search on Google. I use these every day. But do I actually own any of them?",
+      "caption": "I drink Coca-Cola, I use an iPhone, I search on Google. I use these every day. But do I actually own any of them?"
     },
     {
       "id": "02-intro",
@@ -16,8 +16,8 @@
       "clip": "9-intro",
       "chapter": "Moneta",
       "headline": "Own what you see",
-      "tts": "[warm] Moneta turns what you see into stock you can own on Solana.",
-      "caption": "Moneta turns what you see into stock you can own on Solana."
+      "tts": "Moneta is an Android app for Solana Seeker. It turns the things you see into tokenized stock you can own, a few dollars at a time.",
+      "caption": "Moneta is an Android app for Solana Seeker. It turns the things you see into tokenized stock you can own, a few dollars at a time."
     },
     {
       "id": "03-scan",
@@ -25,8 +25,8 @@
       "clip": "1-scan",
       "chapter": "1 See",
       "headline": "Point. See the company.",
-      "tts": "[gently excited] Point the camera at something you use, and Moneta finds the listed companies behind it.",
-      "caption": "Point the camera at something you use, and Moneta finds the listed companies behind it."
+      "tts": "Point the camera at a product. Here it is a bottle of Coca-Cola. Moneta reads the brand and matches it to the listed company behind it: Coca-Cola, ticker KO.",
+      "caption": "Point the camera at a product. Here it is a bottle of Coca-Cola. Moneta reads the brand and matches it to the listed company behind it: Coca-Cola, ticker KO."
     },
     {
       "id": "04-detail",
@@ -34,8 +34,8 @@
       "clip": "2-detail",
       "chapter": "1 See",
       "headline": "Live token prices",
-      "tts": "Live token prices and price history, powered by the CoinGecko API.",
-      "caption": "Live token prices and price history, powered by the CoinGecko API."
+      "tts": "Tap the company to see its token on Solana. Prices and charts come live from the CoinGecko API, with week, month and year views.",
+      "caption": "Tap the company to see its token on Solana. Prices and charts come live from the CoinGecko API, with week, month and year views."
     },
     {
       "id": "05-review",
@@ -43,8 +43,8 @@
       "clip": "3-review",
       "chapter": "2 Own",
       "headline": "Your amount, your way.",
-      "tts": "[warm] Choose how much to save each week. Let's start with five dollars. Moneta explains why this company, and you can pay with U S D C or S K R.",
-      "caption": "Choose how much to save each week. Let's start with five dollars. Moneta explains why this company, and you can pay with USDC or SKR."
+      "tts": "Choose how much to save each week. Let's start with five dollars. Moneta explains why it picked this company, and you can pay with U S D C or S K R, the Seeker token.",
+      "caption": "Choose how much to save each week. Let's start with five dollars. Moneta explains why it picked this company, and you can pay with USDC or SKR, the Seeker token."
     },
     {
       "id": "06-wallet",
@@ -52,8 +52,8 @@
       "clip": "4-wallet",
       "chapter": "2 Own",
       "headline": "You sign. Always.",
-      "tts": "[reassuring] Every purchase is signed in your own wallet, through Mobile Wallet Adapter. [lightly] Demo mode needs no funds at all.",
-      "caption": "Every purchase is signed in your own wallet, through Mobile Wallet Adapter. Demo mode needs no funds."
+      "tts": "When you tap buy, Moneta sends the request to your own wallet through Mobile Wallet Adapter. You approve it there, and Moneta never touches your keys. In Demo mode you only sign a message, so you can try it with zero funds.",
+      "caption": "When you tap buy, Moneta sends the request to your own wallet through Mobile Wallet Adapter. You approve it there, and Moneta never touches your keys. In Demo mode you only sign a message, so you can try it with zero funds."
     },
     {
       "id": "07-jar",
@@ -61,8 +61,8 @@
       "clip": "5-success-jar",
       "chapter": "3 Keep",
       "headline": "Your Jar grows",
-      "tts": "[satisfied] And it lands in your Jar. One ring of the companies you actually use.",
-      "caption": "It lands in your Jar: one ring of the companies you actually use."
+      "tts": "The purchase lands in your Jar. Every company you own becomes a slice of one ring, so you see your whole portfolio at a glance.",
+      "caption": "The purchase lands in your Jar. Every company you own becomes a slice of one ring, so you see your whole portfolio at a glance."
     },
     {
       "id": "08-widget",
@@ -70,17 +70,17 @@
       "clip": "7-widget",
       "chapter": "3 Keep",
       "headline": "On your home screen",
-      "tts": "[warm] Your weekly save lives on your home screen. One tap opens the review.",
-      "caption": "Your weekly save lives on your home screen. One tap opens the review."
+      "tts": "The home screen widget shows your next weekly save and live prices. One tap opens the review, so the habit stays easy.",
+      "caption": "The home screen widget shows your next weekly save and live prices. One tap opens the review, so the habit stays easy."
     },
     {
       "id": "10-explore",
       "act": "Big picture",
       "clip": "6-explore",
       "chapter": "Built for Seeker",
-      "headline": "Solana, CoinGecko, Seeker",
-      "tts": "[confident] Moneta is built for Solana Seeker. Tokenized stocks on Solana, market data from CoinGecko, [warm] and a saving habit you can actually keep.",
-      "caption": "Built for Solana Seeker: tokenized stocks on Solana, market data from CoinGecko, and a habit you can keep."
+      "headline": "Find what you know",
+      "tts": "Explore lists every tokenized stock Moneta supports, with weekly movers and familiar brands, all priced by CoinGecko.",
+      "caption": "Explore lists every tokenized stock Moneta supports, with weekly movers and familiar brands, all priced by CoinGecko."
     },
     {
       "id": "11-end",
@@ -88,8 +88,8 @@
       "clip": "end-card",
       "chapter": "",
       "headline": "Own what you see.",
-      "tts": "[warm, smiling] Moneta. Own what you see.",
-      "caption": "Moneta. Own what you see."
+      "tts": "Moneta. Built for Solana Seeker, powered by the CoinGecko API. Own what you see.",
+      "caption": "Moneta. Built for Solana Seeker, powered by the CoinGecko API. Own what you see."
     }
   ]
 }
