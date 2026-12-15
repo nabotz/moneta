@@ -30,7 +30,7 @@ Put MP4s in `public/clips/` with the exact names below. Capture app shots in por
 | --- | --- |
 | `A-hook.mp4` | Optional landscape shot that overrides the motion hook. |
 | `1-scan.mp4` | Camera and company match. Keep the saved-example label legible on a Demo take. |
-| `2-detail.mp4` | Company detail, token price and seven-day chart with CoinGecko credit. |
+| `2-detail.mp4` | Company detail, token price and price history chart with CoinGecko credit. |
 | `3-review.mp4` | Weekly save review, with the amount, chosen company and payment options actually available in the take. |
 | `4-wallet.mp4` | Demo wallet connect with Mobile Wallet Adapter, then signing the Demo message and returning to Moneta. |
 | `5-success-jar.mp4` | Demo confirmation and the resulting holding in the Jar ring. |

@@ -95,17 +95,13 @@ function Illustration({scene, f}: {scene: TimedScene; f: number}) {
         </svg>
       </>;
     case '04-detail':
-      return <>
-        <span>7d</span>
-        <svg viewBox="0 0 240 240" {...line}>
-          {Array.from({length: 7}, (_, i) => (
-            <circle key={i} cx="120" cy="120" r="93" pathLength="360"
-              transform={`rotate(${i * 360 / 7 - 90} 120 120)`}
-              strokeDasharray={`${41 * ease(f, 10 + i * 3, 25 + i * 3)} 360`}
-              opacity={0.35 + 0.65 * ease(t, 0.12 * i, 0.12 * i + 0.13)} />
-          ))}
-        </svg>
-      </>;
+      return <svg viewBox="0 0 240 240" {...line} strokeLinejoin="round">
+        <path d="M36 46V176Q36 190 50 190H204" opacity="0.6"
+          pathLength="1" strokeDasharray={`${draw} 1`} />
+        <path d="M62 132L94 92L126 122L163 69L198 99" strokeWidth="7"
+          pathLength="1" strokeDasharray={`${ease(f, 20, 50)} 1`} />
+        <circle cx="198" cy="99" r="7" fill="currentColor" opacity={ease(f, 47, 54)} />
+      </svg>;
     case '05-review':
       return <>
         <svg viewBox="0 0 240 240" {...line}>

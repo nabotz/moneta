@@ -33,9 +33,9 @@
       "act": "Main flow",
       "clip": "2-detail",
       "chapter": "1 See",
-      "headline": "Real prices, every week",
-      "tts": "[calm] Live token prices and a seven day history, powered by the CoinGecko API.",
-      "caption": "Live token prices and a seven-day history, powered by the CoinGecko API."
+      "headline": "Live token prices",
+      "tts": "Live token prices and price history, powered by the CoinGecko API.",
+      "caption": "Live token prices and price history, powered by the CoinGecko API."
     },
     {
       "id": "05-review",
