@@ -118,10 +118,10 @@ await Promise.all([
 ]);
 
 const arm64Download = apkArm64Url && arm64Sha256 && arm64Size
-  ? `<article class="download-option"><h3>Arm64-v8a APK</h3><p>For Seeker and modern Android phones.</p><a class="button button-light" href="${escapeHtml(apkArm64Url.href)}">Download arm64-v8a</a><dl><div><dt>Version</dt><dd>1.0.0</dd></div><div><dt>File size</dt><dd>${escapeHtml(arm64Size)}</dd></div><div><dt>SHA-256</dt><dd>${escapeHtml(arm64Sha256)}</dd></div></dl></article>`
+  ? `<article class="download-option"><h3>Arm64-v8a APK</h3><p>For Seeker and modern Android phones.</p><a class="button button-light" href="${escapeHtml(apkArm64Url.href)}">Download arm64-v8a</a><dl><div><dt>Version</dt><dd>1.0.2</dd></div><div><dt>File size</dt><dd>${escapeHtml(arm64Size)}</dd></div><div><dt>SHA-256</dt><dd>${escapeHtml(arm64Sha256)}</dd></div></dl></article>`
   : '<p class="pending">The arm64-v8a APK details will appear here before release.</p>';
 const universalDownload = apkUniversalUrl && universalSha256 && universalSize
-  ? `<article class="download-option"><h3>Universal APK</h3><p>For Android emulators and broad compatibility.</p><a class="button button-light" href="${escapeHtml(apkUniversalUrl.href)}">Download universal APK</a><dl><div><dt>Version</dt><dd>1.0.0</dd></div><div><dt>File size</dt><dd>${escapeHtml(universalSize)}</dd></div><div><dt>SHA-256</dt><dd>${escapeHtml(universalSha256)}</dd></div></dl></article>`
+  ? `<article class="download-option"><h3>Universal APK</h3><p>For Android emulators and broad compatibility.</p><a class="button button-light" href="${escapeHtml(apkUniversalUrl.href)}">Download universal APK</a><dl><div><dt>Version</dt><dd>1.0.2</dd></div><div><dt>File size</dt><dd>${escapeHtml(universalSize)}</dd></div><div><dt>SHA-256</dt><dd>${escapeHtml(universalSha256)}</dd></div></dl></article>`
   : '<p class="pending">The universal APK details will appear here before release.</p>';
 const download = `<div class="download-options">${arm64Download}${universalDownload}</div><ol class="install-steps"><li>Download the APK for your device.</li><li>Allow your browser or file manager to install unknown apps.</li><li>Open the APK and confirm the installation.</li></ol>`;
 const video = videoEmbedUrl

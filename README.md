@@ -2,7 +2,7 @@
 
 Own what you see. Point the camera at something you use, see the listed companies behind it, and save a little each week into their tokenized stock on Solana.
 
-[Demo video](https://youtu.be/1rkL4GT6KAc) | [Website](https://monetaown.xyz) | [Download GitHub Release v1.0.0](https://github.com/nabotz/moneta/releases/tag/v1.0.0)
+[Demo video](https://youtu.be/1rkL4GT6KAc) | [Website](https://monetaown.xyz) | [Download GitHub Release v1.0.2](https://github.com/nabotz/moneta/releases/tag/v1.0.2)
 
 <!-- Captured from the signed 1.0.0 release APK. Keep each image at the same fixed width. -->
 
@@ -10,7 +10,7 @@ Own what you see. Point the camera at something you use, see the listed companie
 
 ## Judge quickstart
 
-Download the [arm64-v8a APK](https://github.com/nabotz/moneta/releases/download/v1.0.0/moneta-release-arm64-v8a.apk) for a Seeker or modern Android phone. Download the [universal APK](https://github.com/nabotz/moneta/releases/download/v1.0.0/moneta-release-universal.apk) for an emulator or older device. Android 7.0 or newer is required. Both files are version 1.0.0, version code 2, and package `app.moneta.own`.
+Download the [arm64-v8a APK](https://github.com/nabotz/moneta/releases/download/v1.0.2/moneta-release-arm64-v8a.apk) for a Seeker or modern Android phone. Download the [universal APK](https://github.com/nabotz/moneta/releases/download/v1.0.2/moneta-release-universal.apk) for an emulator or older device. Android 7.0 or newer is required. Both files are version 1.0.2, version code 4, and package `app.moneta.own`.
 
 Demo needs no SOL and no funds. Connect a Mobile Wallet Adapter wallet, such as Phantom or Seed Vault, and sign one message. Holdings are simulated and labelled Demo.
 
@@ -26,8 +26,8 @@ Two-minute path:
 
 | APK | SHA-256 |
 | --- | --- |
-| `moneta-release-arm64-v8a.apk` | `B03595C9E00ADC0493405B8ACAED854F3D8B50C2EB62354598AFDEDBA0D2F008` |
-| `moneta-release-universal.apk` | `DAE48DB803D9D3AF2811898D20BC55891A8398E46F6EE811C1E5250C3BC28C94` |
+| `moneta-release-arm64-v8a.apk` | `DC99D2718A37692846C6227C03008028AE3DF85C00334D50C31BFD06C9673264` |
+| `moneta-release-universal.apk` | `EF27394CEC758CB01EA6E7B90BEF2555CC61BE1FFFCBB8B0190B1977B2F18078` |
 
 The release certificate SHA-256 fingerprint is `FA:40:EF:F8:96:4B:8B:54:27:94:D0:D7:39:C2:E3:ED:96:C0:C7:97:65:41:F9:C1:EA:82:2F:C9:93:EE:C6:36`. This is also published in the app's Digital Asset Links file for Mobile Wallet Adapter identity verification.
 
