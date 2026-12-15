@@ -1,14 +1,17 @@
 import { DEFAULT_PRICE_ALERT_SETTINGS } from '@moneta/shared'
 import { useQueryClient } from '@tanstack/react-query'
-import { createContext, type PropsWithChildren, useEffect, useRef } from 'react'
+import { createContext, type PropsWithChildren, useCallback, useEffect, useMemo, useRef } from 'react'
 import { AppState, Platform } from 'react-native'
 import { useBuyLedger } from '@/features/buy/data-access/buy-receipts'
 import { modeForCluster } from '@/features/buy/util/buy-values'
 import { useAppCluster } from '@/features/cluster/data-access/cluster-provider'
 import { useJar } from '@/features/jar/data-access/use-jar'
 import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet'
+import { catalogResumeQueryFilters } from '@/features/api/data-access/use-moneta-api'
 import { publishPulseContext, refreshJarPulse, type PulseContext } from '../data-access/pulse-runtime'
+import { shouldRefreshJarPulse } from '../util/resume-refresh'
 import { buildWidgetPayload } from '../util/widget-payload'
+import { exploreHighlights } from '@/features/explore/util/explore-highlights'
 
 // Reuse this observer for Explore. Never mount a second wallet or recap query there.
 export const JarSummaryContext = createContext<{
@@ -38,6 +41,13 @@ export function JarPulseController({ children }: PropsWithChildren) {
     observeOnly: true,
   })
   const queryClient = useQueryClient()
+  const lastPulseRefreshAt = useRef<number | undefined>(undefined)
+  const refreshPulse = useCallback((force: boolean) => {
+    const startedAt = Date.now()
+    if (!force && !shouldRefreshJarPulse(lastPulseRefreshAt.current, startedAt)) return
+    lastPulseRefreshAt.current = startedAt
+    void refreshJarPulse().catch(() => undefined)
+  }, [])
   const now = new Date()
   const hasPlan = Boolean(mode && jar.nextSave && jar.plan.targets.length)
   const next = jar.nextSave
@@ -47,6 +57,8 @@ export function JarPulseController({ children }: PropsWithChildren) {
         name: jar.catalog.find((item) => item.id === assetId)?.name ?? assetId,
       }))
     : []
+  const catalogIndex = useMemo(() => new Map(jar.catalog.map((item) => [item.id, item])), [jar.catalog])
+  const movers = useMemo(() => exploreHighlights(jar.catalog), [jar.catalog])
   const context = JSON.stringify({
     scopeKey: address && mode ? `${mode}:${address}` : 'no-jar',
     connected: Boolean(address && mode),
@@ -63,6 +75,8 @@ export function JarPulseController({ children }: PropsWithChildren) {
         : undefined,
     widget: buildWidgetPayload({
       items: jar.catalog,
+      movers,
+      catalogIndex,
       plan: hasPlan && mode && jar.nextSave ? { mode, nextSave: jar.nextSave, targets: jar.plan.targets } : undefined,
       stale: jar.catalogStatus !== 'ready',
       now,
@@ -78,19 +92,19 @@ export function JarPulseController({ children }: PropsWithChildren) {
     if (Platform.OS !== 'android') return
     const listener = AppState.addEventListener('change', (status) => {
       if (status !== 'active') return
-      void queryClient.invalidateQueries({ queryKey: ['moneta', 'catalog'] })
-      void refreshJarPulse().catch(() => undefined)
+      void queryClient.refetchQueries(catalogResumeQueryFilters)
+      refreshPulse(false)
     })
     return () => listener.remove()
-  }, [queryClient])
+  }, [queryClient, refreshPulse])
 
   useEffect(() => {
     if (lastPurchase && previousPurchase.current !== lastPurchase) {
-      void queryClient.invalidateQueries({ queryKey: ['moneta', 'catalog'] })
-      void refreshJarPulse().catch(() => undefined)
+      void queryClient.refetchQueries({ queryKey: ['moneta', 'catalog'], type: 'active' })
+      refreshPulse(true)
     }
     previousPurchase.current = lastPurchase
-  }, [lastPurchase, queryClient])
+  }, [lastPurchase, queryClient, refreshPulse])
   const summary =
     address && mode
       ? {

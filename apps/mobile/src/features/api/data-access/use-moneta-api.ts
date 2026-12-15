@@ -13,11 +13,18 @@ export function useHealth() {
 
 // A market read gets one deadline. The user can retry immediately after a failure.
 const marketOptions = { retry: false, networkMode: 'always' } as const
+export const CATALOG_STALE_TIME_MS = 60_000
+export const catalogResumeQueryFilters = {
+  queryKey: ['moneta', 'catalog'] as const,
+  stale: true,
+  type: 'active' as const,
+}
 
 export function catalogQueryOptions(params: CatalogParams = {}) {
   return queryOptions({
     queryKey: ['moneta', 'catalog', params],
     queryFn: ({ signal }) => monetaApi.catalog(params, signal),
+    staleTime: CATALOG_STALE_TIME_MS,
     ...marketOptions,
   })
 }

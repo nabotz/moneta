@@ -7,7 +7,7 @@ import {
   type WidgetPayload,
 } from '@moneta/shared'
 
-import { exploreHighlights } from '../../explore/util/explore-highlights'
+import { exploreHighlights, type WeeklyMover } from '../../explore/util/explore-highlights'
 import { localWeekKey } from '../../jar/util/jar-calendar'
 import type { JarTarget } from '../../jar/util/jar-plan'
 import type { JarNextSave } from '../../jar/util/jar-save'
@@ -53,6 +53,8 @@ export function buildWidgetPayload({
   plan,
   pulse,
   previous,
+  movers,
+  catalogIndex,
   stale,
   now,
 }: {
@@ -60,10 +62,12 @@ export function buildWidgetPayload({
   plan?: WidgetPlan
   pulse?: readonly PulseQuote[]
   previous?: WidgetPayload
+  movers?: readonly WeeklyMover[]
+  catalogIndex?: ReadonlyMap<string, CatalogItem>
   stale: boolean
   now: Date
 }): LauncherWidgetPayload {
-  const byId = new Map(items.map((item) => [item.id, item]))
+  const byId = catalogIndex ?? new Map(items.map((item) => [item.id, item]))
   const quotes = new Map(pulse?.map((quote) => [quote.assetId, quote]))
   const isJar = Boolean(plan?.targets.length)
   const sameKind = previous?.kind === (isJar ? 'jar' : 'movers')
@@ -77,7 +81,7 @@ export function buildWidgetPayload({
           .map(({ assetId }) => assetId)
       : pulse && canUsePrevious
         ? [...previousColumns.keys()]
-        : exploreHighlights(items).map(({ id }) => id)
+        : (movers ?? exploreHighlights(items)).map(({ id }) => id)
   const columns = ids.flatMap((id) => {
     const last = previousColumns.get(id)
     const live = !pulse || quotes.has(id) ? column(byId.get(id), quotes.get(id)) : undefined
