@@ -2,10 +2,10 @@
 
 `MonetaDemo` runs at 1920 × 1080 and 30 fps. [`narration.json`](../docs/release/video/narration.json) defines the sequence, voice lines and on-screen copy. The [release brief](../docs/release/demo-video.md) has the recording guardrails; use the JSON rather than the older shot list for this edit.
 
-## Narration in ElevenLabs v3
+## Narration
 
-1. In ElevenLabs Text to Speech, choose **Eleven v3** and a warm, curious voice. Keep the same voice and settings for all takes.
-2. For each scene, paste its `tts` value verbatim, including bracketed audio tags such as `[curious]` and `[warm, smiling]`. They guide delivery. Do not paste the `caption` value into the voice generator.
+1. The narrated cut uses JSON2Video with `elevenlabs-v4` and [Miles, Technical, Precise and British](https://json2video.com/ai-voices/elevenlabs/voices/rNzVNTrvSffyxdrTbLKv/). Keep the same voice and settings for all takes.
+2. Use each scene's `tts` value. Remove bracketed directions such as `[curious]` and `[warm, smiling]` before sending the text to the voice generator. Keep the original JSON intact. Use the `caption` field for subtitles.
 3. Export one MP3 per scene to `public/audio/<id>.mp3`. There are ten takes from `01-hook.mp3` through `11-end.mp3`, skipping `09-alert`. Listen for spoken tags, rushed acronyms and excess silence. Regenerate or trim the take if needed.
 
 Each scene adds about 0.6 seconds after the voice line. Without audio, timing estimates the take at 2.6 spoken words per second without counting the tags. A cut longer than 2:50 fails export. Optionally add a licensed instrumental bed as `public/music.mp3`. It loops, fades in over 0.5 seconds, drops from 0.30 to 0.12 during the narration takes and fades out over the final two seconds.
@@ -18,7 +18,7 @@ The token images in [public/hook](public/hook/) come from [CoinGecko](https://ww
 
 ## Clip names
 
-Put MP4s in `public/clips/` with the exact names below. Capture app shots in portrait at native aspect ratio. Clips are muted. A short clip holds its last frame. A long one plays from the start until the next cut. Keep the Demo wallet connect and signature prompt in the same wallet take. Use Demo mode for submission.
+Put MP4s in `public/clips/` with the exact names below. Capture app shots in portrait at native aspect ratio. Clips are muted. A short clip holds its last frame. A long one plays from the start until the next cut. For the A55 Scan take, the edit can skip up to 1.2 seconds of photo review and 0.7 seconds of loading to keep the company match visible. Recheck these cuts in `MonetaDemo.tsx` if you replace the recording. Keep the Demo wallet connect and signature prompt in the same wallet take. Use Demo mode for submission.
 
 | File | Show |
 | --- | --- |

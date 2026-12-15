@@ -39,10 +39,16 @@ function Shot({scene, cut}: {scene: TimedScene; cut: boolean}) {
   });
   const mediaStyle: CSSProperties = {...fill, objectFit: hook || !video ? 'cover' : 'contain'};
 
-  const lastVideoFrame = Math.min(frames, videoFrames ?? frames) - 1;
+  // In the A55 scan take, shorten only the still photo review and loading holds
+  // if the narration would cut off the company match. Keep the camera at 1x.
+  const overflow = id === '03-scan' ? Math.max(0, (videoFrames ?? frames) - frames) : 0;
+  const reviewSkip = Math.min(overflow, 36);
+  const loadingSkip = Math.min(overflow - reviewSkip, 21);
+  const skip = (frame >= 100 ? reviewSkip : 0) + (frame + reviewSkip >= 165 ? loadingSkip : 0);
+  const lastVideoFrame = Math.min(frames, (videoFrames ?? frames) - skip) - 1;
   const media = video ? (
     <Freeze frame={lastVideoFrame} active={frame > lastVideoFrame}>
-      <OffthreadVideo src={video} muted style={mediaStyle} />
+      <OffthreadVideo src={video} trimBefore={skip} muted style={mediaStyle} />
     </Freeze>
   ) : end ? null : hook ? <HookMosaic frames={frames} /> : (
     <Img src={staticFile(`fallback/${treatment.fallback}`)} style={mediaStyle} />
