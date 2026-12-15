@@ -4,9 +4,9 @@ This is the current plan for the submission video. It replaces the earlier 2:56 
 
 ## Decisions
 
-- **Runtime about 1:10 to 1:30.** Each scene lasts as long as its narration take plus 0.6 seconds, so the narration sets the length. The hard limit is 2:50.
+- **Runtime about 1:53.** Each scene lasts as long as its narration take plus 0.6 seconds, so the narration sets the length. The hard limit is 2:50.
 - **Demo mode only.** No Mainnet purchase appears in the video.
-- **AI voice with emotion.** One ElevenLabs v3 voice, one MP3 per scene, saved as `video/public/audio/<id>.mp3`.
+- **The owner's own voice.** One recording per scene, cleaned and level-matched, saved as `video/public/audio/<id>.mp3`. The published video is [youtu.be/1rkL4GT6KAc](https://youtu.be/1rkL4GT6KAc).
 - **Coca-Cola is the hero product.** Clips 1 to 5 all use Coca-Cola: it is buyable through xStocks and easy to buy at any minimarket. The fallback screenshots in the Remotion project still show Apple, so clips 1 to 5 must all be recorded.
 - **Edited with Remotion, not HyperFrames.** The project already handles timing, captions, the SRT export, the phone frame and the end card.
 

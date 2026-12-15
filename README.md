@@ -2,7 +2,7 @@
 
 Own what you see. Point the camera at something you use, see the listed companies behind it, and save a little each week into their tokenized stock on Solana.
 
-[Demo video](https://youtu.be/6LzVNQYve48) | [Website](https://monetaown.xyz) | [Download GitHub Release v1.0.0](https://github.com/nabotz/moneta/releases/tag/v1.0.0)
+[Demo video](https://youtu.be/1rkL4GT6KAc) | [Website](https://monetaown.xyz) | [Download GitHub Release v1.0.0](https://github.com/nabotz/moneta/releases/tag/v1.0.0)
 
 <!-- Captured from the signed 1.0.0 release APK. Keep each image at the same fixed width. -->
 
