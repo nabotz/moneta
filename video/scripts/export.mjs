@@ -25,11 +25,12 @@ try {
         const ms = Math.round(frame * 1000 / fps);
         return new Date(ms).toISOString().slice(11, 23).replace('.', ',');
       };
-      const srt = scenes.map(({start, frames, caption}, i) => (
+      const cues = scenes.flatMap(scene => scene.cues);
+      const srt = cues.map(({start, frames, caption}, i) => (
         `${i + 1}\n${timestamp(start)} --> ${timestamp(start + frames)}\n${caption}\n`
       )).join('\n');
       await writeFile(resolve(out, 'moneta-demo.srt'), srt, 'utf8');
-      console.log(`out/moneta-demo.srt: ${scenes.length} cues`);
+      console.log(`out/moneta-demo.srt: ${cues.length} cues`);
     } else {
       const preview = mode === 'preview';
       for (const {id, clip, video} of scenes) {

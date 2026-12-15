@@ -112,8 +112,9 @@ export function MonetaDemo({scenes, music}: DemoProps) {
   const shots = scenes.slice(1, -1);
   const firstMarket = shots.find(s => treatmentFor(s.id)?.market);
   const end = scenes[scenes.length - 1];
-  const captionAge = frame - (current?.start ?? 0);
-  const captionRemaining = (current?.frames ?? 0) - captionAge;
+  const cue = current?.cues.find(({start, frames}) => frame >= start && frame < start + frames);
+  const captionAge = frame - (cue?.start ?? 0);
+  const captionRemaining = (cue?.frames ?? 0) - captionAge;
   // The mosaic carries its own two title beats. Keep the verbatim voice line in the SRT.
   const mosaic = current?.id === '01-hook' && !current.video;
   return (
@@ -141,7 +142,7 @@ export function MonetaDemo({scenes, music}: DemoProps) {
       ))}
       {music && <Html5Audio src={music} loop loopVolumeCurveBehavior="extend" volume={(f) => musicLevel(f, scenes)} />}
       {!mosaic && <div className="caption" style={{opacity: ease(captionAge, -1, 5) * ease(captionRemaining, 0, 6)}}>
-        <span>{current?.caption}</span>
+        <span>{cue?.caption}</span>
       </div>}
     </AbsoluteFill>
   );

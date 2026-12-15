@@ -22,6 +22,7 @@ const treatment: Record<string, {fallback: string; market?: boolean; detailZoom?
 type SourceScene = (typeof narration.scenes)[number];
 export type TimedScene = SourceScene & {
   start: number;
+  cues: {start: number; frames: number; caption: string}[];
   frames: number;
   voiceFrames: number;
   audio?: string;
@@ -37,10 +38,21 @@ function estimatedSeconds(tts: string) {
   return tts.replace(/\[[^\]]*\]/g, '').trim().split(/\s+/).length / 2.6;
 }
 
-function positionScenes(scenes: Omit<TimedScene, 'start'>[]): TimedScene[] {
+function positionScenes(scenes: Omit<TimedScene, 'start' | 'cues'>[]): TimedScene[] {
   let start = 0;
   return scenes.map((scene) => {
-    const positioned = {...scene, start};
+    // The first two pauses in Miles' 9.64s review take separate the
+    // weekly choice, the example and the payment options.
+    const sentences = scene.caption.split(/(?<=\.)\s+/);
+    const review = scene.id === '05-review' && sentences.length === 3;
+    const speech = scene.voiceFrames || scene.frames - TAIL_SECONDS * FPS;
+    const offsets = review ? [0, Math.round(speech * 2.2 / 9.64), Math.round(speech * 4.1 / 9.64)] : [0];
+    const cues = offsets.map((offset, i) => ({
+      start: start + offset,
+      frames: (offsets[i + 1] ?? scene.frames) - offset,
+      caption: review ? sentences[i] : scene.caption,
+    }));
+    const positioned = {...scene, start, cues};
     start += scene.frames;
     return positioned;
   });

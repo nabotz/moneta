@@ -42,9 +42,9 @@
       "act": "Main flow",
       "clip": "3-review",
       "chapter": "2 Own",
-      "headline": "Five dollars a week",
-      "tts": "[warm] Save five dollars a week. Moneta explains why this company, and you can pay with U S D C or S K R.",
-      "caption": "Save five dollars a week. Moneta explains why this company, and you can pay with USDC or SKR."
+      "headline": "Your amount, your way.",
+      "tts": "[warm] Choose how much to save each week. Let's start with five dollars. Moneta explains why this company, and you can pay with U S D C or S K R.",
+      "caption": "Choose how much to save each week. Let's start with five dollars. Moneta explains why this company, and you can pay with USDC or SKR."
     },
     {
       "id": "06-wallet",

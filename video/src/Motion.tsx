@@ -57,7 +57,7 @@ export function KineticTitle({scene}: {scene: TimedScene}) {
       <p className="chapter" style={{opacity: enter}}>
         <span style={{scale: `${enter} 1`}} />{scene.chapter}
       </p>
-      <h1>{rows.map((row, i) => {
+      <h1 style={{fontSize: scene.id === '05-review' ? 86 : undefined}}>{rows.map((row, i) => {
         const show = ease(f, 2 + i * 3, 20 + i * 3);
         return (
           <span className="title-mask" key={i}>
@@ -155,11 +155,13 @@ function Illustration({scene, f}: {scene: TimedScene; f: number}) {
 export function SceneCue({scene}: {scene: TimedScene}) {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const show = ease(f, 6, 24) * (1 - ease(f, scene.frames - 14, scene.frames));
+  const example = scene.id === '05-review' ? scene.cues[1] : undefined;
+  const delay = example ? example.start - scene.start : 0;
+  const show = ease(f - delay, 6, 24) * (1 - ease(f, scene.frames - 14, scene.frames));
   return (
     <div className="scene-cue" style={{opacity: show, scale: 0.88 + show * 0.12,
       translate: `0 ${-7 * Math.sin(f / fps * 2)}px`}}>
-      <Illustration scene={scene} f={f} />
+      <Illustration scene={scene} f={f - delay} />
       {scene.id === '06-wallet' && <p className="demo-label">Demo, no funds needed</p>}
     </div>
   );
