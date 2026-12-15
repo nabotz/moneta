@@ -3,7 +3,7 @@ import {getStaticFiles, type CalculateMetadataFunction} from 'remotion';
 import narration from '../../docs/release/video/narration.json';
 
 export const FPS = 30;
-export const FADE_FRAMES = 10;
+export const FADE_FRAMES = 15;
 const MAX_SECONDS = 170;
 const TAIL_SECONDS = 0.6;
 
@@ -85,13 +85,16 @@ export const calculateMetadata: CalculateMetadataFunction<DemoProps> = async () 
 };
 
 export function musicLevel(frame: number, scenes: TimedScene[]) {
-  const rampFrames = 5;
-  let level = 0.3;
+  // Deep Techno Ambience is mastered at about -7 LUFS. Keep it behind Miles
+  // and use a curved release so the short gaps between lines don't pump.
+  const rampFrames = 12;
+  let level = 0.1;
   for (const {start, voiceFrames} of scenes) {
     if (!voiceFrames) continue;
     const afterVoice = frame - (start + voiceFrames - 1);
     const distance = Math.max(start - frame, afterVoice, 0);
-    level = Math.min(level, 0.12 + (0.3 - 0.12) * Math.min(distance / rampFrames, 1));
+    const release = (1 - Math.cos(Math.PI * Math.min(distance / rampFrames, 1))) / 2;
+    level = Math.min(level, 0.06 + 0.04 * release);
   }
   const remaining = totalFrames(scenes) - 1 - frame;
   const fade = Math.max(0, Math.min(1, frame / (0.5 * FPS), remaining / (2 * FPS)));

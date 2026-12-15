@@ -8,7 +8,13 @@
 2. Use each scene's `tts` value. Remove bracketed directions such as `[curious]` and `[warm, smiling]` before sending the text to the voice generator. Keep the original JSON intact. Use the `caption` field for subtitles.
 3. Export one MP3 per scene to `public/audio/<id>.mp3`. There are ten takes from `01-hook.mp3` through `11-end.mp3`, skipping `09-alert`. Listen for spoken tags, rushed acronyms and excess silence. Regenerate or trim the take if needed.
 
-Each scene adds about 0.6 seconds after the voice line. Without audio, timing estimates the take at 2.6 spoken words per second without counting the tags. A cut longer than 2:50 fails export. Optionally add a licensed instrumental bed as `public/music.mp3`. It loops, fades in over 0.5 seconds, drops from 0.30 to 0.12 during the narration takes and fades out over the final two seconds.
+Each scene adds about 0.6 seconds after the voice line. Without audio, timing estimates the take at 2.6 spoken words per second without counting the tags. A cut longer than 2:50 fails export.
+
+## Music and motion
+
+The soundtrack is *Deep Techno Ambience* by Alejandro Magaña (A. M.) from [Mixkit](https://mixkit.co/free-stock-music/tag/technology/). Copy the supplied `mixkit-deep-techno-ambience-134.mp3` to `public/music.mp3` locally. The edit starts at the first beat of the file. The music fades in over 0.5 seconds, ducks from a maximum gain of 0.10 to 0.06 under speech and fades out over the final two seconds. The speech gain is 1.3 for the level-matched Miles recordings. If you swap the track, check the mix and adjust the 125 BPM pulse in [Motion.tsx](src/Motion.tsx).
+
+The opening ring expands around the arriving phone. The phone frame stays in place while a soft diagonal wipe changes the screen over 15 frames. Headlines leave before the next title rises into view. All transitions run within the narration timeline so the SRT stays aligned.
 
 ## Opening animation
 

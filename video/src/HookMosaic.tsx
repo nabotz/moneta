@@ -28,7 +28,7 @@ const progress = (time: number, start: number, end: number) =>
     easing: ease, extrapolateLeft: 'clamp', extrapolateRight: 'clamp',
   });
 
-function JarRing({time, orbit}: {time: number; orbit: number}) {
+export function JarRing({time, orbit}: {time: number; orbit: number}) {
   // Grow outward from each tile's landing point, leaving the Jar's 14° breaks.
   const span = (step - 14) * progress(time, 3, 3.66);
   return (
@@ -69,7 +69,7 @@ function LogoRow({time, top, orbit}: {time: number; top: boolean; orbit: number}
     const dissolve = extra ? progress(time, 2, 2.7) : progress(time, 3.46 + delay, 3.94 + delay);
     if (dissolve === 1) return null;
 
-    const angle = (index + 0.5) * step * Math.PI / 180;
+    const angle = ((index + 0.5) * step - 18 * (1 - gather)) * Math.PI / 180;
     const x = slot * pitch - direction * travel;
     const y = direction * 314;
     const amount = extra ? 0 : gather;
@@ -95,13 +95,17 @@ function LogoRow({time, top, orbit}: {time: number; top: boolean; orbit: number}
 
 export function HookMosaic({frames}: {frames: number}) {
   // Map the six storyboard seconds onto the actual take, excluding any transition tail.
-  const time = 6 * useCurrentFrame() / frames;
+  const frame = useCurrentFrame();
+  const time = 6 * frame / frames;
   const enter = progress(time, 0, 0.55);
   const exit = progress(time, 1.94, 2.56);
-  const question = progress(time, 3.83, 4.44);
+  const question = progress(time, 3.24, 3.96);
+  const accent = progress(time, 0.36, 1.05);
+  const release = progress(frame, frames - 6, frames + 15);
   const orbit = radius * (1 + 0.035 * (1 - progress(time, 3.3, 4.35)));
   return (
-    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center'}}>
+    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: 1 - release,
+      scale: 1 + 0.55 * release}}>
       <JarRing time={time} orbit={orbit} />
       <LogoRow time={time} orbit={orbit} top />
       <LogoRow time={time} orbit={orbit} top={false} />
@@ -111,12 +115,14 @@ export function HookMosaic({frames}: {frames: number}) {
           translate: `0 ${28 * (1 - enter) - 25 * exit}px`,
           scale: 1 - 0.09 * exit,
         }}>
-          You use these <em>every day.</em>
+          You use these <em style={{display: 'inline-block', opacity: accent,
+            translate: `0 ${36 * (1 - accent)}px`}}>every day.</em>
         </Interactive.Div>
       )}
       {question > 0 && (
         <Interactive.Div name="Ownership question" className="hook-title" style={{
-          fontSize: 96, opacity: question, translate: `0 ${22 * (1 - question)}px`,
+          fontSize: 96, opacity: question * (1 - progress(time, 5.52, 6)),
+          translate: `0 ${22 * (1 - question)}px`,
         }}>
           Do you <em>own</em><br />any of them?
         </Interactive.Div>

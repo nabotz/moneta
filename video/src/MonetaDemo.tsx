@@ -1,42 +1,43 @@
 import {useEffect, type CSSProperties} from 'react';
 import {
-  AbsoluteFill, Easing, Freeze, Html5Audio, Img, OffthreadVideo, Sequence,
-  interpolate, staticFile, useCurrentFrame, useDelayRender,
+  AbsoluteFill, Freeze, Html5Audio, Img, OffthreadVideo, Sequence,
+  staticFile, useCurrentFrame, useDelayRender,
 } from 'remotion';
 import {FADE_FRAMES, musicLevel, treatmentFor, type DemoProps, type TimedScene} from './timeline';
 import {HookMosaic} from './HookMosaic';
+import {ease, KineticTitle, OrbitStage, SceneCue} from './Motion';
 import './style.css';
 
 const CREDIT = 'Powered by CoinGecko API';
 const fill: CSSProperties = {height: '100%', width: '100%'};
-const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const ease = Easing.bezier(0.2, 0, 0, 1);
 let fonts: Promise<FontFace[]> | undefined;
 
 function EndCard({headline}: {headline: string}) {
+  const f = useCurrentFrame();
+  const icon = ease(f, 0, 17);
+  const title = ease(f, 4, 21);
+  const links = ease(f, 10, 27);
   return (
     <div className="end-card">
-      <Img className="argus" src={staticFile('brand/argus.png')} alt="Argus" />
-      <h1>{headline}</h1>
-      <p className="site">monetaown.xyz</p>
-      <p>Android APK on GitHub: github.com/nabotz/moneta</p>
-      <p className="credits">Built for Solana Seeker. {CREDIT}.</p>
+      <Img className="argus" src={staticFile('brand/argus.png')} alt="Argus"
+        style={{scale: 0.68 + icon * 0.32, opacity: icon, translate: `0 ${95 * (1 - icon)}px`}} />
+      <h1 style={{opacity: title, translate: `0 ${28 * (1 - title)}px`}}>
+        {headline.slice(0, headline.lastIndexOf(' '))} <em>{headline.split(' ').at(-1)}</em>
+      </h1>
+      <div style={{opacity: links, translate: `0 ${18 * (1 - links)}px`}}>
+        <p className="site">monetaown.xyz</p>
+        <p>Android APK on GitHub: github.com/nabotz/moneta</p>
+        <p className="credits">Built for Solana Seeker. {CREDIT}.</p>
+      </div>
     </div>
   );
 }
 
-function Shot({scene, cut}: {scene: TimedScene; cut: boolean}) {
+function Footage({scene}: {scene: TimedScene}) {
   const frame = useCurrentFrame();
-  const {id, video, videoFrames, frames, chapter, headline} = scene;
+  const {id, video, videoFrames, frames} = scene;
   const hook = id === '01-hook';
-  const end = scene.clip === 'end-card';
   const treatment = treatmentFor(id);
-  const opacity = cut ? 1 : interpolate(frame, [0, FADE_FRAMES], [0, 1], {
-    ...clamp, easing: Easing.inOut(Easing.sin),
-  });
-  const scale = interpolate(frame, [0, frames - 1], [1, treatment?.detailZoom ? 1.12 : video ? 1 : 1.045], {
-    ...clamp, easing: ease,
-  });
   const mediaStyle: CSSProperties = {...fill, objectFit: hook || !video ? 'cover' : 'contain'};
 
   // In the A55 scan take, shorten only the still photo review and loading holds
@@ -50,32 +51,43 @@ function Shot({scene, cut}: {scene: TimedScene; cut: boolean}) {
     <Freeze frame={lastVideoFrame} active={frame > lastVideoFrame}>
       <OffthreadVideo src={video} trimBefore={skip} muted style={mediaStyle} />
     </Freeze>
-  ) : end ? null : hook ? <HookMosaic frames={frames} /> : (
-    <Img src={staticFile(`fallback/${treatment.fallback}`)} style={mediaStyle} />
+  ) : hook ? <HookMosaic frames={frames} /> : (
+    <Img src={staticFile(`fallback/${treatment.fallback}`)}
+      style={{...mediaStyle, scale: 1 + 0.045 * ease(frame, 0, frames)}} />
   );
 
+  if (hook) return <AbsoluteFill style={{opacity: video ? 1 - ease(frame, frames, frames + FADE_FRAMES) : 1}}>{media}</AbsoluteFill>;
+  // Reveal only the new screen, keeping the bezel and text out of the wipe.
+  const wipe = id === '02-intro' ? 1 : ease(frame, 0, FADE_FRAMES);
+  const edge = 120 * wipe - 10;
   return (
-    <AbsoluteFill className="shot" style={{opacity}}>
-      {end ? <EndCard headline={headline} /> : hook ? media : (
-        <>
-          <div className="scene-title">
-            <p className="chapter">{chapter}</p>
-            <h1>{headline}</h1>
-          </div>
-          <div className="phone-anchor">
-            <div className="phone" style={{transform: `scale(${scale})`}}>
-              <div className="screen">{media}</div>
-            </div>
-          </div>
-          {(treatment?.market || id === '06-wallet') && (
-            <div className="scene-labels">
-              {id === '06-wallet' && <p className="demo-label">Demo, no funds needed</p>}
-              {treatment?.market && <p>{CREDIT}</p>}
-            </div>
-          )}
-        </>
-      )}
+    <AbsoluteFill style={{background: 'var(--base)', maskImage: wipe === 1 ? undefined :
+      `linear-gradient(258deg, black ${edge - 10}%, transparent ${edge + 10}%)`}}>
+      {media}
     </AbsoluteFill>
+  );
+}
+
+function Phone({shots, end}: {shots: TimedScene[]; end: number}) {
+  const frame = useCurrentFrame();
+  const enter = ease(frame, shots[0].start - 4, shots[0].start + 21);
+  const exit = ease(frame, end - 9, end + 11);
+  const detail = shots.find(s => treatmentFor(s.id)?.detailZoom && frame >= s.start && frame < s.start + s.frames);
+  const push = detail ? ease(frame, detail.start, detail.start + 32) *
+    (1 - ease(frame, detail.start + detail.frames - 23, detail.start + detail.frames)) : 0;
+  return (
+    <div className="phone-anchor" style={{opacity: enter * (1 - exit)}}>
+      <div className="phone" style={{scale: 0.82 + 0.26 * enter + 0.06 * push - 0.35 * exit,
+        translate: `0 ${58 * (1 - enter) - 42 * exit}px`}}>
+        <div className="screen">
+          {shots.map(scene => (
+            <Sequence key={scene.id} from={scene.start} durationInFrames={scene.frames + FADE_FRAMES} name={scene.id}>
+              <Footage scene={scene} />
+            </Sequence>
+          ))}
+        </div>
+      </div>
+    </div>
   );
 }
 
@@ -96,23 +108,41 @@ export function MonetaDemo({scenes, music}: DemoProps) {
   }, [delayRender, continueRender, cancelRender]);
 
   const current = scenes.find(({start, frames}) => frame >= start && frame < start + frames);
+  const hook = scenes[0];
+  const shots = scenes.slice(1, -1);
+  const firstMarket = shots.find(s => treatmentFor(s.id)?.market);
+  const end = scenes[scenes.length - 1];
+  const captionAge = frame - (current?.start ?? 0);
+  const captionRemaining = (current?.frames ?? 0) - captionAge;
   // The mosaic carries its own two title beats. Keep the verbatim voice line in the SRT.
   const mosaic = current?.id === '01-hook' && !current.video;
   return (
     <AbsoluteFill className="moneta-demo">
-      {scenes.map((scene, i) => (
-        <Sequence key={scene.id} name={scene.id} from={scene.start}
-          durationInFrames={scene.frames + (scene.id !== '01-hook' && i < scenes.length - 1 ? FADE_FRAMES : 0)}>
-          <Shot scene={scene} cut={i === 0 || scenes[i - 1].id === '01-hook'} />
+      <OrbitStage intro={shots[0].start} end={end.start} />
+      <Sequence name="Hook" durationInFrames={hook.frames + FADE_FRAMES}>
+        <Footage scene={hook} />
+      </Sequence>
+      <Phone shots={shots} end={end.start} />
+      {shots.map(scene => (
+        <Sequence key={scene.id} name={scene.chapter} from={scene.start} durationInFrames={scene.frames}>
+          <KineticTitle scene={scene} />
+          <SceneCue scene={scene} />
         </Sequence>
       ))}
+      {firstMarket && <p className="credit" style={{opacity: ease(frame, firstMarket.start - 8, firstMarket.start) *
+        (1 - ease(frame, end.start, end.start + 11))}}>{CREDIT}</p>}
+      <Sequence name="End card" from={end.start} durationInFrames={end.frames}>
+        <EndCard headline={end.headline} />
+      </Sequence>
       {scenes.map(({id, audio, start, voiceFrames}) => audio && (
         <Sequence key={id} name={`${id} narration`} from={start} durationInFrames={voiceFrames}>
-          <Html5Audio src={audio} />
+          <Html5Audio src={audio} volume={1.3} />
         </Sequence>
       ))}
       {music && <Html5Audio src={music} loop loopVolumeCurveBehavior="extend" volume={(f) => musicLevel(f, scenes)} />}
-      {!mosaic && <div className="caption"><span>{current?.caption}</span></div>}
+      {!mosaic && <div className="caption" style={{opacity: ease(captionAge, -1, 5) * ease(captionRemaining, 0, 6)}}>
+        <span>{current?.caption}</span>
+      </div>}
     </AbsoluteFill>
   );
 }
