@@ -7,7 +7,7 @@ import {
   catalogQueryOptions,
   catalogResumeQueryFilters,
 } from '../../api/data-access/use-moneta-api'
-import { JAR_PULSE_REFRESH_INTERVAL_MS, shouldRefreshJarPulse } from './resume-refresh'
+import { JAR_PULSE_REFRESH_INTERVAL_MS, mergeJarPulseRefreshForce, shouldRefreshJarPulse } from './resume-refresh'
 vi.mock('../../api/data-access/install-id', () => ({ getInstallId: () => 'test-install' }))
 
 describe('catalog refresh on resume', () => {
@@ -40,6 +40,12 @@ describe('catalog refresh on resume', () => {
 
     unsubscribe()
     client.clear()
+  })
+
+  it('preserves a forced purchase refresh when it joins a scheduled resume refresh', () => {
+    expect(mergeJarPulseRefreshForce(false, true)).toBe(true)
+    expect(mergeJarPulseRefreshForce(true, false)).toBe(true)
+    expect(mergeJarPulseRefreshForce(false, false)).toBe(false)
   })
 
   it('throttles Jar pulse refreshes to the same interval', () => {

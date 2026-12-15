@@ -1,5 +1,5 @@
 import { type CatalogItem } from '@moneta/shared'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AppState } from 'react-native'
 import { createMMKV, useMMKVString } from 'react-native-mmkv'
 
@@ -7,6 +7,7 @@ import { isMockApi } from '@/features/api/data-access/moneta-api'
 import { useCatalog, useRecap, useWalletSummary } from '@/features/api/data-access/use-moneta-api'
 import { ATTRIBUTION_LABEL } from '@/features/api/util/attribution-copy'
 
+import { AFTER_TRANSITION_DELAY_MS } from '@/features/jar-pulse/util/resume-refresh'
 import { localWeekKey } from '../util/jar-calendar'
 import { parseJarBasket, validateJarPlan, type JarMode, type JarPlan } from '../util/jar-plan'
 import { confirmedJarReceipts, type JarBuyReceipt } from '../util/jar-receipts'
@@ -69,16 +70,28 @@ export function useJar({
   const planStatus = state.plan.targets.length === 0 ? null : validateJarPlan(state.plan, catalogIds)
   const sampleQuotes = mode === 'demo' && isMockApi
 
-  function saveInputs(date: Date, plan: JarPlan) {
-    const valuation =
+  const saveInputs = useCallback(
+    (date: Date, plan: JarPlan) => {
+      const valuation =
+        mode === 'demo'
+          ? valueDemoJar(plan.targets, assets, confirmedReceipts, date, catalogStatus === 'ready', sampleQuotes)
+          : valueMainnetJar(plan.targets, assets, wallet, walletAddress, date)
+      return { scope, now: date, catalog: assets, catalogStatus, valuation, sampleQuotes, pendingOccurrenceId }
+    },
+    [assets, catalogStatus, confirmedReceipts, mode, pendingOccurrenceId, sampleQuotes, scope, wallet, walletAddress],
+  )
+  const inputs = useMemo(() => saveInputs(now, state.plan), [now, saveInputs, state.plan])
+  const nextSave = useMemo(
+    () => (walletAddress ? getNextJarSave(state, inputs) : null),
+    [inputs, state, walletAddress],
+  )
+  const demoPortfolio = useMemo(
+    () =>
       mode === 'demo'
-        ? valueDemoJar(plan.targets, assets, confirmedReceipts, date, catalogStatus === 'ready', sampleQuotes)
-        : valueMainnetJar(plan.targets, assets, wallet, walletAddress, date)
-    return { scope, now: date, catalog: assets, catalogStatus, valuation, sampleQuotes, pendingOccurrenceId }
-  }
-
-  const inputs = saveInputs(now, state.plan)
-  const nextSave = walletAddress ? getNextJarSave(state, inputs) : null
+        ? valueDemoPortfolio(assets, confirmedReceipts, now, catalogStatus === 'ready', sampleQuotes)
+        : null,
+    [assets, catalogStatus, confirmedReceipts, mode, now, sampleQuotes],
+  )
   const planIsUsable = catalogStatus === 'ready' && planStatus?.ok === true
 
   useEffect(() => {
@@ -86,10 +99,18 @@ export function useJar({
     const clock = setInterval(() => {
       if (AppState.currentState === 'active') setNow(new Date())
     }, 60_000)
+    let pendingClock: { cancel: () => void } | undefined
     const subscription = AppState.addEventListener('change', (status) => {
-      if (status === 'active') setNow(new Date())
+      if (status !== 'active') return
+      pendingClock?.cancel()
+      const task = setTimeout(() => {
+        pendingClock = undefined
+        setNow(new Date())
+      }, AFTER_TRANSITION_DELAY_MS)
+      pendingClock = { cancel: () => clearTimeout(task) }
     })
     return () => {
+      pendingClock?.cancel()
       clearInterval(clock)
       subscription.remove()
     }
@@ -110,8 +131,15 @@ export function useJar({
     if (!walletAddress || observeOnly) return
     const session = { active: true }
     reminderSession.current = session
+    let pendingSync: { cancel: () => void } | undefined
     const subscription = AppState.addEventListener('change', (status) => {
-      if (status === 'active') void reminders.sync(weekday).then(showStatus)
+      if (status !== 'active') return
+      pendingSync?.cancel()
+      const task = setTimeout(() => {
+        pendingSync = undefined
+        void reminders.sync(weekday).then(showStatus)
+      }, AFTER_TRANSITION_DELAY_MS)
+      pendingSync = { cancel: () => clearTimeout(task) }
     })
     function showStatus(status: JarReminderStatus) {
       if (session.active) setReminderStatus(status)
@@ -119,6 +147,7 @@ export function useJar({
     void reminders.sync(weekday).then(showStatus)
     return () => {
       session.active = false
+      pendingSync?.cancel()
       subscription.remove()
     }
   }, [observeOnly, reminders, scope, walletAddress, weekday])
@@ -158,10 +187,11 @@ export function useJar({
     return result.route
   }
 
-  const targetIds = new Set(state.plan.targets.map(({ assetId }) => assetId))
+  const targetIds = useMemo(() => new Set(state.plan.targets.map(({ assetId }) => assetId)), [state.plan.targets])
   const thisWeek = localWeekKey(now)
-  const demoRecap = confirmedReceipts.filter(
-    ({ assetId, confirmedAt }) => targetIds.has(assetId) && localWeekKey(new Date(confirmedAt)) === thisWeek,
+  const demoRecap = useMemo(
+    () => confirmedReceipts.filter(({ assetId, confirmedAt }) => targetIds.has(assetId) && localWeekKey(new Date(confirmedAt)) === thisWeek),
+    [confirmedReceipts, targetIds, thisWeek],
   )
   const mainnetRecap = scopeJarRecap(recap, inputs.valuation, walletAddress)
   const recapStatus: 'sample-data' | 'stale' | 'ready' | 'error' | 'loading' = isMockApi
@@ -186,10 +216,7 @@ export function useJar({
         : null,
     valuation: inputs.valuation,
     latestDemoReceipt: mode === 'demo' ? confirmedReceipts[0] : undefined,
-    demoPortfolio:
-      mode === 'demo'
-        ? valueDemoPortfolio(assets, confirmedReceipts, now, catalogStatus === 'ready', sampleQuotes)
-        : null,
+    demoPortfolio,
     nextSave,
     recap:
       mode === 'demo'

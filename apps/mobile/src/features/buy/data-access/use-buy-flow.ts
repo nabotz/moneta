@@ -1,6 +1,6 @@
 import { getBase58Decoder, signature } from '@solana/kit'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { randomUUID } from 'react-native-quick-crypto'
 
 import { playActionHaptic } from '@/features/shell/util/action-haptics'
@@ -70,8 +70,25 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
   const ledger = useBuyLedger(taker, mode)
   const queryClient = useQueryClient()
   const catalog = useCatalog(catalogParams)
-  const asset = catalog.data?.data.find((entry) => entry.id === assetId)
-  const quote = readBuyQuote(catalog, assetId, isMockApi)
+  const catalogIndex = useMemo(
+    () => new Map(catalog.data?.data.map((entry) => [entry.id, entry])),
+    [catalog.data],
+  )
+  const asset = catalogIndex.get(assetId)
+  const quote = useMemo(
+    () =>
+      readBuyQuote(
+        {
+          status: catalog.status,
+          fetchStatus: catalog.fetchStatus,
+          data: catalog.data,
+          error: catalog.error,
+        },
+        assetId,
+        isMockApi,
+      ),
+    [assetId, catalog.data, catalog.error, catalog.fetchStatus, catalog.status],
+  )
   const [failedSwap, setFailedSwap] = useState<{ session: string; assetId: string; cents: number; message: string }>()
   const swapError =
     failedSwap?.session === session && failedSwap.assetId === assetId && failedSwap.cents === cents
@@ -155,7 +172,7 @@ export function useBuyFlow(assetId: string, cents: number | undefined, jarOccurr
     },
   })
 
-  const receiptAsset = catalog.data?.data.find((entry) => entry.id === receipt?.assetId)
+  const receiptAsset = receipt ? catalogIndex.get(receipt.assetId) : undefined
 
   function selectDemoPayment(choice: 'USDC' | 'SKR') {
     if (mode !== 'demo' || busyLock.current || (choice === 'SKR' && !availableSkr)) return

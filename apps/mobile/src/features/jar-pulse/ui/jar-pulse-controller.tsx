@@ -9,7 +9,7 @@ import { useJar } from '@/features/jar/data-access/use-jar'
 import { useMonetaWallet } from '@/features/wallet/data-access/use-moneta-wallet'
 import { catalogResumeQueryFilters } from '@/features/api/data-access/use-moneta-api'
 import { publishPulseContext, refreshJarPulse, type PulseContext } from '../data-access/pulse-runtime'
-import { shouldRefreshJarPulse } from '../util/resume-refresh'
+import { AFTER_TRANSITION_DELAY_MS, mergeJarPulseRefreshForce, shouldRefreshJarPulse } from '../util/resume-refresh'
 import { buildWidgetPayload } from '../util/widget-payload'
 import { exploreHighlights } from '@/features/explore/util/explore-highlights'
 
@@ -42,12 +42,35 @@ export function JarPulseController({ children }: PropsWithChildren) {
   })
   const queryClient = useQueryClient()
   const lastPulseRefreshAt = useRef<number | undefined>(undefined)
+  const pendingPulseRefresh = useRef<{ force: boolean; cancel: () => void } | undefined>(undefined)
   const refreshPulse = useCallback((force: boolean) => {
     const startedAt = Date.now()
     if (!force && !shouldRefreshJarPulse(lastPulseRefreshAt.current, startedAt)) return
     lastPulseRefreshAt.current = startedAt
     void refreshJarPulse().catch(() => undefined)
   }, [])
+  const schedulePulseRefresh = useCallback((force: boolean) => {
+    const pending = pendingPulseRefresh.current
+    if (pending) {
+      pending.force = mergeJarPulseRefreshForce(pending.force, force)
+      return
+    }
+    const scheduled: { force: boolean; cancel: () => void } = { force, cancel: () => {} }
+    const task = setTimeout(() => {
+      if (pendingPulseRefresh.current !== scheduled) return
+      pendingPulseRefresh.current = undefined
+      refreshPulse(scheduled.force)
+    }, AFTER_TRANSITION_DELAY_MS)
+    scheduled.cancel = () => clearTimeout(task)
+    pendingPulseRefresh.current = scheduled
+  }, [refreshPulse])
+  useEffect(
+    () => () => {
+      pendingPulseRefresh.current?.cancel()
+      pendingPulseRefresh.current = undefined
+    },
+    [],
+  )
   const now = new Date()
   const hasPlan = Boolean(mode && jar.nextSave && jar.plan.targets.length)
   const next = jar.nextSave
@@ -85,7 +108,10 @@ export function JarPulseController({ children }: PropsWithChildren) {
 
   useEffect(() => {
     if (Platform.OS !== 'android' || jar.catalogStatus === 'loading') return
-    void publishPulseContext(JSON.parse(context) as PulseContext).catch(() => undefined)
+    const task = setTimeout(() => {
+      void publishPulseContext(JSON.parse(context) as PulseContext).catch(() => undefined)
+    }, AFTER_TRANSITION_DELAY_MS)
+    return () => clearTimeout(task)
   }, [context, jar.catalogStatus])
 
   useEffect(() => {
@@ -93,18 +119,18 @@ export function JarPulseController({ children }: PropsWithChildren) {
     const listener = AppState.addEventListener('change', (status) => {
       if (status !== 'active') return
       void queryClient.refetchQueries(catalogResumeQueryFilters)
-      refreshPulse(false)
+      schedulePulseRefresh(false)
     })
     return () => listener.remove()
-  }, [queryClient, refreshPulse])
+  }, [queryClient, schedulePulseRefresh])
 
   useEffect(() => {
     if (lastPurchase && previousPurchase.current !== lastPurchase) {
-      void queryClient.refetchQueries({ queryKey: ['moneta', 'catalog'], type: 'active' })
-      refreshPulse(true)
+      void queryClient.refetchQueries(catalogResumeQueryFilters)
+      schedulePulseRefresh(true)
     }
     previousPurchase.current = lastPurchase
-  }, [lastPurchase, queryClient, refreshPulse])
+  }, [lastPurchase, queryClient, schedulePulseRefresh])
   const summary =
     address && mode
       ? {
